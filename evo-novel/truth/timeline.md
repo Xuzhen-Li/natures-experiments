@@ -1,0 +1,10 @@
+# Timeline — 地质时间线 + 章节锚点
+
+| anchor_id | time_bp | eon_era | event | chapter_id | source |
+|-----------|---------|---------|-------|------------|--------|
+| T-001 | ~46 亿年 | 冥古宙 | 地球形成 / 原始汤条件 | ch001 (blueprint) | F&H Ch.3,17 |
+| T-002 | ~38–37 亿年 | 冥古宙末—太古宙初 | 第一次饥荒 / 化能自养前奏 | ch002 (planned) | Oparin–Haldane; Lane & Martin 2010 |
+| T-003 | ~30–24 亿年 | 太古宙晚期 | 大氧化事件 (GOE) | ch005 | F&H; Kasting 1993; ch005 注释 |
+| T-004 | ~24–22 亿年 | 元古宙 | 雪球前奏 | planned vol2 | master-plan 卷二 |
+
+约束：新章 `era` 必须 ≥ 前一章（时间单调），除非显式回溯并标注。

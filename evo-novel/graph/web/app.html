@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="evo-app">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EVO · 深时生命树 + 地球史</title>
+  <meta name="description" content="EVO 统一入口：PoE 风全量生命树 + ICS 地球史。一页切换，不用跳 HTML。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" />
+  <link rel="stylesheet" href="css/app.css?v=20260721nav1" />
+  <link rel="stylesheet" href="css/poe.css?v=20260721nav1" />
+</head>
+<body>
+  <header class="app-bar">
+    <span class="brand">EVO</span>
+    <nav class="app-nav" aria-label="主视图">
+      <button type="button" data-view="overview" class="active">纵览</button>
+      <button type="button" data-view="tree">生命树</button>
+      <button type="button" data-view="earth">地球史</button>
+    </nav>
+    <span class="meta">883 节点全量 · PoE 风 · ICS 地层 · 一页切换</span>
+  </header>
+
+  <main class="app-main">
+    <!-- ═══ 纵览：左树右地层 ═══ -->
+    <section id="view-overview" class="view view-overview active" aria-label="纵览">
+      <div class="ov-pane">
+        <div class="ov-head">
+          <span>生命树 · 全量</span>
+          <input id="q-ov" type="search" placeholder="搜索类群…" />
+          <button type="button" id="btn-search-ov">飞到</button>
+          <button type="button" id="btn-reset-ov">重置</button>
+          <span id="hud-meta-ov" class="meta"></span>
+        </div>
+        <div class="ov-body">
+          <div class="ov-tree-stage">
+            <svg id="poe-svg-ov" xmlns="http://www.w3.org/2000/svg" aria-label="生命树">
+              <g id="g-pan-ov"><g id="g-edges-ov"></g><g id="g-nodes-ov"></g></g>
+            </svg>
+          </div>
+          <aside class="ov-inspector" id="inspector-ov"><p class="muted">点节点…</p></aside>
+        </div>
+      </div>
+      <div class="ov-pane" id="earth-ov-root">
+        <div class="ov-head"><span>地球史 · ICS</span></div>
+        <div class="ov-body" style="grid-template-columns:1fr min(200px,34%)">
+          <div class="earth-mini" style="display:flex;flex-direction:column;min-height:0">
+            <div class="earth-toolbar">
+              <button type="button" data-zoom="eon" data-scope="ov" class="active">宙</button>
+              <button type="button" data-zoom="era" data-scope="ov">代</button>
+              <button type="button" data-zoom="period" data-scope="ov">纪</button>
+              <button type="button" data-zoom="stage" data-scope="ov">阶</button>
+              <button type="button" id="ov-btn-origin">4.567 Ga</button>
+              <button type="button" id="ov-btn-now">NOW</button>
+            </div>
+            <div class="earth-vp" id="ov-vp" style="flex:1;min-height:0">
+              <div id="ov-atmosphere" class="earth-atmosphere" aria-hidden="true"></div>
+              <svg class="ics-svg" id="ov-ics" viewBox="0 0 520 880" preserveAspectRatio="xMidYMid meet"></svg>
+              <div class="earth-era">
+                <img id="ov-era-thumb" class="era-thumb" src="img/maps/map-hadean.png" alt="冥古宙复原示意" width="96" height="96" />
+                <div id="ov-time-readout">4.567 Ga</div>
+                <h3 id="ov-era-title">Hadean</h3>
+                <p id="ov-era-text">拖动时间轴</p>
+                <p class="era-note">复原插画示意 · 非古地理图</p>
+              </div>
+            </div>
+            <div class="earth-scrub">
+              <input type="range" id="ov-scrub" min="0" max="4.567" step="0.001" value="4.567" />
+              <div id="ov-event-rail"></div>
+            </div>
+          </div>
+          <aside class="earth-side" id="ov-side"><p class="muted">点色带 / 事件钉</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 全屏生命树 ═══ -->
+    <section id="view-tree" class="view view-tree" aria-label="生命树">
+      <div class="tree-app" id="tree-app">
+        <div id="backdrop" aria-hidden="true" style="position:absolute;inset:0;z-index:0"></div>
+        <header class="tree-hud" style="position:relative;z-index:2">
+          <span class="banner" id="pts-taxa">节点 —</span>
+          <span class="banner" id="pts-story">故事钉 —</span>
+          <span id="hud-meta" class="meta"></span>
+          <input id="q" type="search" placeholder="LUCA / 灵长 / 细菌 / 恐龙…" />
+          <button type="button" id="btn-search">飞到</button>
+          <button type="button" id="btn-reset">重置视野</button>
+        </header>
+        <div class="tree-stage" id="stage" style="position:relative;z-index:1">
+          <svg id="poe-svg" xmlns="http://www.w3.org/2000/svg" aria-label="全量生命树">
+            <g id="g-pan"><g id="g-edges"></g><g id="g-nodes"></g></g>
+          </svg>
+          <aside id="inspector"><p class="muted">拖拽 · 滚轮缩放 · 点节点</p></aside>
+        </div>
+        <footer class="tree-dock">全量 883 节点 · 肘形连线 · 有图=教材代表种 · 滚轮放大看属级</footer>
+      </div>
+    </section>
+
+    <!-- ═══ 全屏地球史 ═══ -->
+    <section id="view-earth" class="view view-earth" aria-label="地球史">
+      <div class="earth-full" id="earth-full-root">
+        <div class="earth-toolbar">
+          <button type="button" data-zoom="eon" data-scope="fe" class="active">宙 eon</button>
+          <button type="button" data-zoom="era" data-scope="fe">代 era</button>
+          <button type="button" data-zoom="period" data-scope="fe">纪 period</button>
+          <button type="button" data-zoom="stage" data-scope="fe">阶 stage</button>
+          <button type="button" id="fe-btn-origin">4.567 Ga</button>
+          <button type="button" id="fe-btn-now">NOW</button>
+        </div>
+        <div class="earth-full-main" id="fe-vp">
+          <div id="fe-atmosphere" class="earth-atmosphere" aria-hidden="true"></div>
+          <div class="earth-planet-stage">
+            <img id="fe-era-thumb" class="era-planet" src="img/maps/map-hadean.png" alt="宙代复原示意" />
+            <p class="era-note">复原插画示意 · 非真实古地理 / 非化石照片</p>
+          </div>
+          <svg class="ics-svg" id="fe-ics" viewBox="0 0 520 880" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="earth-era earth-era-float">
+            <div id="fe-time-readout">4.567 Ga</div>
+            <h3 id="fe-era-title">Hadean</h3>
+            <p id="fe-era-text">冥古宙</p>
+          </div>
+        </div>
+        <aside class="earth-full-side" id="fe-side"><p class="muted">点色带 / 事件钉</p></aside>
+        <div class="earth-full-scrub earth-scrub">
+          <input type="range" id="fe-scrub" min="0" max="4.567" step="0.001" value="4.567" />
+          <div id="fe-event-rail"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data/network-pack.js?v=20260721nav1"></script>
+  <script src="data/canon-pack.js"></script>
+  <script src="js/poe-layout.js?v=20260721nav1"></script>
+  <script src="js/poe-render.js?v=20260721nav1"></script>
+  <script src="js/poe-main.js?v=20260721nav1"></script>
+  <script src="js/earth-viewer.js?v=20260721nav1"></script>
+  <script src="js/app-shell.js?v=20260721nav1"></script>
+</body>
+</html>

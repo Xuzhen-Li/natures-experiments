@@ -1,0 +1,1755 @@
+{
+ "meta": {
+  "source": "Open Tree of Life synthetic tree (CC0)",
+  "source_url": "https://tree.opentreeoflife.org/about/licenses",
+  "root_ott": 563159,
+  "root_name": "Felidae",
+  "n_nodes": 116,
+  "n_edges": 115,
+  "expandable": 3
+ },
+ "tree_nodes": [
+  {
+   "id": "ott563159",
+   "label_en": "Felidae",
+   "label_zh": "Felidae",
+   "rank": "family",
+   "ott_id": 563159,
+   "num_tips": 91,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott19397ott882765",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 22,
+   "extinct": false
+  },
+  {
+   "id": "ott563154",
+   "label_en": "Panthera",
+   "label_zh": "Panthera",
+   "rank": "genus",
+   "ott_id": 563154,
+   "num_tips": 20,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott19397ott532117",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 8,
+   "extinct": false
+  },
+  {
+   "id": "ott42314",
+   "label_en": "Panthera tigris",
+   "label_zh": "Panthera tigris",
+   "rank": "species",
+   "ott_id": 42314,
+   "num_tips": 7,
+   "extinct": false
+  },
+  {
+   "id": "ott19397",
+   "label_en": "Panthera tigris corbetti",
+   "label_zh": "Panthera tigris corbetti",
+   "rank": "subspecies",
+   "ott_id": 19397,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott19399",
+   "label_en": "Panthera tigris tigris",
+   "label_zh": "Panthera tigris tigris",
+   "rank": "subspecies",
+   "ott_id": 19399,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott19403",
+   "label_en": "Panthera tigris altaica",
+   "label_zh": "Panthera tigris altaica",
+   "rank": "subspecies",
+   "ott_id": 19403,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott42316",
+   "label_en": "Panthera tigris sumatrae",
+   "label_zh": "Panthera tigris sumatrae",
+   "rank": "subspecies",
+   "ott_id": 42316,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott445492",
+   "label_en": "Panthera tigris sondaica",
+   "label_zh": "Panthera tigris sondaica",
+   "rank": "subspecies",
+   "ott_id": 445492,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott449298",
+   "label_en": "Panthera tigris amoyensis",
+   "label_zh": "Panthera tigris amoyensis",
+   "rank": "subspecies",
+   "ott_id": 449298,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott575331",
+   "label_en": "Panthera tigris jacksoni",
+   "label_zh": "Panthera tigris jacksoni",
+   "rank": "subspecies",
+   "ott_id": 575331,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott532117",
+   "label_en": "Panthera uncia",
+   "label_zh": "Panthera uncia",
+   "rank": "species",
+   "ott_id": 532117,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott42318ott371429",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 11,
+   "extinct": false
+  },
+  {
+   "id": "ott42324",
+   "label_en": "Panthera pardus",
+   "label_zh": "Panthera pardus",
+   "rank": "species",
+   "ott_id": 42324,
+   "num_tips": 4,
+   "extinct": false
+  },
+  {
+   "id": "ott42318",
+   "label_en": "Panthera pardus orientalis",
+   "label_zh": "Panthera pardus orientalis",
+   "rank": "subspecies",
+   "ott_id": 42318,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott42320",
+   "label_en": "Panthera pardus saxicolor",
+   "label_zh": "Panthera pardus saxicolor",
+   "rank": "subspecies",
+   "ott_id": 42320,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott182670",
+   "label_en": "Panthera pardus japonensis",
+   "label_zh": "Panthera pardus japonensis",
+   "rank": "subspecies",
+   "ott_id": 182670,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott600110",
+   "label_en": "Panthera pardus fusca",
+   "label_zh": "Panthera pardus fusca",
+   "rank": "subspecies",
+   "ott_id": 600110,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott371429ott735488",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 7,
+   "extinct": false
+  },
+  {
+   "id": "ott563151",
+   "label_en": "Panthera leo",
+   "label_zh": "Panthera leo",
+   "rank": "species",
+   "ott_id": 563151,
+   "num_tips": 6,
+   "extinct": false
+  },
+  {
+   "id": "ott371429",
+   "label_en": "Panthera leo krugeri",
+   "label_zh": "Panthera leo krugeri",
+   "rank": "subspecies",
+   "ott_id": 371429,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott547996",
+   "label_en": "Panthera leo persica",
+   "label_zh": "Panthera leo persica",
+   "rank": "subspecies",
+   "ott_id": 547996,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott798329",
+   "label_en": "Panthera leo spelaea",
+   "label_zh": "Panthera leo spelaea",
+   "rank": "subspecies",
+   "ott_id": 798329,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott825431",
+   "label_en": "Panthera leo bleyenberghi",
+   "label_zh": "Panthera leo bleyenberghi",
+   "rank": "subspecies",
+   "ott_id": 825431,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott927561",
+   "label_en": "Panthera leo atrox",
+   "label_zh": "Panthera leo atrox",
+   "rank": "subspecies",
+   "ott_id": 927561,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott5557508",
+   "label_en": "Panthera leo leo",
+   "label_zh": "Panthera leo leo",
+   "rank": "subspecies",
+   "ott_id": 5557508,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott42322",
+   "label_en": "Panthera onca",
+   "label_zh": "Panthera onca",
+   "rank": "species",
+   "ott_id": 42322,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott735488",
+   "label_en": "Panthera onca mesembrina",
+   "label_zh": "Panthera onca mesembrina",
+   "rank": "subspecies",
+   "ott_id": 735488,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott6145650",
+   "label_en": "Panthera spelaea",
+   "label_zh": "Panthera spelaea",
+   "rank": "species",
+   "ott_id": 6145650,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott763018",
+   "label_en": "Neofelis",
+   "label_zh": "Neofelis",
+   "rank": "genus",
+   "ott_id": 763018,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott763016",
+   "label_en": "Neofelis nebulosa",
+   "label_zh": "Neofelis nebulosa",
+   "rank": "species",
+   "ott_id": 763016,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott882765",
+   "label_en": "Neofelis nebulosa nebulosa",
+   "label_zh": "Neofelis nebulosa nebulosa",
+   "rank": "subspecies",
+   "ott_id": 882765,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott882766",
+   "label_en": "Neofelis diardi",
+   "label_zh": "Neofelis diardi",
+   "rank": "species",
+   "ott_id": 882766,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott660452",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 69,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott86170",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 66,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott86175",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 62,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott442049",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 52,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott86162",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 45,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott86166",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 40,
+   "extinct": false
+  },
+  {
+   "id": "ott563165",
+   "label_en": "Felis",
+   "label_zh": "Felis",
+   "rank": "genus",
+   "ott_id": 563165,
+   "num_tips": 29,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott54737ott983179",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 8,
+   "extinct": false,
+   "expandable": true,
+   "node_id": "mrcaott54737ott983179"
+  },
+  {
+   "id": "ott983181",
+   "label_en": "Felis chaus",
+   "label_zh": "Felis chaus",
+   "rank": "species",
+   "ott_id": 983181,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656115",
+   "label_en": "Felis affinis",
+   "label_zh": "Felis affinis",
+   "rank": "species",
+   "ott_id": 7656115,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656116",
+   "label_en": "Felis agrius",
+   "label_zh": "Felis agrius",
+   "rank": "species",
+   "ott_id": 7656116,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656119",
+   "label_en": "Felis haussa",
+   "label_zh": "Felis haussa",
+   "rank": "species",
+   "ott_id": 7656119,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656120",
+   "label_en": "Felis herschelii",
+   "label_zh": "Felis herschelii",
+   "rank": "species",
+   "ott_id": 7656120,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656121",
+   "label_en": "Felis hyaenoides",
+   "label_zh": "Felis hyaenoides",
+   "rank": "species",
+   "ott_id": 7656121,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656122",
+   "label_en": "Felis javanensis",
+   "label_zh": "Felis javanensis",
+   "rank": "species",
+   "ott_id": 7656122,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656123",
+   "label_en": "Felis macrocelis",
+   "label_zh": "Felis macrocelis",
+   "rank": "species",
+   "ott_id": 7656123,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656124",
+   "label_en": "Felis manchurica",
+   "label_zh": "Felis manchurica",
+   "rank": "species",
+   "ott_id": 7656124,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656125",
+   "label_en": "Felis moormensis",
+   "label_zh": "Felis moormensis",
+   "rank": "species",
+   "ott_id": 7656125,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656126",
+   "label_en": "Felis nepalensis",
+   "label_zh": "Felis nepalensis",
+   "rank": "species",
+   "ott_id": 7656126,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656128",
+   "label_en": "Felis ornata",
+   "label_zh": "Felis ornata",
+   "rank": "species",
+   "ott_id": 7656128,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656129",
+   "label_en": "Felis pamiri",
+   "label_zh": "Felis pamiri",
+   "rank": "species",
+   "ott_id": 7656129,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656130",
+   "label_en": "Felis pardochrous",
+   "label_zh": "Felis pardochrous",
+   "rank": "species",
+   "ott_id": 7656130,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656131",
+   "label_en": "Felis pardoides",
+   "label_zh": "Felis pardoides",
+   "rank": "species",
+   "ott_id": 7656131,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656132",
+   "label_en": "Felis prateri",
+   "label_zh": "Felis prateri",
+   "rank": "species",
+   "ott_id": 7656132,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656134",
+   "label_en": "Felis pulchella",
+   "label_zh": "Felis pulchella",
+   "rank": "species",
+   "ott_id": 7656134,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656135",
+   "label_en": "Felis ricketti",
+   "label_zh": "Felis ricketti",
+   "rank": "species",
+   "ott_id": 7656135,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656136",
+   "label_en": "Felis rutilus",
+   "label_zh": "Felis rutilus",
+   "rank": "species",
+   "ott_id": 7656136,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656137",
+   "label_en": "Felis servalina",
+   "label_zh": "Felis servalina",
+   "rank": "species",
+   "ott_id": 7656137,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656138",
+   "label_en": "Felis wagati",
+   "label_zh": "Felis wagati",
+   "rank": "species",
+   "ott_id": 7656138,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott86166ott86183",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 11,
+   "extinct": false
+  },
+  {
+   "id": "ott570215",
+   "label_en": "Prionailurus",
+   "label_zh": "Prionailurus",
+   "rank": "genus",
+   "ott_id": 570215,
+   "num_tips": 10,
+   "extinct": false,
+   "expandable": true,
+   "node_id": "ott570215"
+  },
+  {
+   "id": "ott86182",
+   "label_en": "Otocolobus",
+   "label_zh": "Otocolobus",
+   "rank": "genus",
+   "ott_id": 86182,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott86162ott752759",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 5,
+   "extinct": false
+  },
+  {
+   "id": "ott86161",
+   "label_en": "Puma",
+   "label_zh": "Puma",
+   "rank": "genus",
+   "ott_id": 86161,
+   "num_tips": 4,
+   "extinct": false
+  },
+  {
+   "id": "ott86162",
+   "label_en": "Puma yagouaroundi",
+   "label_zh": "Puma yagouaroundi",
+   "rank": "species",
+   "ott_id": 86162,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott42307",
+   "label_en": "Puma concolor",
+   "label_zh": "Puma concolor",
+   "rank": "species",
+   "ott_id": 42307,
+   "num_tips": 2,
+   "extinct": false,
+   "expandable": true,
+   "node_id": "ott42307"
+  },
+  {
+   "id": "ott7656145",
+   "label_en": "Puma yaguarondi",
+   "label_zh": "Puma yaguarondi",
+   "rank": "species",
+   "ott_id": 7656145,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott626920",
+   "label_en": "Acinonychinae",
+   "label_zh": "Acinonychinae",
+   "rank": "subfamily",
+   "ott_id": 626920,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott752758",
+   "label_en": "Acinonyx",
+   "label_zh": "Acinonyx",
+   "rank": "genus",
+   "ott_id": 752758,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott886828",
+   "label_en": "Lynx",
+   "label_zh": "Lynx",
+   "rank": "genus",
+   "ott_id": 886828,
+   "num_tips": 7,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott442049ott507549",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 3,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott442049ott886829",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott442049",
+   "label_en": "Lynx pardinus",
+   "label_zh": "Lynx pardinus",
+   "rank": "species",
+   "ott_id": 442049,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott886829",
+   "label_en": "Lynx lynx",
+   "label_zh": "Lynx lynx",
+   "rank": "species",
+   "ott_id": 886829,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott507549",
+   "label_en": "Lynx canadensis",
+   "label_zh": "Lynx canadensis",
+   "rank": "species",
+   "ott_id": 507549,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott507545",
+   "label_en": "Lynx rufus",
+   "label_zh": "Lynx rufus",
+   "rank": "species",
+   "ott_id": 507545,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott4941869",
+   "label_en": "Lynx environmental sample",
+   "label_zh": "Lynx environmental sample",
+   "rank": "species",
+   "ott_id": 4941869,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott6145642",
+   "label_en": "Lynx vulgaris",
+   "label_zh": "Lynx vulgaris",
+   "rank": "species",
+   "ott_id": 6145642,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656142",
+   "label_en": "Lynx spelaea",
+   "label_zh": "Lynx spelaea",
+   "rank": "species",
+   "ott_id": 7656142,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott774314",
+   "label_en": "Leopardus",
+   "label_zh": "Leopardus",
+   "rank": "genus",
+   "ott_id": 774314,
+   "num_tips": 10,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott86175ott507542",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 6,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott86175ott904397",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 3,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott86175ott3613208",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott86175",
+   "label_en": "Leopardus colocolo",
+   "label_zh": "Leopardus colocolo",
+   "rank": "species",
+   "ott_id": 86175,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott3613208",
+   "label_en": "Leopardus braccatus",
+   "label_zh": "Leopardus braccatus",
+   "rank": "species",
+   "ott_id": 3613208,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott904397",
+   "label_en": "Leopardus jacobita",
+   "label_zh": "Leopardus jacobita",
+   "rank": "species",
+   "ott_id": 904397,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott507542ott774309",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 3,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott507542ott774303",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott507542",
+   "label_en": "Leopardus guigna",
+   "label_zh": "Leopardus guigna",
+   "rank": "species",
+   "ott_id": 507542,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott774303",
+   "label_en": "Leopardus geoffroyi",
+   "label_zh": "Leopardus geoffroyi",
+   "rank": "species",
+   "ott_id": 774303,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott774309",
+   "label_en": "Leopardus tigrinus",
+   "label_zh": "Leopardus tigrinus",
+   "rank": "species",
+   "ott_id": 774309,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott507553ott743811",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott507553",
+   "label_en": "Leopardus wiedii",
+   "label_zh": "Leopardus wiedii",
+   "rank": "species",
+   "ott_id": 507553,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott752746",
+   "label_en": "Leopardus pardalis",
+   "label_zh": "Leopardus pardalis",
+   "rank": "species",
+   "ott_id": 752746,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott743811",
+   "label_en": "Leopardus pardalis albescens",
+   "label_zh": "Leopardus pardalis albescens",
+   "rank": "subspecies",
+   "ott_id": 743811,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott3613206",
+   "label_en": "Leopardus pajeros",
+   "label_zh": "Leopardus pajeros",
+   "rank": "species",
+   "ott_id": 3613206,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott5839530",
+   "label_en": "Leopardus guttulus",
+   "label_zh": "Leopardus guttulus",
+   "rank": "species",
+   "ott_id": 5839530,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott86170ott660447",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 4,
+   "extinct": false
+  },
+  {
+   "id": "ott86169",
+   "label_en": "Leptailurus",
+   "label_zh": "Leptailurus",
+   "rank": "genus",
+   "ott_id": 86169,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott86170",
+   "label_en": "Leptailurus serval",
+   "label_zh": "Leptailurus serval",
+   "rank": "species",
+   "ott_id": 86170,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott7656140",
+   "label_en": "Leptailurus servalina",
+   "label_zh": "Leptailurus servalina",
+   "rank": "species",
+   "ott_id": 7656140,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott660447ott1033549",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott660451",
+   "label_en": "Profelis",
+   "label_zh": "Profelis",
+   "rank": "genus",
+   "ott_id": 660451,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott660447",
+   "label_en": "Profelis aurata",
+   "label_zh": "Profelis aurata",
+   "rank": "species",
+   "ott_id": 660447,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott1033548",
+   "label_en": "Caracal",
+   "label_zh": "Caracal",
+   "rank": "genus",
+   "ott_id": 1033548,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott1033549",
+   "label_en": "Caracal caracal",
+   "label_zh": "Caracal caracal",
+   "rank": "species",
+   "ott_id": 1033549,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "mrcaott660452ott763025",
+   "label_en": "",
+   "label_zh": "",
+   "rank": "clade",
+   "ott_id": null,
+   "num_tips": 3,
+   "extinct": false
+  },
+  {
+   "id": "ott86186",
+   "label_en": "Pardofelis",
+   "label_zh": "Pardofelis",
+   "rank": "genus",
+   "ott_id": 86186,
+   "num_tips": 1,
+   "extinct": false
+  },
+  {
+   "id": "ott660452",
+   "label_en": "Pardofelis marmorata",
+   "label_zh": "Pardofelis marmorata",
+   "rank": "species",
+   "ott_id": 660452,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott763015",
+   "label_en": "Catopuma",
+   "label_zh": "Catopuma",
+   "rank": "genus",
+   "ott_id": 763015,
+   "num_tips": 2,
+   "extinct": false
+  },
+  {
+   "id": "ott763025",
+   "label_en": "Catopuma temminckii",
+   "label_zh": "Catopuma temminckii",
+   "rank": "species",
+   "ott_id": 763025,
+   "num_tips": 0,
+   "extinct": false
+  },
+  {
+   "id": "ott763032",
+   "label_en": "Catopuma badia",
+   "label_zh": "Catopuma badia",
+   "rank": "species",
+   "ott_id": 763032,
+   "num_tips": 0,
+   "extinct": false
+  }
+ ],
+ "edges": [
+  [
+   "ott563159",
+   "mrcaott19397ott882765",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott19397ott882765",
+   "ott563154",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563154",
+   "mrcaott19397ott532117",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott19397ott532117",
+   "ott42314",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott19397",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott19399",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott19403",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott42316",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott445492",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott449298",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42314",
+   "ott575331",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott19397ott532117",
+   "ott532117",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563154",
+   "mrcaott42318ott371429",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott42318ott371429",
+   "ott42324",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42324",
+   "ott42318",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42324",
+   "ott42320",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42324",
+   "ott182670",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42324",
+   "ott600110",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott42318ott371429",
+   "mrcaott371429ott735488",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott371429ott735488",
+   "ott563151",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563151",
+   "ott371429",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563151",
+   "ott547996",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563151",
+   "ott798329",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563151",
+   "ott825431",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563151",
+   "ott927561",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563151",
+   "ott5557508",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott371429ott735488",
+   "ott42322",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott42322",
+   "ott735488",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563154",
+   "ott6145650",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott19397ott882765",
+   "ott763018",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott763018",
+   "ott763016",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott763016",
+   "ott882765",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott763018",
+   "ott882766",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563159",
+   "mrcaott54737ott660452",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott660452",
+   "mrcaott54737ott86170",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86170",
+   "mrcaott54737ott86175",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86175",
+   "mrcaott54737ott442049",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott442049",
+   "mrcaott54737ott86162",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86162",
+   "mrcaott54737ott86166",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86166",
+   "ott563165",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "mrcaott54737ott983179",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott983181",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656115",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656116",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656119",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656120",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656121",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656122",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656123",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656124",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656125",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656126",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656128",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656129",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656130",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656131",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656132",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656134",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656135",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656136",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656137",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott563165",
+   "ott7656138",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86166",
+   "mrcaott86166ott86183",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86166ott86183",
+   "ott570215",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86166ott86183",
+   "ott86182",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86162",
+   "mrcaott86162ott752759",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86162ott752759",
+   "ott86161",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott86161",
+   "ott86162",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott86161",
+   "ott42307",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott86161",
+   "ott7656145",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86162ott752759",
+   "ott626920",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott626920",
+   "ott752758",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott442049",
+   "ott886828",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott886828",
+   "mrcaott442049ott507549",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott442049ott507549",
+   "mrcaott442049ott886829",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott442049ott886829",
+   "ott442049",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott442049ott886829",
+   "ott886829",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott442049ott507549",
+   "ott507549",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott886828",
+   "ott507545",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott886828",
+   "ott4941869",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott886828",
+   "ott6145642",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott886828",
+   "ott7656142",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86175",
+   "ott774314",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott774314",
+   "mrcaott86175ott507542",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86175ott507542",
+   "mrcaott86175ott904397",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86175ott904397",
+   "mrcaott86175ott3613208",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86175ott3613208",
+   "ott86175",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86175ott3613208",
+   "ott3613208",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86175ott904397",
+   "ott904397",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86175ott507542",
+   "mrcaott507542ott774309",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott507542ott774309",
+   "mrcaott507542ott774303",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott507542ott774303",
+   "ott507542",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott507542ott774303",
+   "ott774303",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott507542ott774309",
+   "ott774309",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott774314",
+   "mrcaott507553ott743811",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott507553ott743811",
+   "ott507553",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott507553ott743811",
+   "ott752746",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott752746",
+   "ott743811",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott774314",
+   "ott3613206",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott774314",
+   "ott5839530",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott86170",
+   "mrcaott86170ott660447",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86170ott660447",
+   "ott86169",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott86169",
+   "ott86170",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott86169",
+   "ott7656140",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott86170ott660447",
+   "mrcaott660447ott1033549",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott660447ott1033549",
+   "ott660451",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott660451",
+   "ott660447",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott660447ott1033549",
+   "ott1033548",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott1033548",
+   "ott1033549",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott54737ott660452",
+   "mrcaott660452ott763025",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott660452ott763025",
+   "ott86186",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott86186",
+   "ott660452",
+   "solid",
+   "descent"
+  ],
+  [
+   "mrcaott660452ott763025",
+   "ott763015",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott763015",
+   "ott763025",
+   "solid",
+   "descent"
+  ],
+  [
+   "ott763015",
+   "ott763032",
+   "solid",
+   "descent"
+  ]
+ ]
+}

@@ -1,0 +1,182 @@
+/* Unified EVO app shell */
+:root {
+  --bg: #0a0b0e;
+  --panel: #121821;
+  --ink: #e8dcc8;
+  --muted: #8a8070;
+  --gold: #d4b06a;
+  --line: rgba(212, 176, 106, 0.22);
+  --font: "Source Sans 3", "Noto Sans SC", sans-serif;
+  --display: "Cinzel", "Fraunces", "Songti SC", serif;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+html.evo-app body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+}
+.app-bar {
+  display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center;
+  padding: 0.45rem 0.75rem;
+  background: linear-gradient(180deg, #141820, var(--bg));
+  border-bottom: 1px solid var(--line);
+  z-index: 10;
+}
+.app-bar .brand {
+  font-family: var(--display);
+  font-size: 1.1rem;
+  color: var(--gold);
+  letter-spacing: 0.05em;
+  margin-right: 0.5rem;
+}
+.app-nav { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+.app-nav button {
+  background: var(--panel); border: 1px solid var(--line); color: var(--ink);
+  padding: 0.3rem 0.65rem; font: inherit; font-size: 0.82rem; cursor: pointer;
+}
+.app-nav button.active, .app-nav button:hover {
+  border-color: var(--gold); color: var(--gold);
+}
+.app-bar .meta { color: var(--muted); font-size: 0.75rem; margin-left: auto; }
+.app-main { min-height: 0; height: 100%; position: relative; overflow: hidden; }
+.view { display: none; height: 100%; min-height: 0; }
+.view.active { display: flex; flex-direction: column; height: 100%; }
+
+/* ── Overview split ── */
+.view-overview.active { display: grid; grid-template-columns: 1fr 1fr; height: 100%; }
+.ov-pane { display: flex; flex-direction: column; min-height: 0; height: 100%; border-right: 1px solid var(--line); }
+.ov-pane:last-child { border-right: none; }
+.ov-head {
+  flex: 0 0 auto; padding: 0.3rem 0.6rem; font-size: 0.72rem; color: var(--muted);
+  border-bottom: 1px solid var(--line); display: flex; gap: 0.4rem; align-items: center;
+}
+.ov-head input {
+  flex: 1; background: #12100e; border: 1px solid var(--line); color: var(--ink);
+  padding: 0.2rem 0.4rem; font: inherit; font-size: 0.75rem;
+}
+.ov-head button {
+  background: #1a1612; border: 1px solid var(--line); color: var(--ink);
+  padding: 0.2rem 0.45rem; font: inherit; font-size: 0.72rem; cursor: pointer;
+}
+.ov-body { flex: 1; min-height: 0; position: relative; display: grid; grid-template-columns: 1fr min(220px, 32%); }
+.ov-tree-stage { position: relative; cursor: grab; min-height: 0; }
+.ov-tree-stage svg { width: 100%; height: 100%; display: block; }
+.ov-inspector {
+  border-left: 1px solid var(--line); background: rgba(18,16,14,0.92);
+  padding: 0.6rem; overflow: auto; font-size: 0.82rem;
+}
+.ov-inspector .title { font-family: var(--display); color: var(--gold); font-size: 1rem; }
+.ov-inspector .muted { color: var(--muted); font-size: 0.78rem; }
+
+/* Earth mini in overview */
+.earth-mini { display: grid; grid-template-rows: auto 1fr auto; min-height: 0; height: 100%; }
+.earth-toolbar { display: flex; flex-wrap: wrap; gap: 0.25rem; padding: 0.3rem 0.5rem; border-bottom: 1px solid var(--line); }
+.earth-toolbar button {
+  background: var(--panel); border: 1px solid var(--line); color: var(--ink);
+  font: inherit; font-size: 0.68rem; padding: 0.15rem 0.4rem; cursor: pointer;
+}
+.earth-toolbar button.active { border-color: var(--gold); color: var(--gold); }
+.earth-vp { position: relative; min-height: 0; overflow: hidden; }
+.earth-atmosphere {
+  position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background-size: cover; background-position: center; opacity: 0.55;
+  filter: saturate(1.1);
+}
+.earth-vp .ics-svg { position: relative; z-index: 1; width: 100%; height: 100%; background: transparent; }
+.earth-era {
+  position: absolute; right: 0.5rem; top: 0.5rem; max-width: 10rem; z-index: 2;
+  background: rgba(18,16,14,0.88); border: 1px solid var(--line); padding: 0.45rem; font-size: 0.72rem;
+}
+.earth-era h3 { margin: 0.2rem 0; font-size: 0.85rem; color: var(--gold); }
+.era-thumb {
+  display: block; width: 128px; height: 96px; object-fit: cover;
+  border: 1px solid var(--line); margin-bottom: 0.35rem; background: #0a0b0e;
+}
+.era-note { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.62rem; }
+
+/* Full earth: ICS left + big pixel planet right — rules live under .view-earth */
+.earth-scrub { padding: 0.3rem 0.5rem; border-top: 1px solid var(--line); font-size: 0.68rem; }
+.earth-scrub input { width: 100%; accent-color: var(--gold); }
+.earth-side { border-left: 1px solid var(--line); padding: 0.5rem; overflow: auto; font-size: 0.78rem; }
+.rail-chip {
+  display: inline-block; margin: 0.15rem; background: #0b0e13; border: 1px solid var(--line);
+  color: var(--ink); font: inherit; font-size: 0.65rem; padding: 0.15rem 0.35rem; cursor: pointer;
+}
+
+/* ── Full tree view ── */
+.view-tree .tree-app {
+  display: grid; grid-template-rows: auto 1fr auto; height: 100%; min-height: 0;
+}
+.tree-hud {
+  display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; padding: 0.4rem 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+.tree-hud .banner {
+  background: linear-gradient(180deg, #5a2a1a, #3a1810); border: 1px solid #a85830;
+  color: #f0c8a0; font-size: 0.75rem; padding: 0.22rem 0.55rem;
+}
+.tree-hud input {
+  background: #12100e; border: 1px solid var(--line); color: var(--ink);
+  padding: 0.25rem 0.45rem; font: inherit; font-size: 0.78rem; min-width: 10rem;
+}
+.tree-hud button, .tree-hud a.chip {
+  background: #1a1612; border: 1px solid var(--line); color: var(--ink);
+  padding: 0.25rem 0.5rem; font: inherit; font-size: 0.78rem; cursor: pointer; text-decoration: none;
+}
+.tree-stage { position: relative; min-height: 0; cursor: grab; }
+.tree-stage svg { width: 100%; height: 100%; display: block; }
+#inspector {
+  position: absolute; right: 0.65rem; top: 0.65rem; bottom: 0.65rem;
+  width: min(320px, 34vw); background: rgba(18,16,14,0.92);
+  border: 1px solid var(--line); padding: 0.75rem; overflow: auto; z-index: 2;
+}
+#inspector .title { font-family: var(--display); color: var(--gold); font-size: 1.15rem; }
+#inspector .id { font-family: monospace; color: var(--gold); font-size: 0.7rem; }
+#inspector .muted { color: var(--muted); font-size: 0.78rem; }
+.tree-dock {
+  padding: 0.35rem 0.65rem; border-top: 1px solid var(--line);
+  font-size: 0.72rem; color: var(--muted);
+}
+.poe-label { fill: #e8dcc8; font-size: 10px; font-family: var(--font); paint-order: stroke; stroke: #0a0b0e; stroke-width: 2.5px; }
+
+/* ── Full earth view ── */
+.view-earth .earth-full {
+  display: grid; grid-template-rows: auto 1fr auto; grid-template-columns: 1fr min(300px, 30%);
+  height: 100%; min-height: 0;
+}
+.earth-full .earth-toolbar { grid-column: 1 / -1; }
+.earth-full-main {
+  grid-row: 2; grid-column: 1;
+  position: relative; min-height: 0; overflow: hidden;
+  display: grid; grid-template-columns: minmax(200px, 40%) 1fr;
+}
+.earth-full-main .earth-atmosphere { opacity: 0.4; }
+.earth-full-main .ics-svg {
+  position: relative; z-index: 1; width: 100%; height: 100%; grid-column: 1;
+}
+.earth-planet-stage {
+  position: relative; z-index: 1; grid-column: 2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 1rem; min-height: 0;
+}
+.era-planet {
+  width: min(520px, 92%); height: auto; aspect-ratio: 4 / 3;
+  border: 2px solid var(--line);
+  box-shadow: 0 0 40px rgba(0,0,0,0.6); background: #050608;
+}
+.earth-era-float { left: 0.75rem; right: auto; max-width: 12rem; }
+.earth-vp .band, .earth-full-main .band { cursor: pointer; stroke: rgba(0,0,0,0.3); }
+.earth-vp .band.sel, .earth-full-main .band.sel { stroke: #e8e4d9; stroke-width: 2; }
+.earth-vp .ev-pin, .earth-full-main .ev-pin { cursor: pointer; }
+.earth-full-side { grid-row: 2; grid-column: 2; border-left: 1px solid var(--line); padding: 0.75rem; overflow: auto; }
+.earth-full-scrub { grid-column: 1 / -1; }
+
+@media (max-width: 900px) {
+  .view-overview.active { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+  .ov-body { grid-template-columns: 1fr; }
+  .ov-inspector, .earth-side { max-height: 22vh; }
+}

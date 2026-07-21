@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EVO · 分形生命树（原型）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Source+Sans+3:wght@400;600&display=swap" />
+  <style>
+    :root { --gold:#c9a86a; --ink:#0b0d12; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--ink); color: #e8dcc0;
+      font-family: 'Source Sans 3', system-ui, sans-serif; overflow: hidden; }
+    #stage { position: fixed; inset: 0; }
+    #tree-canvas { width: 100%; height: 100%; display: block; cursor: grab; }
+    .hud { position: fixed; top: 12px; left: 12px; right: 12px; display: flex;
+      gap: 8px; align-items: center; z-index: 5; pointer-events: none; }
+    .hud > * { pointer-events: auto; }
+    .brand { font-family: Cinzel, serif; font-size: 20px; color: var(--gold);
+      letter-spacing: 2px; text-shadow: 0 0 12px rgba(201,168,106,.4); }
+    .hud input { background: rgba(20,16,9,.85); border: 1px solid #3a2f1a;
+      color: #f0e6d0; padding: 6px 10px; border-radius: 6px; min-width: 200px; }
+    .hud button { background: #1a1409; border: 1px solid var(--gold); color: var(--gold);
+      padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+    .hud button:hover { background: #2a2010; }
+    .crumb { margin-left: auto; font-size: 12px; color: #b8a878; max-width: 45vw;
+      text-align: right; text-shadow: 0 1px 3px #000; }
+    #panel { position: fixed; right: 0; top: 0; bottom: 64px; width: min(340px, 82vw);
+      background: linear-gradient(180deg, rgba(18,14,8,.97), rgba(11,9,5,.97));
+      border-left: 1px solid #3a2f1a; padding: 56px 18px 18px; z-index: 4;
+      transform: translateX(100%); transition: transform .28s ease; overflow-y: auto; }
+    #panel.open { transform: none; }
+    #panel h2 { font-family: Cinzel, serif; color: var(--gold); margin: 0 0 2px; font-size: 20px; }
+    #panel .en { color: #9a8a68; font-size: 13px; margin: 0 0 10px; }
+    #panel .rank { display: inline-block; font-size: 11px; background: #2a2010;
+      color: var(--gold); padding: 2px 8px; border-radius: 10px; margin-bottom: 12px; }
+    #panel p { line-height: 1.6; font-size: 14px; color: #d8cbb0; }
+    #panel .links a { color: var(--gold); margin-right: 4px; }
+    #panel .close { position: absolute; top: 14px; right: 14px; background: none;
+      border: none; color: var(--gold); font-size: 22px; cursor: pointer; }
+    #panel .thumb { width: 84px; height: 84px; border-radius: 10px; border: 1px solid var(--gold);
+      image-rendering: pixelated; float: right; margin: 0 0 8px 10px; background: #161009; }
+    .tip { position: fixed; bottom: 78px; left: 12px; font-size: 12px; color: #7a6f52; z-index: 3; }
+    /* deep-time ribbon (Earth History fused in) */
+    #timeband { position: fixed; left: 0; right: 0; bottom: 0; height: 64px; z-index: 6;
+      display: flex; align-items: stretch; background: rgba(6,8,12,.92);
+      border-top: 1px solid #2a2416; font-size: 11px; user-select: none; }
+    #timeband .tb-cell { position: relative; flex: 1 1 auto; min-width: 0; cursor: pointer;
+      border-right: 1px solid rgba(0,0,0,.35); display: flex; flex-direction: column;
+      justify-content: flex-end; padding: 3px 4px; color: #f0e6d0; overflow: hidden;
+      transition: filter .15s; }
+    #timeband .tb-cell:hover { filter: brightness(1.35); }
+    #timeband .tb-cell.active { outline: 2px solid #ffe9a8; outline-offset: -2px; }
+    #timeband .tb-name { font-weight: 600; white-space: nowrap; text-shadow: 0 1px 2px #000; }
+    #timeband .tb-age { opacity: .8; font-size: 10px; text-shadow: 0 1px 2px #000; }
+    #timeband .tb-caption { position: absolute; top: -22px; left: 8px; color: #9a8a68; }
+  </style>
+</head>
+<body>
+  <div class="hud">
+    <span class="brand">EVO</span>
+    <input id="q" type="search" placeholder="搜索：灵长 / 恐龙 / 细菌 / LUCA…" />
+    <button id="btn-fit">全览</button>
+    <span id="crumb" class="crumb"></span>
+  </div>
+  <div id="stage"><canvas id="tree-canvas"></canvas></div>
+  <div id="timeband" aria-label="地质年代参考轴"></div>
+  <aside id="panel">
+    <button class="close" id="panel-close">×</button>
+    <div id="panel-body"></div>
+  </aside>
+  <div class="tip">拖拽平移 · 滚轮缩放 · 双击某枝飞入 · 悬停高亮世系 · 缩小=全树 / 放大=细节浮现</div>
+
+  <script src="data/network-pack.js"></script>
+  <script src="js/fractal-tree.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    // default = our curated 883-node pack (global). ?data=otol/xxx.json loads an
+    // Open Tree of Life (CC0) pack instead, proving the same engine scales.
+    var qs = new URLSearchParams(location.search);
+    var dataUrl = qs.get("data");
+    if (dataUrl) {
+      fetch(dataUrl).then(function (r) { return r.json(); }).then(boot);
+    } else {
+      boot(window.__NETWORK_PACK__);
+    }
+
+  function boot(pack) {
+    var nodes = pack.tree_nodes || [];
+    var edges = pack.edges || [];
+    var t0 = performance.now();
+    var idx = FractalTree.buildIndex(nodes, edges);
+    FractalTree.layout(idx, { baseLen: 240, shrink: 0.8, maxSpread: 150, rootSpread: 320 });
+    console.log("layout", nodes.length, "nodes in", (performance.now() - t0).toFixed(0), "ms");
+
+    var canvas = document.getElementById("tree-canvas");
+    var crumb = document.getElementById("crumb");
+    var panel = document.getElementById("panel");
+    var body = document.getElementById("panel-body");
+
+    var ex = FractalTree.Explorer(canvas, idx, {
+      bg: "#0b0d12",
+      onSelect: function (id, n) { showPanel(id, n); updateCrumb(id); },
+      onFrame: function () {}
+    });
+
+    function updateCrumb(id) {
+      var path = ex.ancestors(id).reverse()
+        .map(function (x) { return idx.byId[x].label_zh || idx.byId[x].label_en || x; });
+      crumb.textContent = path.join(" › ");
+    }
+
+    function showPanel(id, n) {
+      var thumb = n.thumb ? '<img class="thumb" src="' + n.thumb + '" alt="" />' : "";
+      var detail = n.detail_zh || n.card_zh || n.blurb_zh || "";
+      var detailEn = n.detail_en || n.card_en || n.blurb_en || "";
+      var en = n.label_en || "";
+      var links = [];
+      if (en) {
+        links.push('<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/' +
+          encodeURIComponent(en.replace(/ /g, "_")) + '">Wikipedia</a>');
+        links.push('<a target="_blank" rel="noopener" href="https://eol.org/search?q=' +
+          encodeURIComponent(en) + '">EOL</a>');
+      }
+      if (n.ott_id) {
+        links.push('<a target="_blank" rel="noopener" href="https://tree.opentreeoflife.org/taxonomy/browse?id=' +
+          n.ott_id + '">OpenTree</a>');
+      }
+      body.innerHTML =
+        thumb +
+        '<h2>' + (n.label_zh || en || id) + '</h2>' +
+        '<p class="en">' + en + '</p>' +
+        '<span class="rank">' + (n.rank || "—") + '</span>' +
+        (detail ? '<p>' + detail + '</p>' : '') +
+        (detailEn ? '<p class="en">' + detailEn + '</p>' : '') +
+        (n.chapter_path ? '<p><a style="color:#c9a86a" href="' + n.chapter_path + '">相关章节 →</a></p>' : '') +
+        (links.length ? '<p class="links">' + links.join(" · ") + '</p>' : '');
+      panel.classList.add("open");
+    }
+    document.getElementById("panel-close").onclick = function () { panel.classList.remove("open"); };
+
+    // search: match zh/en/id, fly to best
+    document.getElementById("q").addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      var q = e.target.value.trim().toLowerCase();
+      if (!q) return;
+      var hit = null;
+      for (var i = 0; i < nodes.length; i++) {
+        var n = nodes[i];
+        if ((n.label_zh || "").toLowerCase().indexOf(q) >= 0 ||
+            (n.label_en || "").toLowerCase().indexOf(q) >= 0 ||
+            n.id.toLowerCase() === q) { hit = n.id; break; }
+      }
+      if (hit) { ex.flyTo(hit, 1.2); showPanel(hit, idx.byId[hit]); updateCrumb(hit); }
+    });
+    document.getElementById("btn-fit").onclick = function () { ex.fit(); };
+    window.addEventListener("resize", function () { ex.resize(); });
+
+    buildTimeband();
+  }
+
+  // ---- Earth History deep-time ribbon (fused into the explorer page) ----
+  function buildTimeband() {
+    var band = document.getElementById("timeband");
+    if (!band) return;
+    fetch("data/earth_timeline.json").then(function (r) { return r.json(); }).then(function (t) {
+      var periods = t.periods || [];
+      var maxSpan = Math.max.apply(null, periods.map(function (p) { return p.from_ma - p.to_ma; }));
+      band.innerHTML = '<span class="tb-caption">地球史 · 深时参考轴（老 ← → 今）· 复原插画</span>';
+      periods.forEach(function (p) {
+        var span = p.from_ma - p.to_ma;
+        var cell = document.createElement("div");
+        cell.className = "tb-cell";
+        // width ~ sqrt(duration) so short recent periods stay clickable
+        cell.style.flexGrow = String(0.4 + Math.sqrt(span / maxSpan) * 2);
+        cell.style.background = p.color;
+        cell.innerHTML = '<div class="tb-name">' + p.name_zh + '</div>' +
+          '<div class="tb-age">' + fmtMa(p.from_ma) + '</div>';
+        cell.addEventListener("click", function () {
+          document.querySelectorAll("#timeband .tb-cell").forEach(function (c) { c.classList.remove("active"); });
+          cell.classList.add("active");
+          showPeriod(p);
+        });
+        band.appendChild(cell);
+      });
+    });
+  }
+  function fmtMa(ma) {
+    return ma >= 1000 ? (ma / 1000).toFixed(2) + " Ga" : Math.round(ma) + " Ma";
+  }
+  function showPeriod(p) {
+    var panel = document.getElementById("panel");
+    var body = document.getElementById("panel-body");
+    var img = p.img ? '<img class="thumb" style="image-rendering:auto;width:100%;height:auto;float:none;margin:0 0 10px" src="' + p.img + '" alt="" />' : "";
+    body.innerHTML = img +
+      '<h2>' + p.name_zh + '</h2>' +
+      '<p class="en">' + p.name_en + ' · ' + fmtMa(p.from_ma) + ' – ' + fmtMa(p.to_ma) + '</p>' +
+      '<span class="rank">period</span>' +
+      (p.blurb_zh ? '<p>' + p.blurb_zh + '</p>' : '') +
+      (p.blurb_en ? '<p class="en">' + p.blurb_en + '</p>' : '') +
+      '<p class="en">复原插画示意 · 非真实古地理 / 非化石照片</p>';
+    panel.classList.add("open");
+  }
+  })();
+  </script>
+</body>
+</html>

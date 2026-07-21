@@ -1,0 +1,36 @@
+project: evo-novel
+current_volume: 1
+volume_title: 起源
+next_chapter: ch003
+last_final: ch002
+pointer:
+  workflow: next-chapter
+  role: none
+  chapter_in_progress: none
+blocked: false
+block_reason: ""
+overrides: []
+conflicts: []
+counters:
+  chapters_final: 2
+  pending_science: 2
+updated: 2026-07-17
+reconcile_note: "ch001-hadean.md migrated to final/ch005-goe.md; blueprint remains Ch.001 basis"
+last_settle:
+  chapter: ch002
+  science: PASS_WITH_PENDING
+  craft: PASS_WITH_NOTES
+  path: chapters/final/ch002-first-famine.md
+graph:
+  enabled: true
+  index: evo-novel/graph/index.json
+  entry: evo-novel/graph/START.md
+  viewer_3d: evo-novel/graph/viewer/spacetime-3d.html
+  active_node: ch005
+  primary_path: [ch001, ch002, hub-luca, ch003, ch004, ch005]
+  open_hubs: [hub-luca]
+  next_stub_to_write: ch003
+  nodes_final: [ch002, ch005]
+  nodes_stub: [ch003, ch004, nd-bac-014]
+  events: [ev-goe]
+  planned: [ch006-euk]

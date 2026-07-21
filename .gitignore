@@ -1,0 +1,19 @@
+# OS / editor junk
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scratch
+.tmp/
+*.log
+
+# Large reference PDFs / ebooks — keep out of git (size + licensing).
+# Store these outside the repo; cite via references/*.md instead.
+references/*.pdf
+references/*.epub
+references/*.mobi

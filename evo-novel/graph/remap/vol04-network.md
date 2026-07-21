@@ -1,0 +1,47 @@
+---
+title: "Vol.4 Network Remap — ch266–355 → graph"
+tags: [evolution-novel, graph, remap]
+created: 2026-07-17
+updated: 2026-07-17
+status: budding
+---
+
+# Vol.4 网状重映射（ch266–355 · 登陆）
+
+> **English Summary:** Maps linear Vol.04 outline IDs onto the open-world graph. Zero renames of chapter filenames. Projection only — outline remains canonical inventory.
+
+## 原则
+
+1. **零改名**：outline 章号与文件名保留。
+2. **线性 outline = 内容库存**：`outline/volumes/vol04-*.md` 仍是权威目录。
+3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
+
+## 卷锚点
+
+| 项 | 值 |
+|----|-----|
+| 章号 | ch266–355 |
+| 主 clade 车道 | plantae/tetrapoda |
+| 关键 hub | hub-terrestrial |
+| 关键 event | ev-devonian |
+| canon 锚 | earth-history: 登陆 ~470/375 Ma |
+
+## 建议 primary 串
+
+```
+hub-cambrian → hub-terrestrial → plantae/arthropoda/tetrapoda → ev-devonian
+```
+
+## 块级映射（待章节落地时填节点）
+
+| 块 | 建议图角色 | 备注 |
+|----|------------|------|
+| ch266–295 | 植物登陆 | plantae 主线 |
+| ch296–325 | 节肢登陆 | branch |
+| ch326–355 | 四足登陆 + 泥盆危机 | ev-devonian |
+
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+
+## 时空坐标约定
+
+见 [`../spacetime-map.md`](../spacetime-map.md)。

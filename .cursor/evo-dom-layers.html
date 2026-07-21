@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><title>BOOT:{"visible":384,"pinCount":18,"strataBands":14,"layers":{"strata":true,"tree":true,"events":true,"chapters":true,"contested_dash":false},"labeled":29}</title></head>
+<body data-result="{&quot;visible&quot;:384,&quot;pinCount&quot;:18,&quot;strataBands&quot;:14,&quot;layers&quot;:{&quot;strata&quot;:true,&quot;tree&quot;:true,&quot;events&quot;:true,&quot;chapters&quot;:true,&quot;contested_dash&quot;:false},&quot;labeled&quot;:29}">
+<script>
+localStorage.setItem("evo-book-state", JSON.stringify({
+  t_ga: 3.8,
+  tree: { mass_mode: "family", expanded: [], transform: { x: 8, y: 56, k: 0.42 }, user_zoomed: false },
+  layers: { strata: false, tree: true, events: false, chapters: false, contested_dash: false },
+  novel: { active_node: "ch001", visited: [], path_highlight: [] }
+}));
+</script>
+<iframe id="f" src="book.html?v=20260719m" style="width:704px;height:900px;border:0"></iframe>
+<script>
+function poll() {
+  try {
+    var doc = document.getElementById("f").contentDocument;
+    var a = doc && doc.documentElement && doc.documentElement.getAttribute("data-evo-boot");
+    if (a) { document.title = "BOOT:" + a; document.body.setAttribute("data-result", a); return; }
+  } catch (e) {}
+  setTimeout(poll, 200);
+}
+setTimeout(poll, 400);
+</script>
+
+</body></html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>EVO 时空地图 — Time × Space × Clade</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0b1020; color: #e8eefc; font-family: ui-sans-serif, system-ui, sans-serif; }
+    #hud { position: absolute; left: 12px; top: 12px; z-index: 2; max-width: 380px;
+      background: rgba(10,16,32,.82); border: 1px solid #334; border-radius: 10px; padding: 12px 14px; }
+    #hud h1 { font-size: 15px; margin: 0 0 6px; }
+    #hud p, #hud li { font-size: 12px; line-height: 1.45; opacity: .92; }
+    #info { position: absolute; right: 12px; bottom: 12px; z-index: 2;
+      background: rgba(10,16,32,.85); border: 1px solid #445; border-radius: 8px; padding: 10px 12px; min-width: 240px; }
+    #src { position: absolute; left: 12px; bottom: 12px; z-index: 2; font-size: 11px; opacity: .7; }
+    a { color: #8ec7ff; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <h1>EVO 三维时空地图</h1>
+    <p><b>Z↑</b> 更古老（时间 Ga） · <b>X</b> 谱系车道（mol→bac→arc→euk…） · <b>Y</b> 生境（0 喷口 → 5 潮间 → 9 空中）</p>
+    <ul>
+      <li>拖拽旋转 · 滚轮缩放 · 右键平移</li>
+      <li>点击球体选中节点 → 打开该章</li>
+      <li>绿=定稿 · 灰=stub · 红=事件 · 蓝=教程 · 金=枢纽 · 空心=预留</li>
+      <li>实线=世系/主线 · 虚线=支线/共享事件/伏笔</li>
+    </ul>
+    <p><a href="../START.md">← 回 START</a> · <a href="../spacetime-map.md">坐标表</a> · <a href="../map.md">2D 图</a></p>
+  </div>
+  <div id="info">点击节点查看详情</div>
+  <div id="src">数据源：graph/index.json（加载失败时用内置副本）</div>
+  <script type="importmap">
+  { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+  </script>
+  <script type="module">
+  import * as THREE from 'three';
+  import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+  // ---- Embedded fallback (mirrors ../index.json; used when fetch is blocked under file://) ----
+  const FALLBACK = {
+    axes: { clade_lane: { mol:0, bac:1, arc:2, euk:3, plantae:4, fungi:5, metazoa:6, arthropoda:7, chordata:8, tetrapoda:9, amniota:10, dinosauria:11, aves:11, mammalia:12, primates:13, homo:13, anthropocene:14, xeno:15 } },
+    nodes: [
+      { id:'ch001', kind:'tutorial', title:'熔岩与第一分子', path:'../chapters/chapter-001-blueprint.md', t_ga:4.0,  s_niche:2.5, clade:'mol', status:'blueprint', canon_ref:'../canon/life-history.md#origin-of-life' },
+      { id:'ch002', kind:'story',    title:'饥荒 · 恩基',       path:'../chapters/final/ch002-first-famine.md', t_ga:3.75, s_niche:0.8, clade:'bac', status:'final', canon_ref:'../canon/life-history.md#luca' },
+      { id:'hub-luca', kind:'hub',   title:'LUCA 分岔口',       path:'hubs/hub-luca.md', t_ga:3.8, s_niche:1.5, clade:'mol', status:'open' },
+      { id:'ch003', kind:'chapter',  title:'扩散 (stub)',       path:'stubs/ch003-diffusion.md', t_ga:3.5, s_niche:3.0, clade:'bac', status:'stub' },
+      { id:'ch004', kind:'chapter',  title:'光合前奏 (stub)',    path:'stubs/ch004-photo-prelude.md', t_ga:2.8, s_niche:3.5, clade:'bac', status:'stub' },
+      { id:'ch005', kind:'story',    title:'氧气是毒药 · 图拉',   path:'../chapters/final/ch005-goe.md', t_ga:2.4, s_niche:3.8, clade:'bac', status:'final', canon_ref:'../canon/life-history.md#ev-goe' },
+      { id:'nd-bac-014', kind:'chapter', title:'厌氧避难所 (stub)', path:'stubs/nd-bac-014-anaerobe.md', t_ga:2.4, s_niche:0.8, clade:'bac', status:'stub' },
+      { id:'ev-goe', kind:'event',   title:'大氧化事件',         path:'events/ev-goe.md', t_ga:2.4, s_niche:5.0, clade:'bac', status:'event' },
+      { id:'ch006-euk', kind:'chapter', title:'真核枢纽（预留）',  path:null, t_ga:2.0, s_niche:4.0, clade:'euk', status:'planned' },
+      { id:'hub-eukarya', kind:'hub', title:'真核辐射', path:'hubs/hub-eukarya.md', t_ga:1.8, s_niche:4.0, clade:'euk', status:'open' },
+      { id:'ev-snowball', kind:'event', title:'雪球地球', path:'events/ev-snowball.md', t_ga:0.68, s_niche:5.0, clade:'euk', status:'event' },
+      { id:'hub-cambrian', kind:'hub', title:'寒武大爆发', path:'hubs/hub-cambrian.md', t_ga:0.538, s_niche:4.0, clade:'metazoa', status:'open' },
+      { id:'ev-ordovician', kind:'event', title:'奥陶纪末大灭绝', path:'events/ev-ordovician.md', t_ga:0.444, s_niche:4.0, clade:'metazoa', status:'event' },
+      { id:'hub-terrestrial', kind:'hub', title:'征服陆地', path:'hubs/hub-terrestrial.md', t_ga:0.45, s_niche:7.0, clade:'tetrapoda', status:'open' },
+      { id:'ev-devonian', kind:'event', title:'泥盆纪晚期灭绝', path:'events/ev-devonian.md', t_ga:0.372, s_niche:5.0, clade:'chordata', status:'event' },
+      { id:'hub-amniota', kind:'hub', title:'羊膜辐射', path:'hubs/hub-amniota.md', t_ga:0.32, s_niche:7.0, clade:'amniota', status:'open' },
+      { id:'ev-permian', kind:'event', title:'二叠纪末大灭绝', path:'events/ev-permian.md', t_ga:0.252, s_niche:5.0, clade:'amniota', status:'event' },
+      { id:'ev-triassic', kind:'event', title:'三叠纪末灭绝', path:'events/ev-triassic.md', t_ga:0.201, s_niche:6.0, clade:'dinosauria', status:'event' },
+      { id:'ev-kpg', kind:'event', title:'K–Pg 灭绝', path:'events/ev-kpg.md', t_ga:0.066, s_niche:7.0, clade:'dinosauria', status:'event' },
+      { id:'hub-kpg-survivors', kind:'hub', title:'K–Pg 幸存者', path:'hubs/hub-kpg-survivors.md', t_ga:0.066, s_niche:7.0, clade:'mammalia', status:'open' },
+      { id:'hub-mammal-radiation', kind:'hub', title:'哺乳大辐射', path:'hubs/hub-mammal-radiation.md', t_ga:0.06, s_niche:7.0, clade:'mammalia', status:'open' },
+      { id:'hub-primate', kind:'hub', title:'灵长→人', path:'hubs/hub-primate.md', t_ga:0.02, s_niche:7.0, clade:'primates', status:'open' },
+      { id:'ev-anthropocene', kind:'event', title:'人类世（争议）', path:'events/ev-anthropocene.md', t_ga:0.0, s_niche:7.0, clade:'anthropocene', status:'event', confidence:'待确认' }
+    ],
+    edges: [
+      { from:'ch001', to:'ch002', type:'descent' },
+      { from:'ch002', to:'hub-luca', type:'descent' },
+      { from:'hub-luca', to:'ch003', type:'fork' },
+      { from:'ch003', to:'ch004', type:'descent' },
+      { from:'ch004', to:'ch005', type:'descent' },
+      { from:'ch005', to:'nd-bac-014', type:'branch' },
+      { from:'ch005', to:'ev-goe', type:'shared-event' },
+      { from:'nd-bac-014', to:'ev-goe', type:'shared-event' },
+      { from:'ch005', to:'ch006-euk', type:'foreshadow' },
+      { from:'ch006-euk', to:'hub-eukarya', type:'descent' },
+      { from:'hub-eukarya', to:'ev-snowball', type:'shared-event' },
+      { from:'hub-eukarya', to:'hub-cambrian', type:'fork' },
+      { from:'hub-cambrian', to:'ev-ordovician', type:'shared-event' },
+      { from:'hub-cambrian', to:'hub-terrestrial', type:'fork' },
+      { from:'hub-terrestrial', to:'ev-devonian', type:'shared-event' },
+      { from:'hub-terrestrial', to:'hub-amniota', type:'fork' },
+      { from:'hub-amniota', to:'ev-permian', type:'shared-event' },
+      { from:'ev-permian', to:'ev-triassic', type:'foreshadow' },
+      { from:'ev-triassic', to:'ev-kpg', type:'foreshadow' },
+      { from:'ev-kpg', to:'hub-kpg-survivors', type:'descent' },
+      { from:'hub-kpg-survivors', to:'hub-mammal-radiation', type:'fork' },
+      { from:'hub-mammal-radiation', to:'hub-primate', type:'fork' },
+      { from:'hub-primate', to:'ev-anthropocene', type:'shared-event' }
+    ],
+    primary_path: ['ch001','ch002','hub-luca','ch003','ch004','ch005','ch006-euk','hub-eukarya']
+  };
+
+  async function loadData() {
+    try {
+      const r = await fetch('../index.json', { cache: 'no-store' });
+      if (!r.ok) throw new Error('http ' + r.status);
+      const d = await r.json();
+      document.getElementById('src').textContent = '数据源：graph/index.json ✓';
+      return d;
+    } catch (e) {
+      document.getElementById('src').textContent = '数据源：内置副本（index.json 未能加载，file:// 限制）';
+      return FALLBACK;
+    }
+  }
+
+  const DATA = await loadData();
+  const LANES = (DATA.axes && DATA.axes.clade_lane) || FALLBACK.axes.clade_lane;
+  const NODES = DATA.nodes;
+  const EDGES = DATA.edges;
+
+  const COLORS = { tutorial:0x4a90d9, final:0x4caf50, stub:0x888888, chapter:0x9aa4b8, event:0xd94a4a, hub:0xd9a441, planned:0x556, blueprint:0x4a90d9, open:0xd9a441 };
+  const solidTypes = new Set(['descent','fork']);
+
+  // T axis: older -> +Z ; S niche -> Y ; clade lane -> X
+  function toPos(n) {
+    const x = (LANES[n.clade] ?? 0) * 3 - 3;
+    const y = (n.s_niche ?? 0) - 3;          // 0-10 niche centered
+    const z = (n.t_ga - 3.0) * 8;            // older = +z
+    return new THREE.Vector3(x, y, z);
+  }
+
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.Fog(0x0b1020, 24, 80);
+  const camera = new THREE.PerspectiveCamera(55, innerWidth/innerHeight, 0.1, 300);
+  camera.position.set(16, 10, 18);
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setSize(innerWidth, innerHeight);
+  renderer.setPixelRatio(devicePixelRatio);
+  document.body.appendChild(renderer.domElement);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.target.set(0, 0, 4);
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.6));
+  const dir = new THREE.DirectionalLight(0xffffff, 0.7);
+  dir.position.set(6, 12, 8); scene.add(dir);
+
+  // axes helper: X clade, Y niche, Z time
+  scene.add(new THREE.AxesHelper(6));
+
+  // time reference rings at each Ga
+  const ticks = [4.0, 3.5, 3.0, 2.5, 2.0];
+  const tickMat = new THREE.LineBasicMaterial({ color: 0x2a3550 });
+  for (const ga of ticks) {
+    const z = (ga - 3.0) * 8;
+    const pts = [ new THREE.Vector3(-8,-3,z), new THREE.Vector3(8,-3,z), new THREE.Vector3(8,7,z), new THREE.Vector3(-8,7,z), new THREE.Vector3(-8,-3,z) ];
+    scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), tickMat));
+  }
+
+  const meshById = {};
+  const group = new THREE.Group();
+  for (const n of NODES) {
+    const isEvent = n.kind === 'event';
+    const geo = new THREE.SphereGeometry(isEvent ? 0.5 : 0.3, 24, 24);
+    const wire = n.status === 'planned' || n.status === 'stub';
+    const mat = new THREE.MeshStandardMaterial({
+      color: COLORS[n.kind] || COLORS[n.status] || 0xffffff,
+      roughness: 0.45,
+      wireframe: n.status === 'planned',
+      transparent: wire, opacity: n.status === 'planned' ? 0.6 : (n.status === 'stub' ? 0.85 : 1)
+    });
+    const m = new THREE.Mesh(geo, mat);
+    m.position.copy(toPos(n));
+    m.userData = n;
+    group.add(m);
+    meshById[n.id] = m;
+  }
+  scene.add(group);
+
+  const solidMat = new THREE.LineBasicMaterial({ color: 0x6f8fbf, transparent: true, opacity: 0.85 });
+  const dashMat = new THREE.LineDashedMaterial({ color: 0xb98adf, dashSize: 0.5, gapSize: 0.35, transparent: true, opacity: 0.8 });
+  for (const e of EDGES) {
+    if (!meshById[e.from] || !meshById[e.to]) continue;
+    const g = new THREE.BufferGeometry().setFromPoints([meshById[e.from].position, meshById[e.to].position]);
+    if (solidTypes.has(e.type)) {
+      scene.add(new THREE.Line(g, solidMat));
+    } else {
+      const l = new THREE.Line(g, dashMat); l.computeLineDistances(); scene.add(l);
+    }
+  }
+
+  const grid = new THREE.GridHelper(28, 28, 0x334466, 0x223044);
+  grid.position.y = -3; scene.add(grid);
+
+  const raycaster = new THREE.Raycaster();
+  const mouse = new THREE.Vector2();
+  const info = document.getElementById('info');
+  addEventListener('pointerdown', (e) => {
+    mouse.x = (e.clientX / innerWidth) * 2 - 1;
+    mouse.y = -(e.clientY / innerHeight) * 2 + 1;
+    raycaster.setFromCamera(mouse, camera);
+    const hits = raycaster.intersectObjects(group.children);
+    if (!hits.length) return;
+    const n = hits[0].object.userData;
+    const link = n.path ? `<a href="${n.path}">打开节点 →</a>` : '<i>预留 / 尚未创建</i>';
+    info.innerHTML = `<b>${n.id}</b> · ${n.status}<br/>${n.title}<br/>T=${n.t_ga} Ga · S=${n.s_niche} · ${n.clade}<br/>${link}`;
+  });
+
+  addEventListener('resize', () => {
+    camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth, innerHeight);
+  });
+
+  (function animate() {
+    requestAnimationFrame(animate);
+    controls.update();
+    renderer.render(scene, camera);
+  })();
+  </script>
+</body>
+</html>
