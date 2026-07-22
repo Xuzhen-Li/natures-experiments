@@ -61,6 +61,66 @@
  ],
  "periods": [
   {
+   "id": "hadean",
+   "name_zh": "冥古宙",
+   "name_en": "Hadean",
+   "from_ma": 4567,
+   "to_ma": 4031,
+   "band": "hadean",
+   "color": "#5b3a2e",
+   "img": "img/maps/map-hadean.png",
+   "blurb_zh": "地球诞生：吸积与巨撞击（月球形成）后的岩浆洋世界，随后逐步冷却；约 4.4–4.3 Ga 锆石证据指示可能已有液态水海洋。大气富 CO2/水汽、无游离氧，生命尚未确证。",
+   "blurb_en": "Earth's birth: magma-ocean world after accretion and the Moon-forming giant impact, then gradual cooling; ~4.4–4.3 Ga zircons hint at early liquid-water oceans. CO2/steam-rich, oxygen-free air; life not yet confirmed."
+  },
+  {
+   "id": "eoarchean",
+   "name_zh": "始太古代",
+   "name_en": "Eoarchean",
+   "from_ma": 4031,
+   "to_ma": 3600,
+   "band": "archean",
+   "color": "#6a3f6a",
+   "img": "img/maps/map-archean.png",
+   "blurb_zh": "最古老岩石（阿卡斯塔片麻岩 ~4.0 Ga）；格陵兰伊苏亚 ~3.7–3.8 Ga 碳同位素被广泛解读为最早生命迹象。缺氧、微弱年轻太阳下的甲烷—CO2 温室，小型陆核初现。",
+   "blurb_en": "Oldest rocks (Acasta gneiss ~4.0 Ga); ~3.7–3.8 Ga carbon isotopes in Isua, Greenland are widely read as the earliest traces of life. Anoxic CH4–CO2 greenhouse under a faint young Sun; first small continental nuclei."
+  },
+  {
+   "id": "paleoarchean",
+   "name_zh": "古太古代",
+   "name_en": "Paleoarchean",
+   "from_ma": 3600,
+   "to_ma": 3200,
+   "band": "archean",
+   "color": "#6a3f6a",
+   "img": "img/maps/map-archean.png",
+   "blurb_zh": "确凿的微生物世界：皮尔巴拉/巴伯顿 ~3.48 Ga 叠层石与微生物席；不产氧光合可能已出现。大气仍缺氧，海洋富铁，陆块缓慢增生。",
+   "blurb_en": "A firmly microbial world: ~3.48 Ga stromatolites and microbial mats (Pilbara/Barberton); anoxygenic photosynthesis likely present. Still anoxic air, iron-rich oceans, slowly growing cratons."
+  },
+  {
+   "id": "mesoarchean",
+   "name_zh": "中太古代",
+   "name_en": "Mesoarchean",
+   "from_ma": 3200,
+   "to_ma": 2800,
+   "band": "archean",
+   "color": "#6a3f6a",
+   "img": "img/maps/map-archean.png",
+   "blurb_zh": "叠层石广布、克拉通稳步扩大；蓝细菌（产氧光合）可能在此期间起源，但大气整体仍缺氧 [起源时间待确认]。",
+   "blurb_en": "Widespread stromatolites and steadily enlarging cratons; oxygenic cyanobacteria may have originated in this interval, though the atmosphere remained anoxic overall [origin timing 待确认]."
+  },
+  {
+   "id": "neoarchean",
+   "name_zh": "新太古代",
+   "name_en": "Neoarchean",
+   "from_ma": 2800,
+   "to_ma": 2500,
+   "band": "archean",
+   "color": "#6a3f6a",
+   "img": "img/maps/map-archean.png",
+   "blurb_zh": "克拉通化高峰；大氧化事件前的局部「氧气微涌」（~2.5 Ga）指示蓝细菌已在局部产氧，为紧接其后的大氧化事件铺垫。",
+   "blurb_en": "Peak cratonization; pre-GOE 'whiffs of oxygen' (~2.5 Ga) indicate cyanobacteria already producing O2 locally, setting up the Great Oxidation Event that follows."
+  },
+  {
    "id": "siderian",
    "name_zh": "成铁纪",
    "name_en": "Siderian",

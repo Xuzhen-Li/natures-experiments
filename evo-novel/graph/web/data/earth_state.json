@@ -1,0 +1,1401 @@
+{
+ "meta": {
+  "generator": "gen_earth_state.py",
+  "note": "Per-period planetary STATE schematic (atmosphere/climate/sea/continents/ice/biota). Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values.",
+  "scale": {
+   "co2_preindustrial_ppm": 280,
+   "o2_modern_pct": 20.95
+  },
+  "paleomap_time_points_ma": [
+   0,
+   20,
+   35,
+   50,
+   65,
+   90,
+   105,
+   120,
+   150,
+   170,
+   200,
+   220,
+   240,
+   260,
+   280,
+   300,
+   340,
+   370,
+   400,
+   430,
+   450,
+   470,
+   500,
+   540,
+   560,
+   600
+  ],
+  "sources": {
+   "geocarb3": "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+   "royer2014": "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+   "geocarbsulf": "Berner 2006, GEOCARBSULF, Geochim. Cosmochim. Acta (doi:10.1016/j.gca.2005.11.032)",
+   "krause2022": "Krause et al. 2022, 'Evolution of Atmospheric O2 Through the Phanerozoic, Revisited', Annu. Rev. Earth Planet. Sci.",
+   "copse": "Bergman, Lenton & Watson 2004, COPSE, Am. J. Sci. (doi:10.2475/ajs.304.5.397)",
+   "lyons2014": "Lyons, Reinhard & Planavsky 2014, 'The rise of oxygen in Earth's early ocean and atmosphere', Nature 506:307 (doi:10.1038/nature13068)",
+   "scotese": "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates",
+   "ics": "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart",
+   "wilde2001": "Wilde et al. 2001, 'Evidence from detrital zircons for ... continental crust and oceans 4.4 Gyr ago', Nature 409:175 (doi:10.1038/35051550)",
+   "rosing1999": "Rosing 1999, '13C-Depleted Carbon Microparticles in >3700-Ma Sea-Floor Sedimentary Rocks from West Greenland', Science 283:674 (doi:10.1126/science.283.5402.674)",
+   "noffke2013": "Noffke et al. 2013, 'Microbially Induced Sedimentary Structures Recording an Ancient Ecosystem in the ca. 3.48 Ga Dresser Formation', Astrobiology 13:1103 (doi:10.1089/ast.2013.1030)",
+   "anbar2007": "Anbar et al. 2007, 'A Whiff of Oxygen Before the Great Oxidation Event?', Science 317:1903 (doi:10.1126/science.1140325)"
+  }
+ },
+ "periods": [
+  {
+   "id": "hadean",
+   "name_zh": "冥古宙",
+   "name_en": "Hadean",
+   "from_ma": 4567,
+   "to_ma": 4031,
+   "band": "hadean",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 0.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "岩浆洋→初生地壳/微陆核",
+   "ice": "none",
+   "biosphere": [],
+   "cast": [],
+   "atmosphere_rgb": [
+    210,
+    110,
+    50
+   ],
+   "land_rgb": [
+    70,
+    55,
+    50
+   ],
+   "ocean_rgb": [
+    120,
+    45,
+    30
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/hadean.jpg",
+   "blurb_zh": "地球诞生：吸积、月球形成巨撞击后的岩浆洋，随后冷却；~4.4–4.3 Ga 锆石指示可能已有液态水海洋。富 CO2/水汽、无氧，生命未确证。",
+   "blurb_en": "Earth's birth: magma-ocean world after accretion and the Moon-forming giant impact, then gradual cooling; ~4.4–4.3 Ga zircons hint at early liquid-water oceans. CO2/steam-rich, oxygen-free air; life not yet confirmed.",
+   "sources": [
+    "Wilde et al. 2001, 'Evidence from detrital zircons for ... continental crust and oceans 4.4 Gyr ago', Nature 409:175 (doi:10.1038/35051550)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "eoarchean",
+   "name_zh": "始太古代",
+   "name_en": "Eoarchean",
+   "from_ma": 4031,
+   "to_ma": 3600,
+   "band": "archean",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 0.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "小型陆核（阿卡斯塔）",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    170,
+    110,
+    70
+   ],
+   "land_rgb": [
+    80,
+    70,
+    60
+   ],
+   "ocean_rgb": [
+    55,
+    80,
+    105
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/eoarchean.jpg",
+   "blurb_zh": "最古老岩石与伊苏亚 ~3.7–3.8 Ga 碳同位素——最早生命迹象；缺氧、甲烷—CO2 温室下的微弱年轻太阳。",
+   "blurb_en": "Oldest rocks (Acasta gneiss ~4.0 Ga); ~3.7–3.8 Ga carbon isotopes in Isua, Greenland are widely read as the earliest traces of life. Anoxic CH4–CO2 greenhouse under a faint young Sun; first small continental nuclei.",
+   "sources": [
+    "Rosing 1999, '13C-Depleted Carbon Microparticles in >3700-Ma Sea-Floor Sedimentary Rocks from West Greenland', Science 283:674 (doi:10.1126/science.283.5402.674)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "paleoarchean",
+   "name_zh": "古太古代",
+   "name_en": "Paleoarchean",
+   "from_ma": 3600,
+   "to_ma": 3200,
+   "band": "archean",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 0.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "皮尔巴拉/巴伯顿克拉通生长",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    165,
+    120,
+    75
+   ],
+   "land_rgb": [
+    95,
+    80,
+    62
+   ],
+   "ocean_rgb": [
+    60,
+    88,
+    112
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/paleoarchean.jpg",
+   "blurb_zh": "~3.48 Ga 叠层石与微生物席——确凿微生物世界；可能已有不产氧光合；海洋富铁、大气缺氧。",
+   "blurb_en": "A firmly microbial world: ~3.48 Ga stromatolites and microbial mats (Pilbara/Barberton); anoxygenic photosynthesis likely present. Still anoxic air, iron-rich oceans, slowly growing cratons.",
+   "sources": [
+    "Noffke et al. 2013, 'Microbially Induced Sedimentary Structures Recording an Ancient Ecosystem in the ca. 3.48 Ga Dresser Formation', Astrobiology 13:1103 (doi:10.1089/ast.2013.1030)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": false
+  },
+  {
+   "id": "mesoarchean",
+   "name_zh": "中太古代",
+   "name_en": "Mesoarchean",
+   "from_ma": 3200,
+   "to_ma": 2800,
+   "band": "archean",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 0.0,
+   "climate": "greenhouse",
+   "sea_level": "mid",
+   "continents": "克拉通稳步扩大",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    160,
+    125,
+    80
+   ],
+   "land_rgb": [
+    100,
+    85,
+    65
+   ],
+   "ocean_rgb": [
+    62,
+    90,
+    118
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/mesoarchean.jpg",
+   "blurb_zh": "叠层石广布；蓝细菌（产氧光合）可能起源于此，但大气整体仍缺氧 [时间待确认]。",
+   "blurb_en": "Widespread stromatolites and steadily enlarging cratons; oxygenic cyanobacteria may have originated in this interval, though the atmosphere remained anoxic overall [origin timing 待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "neoarchean",
+   "name_zh": "新太古代",
+   "name_en": "Neoarchean",
+   "from_ma": 2800,
+   "to_ma": 2500,
+   "band": "archean",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 0.2,
+   "climate": "transitional",
+   "sea_level": "mid",
+   "continents": "克拉通化高峰",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    150,
+    125,
+    85
+   ],
+   "land_rgb": [
+    105,
+    90,
+    70
+   ],
+   "ocean_rgb": [
+    62,
+    92,
+    120
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/neoarchean.jpg",
+   "blurb_zh": "大氧化事件前的局部「氧气微涌」（~2.5 Ga）：蓝细菌已在局部产氧，为紧随的 GOE 铺垫。",
+   "blurb_en": "Peak cratonization; pre-GOE 'whiffs of oxygen' (~2.5 Ga) indicate cyanobacteria already producing O2 locally, setting up the Great Oxidation Event that follows.",
+   "sources": [
+    "Anbar et al. 2007, 'A Whiff of Oxygen Before the Great Oxidation Event?', Science 317:1903 (doi:10.1126/science.1140325)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "siderian",
+   "name_zh": "成铁纪",
+   "name_en": "Siderian",
+   "from_ma": 2500,
+   "to_ma": 2300,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 1.0,
+   "climate": "transitional",
+   "sea_level": "mid",
+   "continents": "Kenorland breakup / Nuna 拼合前",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    120,
+    90,
+    60
+   ],
+   "land_rgb": [
+    110,
+    95,
+    80
+   ],
+   "ocean_rgb": [
+    60,
+    90,
+    120
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/siderian.jpg",
+   "blurb_zh": "大氧化事件后不久，游离氧刚开始积累，海洋铁化学活跃（条带状铁建造）。",
+   "blurb_en": "Early Paleoproterozoic; largely anoxic air; marine iron chemistry linked to banded iron formations [timing details 待确认].",
+   "sources": [
+    "Lyons, Reinhard & Planavsky 2014, 'The rise of oxygen in Earth's early ocean and atmosphere', Nature 506:307 (doi:10.1038/nature13068)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "rhyacian",
+   "name_zh": "层侵纪",
+   "name_en": "Rhyacian",
+   "from_ma": 2300,
+   "to_ma": 2050,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 2.0,
+   "climate": "icehouse",
+   "sea_level": "mid",
+   "continents": "Nuna 拼合期",
+   "ice": "extensive",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    130,
+    120,
+    90
+   ],
+   "land_rgb": [
+    110,
+    95,
+    80
+   ],
+   "ocean_rgb": [
+    70,
+    100,
+    130
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/rhyacian.jpg",
+   "blurb_zh": "大氧化事件（GOE, ~2.4 Ga）前后；休伦冰期可能与氧上升耦合。",
+   "blurb_en": "Paleoproterozoic interval near the Great Oxidation Event; free O2 begins to accumulate, possibly oscillating rather than a single step.",
+   "sources": [
+    "Lyons, Reinhard & Planavsky 2014, 'The rise of oxygen in Earth's early ocean and atmosphere', Nature 506:307 (doi:10.1038/nature13068)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "orosirian",
+   "name_zh": "造山纪",
+   "name_en": "Orosirian",
+   "from_ma": 2050,
+   "to_ma": 1800,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 2.0,
+   "climate": "greenhouse",
+   "sea_level": "mid",
+   "continents": "Nuna(Columbia) 造山",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    150,
+    120,
+    80
+   ],
+   "land_rgb": [
+    115,
+    100,
+    80
+   ],
+   "ocean_rgb": [
+    65,
+    95,
+    125
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/orosirian.jpg",
+   "blurb_zh": "造山活跃、大陆增厚；氧化后大气 [待确认具体分压]。",
+   "blurb_en": "Paleoproterozoic 'mountain-building' interval; crustal thickening and assembly [landscape details 待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "statherian",
+   "name_zh": "固结纪",
+   "name_en": "Statherian",
+   "from_ma": 1800,
+   "to_ma": 1600,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 2.0,
+   "climate": "greenhouse",
+   "sea_level": "mid",
+   "continents": "Nuna 超大陆",
+   "ice": "none",
+   "biosphere": [
+    "microbes"
+   ],
+   "cast": [
+    "cell"
+   ],
+   "atmosphere_rgb": [
+    150,
+    120,
+    80
+   ],
+   "land_rgb": [
+    115,
+    100,
+    80
+   ],
+   "ocean_rgb": [
+    65,
+    95,
+    125
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/statherian.jpg",
+   "blurb_zh": "稳定克拉通与盖层沉积；真核生物早期记录出现。",
+   "blurb_en": "Late Paleoproterozoic; more stable cratons and platform cover [待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "calymmian",
+   "name_zh": "盖层纪",
+   "name_en": "Calymmian",
+   "from_ma": 1600,
+   "to_ma": 1400,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 2.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Nuna→Rodinia 过渡",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae"
+   ],
+   "cast": [
+    "cell",
+    "algae"
+   ],
+   "atmosphere_rgb": [
+    150,
+    125,
+    85
+   ],
+   "land_rgb": [
+    115,
+    100,
+    80
+   ],
+   "ocean_rgb": [
+    60,
+    100,
+    130
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/calymmian.jpg",
+   "blurb_zh": "浅海盖层广布，真核逐渐重要但化石稀疏。",
+   "blurb_en": "Mesoproterozoic; widespread shallow-marine covers; eukaryotes rising but fossils still sparse [待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "ectasian",
+   "name_zh": "延展纪",
+   "name_en": "Ectasian",
+   "from_ma": 1400,
+   "to_ma": 1200,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 2.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Rodinia 拼合前",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae"
+   ],
+   "cast": [
+    "cell",
+    "algae"
+   ],
+   "atmosphere_rgb": [
+    150,
+    125,
+    85
+   ],
+   "land_rgb": [
+    115,
+    100,
+    80
+   ],
+   "ocean_rgb": [
+    60,
+    100,
+    130
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/ectasian.jpg",
+   "blurb_zh": "稳定台地、缓慢演化的微生物—藻类世界。",
+   "blurb_en": "Mesoproterozoic stable platforms and a slowly changing microbial world [待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "stenian",
+   "name_zh": "狭带纪",
+   "name_en": "Stenian",
+   "from_ma": 1200,
+   "to_ma": 1000,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 2.0,
+   "climate": "greenhouse",
+   "sea_level": "mid",
+   "continents": "Rodinia 拼合",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae"
+   ],
+   "cast": [
+    "cell",
+    "algae"
+   ],
+   "atmosphere_rgb": [
+    150,
+    125,
+    85
+   ],
+   "land_rgb": [
+    120,
+    105,
+    85
+   ],
+   "ocean_rgb": [
+    60,
+    100,
+    130
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/stenian.jpg",
+   "blurb_zh": "狭长造山带、罗迪尼亚超大陆拼合背景。",
+   "blurb_en": "Late Mesoproterozoic; narrow orogenic belts and supercontinent assembly context [待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "tonian",
+   "name_zh": "拉伸纪",
+   "name_en": "Tonian",
+   "from_ma": 1000,
+   "to_ma": 720,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 3.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Rodinia 开始裂解",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae"
+   ],
+   "cast": [
+    "cell",
+    "algae"
+   ],
+   "atmosphere_rgb": [
+    150,
+    130,
+    90
+   ],
+   "land_rgb": [
+    120,
+    105,
+    85
+   ],
+   "ocean_rgb": [
+    55,
+    105,
+    135
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/tonian.jpg",
+   "blurb_zh": "罗迪尼亚裂解开始；真核多样性上升前夜。",
+   "blurb_en": "Early Neoproterozoic; Rodinia breakup begins; prelude to rising eukaryotic diversity [待确认].",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "C",
+   "pending": true
+  },
+  {
+   "id": "cryogenian",
+   "name_zh": "成冰纪",
+   "name_en": "Cryogenian",
+   "from_ma": 720,
+   "to_ma": 635,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 4.0,
+   "climate": "snowball",
+   "sea_level": "low",
+   "continents": "Rodinia 裂解",
+   "ice": "global",
+   "biosphere": [
+    "microbes",
+    "algae"
+   ],
+   "cast": [
+    "cell",
+    "algae"
+   ],
+   "atmosphere_rgb": [
+    200,
+    215,
+    230
+   ],
+   "land_rgb": [
+    220,
+    225,
+    235
+   ],
+   "ocean_rgb": [
+    150,
+    180,
+    210
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/cryogenian.jpg",
+   "blurb_zh": "「雪球地球」（斯特蒂安/马里诺）：近全球海冰假说、冰后盖帽碳酸盐岩。",
+   "blurb_en": "Snowball Earth glaciations (e.g. Sturtian/Marinoan); near-global sea ice hypotheses and post-glacial cap carbonates.",
+   "sources": [
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "ediacaran",
+   "name_zh": "埃迪卡拉纪",
+   "name_en": "Ediacaran",
+   "from_ma": 635,
+   "to_ma": 538.8,
+   "band": "proterozoic",
+   "co2_ppm": null,
+   "co2_note": "Precambrian 待确认",
+   "o2_pct": 6.0,
+   "climate": "transitional",
+   "sea_level": "high",
+   "continents": "Pannotia",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals"
+   ],
+   "cast": [
+    "algae",
+    "blob",
+    "frond"
+   ],
+   "atmosphere_rgb": [
+    150,
+    140,
+    110
+   ],
+   "land_rgb": [
+    125,
+    110,
+    85
+   ],
+   "ocean_rgb": [
+    50,
+    110,
+    140
+   ],
+   "paleomap_ma": null,
+   "texture": "images/deeptime/ediacaran.jpg",
+   "blurb_zh": "冰期后新元古代氧化；埃迪卡拉软躯体宏体生物群，动物辐射前的奇特底栖世界。",
+   "blurb_en": "Post-glacial Ediacaran; soft-bodied macroscopic biota; strange benthic world before classic animal radiation.",
+   "sources": [
+    "Lyons, Reinhard & Planavsky 2014, 'The rise of oxygen in Earth's early ocean and atmosphere', Nature 506:307 (doi:10.1038/nature13068)",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "cambrian",
+   "name_zh": "寒武纪",
+   "name_en": "Cambrian",
+   "from_ma": 538.8,
+   "to_ma": 486.9,
+   "band": "paleozoic",
+   "co2_ppm": 5600,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 15.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Gondwana + 小陆块",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals"
+   ],
+   "cast": [
+    "trilobite",
+    "shell",
+    "jelly",
+    "sponge"
+   ],
+   "atmosphere_rgb": [
+    180,
+    150,
+    120
+   ],
+   "land_rgb": [
+    150,
+    120,
+    80
+   ],
+   "ocean_rgb": [
+    40,
+    110,
+    150
+   ],
+   "paleomap_ma": 540,
+   "texture": "images/scrape/540Marect.jpg",
+   "blurb_zh": "动物门类大辐射（寒武爆发）；CO2 高、O2 仍偏低；生命集中在海洋。",
+   "blurb_en": "Animal phyla radiate; Burgess Shale-type communities show basinal settings at reef escarpment toes, trilobites and soft-bodied arthropods.",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "ordovician",
+   "name_zh": "奥陶纪",
+   "name_en": "Ordovician",
+   "from_ma": 486.9,
+   "to_ma": 443.8,
+   "band": "paleozoic",
+   "co2_ppm": 4500,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 18.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Gondwana 向南极漂移",
+   "ice": "polar",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals"
+   ],
+   "cast": [
+    "cephalopod",
+    "trilobite",
+    "coral",
+    "shell"
+   ],
+   "atmosphere_rgb": [
+    175,
+    150,
+    120
+   ],
+   "land_rgb": [
+    150,
+    125,
+    85
+   ],
+   "ocean_rgb": [
+    40,
+    110,
+    150
+   ],
+   "paleomap_ma": 500,
+   "texture": "images/scrape/500Marect.jpg",
+   "blurb_zh": "海洋多样性高峰、造礁扩张；末期冈瓦纳南极冰盖→赫南特冰期大灭绝。",
+   "blurb_en": "Marine diversity peak; nautiloids, brachiopods, expanding reefs; ends in a major extinction [details 待确认].",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "silurian",
+   "name_zh": "志留纪",
+   "name_en": "Silurian",
+   "from_ma": 443.8,
+   "to_ma": 419.2,
+   "band": "paleozoic",
+   "co2_ppm": 4000,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 18.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Euramerica 拼合中",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants"
+   ],
+   "cast": [
+    "fish",
+    "coral",
+    "plant_early",
+    "shell"
+   ],
+   "atmosphere_rgb": [
+    175,
+    155,
+    125
+   ],
+   "land_rgb": [
+    140,
+    135,
+    95
+   ],
+   "ocean_rgb": [
+    45,
+    110,
+    150
+   ],
+   "paleomap_ma": 450,
+   "texture": "images/scrape/450Marect.jpg",
+   "blurb_zh": "海洋复苏、早期维管植物登陆；滨海开始变绿。",
+   "blurb_en": "Marine recovery and early vascular plants on land; coastal wetlands begin to green [landscape 待确认].",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "devonian",
+   "name_zh": "泥盆纪",
+   "name_en": "Devonian",
+   "from_ma": 419.2,
+   "to_ma": 358.9,
+   "band": "paleozoic",
+   "co2_ppm": 2200,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 15.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Euramerica + Gondwana",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals"
+   ],
+   "cast": [
+    "fish",
+    "fern",
+    "tree",
+    "bug"
+   ],
+   "atmosphere_rgb": [
+    170,
+    160,
+    120
+   ],
+   "land_rgb": [
+    110,
+    140,
+    80
+   ],
+   "ocean_rgb": [
+    45,
+    110,
+    150
+   ],
+   "paleomap_ma": 430,
+   "texture": "images/scrape/430Marect.jpg",
+   "blurb_zh": "「鱼类时代」；森林扩张开始拉低 CO2；四足动物祖先登陆。",
+   "blurb_en": "Age of fishes and expanding forests; early tetrapod-related vertebrates in shallow waters [待确认].",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "carboniferous",
+   "name_zh": "石炭纪",
+   "name_en": "Carboniferous",
+   "from_ma": 358.9,
+   "to_ma": 298.9,
+   "band": "paleozoic",
+   "co2_ppm": 400,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 32.0,
+   "climate": "icehouse",
+   "sea_level": "mid",
+   "continents": "Pangaea 拼合中",
+   "ice": "extensive",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals"
+   ],
+   "cast": [
+    "tree",
+    "bug",
+    "frog",
+    "fern"
+   ],
+   "atmosphere_rgb": [
+    150,
+    175,
+    150
+   ],
+   "land_rgb": [
+    60,
+    130,
+    60
+   ],
+   "ocean_rgb": [
+    45,
+    105,
+    145
+   ],
+   "paleomap_ma": 370,
+   "texture": "images/scrape/370Marect.jpg",
+   "blurb_zh": "广阔热带煤沼；埋碳使 O2 冲上~30-35%（巨型昆虫）、CO2 跌至冰室；冈瓦纳冰盖。",
+   "blurb_en": "Vast tropical coal swamps; arborescent lycopsids and ferns; carbon burial may have driven O2 well above modern levels.",
+   "sources": [
+    "Berner 2006, GEOCARBSULF, Geochim. Cosmochim. Acta (doi:10.1016/j.gca.2005.11.032)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Bergman, Lenton & Watson 2004, COPSE, Am. J. Sci. (doi:10.2475/ajs.304.5.397)"
+   ],
+   "confidence": "A",
+   "pending": false
+  },
+  {
+   "id": "permian",
+   "name_zh": "二叠纪",
+   "name_en": "Permian",
+   "from_ma": 298.9,
+   "to_ma": 251.902,
+   "band": "paleozoic",
+   "co2_ppm": 400,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 30.0,
+   "climate": "icehouse",
+   "sea_level": "low",
+   "continents": "Pangaea",
+   "ice": "extensive",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals"
+   ],
+   "cast": [
+    "reptile",
+    "tree",
+    "bug",
+    "fish"
+   ],
+   "atmosphere_rgb": [
+    170,
+    160,
+    120
+   ],
+   "land_rgb": [
+    150,
+    120,
+    70
+   ],
+   "ocean_rgb": [
+    50,
+    105,
+    140
+   ],
+   "paleomap_ma": 300,
+   "texture": "images/scrape/300Marect.jpg",
+   "blurb_zh": "泛大陆干旱化、煤沼退缩；O2 仍高后期回落；末期最大规模灭绝之一。",
+   "blurb_en": "Increasing Pangean aridity; coal swamps retreat; ends in one of the largest mass extinctions.",
+   "sources": [
+    "Berner 2006, GEOCARBSULF, Geochim. Cosmochim. Acta (doi:10.1016/j.gca.2005.11.032)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "A",
+   "pending": false
+  },
+  {
+   "id": "triassic",
+   "name_zh": "三叠纪",
+   "name_en": "Triassic",
+   "from_ma": 251.902,
+   "to_ma": 201.4,
+   "band": "mesozoic",
+   "co2_ppm": 1700,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 16.0,
+   "climate": "greenhouse",
+   "sea_level": "low",
+   "continents": "Pangaea",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals"
+   ],
+   "cast": [
+    "reptile",
+    "dino",
+    "tree",
+    "fish"
+   ],
+   "atmosphere_rgb": [
+    180,
+    150,
+    110
+   ],
+   "land_rgb": [
+    160,
+    120,
+    70
+   ],
+   "ocean_rgb": [
+    50,
+    105,
+    140
+   ],
+   "paleomap_ma": 260,
+   "texture": "images/scrape/260Marect.jpg",
+   "blurb_zh": "灭绝后复苏；炎热季节性强的泛大陆；O2 跌至低位，早期恐龙与主龙类辐射。",
+   "blurb_en": "Post-extinction recovery; early dinosaurs and archosaurs; warm, seasonal continents [待确认].",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Berner 2006, GEOCARBSULF, Geochim. Cosmochim. Acta (doi:10.1016/j.gca.2005.11.032)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed."
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "jurassic",
+   "name_zh": "侏罗纪",
+   "name_en": "Jurassic",
+   "from_ma": 201.4,
+   "to_ma": 145.0,
+   "band": "mesozoic",
+   "co2_ppm": 1900,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 13.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "Pangaea 开始裂解",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals"
+   ],
+   "cast": [
+    "dino",
+    "tree",
+    "bird",
+    "fish"
+   ],
+   "atmosphere_rgb": [
+    175,
+    160,
+    115
+   ],
+   "land_rgb": [
+    70,
+    130,
+    70
+   ],
+   "ocean_rgb": [
+    45,
+    110,
+    150
+   ],
+   "paleomap_ma": 200,
+   "texture": "images/scrape/200Marect.jpg",
+   "blurb_zh": "温室气候、浅海扩张；针叶—苏铁—银杏—蕨林；蜥脚类繁盛，鸟类祖先出现。",
+   "blurb_en": "Greenhouse climate, epicontinental seas; conifer–cycad–ginkgo–fern forests; sauropods abundant; early birds appear.",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "B",
+   "pending": false
+  },
+  {
+   "id": "cretaceous",
+   "name_zh": "白垩纪",
+   "name_en": "Cretaceous",
+   "from_ma": 145.0,
+   "to_ma": 66.0,
+   "band": "mesozoic",
+   "co2_ppm": 1700,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 21.0,
+   "climate": "greenhouse",
+   "sea_level": "high",
+   "continents": "大陆持续裂解",
+   "ice": "none",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals",
+    "flowers"
+   ],
+   "cast": [
+    "dino",
+    "flower",
+    "bird",
+    "tree"
+   ],
+   "atmosphere_rgb": [
+    170,
+    165,
+    120
+   ],
+   "land_rgb": [
+    70,
+    135,
+    70
+   ],
+   "ocean_rgb": [
+    40,
+    115,
+    155
+   ],
+   "paleomap_ma": 150,
+   "texture": "images/scrape/150Marect.jpg",
+   "blurb_zh": "被子植物崛起并在晚白垩占优；恐龙多样化；高海平面、无极冰；末期 K–Pg 灭绝。",
+   "blurb_en": "Angiosperms rise and dominate by Late Cretaceous; diverse dinosaurs; ends near the K–Pg extinction.",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "Scotese, PALEOMAP Project — earthbyte.org/paleomap-paleoatlas-for-gplates"
+   ],
+   "confidence": "A",
+   "pending": false
+  },
+  {
+   "id": "paleogene",
+   "name_zh": "古近纪",
+   "name_en": "Paleogene",
+   "from_ma": 66.0,
+   "to_ma": 23.03,
+   "band": "cenozoic",
+   "co2_ppm": 800,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 21.0,
+   "climate": "transitional",
+   "sea_level": "mid",
+   "continents": "接近现代格局",
+   "ice": "polar",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals",
+    "flowers"
+   ],
+   "cast": [
+    "mammal",
+    "bird",
+    "tree",
+    "flower"
+   ],
+   "atmosphere_rgb": [
+    160,
+    175,
+    140
+   ],
+   "land_rgb": [
+    80,
+    135,
+    70
+   ],
+   "ocean_rgb": [
+    40,
+    115,
+    155
+   ],
+   "paleomap_ma": 65,
+   "texture": "images/scrape/065Marect.jpg",
+   "blurb_zh": "恐龙之后哺乳动物与鸟类辐射；始新世暖峰后长期变冷，始新—渐新之交南极结冰。",
+   "blurb_en": "After dinosaurs, mammal and bird radiations; long-term cooling trend begins [待确认].",
+   "sources": [
+    "Berner & Kothavala 2001, GEOCARB III, Am. J. Sci. (doi:10.2475/ajs.301.2.182)",
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed."
+   ],
+   "confidence": "A",
+   "pending": false
+  },
+  {
+   "id": "neogene",
+   "name_zh": "新近纪",
+   "name_en": "Neogene",
+   "from_ma": 23.03,
+   "to_ma": 2.58,
+   "band": "cenozoic",
+   "co2_ppm": 350,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 21.0,
+   "climate": "icehouse",
+   "sea_level": "mid",
+   "continents": "接近现代",
+   "ice": "polar",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals",
+    "flowers",
+    "grass"
+   ],
+   "cast": [
+    "mammal",
+    "grass",
+    "bird",
+    "tree"
+   ],
+   "atmosphere_rgb": [
+    150,
+    180,
+    150
+   ],
+   "land_rgb": [
+    90,
+    140,
+    70
+   ],
+   "ocean_rgb": [
+    40,
+    115,
+    160
+   ],
+   "paleomap_ma": 20,
+   "texture": "images/scrape/020Marect.jpg",
+   "blurb_zh": "草原扩张、哺乳动物适应开阔环境；持续变冷，人科演化背景。",
+   "blurb_en": "Grasslands expand; mammals adapt to open habitats; context for hominin evolution [待确认].",
+   "sources": [
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "A",
+   "pending": false
+  },
+  {
+   "id": "quaternary",
+   "name_zh": "第四纪",
+   "name_en": "Quaternary",
+   "from_ma": 2.58,
+   "to_ma": 0.0,
+   "band": "cenozoic",
+   "co2_ppm": 280,
+   "co2_note": "approx; GEOCARB III RCO2×280ppm",
+   "o2_pct": 21.0,
+   "climate": "icehouse",
+   "sea_level": "low",
+   "continents": "现代",
+   "ice": "polar",
+   "biosphere": [
+    "microbes",
+    "algae",
+    "marine_animals",
+    "land_plants",
+    "forests",
+    "land_animals",
+    "flowers",
+    "grass"
+   ],
+   "cast": [
+    "mammal",
+    "human",
+    "grass",
+    "tree"
+   ],
+   "atmosphere_rgb": [
+    150,
+    185,
+    155
+   ],
+   "land_rgb": [
+    95,
+    145,
+    75
+   ],
+   "ocean_rgb": [
+    40,
+    115,
+    165
+   ],
+   "paleomap_ma": 0,
+   "texture": "images/scrape/000present.jpg",
+   "blurb_zh": "冰期—间冰期旋回与现代人类扩散；两极冰盖；生物群接近今日但剧烈波动。",
+   "blurb_en": "Glacial–interglacial cycles and spread of modern humans; biotas near-modern but strongly fluctuating.",
+   "sources": [
+    "Royer 2014, 'Atmospheric CO2 and O2 During the Phanerozoic', Treatise on Geochemistry 2nd ed.",
+    "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
+   ],
+   "confidence": "A",
+   "pending": false
+  }
+ ]
+}

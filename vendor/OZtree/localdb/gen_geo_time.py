@@ -25,6 +25,8 @@ IMG_PREFIX = "http://127.0.0.1:8799/../evo-art/"  # placeholder, overwritten bel
 
 # Distinct, roughly ICS-aligned colour per period id (old->young readability).
 ICS = {
+    "hadean": "#5c1a35", "eoarchean": "#732154", "paleoarchean": "#8c2870",
+    "mesoarchean": "#a72f8d", "neoarchean": "#c837a8",
     "siderian": "#f74370", "rhyacian": "#f7448a", "orosirian": "#f74fa2",
     "statherian": "#f768b3", "calymmian": "#fdb462", "ectasian": "#fdc074",
     "stenian": "#fdcc86", "tonian": "#fdd598", "cryogenian": "#a6d4e0",

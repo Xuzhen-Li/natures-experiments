@@ -79,8 +79,8 @@
   <!-- Geological periods/eons + environment blurbs + reconstruction images (window.OZ_GEO) -->
   <script src="geo_time.global.js"></script>
   <!-- our locally-built OneZoom engine -->
-  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.432858a0ad687e794ddd.js"></script>
-  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.511a777da8847aa1634d.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.e6491733cebca562d21f.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.fd3546f83b4f4c1b1550.js"></script>
 
   <script>
   // Point the engine at OneZoom's live data + metadata API (tree version 29194525).
@@ -203,6 +203,14 @@
   window.pagetitle_func = function (t) { return t ? 'OneZoom: ' + t : 'OneZoom'; };
   window.tree_config = {};
 
+  // ---- Shared timeline API stub -------------------------------------------
+  // Defined immediately (before the engine/tree finish loading) so the outer
+  // combined shell (../timeline.html) can call window.setTimeCursor(ma) at any
+  // time without waiting; calls made before on_tree_loaded are buffered and
+  // flushed once the real implementation is installed below.
+  window.__pendingTimeCursorMa = undefined;
+  window.setTimeCursor = function (ma) { window.__pendingTimeCursorMa = ma; };
+
   if (typeof jQuery === 'undefined') { window.__diag('❌ jQuery 没加载'); }
   else { window.__diag('② jQuery ✓  OZentry=' + (typeof OZentry) + '  OZui=' + (typeof OZui)); }
   $(document).ready(function () {
@@ -235,6 +243,20 @@
         applyTheme(geoOn ? GEO_ON : GEO_OFF);
         btn.textContent = '🌍 地质纪配色: ' + (geoOn ? '开' : '关');
       });
+
+      // ---- Shared timeline API (driven by ../timeline.html, the combined
+      // tree + small-Earth shell). Setting the cursor and re-applying the SAME
+      // theme name still forces a full colour redraw (controller.change_color_theme
+      // calls trigger_refresh_loop() unconditionally) — see geo_time_theme.js for
+      // the "live crossing edge" formula that fades everything else to grey.
+      window.setTimeCursor = function (ma) {
+        window.OZ_TIME_CURSOR_MA = (typeof ma === 'number' && ma > 0) ? ma : null;
+        if (!geoOn) { geoOn = true; if (btn) btn.textContent = '🌍 地质纪配色: 开'; }
+        applyTheme(GEO_ON);
+      };
+      if (window.__pendingTimeCursorMa !== undefined) {
+        window.setTimeCursor(window.__pendingTimeCursorMa);
+      }
     });
   });
   </script>

@@ -67,6 +67,8 @@
 - 「按网状方案落地」→ 实现 `fable5-network-tree-design.md` 的 graph 层
 - 「天赋图 / network atlas / 打开网状图 / 打开总页面」→ [`evo-novel/graph/web/app.html`](evo-novel/graph/web/app.html)
 - 「重生像素图 / art pipeline / 艺术管线」→ [`workflows/art-pipeline.md`](workflows/art-pipeline.md)
+- 「小地球 / 地球史分区 / earth globe」→ [`workflows/earth-globe.md`](workflows/earth-globe.md)（设计 [`research/fable5-earth-globe-design.md`](research/fable5-earth-globe-design.md)；参照 `vendor/ancient-earth` MIT）
+- 「生命树×地球史时间轴 / 时间轴联动」→ [`evo-novel/graph/web/timeline.html`](evo-novel/graph/web/timeline.html)（树+小地球共享一条滑轨，见 `workflows/earth-globe.md` §Phase E）
 - 「演化书 / spacetime book」→ `app.html#tree`（旧 book.html 已删除）
 
 ## 阅读壳优先级

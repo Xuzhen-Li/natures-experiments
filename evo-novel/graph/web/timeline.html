@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>EVO · 生命树 × 地球史 时间轴</title>
+<!--
+  Combines the OneZoom Tree of Life (vendor/OZtree/local.html) and the small-Earth
+  globe (vendor/ancient-earth/earth-globe.html) under ONE shared timeline slider.
+  Both iframes are same-origin (served from this project's static root), so this
+  page drives them directly via their exposed JS APIs:
+    - tree:  iframe.contentWindow.setTimeCursor(ma)   (see vendor/OZtree/local.html)
+    - globe: iframe.contentWindow.EarthGlobe.gotoIndex(i) (see vendor/ancient-earth/earth-globe.html)
+  Both APIs buffer calls made before their engine/data finish loading, so this page
+  doesn't need to worry about load-order races.
+  Source of truth for the period list: data/earth_state.json (27 units, Hadean->now).
+  Design: research/fable5-earth-globe-design.md · workflow: workflows/earth-globe.md
+-->
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d12; color: #e8e4d9;
+    font: 14px/1.4 -apple-system, system-ui, "Segoe UI", sans-serif; overflow: hidden; }
+  #bar { position: relative; z-index: 10; background: #14161f; border-bottom: 1px solid #2a2e3a;
+    padding: 8px 16px; display: flex; align-items: center; gap: 12px; }
+  #bar button { cursor: pointer; background: #1e2230; color: #e8e4d9; border: 1px solid #3a4152;
+    border-radius: 6px; padding: 5px 11px; font-size: 13px; }
+  #bar button:hover { border-color: #c9a04a; }
+  #bar button.active { border-color: #c9a04a; color: #f3ead2; }
+  #scrub { flex: 1; accent-color: #c9a04a; }
+  #label { min-width: 260px; text-align: center; white-space: nowrap; }
+  #label .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px;
+    border: 1px solid rgba(255,255,255,.25); vertical-align: -1px; }
+  #label b { font-size: 15px; color: #f3ead2; }
+  #label .en { color: #9aa; font-size: 12px; }
+  #label .ma { color: #c9a04a; font-size: 12px; margin-left: 6px; }
+  #panes { position: absolute; top: 45px; left: 0; right: 0; bottom: 0; display: flex; }
+  #paneTree { flex: 0 0 62%; height: 100%; border: none; border-right: 1px solid #2a2e3a; }
+  #paneEarth { flex: 1 1 auto; height: 100%; border: none; }
+  #hint { position: absolute; right: 10px; bottom: 6px; z-index: 20; font-size: 11px; color: #6b7280;
+    background: rgba(11,13,18,.7); padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <div id="bar">
+    <button id="prev" type="button">◀</button>
+    <button id="play" type="button">▶ 播放</button>
+    <button id="now" type="button">今</button>
+    <input id="scrub" type="range" min="0" max="26" step="1" value="0">
+    <button id="next" type="button">▶</button>
+    <div id="label"><b>加载中…</b></div>
+  </div>
+  <div id="panes">
+    <iframe id="paneTree" src="../../../vendor/OZtree/local.html"></iframe>
+    <iframe id="paneEarth" src="../../../vendor/ancient-earth/earth-globe.html"></iframe>
+  </div>
+  <div id="hint">树上高亮＝该时刻仍未分化的谱系；淡灰＝尚未出现或已进一步分化</div>
+
+  <script>
+  (function () {
+    var periods = [], idx = 0, playTimer = null;
+    var treeFrame = document.getElementById('paneTree');
+    var earthFrame = document.getElementById('paneEarth');
+    var scrub = document.getElementById('scrub');
+    var label = document.getElementById('label');
+
+    function safeCall(fn) { try { fn(); } catch (e) { /* frame not ready yet; harmless */ } }
+
+    // Tree cursor = period's OLD edge (from_ma), matching the globe's texture pick
+    // (gen_earth_state.py also keys off from_ma) so both panes show "the same
+    // moment." Exception: the newest period forces cursor=0 ("今") so the
+    // animation's endpoint is the full, un-faded persistent tree colouring.
+    function cursorMaFor(i) {
+      return (i === periods.length - 1) ? 0 : periods[i].from_ma;
+    }
+
+    function applyIndex(i) {
+      idx = Math.max(0, Math.min(periods.length - 1, i));
+      scrub.value = idx;
+      var p = periods[idx];
+      if (!p) return;
+      label.innerHTML =
+        '<span class="sw" style="background:' + (p.band_color || '#888') + '"></span>' +
+        '<b>' + p.name_zh + '</b> <span class="en">' + p.name_en + '</span>' +
+        '<span class="ma">' + p.from_ma + '–' + p.to_ma + ' Ma</span>';
+      safeCall(function () { treeFrame.contentWindow.setTimeCursor(cursorMaFor(idx)); });
+      safeCall(function () { earthFrame.contentWindow.EarthGlobe.gotoIndex(idx); });
+    }
+
+    function stopPlay() {
+      if (playTimer) { clearInterval(playTimer); playTimer = null; }
+      document.getElementById('play').textContent = '▶ 播放';
+      document.getElementById('play').classList.remove('active');
+    }
+    function startPlay() {
+      document.getElementById('play').textContent = '⏸ 暂停';
+      document.getElementById('play').classList.add('active');
+      playTimer = setInterval(function () {
+        if (idx >= periods.length - 1) { stopPlay(); return; }
+        applyIndex(idx + 1);
+      }, 1400);
+    }
+
+    document.getElementById('prev').onclick = function () { stopPlay(); applyIndex(idx - 1); };
+    document.getElementById('next').onclick = function () { stopPlay(); applyIndex(idx + 1); };
+    document.getElementById('now').onclick = function () { stopPlay(); applyIndex(periods.length - 1); };
+    document.getElementById('play').onclick = function () { playTimer ? stopPlay() : startPlay(); };
+    scrub.oninput = function () { stopPlay(); applyIndex(parseInt(this.value, 10)); };
+
+    // Re-send the current index once each iframe finishes its own load, in case
+    // the user scrubbed before that frame's script had installed its real API.
+    treeFrame.addEventListener('load', function () { safeCall(function () { treeFrame.contentWindow.setTimeCursor(cursorMaFor(idx)); }); });
+    earthFrame.addEventListener('load', function () { safeCall(function () { earthFrame.contentWindow.EarthGlobe.gotoIndex(idx); }); });
+
+    fetch('data/earth_state.json').then(function (r) { return r.json(); }).then(function (data) {
+      periods = (data.periods || []).slice().sort(function (a, b) { return b.from_ma - a.from_ma; });
+      periods.forEach(function (p) { p.band_color = '#' + '888'; }); // placeholder; real swatch below
+      // Reuse each period's own colour if present (earth_state doesn't carry a hex,
+      // so approximate a swatch from atmosphere_rgb for the label chip).
+      periods.forEach(function (p) {
+        var rgb = p.atmosphere_rgb || [136, 136, 136];
+        p.band_color = 'rgb(' + rgb.join(',') + ')';
+      });
+      scrub.max = periods.length - 1;
+      applyIndex(0);
+    }).catch(function () {
+      label.innerHTML = '<b style="color:#e08">无法加载 data/earth_state.json</b>';
+    });
+  })();
+  </script>
+</body>
+</html>

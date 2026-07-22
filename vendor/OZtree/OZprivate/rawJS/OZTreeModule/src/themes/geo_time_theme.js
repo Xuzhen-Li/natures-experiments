@@ -8,9 +8,41 @@
  *
  * NB: OneZoom's fractal layout is positioned by descendant richness, not by date,
  * so this colour mapping — not geometric rings — is the faithful way to read
- * geological time off the tree. */
+ * geological time off the tree.
+ *
+ * Time-cursor ("tree through time") mode: when window.OZ_TIME_CURSOR_MA is set to a
+ * positive Ma value (driven by the shared timeline UI in timeline.html), only the
+ * branches/leaves that are the LIVE, not-yet-further-split lineage AT that instant
+ * keep their full period colour; everything else (not yet originated, or already
+ * split into finer descendants by that time) fades to pale grey. Dragging the
+ * cursor toward the present converges on the full persistent colouring (cursor<=0
+ * disables cursor mode entirely, since "today" == every current tip, i.e. the
+ * normal view). See is_live_at_cursor() for the crossing-edge formula. */
 
 import { geo_color_for_ma } from '../factory/geo_time';
+
+const FADE_RGB = [190, 190, 190];
+
+function get_cursor_ma() {
+  const c = (typeof window !== 'undefined') ? window.OZ_TIME_CURSOR_MA : null;
+  return (typeof c === 'number' && c > 0) ? c : null;
+}
+
+/** Is the branch leading to `node` the single, undivided lineage at time `cursorMa`?
+ *  True iff cursorMa falls within [node's own split date (0 if leaf/undivided),
+ *  parent's split date (Infinity if root)] — i.e. the parent had already split
+ *  this lineage off, but `node` itself hadn't split further (or is a leaf, so it
+ *  never does). */
+function is_live_at_cursor(node, cursorMa) {
+  const parentMa = (node && node.upnode && node.upnode.lengthbr > 0) ? node.upnode.lengthbr : Infinity;
+  const ownMa = (node && !node.is_leaf && node.lengthbr && node.lengthbr > 0) ? node.lengthbr : 0;
+  return cursorMa <= parentMa && cursorMa >= ownMa;
+}
+
+function fade_rgba(alpha) {
+  const a = (alpha == null) ? 1 : alpha;
+  return `rgba(${FADE_RGB[0]},${FADE_RGB[1]},${FADE_RGB[2]},${0.22 * a})`;
+}
 
 let black = 'rgb(0,0,0)';
 let dark_grey = 'rgb(75,75,75)';
@@ -40,6 +72,8 @@ function branch_ma(node) {
 }
 
 function period_color(node, alpha) {
+  const cursorMa = get_cursor_ma();
+  if (cursorMa != null && !is_live_at_cursor(node, cursorMa)) return fade_rgba(alpha);
   return geo_color_for_ma(branch_ma(node), alpha);
 }
 

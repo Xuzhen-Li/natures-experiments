@@ -21,11 +21,18 @@ test('geo_time: period boundary lookup', function (t) {
   t.end();
 });
 
-test('geo_time: pre-period dates fall back to eon', function (t) {
-  // 3000 Ma predates the oldest period (Siderian 2500) -> Archean eon.
-  t.equal(period_for_ma(3000), null, '3000 Ma has no period');
-  t.equal(eon_for_ma(3000).id, 'archean', '3000 Ma is Archean eon');
-  t.equal(geo_for_ma(3000).id, 'archean', 'geo_for_ma falls back to eon');
+test('geo_time: deep-time (Hadean/Archean) periods now covered directly, no eon fallback needed', function (t) {
+  // 3000 Ma is Mesoarchean (3200-2800) since the Hadean/Archean were added as periods.
+  t.equal(period_for_ma(3000).id, 'mesoarchean', '3000 Ma is Mesoarchean period (no longer eon-fallback)');
+  t.equal(period_for_ma(4567).id, 'hadean', "4567 Ma (Earth's birth) inclusive old edge is Hadean");
+  t.equal(period_for_ma(500).id, 'cambrian', 'Phanerozoic lookups unaffected');
+  t.end();
+});
+
+test('geo_time: only dates older than the Hadean (>4567 Ma) fall back to eon/null', function (t) {
+  t.equal(period_for_ma(5000), null, '5000 Ma predates Hadean -> no period');
+  t.equal(eon_for_ma(3000).id, 'archean', '3000 Ma is still within the Archean eon band');
+  t.equal(geo_for_ma(3000).id, 'mesoarchean', 'geo_for_ma prefers the (now-covered) period over the eon');
   t.equal(geo_for_ma(500).id, 'cambrian', 'geo_for_ma prefers period when available');
   t.end();
 });
@@ -34,8 +41,8 @@ test('geo_time: adjacent periods have distinct colours', function (t) {
   const seen = {};
   let dup = 0;
   GEO.periods.forEach(function (p) { if (seen[p.color]) dup++; seen[p.color] = 1; });
-  t.equal(dup, 0, 'all 22 periods have unique colours');
-  t.equal(GEO.periods.length, 22, '22 periods present');
+  t.equal(dup, 0, 'all 27 periods have unique colours');
+  t.equal(GEO.periods.length, 27, '27 periods present (Hadean -> Quaternary)');
   t.end();
 });
 

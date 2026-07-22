@@ -112,6 +112,12 @@ tar -xzf backups/img_YYYYMMDD.tar.gz -C ../static/FinalOutputs/
   - `button_manager.js`：`openLinkouts` 增传第三参 `node`（本地扩展，上游 web2py UI 忽略），使独立构建能直接读分化年代/名称。
   - `local.html` 信息面板：点击类群 → 显示所属地质纪（色块+中英名）、起源年代→今、跨纪数（长寿支系，如 400 Ma 支跨 9 纪）、该纪环境复原图（`evo-art/` 软链到 `evo-novel/graph/web/img`）+ 中英环境描述。
   - 单测：`test_factory_geo_time.js`（17）+ `test_themes_geo_time_theme.js`（7）+ 回归 `test_themes_color_theme.js`（5）= 29/29 通过。引擎二次构建 `OZentry.432858a0…`。
+- **2026-07-22** 地球史整合（第二层：深时补齐 + 树×球共享时间轴）：
+  - `earth_timeline.json` 补 5 个深时单元（冥古宙 Hadean + 始/古/中/新太古代），覆盖到「地球诞生→生命起源」（4567 Ma）；`gen_geo_time.py` 同步重跑 → `geo_time.js`/`geo_time.global.js` 变为 **27 纪**（新增 5 个 ICS 近似色 `hadean…neoarchean`）。
+  - `geo_time_theme.js` 新增**时间切片（cursor）模式**：`window.OZ_TIME_CURSOR_MA` 未设置/≤0 时行为完全不变（原有持久配色）；设置为某 Ma 值后，只有「在该时刻仍未分化」的枝（`ownMa ≤ cursor ≤ parentMa`，`is_live_at_cursor()`）保留纪配色，其余淡为灰——即"树随时间生长"的直读动画。单测新增 5 例（开关/淡出/常亮判定），共 33/33 通过。引擎三次构建 `OZentry.e6491733…`。
+  - `local.html` 新增 `window.setTimeCursor(ma)`（调用即缓冲，不怕加载时序），供外层壳驱动。
+  - `vendor/ancient-earth/earth-globe.html` 同样新增 `window.EarthGlobe.gotoIndex(i)`（同样缓冲）。
+  - 新页面 `evo-novel/graph/web/timeline.html`：外层壳 + 双 iframe（同源，直接 `contentWindow` 互调），一条共享滑轨（27 格）联动树的淡出/常亮枝与球的贴图/状态面板；「今」强制 cursor=0 回到满配色，作为动画终点。详见 `workflows/earth-globe.md` §Phase E。
 
 ---
 
