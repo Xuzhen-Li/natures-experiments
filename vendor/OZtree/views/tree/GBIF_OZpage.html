@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GBIF map for {{=sci_name}}</title>
+  <meta name="description" content="Taxon map page taken from https://api.gbif.org/v2/map/demo.html">
+  <meta charset="utf-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge{{=not request.is_local and ',chrome=1' or ''}}">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /><!-- do we need "user-scalable=no" ? -->
+  <link rel="icon" href="https://tile.gbif.org/3857/omt/0/0/0@1x.png?style=gbif-classic"/>
+  <link rel="stylesheet" href="https://tile.gbif.org/ui/ol.css" type="text/css">
+  <script src="https://tile.gbif.org/ui/ol.js"></script>
+  <style>
+    h3 {
+        text-align: center;    
+    }
+    h3 a {
+      color: lightblue;
+    }
+    html, body {
+      height: 100%;
+      padding: 0;
+      margin: 0;
+      background-color: black;
+      color: grey;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+    #map { flex-grow: 1; }
+  </style>
+</head>
+<body>
+<h3>Occurrence map for {{=nice_name}} from {{=A("GBIF", _href="//www.gbif.org/", _target="_blank")}}</h3>
+<div id="map"></div>
+<script>
+  var pixel_ratio = parseInt(window.devicePixelRatio) || 1;
+
+  var tile_grid_16 = ol.tilegrid.createXYZ({
+    minZoom: 0,
+    maxZoom: 16,
+    tileSize: 512,
+  });
+
+  var layers = [];
+
+  var base_raster_style = 'gbif-classic';
+  layers.push(new ol.layer.Tile({
+    source: new ol.source.TileImage({
+      // https://tile.gbif.org/ui/
+      projection: 'EPSG:3857',
+      tileGrid: tile_grid_16,
+      tilePixelRatio: pixel_ratio,
+      url: 'https://tile.gbif.org/3857/omt/{z}/{x}/{y}@'+pixel_ratio+'x.png?style='+base_raster_style,
+      attributions: [
+          '&copy; <a href="http://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a>',
+          '&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a>'
+      ],
+      wrapX: true
+    })
+  }));
+
+  layers.push(new ol.layer.Tile({
+    source: new ol.source.TileImage({
+      // https://www.gbif.org/developer/maps
+      projection: 'EPSG:3857',
+      tileGrid: tile_grid_16,
+      tilePixelRatio: pixel_ratio,
+      url: 'https://api.gbif.org/v2/map/occurrence/density/{z}/{x}/{y}@'+pixel_ratio+'x.png?srs=EPSG:3857&style=classic.poly&bin=hex&hexPerTile=117&taxonKey={{=gbif_id}}',
+      attributions: '<a href="/citation-guidelines" target="_blank">GBIF</a>',
+      wrapX: true
+    })
+  }));
+
+  var map = new ol.Map({
+    layers: layers,
+    target: 'map',
+    view: new ol.View({
+      center: [0, 0],
+      zoom: 3
+    }),
+    controls: ol.control.defaults({ attributionOptions: { collapsible: false }}),
+  });
+</script>
+<script src="https://api.gbif.org/v2/map/keepState.js"></script>
+</body>
+</html>

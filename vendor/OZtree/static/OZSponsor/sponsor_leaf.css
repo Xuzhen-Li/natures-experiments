@@ -1,0 +1,246 @@
+.intro {
+    text-align: center;
+    font-size: 1.3em;
+}
+
+fieldset{
+    display: table;
+    border:none;
+    margin:0px auto;
+}
+
+fieldset .singlerow {
+    display: block;
+}
+
+fieldset .singlerow label {
+    display: inline-block;
+    margin-right: 1em;
+}
+
+fieldset div label {
+    font-weight: normal;
+    padding: 0.25em;
+}
+
+fieldset div p {
+    padding: 0.25em;
+    width: 100%;
+}
+
+fieldset div p textarea {
+    vertical-align: top;
+    width: 100%;
+    resize: none;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+/* Device wide enough to show labels and fields next to each other */
+@media (min-width: 640px) {
+    fieldset div {
+        display: table-row;
+    }
+
+    fieldset div label {
+        display: table-cell;
+        white-space: nowrap;
+    }
+
+    fieldset div p {
+        display: table-cell;
+        width: 100%;
+    }
+}
+
+fieldset div#gift_aid > p {
+    display: block;
+}
+
+fieldset p.extra_info {
+    margin-left: 1em;
+    color: #999999;
+}
+
+.extra_info {
+    color: #999999;
+}
+
+
+h3, h4 {
+    text-align: center;
+}
+
+#leaf-options {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#leaf {
+    flex-grow: 1;
+    margin-left:auto;
+    margin-right:auto;
+    text-align: center;
+}
+
+#leaf h3 {
+    margin-top: 0px;
+}
+
+#licenceText {
+    display: none; /* this only gets shown if an image appears */
+}
+
+#select_pictures {
+    flex-grow: 2;
+    max-width: calc(350px + 30px + 3em); /* 3 pictures plus padding */
+    margin-left:auto;
+    margin-right:auto
+}
+
+#select_pictures fieldset {
+    display: block;
+    border: 1px solid #DDDDDD;
+}
+#select_pictures fieldset legend {
+    border: 0;
+    font-size: 1em;
+    padding: 0 0.5em;
+    width: auto;
+}
+
+#select_pictures ul {
+    list-style-type: none;
+    margin:0;
+    padding:0;
+}
+
+#select_pictures li {
+    display: inline-block;
+    position: relative;
+    margin: 0 0.5em 1em 0.5em; 
+    padding:0;
+}
+
+#select_pictures li a {
+    color: black;
+    position: absolute;
+    right: 0px;
+    text-decoration: none;
+}
+
+#select_pictures li .linkout-button {
+    /* hide linkout-button by default when it is not a link (e.g. for museum displays) */
+    display: none;
+}
+
+#select_pictures li a .linkout-button {
+    /* show linkout-button when it is a link */
+    display: inline;
+}
+
+#select_pictures li a:hover {
+    text-decoration: none;
+}
+
+
+
+#select_pictures li input {
+    display: none;
+}
+
+
+#select_pictures li label {
+    display: inline-block;
+    margin: 0;
+    border: 2px solid gray;
+    border-radius: 50%;
+}
+
+#select_pictures li input:checked + label {
+    border: 2px solid red;
+}
+
+
+.subleaf {
+    text-align: center;
+}
+
+.note {
+    /* border: 1px solid #DDDDDD; */
+    padding: 0.5em;
+    margin: 0 10%;
+}
+
+.twitter_at {
+    font-size: 1.5em;
+    vertical-align:middle;
+}
+
+.error_text{
+    color: #FF0000;
+}
+
+.error_text a {
+    color: #AA3333;
+}
+
+#leafCanvas {
+    width: 90%;
+    max-width: 350px;
+}
+
+#gift_aid {
+    padding: 1em;
+    background-color: rgb(200,200,200);
+    
+}
+
+.submit_donate {
+    text-align: center;
+    font-size: 1.5em;
+    margin: 1em;
+}
+
+.submit_donate span {
+    text-color: grey;
+    font-size: 0.9em;
+}
+
+.submit_donate input {
+    vertical-align: baseline;
+    font-size: inherit;
+}
+
+.subtext {
+    text-align: center;
+    margin: 0 10%;
+    margin-bottom: 1em;
+}
+
+.right {
+    float:right;
+    border: 1px solid grey;
+    text-align: center;
+    padding:1em;
+}
+
+.right p {
+    margin:0;
+}
+
+.shortcuts .leaf-list {
+    display: none; /* Hide the "Sponsor a leaf now" button in the footer, as it's confusing when *on* the sponsor leaf page (too near the "donate" button) */
+}
+
+#sponsor_form label.renew_checkbox {
+    line-height: 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+}
+#sponsor_form .uk-accordion-title::before {
+  float: left;
+}
+#sponsor_form strong {
+  color: darkred;
+}

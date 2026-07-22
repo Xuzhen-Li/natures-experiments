@@ -1,0 +1,15 @@
+{{response.title=T('About') + ' ' + base_title}}
+{{extend 'uikit_layout.html'}}
+{{response.files.append(URL('static', 'css/content_pages.css'))}}
+
+{{block masthead}}
+<div class="home-heading uk-text-center uk-padding-small">
+    <h1>About OneZoom</h1>
+
+</div>
+{{end block}}
+
+<div class = "uk-padding">
+{{include 'default/about.load'}}
+
+</div>

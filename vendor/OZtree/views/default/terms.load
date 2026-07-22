@@ -1,0 +1,402 @@
+
+
+{{include 'link_modifier.html'}}
+<div style="display:flex; flex-direction: column;" class="terms"><!--allows leaf & general T&C to be swapped-->
+<!-- if we put /site on the end then we want the main website terms first and sponsorship second, otherwise we want sponsorship first-->
+
+<div class="row-fluid" style="order: {{=(4 if request.args and request.args[0]=='site' else 1)}};">
+<div>
+<h3>Leaf sponsorship</h3>
+
+<img class="lft_edge" src="{{=URL('static','images/leaves/Lpic2.png')}}" />
+
+<p>We’d be delighted if you would consider sponsoring a leaf on the OneZoom Tree of Life. OneZoom is a registered UK charity, and the funds we raise allow us to maintain and improve this tree of life explorer as a resource for everyone. Note that sponsorship text is publically visible on the tree so must be appropriate for this, and also that we aim to keep our scientific information as up to date as possible, which may affect some aspects of your sponsored leaf in the future. We have written the guidelines below to make you aware of how we will manage this; we hope you will find them fair. When sponsoring a leaf on the tree, you must also agree to our data protection and privacy policy, our cookie policy and our general terms of website use.</p>
+</div>
+
+<div class="uk-grid-small uk-text-small uk-child-width-1-2@m " uk-grid>
+<div class = "uk-padding uk-padding-remove-top">
+
+<h4>Acceptable sponsorship text</h4>
+
+<ol>
+
+<li>Please use no offensive or inappropriate language.</li>
+<li>Sponsoring for another person is a gift. It should not be in order to cause them distress e.g. "Sponsored for my ex. partner, even more of a blood sucking parasite!"</li>
+<li>If you choose the 'sponsor by' text option, you must put your own name in the text field.</li>
+<li>If you put another person’s personal information into the sponsorship form it is your responsibility to check with them that they are happy with this before entering the data.</li>
+<li>Web links and text that appears like an advertisement are not permitted.</li>
+<li>Any text that appears in conflict with our goal of promoting appreciation and conservation of biodiversity is not permitted (for example text that appears to promote causing harm to an animal you are sponsoring).</li>
+<li>What constitutes appropriate sponsorship text is at our discretion and we reserve the right to make changes to sponsorship text, both before the text first appears publicly and at any time after initial acceptance. We do however commit to show your true name, town and country, or any combination of these that you would like.</li>
+<li>You agree for your sponsorship text to appear on the OneZoom tree of life and other related resources on a royalty free and perpetual basis, subject to the terms of our data protection and privacy policy.</li>
+
+</ol>
+
+<h4>How your sponsored leaf text will appear</h4>
+
+<ol>
+
+<li>Your sponsorship text will appear on our complete tree of life explorer at {{=A('OneZoom.org/life', _href=URL('default','life', extension=False))}}, it may appear on similar resources elsewhere, but this is not guaranteed.</li>
+<li>The capitalisation of your sponsorship text may not be preserved. For example "from London, UK" may appear as "FROM LONDON, UK".</li>
+<li>The orientation, colour, image, position and scientific data of your sponsored leaf may change due to advances in scientific understanding or enhancements to the OneZoom software.</li>
+<li>We may redesign the tree in future, but your sponsorship text will remain.</li>
+<li>In addition to your text appearing on a leaf, we may also use your information as displayed on the tree to acknowledge your donations on our {{=A('donor page', _href=URL('default','donor_list', extension=False))}}.</li>
+
+</ol>
+
+</div>
+
+<div class = "uk-padding uk-padding-remove-top">
+
+<h4>What happens to revenue generated through sponsorship</h4>
+
+<ol>
+
+<li>The purpose of the OneZoom charity is "to advance the education of the public in the subjects of evolution, biodiversity and conservation of the variety of life on earth." Your donations (after a small PayPal fee) will be spent in pursuit of this purpose.</li>
+<li>Sometimes we share donations from sponsorship in collaboration with another not for profit organisation. We only do this with organisations that have charitable aims compatible with our own. If this is the case for your donation it will be made clear on the page where you enter the details for your sponsored leaf.</li>
+<li>Leaf sponsorship and donations to OneZoom support our overall efforts rather than anything specific to that leaf or the species within it. You are not donating to work relating to that particular species, nor are you getting the species named after you.</li>
+<li>You are making a donation to charity, which is appropriately acknowledged, rather like having a plaque attached to the side of a building listing the donors that supported its construction. You are not purchasing advertising, or any other product. Donations will thus only be refunded in extraordinary circumstances.</li>
+
+</ol>
+
+<h4>Sponsorship expiry and scientific updates</h4>
+
+<ol>
+<li>All sponsored leaves have an expiry date: four years after the date when the sponsorship first became visible.</li>
+<li>You will have the first refusal to continue your sponsorship of that leaf in future.</li>
+<li>If your sponsorship expires and we are unable to contact you your leaf will become available for sponsorship by others.</li>
+<li>The donation required for sponsorship renewal may not be the same as the amount donated for initial sponsorship and the terms and conditions for sponsorship might also be different upon renewal.</li>
+<img class="rgt_edge" src="{{=URL('static','images/leaves/Rpic2.png')}}" />
+
+<li>At any time, a leaf can only have one sponsor - get your favourite species before someone else does!</li>
+<li>A tiny handful of leaves can only be sponsored through direct negotiation with OneZoom. Different conditions may apply to these leaves: for example the automatic right to re-sponsorship may not apply. Other specific changes to conditions will be discussed during negotiation.</li>
+<li>If your sponsored leaf is removed from the tree for any reason (e.g. due to advances in scientific understanding) we will contact you to offer an equivalent alternative of your choice. If we are unable to contact you, we will make a choice on your behalf.</li>
+
+
+</ol>
+</div>
+</div>
+</div>
+
+<div style="order: {{=(1 if request.args and request.args[0]=='site' else 3)}};">
+<div>
+<h3 id = "useterms">Use of the OneZoom website</h3>
+<p>By using the website you are assumed to have agreed to these terms and conditions as well as our cookie policy and our data protection and privacy policy. We are sorry that the terms are quite lengthy, however, we have worked hard to make the terms of use both clear and reasonable. These terms were last updated on 24th September 2021</p>
+</div>
+
+<div class="uk-grid-small uk-text-small uk-child-width-1-2@m " uk-grid>
+<div class = "uk-padding uk-padding-remove-top">
+
+<h4>General</h4>
+
+
+<ol>
+
+<li>The software is provided as is without warranty of any kind and OneZoom cannot accept any liability to users of the site.</li>
+<li>Any data we collect about you is subject to our Data Protection and Privacy Policy, and we use  cookies in accordance with our Cookie Policy.</li>
+<li>These terms shall be  governed by English law and by the English courts.</li>
+<li>OneZoom cannot be held liable for: falling off a cliff, getting so engrossed in the tree that you get run over by a bus, or anything else that may happen as a result of your absorption in the tree of life.</li>
+
+</ol>
+
+<h4>Data</h4>
+
+<ol>
+<li>This is a fast changing field, and so the content of our site is not guaranteed to be entirely up to date and accurate all of the time.</li>
+<li>Each tree on OneZoom, including the {{=A('main tree of life', _href=URL('default','life', extension=False))}}, has its own information about where the data has come from. Generally, data has been collated by OneZoom, but not originally produced by us.</li>
+</ol>
+
+<h4>Software origin and reuse</h4>
+
+<ol>
+<li>The original OneZoom software has been provided to the charity OneZoom under open source MIT licenses from James Rosindell, Imperial College London and Imperial Innovations.</li>
+<li>Developers seeking to build their own projects using OneZoom should look at our {{=A("GitHub repository", _href="https://www.github.com/OneZoom/OZtree", _target="_blank")}}, where our full codebase is public and available for reuse under a {{=A('OneZoom non profit source available license', _href=URL('static','downloads/OneZoom_License_V1.pdf'))}}. There is also a {{=A('plain text FAQ document', _href=URL('static','downloads/OneZoom_License_V1_FAQ.pdf'))}} explaining the terms of this license in more detail, including the rationale behind those terms. If you are a developer wanting to work on our codebase and there is anything you are not sure about, please do contact us and we will do our best to clarify the terms and reassure you.</li>
+<li>We also provide a {{=A('suite of software downloads', _href=URL('default','developer', extension=False))}} available under an open source MIT license.</li>
+</ol>
+
+</div>
+<div class = "uk-padding uk-padding-remove-top">
+<ul>
+
+<h4>Trademark and media origin</h4>
+
+<ol>
+
+<li>The trademark OneZoom is registered in the UK and USA and is owned by Imperial Innovations. It is provided to the charity OneZoom under sub-license from James Rosindell.</li>
+<li>Images on our tree of life explorer are available under creative commons and public domain licenses with license details available from the copyright symbol next to each image in the main explorer pages.</li>
+<li>Images found elsewhere on our website, for example on our timeline, may be provided by third parties who we have worked with.</li>
+<li>Quotes and user opinions are owned by the original author of the text who in each case has either given permission for OneZoom to use the quote, or made the text publicly available.</li>
+<img class="rgt_edge" src="{{=URL('static','images/leaves/Rpic1.png')}}" />
+<li>All other material on this site is owned by the OneZoom charity and its third party licensors.</li>
+
+
+</ol>
+
+<h4>Media reuse</h4>
+
+<ol>
+
+<li>Screenshots from our tree of life explorer may be reused with citation to OneZoom.org. It is your responsibility to check the license for any images appearing within the screenshot, which may also require acknowledgements. You might find our {{=A('Screenshot tool', _href=URL('education','screenshot_launcher', extension=False))}} useful which has a button to download screenshots from the tree as an SVG. Note there are also settings to include only images we believe to be in the public domain.</li>
+
+<li>Images found elsewhere on our website may be owned by a third party who has given permission to OneZoom but not granted permission for more general reuse, please do not reuse media from the broader website without checking first.</li>
+<li>Please write to us if you are not sure about image permissions.</li>
+<li>Scientific literature using screenshots or citing the OneZoom viewer should cite <a href="https://www.biorxiv.org/content/10.1101/2020.10.14.323055v1">"Dynamic visualisation of million-tip trees: the OneZoom project" Yan Wong, James Rosindell (2020)bioRxiv 2020.10.14.323055; doi: https://doi.org/10.1101/2020.10.14.323055</a> as well as the OneZoom.org website.</li>
+<li>Text from anywhere on the site may be reused with proper citation.</li>
+
+</ol>
+
+</div>
+</div>
+</div>
+
+
+<div style="order: {{=(2 if request.args and request.args[0]=='site' else 4)}};">
+<div>
+<h3 id = "useterms">Cookie policy</h3>
+<p>We use cookies. By using our website you must agree to this.</p>
+</div>
+
+<div class="uk-grid-small uk-text-small uk-child-width-1-2@m " uk-grid>
+<div class = "uk-padding uk-padding-remove-top">
+<img class="lft_edge" src="{{=URL('static','images/leaves/Lpic1.png')}}" />
+
+<p>Cookies are small files created when you visit a site and contain a unique, anonymous number. They are stored in the cookie directory of your hard drive and may not expire at the end of your session.</p>
+
+<h5>Cookies can be used in numerous ways.  Our uses are as follows</h5>
+
+<p>To store a session identifier so that if you visit the same page for a second time it can react differently to when you visit it the first time. This use of cookies is minimal and necessary for functionality of the site.</p>
+
+
+</div>
+<div class = "uk-padding uk-padding-remove-top">
+
+<p>To operate Google Analytics which enables us to see usage statistics for our website, including which kind of devices are being used to browse our website. Our usage of Google Analytics anonymises your computer’s Internet Protocol address (IP address, a technical standard which allows data to be transmitted between two devices) and does not link with any other personal data of yours that we may have. Google store the information on usage of our website in accordance with their own privacy policy.</p>
+
+<p>Most browsers allow you to refuse use of cookies if you wish.</p>
+
+</div>
+</div>
+</div>
+
+<div style="order: {{=(5 if request.args and request.args[0]=='site' else 2)}};">
+<div>
+<h3 id = "useterms">Data Protection and Privacy policy</h3>
+<p>By using this website you acknowledge that you have read the terms of this Data Protection and Privacy Policy and that you consent to the collection of information from you and use of such information as described in this policy.</p>
+
+<p>This website is operated by the charity OneZoom. We will protect and keep confidential information collected from you as a result of use of this website.
+Links within this site to other websites are not covered by this Data Protection and Privacy Policy.</p>
+</div>
+<div class="uk-grid-small uk-text-small uk-child-width-1-2@m " uk-grid>
+<div class = "uk-padding uk-padding-remove-top">
+
+<h4>Personal data that we collect from you and where it’s collected from</h4>
+
+<h5>Internet Protocol address and session information</h5>
+
+<img class="lft_edge" src="{{=URL('static','images/leaves/Lpic2.png')}}" />
+
+<p>We log users’ Internet Protocol addresses (IP address, a technical standard which allows data to be transmitted between two devices), which are automatically recognised by the webserver (which delivers web pages to a computer, in response to requests from a browser), and session information such as the duration of the visit and the type of browser used.</p>
+
+<h5>Any data that you send to us by e-mail</h5>
+
+<p>Any personal information you choose to send us by e-mail will also be stored by us and handled under the terms of this privacy policy.</p>
+
+
+<h5>Data entered by you into our sponsorship form that is required before the form can be submitted</h5>
+
+<ul>
+<li>Your requested sponsorship text (this consists of the contents of ‘sponsorship text’ and ‘extra text’ as well as whether the sponsorship is ‘by’ you or ‘for’ someone else).</li>
+<li>The species you associated this text with.</li>
+<li>Whether or not you agreed to gift aid your donation (UK taxpayers only, the default is state is not agreeing to gift aid).</li>
+<li>Whether you wish to be acknowledged on the donations page as well as on the tree (the default is to be acknowledged in both places).</li>
+</ul>
+
+<h5>Data entered by you into our sponsorship form that is optional</h5>
+
+<ul>
+<li>The image you chose to associate with the sponsored leaf.</li>
+<li>Your title and full name (compulsory if you agreed to gift aid).</li>
+<li>The twitter name you entered into the form.</li>
+<li>Your e-mail address.</li>
+<li>Your preferences regarding receiving e-mails from us (the default state is not to receive e-mails apart from those directly relating to your donation and sponsorship).</li>
+<li>Any extra donation amount you opted to give beyond the minimum donation necessary for the leaf.</li>
+<li>Any extra message you wrote to us in the sponsor leaf form.</li>
+</ul>
+
+<h5>Data stored by us alongside your sponsorship when you submit the sponsorship form</h5>
+<ul>
+<li>The date and time the reservation was made.</li>
+<li>A random reference code allocated to you when you first visited the page - you will see this number as your ‘reservation code’ in correspondence.</li>
+<li>The default language of your internet browser.</li>
+<li>The minimum expected donation for sponsorship of this leaf.</li>
+<li>The duration of the sponsorship (usually 4 years).</li>
+<li>The name of a OneZoom collaborator if you sponsored through them, and the proportion of the sponsorship money going to them.</li>
+</ul>
+
+<h5>Data collected by us from PayPal if you proceed to make a donation for leaf sponsorship</h5>
+
+<ul>
+<li>A unique transaction code generated by PayPal.</li>
+<li>The e-mail address associated with your PayPal account.</li>
+<li>The name associated with your PayPal account.</li>
+<li>The town and country part of the address associated with your PayPal account.</li>
+<li>The date and time of sale.</li>
+<li>The amount you actually paid.</li>
+<li>Your full address (we record this only if you agreed to gift aid your donation).</li>
+</ul>
+
+<p>Note that details of your bank accounts and bank cards used through PayPal are never revealed to OneZoom. Please refer to your user agreement with PayPal for further information.</p>
+
+<h5>Data stored by us alongside your sponsorship data during the process of verifying your sponsorship and making it live</h5>
+
+<ul>
+<li>The agreed sponsorship text (this would be different from your requested sponsorship text in cases where we discuss a change to the text with you).</li>
+<li>The date and time your text was verified and your sponsored leaf was publicly viewable.</li>
+<li>Internal comments made by us associated with admin of your sponsorship.</li>
+<li>Whether the sponsored leaf is active or not.</li>
+</ul>
+
+<h5>Data stored by us from users of the OneZoom APIs by private API key</h5>
+<ul>
+<li>The number of calls made to the API using this API key.</li>
+<li>The number of taxa requested per API call (there may be multiple taxa per call).</li>
+<li>The number of returned data points (there may be several for all taxa, for example if a key is used to request the popularity of the top 20 mammals).</li>
+</ul>
+
+<h5>Data stored by us from users of the OneZoom embedded widget feature</h5>
+<ul>
+<li>Your e-mail.</li>
+<li>A unique code for recognising use of our tree of life explorer through individual widgets.</li>
+</ul>
+
+<h4>Where your personal data is stored</h4>
+
+<p>All personal data (except that sent by e-mail to us) is stored on our webservers in London and their associated backups.</p>
+
+<p>All data sent to us by e-mail is stored by Google and duplicated on personal mail programs of trusted members of our team.</p>
+
+</div>
+<div class = "uk-padding uk-padding-remove-top">
+
+
+
+<h4>How personal data is used and shared with others</h4>
+
+<h5>If required by law</h5>
+
+<p>We may disclose some or all of the information collected from you if required to do so by law or other legally binding obligation.</p>
+
+<h5>On sponsored leaves and donor pages</h5>
+
+<ul>
+
+<li>Your sponsorship text, or an edited version of it, may be publicly visible on our {{=A('tree of life', _href=URL('default','life', extension=False))}} and related resources, on our {{=A('donor page', _href=URL('default','donor_list', extension=False))}}, and on other similar resources connected with OneZoom.</li>
+
+<li>The minimum donation amount required to sponsor each leaf is public knowledge. It may therefore be possible for others to infer the approximate amount you have donated to OneZoom by looking at your sponsorships.</li>
+
+<li>Should the text you entered be deemed inappropriate and we are unable to contact you, we will use the first and last name you have provided to us, as well as your country as sponsorship text on your leaf of the tree.</li>
+
+<li>By keeping the “credit me on the OneZoom donor page” box checked during sponsorship, your  full name and title (which may be different from your sponsorship text) may be publicly visible on our donor page. You may appear here in a category based on the size of your donation. The same information will also be used to provide you with a bespoke donor page which is similar to our main donor page but lists only the leaves that have been sponsored by you.</li>
+
+</ul>
+
+<h5>Twitter and e-mail</h5>
+
+<ul>
+
+<li>Your twitter name will be used to tweet a public note of thanks to you when your sponsored leaf goes live on the tree.</li>
+
+<li>Your e-mail(s) will be used to initially thank you for your sponsorship, provide you with links to your sponsored leaf, and for any communication related directly to your sponsorship.</li>
+
+<li>If you agreed by ticking the box, we will also use your e-mail to send you occasional updates about OneZoom.</li>
+
+</ul>
+
+<h5>Gift aid</h5>
+
+<p>If you agreed to gift aid, your full name, title and address will be used by us to reclaim tax on your donation from the UK government.</p>
+
+<p>Some sponsorships also include a donation to one of our partner organisations, which is highlighted clearly on the sponsorship form you filled in in.  In such cases, if you agree to gift aid and the collaborative organisation is based in the UK and qualifies to receive payments through gift aid, then we will share your full name, title and address with the collaborative organisation, who will only be entitled to use that information for the purposes of gift aid reclaim.</p>
+
+<h5>Quotes and endorsements</h5>
+
+<p>We keep a record of quotes and endorsements for OneZoom.  If you have e-mailed us text that we wish to use for this purpose we will write to request your permission separately. Quotes and endorsements once agreed become visible to the public and should be considered under a creative commons attribution license.</p>
+
+<h5>Internet Protocol address and session information</h5>
+
+<p>This information is only used for system administration of the website and to compile statistics which we use to review use of the website.</p>
+
+<h4>Your rights regarding your personal data stored by us</h4>
+
+<ol>
+
+<li>You can request a copy of any of your personal data held by us.</li>
+
+<li>You can request corrections to any of your personal data held by us. We agree honour these requests, however, changes to your sponsorship text must still be deemed appropriate for public viewing according to our terms of leaf sponsorship.</li>
+
+<li>You can retract your gift aid statement, or request corrections to the data associated with that.</li>
+
+<img class="rgt_edge" src="{{=URL('static','images/leaves/Rpic3.png')}}" />
+
+<li>You can request deletion of all your personal data, or any part of it. If you request deletion of your sponsorship data then your name will no longer appear on the tree as a sponsor, or on our donor page, and the leaf you sponsored will become available for sponsorship again.</li>
+
+<li>If you sponsored a leaf for another person, and they request their name to be removed from the leaf, we will do so. You will then have the opportunity to choose an alternative sponsorship text for your leaf.</li>
+
+<li>Data that has been deleted from primary use may still persist in backups.</li>
+
+<li>You can request to alter your subscription to receiving e-mail updates from us (note that the default state is to be unsubscribed).</li>
+
+<li>We will still e-mail unsubscribed users if something arises specific to their sponsorship, for example if their sponsorship is about to expire. To receive opt out of even these e-mails please write to request removal of your e-mail address from our database altogether. Note that this will mean you will no receive any notifications about your sponsored leaves and they will eventually expire unless you take the initiative to get back in contact with us.</li>
+
+<li>We will not pass your e-mail address on to any third parties.</li>
+
+<li>To make requests relating to your personal data, you must e-mail us using an e-mail address we have on file as being associated with your data, provide us with a unique reference number associated with your sponsorship, or use some other reasonable method to prove your identity so that we know it’s definitely you.</li>
+
+<li>We cannot guarantee the confidentiality of any messages transmitted between you and us via e-mail as these are potentially accessible by the public. We will not be liable to you or anyone else for any loss in connection with any email message sent by you to us or by us to you.</li>
+
+</ol>
+
+</div>
+</div>
+</div>
+
+<div style="order: {{=(3 if request.args and request.args[0]=='site' else 5)}};">
+<div intro">
+<h3 id = "useterms">Use of the OneZoom popularity index and other APIs</h3>
+<p>We provide a range of derived data products for use by third parties via APIs. We provide a popularity index for all species of life based on page size and recent visiting statistics from taxon pages on the English language Wikipedia. We also provide vernacular names, ID mapping between a range of public databases and representative sets of images for higher taxa. Reuse of this data is subject to the following conditions.</p>
+</div>
+<div class="uk-grid-small uk-text-small uk-child-width-1-2@m " uk-grid>
+<div class = "uk-padding uk-padding-remove-top">
+<ul>
+<li>The popularity data should be referred to as "OneZoom popularity index" and representative images should be referred to as "OneZoom representative images"
+<li>Methods sections of published work should state that the data was acquired via the OneZoom API, incorporate a link to www.onezoom.org and include the date(s) accessed unless you access the API in real time.
+<li> Published work using the OneZoom API should cite <a href="https://www.biorxiv.org/content/10.1101/2020.10.14.323055v1">"Dynamic visualisation of million-tip trees: the OneZoom project" Yan Wong, James Rosindell (2020)bioRxiv 2020.10.14.323055; doi: https://doi.org/10.1101/2020.10.14.323055</a>
+
+
+</li>
+<li>It is our intention to formally publish the preprint in a peer reviewed scientific journal. Please check back here for information on citing this before returning final versions for scientific publications using our popularity index.</li>
+
+
+
+</ul>
+</div>
+<div class = "uk-padding uk-padding-remove-top">
+<ul>
+<li>Access to our data via public key API is subject to restrictions and requests to the API may be denied at peak times or if the service is abused.</li>
+<li>Please download the complete dataset instead of using the API if you require the full set of popularity information.</li>
+
+<img class="rgt_edge" src="{{=URL('static','images/leaves/Rpic4.png')}}" />
+<li>Access to our private key API is available on request and permits larger calls than our public key API.</li>
+
+<li>We collect data from private key uses of our API, this is handled in accordance with our Data Protection and Privacy Policy.</li>
+
+</ul>
+
+
+
+</div>
+</div>
+</div>
+
+
+</div>
+</div>

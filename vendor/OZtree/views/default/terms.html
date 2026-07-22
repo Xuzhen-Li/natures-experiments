@@ -1,0 +1,14 @@
+{{response.title=base_title + ': ' + T('Terms and conditions')}}
+{{response.files.append(URL('static', 'css/content_pages.css'))}}
+{{response.files.append(URL('static', 'css/OZ_shared.css'))}}
+{{extend ('popup.html' if 'popup' in request.vars else 'uikit_layout.html')}}
+
+{{block masthead}}
+<div class="home-heading uk-text-center uk-padding-small">
+    <h1>Terms and conditions</h1>
+</div>
+{{end block}}
+
+<div class = "uk-padding">
+    {{include 'default/terms.load'}}
+</div>

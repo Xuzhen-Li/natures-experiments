@@ -1,0 +1,9 @@
+{{response.title=base_title + ': ' + T('Text tree')}}
+{{response.files.append(URL('static', 'OZSite/life_text.css'))}}
+{{extend ('popup.html' if 'popup' in request.vars else 'layout.html')}}
+<div class="row-fluid text_tree">
+    <div class="col-md-12">
+<!-- see http://odyniec.net/articles/turning-lists-into-trees/ -->
+{{include 'treeviewer/life_text.load'}}
+    </div>
+</div>

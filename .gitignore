@@ -17,3 +17,18 @@ venv/
 references/*.pdf
 references/*.epub
 references/*.mobi
+
+# --- OneZoom local mirror: regenerable / huge binaries (kept on disk, not in git) ---
+# Full metadata DB (~560MB) — rebuild with localdb/crawl.py
+vendor/OZtree/localdb/oz.sqlite
+vendor/OZtree/localdb/oz.sqlite-wal
+vendor/OZtree/localdb/oz.sqlite-shm
+vendor/OZtree/localdb/*.part
+vendor/OZtree/localdb/__pycache__/
+# Crawl runtime state / logs
+vendor/OZtree/localdb/crawl_progress.*.json
+vendor/OZtree/localdb/*.log
+# Downloaded thumbnails (~0.53GB) — rebuild with localdb/crawl_images.py
+vendor/OZtree/static/FinalOutputs/img/
+# npm deps — reinstall with `npm ci`
+vendor/OZtree/node_modules/

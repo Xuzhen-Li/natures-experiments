@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>OneZoom (local build)</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #fff; }
+  #OneZoomCanvasID { display: block; width: 100vw; height: 100vh; touch-action: none; }
+  #UI { position: absolute; inset: 0; pointer-events: none; }
+  #hud {
+    position: absolute; top: 10px; left: 10px; z-index: 10;
+    font: 13px/1.4 -apple-system, system-ui, sans-serif; color: #4a3b28;
+    background: rgba(255,255,255,.85); border: 1px solid #d8cbb0;
+    border-radius: 8px; padding: 8px 12px; pointer-events: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+  }
+  #hud b { color: #6b5636; }
+  #loading { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+    font: 15px system-ui; color: #8a7550; z-index: 5; }
+</style>
+</head>
+<body>
+  <div id="loading">Loading OneZoom tree…</div>
+  <div id="diag" style="position:absolute;left:10px;bottom:10px;z-index:99;max-width:80vw;
+    font:12px/1.4 ui-monospace,Menlo,monospace;color:#333;background:rgba(255,240,220,.95);
+    border:1px solid #d8b98a;border-radius:6px;padding:8px 10px;white-space:pre-wrap;
+    max-height:40vh;overflow:auto;display:none;"></div>
+  <script>
+  (function(){
+    var box=document.getElementById('diag');
+    function log(m){ box.style.display='block'; box.textContent += m + "\n"; }
+    window.__diag=log;
+    window.addEventListener('error', function(e){
+      log('❌ JS 错误: ' + (e.message||e.error) + (e.filename? ('  @'+e.filename.split('/').pop()+':'+e.lineno):'')); });
+    window.addEventListener('unhandledrejection', function(e){
+      log('❌ Promise 失败: ' + (e.reason && (e.reason.message||e.reason))); });
+    log('① 页面已加载, 等待脚本…');
+  })();
+  </script>
+  <canvas id="OneZoomCanvasID" tabindex="1"></canvas>
+  <div id="UI"></div>
+  <div id="hud">
+    <div><b>OneZoom</b> — 本地引擎 + 官方数据 (v29194525)</div>
+    <div>滚轮缩放 · 拖拽平移 · 双击进入</div>
+  </div>
+
+  <!-- jQuery is an external in the webpack build; served locally (no CDN, works offline) -->
+  <script src="static/js/jquery.min.js"></script>
+  <!-- OZstrings: UI text + geological period labels + IUCN labels (global the engine expects) -->
+  <script src="OZstrings.local.js"></script>
+  <!-- our locally-built OneZoom engine -->
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.b4988e1c50b1e406dcff.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.eb7299c1c1d664a6e37d.js"></script>
+
+  <script>
+  // Point the engine at OneZoom's live data + metadata API (tree version 29194525).
+  // Copied verbatim from https://www.onezoom.org/life so data & styling match exactly.
+  var OZ_VER = 29194525;
+  // Local SQLite-backed metadata API (localdb/oz_local_api.py on :8800).
+  // It serves node names/pics/vernaculars/IUCN from our own DB, fetching any
+  // miss from onezoom.org once and caching it. Set OZ_API to the onezoom.org
+  // URL to bypass the local DB.
+  var OZ_API = "http://127.0.0.1:8800/API";
+  // Serve thumbnails from our own static server once crawl_images.py has fetched
+  // them (into static/FinalOutputs/img/). Set IMAGES_LOCAL=false to fall back to
+  // onezoom.org while the image crawl is still filling in.
+  var IMAGES_LOCAL = true;
+  var IMG_BASE = IMAGES_LOCAL ? "http://127.0.0.1:8799" : "https://www.onezoom.org";
+  window.server_urls = {
+    data_path_pics: function (src, src_id, preferred_px, square) {
+      if (src === 'static') return IMG_BASE + "/OZtree/static/images/" + src_id;
+      return IMG_BASE + "/static/FinalOutputs/img/" + src + "/" +
+             src_id.toString().slice(-3) + "/" + src_id + ".jpg";
+    },
+    node_details_api:  OZ_API + "/node_details.json",
+    pinpoints_api:     OZ_API + "/pinpoints.json",
+    search_api:        OZ_API + "/search_node.json",
+    search_sponsor_api:"https://www.onezoom.org/API/search_for_sponsor.json",
+    image_details_api: OZ_API + "/image_details.json",
+    update_visit_count_api: OZ_API + "/update_visit_count.json",
+    tour_list_api:     "https://www.onezoom.org/tour/list.json",
+    tour_search_api:   "https://www.onezoom.org/tour/search.json",
+    // Topology + cut map are served LOCALLY (downloaded once) so first paint is instant.
+    // Only per-node metadata (names/images) still comes from the live /API below.
+    static_data_url_func: function (data_name) {
+      var tmpl = 'static/FinalOutputs/data/BASEBASE_' + OZ_VER + '.EXTEXT';
+      var p = data_name.split(".", 2);
+      return tmpl.replace("BASEBASE", p[0]).replace("EXTEXT", p[1]);
+    }
+  };
+
+  window.globals = { UI_callbacks: {} };
+  window.pagetitle_func = function (t) { return t ? 'OneZoom: ' + t : 'OneZoom'; };
+  window.tree_config = {};
+
+  if (typeof jQuery === 'undefined') { window.__diag('❌ jQuery 没加载'); }
+  else { window.__diag('② jQuery ✓  OZentry=' + (typeof OZentry) + '  OZui=' + (typeof OZui)); }
+  $(document).ready(function () {
+    window.__diag('③ 初始化引擎…');
+    window.onezoom = OZentry.default(
+      window.server_urls,
+      window.globals.UI_callbacks,
+      window.pagetitle_func,
+      'OneZoomCanvasID',
+      window.tree_config
+    );
+    window.onezoom.add_hook('on_tree_loaded', function () {
+      window.__diag('④ 树已加载 ✓');
+      var el = document.getElementById('loading');
+      if (el) el.remove();
+      setTimeout(function(){ var d=document.getElementById('diag'); if(d) d.style.display='none'; }, 2500);
+    });
+  });
+  </script>
+</body>
+</html>

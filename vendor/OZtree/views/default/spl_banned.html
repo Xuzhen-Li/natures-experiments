@@ -1,0 +1,18 @@
+{{
+    response.title=base_title + ': ' + T('specially reserved species')
+    response.files.append(URL('static', 'css/content_pages.css'))
+}}
+{{if is_testing: response.meta.viewfile, response.meta.date_accessed = response.view, request.now}}{{pass}}
+{{extend ('popup.html' if 'popup' in request.vars else 'uikit_layout.html')}}
+
+{{block masthead}}
+{{if 'popup' not in request.vars:}}
+<div class="home-heading uk-text-center uk-padding-small">
+  <h1>Leaf sponsorship</h1>
+</div>
+{{pass}}
+{{end block}}
+<h2>{{=T('Unavailable for online sponsorship')}}</h2>
+<p>{{=T('Sorry, you cannot sponsor this particular leaf using the online form, but you may still be able to get it.')}}</p>
+<p>{{# Make all internal URLs absolute so they get culled when sandboxing
+         =XML(T('Please %s if you would like to discuss sponsorship of this leaf, %s.') % (A(T('contact OneZoom'), _href="mailto:mail@onezoom.org"), A(T('or make another choice'), _href=URL('default','sponsor.html', scheme=True, host=True))))}}</p>

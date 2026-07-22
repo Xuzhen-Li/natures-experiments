@@ -1,0 +1,510 @@
+/* UIkit-skin scss file for OneZoom. Author: Yan Wong for OneZoom CIO. License: MIT */
+@import "colour_scheme.scss";
+@import "ui_widgets.scss";
+@import "search_ui.scss";
+@import "tour.scss";
+
+html {
+    background: none;
+}
+
+h2 {
+    /* e.g. in the info boxes */
+    font-size: 1.25rem;
+}
+
+body.tree-viewer {
+    height: 100vh; /* needed to stop control buttons disappearing on opening popup */
+    width: 100vw;
+    overflow:hidden; /* needed to force iframe scolling on safari */
+
+    #OneZoomCanvasID, .background-layer, #UI {
+        z-index: 1;
+        position: fixed;
+        top: 0px;
+        right: 0px;
+        width: 100%;
+        height: 100%;
+    }
+
+    #UI {
+        z-index: 200; /* overlay the canvas & tour UI with the UI */
+        height: 0; /* UI layer can't cover page, then we can't interact with canvas */
+    }
+}
+#OneZoomCanvasID {
+    image-rendering: optimizeSpeed;
+    image-rendering:-o-crisp-edges;
+    image-rendering:-webkit-optimize-contrast;
+    -ms-interpolation-mode: nearest-neighbor;
+
+    touch-action: none; /* Don't let browser zoom canvas, we handle these events */
+}
+
+#UI #loading_spinner {
+  display: none;
+}
+body.loading #UI #loading_spinner {
+  display: block;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  /* NB: spinner is 90px wide, center it */
+  margin: -45px 0 0 -45px;
+}
+
+#UI {
+  .ui-topleft, .ui-topright, .ui-bottomleft, .ui-bottomright {
+    margin: 0.5rem;
+  }
+  .ui-topleft {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin-right: 0;
+  }
+  .ui-topright {
+    float: right;
+    margin-left: 0;
+  }
+  .ui-bottomleft {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    margin-right: 0;
+  }
+  .ui-bottomright {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin-left: 0;
+  }
+}
+
+.logo {
+    float: left;
+    img {
+      height: 2rem;
+    }
+    > a { opacity: 0.55; }
+    > a:hover { opacity: 1; }
+}
+
+/* Scale icons with font, so MD display enlarges */
+#advanced_search_button {
+    width: 2rem; height: 2rem;
+    svg {
+        width: 1.25rem; height: 1.25rem;
+    }
+}
+#searchboxes .remove-searchbox svg, .searchbox .main-icon svg,
+#common_ancestor_button svg, #add_searchbox svg {
+    width: 1rem; height: 1rem;
+}
+
+.ui-controls {
+    border: 1px solid $oz_border_def;
+    border-radius: 5px; 
+    overflow: hidden; /* icons shouldn't sprawl over our corners */
+    background-color: white;
+    margin-top: 0.5em;
+
+    /* Hide labels, show them on a big screen & when not explicitly hidden */
+    > li > .button-label { display: none; }
+    @media screen and (min-width: 640px) {
+        &:not(.button-label-hidden) > li {
+            > .icon-container:not(:only-child) {
+                border-right: 1px solid $oz_border_def;
+            }
+            > .button-label {
+                display: inline-block;
+                line-height: 2.2rem;
+                padding-left: 1rem;
+                vertical-align:top;
+                width: 5.5rem;
+            }
+        }
+    }
+}
+.ui-controls a:hover {text-decoration:none}
+.ui-controls > li:not(.drawer) {
+    &:not(:first-child) .icon-container { border-top: 1px solid $oz_green_fg; }
+    &:not(:first-child) .button-label { border-top: 1px solid $oz_border_def; }
+
+    padding:0;
+    margin:0;
+    position: relative;
+
+    .icon-container {
+        display: inline-block;
+        background-color: $oz_dark_bg;
+        color: $oz_green_fg;
+        > a:hover { color: lighten($oz_green_fg, 30%) }
+
+        > a {
+            display: inline-block;
+            padding:0.5rem 0.1rem;
+            width: 2rem;
+            text-align: center;
+            > svg {
+                width: 1.25rem;
+                height:1.25rem;
+            }
+        }
+    }
+}
+
+.ui-controls {
+    transition: border-bottom-right-radius 0.5s;
+}
+.ui-controls.open-drawer:not(.button-label-hidden) {
+    @media screen and (min-width: 640px) {
+        border-bottom-right-radius: 20px;
+        > li.drawer { border-bottom-right-radius: 18px; }
+    }
+
+    > li.drawer {
+        height: 2rem;
+    }
+}
+.ui-controls.button-label-hidden li.drawer {
+    /* Hide drawer if button-labels are hidden */
+    display: none;
+}
+.ui-controls > li.drawer {
+    padding: 0;
+    overflow: hidden;
+
+    background-color: $oz_dark_bg;
+    color: $oz_green_fg;
+    a {
+        color: inherit;
+        &:hover { color: lighten($oz_green_fg, 30%); }
+    }
+
+    a {
+        display: block;
+        padding: 0 1rem;
+        border-top: 1px solid $oz_green_fg;
+        text-align: center;
+    }
+
+    /* Open on-demand */
+    height: 0;
+    transition: height 0.5s;
+    a { line-height: 2rem; }
+
+    /* Disable drawers / tour-teasers on small screens */
+    @media screen and (max-width: 640px) {
+        display: none;
+    }
+}
+    
+[uk-dropdown] {
+    /* make sure dropdowns always fit in the viewport, but don't cover header (or possibly get lost under Safari URL bar) */
+    max-height: calc(100vh - 8rem);
+    overflow-y: auto;
+}
+
+.ui-controls #singleInfoButton {
+    display:none;
+}
+
+/* Hide hide/show control button, how to use button, tour button, etc */
+.ui-controls #showControlsButton,
+.ui-controls #hideControlsButton,
+.ui-controls #howToUseButton,
+.ui-controls #tourButton
+{
+    display: none;
+}
+/* hide any "expert-mode" buttons */
+.ui-controls #screenshotButton, 
+.ui-controls #highlightsEditorButton
+{
+    display: none;
+}
+
+/* Toggle show/hide buttons if enabled */
+ul.ui-controls.button-label-hidden {
+    #showControlsButton { display: block; }
+    #hideControlsButton { display: none; }
+}
+
+#locationDropdown {
+    font-size: small;
+    text-align: center;
+    padding:0;
+}
+
+
+#locationDropdown ol {
+    box-sizing: border-box;
+    list-style-type:none;
+    background-color: white;
+    margin:0;
+    padding:0;
+}
+#locationDropdown li {
+    margin:0;
+    padding:0;
+    text-align: center;    
+}
+#locationDropdown li {
+    border: 0 solid rgba(255, 255, 255, 0); /*  set to a percentage of 12 rem, e.g. */
+    border-top: 12px solid #DDDDDD;
+}
+#locationDropdown .toploc {
+    border-top:0;
+    background-color: #DDDDDD;
+}
+#locationDropdown .toploc a {
+    color: black;
+    border-color: #DDDDDD;
+}
+
+#locationDropdown li a {
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    padding-left: 0.5em;
+    padding-right: 0.5em;    
+    display:inline-block;
+    color: black;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px 0;
+    border-color: #F9F9F9;
+}
+
+#locationDropdown li a:hover {
+    border-color: black
+}
+
+#locationDropdown li a:first-letter {
+    text-transform:capitalize;
+}
+
+#locationDropdown, #locationDropdown ol, #locationDropdown ol li, #locationDropdown ol li a {
+    width:12rem;
+}
+
+#settingsDropdown {
+    text-align: left;
+    padding: 0.6rem 20px 0.6rem 0rem;
+    min-width: 14rem;
+}
+
+.uk-modal-body {
+    padding: 0 20px; /* no need for top/bottom padding */
+}
+
+#tours-modal .uk-modal-dialog,
+#imageinfo-modal .uk-modal-dialog {
+    height: 100%; /* make sure dialog is full height, even if iframe has not been loaded */
+    display: flex;
+    flex-flow: column;
+}
+
+#tours-modal .uk-modal-body,
+#imageinfo-modal .uk-modal-body {
+    flex: 1; /* fill remaining height */
+    display: flex; /* contents (e.g. iframe) should fill height too */
+}
+
+#tours-modal .uk-modal-header a.expand-tab,
+#imageinfo-modal .uk-modal-header a.expand-tab {
+    float: right;
+}
+
+#share-modal {
+    form {
+        position: relative; /* Contain input[type='submit'] */
+        > input[type='url'] {
+            border-radius: 1.5rem;
+        }
+        > input[type='submit'] {
+            position: absolute;
+            right: 2px;
+            top: 2px;
+            bottom: 2px;
+            padding: 0 1rem;
+        }
+    }
+}
+
+#external-modal .uk-modal-dialog {
+    height: 100%; /* always fill with the dialog */
+    width: 120em; //override the default max width of 1800px so it is wider but readable
+}
+
+#external-modal .external-content {
+    height: 100%;
+    display: flex;
+    flex-flow: column;
+}
+
+#external-modal .external-content .external-tabs {
+    box-sizing: border-box;
+    margin-top:0;
+    margin-bottom:0;
+    height: 2rem;
+    padding-right: 2rem; /* allow for the expand button */
+}
+#external-modal .external-content .external-tabs>li {
+    height:inherit;
+}
+#external-modal .external-content .external-tabs>li>a {
+    height:inherit;
+    box-sizing: border-box;
+    text-transform: none;
+}
+
+#external-modal .external-content .external-tabs img {
+    height: 1.5rem;
+    border: 0;
+    padding:0;
+    margin:0;
+}
+
+#external-modal .external-content .popup-container {
+    flex: 1;
+    display: flex;
+}
+
+#external-modal .external-content .popup-container > li {
+    flex: 1;
+}
+
+#external-modal .external-content .popup-container > li.uk-active {
+    display: flex; /* only set on the active item, otherwise we mess with uk kit tab showing/hiding */
+}
+
+.popup-content {
+    flex: 1;
+    padding: 0 0.75em;
+  	overflow-y: scroll;
+  	position: relative; /* needed for contents that themselves contain elements with position: absolute */
+}
+
+.popup-content.iframe-container {
+    padding: 3px;
+    display: flex;
+    overflow-y: auto; /* iframe should do the scrolling, but hidden causes iOS woe */
+    -webkit-overflow-scrolling: touch; /* see https://davidwalsh.name/scroll-iframes-ios */
+    overflow-y: hidden; /* Let the iframe do the scrolling */
+}
+
+.popup-content.iframe-container > iframe {
+    position: unset; /* Otherwise iOS doesn't scroll */
+    flex: 1;
+    min-width: 100%;
+    max-width: 100%; /* Don't let content bump iframe width over 100% */
+}
+
+.popup-content > footer {
+    padding: 0.5em;
+    border: 1px solid black;
+    text-align: center;
+    /* These are technically the same, but use both */
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    
+    -ms-word-break: break-all;
+    /* This is the dangerous one in WebKit, as it breaks things wherever */
+    word-break: break-all;
+    /* Instead use this non-standard one: */
+    word-break: break-word;
+    
+    /* Adds a hyphen where the word breaks, if supported (No Blink) */
+    -ms-hyphens: auto;
+    -moz-hyphens: auto;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+}
+
+.iframe-loading-info, .tab-loading-info {
+    position: absolute;
+    text-align: center;
+}
+
+iframe {
+    position: relative; /* required to make it a higher z-index thank the loading pics */
+}
+
+#external-modal .expand-tab {
+    a {
+        margin-right: 25px; /* Space for close button */
+        width: 15px;
+        height: 15px;
+        color: $oz_border_def;
+    }
+}
+
+.selectable {
+    user-select: text; 
+    -webkit-touch-callout: text;
+    -webkit-user-select: text;
+    -khtml-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+}
+
+/* responsive size changes */
+
+/* On small screens, shrink the top bar (e.g. logo and advanced search button) */    
+@media screen and (max-width: 800px) {
+    #external-modal .external-content .external-tabs::before {
+        left: 10px;
+    }
+    #external-modal .external-content .external-tabs {
+        margin-left: -10px;
+    }
+    #external-modal .external-content .external-tabs > li {
+        padding-left: 10px;
+    }
+}
+@media screen and (max-width: 640px) {
+    .logo img {
+        height: 1.5rem;
+    }
+}
+
+/* On tiny screens, shrink the search box */    
+@media screen and (max-width: 440px) {
+    #external-modal .external-content .external-tabs::before {
+        left: 2px;
+    }
+    #external-modal .external-content .external-tabs {
+        margin-left: -2px;
+    }
+    #external-modal .external-content .external-tabs > li {
+        padding-left: 2px;
+    }
+    #external-modal .external-content .external-tabs img {
+        height: 1.2rem;
+    }    
+}
+
+/* On miniscule screens, wrap the CA button */
+@media screen and (max-width: 490px) {
+    #external-modal .external-content .external-tabs::before {
+        left: 0px;
+    }
+    #external-modal .external-content .external-tabs {
+        margin-left: 0px;
+    }
+    #external-modal .external-content .external-tabs > li {
+        padding-left: 0px;
+    }
+    #external-modal .external-content .external-tabs img {
+        height: 1rem;
+    }    
+}
+
+/* on short screens (mobile landscape), kill the zoom buttons, on the assumption that users can pinch zoom */
+@media screen and (max-height: 360px) {
+    #inButton, #outButton {
+        display: None;
+    }
+}

@@ -66,38 +66,80 @@
   // Recursive polar placement: each node fans its children within an angular
   // wedge sized by sqrt(subtree tips); branch length shrinks with depth so
   // geometry compresses along branches (the self-similar OneZoom feel).
+  // slot positions filled center-out: rank 0 (biggest) -> middle slot,
+  // then alternating right/left. Returns res where res[rank] = slotIndex.
+  function centerOut(n) {
+    var mid = Math.floor((n - 1) / 2), res = [mid], used = {}, step = 1;
+    used[mid] = 1;
+    while (res.length < n) {
+      var right = mid + step, left = mid - step;
+      if (right < n && !used[right]) { res.push(right); used[right] = 1; }
+      if (left >= 0 && !used[left]) { res.push(left); used[left] = 1; }
+      step++;
+    }
+    return res;
+  }
+
   function layout(idx, opts) {
     opts = opts || {};
+    var shape = opts.shape || "spiral";   // spiral | fern | balanced
     var baseLen = opts.baseLen || 220;
     var shrink = opts.shrink || 0.82;    // branch-length decay per generation
     var maxSpread = (opts.maxSpread || 150) * Math.PI / 180;
     var rootSpread = (opts.rootSpread || 300) * Math.PI / 180;
     var byId = idx.byId, children = idx.children, tips = idx.tips;
 
-    // iterative DFS carrying (x, y, angle, length, spread)
+    // OneZoom-like coil: the biggest child continues near the parent heading;
+    // smaller children peel off to alternating sides within a shrinking wedge.
+    // Children are pre-sorted by label; re-sort by subtree size desc for layout,
+    // then interleave big->center, rest->outer, so the trunk flows and twigs fan.
     var stack = [{ id: idx.root, x: 0, y: 0, ang: -Math.PI / 2, len: baseLen, spread: rootSpread }];
     while (stack.length) {
       var s = stack.pop();
       var n = byId[s.id];
       n.x = s.x; n.y = s.y; n._ang = s.ang; n._len = s.len;
-      var kids = children[s.id] || [];
+      var kids = (children[s.id] || []);
       if (!kids.length) continue;
-      var weights = kids.map(function (c) { return Math.sqrt(tips[c] || 1); });
+      // order by subtree size desc so the biggest keeps the "trunk"
+      var ordered = kids.slice().sort(function (a, b) { return (tips[b] || 1) - (tips[a] || 1); });
+      var weights = ordered.map(function (c) { return Math.sqrt(tips[c] || 1); });
       var total = weights.reduce(function (a, b) { return a + b; }, 0) || 1;
-      var startA = s.ang - s.spread / 2;
-      for (var i = 0; i < kids.length; i++) {
-        var frac = weights[i] / total;
-        var wedge = s.spread * frac;
-        var dir = startA + wedge / 2;
-        // blend toward parent heading so single-child chains stay straight
-        if (kids.length === 1) dir = s.ang;
+      var slices = ordered.map(function (_, w) { return s.spread * (weights[w] / total); });
+
+      // build left->right sequence of {id, slice} per visualisation shape
+      var seq;
+      if (shape === "fern") {
+        // one-sided frond: biggest continues, rest peel to a single side
+        seq = ordered.map(function (id, w) { return { id: id, slice: slices[w] }; });
+      } else if (shape === "balanced") {
+        // symmetric dendrogram fan in original (label) order
+        var lab = kids.slice();
+        seq = lab.map(function (id) {
+          var w = ordered.indexOf(id);
+          return { id: id, slice: slices[w] };
+        });
+      } else {
+        // spiral (default): biggest in the centre, others alternate outward
+        var slotOrder = centerOut(ordered.length);
+        seq = new Array(ordered.length);
+        for (var r = 0; r < ordered.length; r++) seq[slotOrder[r]] = { id: ordered[r], slice: slices[r] };
+      }
+
+      // spiral adds a gentle constant twist per generation -> global coil
+      var coil = shape === "spiral" ? 0.16 : 0;
+      var baseAng = s.ang + coil;
+      var startA = (shape === "fern") ? baseAng : baseAng - s.spread / 2;
+      for (var i = 0; i < seq.length; i++) {
+        var it = seq[i];
+        var dir = startA + it.slice / 2;
+        if (seq.length === 1) dir = baseAng;
         var cx = s.x + Math.cos(dir) * s.len;
         var cy = s.y + Math.sin(dir) * s.len;
         stack.push({
-          id: kids[i], x: cx, y: cy, ang: dir, len: s.len * shrink,
-          spread: Math.min(wedge * 0.92, maxSpread)
+          id: it.id, x: cx, y: cy, ang: dir, len: s.len * shrink,
+          spread: Math.min(it.slice * 0.95, maxSpread)
         });
-        startA += wedge;
+        startA += it.slice;
       }
     }
 
@@ -141,6 +183,18 @@
     var THUMB_PX = 34;       // draw emblem/photo thumb above this
     var imgCache = {};
 
+    // OneZoom palette: white canvas, grey tapering branches, green leaf tips,
+    // large translucent "signpost" circles at major clades.
+    var BG = opts.bg || "#ffffff";
+    var BRANCH = opts.branch || "#9a9a9a";
+    var LEAF_OK = "#7cb342";     // green (least concern feel — our own, not IUCN data)
+    var LEAF_ALT = "#c56b3a";    // extinct / no-data warm
+    var SIGN_FILL = "rgba(140,140,140,0.30)";
+    var SIGN_TEXT = "#4a4a4a";
+    var TEXT_INK = opts.textInk || "#3a3a3a";
+    var TEXT_HALO = opts.textHalo || "rgba(255,255,255,0.92)";
+    function ringColor(n) { return n.color || "#8a8a8a"; }
+
     function resize() {
       var w = canvas.clientWidth || canvas.parentNode.clientWidth || 900;
       var h = canvas.clientHeight || canvas.parentNode.clientHeight || 600;
@@ -173,7 +227,7 @@
       return null;
     }
 
-    function nodeColor(n) { return n.color || "#8aa0b8"; }
+    function nodeColor(n) { return n.color || (n.extinct ? "#a98d5e" : "#6f9e5a"); }
 
     // recursive draw with frustum cull + semantic LOD
     function drawSubtree(id) {
@@ -186,90 +240,141 @@
 
       var kids = idx.children[id] || [];
 
-      // subtree too small on screen -> single cluster dot, stop descending
-      if (srad < CLUSTER_PX || !kids.length) {
+      // internal subtree too small on screen -> single cluster dot, stop descending
+      if (kids.length && srad < CLUSTER_PX) {
         var lit = hoverPath[id] || selected === id;
         ctx.beginPath();
-        var r = kids.length ? Math.min(4, 1.5 + srad * 0.15) : 2.4;
-        ctx.arc(cx, cy, r, 0, 6.2832);
-        ctx.fillStyle = lit ? "#ffe9a8" : nodeColor(n);
-        ctx.globalAlpha = kids.length ? 0.8 : 0.95;
+        ctx.arc(cx, cy, Math.min(4, 1.5 + srad * 0.15), 0, 6.2832);
+        ctx.fillStyle = lit ? "#e0a838" : nodeColor(n);
+        ctx.globalAlpha = 0.85;
         ctx.fill();
         ctx.globalAlpha = 1;
         return;
       }
+      // leaves fall through: no children loops run, drawMarker renders the disc
 
-      // draw branches to children, then recurse
+      // draw tapered limbs to children, then recurse, then this node's marker
+      var pw = branchWidth(id);
       for (var i = 0; i < kids.length; i++) {
         var c = idx.byId[kids[i]];
-        var lit = hoverPath[kids[i]];
-        drawBranch(cx, cy, sx(c.x), sy(c.y), lit, idx.tips[kids[i]] || 1);
+        drawBranch(cx, cy, sx(c.x), sy(c.y), hoverPath[kids[i]], pw, branchWidth(kids[i]));
       }
       for (var j = 0; j < kids.length; j++) drawSubtree(kids[j]);
 
       drawMarker(id, cx, cy, n);
     }
 
-    function drawBranch(x0, y0, x1, y1, lit, tipCount) {
-      var w = Math.max(0.6, Math.min(4, Math.log(tipCount + 1) * 0.9));
+    // trunk width (screen px) from subtree size — thick near root, thin at twigs
+    function branchWidth(id) {
+      var base = Math.max(0.5, Math.min(24, Math.log((idx.tips[id] || 1) + 1) * 1.8));
+      return base * Math.min(1.5, Math.max(0.4, T.k * 4));
+    }
+
+    // filled tapering quad = organic tree limb (OneZoom look)
+    function drawBranch(x0, y0, x1, y1, lit, w0, w1) {
+      var dx = x1 - x0, dy = y1 - y0, len = Math.hypot(dx, dy) || 1;
+      var nx = -dy / len, ny = dx / len, h0 = w0 / 2, h1 = Math.max(0.4, w1 / 2);
       ctx.beginPath();
-      ctx.moveTo(x0, y0);
-      var mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
-      // slight perpendicular bow for an organic branch
-      ctx.quadraticCurveTo(mx, my, x1, y1);
-      ctx.strokeStyle = lit ? "#ffe9a8" : "#6b5a34";
-      ctx.globalAlpha = lit ? 1 : 0.55;
-      ctx.lineWidth = w;
-      ctx.stroke();
-      ctx.globalAlpha = 1;
+      ctx.moveTo(x0 + nx * h0, y0 + ny * h0);
+      ctx.lineTo(x1 + nx * h1, y1 + ny * h1);
+      ctx.lineTo(x1 - nx * h1, y1 - ny * h1);
+      ctx.lineTo(x0 - nx * h0, y0 - ny * h0);
+      ctx.closePath();
+      ctx.fillStyle = lit ? "#e0a838" : BRANCH;
+      ctx.fill();
+    }
+
+    // green leaf glyph (teardrop with midrib) angled along the branch heading
+    function drawLeaf(cx, cy, ang, size, col, lit) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(ang);
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.bezierCurveTo(size * 0.6, -size * 0.5, size * 1.1, -size * 0.15, size * 1.35, 0);
+      ctx.bezierCurveTo(size * 1.1, size * 0.15, size * 0.6, size * 0.5, 0, 0);
+      ctx.closePath();
+      ctx.fillStyle = lit ? "#a5d66a" : col;
+      ctx.fill();
+      ctx.strokeStyle = "rgba(60,90,30,.45)"; ctx.lineWidth = 0.8; ctx.stroke();
+      // midrib
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(size * 1.25, 0);
+      ctx.strokeStyle = "rgba(60,90,30,.5)"; ctx.lineWidth = 0.7; ctx.stroke();
+      ctx.restore();
     }
 
     function drawMarker(id, cx, cy, n) {
-      var localLen = (n._len || 0) * T.k;    // spacing available around this node
+      var localLen = (n._len || 0) * T.k;
       var lit = hoverPath[id] || selected === id;
-      var thumb = n.thumb;
-      var showThumb = thumb && localLen > THUMB_PX;
+      var isLeaf = !(idx.children[id] || []).length;
+      var showThumb = n.thumb && localLen > THUMB_PX;
 
-      if (showThumb) {
-        var img = getImg(thumb);
-        var R = Math.max(10, Math.min(26, localLen * 0.4));
-        ctx.save();
-        ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.closePath();
-        ctx.fillStyle = "#161009"; ctx.fill();
-        if (img) {
-          ctx.clip();
-          ctx.imageSmoothingEnabled = false;   // crisp pixel emblems
-          ctx.drawImage(img, cx - R, cy - R, R * 2, R * 2);
+      if (isLeaf) {
+        if (showThumb) {
+          var img = getImg(n.thumb);
+          var R = Math.max(10, Math.min(30, localLen * 0.42));
+          ctx.beginPath(); ctx.arc(cx, cy, R + 2.5, 0, 6.2832);
+          ctx.fillStyle = lit ? "#a5d66a" : ringColor(n); ctx.fill();
+          ctx.save();
+          ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.closePath();
+          ctx.fillStyle = "#fff"; ctx.fill();
+          if (img) { ctx.clip(); ctx.imageSmoothingEnabled = false; ctx.drawImage(img, cx - R, cy - R, R * 2, R * 2); }
+          ctx.restore();
+        } else {
+          // green leaf tip (OneZoom signature)
+          var lz = Math.max(3, Math.min(15, localLen * 0.5));
+          var col = n.extinct ? LEAF_ALT : (n.color || LEAF_OK);
+          drawLeaf(cx, cy, (n._ang || 0), lz, col, lit);
         }
-        ctx.restore();
-        ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832);
-        ctx.strokeStyle = lit ? "#ffe9a8" : "#c9a86a";
-        ctx.lineWidth = lit ? 2.4 : 1.4; ctx.stroke();
       } else {
-        var rr = 3 + Math.min(6, Math.log((idx.tips[id] || 1) + 1) * 1.1);
-        ctx.beginPath(); ctx.arc(cx, cy, rr, 0, 6.2832);
-        ctx.fillStyle = lit ? "#ffe9a8" : nodeColor(n);
-        ctx.fill();
-        ctx.strokeStyle = "#f0d090"; ctx.lineWidth = lit ? 1.8 : 0.9; ctx.stroke();
+        // interior node: signpost circle when it has real screen presence
+        var sr = Math.min((idx.brad[id] || 0) * T.k * 0.42, localLen * 1.1);
+        if (sr > 26) {
+          ctx.beginPath(); ctx.arc(cx, cy, sr, 0, 6.2832);
+          ctx.fillStyle = lit ? "rgba(224,168,56,0.22)" : SIGN_FILL;
+          ctx.fill();
+          var label = n.label_zh || n.label_en || "";
+          if (label) {
+            var fs = Math.max(11, Math.min(26, sr * 0.3));
+            ctx.font = "600 " + fs + "px 'Source Sans 3',sans-serif";
+            ctx.textAlign = "center"; ctx.textBaseline = "middle";
+            ctx.lineWidth = 3.5; ctx.strokeStyle = TEXT_HALO;
+            ctx.strokeText(label, cx, cy - fs * 0.3);
+            ctx.fillStyle = lit ? "#7a4a12" : SIGN_TEXT;
+            ctx.fillText(label, cx, cy - fs * 0.3);
+            var cnt = (idx.tips[id] || 1);
+            if (cnt > 1) {
+              ctx.font = Math.max(9, fs * 0.6) + "px 'Source Sans 3',sans-serif";
+              ctx.fillStyle = "#7a7a7a";
+              ctx.fillText(cnt.toLocaleString() + " 种", cx, cy + fs * 0.7);
+            }
+          }
+        } else if (localLen > 8) {
+          var rr = Math.max(1.5, Math.min(5, localLen * 0.14));
+          ctx.beginPath(); ctx.arc(cx, cy, rr, 0, 6.2832);
+          ctx.fillStyle = lit ? "#e0a838" : "#8a8a8a"; ctx.fill();
+        }
       }
 
-      var label = n.label_zh || n.label_en || "";
-      if (localLen > LABEL_PX && label) {
-        if (label.length > 12) label = label.slice(0, 11) + "…";
-        ctx.font = (lit ? "bold " : "") + Math.max(10, Math.min(15, localLen * 0.22)) + "px 'Source Sans 3',sans-serif";
-        ctx.textAlign = "center"; ctx.textBaseline = "middle";
-        var ty = cy - (showThumb ? Math.max(14, localLen * 0.5) : 12);
-        ctx.lineWidth = 3; ctx.strokeStyle = "rgba(8,6,3,0.85)";
-        ctx.strokeText(label, cx, ty);
-        ctx.fillStyle = lit ? "#fff3c8" : "#e8dcc0";
-        ctx.fillText(label, cx, ty);
+      // small leaf-label for tips (interior handled by signpost above)
+      if (isLeaf && !showThumb && localLen > LABEL_PX) {
+        var lbl = n.label_zh || n.label_en || "";
+        if (lbl) {
+          if (lbl.length > 12) lbl = lbl.slice(0, 11) + "…";
+          ctx.font = (lit ? "bold " : "") + Math.max(10, Math.min(15, localLen * 0.2)) + "px 'Source Sans 3',sans-serif";
+          ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          ctx.lineWidth = 3.2; ctx.strokeStyle = TEXT_HALO;
+          ctx.strokeText(lbl, cx, cy - 12);
+          ctx.fillStyle = lit ? "#4a7a1a" : TEXT_INK;
+          ctx.fillText(lbl, cx, cy - 12);
+        }
       }
     }
 
     function draw() {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W(), H());
-      ctx.fillStyle = opts.bg || "#0b0d12";
+      ctx.fillStyle = BG;
       ctx.fillRect(0, 0, W(), H());
       ctx.lineCap = "round"; ctx.lineJoin = "round";
       drawSubtree(idx.root);
