@@ -106,6 +106,12 @@ tar -xzf backups/img_YYYYMMDD.tar.gz -C ../static/FinalOutputs/
 - **2026-07-22** 4 分片全量抓取完成：2.21M 节点 + 2.228M 叶子，连续无缺口，560MB。
 - **2026-07-22** 缩略图全量下载：77,777 张 / 0.53GB，`local.html` 图片切本地 → **完全离线**。
 - **2026-07-22** git 存档点 `03eff0c`；生成压缩备份；清理垃圾（日志、探针 fixture、Finder 副本、141→6 个历史 tree 版本，data/ 159M→7.7M）。
+- **2026-07-22** 地球史整合（第一层：地质纪配色 + 信息面板）：
+  - `gen_geo_time.py`：从 `earth_timeline.json` 生成 `src/factory/geo_time.js`（ES 模块，供引擎/主题）+ `../geo_time.global.js`（浏览器全局，供 `local.html` 信息面板）。22 纪各配唯一 ICS 近似色。
+  - `src/themes/geo_time_theme.js` + `themes/index.js` 注册 `geo`/`geo_CBF`：按节点分化年代（`node.lengthbr` Ma → 纪）给枝/叶/折叠簇上色；末端枝继承父节点年代。`local.html` 默认开启，HUD 有「🌍 地质纪配色」开关（geo↔natural）。
+  - `button_manager.js`：`openLinkouts` 增传第三参 `node`（本地扩展，上游 web2py UI 忽略），使独立构建能直接读分化年代/名称。
+  - `local.html` 信息面板：点击类群 → 显示所属地质纪（色块+中英名）、起源年代→今、跨纪数（长寿支系，如 400 Ma 支跨 9 纪）、该纪环境复原图（`evo-art/` 软链到 `evo-novel/graph/web/img`）+ 中英环境描述。
+  - 单测：`test_factory_geo_time.js`（17）+ `test_themes_geo_time_theme.js`（7）+ 回归 `test_themes_color_theme.js`（5）= 29/29 通过。引擎二次构建 `OZentry.432858a0…`。
 
 ---
 

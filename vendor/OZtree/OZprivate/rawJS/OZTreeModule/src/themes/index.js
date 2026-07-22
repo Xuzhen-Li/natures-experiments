@@ -16,6 +16,11 @@ export {default as IUCN_CBF} from './IUCN_explicit_colour_blind_friendly';
 export {default as gencons} from './genetic_conservation_theme';
 export {default as gencons_CBF} from './genetic_conservation_theme';
 
+// Geological-time theme: colours branches/leaves by the geological period of
+// each node's date (see themes/geo_time_theme.js + factory/geo_time.js).
+export {default as geo} from './geo_time_theme';
+export {default as geo_CBF} from './geo_time_theme';
+
 // any themes ending in CBF are colour blind friendly themes
 // all themes should be matched with a CBF equivalent
 // otop is accessed from a different page where no CBF option is in the UI

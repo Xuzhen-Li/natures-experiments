@@ -18,6 +18,26 @@
   #hud b { color: #6b5636; }
   #loading { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
     font: 15px system-ui; color: #8a7550; z-index: 5; }
+  /* Enhanced info panel: geological context for the tapped taxon */
+  #info-panel {
+    position: absolute; top: 10px; right: 10px; z-index: 20; width: 300px;
+    max-height: calc(100vh - 20px); overflow: auto; display: none;
+    font: 13px/1.5 -apple-system, system-ui, sans-serif; color: #2b2b2b;
+    background: rgba(255,255,255,.96); border: 1px solid #d8cbb0;
+    border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.15); pointer-events: auto;
+  }
+  #info-panel .ip-head { padding: 10px 12px; border-bottom: 1px solid #eee; position: relative; }
+  #info-panel .ip-sci { font-weight: 600; font-size: 15px; }
+  #info-panel .ip-cn { color: #666; }
+  #info-panel .ip-close { position: absolute; top: 8px; right: 10px; cursor: pointer;
+    border: none; background: none; font-size: 18px; color: #999; line-height: 1; }
+  #info-panel .ip-period { padding: 8px 12px; display: flex; align-items: center; gap: 8px; }
+  #info-panel .ip-swatch { width: 16px; height: 16px; border-radius: 3px; flex: none; border: 1px solid rgba(0,0,0,.2); }
+  #info-panel .ip-span { padding: 0 12px 8px; color: #555; font-size: 12px; }
+  #info-panel .ip-img { width: 100%; display: block; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
+  #info-panel .ip-blurb { padding: 10px 12px; }
+  #info-panel .ip-blurb .en { color: #777; font-size: 12px; margin-top: 4px; }
+  #info-panel .ip-note { padding: 6px 12px 10px; color: #999; font-size: 11px; }
 </style>
 </head>
 <body>
@@ -40,18 +60,27 @@
   </script>
   <canvas id="OneZoomCanvasID" tabindex="1"></canvas>
   <div id="UI"></div>
+  <div id="info-panel"></div>
   <div id="hud">
     <div><b>OneZoom</b> — 本地引擎 + 官方数据 (v29194525)</div>
     <div>滚轮缩放 · 拖拽平移 · 双击进入</div>
+    <div style="margin-top:6px">
+      <button id="geo-toggle" type="button"
+        style="cursor:pointer;font-size:12px;padding:3px 8px;border-radius:4px;border:1px solid #888;background:#222;color:#eee">
+        🌍 地质纪配色: 开
+      </button>
+    </div>
   </div>
 
   <!-- jQuery is an external in the webpack build; served locally (no CDN, works offline) -->
   <script src="static/js/jquery.min.js"></script>
   <!-- OZstrings: UI text + geological period labels + IUCN labels (global the engine expects) -->
   <script src="OZstrings.local.js"></script>
+  <!-- Geological periods/eons + environment blurbs + reconstruction images (window.OZ_GEO) -->
+  <script src="geo_time.global.js"></script>
   <!-- our locally-built OneZoom engine -->
-  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.b4988e1c50b1e406dcff.js"></script>
-  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.eb7299c1c1d664a6e37d.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.432858a0ad687e794ddd.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.511a777da8847aa1634d.js"></script>
 
   <script>
   // Point the engine at OneZoom's live data + metadata API (tree version 29194525).
@@ -90,7 +119,87 @@
     }
   };
 
-  window.globals = { UI_callbacks: {} };
+  // ---- Enhanced info panel: geological context for the tapped taxon --------
+  // openLinkouts fires the instant a node/leaf is tapped (before any AJAX). We
+  // render our own panel from the tapped node's divergence date (node.lengthbr,
+  // in Ma) + window.OZ_GEO (periods/eons + environment blurbs + reconstruction
+  // images generated from earth_timeline.json).
+  function geoImgUrl(imgPath) {
+    // earth_timeline paths look like "img/maps/period-cambrian.png"; our static
+    // server exposes that dir via the evo-art symlink.
+    return imgPath ? 'evo-art/' + imgPath.replace(/^img\//, '') : '';
+  }
+  function periodsBetween(oldMa, youngMa) {
+    // list period objects a lineage crosses between two ages (old..young, Ma)
+    if (!window.OZ_GEO) return [];
+    var out = [];
+    window.OZ_GEO.data.periods.forEach(function (p) {
+      // overlap of [youngMa, oldMa] with [p.to_ma, p.from_ma]
+      if (p.from_ma > youngMa && p.to_ma < oldMa) out.push(p);
+    });
+    return out;
+  }
+  function nodeDateMa(node) {
+    if (node && node.lengthbr && node.lengthbr > 0) return node.lengthbr;
+    if (node && node.upnode && node.upnode.lengthbr > 0) return node.upnode.lengthbr;
+    return 0;
+  }
+  function showInfoPanel(node) {
+    var panel = document.getElementById('info-panel');
+    if (!panel || !node) return;
+    var sci = node.latin_name || '', cn = node.cname || '';
+    var ma = nodeDateMa(node);
+    var g = window.OZ_GEO ? window.OZ_GEO.geo_for_ma(ma) : null;
+    var isLeaf = node.is_leaf;
+
+    var html = '<div class="ip-head"><button class="ip-close" title="关闭">×</button>' +
+               '<div class="ip-sci">' + (sci || '(未命名支系)') + '</div>' +
+               (cn ? '<div class="ip-cn">' + cn + '</div>' : '') + '</div>';
+
+    if (g) {
+      html += '<div class="ip-period"><span class="ip-swatch" style="background:' + g.color + '"></span>' +
+              '<b>' + (g.name_zh || g.id) + '</b>&nbsp;<span style="color:#888">' + (g.name_en || '') + '</span></div>';
+    }
+    // Temporal span: origin (Ma) -> present, and periods crossed (long-lived lineages)
+    if (ma > 0) {
+      var crossed = periodsBetween(ma, 0);
+      var label = isLeaf ? '演化支存续' : '此支起源';
+      html += '<div class="ip-span">' + label + '：约 <b>' + (ma >= 10 ? Math.round(ma) : ma.toFixed(1)) +
+              ' Ma</b> 至今';
+      if (crossed.length > 1) {
+        html += '，跨越 <b>' + crossed.length + '</b> 个地质纪（' +
+                crossed.map(function (p) { return p.name_zh; }).join('→') + '）';
+      }
+      html += '</div>';
+    }
+    if (g && g.img) {
+      html += '<img class="ip-img" src="' + geoImgUrl(g.img) + '" alt="' + (g.name_zh || '') +
+              ' 环境复原" onerror="this.style.display=\'none\'">';
+    }
+    if (g && (g.blurb_zh || g.blurb_en)) {
+      html += '<div class="ip-blurb">' + (g.blurb_zh || '') +
+              (g.blurb_en ? '<div class="en">' + g.blurb_en + '</div>' : '') + '</div>';
+    }
+    html += '<div class="ip-note">环境复原为示意图，非古地理精确重建。</div>';
+
+    panel.innerHTML = html;
+    panel.style.display = 'block';
+    panel.querySelector('.ip-close').addEventListener('click', function () {
+      panel.style.display = 'none';
+    });
+  }
+
+  window.globals = { UI_callbacks: {
+    // data = ott (leaf) or OZid (node); type = 'ott' | 'OZid'; node = tapped midnode (local extension)
+    openLinkouts: function (data, type, node) { showInfoPanel(node); },
+    // Our local DB doesn't serve the web2py linkout tabs; the panel is complete
+    // already, so this is a no-op (stub URL returns [] to avoid the dev-error alert).
+    populateLinkouts: function () { },
+    closeAll: function () { var p = document.getElementById('info-panel'); if (p) p.style.display = 'none'; }
+  } };
+  // Point the engine's linkout URL funcs at a harmless stub (see populateLinkouts note above).
+  window.server_urls.OZ_node_json_url_func = function () { return 'linkouts.stub.json'; };
+  window.server_urls.OZ_leaf_json_url_func = function () { return 'linkouts.stub.json'; };
   window.pagetitle_func = function (t) { return t ? 'OneZoom: ' + t : 'OneZoom'; };
   window.tree_config = {};
 
@@ -110,6 +219,22 @@
       var el = document.getElementById('loading');
       if (el) el.remove();
       setTimeout(function(){ var d=document.getElementById('diag'); if(d) d.style.display='none'; }, 2500);
+
+      // Geological-time colour theme: branches/leaves coloured by the geological
+      // period of each node's date (see themes/geo_time_theme.js). On by default.
+      var GEO_ON = 'geo', GEO_OFF = 'natural';
+      function applyTheme(name) {
+        try { window.onezoom.controller.change_color_theme(name); }
+        catch (e) { window.__diag('⚠ 配色切换失败: ' + e.message); }
+      }
+      var geoOn = true;
+      applyTheme(GEO_ON);
+      var btn = document.getElementById('geo-toggle');
+      if (btn) btn.addEventListener('click', function () {
+        geoOn = !geoOn;
+        applyTheme(geoOn ? GEO_ON : GEO_OFF);
+        btn.textContent = '🌍 地质纪配色: ' + (geoOn ? '开' : '关');
+      });
     });
   });
   </script>

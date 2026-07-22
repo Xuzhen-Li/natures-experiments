@@ -81,8 +81,10 @@ export function click_on_button_cb(controller) {
       const is_ozid = global_button_action.action.endsWith("_node");
       const search_result = global_button_action.node ? try_make_search_result_for_node(global_button_action.node) : null;
 
-      // most internal nodes don't have an OTT, so node actions pass in the OneZoom ID
-      config.ui.openLinkouts(global_button_action.data, is_ozid ? 'OZid' : 'ott');
+      // most internal nodes don't have an OTT, so node actions pass in the OneZoom ID.
+      // Third arg (the tapped node) is a local extension so standalone builds can read
+      // its divergence date / names directly; the upstream web2py UI ignores it.
+      config.ui.openLinkouts(global_button_action.data, is_ozid ? 'OZid' : 'ott', global_button_action.node);
       $.ajax({
         'url': (is_ozid ? config.api.OZ_node_json_url_func : config.api.OZ_leaf_json_url_func)(global_button_action.data, config.lang),
         success: (result) => {
