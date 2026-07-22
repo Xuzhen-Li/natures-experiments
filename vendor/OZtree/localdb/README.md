@@ -1,0 +1,116 @@
+# OneZoom 本地全量镜像 — 开发日志 / Local OneZoom Mirror — Dev Log
+
+> 把 [OneZoom](https://www.onezoom.org) 的分形生命树（客户端 + 拓扑 + 全量元数据 + 缩略图）搬到本地，可**完全离线**运行，并作为后续大改的基座。
+> **English Summary:** A fully offline local replica of OneZoom's fractal Tree of Life — client engine, topology, the complete metadata database (2.21M nodes + 2.23M leaves), and all 77,777 thumbnails — served by two tiny local servers. Rebuildable from scripts; large binaries kept out of git.
+
+---
+
+## 1. 这是什么 / What
+
+OneZoom 官方是「静态拓扑文件 + 按需元数据 API + 客户端分形渲染引擎」三段式架构。我们把这三段都本地化：
+
+| 段 | OneZoom 官方 | 我们的本地实现 |
+|----|-------------|---------------|
+| 拓扑 | `completetree_*.js`（一次性加载全树结构） | 本地静态服务 `:8799` 直接供 `completetree_29194525.js` |
+| 元数据 | `/API/node_details`（名称/图片/俗名/IUCN 按需返回） | `oz_local_api.py`（`:8800`）从本地 SQLite 复刻同结构响应 |
+| 渲染 | Webpack 打包的 `OZentry.js` / `OZui.js` | 同一份客户端，本地构建产物 `OZprivate/.../dist/` |
+| 图片 | onezoom.org CDN 上的缩略图 jpg | 全部下载到 `static/FinalOutputs/img/`，由 `:8799` 供图 |
+
+**入口页**：`vendor/OZtree/local.html`（数据与图片全部指向 `127.0.0.1`）。
+
+---
+
+## 2. 一键运行 / Run
+
+```bash
+cd vendor/OZtree/localdb
+
+# 起服务（静态 :8799 + DB API :8800）+ 若需要则抓取。数据库已抓满时用 CRAWL=0 跳过。
+CRAWL=0 bash start_local.sh
+
+# 看进度 / 状态（服务、爬虫、DB 计数、图片计数）
+bash status.sh
+
+# 全部停止
+bash start_local.sh stop
+```
+
+打开：<http://127.0.0.1:8799/local.html>
+
+**开关（环境变量）**：`SHARDS`（爬虫分片数，默认 4）· `BATCH` · `SLEEP` · `CRAWL=0`（不抓数据）· `IMAGES=0`（不下图）· `IMG_WORKERS`（图片并发，默认 64）。
+
+> ⚠️ 通过 agent/工具会话起的后台进程会在对话回合间被系统回收；要长时间跑（如全量抓取），必须在**你自己的终端**里执行上面的命令。
+
+### 完全离线模式
+
+数据库已 100% 完整，正常模式也永不触网（无 cache miss）。若要**硬性禁止外连**：
+```bash
+bash start_local.sh stop
+pkill -f oz_local_api.py
+nohup python3 oz_local_api.py --port 8800 --offline > /dev/null 2>&1 &
+```
+
+---
+
+## 3. 文件清单 / Files（本目录）
+
+| 文件 | 作用 |
+|------|------|
+| `oz_local_api.py` | SQLite 支撑的 `/API/node_details` 复刻服务（含 pinpoints/search/image_details 透传缓存）。`--offline` 只读本地库。 |
+| `test_local_api.py` | 单元测试：本地拼装的响应与 onezoom 上游逐字段一致（列头/node/leaf/俗名/IUCN/图片）。**9/9 通过**。 |
+| `crawl.py` | 4 分片、可断点续传的元数据爬虫（驱动本地 API 写库，保证单写者）。进度存 `crawl_progress.s*of4.json`。 |
+| `crawl_images.py` | 缩略图下载（64 并发、跳过已存在、可续），落到 `../static/FinalOutputs/img/`。 |
+| `start_local.sh` / `status.sh` | 一键起停 / 状态快照。 |
+| `oz.sqlite` | 全量元数据库（**~560MB，git 忽略**）。 |
+| `backups/` | 压缩快照（**git 忽略**）：`oz_YYYYMMDD.sqlite.gz` + `img_YYYYMMDD.tar.gz`。 |
+
+---
+
+## 4. 数据库 / Database
+
+`oz.sqlite`（SQLite，WAL 模式）。按 OneZoom `node_details` 返回结构分表：
+
+| 表 | 行数 | 说明 |
+|----|------|------|
+| `node` | 2,210,000 | 内部节点行（`colnames_nodes`，22 列） |
+| `leaf` | 2,228,001 | 叶子/物种行（`colnames_leaves`，6 列） |
+| `vern_ott` | 125,612 | 俗名（一个 ott 可多名，复合主键保序） |
+| `iucn` | 132,025 | IUCN 濒危等级 |
+| `pic` | 77,777 | 图片记录（`colnames_images`，4 列；指向 75,241 个唯一 jpg，2,536 条为共享引用） |
+| `reservation` | 1,142 | 赞助信息 |
+| `tours` | 28 | 导览 |
+
+- **覆盖率 100%**：node/leaf 的 `id` 连续无缺口（`max id == count`）。
+- **id 编号**：OneZoom 用连续整数 metacode，叶子 1–2,228,001、节点 1–2,210,000。
+- **许可**：拓扑与生物数据源自 OneZoom / Open Tree of Life（开放数据）；IUCN 等级为非商业用途，若做商业化需剔除或替换。
+
+### 备份 / 恢复
+
+```bash
+# 生成一致性快照（VACUUM INTO，运行中也安全）
+python3 -c "import sqlite3;sqlite3.connect('oz.sqlite').execute(\"VACUUM INTO 'backups/oz_new.sqlite'\")"
+gzip backups/oz_new.sqlite
+tar -czf backups/img_new.tar.gz -C ../static/FinalOutputs img
+
+# 恢复
+gunzip -c backups/oz_YYYYMMDD.sqlite.gz > oz.sqlite
+tar -xzf backups/img_YYYYMMDD.tar.gz -C ../static/FinalOutputs/
+```
+
+---
+
+## 5. 时间线 / Changelog
+
+- **2026-07-21** 拉取 OZtree 仓库（tar 走 ghfast.top）、本地构建客户端、下载 `completetree_29194525`、修好 `OZstrings` 缺失与 URL history 报错，树能渲染。
+- **2026-07-21** 建 `oz_local_api.py` + 单测（9/9），接线 `local.html` 指向本地 API。
+- **2026-07-22** 4 分片全量抓取完成：2.21M 节点 + 2.228M 叶子，连续无缺口，560MB。
+- **2026-07-22** 缩略图全量下载：77,777 张 / 0.53GB，`local.html` 图片切本地 → **完全离线**。
+- **2026-07-22** git 存档点 `03eff0c`；生成压缩备份；清理垃圾（日志、探针 fixture、Finder 副本、141→6 个历史 tree 版本，data/ 159M→7.7M）。
+
+---
+
+## 6. 清理记录 / Cleanup
+
+已删除（可重建或纯噪声）：`*.log`、`fix_batch.json`/`fix_headers.json`（探针 fixture）、`completetree_29194525 2.js`（Finder 副本）、`.DS_Store`、`static/FinalOutputs/data/` 下未使用的历史 tree 版本（只保留在用的 `_29194525`）。
+
+`.gitignore` 排除的大文件（在盘上、不进 git，用脚本重建）：`oz.sqlite*`、`static/FinalOutputs/img/`、`node_modules/`、`localdb/backups/`、`crawl_progress.*`、`*.log`。

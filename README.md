@@ -37,13 +37,23 @@
 
 ## 项目结构
 
-| 目录 | 内容 |
-|------|------|
-| `evo-novel/` | 正文、bible、truth、outline、chapters |
-| `agents/` / `workflows/` / `prompts/` | 自动连载技能包 |
-| `research/` | Fable 5 设计 + 外部参考 |
-| `references/` | OA 书库、科普站、写作书单 |
-| `analysis/` / `notes/` / `templates/` | 拆书与写作资产 |
+| 目录 | 大小 | 内容 |
+|------|------|------|
+| `evo-novel/` | ~98M | 正文、bible、truth、outline、chapters、graph web 阅读壳 |
+| `vendor/OZtree/` | ~2.2G | **OneZoom 本地全量镜像**（客户端 + 拓扑 + 元数据库 + 缩略图），见下 |
+| `agents/` / `workflows/` / `prompts/` | 小 | 自动连载技能包 |
+| `research/` | 小 | Fable 5 设计 + 外部参考 |
+| `references/` | ~123M | OA 书库、科普站、写作书单（PDF 不进 git） |
+| `analysis/` / `notes/` / `templates/` | 小 | 拆书与写作资产 |
+
+## OneZoom 本地镜像（可完全离线）
+
+生命之树阅读体验直接复刻 OneZoom，并本地化了它的**全量数据库**，作为后续大改的基座。
+
+- **开发日志 / 运行说明**：[vendor/OZtree/localdb/README.md](vendor/OZtree/localdb/README.md)
+- **一键运行**：`cd vendor/OZtree/localdb && CRAWL=0 bash start_local.sh` → 打开 <http://127.0.0.1:8799/local.html>
+- **数据规模**：2.21M 节点 + 2.228M 叶子（连续无缺口）、俗名/IUCN/图片记录齐全、77,777 张缩略图，`oz.sqlite` ~560MB。
+- **git 策略**：代码进版本；巨型可重建产物（`oz.sqlite`、`static/FinalOutputs/img/`、`node_modules/`、`backups/`）按 `.gitignore` 排除，用脚本重建。
 
 ## 下一步
 
@@ -54,5 +64,6 @@
 
 ## 最近整理
 
+- 2026-07-22 **OneZoom 本地全量镜像完成并完全离线**（数据 560MB + 图片 0.53GB）；git 存档点 `03eff0c`；生成压缩备份；清理垃圾（历史 tree 版本 141→6、日志/fixture/Finder 副本）。详见 [vendor/OZtree/localdb/README.md](vendor/OZtree/localdb/README.md)。
 - 2026-07-17 开放世界策略锁定；OA/科普索引；网状树设计；线性技能包 + Ch.002 dry-run；~1000 章大纲
 - 2026-07-13 从 `novel_writing/` 迁入 `projects/evolution-novel/`

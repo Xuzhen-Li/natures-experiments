@@ -32,3 +32,5 @@ vendor/OZtree/localdb/*.log
 vendor/OZtree/static/FinalOutputs/img/
 # npm deps — reinstall with `npm ci`
 vendor/OZtree/node_modules/
+# Local backups of the DB + thumbnails (compressed snapshots, kept off git)
+vendor/OZtree/localdb/backups/
