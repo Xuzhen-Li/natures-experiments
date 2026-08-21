@@ -1,0 +1,1120 @@
+{
+  "meta": {
+    "version": "1.2.0",
+    "note": "Curated taxon intros. Wave A (index.json names) thickened 2026-08-20 from OpenStax / UE / EOL / ICS-adjacent pages.",
+    "count": 98
+  },
+  "by_name": {
+    "biota": {
+      "zh": "生物（Biota）是把细胞生命画在一张系统树上的根概念。读树像读家谱：根是祖先谱系，梢是后裔，分叉表示谱系分裂。现代教材用细菌、古菌、真核三域组织这棵树，并写明树是关系假说，会随新证据改枝。探索页只画现存后裔；灭绝旁支不单独出现。",
+      "en": "Biota is the root idea of a cellular tree of life. A phylogeny reads like a family tree: the root is the ancestral lineage, the tips are descendants, and splits mark lineage divergence. Textbooks group life into Bacteria, Archaea, and Eukarya and treat the tree as a revisable hypothesis. This explorer draws living tips; extinct side branches are not separate limbs.",
+      "period_hint": "hadean",
+      "uncertainty": [
+        "三域根部分支与 LUCA 拓扑仍有讨论"
+      ],
+      "sources": [
+        "https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/understanding-phylogenies/",
+        "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth",
+        "https://www.onezoom.org/data_sources.html"
+      ],
+      "label_zh": "生物"
+    },
+    "bacteria": {
+      "zh": "细菌域是原核两大支之一：无细胞核，却占据几乎所有湿润表面与生物体内外。教材把原核写成地球上最早的细胞生命，并强调它们驱动碳氮循环。蓝细菌属于细菌域中的光合门类，其祖先被写成大气氧化的关键推手。树上只有现存细菌后裔。",
+      "en": "Bacteria are one of two prokaryotic domains: no nucleus, yet present on almost every moist surface and inside other organisms. Textbooks treat prokaryotes as Earth’s first cellular life and as drivers of nutrient cycles. Cyanobacteria sit inside Bacteria; ancestral cyanobacteria are written as the agents that began atmospheric oxygenation. Only extant bacterial lineages are drawn.",
+      "period_hint": "eoarchean",
+      "uncertainty": [
+        "细菌与古菌分歧的数值年代随分子钟模型而变"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/22-introduction",
+        "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity",
+        "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      ],
+      "label_zh": "细菌"
+    },
+    "archaea": {
+      "zh": "古菌域是 Woese 依据膜与核糖体 RNA 提出的第三域：形态上像细菌，系统上却与真核更近。许多种类是极端环境的爱好者，但教材也写它们出现在普通生境。超过九成原核难以实验室培养，古菌多样性多半靠分子手段看见。树上只画现存枝。",
+      "en": "Archaea are the third domain Woese proposed from membrane and rRNA evidence: prokaryotic in form, closer to eukaryotes on the tree. Many are extremophiles, but they also live in ordinary habitats. Over 99 percent of prokaryotes are unculturable; archaeal diversity is often seen only by molecules. Only living lineages appear here.",
+      "period_hint": "eoarchean",
+      "uncertainty": [
+        "古菌与真核的具体嵌套关系仍在修订"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/22-introduction",
+        "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity",
+        "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"
+      ],
+      "label_zh": "古菌"
+    },
+    "eukaryota": {
+      "zh": "真核域：细胞有核与复杂细胞器。教材把真核细胞写成远古原核群落的后裔；绿色植物与红藻的质体，来自与蓝细菌的内共生。动物与真菌同属后鞭毛生物，和植物的细胞史不同。宏观动物尚未在元古宙中段登场；细节标待确认。",
+      "en": "Eukaryotes have nuclei and complex organelles. Textbooks treat eukaryotic cells as descendants of ancient prokaryotic communities; archaeplastid plastids come from cyanobacterial endosymbiosis. Animals and fungi are opisthokonts, with a different cellular history from plants. Macroscopic animals are later; many timings remain unsettled.",
+      "period_hint": "orosirian",
+      "uncertainty": [
+        "真核起源时间与具体古菌伙伴仍有争论"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity",
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom"
+      ],
+      "label_zh": "真核"
+    },
+    "animalia": {
+      "zh": "动物界是真核里的异养多细胞大支：摄食、多数阶段能运动、细胞无细胞壁。教材把它与真菌一起放进后鞭毛生物，并分成海绵、刺胞、栉水母与两侧对称动物等单系。寒武纪前后海洋是宏观动物登场的经典舞台；灭绝门类不会作为独立死枝画出。",
+      "en": "Animals are heterotrophic multicellular eukaryotes: they ingest food, are usually motile at some stage, and lack cell walls. Textbooks place them with fungi in Opisthokonta and split the kingdom into sponges, cnidarians, ctenophores, and bilaterians. Cambrian seas are their classic macroscopic stage; extinct phyla are not drawn as missing limbs.",
+      "period_hint": "cambrian",
+      "uncertainty": [
+        "栉水母与海绵谁更靠近动物根仍有讨论"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom",
+        "https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/understanding-phylogenies/"
+      ],
+      "label_zh": "动物"
+    },
+    "plantae": {
+      "zh": "绿色植物主干来自古色素体类：红藻、绿藻与陆地植物共享一次蓝细菌内共生。维管植物大约出现在晚奥陶，泥盆纪末蕨类、木贼与种子植物已能成林。种子植物靠花粉与种子减少对水的依赖；开花植物保护种子于花果之中。",
+      "en": "Green plants sit in Archaeplastida: red algae, green algae, and land plants share a cyanobacterial endosymbiosis. Vascular plants appear in the late Ordovician; by the late Devonian, ferns, horsetails, and seed plants could make forests. Seeds and pollen cut dependence on water; angiosperms enclose seeds in flowers and fruit.",
+      "period_hint": "ordovician",
+      "uncertainty": [
+        "Cooksonia 是否已有维管组织教材写为无法确定"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants"
+      ],
+      "label_zh": "植物"
+    },
+    "fungi": {
+      "zh": "真菌是异养吸收者：几丁质细胞壁、以糖原储糖，系统上更近动物而非植物。化石可追到泥盆纪约四亿一千万年前；也有研究把更早线索推到新元古代，教材标为新发现。菌根让植物根系与真菌菌丝互换光合产物与矿质。树上只画现存真菌。",
+      "en": "Fungi are absorptive heterotrophs with chitin walls and glycogen stores, closer to animals than to plants. Fossils reach the Devonian near 410 million years; newer work may push earlier into the Neoproterozoic. Mycorrhizae trade photosynthate for minerals between plant roots and fungal hyphae. Only living fungi are drawn.",
+      "period_hint": "ordovician",
+      "uncertainty": [
+        "最早真菌年代教材并列泥盆与更早的新线索"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi",
+        "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life"
+      ],
+      "label_zh": "真菌"
+    },
+    "chordata": {
+      "zh": "脊索动物门在某发育阶段共享五件套：脊索、背神经管、咽裂、内柱或甲状腺、肛后尾。门内还有文昌鱼与被囊类两支无脊椎类；脊椎动物是其中最大的现生群。教材把脊椎动物起源放在寒武纪辐射语境。人类仍是脊索动物：尾退化成尾骨。",
+      "en": "Chordates share five traits at some life stage: notochord, dorsal nerve cord, pharyngeal slits, endostyle or thyroid, and a post-anal tail. Lancelets and tunicates are invertebrate chordates; vertebrates are the largest living group. Textbooks place vertebrate origins in a Cambrian context. Humans remain chordates: the tail is a coccyx.",
+      "period_hint": "cambrian",
+      "uncertainty": [
+        "头索与被囊谁更近脊椎动物仍有讨论"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      ],
+      "label_zh": "脊索动物"
+    },
+    "vertebrata": {
+      "zh": "脊椎动物：具脊椎/头骨的脊索动物主干。颌的出现、登陆、羊膜卵与恒温等创新，把它们从水推向陆地与天空。恐龙、鸟与哺乳都是这条线上的不同章节。",
+      "en": "Vertebrates: chordates with vertebrae/skulls. Jaws, landfall, amniotic eggs, and endothermy pushed them from water onto land and into the air. Dinosaurs, birds, and mammals are chapters on this line.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "mammalia": {
+      "zh": "哺乳类以毛发与乳腺为标志，是现生唯一的合弓类。教材把它们写成晚三叠起源、最早化石在早侏罗；现生三支是单孔、有袋与有胎盘。四腔心脏与鸟类收敛，不是同一祖先心脏的直接继承。新生代它们填补了恐龙退出后的许多生态位。",
+      "en": "Mammals have hair and mammary glands and are the only living synapsids. Textbooks place their origin in the late Triassic, with the earliest mammal fossils in the early Jurassic; living clades are monotremes, marsupials, and placentals. The four-chambered heart is convergent with birds. In the Cenozoic they filled many roles left after non-avian dinosaurs.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-6-mammals",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      ],
+      "label_zh": "哺乳"
+    },
+    "aves": {
+      "zh": "鸟类是陆地脊椎动物中物种数最多的一纲，也是恐龙里仍活着的一支：证据把它放进手盗龙类兽脚类。羽毛并非鸟类独有的发明，兽脚类化石已有同源结构。白垩纪末之后，现生鸟类约近一万种填补天空。家鸽等品种是人工选择，不是树上的新物种枝。",
+      "en": "Birds are the most speciose land-vertebrate class and the living dinosaur clade: evidence places them among maniraptoran theropods. Feathers are homologous with structures already present in theropods. After the end-Cretaceous, nearly 10,000 living bird species remain. Fancy pigeon breeds are artificial selection, not new wild species on the tree.",
+      "period_hint": "cretaceous",
+      "uncertainty": [],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-5-birds",
+        "https://openstax.org/books/biology-2e/pages/29-introduction",
+        "https://learn.genetics.utah.edu/content/pigeons/whypigeons/"
+      ],
+      "label_zh": "鸟类"
+    },
+    "columba": {
+      "zh": "鸽属里达尔文最用力的是家岩鸽。他加入鸽会、自己饲养，用骨骼测量证明极不同品种仍能产可育后代，因而同属一个物种。他把人工选择写成自然选择的类比：人能在几百代里拉出品系，自然在更长时间里也能改写类型。家鸽不是树上多出来的野生物种枝。",
+      "en": "Darwin’s pigeon work focused on the domestic rock pigeon. He joined clubs, bred birds, and used skeletons to show that extreme breeds still yield fertile offspring—one species. Artificial selection was his analogy for natural selection: if humans reshape forms in a few hundred generations, nature can do more over longer time. Fancy breeds are not extra wild species on the tree.",
+      "period_hint": "quaternary",
+      "uncertainty": [],
+      "sources": [
+        "https://learn.genetics.utah.edu/content/pigeons/whypigeons/",
+        "https://education.nationalgeographic.org/resource/natural-selection/"
+      ],
+      "label_zh": "家鸽"
+    },
+    "insecta": {
+      "zh": "昆虫是动物界里会完全或不完全变态的熟悉类群：蝗虫渐变，蝴蝶则让幼虫与成虫分食。教材把许多现生昆虫类群的出现，与白垩纪开花植物多样化写在同一时段，传粉是关键协同。石炭纪煤沼昆虫辐射的细节此处不展开。树上只画现存六足后裔。",
+      "en": "Insects are familiar animals with incomplete or complete metamorphosis: grasshoppers molt toward winged adults; butterflies split larva and adult diets. Textbooks place many modern insect groups beside mid-Cretaceous angiosperm diversification and pollination. Carboniferous insect details are not restated here. Only living hexapods are drawn.",
+      "period_hint": "carboniferous",
+      "uncertainty": [
+        "最早昆虫化石年代未在本批检索中核对"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom",
+        "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+        "https://openstax.org/books/biology-2e/pages/26-4-the-role-of-seed-plants"
+      ],
+      "label_zh": "昆虫"
+    },
+    "arthropoda": {
+      "zh": "节肢动物：外骨骼与分节附肢——昆虫、蛛形、甲壳与多足类等。自寒武纪海洋辐射以来，它们长期是动物多样性的主力。三叶虫等灭绝类群不会作为独立死枝画出。",
+      "en": "Arthropods: exoskeleton and jointed limbs—insects, arachnids, crustaceans, myriapods. Since the Cambrian they have dominated animal diversity. Extinct groups like trilobites are not drawn as dead branches.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "mollusca": {
+      "zh": "软体动物：腹足、双壳、头足等，身体柔软，多数具壳或腕。奥陶纪以来的海洋生态中极为重要；头足类的智力与喷水推进是另一条「复杂」路径。",
+      "en": "Molluscs: gastropods, bivalves, cephalopods, and more—soft bodies, often shelled or armed with arms. Central to marine ecology since the Ordovician; cephalopod intelligence is another path to complexity.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "cnidaria": {
+      "zh": "刺胞动物门：辐射或两侧辐射对称、两胚层，约百分之九十九为海生。教材把它分成珊瑚海葵等花虫纲，与水母类的钵水母支。身体只有水螅型或水母型两种方案。探索页上的珊瑚与水母都是现存后裔，不是寒武纪化石复原。",
+      "en": "Cnidarians are radial or biradial, diploblastic animals; about 99 percent are marine. Textbooks split them into Anthozoa (corals, anemones) and Medusozoa (jellies and hydrozoans), with polyp and medusa body plans. Corals and jellies here are living descendants, not Cambrian reconstructions.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria",
+        "https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom"
+      ],
+      "label_zh": "刺胞动物"
+    },
+    "porifera": {
+      "zh": "海绵动物：缺乏真组织的滤食动物，水沟系统过滤悬浮颗粒。常被视为动物树近根部的早期分支之一，提醒我们「动物」不必一开始就有头、眼与快速运动。",
+      "en": "Sponges: filter feeders without true tissues, pumping water through canal systems. Often near the base of animals—reminding us animals need not begin with heads, eyes, or fast motion.",
+      "period_hint": "ediacaran",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "tetrapoda": {
+      "zh": "四足类字面是四足，指登陆脊椎动物的谱系：两栖、爬行、鸟与哺乳；有的后裔把四肢改作别用，蛇类甚至次生失去四肢，仍算四足类后裔。颌口类包含鱼类与四足类。羊膜类从四足类再分出，以带四层胚外膜的卵适应陆地。",
+      "en": "Tetrapod means four-footed: the land-vertebrate lineage of amphibians, reptiles, birds, and mammals. Some descendants remodel or lose limbs; snakes remain tetrapods by descent. Gnathostomes include fishes and tetrapods. Amniotes split from tetrapods with a four-membrane egg suited to land. Only living tetrapod lineages are drawn.",
+      "period_hint": "devonian",
+      "uncertainty": [],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      ],
+      "label_zh": "四足类"
+    },
+    "amniota": {
+      "zh": "羊膜类以四层胚外膜的卵（卵黄囊、羊膜、绒毛膜、尿囊）离开对水体产卵的依赖，包括现生的爬行类、鸟类与哺乳类。早期羊膜类很快分成合弓类（通向哺乳）与蜥形类。鳞片、毛发与羽毛都是角蛋白表皮结构的改写。",
+      "en": "Amniotes use a four-membrane egg (yolk sac, amnion, chorion, allantois) and include living reptiles, birds, and mammals. Early amniotes split into synapsids (toward mammals) and sauropsids. Scales, hair, and feathers are keratin epidermal rewrites. Only living amniote lineages are drawn.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      ],
+      "label_zh": "羊膜类"
+    },
+    "dinosauria": {
+      "zh": "恐龙是爬行类中一度主宰陆地约一亿五千万年的一支；白垩纪末大灭绝抹去大部分，只留下通向现生鸟类的带羽兽脚类后裔。教材把鸟放进恐龙、再放进蜥臀类的兽脚类，而不是鸟臀类。探索树上没有独立的暴龙死枝，只有鸟这一现存梢。",
+      "en": "Dinosaurs dominated land for about 150 million years; the end-Cretaceous extinction removed most, leaving feathered theropod ancestors of living birds. Textbooks nest birds inside Dinosauria, in saurischian theropods—not ornithischians. This tree has no lone T. rex limb, only living bird tips.",
+      "period_hint": "triassic",
+      "uncertainty": [
+        "白垩纪末灭绝的触发机制教材写为尚未确定"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-introduction",
+        "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      ],
+      "label_zh": "恐龙"
+    },
+    "primates": {
+      "zh": "灵长目包括狐猴、眼镜猴、猴、猿与人，现生种类主要生活在热带与亚热带。教材把人与黑猩猩的分歧写在约六百万年前；人族指那次分裂之后更靠近人的种类。两足行走、脑量增大与完全对掌拇指是教材列出的人科标志。",
+      "en": "Primates include lemurs, tarsiers, monkeys, apes, and humans, living mostly in the tropics and subtropics. Textbooks place the human–chimpanzee split near six million years ago; hominins are the species closer to us after that split. Bipedalism, larger brains, and a fully opposable thumb are the listed hominoid markers.",
+      "period_hint": "neogene",
+      "uncertainty": [
+        "解剖现代人起源路径仍有争论"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates"
+      ],
+      "label_zh": "灵长类"
+    },
+    "homo": {
+      "zh": "人属：人科中的晚近属，含智人及近缘化石种。工具、文化与全球扩散使人类成为改写地表的地质营力；「人类世」命名仍有争议，力量已清晰可见。",
+      "en": "Homo: a late hominin genus including sapiens and close fossil relatives. Tools, culture, and global spread make humans a geological force; Anthropocene naming is contested, the power already clear.",
+      "period_hint": "quaternary",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "homo sapiens": {
+      "zh": "智人是人科里唯一现存的物种。教材写：直立人之后出现若干常被称作古智人的种类；解剖现代人的起源仍在化石与基因之间争论。尼安德特与丹尼索瓦人被写成智人的堂表亲。树上的智人叶是现存梢，不是整个人族化石走廊。",
+      "en": "Homo sapiens is the only living hominin. Textbooks describe archaic humans after H. erectus; the origin of anatomically modern humans remains debated between fossils and genomes. Neanderthals and Denisovans are written as cousins. The sapiens leaf is a living tip, not the whole hominin fossil corridor.",
+      "period_hint": "quaternary",
+      "uncertainty": [
+        "解剖现代人起源仍有争论"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      ],
+      "label_zh": "智人"
+    },
+    "cyanobacteria": {
+      "zh": "蓝细菌是细菌域里的光合门类，亦称蓝绿藻，能把阳光写成化学能并释放氧气。教材写：地球前二十亿年大气缺氧，然后蓝细菌祖先开始氧化大气，并打开更高效的需氧代谢。叠层石是微生物席形成的层状沉积，是早期生命的重要记录。树上只见现存蓝细菌。",
+      "en": "Cyanobacteria are photosynthetic bacteria, once called blue-green algae. Textbooks say Earth’s first two billion years were anoxic; ancestral cyanobacteria then began oxygenating the air and enabled aerobic metabolism. Stromatolites—layered rocks from microbial mats—are a key early-life record. Only living cyanobacteria are drawn.",
+      "period_hint": "siderian",
+      "uncertainty": [
+        "产氧光合起源的精确年代仍待确认"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity",
+        "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea",
+        "https://eol.org/pages/3223"
+      ],
+      "label_zh": "蓝细菌"
+    },
+    "embryophyta": {
+      "zh": "胚胎植物（陆生植物主干）：从苔藓类到维管植物与种子植物的登陆辐射。维管组织、气孔与根系让绿色真正占领陆地，并反过来改变风化与大气。",
+      "en": "Embryophytes (land plants): the radiation from bryophytes to vascular and seed plants. Vasculature, stomata, and roots let green claim land—and feed back onto weathering and atmosphere.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "magnoliopsida": {
+      "zh": "被子植物（广义双子叶等用法因系统而异）：具花与包被种子（果实）的植物。白垩纪崛起后与传粉昆虫协同，改写陆地初级生产与食物网底层。",
+      "en": "Angiosperms (usage varies by taxonomy): flowering plants with enclosed seeds. Rising in the Cretaceous with pollinators, they rewrote terrestrial primary production and food-web bases.",
+      "period_hint": "cretaceous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "metazoa": {
+      "zh": "后生动物：多细胞动物主干，与 Animalia 在多数用法上重叠。寒武辐射是宏体动物登场的经典舞台。",
+      "en": "Metazoa: the multicellular animal trunk, overlapping Animalia in most usage. The Cambrian radiation is their classic stage.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "viridiplantae": {
+      "zh": "绿色植物：含绿藻与陆德植物的光合大支。叶绿素与叶绿体史把它们和红藻等区分开来。",
+      "en": "Viridiplantae: green algae plus land plants. Chlorophyll and plastid history set them apart from red algae.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "opisthokonta": {
+      "zh": "后鞭毛生物：动物、真菌与若干原生生物的共同支系。真核树上一块「我们」所在的区域。",
+      "en": "Opisthokonts: animals, fungi, and related protists. A region of the eukaryote tree that includes us.",
+      "period_hint": "orosirian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "choanoflagellata": {
+      "zh": "领鞭毛虫：与动物最近缘的单细胞类群之一。菌落与领细胞结构常被拿来讨论动物起源。",
+      "en": "Choanoflagellates: among the closest unicellular relatives of animals. Colonies and collar cells inform animal-origin debates.",
+      "period_hint": "orosirian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "ctenophora": {
+      "zh": "栉水母：海洋胶质动物，运动靠栉带。它们在动物根部分支上的位置仍有争议。",
+      "en": "Ctenophores: marine gel animals that row with ctene rows. Their place near the animal root remains debated.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "platyhelminthes": {
+      "zh": "扁形动物：涡虫、吸虫、绦虫等。身体扁平，无真正体腔，生态从自由生活到寄生。",
+      "en": "Flatworms: planarians, flukes, tapeworms. Flattened, acoelomate bodies span free-living to parasitic lives.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "annelida": {
+      "zh": "环节动物：身体分节的蠕虫，含蚯蚓与多毛类。分节与闭管循环是它们的标志创新。",
+      "en": "Annelids: segmented worms including earthworms and polychaetes. Segmentation and a closed circulatory system are key innovations.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "nematoda": {
+      "zh": "线虫：极丰富的小型蠕虫，土壤、海洋与寄生生活几乎无处不在。模式生物秀丽隐杆线虫即属此类。",
+      "en": "Nematodes: immensely rich small worms in soil, seas, and hosts. C. elegans is the model face of the group.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "echinodermata": {
+      "zh": "棘皮动物：海星、海胆、海参等，五辐射成体与水管系统。与脊索动物同属后口动物。",
+      "en": "Echinoderms: stars, urchins, cucumbers—pentaradial adults and a water-vascular system. Deuterostomes with chordates.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "hemichordata": {
+      "zh": "半索动物：柱头虫与羽鳃类，常被用来讨论后口动物与脊索起源。化石笔石与它们相关。",
+      "en": "Hemichordates: acorn worms and pterobranchs, used in deuterostome and chordate-origin discussions. Graptolites are related fossils.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "cephalochordata": {
+      "zh": "头索动物：文昌鱼等，终生具脊索。常作为「简单脊索」对照来读脊椎动物创新。",
+      "en": "Cephalochordates: lancelets with a persistent notochord. A simple-chordate foil for vertebrate innovations.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "tunicata": {
+      "zh": "被囊动物：海鞘等，幼体有尾索。成体常固着滤食，提醒脊索不必等于「鱼形」。",
+      "en": "Tunicates: sea squirts whose larvae have a tail notochord. Sessile filter-feeding adults show chordates need not look like fish.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "actinopterygii": {
+      "zh": "辐鳍鱼类：现生鱼类的主体。泥盆之后它们占据多数淡水与海水中上层生态。",
+      "en": "Ray-finned fishes: the bulk of living fishes. After the Devonian they dominate most mid-water habitats.",
+      "period_hint": "devonian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "sarcopterygii": {
+      "zh": "肉鳍鱼类：肺鱼、腔棘鱼及四足的干细胞系。登陆故事从这条线的浅水试验开始。",
+      "en": "Lobe-finned fishes: lungfish, coelacanths, and the stem of tetrapods. Landfall begins as their shallow-water experiments.",
+      "period_hint": "devonian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "chondrichthyes": {
+      "zh": "软骨鱼类：鲨、鳐与银鲛。软骨骨骼与齿旋是中生代以来海洋顶级消费者的经典形象。",
+      "en": "Cartilaginous fishes: sharks, rays, chimaeras. Cartilage skeletons and tooth whorls mark long-lived marine predators.",
+      "period_hint": "devonian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "amphibia": {
+      "zh": "两栖类：现生的蛙、螈、蚓螈。多数生活史仍绑着淡水——羊膜卵把亲戚送上了更干的陆地。",
+      "en": "Amphibians: living frogs, salamanders, caecilians. Most life cycles still bind to fresh water; amniotic eggs sent relatives farther inland.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "reptilia": {
+      "zh": "爬行类：传统用法含龟、有鳞、鳄，有时含鸟。系统发育上「爬行」边界取决于你是否把鸟算进去。",
+      "en": "Reptiles: turtles, squamates, crocodilians; birds if you use the crown-clade sense. The boundary depends on whether birds count.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "testudines": {
+      "zh": "龟鳖类以骨质或软骨壳为特征：背甲并入脊柱与肋骨，腹甲在下，角质盾片覆盖。教材写最早龟鳖大约出现在两亿四千万年前，现生约三百二十五种，全为卵生、无亲代抚育。壳不是表皮贴纸，而是骨骼的一部分。",
+      "en": "Turtles are the clade Testudines: a bony or cartilaginous shell. The carapace incorporates backbone and ribs; the plastron is ventral; keratin scutes cover both. Textbooks date the earliest testudines near 240 million years ago, with about 325 living species, all oviparous and without parental care. The shell is skeleton, not a skin sticker.",
+      "period_hint": "triassic",
+      "uncertainty": [],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      ],
+      "label_zh": "龟鳖"
+    },
+    "squamata": {
+      "zh": "有鳞类是现生非鸟爬行四支之一，包括蜥蜴与蛇。蛇次生失去四肢，仍因祖先有四肢而算四足类后裔。鳞片含角蛋白，减少皮肤失水，是爬行类登陆的关键适应之一。树上只有现存蜥蜴与蛇，没有中生代海生蜥的独立死枝。",
+      "en": "Squamates are one of four living non-avian reptile clades: lizards and snakes. Snakes secondarily lost limbs but remain tetrapods by descent. Keratin scales cut water loss, a key land adaptation. Only living lizards and snakes are drawn; Mesozoic marine lizards are not separate dead limbs.",
+      "period_hint": "jurassic",
+      "uncertainty": [
+        "有鳞类起源的精确年代未在本批检索中逐条核对"
+      ],
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/29-4-reptiles",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      ],
+      "label_zh": "有鳞类"
+    },
+    "crocodylia": {
+      "zh": "鳄类：现存主龙里「不像鸟」的一支。半水生伏击者，中生代亲戚曾更陆生、更多样。",
+      "en": "Crocodilians: the non-bird living archosaurs. Semi-aquatic ambushers; Mesozoic relatives were more terrestrial and diverse.",
+      "period_hint": "cretaceous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "theropoda": {
+      "zh": "兽脚类：双足恐龙主干，鸟类嵌在其中。K–Pg 之后非鸟兽脚消失，鸟把它的故事带进新生代。",
+      "en": "Theropods: bipedal dinosaurs, with birds nested inside. Non-avian forms end at K–Pg; birds carry the line into the Cenozoic.",
+      "period_hint": "jurassic",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "chiroptera": {
+      "zh": "蝙蝠：唯一真正飞起来的哺乳动物。回声定位与夜行昆虫食性改写了夜空生态。",
+      "en": "Bats: the only truly flying mammals. Echolocation and nocturnal insectivory remade night skies.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "carnivora": {
+      "zh": "食肉目：猫、犬、熊、鼬等。裂齿与多样食性（含不少杂食）定义了新生代陆地掠食公会。",
+      "en": "Carnivorans: cats, dogs, bears, weasels. Carnassials and mixed diets define a Cenozoic predator guild.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "artiodactyla": {
+      "zh": "偶蹄类：牛、鹿、猪及嵌在其中的鲸。踝骨滑车是陆地成员的标志；鲸是重返海洋的极端。",
+      "en": "Artiodactyls: cattle, deer, pigs, and whales nested inside. The double-pulley ankle marks land members; whales are the marine extreme.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "rodentia": {
+      "zh": "啮齿类：门齿持续生长的小型哺乳动物巨支。新生代物种数极高，从草原到城市。",
+      "en": "Rodents: small mammals with ever-growing incisors. Enormous Cenozoic richness, grassland to city.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "cetacea": {
+      "zh": "鲸类：偶蹄类中的完全水生辐射。回声定位、滤食与深潜是它们重写海洋食物网的方式。",
+      "en": "Cetaceans: the fully aquatic radiation inside artiodactyls. Echolocation, filter-feeding, and diving remade marine food webs.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "hominidae": {
+      "zh": "人科：大猿与人。树栖臂行到两足的转变发生在中新世—上新世的林缘。",
+      "en": "Hominids: great apes and humans. The shift from suspensory climbing toward bipedalism sits in Miocene–Pliocene forest edges.",
+      "period_hint": "neogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "pan": {
+      "zh": "黑猩猩属：与人属最亲近的现存属。工具与社群行为是比较认知的关键对照。",
+      "en": "Pan: the closest living genus to Homo. Tools and social life are key comparative foils.",
+      "period_hint": "quaternary",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "gymnospermae": {
+      "zh": "裸子植物：种子外露，含松柏、苏铁、银杏等。中生代陆地森林的主角之一，后被被子植物挤到高纬与贫瘠地。",
+      "en": "Gymnosperms: exposed seeds—conifers, cycads, ginkgo. Mesozoic forest leads, later pushed to high latitudes and poor soils by angiosperms.",
+      "period_hint": "permian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "pinophyta": {
+      "zh": "松柏类：针叶、球果。从二叠—三叠到现代泰加林，它们是寒冷与干旱针叶景观的工程师。",
+      "en": "Conifers: needles and cones. From Permian–Triassic worlds to modern taiga, they engineer cold and dry needle-leaf landscapes.",
+      "period_hint": "permian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "bryophyta": {
+      "zh": "苔藓植物：无真正维管的陆生植物。配子体占优，提醒登陆不必一开始就有高大树干。",
+      "en": "Bryophytes: land plants without true vasculature. Gametophyte-dominant lives show landfall need not begin as tall trees.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "lycopodiophyta": {
+      "zh": "石松类：石炭煤沼里的巨型鳞木祖先近亲。现生多是小型林下植物。",
+      "en": "Lycophytes: kin of Carboniferous scale-tree giants. Living forms are mostly small understory plants.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "polypodiopsida": {
+      "zh": "真蕨类：孢子植物中的维管大支。中生代林下与扰动生境的常客。",
+      "en": "Ferns: the large vascular spore-plant clade. Regulars of Mesozoic understories and disturbed habitats.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "ascomycota": {
+      "zh": "子囊菌：酵母、霉菌与多数地衣真菌伙伴。分解与发酵把它们嵌进人类与土壤。",
+      "en": "Ascomycetes: yeasts, molds, and most lichen fungi. Decay and fermentation embed them in soils and kitchens.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "basidiomycota": {
+      "zh": "担子菌：蘑菇、锈菌、黑粉菌。林下分解木质素，并与树木结菌根。",
+      "en": "Basidiomycetes: mushrooms, rusts, smuts. They break lignin on the forest floor and partner trees as mycorrhizae.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "proteobacteria": {
+      "zh": "变形菌门：革兰氏阴性细菌巨支，含大肠杆菌、固氮根瘤菌与线粒体的远亲。代谢类型极广。",
+      "en": "Proteobacteria: a huge Gram-negative clade including E. coli, rhizobia, and mitochondrial relatives. Metabolic range is vast.",
+      "period_hint": "paleoarchean",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "firmicutes": {
+      "zh": "厚壁菌门：含芽孢杆菌与许多肠道菌。厚细胞壁与芽孢是它们熬过恶劣环境的策略。",
+      "en": "Firmicutes: bacilli and many gut bacteria. Thick walls and spores are survival tactics.",
+      "period_hint": "paleoarchean",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "actinobacteria": {
+      "zh": "放线菌：土壤中的抗生素生产者与分解者。链霉菌等改写了人类医学史，也改写落叶层。",
+      "en": "Actinobacteria: soil antibiotic-makers and decomposers. Streptomyces rewrote medicine and leaf litter.",
+      "period_hint": "paleoarchean",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "euryarchaeota": {
+      "zh": "广古菌：含产甲烷菌与嗜盐菌。缺氧淤泥与盐湖是它们的经典舞台。",
+      "en": "Euryarchaeota: methanogens and haloarchaea. Anoxic muds and salt lakes are classic stages.",
+      "period_hint": "eoarchean",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "asgardarchaeota": {
+      "zh": "Asgard 古菌：与真核起源假说紧密相关的一支。基因组暗示复杂细胞骨架相关基因，细节仍在争论。",
+      "en": "Asgard archaea: central to eukaryote-origin hypotheses. Genomes hint at cytoskeletal genes; details remain debated.",
+      "period_hint": "orosirian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "chelicerata": {
+      "zh": "螯肢动物：蛛形、鲎与海蜘蛛。寒武以来的节肢大支，陆生蛛形改写了土壤与林冠捕食。",
+      "en": "Chelicerates: arachnids, horseshoe crabs, sea spiders. A Cambrian-onward arthropod trunk; terrestrial arachnids remade soil and canopy predation.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "crustacea": {
+      "zh": "甲壳类：虾蟹等，在系统上常与六足组成一个更大支系。海洋食物网的中层引擎。",
+      "en": "Crustaceans: shrimp, crabs, and kin; often grouped with hexapods in a larger clade. Mid-level engines of marine food webs.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "myriapoda": {
+      "zh": "多足类：蜈蚣与马陆。登陆节肢中较早的林下猎手与分解者。",
+      "en": "Myriapods: centipedes and millipedes. Early terrestrial arthropod hunters and litter processors.",
+      "period_hint": "silurian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "brachiopoda": {
+      "zh": "腕足动物：具壳的触手冠滤食者。古生代海洋的常见底栖，现生种类已少。",
+      "en": "Brachiopods: shelled lophophore filter feeders. Common Paleozoic benthos; living richness is modest.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "bryozoa": {
+      "zh": "苔藓动物：群体滤食者，常结壳或成枝状。奥陶纪以来的礁与硬底成员。",
+      "en": "Bryozoans: colonial filter feeders, encrusting or branching. Reef and hardground members since the Ordovician.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "tardigrada": {
+      "zh": "缓步动物：水熊。极端耐受性出名，但系统位置与登陆时间仍有讨论。",
+      "en": "Tardigrades: water bears. Famous for extremotolerance; placement and land timing remain discussed.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "foraminifera": {
+      "zh": "有孔虫：具壳的根足类原生生物，钙质壳是古气候与地层的经典指标。",
+      "en": "Foraminifera: shelled rhizarian protists. Calcareous tests are classic tools for climate and stratigraphy.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "dinoflagellata": {
+      "zh": "甲藻：光合或异养的藻类/原生生物。赤潮与珊瑚共生虫黄藻都属于这个世界。",
+      "en": "Dinoflagellates: photo- or heterotrophic alveolates. Red tides and coral zooxanthellae live here.",
+      "period_hint": "triassic",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "ciliophora": {
+      "zh": "纤毛虫：草履虫等，以纤毛运动与捕食。淡水微型食物网的常客。",
+      "en": "Ciliates: Paramecium and kin, motile predators/filterers. Regulars of freshwater microbial webs.",
+      "period_hint": "orosirian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "alveolata": {
+      "zh": "囊泡藻界：含甲藻、纤毛虫与顶复门。表膜下囊泡是它们的共有细胞学标志。",
+      "en": "Alveolates: dinoflagellates, ciliates, apicomplexans. Cortical alveoli are the shared cell hallmark.",
+      "period_hint": "orosirian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "amoebozoa": {
+      "zh": "阿米巴类：变形虫与黏菌。吞噬与变形运动是真核异养的一条古老路径。",
+      "en": "Amoebozoa: amoebae and slime molds. Phagocytosis and amoeboid motion are an old heterotrophic path.",
+      "period_hint": "orosirian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "rhodophyta": {
+      "zh": "红藻：藻胆蛋白着色，多海产。珊瑚礁与潮间带的钙化红藻参与造礁。",
+      "en": "Red algae: phycobilin-colored, mostly marine. Calcified forms help build reefs and intertidal crusts.",
+      "period_hint": "stenian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "chlorophyta": {
+      "zh": "绿藻：淡水与海洋的绿色藻类。部分近缘走向陆地，成为陆生植物的姐妹。",
+      "en": "Green algae: freshwater and marine greens. Some relatives stepped landward as sisters to embryophytes.",
+      "period_hint": "stenian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "angiospermae": {
+      "zh": "被子植物：开花、果实包被种子。白垩纪崛起后与传粉者协同，改写陆地初级生产。",
+      "en": "Angiosperms: flowers and enclosed seeds. Cretaceous rise with pollinators rewrote terrestrial primary production.",
+      "period_hint": "cretaceous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "monocots": {
+      "zh": "单子叶植物：禾草、棕榈、兰等。新生代草原扩张让其中的禾本科改写食草动物与火生态。",
+      "en": "Monocots: grasses, palms, orchids. Cenozoic grassland expansion let Poaceae remake herbivores and fire.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "eudicots": {
+      "zh": "真双子叶：多数阔叶开花植物。传粉综合征与果实形态极度多样。",
+      "en": "Eudicots: most broad-leaved flowering plants. Pollination syndromes and fruit forms are extremely diverse.",
+      "period_hint": "cretaceous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "synapsida": {
+      "zh": "合弓类：哺乳及其干细胞。颞孔格局把它们和蜥形类分开；二叠的盘龙与兽孔是前传。",
+      "en": "Synapsids: mammals and their stem. Temporal fenestration splits them from sauropsids; Permian pelycosaurs and therapsids are the prequel.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "sauropsida": {
+      "zh": "蜥形类：爬行与鸟的主干。与合弓类在石炭分道，中生代它们占了陆地大戏。",
+      "en": "Sauropsids: the reptile–bird trunk. Split from synapsids in the Carboniferous; they take the Mesozoic land stage.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "lissamphibia": {
+      "zh": "现生两栖类：蛙螈蚓螈的冠群。与石炭「壳椎/块椎」化石的对应关系仍有讨论。",
+      "en": "Lissamphibians: the living amphibian crown. Links to Carboniferous fossil grades remain discussed.",
+      "period_hint": "triassic",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "passeriformes": {
+      "zh": "雀形目：栖禽，鸟类物种数的主力。鸣管与学习鸣唱是新生代辐射的一部分。",
+      "en": "Passerines: perching birds, most of avian species richness. The syrinx and learned song are part of a Cenozoic radiation.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "hexapoda": {
+      "zh": "六足类：昆虫及其近亲。登陆节肢中物种数最高的一支。",
+      "en": "Hexapods: insects and close kin. The richest terrestrial arthropod radiation.",
+      "period_hint": "devonian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "osteichthyes": {
+      "zh": "硬骨鱼类：辐鳍+肉鳍。颌口类里把骨质骨骼推向极致的一支。",
+      "en": "Osteichthyans: ray-fins plus lobe-fins. The bony-skeleton extreme among jawed vertebrates.",
+      "period_hint": "devonian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "streptophyta": {
+      "zh": "链型植物：轮藻与陆生植物。登陆的细胞学与激素预适应多在这条线上讨论。",
+      "en": "Streptophytes: charophytes plus land plants. Cellular and hormonal preadaptations to land are discussed here.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "charophyta": {
+      "zh": "轮藻类：淡水藻，陆生植物的近亲。接合生殖与胞质分裂模式常被拿来对比胚胎植物。",
+      "en": "Charophytes: freshwater algae closest to land plants. Conjugation and cytokinesis are compared with embryophytes.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "ginkgoales": {
+      "zh": "银杏类：中生代多样，现生只剩银杏。扇叶与裸露种子是活化石式的提醒。",
+      "en": "Ginkgoales: diverse in the Mesozoic; Ginkgo biloba is the living remnant. Fan leaves and naked seeds are living-fossil reminders.",
+      "period_hint": "permian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "cycadales": {
+      "zh": "苏铁：羽状叶与珊瑚状根。中生代常见，现生多受威胁。",
+      "en": "Cycads: pinnate leaves and coralloid roots. Common in the Mesozoic; many living species are threatened.",
+      "period_hint": "permian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "apicomplexa": {
+      "zh": "顶复门：疟原虫等细胞内寄生虫。顶复合体与丢失光合的质体残迹是它们的细胞学故事。",
+      "en": "Apicomplexans: malaria parasites and kin. The apical complex and relic plastids are the cell story.",
+      "period_hint": "paleogene",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "oomycota": {
+      "zh": "卵菌：外观像真菌的异养藻类亲戚，含致病疫霉。马铃薯晚疫病提醒「菌」不必是真菌。",
+      "en": "Oomycetes: fungus-like heterokonts including Phytophthora. Late blight reminds us “molds” need not be fungi.",
+      "period_hint": "carboniferous",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "radiolaria": {
+      "zh": "放射虫：硅质骨架的浮游原生生物。硅质软泥是它们留给地层的签名。",
+      "en": "Radiolarians: planktonic protists with siliceous skeletons. Siliceous oozes are their stratigraphic signature.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "onychophora": {
+      "zh": "有爪动物：天鹅绒虫。分节与叶状附肢介于环节与节肢之间的现生对照。",
+      "en": "Onychophorans: velvet worms. Lobed appendages are a living foil between annelid and arthropod body plans.",
+      "period_hint": "cambrian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "rotifera": {
+      "zh": "轮虫：微型假体腔动物，轮盘纤毛取食。淡水微型动物群的常客。",
+      "en": "Rotifers: tiny pseudocoelomates with a ciliary corona. Regulars of freshwater micrometazoan faunas.",
+      "period_hint": "ordovician",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    },
+    "glaucophyta": {
+      "zh": "灰藻：原始质体的光合真核，种类极少。常被用来讨论质体内共生的早期步骤。",
+      "en": "Glaucophytes: few living species with archaic plastids. Used in discussions of early endosymbiosis.",
+      "period_hint": "stenian",
+      "uncertainty": [],
+      "sources": [
+        "https://tree.opentreeoflife.org/",
+        "https://eol.org/",
+        "https://www.onezoom.org/"
+      ]
+    }
+  }
+}

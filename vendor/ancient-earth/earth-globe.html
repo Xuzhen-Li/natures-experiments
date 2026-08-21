@@ -48,16 +48,48 @@
   #panel .cast { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
   #panel .chip { background: #14261a; border: 1px solid #2f5a3a; border-radius: 6px; padding: 2px 8px; font-size: 12px; }
   #panel .blurb { color: #cfcabb; font-size: 13px; margin: 8px 0 4px; }
+  #panel .eco { margin: 10px 0 4px; padding-top: 8px; border-top: 1px solid #222; }
+  #panel .eco h3 { margin: 0 0 6px; font-size: 13px; color: #c9a04a; font-weight: 600; }
+  #panel .eco .detail {
+    margin: 0 0 8px; font-size: 12.5px; line-height: 1.5; color: #e0d8c8;
+    max-height: 220px; overflow: auto;
+  }
+  #panel .eco p { margin: 0 0 6px; font-size: 12.5px; line-height: 1.45; color: #d2c8b8; }
+  #panel .eco .en { color: #8a8274; font-size: 11px; display: block; margin-top: 2px; }
+  #panel .eco dt { color: #9aa; font-size: 11px; margin-top: 5px; }
+  #panel .eco dd { margin: 0 0 2px; font-size: 12px; color: #cfcabb; }
+  #panel .biosphere { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
+  #panel .biosphere .tag {
+    background: #1a2230; border: 1px solid #2a3a4e; border-radius: 4px;
+    padding: 1px 6px; font-size: 11px; color: #9ab;
+  }
   #panel .src { color: #6b7280; font-size: 11px; margin-top: 8px; border-top: 1px solid #222; padding-top: 6px; }
   #panel .warn { color: #c9a04a; }
   .credit { position: absolute; left: 12px; bottom: 92px; z-index: 10; color: #55607a; font-size: 11px; }
   .atmo-ring { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
-    z-index: 1; border-radius: 50%; pointer-events: none; mix-blend-mode: screen; }
+    z-index: 1; border-radius: 50%; pointer-events: none; mix-blend-mode: screen;
+    transition: box-shadow .35s ease, border-color .35s ease, width .35s ease, height .35s ease; }
+  /* Period-change warp flash (screen blend over the WebGL canvas) */
+  #warp {
+    position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0;
+    mix-blend-mode: screen;
+  }
+  #warp.go { animation: warpFlash .55s ease-out forwards; }
+  @keyframes warpFlash {
+    0%   { opacity: 0; transform: scale(0.55); }
+    28%  { opacity: .95; }
+    100% { opacity: 0; transform: scale(1.45); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #warp.go { animation: none; }
+    .atmo-ring { transition: none; }
+  }
 </style>
 </head>
 <body>
   <div id="webgl"></div>
   <div id="atmo" class="atmo-ring"></div>
+  <div id="warp" aria-hidden="true"></div>
   <div id="loading">加载地球…</div>
 
   <aside id="panel"><p>加载数据…</p></aside>
@@ -93,18 +125,65 @@
       plant_early: "早期植物", fern: "蕨", tree: "乔木", bug: "昆虫", frog: "两栖", reptile: "爬行",
       dino: "恐龙", bird: "鸟", mammal: "哺乳", flower: "花", grass: "草", human: "人类"
     };
+    var BIO_ZH = {
+      microbes: "微生物", algae: "藻类", marine_animals: "海生动物", land_plants: "陆地植物",
+      forests: "森林", land_animals: "陆生动物", flowers: "开花植物", grass: "草原"
+    };
 
     var periods = [], idx = 0, state = null;
+    var fxGen = 0;
+    var reduceMotion = !!(window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    if (window.matchMedia) {
+      try {
+        window.matchMedia("(prefers-reduced-motion: reduce)")
+          .addEventListener("change", function (e) { reduceMotion = !!e.matches; });
+      } catch (e0) { /* older Safari */ }
+    }
 
     // ---- Shared timeline API stub (see boot() for the real implementation) --
     // Defined immediately so the outer combined shell (../../evo-novel/.../timeline.html)
     // can call window.EarthGlobe.gotoIndex(i) right after the iframe fires "load",
     // even though `periods` isn't populated until earth_state.json finishes fetching.
     var __pendingGlobeIdx;
+    var __chrome = { timebar: true, panel: true };
+    var __ready = false;
+    var __readyCbs = [];
+
+    function applyChrome() {
+      var tb = document.getElementById("timebar");
+      var panel = document.getElementById("panel");
+      if (tb) tb.style.display = __chrome.timebar ? "" : "none";
+      if (panel) panel.style.display = __chrome.panel ? "" : "none";
+    }
+
+    function setChrome(opts) {
+      opts = opts || {};
+      if (opts.timebar !== undefined) __chrome.timebar = !!opts.timebar;
+      if (opts.panel !== undefined) __chrome.panel = !!opts.panel;
+      applyChrome();
+    }
+
+    function fireReady() {
+      __ready = true;
+      __readyCbs.splice(0).forEach(function (cb) {
+        try { cb(); } catch (e) { /* host */ }
+      });
+    }
+
     window.EarthGlobe = {
       gotoIndex: function (i) { __pendingGlobeIdx = i; },
       count: function () { return periods.length; },
       currentIndex: function () { return idx; },
+    };
+    window.EvoEarth = {
+      gotoIndex: function (i) { window.EarthGlobe.gotoIndex(i); },
+      setChrome: setChrome,
+      onReady: function (cb) {
+        if (typeof cb !== "function") return;
+        if (__ready) cb();
+        else __readyCbs.push(cb);
+      }
     };
 
     // Try a few paths so it works whether served from project root or vendor dir.
@@ -201,9 +280,11 @@
       if (p.co2_ppm == null) return "<span class='warn'>[待确认]</span>";
       return "≈" + p.co2_ppm + " ppm <span class='warn'>approx</span>";
     }
-    function renderPeriod(i) {
+    /** Apply period data + texture immediately (no fly-through). */
+    function applyPeriod(i) {
       idx = Math.max(0, Math.min(periods.length - 1, i));
       var p = periods[idx];
+      if (!p) return;
       document.getElementById("scrub").value = idx;
       var proc = (p.paleomap_ma == null);
       setTexture(p);
@@ -216,7 +297,28 @@
       var cast = (p.cast && p.cast.length)
         ? p.cast.map(function (c) { return "<span class='chip'>" + (CAST_ZH[c] || c) + "</span>"; }).join("")
         : "<span class='chip'>🌋 前生命 / 无生物</span>";
+      var bio = (p.biosphere && p.biosphere.length)
+        ? p.biosphere.map(function (b) {
+            return "<span class='tag'>" + (BIO_ZH[b] || b) + "</span>";
+          }).join("")
+        : "";
       var srcs = (p.sources || []).map(function (s) { return s.split(",")[0]; }).join(" · ");
+      var eco = p.ecology || null;
+      var ecoHtml = "";
+      if (eco) {
+        ecoHtml =
+          "<div class='eco'><h3>详细描述</h3>" +
+          "<div class='detail'>" + (eco.detail_zh || eco.summary_zh || "") +
+          (eco.detail_en ? "<span class='en'>" + eco.detail_en + "</span>" : "") +
+          "</div>" +
+          "<h3>分项环境</h3>" +
+          "<dl>" +
+          (eco.atmosphere_zh ? "<dt>大气</dt><dd>" + eco.atmosphere_zh + "</dd>" : "") +
+          (eco.ocean_zh ? "<dt>海洋</dt><dd>" + eco.ocean_zh + "</dd>" : "") +
+          (eco.land_zh ? "<dt>陆地</dt><dd>" + eco.land_zh + "</dd>" : "") +
+          (eco.biota_zh ? "<dt>生物</dt><dd>" + eco.biota_zh + "</dd>" : "") +
+          "</dl></div>";
+      }
 
       document.getElementById("panel").innerHTML =
         "<h2>" + p.name_zh + "</h2><div class='en'>" + p.name_en + " · " + p.from_ma + "–" + p.to_ma + " Ma</div>" +
@@ -225,40 +327,150 @@
           "<span class='badge'>🧊 " + (ICE[p.ice] || p.ice) + "</span>" +
           "<span class='badge'>🌊 海平面" + (SEA[p.sea_level] || p.sea_level) + "</span>" +
           (proc ? "<span class='badge warn'>自制示意贴图·非古地理</span>" : "") +
+          (p.imagery && p.imagery.pick === "mid_period" && p.paleomap_ma != null
+            ? "<span class='badge'>贴图≈" + p.paleomap_ma + " Ma</span>" : "") +
         "</div>" +
         "<dl class='grid'>" +
           "<dt>🫁 O₂</dt><dd>" + (p.o2_pct != null ? p.o2_pct + " %" : "[待确认]") + "</dd>" +
           "<dt>🟤 CO₂</dt><dd>" + co2Str(p) + "</dd>" +
           "<dt>🗺 大陆</dt><dd>" + p.continents + "</dd>" +
         "</dl>" +
+        (bio ? "<div class='biosphere'>" + bio + "</div>" : "") +
         "<div class='cast'>" + cast + "</div>" +
         "<p class='blurb'>" + (p.blurb_zh || "") + "</p>" +
         (p.blurb_en ? "<p class='blurb en'>" + p.blurb_en + "</p>" : "") +
+        ecoHtml +
         "<div class='src'>来源：" + srcs + (p.pending ? " · <span class='warn'>含待确认</span>" : "") + "</div>";
     }
+
+    function fireWarp(p) {
+      var el = document.getElementById("warp");
+      if (!el || !p) return;
+      var a = p.atmosphere_rgb || [201, 160, 74];
+      el.style.background =
+        "radial-gradient(circle at 50% 48%," +
+        "rgba(" + a[0] + "," + a[1] + "," + a[2] + ",0.75) 0%," +
+        "rgba(" + a[0] + "," + a[1] + "," + a[2] + ",0.22) 38%," +
+        "transparent 68%)";
+      el.classList.remove("go");
+      void el.offsetWidth;
+      el.classList.add("go");
+    }
+
+    /**
+     * Cool period switch: shrink+spin out → swap paleomap → overshoot settle in.
+     * Direction follows scrub (past ↔ future). Cancels mid-flight on rapid scrub.
+     */
+    function transitionTo(i) {
+      i = Math.max(0, Math.min(periods.length - 1, i));
+      if (!periods[i]) return;
+      if (!sphere || !camera || reduceMotion || i === idx) {
+        applyPeriod(i);
+        return;
+      }
+      var gen = ++fxGen;
+      var dir = i > idx ? 1 : -1;
+      var target = periods[i];
+      fireWarp(target);
+      noRotation = true;
+      var startY = sphere.rotation.y;
+      var camZ0 = 2.2;
+      var t0 = performance.now();
+      var OUT = 260;
+      var IN = 480;
+
+      function setScale(s) {
+        if (sphere) sphere.scale.set(s, s, s);
+        if (clouds) clouds.scale.set(s, s, s);
+      }
+
+      function tickOut(now) {
+        if (gen !== fxGen) return;
+        var u = Math.min(1, (now - t0) / OUT);
+        var e = u * u;
+        setScale(1 - 0.34 * e);
+        var y = startY + dir * e * Math.PI * 1.4;
+        if (sphere) sphere.rotation.y = y;
+        if (clouds) clouds.rotation.y = y;
+        camera.position.z = camZ0 + 0.42 * e;
+        if (stars) stars.rotation.y += 0.004 * dir;
+        if (u < 1) {
+          requestAnimationFrame(tickOut);
+          return;
+        }
+        applyPeriod(i);
+        if (!sphere) { noRotation = false; camera.position.z = camZ0; return; }
+        setScale(0.62);
+        var t1 = performance.now();
+        var y0 = sphere.rotation.y;
+        function tickIn(now2) {
+          if (gen !== fxGen) return;
+          var u2 = Math.min(1, (now2 - t1) / IN);
+          // easeOutBack
+          var c1 = 1.65, c3 = c1 + 1;
+          var e2 = 1 + c3 * Math.pow(u2 - 1, 3) + c1 * Math.pow(u2 - 1, 2);
+          var s = 0.62 + 0.38 * e2;
+          if (u2 >= 1) s = 1;
+          setScale(s);
+          var y2 = y0 + dir * (1 - Math.pow(1 - u2, 2)) * Math.PI * 0.55;
+          sphere.rotation.y = y2;
+          if (clouds) clouds.rotation.y = y2;
+          camera.position.z = camZ0 + 0.42 * (1 - (1 - Math.pow(1 - u2, 3)));
+          if (u2 < 1) {
+            requestAnimationFrame(tickIn);
+            return;
+          }
+          setScale(1);
+          camera.position.z = camZ0;
+          noRotation = false;
+        }
+        requestAnimationFrame(tickIn);
+      }
+      requestAnimationFrame(tickOut);
+    }
+
+    function renderPeriod(i) { transitionTo(i); }
 
     function boot(data) {
       // oldest -> youngest (big Ma first) so the slider left=deep past, right=now
       periods = (data.periods || []).slice().sort(function (a, b) { return b.from_ma - a.from_ma; });
       document.getElementById("scrub").max = periods.length - 1;
+      // When embedded under timeline.html, parent owns the scrub — hide duplicate chrome
+      // so the ecology panel can use more vertical space.
+      try {
+        if (window.parent && window.parent !== window) {
+          var tb = document.getElementById("timebar");
+          var cr = document.querySelector(".credit");
+          if (tb) tb.style.display = "none";
+          if (cr) cr.style.bottom = "12px";
+          var panel = document.getElementById("panel");
+          if (panel) panel.style.maxHeight = "calc(100vh - 32px)";
+        }
+      } catch (e) { /* cross-origin */ }
       initGlobe();
-      renderPeriod(__pendingGlobeIdx != null ? __pendingGlobeIdx : 0);
-      document.getElementById("prev").onclick = function () { renderPeriod(idx - 1); };
-      document.getElementById("next").onclick = function () { renderPeriod(idx + 1); };
-      document.getElementById("now").onclick = function () { renderPeriod(periods.length - 1); };
-      document.getElementById("scrub").oninput = function () { renderPeriod(parseInt(this.value, 10)); };
+      // First paint: no fly-through (avoids animating from empty sphere).
+      applyPeriod(__pendingGlobeIdx != null ? __pendingGlobeIdx : 0);
+      document.getElementById("prev").onclick = function () { transitionTo(idx - 1); };
+      document.getElementById("next").onclick = function () { transitionTo(idx + 1); };
+      document.getElementById("now").onclick = function () { transitionTo(periods.length - 1); };
+      document.getElementById("scrub").oninput = function () {
+        transitionTo(parseInt(this.value, 10));
+      };
       window.addEventListener("keydown", function (e) {
-        if (e.keyCode === 37) renderPeriod(idx - 1);
-        else if (e.keyCode === 39) renderPeriod(idx + 1);
+        if (e.keyCode === 37) transitionTo(idx - 1);
+        else if (e.keyCode === 39) transitionTo(idx + 1);
       });
       window.addEventListener("resize", function () { setAtmosphere(periods[idx]); });
 
       // Replace the pre-data stub (above) with the real, immediately-acting version.
       window.EarthGlobe = {
-        gotoIndex: function (i) { renderPeriod(i); },
+        gotoIndex: function (i) { transitionTo(i); },
         count: function () { return periods.length; },
         currentIndex: function () { return idx; },
       };
+      window.EvoEarth.gotoIndex = function (i) { transitionTo(i); };
+      applyChrome();
+      fireReady();
     }
 
     if (!Detector.webgl) {

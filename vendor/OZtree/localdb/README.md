@@ -118,6 +118,11 @@ tar -xzf backups/img_YYYYMMDD.tar.gz -C ../static/FinalOutputs/
   - `local.html` 新增 `window.setTimeCursor(ma)`（调用即缓冲，不怕加载时序），供外层壳驱动。
   - `vendor/ancient-earth/earth-globe.html` 同样新增 `window.EarthGlobe.gotoIndex(i)`（同样缓冲）。
   - 新页面 `evo-novel/graph/web/timeline.html`：外层壳 + 双 iframe（同源，直接 `contentWindow` 互调），一条共享滑轨（27 格）联动树的淡出/常亮枝与球的贴图/状态面板；「今」强制 cursor=0 回到满配色，作为动画终点。详见 `workflows/earth-globe.md` §Phase E。
+- **2026-07-22** 用户反馈"看不出来树的变化，颜色/灭绝证据有没有搜集"→ 第三层修复（对比度 + 灭绝证据 + 诚实标注）：
+  - **`geo_time_theme.js` 淡出改三态**：原来"非当下"一律同一种浅灰，现在拆成 `future`（尚未分化出——近乎背景色的极浅灰 `rgb(225,223,219)`，几乎"看不见"=还没发生）与 `past`（已进一步分化——明显的暖灰 `rgb(150,138,122)`，区别于 `live` 的饱和纪配色），三态视觉上互不相同。拖动滑轨时能看到"live 亮色"像一道波前扫过 future(隐)→live(亮)→past(灰) 三态，而不是单一淡出。单测改 2 例、增 1 例（future/past 互斥），33→34/34 通过。引擎四次构建 `OZentry.2870d7f7…`。
+  - **显生宙五次大灭绝**（`gen_earth_state.py` 新增 `EXTINCTIONS`→`earth_state.json#extinction_events`，5 条，日期精确对齐已有纪边界 `to_ma`：443.8/358.9/251.902/201.4/66.0 Ma）：奥陶纪末、晚泥盆纪、二叠纪末（大灭绝之王）、三叠纪末、白垩纪末（K–Pg）。每条含属/种损失区间（不给假精度的单点数字）+ 成因简述（中英）+ 引用（Wikipedia "Extinction event" 汇编 Stanley 2016 PNAS / NPS / Our World in Data / Bentley et al. Historical Geology）。**寒武纪前的灭绝不列**——化石记录太稀疏，无法量化（Our World in Data 原文即如此声明），避免假装有证据。
+  - `timeline.html`：滑轨下叠 5 个红色◆刻度（可点击直跳、hover 提示名称+年代），越过灭绝边界时全屏红色脉冲闪光 + 弹窗卡片（灭绝名/双语/属种损失区间/成因/来源，可关闭）。树面板左下角新增诚实标注"🦴 生命树仅含现存物种谱系，无法直接画出已灭绝支系——灭绝以红色标记＋弹窗数据呈现"，说明为什么树本身画不出灭绝（OneZoom 是现存种谱系树，架构性限制，不是没做）。
+  - 浏览器验证：冥古宙(idx0)大部分主干为 live 洋红；播放到白垩纪末(idx24)触发弹窗（K–Pg，40–47%属/76%种，引用齐全）；同一时刻树上明显可见 live 洋红收缩为几个小点、past 暖灰扩大到大半主干——对比冥古宙截图，"随时间演变"这次是真的看得出来了。"今"按钮仍正确回到满配色无淡出。
 
 ---
 

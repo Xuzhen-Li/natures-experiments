@@ -18,25 +18,32 @@
   #hud b { color: #6b5636; }
   #loading { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
     font: 15px system-ui; color: #8a7550; z-index: 5; }
-  /* Enhanced info panel: geological context for the tapped taxon */
+  /* Enhanced info panel: taxon intro + geological context */
   #info-panel {
-    position: absolute; top: 10px; right: 10px; z-index: 20; width: 300px;
+    position: absolute; top: 10px; right: 10px; z-index: 20; width: min(360px, calc(100vw - 20px));
     max-height: calc(100vh - 20px); overflow: auto; display: none;
-    font: 13px/1.5 -apple-system, system-ui, sans-serif; color: #2b2b2b;
-    background: rgba(255,255,255,.96); border: 1px solid #d8cbb0;
+    font: 13px/1.55 -apple-system, system-ui, sans-serif; color: #2b2b2b;
+    background: rgba(255,255,255,.97); border: 1px solid #d8cbb0;
     border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.15); pointer-events: auto;
   }
-  #info-panel .ip-head { padding: 10px 12px; border-bottom: 1px solid #eee; position: relative; }
-  #info-panel .ip-sci { font-weight: 600; font-size: 15px; }
-  #info-panel .ip-cn { color: #666; }
+  #info-panel .ip-head { padding: 10px 28px 10px 12px; border-bottom: 1px solid #eee; position: relative; }
+  #info-panel .ip-sci { font-weight: 600; font-size: 15px; font-style: italic; }
+  #info-panel .ip-cn { color: #555; margin-top: 2px; }
+  #info-panel .ip-meta { color: #888; font-size: 11px; margin-top: 4px; }
   #info-panel .ip-close { position: absolute; top: 8px; right: 10px; cursor: pointer;
     border: none; background: none; font-size: 18px; color: #999; line-height: 1; }
-  #info-panel .ip-period { padding: 8px 12px; display: flex; align-items: center; gap: 8px; }
+  #info-panel .ip-sec { padding: 10px 12px; border-bottom: 1px solid #f0ebe3; }
+  #info-panel .ip-sec:last-child { border-bottom: none; }
+  #info-panel .ip-label { font-size: 11px; letter-spacing: .04em; color: #8a7550; font-weight: 600;
+    text-transform: uppercase; margin-bottom: 6px; }
+  #info-panel .ip-intro { color: #333; }
+  #info-panel .ip-intro .en { color: #777; font-size: 12px; margin-top: 6px; }
+  #info-panel .ip-period { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
   #info-panel .ip-swatch { width: 16px; height: 16px; border-radius: 3px; flex: none; border: 1px solid rgba(0,0,0,.2); }
-  #info-panel .ip-span { padding: 0 12px 8px; color: #555; font-size: 12px; }
-  #info-panel .ip-img { width: 100%; display: block; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
-  #info-panel .ip-blurb { padding: 10px 12px; }
-  #info-panel .ip-blurb .en { color: #777; font-size: 12px; margin-top: 4px; }
+  #info-panel .ip-span { color: #555; font-size: 12px; margin-bottom: 8px; }
+  #info-panel .ip-img { width: 100%; display: block; border-radius: 4px; margin: 6px 0; }
+  #info-panel .ip-blurb { color: #333; }
+  #info-panel .ip-blurb .en { color: #777; font-size: 12px; margin-top: 6px; }
   #info-panel .ip-note { padding: 6px 12px 10px; color: #999; font-size: 11px; }
 </style>
 </head>
@@ -79,26 +86,42 @@
   <!-- Geological periods/eons + environment blurbs + reconstruction images (window.OZ_GEO) -->
   <script src="geo_time.global.js"></script>
   <!-- our locally-built OneZoom engine -->
-  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.e6491733cebca562d21f.js"></script>
-  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.fd3546f83b4f4c1b1550.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZentry.c32dc32d8ac544ecd981.js"></script>
+  <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.283c749af76ba3c6fba9.js"></script>
 
   <script>
   // Point the engine at OneZoom's live data + metadata API (tree version 29194525).
   // Copied verbatim from https://www.onezoom.org/life so data & styling match exactly.
   var OZ_VER = 29194525;
-  // Local SQLite-backed metadata API (localdb/oz_local_api.py on :8800).
-  // It serves node names/pics/vernaculars/IUCN from our own DB, fetching any
-  // miss from onezoom.org once and caching it. Set OZ_API to the onezoom.org
-  // URL to bypass the local DB.
-  var OZ_API = "http://127.0.0.1:8800/API";
-  // Serve thumbnails from our own static server once crawl_images.py has fetched
-  // them (into static/FinalOutputs/img/). Set IMAGES_LOCAL=false to fall back to
-  // onezoom.org while the image crawl is still filling in.
+  // Metadata API (names / pic IDs / vernaculars):
+  //   - Prefer same-origin /API (serve_evo.py on :8790 — static + API in one process)
+  //   - Classic split stack: static :8799 + oz_local_api.py :8800
+  //   - ?oz_api=http://host:port/API overrides
+  var OZ_API = (function () {
+    try {
+      var q = new URLSearchParams(location.search || "");
+      var override = q.get("oz_api");
+      if (override) return override.replace(/\/$/, "");
+    } catch (e) { /* ignore */ }
+    if (location.port === "8799") return "http://127.0.0.1:8800/API";
+    return location.origin + "/API";
+  })();
+  // Thumbnails under this page dir (static/FinalOutputs/img/). Same-origin when
+  // served via serve_evo.py / :8790 or OZtree :8799.
   var IMAGES_LOCAL = true;
-  var IMG_BASE = IMAGES_LOCAL ? "http://127.0.0.1:8799" : "https://www.onezoom.org";
+  var OZ_DIR = (function () {
+    try {
+      return location.href.replace(/[^\/]*$/, "").replace(/\/$/, "");
+    } catch (e) { return ""; }
+  })();
+  var IMG_BASE = IMAGES_LOCAL ? (OZ_DIR || "http://127.0.0.1:8799") : "https://www.onezoom.org";
   window.server_urls = {
     data_path_pics: function (src, src_id, preferred_px, square) {
-      if (src === 'static') return IMG_BASE + "/OZtree/static/images/" + src_id;
+      if (src === 'static') {
+        return IMAGES_LOCAL
+          ? (IMG_BASE + "/static/images/" + src_id)
+          : (IMG_BASE + "/OZtree/static/images/" + src_id);
+      }
       return IMG_BASE + "/static/FinalOutputs/img/" + src + "/" +
              src_id.toString().slice(-3) + "/" + src_id + ".jpg";
     },
@@ -110,8 +133,6 @@
     update_visit_count_api: OZ_API + "/update_visit_count.json",
     tour_list_api:     "https://www.onezoom.org/tour/list.json",
     tour_search_api:   "https://www.onezoom.org/tour/search.json",
-    // Topology + cut map are served LOCALLY (downloaded once) so first paint is instant.
-    // Only per-node metadata (names/images) still comes from the live /API below.
     static_data_url_func: function (data_name) {
       var tmpl = 'static/FinalOutputs/data/BASEBASE_' + OZ_VER + '.EXTEXT';
       var p = data_name.split(".", 2);
@@ -119,22 +140,26 @@
     }
   };
 
-  // ---- Enhanced info panel: geological context for the tapped taxon --------
-  // openLinkouts fires the instant a node/leaf is tapped (before any AJAX). We
-  // render our own panel from the tapped node's divergence date (node.lengthbr,
-  // in Ma) + window.OZ_GEO (periods/eons + environment blurbs + reconstruction
-  // images generated from earth_timeline.json).
+  // ---- Info panel: taxon intro + geological context ------------------------
+  // openLinkouts fires on tap (before AJAX). We show: (1) curated/template
+  // taxon intro, (2) period essay from OZ_GEO.detail_*, (3) optional API vern.
+  var TAXON_INTROS = { by_name: {} };
+  fetch('taxon_intros.json').then(function (r) { return r.json(); }).then(function (j) {
+    TAXON_INTROS = j || TAXON_INTROS;
+  }).catch(function () { /* offline / missing file — template only */ });
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
   function geoImgUrl(imgPath) {
-    // earth_timeline paths look like "img/maps/period-cambrian.png"; our static
-    // server exposes that dir via the evo-art symlink.
     return imgPath ? 'evo-art/' + imgPath.replace(/^img\//, '') : '';
   }
   function periodsBetween(oldMa, youngMa) {
-    // list period objects a lineage crosses between two ages (old..young, Ma)
     if (!window.OZ_GEO) return [];
     var out = [];
     window.OZ_GEO.data.periods.forEach(function (p) {
-      // overlap of [youngMa, oldMa] with [p.to_ma, p.from_ma]
       if (p.from_ma > youngMa && p.to_ma < oldMa) out.push(p);
     });
     return out;
@@ -144,56 +169,199 @@
     if (node && node.upnode && node.upnode.lengthbr > 0) return node.upnode.lengthbr;
     return 0;
   }
+  function lookupTaxonIntro(sci) {
+    if (!sci) return null;
+    var key = String(sci).trim().toLowerCase();
+    var map = (TAXON_INTROS && TAXON_INTROS.by_name) || {};
+    if (map[key]) return map[key];
+    // genus-level fallback for binomials (e.g. Homo sapiens → Homo)
+    var parts = key.split(/\s+/);
+    if (parts.length > 1 && map[parts[0]]) return map[parts[0]];
+    return null;
+  }
+  function templateIntro(sci, cn, isLeaf, ma, g, crossed) {
+    var name = cn || sci || '此支系';
+    var role = isLeaf
+      ? '现存物种（叶节点）——树上的末梢代表仍存活的谱系末梢。'
+      : '演化支系（内节点）——其下包含若干现存后裔支系。';
+    var maStr = ma > 0
+      ? (ma >= 10 ? Math.round(ma) : ma.toFixed(1)) + ' Ma'
+      : '未知年代';
+    var periodBit = g
+      ? '对应地质纪「' + (g.name_zh || g.id) + '」' + (g.name_en ? '（' + g.name_en + '）' : '') + '。'
+      : '尚无匹配的地质纪标签。';
+    var spanBit = '';
+    if (ma > 0 && crossed && crossed.length > 1) {
+      spanBit = '从那时到今天，这条谱系跨越 ' + crossed.length + ' 个地质纪（' +
+        crossed.map(function (p) { return p.name_zh; }).join('→') + '）。';
+    } else if (ma > 0) {
+      spanBit = '该' + (isLeaf ? '物种所在支系' : '支系') + '的分化/标定年代约为 ' + maStr + '。';
+    }
+    var zh = name + '是生命之树上的' + (isLeaf ? '一个叶节点' : '一个支系节点') + '。' +
+      role + periodBit + spanBit +
+      '本树仅绘制现存物种后裔；已灭绝旁支不会作为独立死枝出现。可继续缩放进入子支，或对照时间轴查看当时地球环境。';
+    var en = (sci || name) + ' is ' + (isLeaf ? 'an extant tip' : 'an interior clade') +
+      ' on this Tree of Life. ' +
+      (g ? ('Associated geological unit: ' + (g.name_en || g.id) + '. ') : '') +
+      (ma > 0 ? ('Age mark ≈ ' + maStr + '. ') : '') +
+      'Only extant lineages are drawn; extinct side-branches are not shown as dead twigs.';
+    return { zh: zh, en: en };
+  }
+  function periodEssay(g) {
+    if (!g) return { zh: '', en: '' };
+    var zh = g.detail_zh || g.blurb_zh || '';
+    var en = g.detail_en || g.blurb_en || '';
+    // Cap very long essays in the side panel
+    if (zh.length > 520) zh = zh.slice(0, 500).replace(/\s+\S*$/, '') + '…';
+    if (en.length > 420) en = en.slice(0, 400).replace(/\s+\S*$/, '') + '…';
+    return { zh: zh, en: en };
+  }
   function showInfoPanel(node) {
     var panel = document.getElementById('info-panel');
     if (!panel || !node) return;
-    var sci = node.latin_name || '', cn = node.cname || '';
+    var sci = node.latin_name || '';
+    var cn = node.cname || '';
     var ma = nodeDateMa(node);
     var g = window.OZ_GEO ? window.OZ_GEO.geo_for_ma(ma) : null;
-    var isLeaf = node.is_leaf;
+    var isLeaf = !!node.is_leaf;
+    var crossed = ma > 0 ? periodsBetween(ma, 0) : [];
+    var curated = lookupTaxonIntro(sci);
+    var intro = curated || templateIntro(sci, cn, isLeaf, ma, g, crossed);
+    var essay = periodEssay(g);
+    var maLabel = ma > 0 ? (ma >= 10 ? Math.round(ma) : ma.toFixed(1)) + ' Ma' : '—';
+    var roleLabel = isLeaf ? '现存叶节点' : '演化支系';
 
     var html = '<div class="ip-head"><button class="ip-close" title="关闭">×</button>' +
-               '<div class="ip-sci">' + (sci || '(未命名支系)') + '</div>' +
-               (cn ? '<div class="ip-cn">' + cn + '</div>' : '') + '</div>';
+      '<div class="ip-sci">' + esc(sci || '(未命名支系)') + '</div>' +
+      '<div class="ip-cn" id="ip-cn">' + esc(cn || '') + '</div>' +
+      '<div class="ip-meta">' + roleLabel + ' · 年代标记 ' + esc(maLabel) +
+      (node.ott ? ' · OTT ' + esc(node.ott) : '') + '</div></div>';
 
-    if (g) {
-      html += '<div class="ip-period"><span class="ip-swatch" style="background:' + g.color + '"></span>' +
-              '<b>' + (g.name_zh || g.id) + '</b>&nbsp;<span style="color:#888">' + (g.name_en || '') + '</span></div>';
-    }
-    // Temporal span: origin (Ma) -> present, and periods crossed (long-lived lineages)
-    if (ma > 0) {
-      var crossed = periodsBetween(ma, 0);
-      var label = isLeaf ? '演化支存续' : '此支起源';
-      html += '<div class="ip-span">' + label + '：约 <b>' + (ma >= 10 ? Math.round(ma) : ma.toFixed(1)) +
-              ' Ma</b> 至今';
-      if (crossed.length > 1) {
-        html += '，跨越 <b>' + crossed.length + '</b> 个地质纪（' +
-                crossed.map(function (p) { return p.name_zh; }).join('→') + '）';
+    html += '<div class="ip-sec"><div class="ip-label">类群介绍</div>' +
+      '<div class="ip-intro" id="ip-intro">' + esc(intro.zh) +
+      (intro.en ? '<div class="en">' + esc(intro.en) + '</div>' : '') +
+      '</div></div>';
+
+    if (g || essay.zh) {
+      html += '<div class="ip-sec"><div class="ip-label">地质背景</div>';
+      if (g) {
+        html += '<div class="ip-period"><span class="ip-swatch" style="background:' + esc(g.color) + '"></span>' +
+          '<b>' + esc(g.name_zh || g.id) + '</b>&nbsp;<span style="color:#888">' + esc(g.name_en || '') + '</span></div>';
+      }
+      if (ma > 0) {
+        html += '<div class="ip-span">' + (isLeaf ? '演化支存续' : '此支起源') +
+          '：约 <b>' + esc(maLabel) + '</b> 至今';
+        if (crossed.length > 1) {
+          html += '，跨越 <b>' + crossed.length + '</b> 个地质纪';
+        }
+        html += '</div>';
+      }
+      if (g && g.img) {
+        html += '<img class="ip-img" src="' + esc(geoImgUrl(g.img)) + '" alt="' +
+          esc(g.name_zh || '') + ' 环境复原" onerror="this.style.display=\'none\'">';
+      }
+      if (essay.zh || essay.en) {
+        html += '<div class="ip-blurb">' + esc(essay.zh) +
+          (essay.en ? '<div class="en">' + esc(essay.en) + '</div>' : '') + '</div>';
       }
       html += '</div>';
     }
-    if (g && g.img) {
-      html += '<img class="ip-img" src="' + geoImgUrl(g.img) + '" alt="' + (g.name_zh || '') +
-              ' 环境复原" onerror="this.style.display=\'none\'">';
-    }
-    if (g && (g.blurb_zh || g.blurb_en)) {
-      html += '<div class="ip-blurb">' + (g.blurb_zh || '') +
-              (g.blurb_en ? '<div class="en">' + g.blurb_en + '</div>' : '') + '</div>';
-    }
-    html += '<div class="ip-note">环境复原为示意图，非古地理精确重建。</div>';
+
+    html += '<div class="ip-note">生命树只画现存后裔；环境复原为示意图。</div>';
 
     panel.innerHTML = html;
     panel.style.display = 'block';
     panel.querySelector('.ip-close').addEventListener('click', function () {
       panel.style.display = 'none';
     });
+
+    // Async: enrich Chinese vernacular from local API when missing
+    enrichVernacular(node, panel);
   }
 
+  function enrichVernacular(node, panel) {
+    if (!node || !panel || !window.server_urls || !window.server_urls.node_details_api) return;
+    if (!node.metacode) return;
+    var body = new URLSearchParams();
+    // API ids are OZ metacodes (not OTT); leaves → leaf_ids, interiors → node_ids.
+    if (node.is_leaf) body.set('leaf_ids', String(node.metacode));
+    else body.set('node_ids', String(node.metacode));
+    fetch(window.server_urls.node_details_api, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: body.toString()
+    }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+      if (!data || !panel.isConnected) return;
+      var vern = '';
+      var rows = data.vernacular_by_ott || [];
+      if (rows.length) vern = rows[0][1] || '';
+      if (!vern && (data.vernacular_by_name || []).length) {
+        vern = data.vernacular_by_name[0][1] || '';
+      }
+      if (!vern) return;
+      var cnEl = panel.querySelector('#ip-cn');
+      if (cnEl && !cnEl.textContent.trim()) cnEl.textContent = vern;
+    }).catch(function () { /* API down — ignore */ });
+  }
+
+  window.__evoTreeTapCbs = [];
+  window.__ozPanelOn = true;
+  window.__pendingFlyTo = null;
+
+  function nodeTapPayload(node) {
+    if (!node) return { sci: '', ott: null, ma: 0, isLeaf: false };
+    return {
+      sci: node.latin_name || '',
+      ott: node.ott || null,
+      ma: nodeDateMa(node),
+      isLeaf: !!node.is_leaf
+    };
+  }
+
+  function emitNodeTap(node) {
+    var payload = nodeTapPayload(node);
+    window.__evoTreeTapCbs.forEach(function (cb) {
+      try { cb(payload); } catch (e) { /* host callback */ }
+    });
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: 'evo-tree-tap', payload: payload }, '*');
+      }
+    } catch (e2) { /* cross-origin */ }
+  }
+
+  function flyToSpec(spec) {
+    spec = spec || {};
+    var dest = spec.pinpoint;
+    if (!dest && spec.ott != null && spec.ott !== '') dest = '@=' + spec.ott;
+    if (!dest && spec.name) dest = '@' + spec.name;
+    if (!dest) return Promise.resolve(null);
+    var oz = window.onezoom;
+    if (!oz || !oz.controller || typeof oz.controller.default_move_to !== 'function') {
+      window.__pendingFlyTo = spec;
+      return Promise.resolve(null);
+    }
+    return oz.controller.default_move_to(dest);
+  }
+
+  window.EvoTree = {
+    flyTo: flyToSpec,
+    setTimeCursor: function (ma) { return window.setTimeCursor(ma); },
+    onNodeTap: function (cb) {
+      if (typeof cb === 'function') window.__evoTreeTapCbs.push(cb);
+    },
+    setOzPanel: function (on) {
+      window.__ozPanelOn = !!on;
+      var p = document.getElementById('info-panel');
+      if (p && !on) p.style.display = 'none';
+    }
+  };
+
   window.globals = { UI_callbacks: {
-    // data = ott (leaf) or OZid (node); type = 'ott' | 'OZid'; node = tapped midnode (local extension)
-    openLinkouts: function (data, type, node) { showInfoPanel(node); },
-    // Our local DB doesn't serve the web2py linkout tabs; the panel is complete
-    // already, so this is a no-op (stub URL returns [] to avoid the dev-error alert).
+    openLinkouts: function (data, type, node) {
+      emitNodeTap(node);
+      if (window.__ozPanelOn !== false) showInfoPanel(node);
+    },
     populateLinkouts: function () { },
     closeAll: function () { var p = document.getElementById('info-panel'); if (p) p.style.display = 'none'; }
   } };
@@ -254,8 +422,15 @@
         if (!geoOn) { geoOn = true; if (btn) btn.textContent = '🌍 地质纪配色: 开'; }
         applyTheme(GEO_ON);
       };
+      window.EvoTree.setTimeCursor = function (ma) { return window.setTimeCursor(ma); };
+      window.EvoTree.flyTo = flyToSpec;
       if (window.__pendingTimeCursorMa !== undefined) {
         window.setTimeCursor(window.__pendingTimeCursorMa);
+      }
+      if (window.__pendingFlyTo) {
+        var pending = window.__pendingFlyTo;
+        window.__pendingFlyTo = null;
+        flyToSpec(pending);
       }
     });
   });

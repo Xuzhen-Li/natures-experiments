@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # .../vendor/OZtree/localdb -> project root is 3 up
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 SRC = os.path.join(ROOT, "evo-novel", "graph", "web", "data", "earth_timeline.json")
+ECOLOGY = os.path.join(ROOT, "evo-novel", "graph", "web", "data", "period_ecology.json")
 OUT = os.path.join(HERE, "..", "OZprivate", "rawJS", "OZTreeModule", "src", "factory", "geo_time.js")
 # Where the reconstruction images live, relative to local.html (served by :8799 static root = vendor/OZtree)
 IMG_PREFIX = "http://127.0.0.1:8799/../evo-art/"  # placeholder, overwritten below
@@ -51,11 +52,16 @@ def main():
     data = json.load(open(SRC, encoding="utf-8"))
     periods = data["periods"]
     eons = data["eons"]
+    ecology = {}
+    if os.path.isfile(ECOLOGY):
+        eco_raw = json.load(open(ECOLOGY, encoding="utf-8"))
+        ecology = eco_raw.get("periods", eco_raw) or {}
 
     def clean(p, is_eon=False):
         pid = p["id"]
         color = (EON_COLOR if is_eon else ICS).get(pid, p.get("color", "#888888"))
         r, g, b = hex_to_rgb(color)
+        eco = ecology.get(pid) or {}
         return {
             "id": pid,
             "name_en": p.get("name_en") or pid.capitalize(),
@@ -67,6 +73,9 @@ def main():
             "rgb": [r, g, b],
             "blurb_zh": p.get("blurb_zh", ""),
             "blurb_en": p.get("blurb_en", ""),
+            # Long era essays from period_ecology.json (for info panel)
+            "detail_zh": eco.get("detail_zh", ""),
+            "detail_en": eco.get("detail_en", ""),
             "img": p.get("img", ""),
         }
 

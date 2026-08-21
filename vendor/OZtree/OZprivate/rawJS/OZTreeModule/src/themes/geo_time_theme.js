@@ -10,58 +10,65 @@
  * so this colour mapping — not geometric rings — is the faithful way to read
  * geological time off the tree.
  *
- * Time-cursor ("tree through time") mode: when window.OZ_TIME_CURSOR_MA is set to a
- * positive Ma value (driven by the shared timeline UI in timeline.html), only the
- * branches/leaves that are the LIVE, not-yet-further-split lineage AT that instant
- * keep their full period colour; everything else (not yet originated, or already
- * split into finer descendants by that time) fades to pale grey. Dragging the
- * cursor toward the present converges on the full persistent colouring (cursor<=0
- * disables cursor mode entirely, since "today" == every current tip, i.e. the
- * normal view). See is_live_at_cursor() for the crossing-edge formula. */
+ * Time-cursor ("growth silhouette") mode: when window.OZ_TIME_CURSOR_MA is set to a
+ * positive Ma value (driven by timeline.html), every branch/leaf is classified into
+ * one of three states relative to that instant:
+ *   - 'live'    undivided lineage AT that time -> full saturated period colour
+ *   - 'future'  not originated yet -> nearly invisible (α≈0); topology still
+ *               occupies space but should not read as a pale ghost tree
+ *   - 'past'    already subdivided further -> desaturated period-hue skeleton
+ *               (NOT extinction — ancestral stems of living tips)
+ * Cursor <=0 disables cursor mode (full persistent period colouring).
+ * See research/fable5-tree-time-cursor-ux.md · cursor_state() below. */
 
-import { geo_color_for_ma } from '../factory/geo_time';
+import { geo_color_for_ma, geo_for_ma } from '../factory/geo_time';
 
-const FADE_RGB = [190, 190, 190];
+const FUTURE_ALPHA = 0.02; // nearly invisible — "not yet born"
+const PAST_SATURATION = 0.35; // keep period hue identity, muted skeleton
+const PAST_ALPHA_SCALE = 0.7;
+const GREY_RGB = [150, 150, 150];
 
 function get_cursor_ma() {
   const c = (typeof window !== 'undefined') ? window.OZ_TIME_CURSOR_MA : null;
   return (typeof c === 'number' && c > 0) ? c : null;
 }
 
-/** Is the branch leading to `node` the single, undivided lineage at time `cursorMa`?
- *  True iff cursorMa falls within [node's own split date (0 if leaf/undivided),
- *  parent's split date (Infinity if root)] — i.e. the parent had already split
- *  this lineage off, but `node` itself hadn't split further (or is a leaf, so it
- *  never does). */
-function is_live_at_cursor(node, cursorMa) {
+/** Classify the branch leading to `node` relative to time `cursorMa`.
+ *  parentMa = when node's lineage was split off from its parent (Infinity if root).
+ *  ownMa    = when node itself splits into its children (0 if leaf/undivided).
+ *  'live' iff ownMa <= cursorMa <= parentMa; 'future' if cursorMa > parentMa
+ *  (not born yet); 'past' if cursorMa < ownMa (already split further). */
+function cursor_state(node, cursorMa) {
   const parentMa = (node && node.upnode && node.upnode.lengthbr > 0) ? node.upnode.lengthbr : Infinity;
   const ownMa = (node && !node.is_leaf && node.lengthbr && node.lengthbr > 0) ? node.lengthbr : 0;
-  return cursorMa <= parentMa && cursorMa >= ownMa;
+  if (cursorMa > parentMa) return 'future';
+  if (cursorMa < ownMa) return 'past';
+  return 'live';
 }
 
-function fade_rgba(alpha) {
+function is_live_at_cursor(node, cursorMa) {
+  return cursor_state(node, cursorMa) === 'live';
+}
+
+function rgba_of(rgb, alpha) {
   const a = (alpha == null) ? 1 : alpha;
-  return `rgba(${FADE_RGB[0]},${FADE_RGB[1]},${FADE_RGB[2]},${0.22 * a})`;
+  return `rgba(${rgb[0]},${rgb[1]},${rgb[2]},${a})`;
 }
 
-let black = 'rgb(0,0,0)';
-let dark_grey = 'rgb(75,75,75)';
-let grey = 'rgb(150,150,150)';
-let light_grey = 'rgb(135,135,135)';
-let off_white = 'rgb(240,240,240)';
-let white = 'rgb(255,255,255)';
+/** Desaturate toward grey while keeping a hint of the period hue. */
+function mute_rgb(rgb, sat) {
+  const g = 0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2];
+  return [
+    Math.round(g + (rgb[0] - g) * sat),
+    Math.round(g + (rgb[1] - g) * sat),
+    Math.round(g + (rgb[2] - g) * sat),
+  ];
+}
 
-let half_transparent_black = 'rgba(0,0,0,0.5)';
-let transparent_black = 'rgba(0,0,0,0.2)';
-let slightly_tranparent_white = 'rgba(255,255,255,0.85)';
-let half_transparent_white = 'rgba(255,255,255,0.5)';
-
-let pastel_red = 'rgb(255,130,130)';
-let pastel_green = 'rgb(130,255,130)';
-let pastel_blue = 'rgb(130,130,255)';
-let pastel_cyan = 'rgb(100,200,200)';
-let pastel_magenta = 'rgb(200,100,200)';
-let pastel_yellow = 'rgb(200,200,100)';
+function rgb_for_branch(node) {
+  const g = geo_for_ma(branch_ma(node));
+  return (g && g.rgb) ? g.rgb : GREY_RGB;
+}
 
 /** Best date (Ma) to characterise the branch leading to `node`:
  *  its own divergence date, else its parent's (so terminal branches show a period). */
@@ -73,7 +80,14 @@ function branch_ma(node) {
 
 function period_color(node, alpha) {
   const cursorMa = get_cursor_ma();
-  if (cursorMa != null && !is_live_at_cursor(node, cursorMa)) return fade_rgba(alpha);
+  const a = (alpha == null) ? 1 : alpha;
+  if (cursorMa != null) {
+    const state = cursor_state(node, cursorMa);
+    if (state === 'future') return rgba_of([255, 255, 255], FUTURE_ALPHA * a);
+    if (state === 'past') {
+      return rgba_of(mute_rgb(rgb_for_branch(node), PAST_SATURATION), PAST_ALPHA_SCALE * a);
+    }
+  }
   return geo_color_for_ma(branch_ma(node), alpha);
 }
 
@@ -112,6 +126,25 @@ function copyright_stroke(node) {
 function copyright_text_fill(node) {
   return black;
 }
+
+let black = 'rgb(0,0,0)';
+let dark_grey = 'rgb(75,75,75)';
+let grey = 'rgb(150,150,150)';
+let light_grey = 'rgb(135,135,135)';
+let off_white = 'rgb(240,240,240)';
+let white = 'rgb(255,255,255)';
+
+let half_transparent_black = 'rgba(0,0,0,0.5)';
+let transparent_black = 'rgba(0,0,0,0.2)';
+let slightly_tranparent_white = 'rgba(255,255,255,0.85)';
+let half_transparent_white = 'rgba(255,255,255,0.5)';
+
+let pastel_red = 'rgb(255,130,130)';
+let pastel_green = 'rgb(130,255,130)';
+let pastel_blue = 'rgb(130,130,255)';
+let pastel_cyan = 'rgb(100,200,200)';
+let pastel_magenta = 'rgb(200,100,200)';
+let pastel_yellow = 'rgb(200,200,100)';
 
 const theme = {
   branch: {
@@ -191,3 +224,4 @@ const theme = {
 };
 
 export default theme;
+export { cursor_state, is_live_at_cursor, mute_rgb, FUTURE_ALPHA, PAST_SATURATION };

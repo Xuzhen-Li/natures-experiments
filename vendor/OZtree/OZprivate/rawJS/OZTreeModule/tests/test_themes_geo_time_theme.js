@@ -4,11 +4,20 @@
  * function shape the engine's color_theme.get_color() invokes.
  */
 import geo_theme from '../src/themes/geo_time_theme.js';
-import { geo_color_for_ma } from '../src/factory/geo_time.js';
+import { geo_color_for_ma, geo_for_ma } from '../src/factory/geo_time.js';
 import test from 'tape';
 
 function node(age, richness) {
   return { lengthbr: age, richness_val: richness == null ? 2 : richness, upnode: null };
+}
+
+function mute_rgb(rgb, sat) {
+  const g = 0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2];
+  return [
+    Math.round(g + (rgb[0] - g) * sat),
+    Math.round(g + (rgb[1] - g) * sat),
+    Math.round(g + (rgb[2] - g) * sat),
+  ];
 }
 
 test('geo theme: branch stroke is a callable returning period colour', function (t) {
@@ -34,7 +43,7 @@ test('geo theme: leaf + interior colour funcs resolve', function (t) {
   t.end();
 });
 
-// ---- time-cursor ("tree through time") mode --------------------------------
+// ---- time-cursor ("growth silhouette") mode --------------------------------
 function withCursor(ma, fn) {
   var prev = global.window ? global.window.OZ_TIME_CURSOR_MA : undefined;
   if (!global.window) global.window = {};
@@ -50,12 +59,14 @@ test('geo theme: cursor disabled (default/0) behaves exactly like persistent mod
   t.end();
 });
 
-test('geo theme: cursor mode fades lineages not yet originated', function (t) {
+test('geo theme: cursor mode nearly hides lineages not yet originated (future)', function (t) {
   // A clade whose ancestor split (upnode.lengthbr) is 100 Ma didn't exist at 200 Ma.
   var n = { lengthbr: 50, is_leaf: false, upnode: { lengthbr: 100 } };
   withCursor(200, function () {
     var c = geo_theme.branch.stroke(n);
-    t.ok(/rgba\(190,190,190,/.test(c), 'not-yet-originated branch fades to grey at 200 Ma cursor: ' + c);
+    t.ok(/rgba\(255,255,255,0\.0?2/.test(c) || /rgba\(255,255,255,0\.02/.test(c),
+         'not-yet-originated branch nearly invisible at 200 Ma cursor: ' + c);
+    t.ok(c.indexOf('0.02') >= 0, 'future alpha ≈ 0.02: ' + c);
   });
   t.end();
 });
@@ -71,20 +82,33 @@ test('geo theme: cursor mode keeps full colour for the live crossing edge', func
   t.end();
 
   function branchMaOf(node) {
-    // mirrors geo_time_theme's private branch_ma(): own date, else parent's.
     if (node.lengthbr > 0) return node.lengthbr;
     if (node.upnode && node.upnode.lengthbr > 0) return node.upnode.lengthbr;
     return 0;
   }
 });
 
-test('geo theme: cursor mode fades an edge that has already split further by then', function (t) {
+test('geo theme: cursor mode mutes an edge that has already split further (past skeleton)', function (t) {
   // Same node as above, but cursor=200 Ma is younger than this node's own split (300 Ma)
-  // -> the "live" lineage at 200 Ma is one of this node's descendants, not this edge.
   var n = { lengthbr: 300, is_leaf: false, upnode: { lengthbr: 500 } };
   withCursor(200, function () {
     var c = geo_theme.branch.stroke(n);
-    t.ok(/rgba\(190,190,190,/.test(c), 'already-split-further edge fades at cursor=200 Ma: ' + c);
+    var rgb = geo_for_ma(300).rgb;
+    var muted = mute_rgb(rgb, 0.35);
+    var expect = 'rgba(' + muted[0] + ',' + muted[1] + ',' + muted[2] + ',0.7)';
+    t.equal(c, expect, 'already-split edge shows muted period-hue past skeleton: ' + c);
+    t.notOk(/rgba\(150,138,122/.test(c), 'past is no longer flat warm grey');
+  });
+  t.end();
+});
+
+test('geo theme: "future" and "past" fades are visually distinct from each other', function (t) {
+  var futureNode = { lengthbr: 50, is_leaf: false, upnode: { lengthbr: 100 } };
+  var pastNode = { lengthbr: 300, is_leaf: false, upnode: { lengthbr: 500 } };
+  withCursor(200, function () {
+    var future = geo_theme.branch.stroke(futureNode);
+    var past = geo_theme.branch.stroke(pastNode);
+    t.notEqual(future, past, 'future (not-yet-born) and past (already-split) use different colours: ' + future + ' vs ' + past);
   });
   t.end();
 });
