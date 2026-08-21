@@ -44,6 +44,12 @@ CURATED_OTT = {
     "testudines": 639666,
     "squamata": 35888,
     "columba": 938415,
+    "porifera": 67819,
+    "mollusca": 802117,
+    "annelida": 941620,
+    "echinodermata": 451020,
+    "vertebrata": 801601,
+    "hominidae": 770311,
 }
 
 

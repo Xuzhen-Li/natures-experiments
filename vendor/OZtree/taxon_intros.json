@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.2.0",
-    "note": "Curated taxon intros. Wave A (index.json names) thickened 2026-08-20 from OpenStax / UE / EOL / ICS-adjacent pages.",
+    "version": "1.3.0",
+    "note": "Curated taxon intros. Wave A 2026-08-20; Wave B batch 1 (period-essay signposts) 2026-08-21 from OpenStax Biology 2e pages.",
     "count": 98
   },
   "by_name": {
@@ -114,15 +114,17 @@
       "label_zh": "脊索动物"
     },
     "vertebrata": {
-      "zh": "脊椎动物：具脊椎/头骨的脊索动物主干。颌的出现、登陆、羊膜卵与恒温等创新，把它们从水推向陆地与天空。恐龙、鸟与哺乳都是这条线上的不同章节。",
-      "en": "Vertebrates: chordates with vertebrae/skulls. Jaws, landfall, amniotic eggs, and endothermy pushed them from water onto land and into the air. Dinosaurs, birds, and mammals are chapters on this line.",
+      "zh": "脊椎动物亚门以颅与（多数种类的）脊柱得名。脊索在胚胎诱导神经管，成体多被椎骨取代。教材写现生种逾六万两千，传统纲包括无颌、软骨鱼、硬骨鱼、两栖、爬行、鸟与哺乳；现代支序把鸟放进爬行。寒武纪化石如 Haikouella 被写成头索与脊椎之间的中间型。树上只见现存脊椎。",
+      "en": "Vertebrates are named for a cranium and, in most, a vertebral column. The notochord induces the neural tube in the embryo and is later replaced by vertebrae. The textbook lists more than 62,000 living species and traditional classes from jawless fishes to mammals; cladists place birds inside Reptilia. Cambrian Haikouella is written as an intermediate between cephalochordates and vertebrates. Only living vertebrates are drawn.",
       "period_hint": "ordovician",
-      "uncertainty": [],
+      "uncertainty": [
+        "盲鳗有颅无真正脊柱，是否算脊椎动物仍有分类争议"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates",
+        "https://openstax.org/books/biology-2e/pages/28-7-superphylum-deuterostomia"
+      ],
+      "label_zh": "脊椎动物"
     },
     "mammalia": {
       "zh": "哺乳类以毛发与乳腺为标志，是现生唯一的合弓类。教材把它们写成晚三叠起源、最早化石在早侏罗；现生三支是单孔、有袋与有胎盘。四腔心脏与鸟类收敛，不是同一祖先心脏的直接继承。新生代它们填补了恐龙退出后的许多生态位。",
@@ -173,26 +175,30 @@
       "label_zh": "昆虫"
     },
     "arthropoda": {
-      "zh": "节肢动物：外骨骼与分节附肢——昆虫、蛛形、甲壳与多足类等。自寒武纪海洋辐射以来，它们长期是动物多样性的主力。三叶虫等灭绝类群不会作为独立死枝画出。",
-      "en": "Arthropods: exoskeleton and jointed limbs—insects, arachnids, crustaceans, myriapods. Since the Cambrian they have dominated animal diversity. Extinct groups like trilobites are not drawn as dead branches.",
+      "zh": "节肢动物门以几丁质外骨骼与关节附肢为标志，蜕皮后脱壳生长。教材称已知种约一百一十三万，约占已知物种百分之八十五，昆虫是其中最大一纲。身体分节；亚门包括螯肢、多足、甲壳与六足，三叶虫已全部灭绝。寒武纪起它们已在化石里极多样。树上只见现存后裔。",
+      "en": "Arthropods have a chitinous exoskeleton and jointed appendages; they molt, then shed the old cuticle. The textbook lists about 1,134,000 described species, roughly 85 percent of known species, with insects the largest class. The body is segmented. Living subphyla include chelicerates, myriapods, crustaceans, and hexapods; trilobites are extinct. They were already diverse in Cambrian fossils. Only extant lineages are drawn.",
       "period_hint": "cambrian",
-      "uncertainty": [],
+      "uncertainty": [
+        "未描述的节肢动物种数教材写还有数百万，属估计"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+        "https://openstax.org/books/biology-2e/pages/28-introduction"
+      ],
+      "label_zh": "节肢动物"
     },
     "mollusca": {
-      "zh": "软体动物：腹足、双壳、头足等，身体柔软，多数具壳或腕。奥陶纪以来的海洋生态中极为重要；头足类的智力与喷水推进是另一条「复杂」路径。",
-      "en": "Molluscs: gastropods, bivalves, cephalopods, and more—soft bodies, often shelled or armed with arms. Central to marine ecology since the Ordovician; cephalopod intelligence is another path to complexity.",
+      "zh": "软体动物门是现生种数第二多的动物门：近十万现生种、约八万化石种，教材估计约四分之一已知海生种是软体动物。共同方案是腹足、内脏团与外套膜；多数有齿舌，双壳类除外；外套膜常分泌碳酸钙壳。包括腹足、双壳与头足等纲。树上只画现存枝。",
+      "en": "Mollusca is the second-largest animal phylum: nearly 100,000 living species and about 80,000 extinct ones; the textbook estimates that about 25 percent of known marine species are mollusks. The shared plan is a muscular foot, a visceral mass, and a mantle; most have a radula except bivalves; the mantle often secretes a calcium-carbonate shell. Classes include gastropods, bivalves, and cephalopods. Only living lineages are drawn.",
       "period_hint": "ordovician",
-      "uncertainty": [],
+      "uncertainty": [
+        "软体动物各纲之间的相互关系教材写仍在修订"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+        "https://openstax.org/books/biology-2e/pages/28-introduction"
+      ],
+      "label_zh": "软体动物"
     },
     "cnidaria": {
       "zh": "刺胞动物门：辐射或两侧辐射对称、两胚层，约百分之九十九为海生。教材把它分成珊瑚海葵等花虫纲，与水母类的钵水母支。身体只有水螅型或水母型两种方案。探索页上的珊瑚与水母都是现存后裔，不是寒武纪化石复原。",
@@ -206,15 +212,17 @@
       "label_zh": "刺胞动物"
     },
     "porifera": {
-      "zh": "海绵动物：缺乏真组织的滤食动物，水沟系统过滤悬浮颗粒。常被视为动物树近根部的早期分支之一，提醒我们「动物」不必一开始就有头、眼与快速运动。",
-      "en": "Sponges: filter feeders without true tissues, pumping water through canal systems. Often near the base of animals—reminding us animals need not begin with heads, eyes, or fast motion.",
+      "zh": "海绵动物门是教材里最简单的多细胞动物之一：成体固着，幼体有鞭毛能游。身体布满进水孔，水流经中央腔再从出水口离开，负责摄食、排泄与气体交换。领细胞既抽水又吞噬微粒，形态接近领鞭毛虫，教材据此写海绵与领鞭毛虫可能共祖。至少五千个已命名种；探索页只画现存海绵后裔。",
+      "en": "Sponges are among the simplest multicellular animals in the textbook: adults are sessile, larvae swim with flagella. Ostia let water into a spongocoel and out an osculum, serving feeding, excretion, and gas exchange. Choanocytes pump water and phagocytose particles; they resemble choanoflagellates, so the book treats sponges and choanoflagellates as close relatives. At least 5,000 named species. Only living sponge lineages are drawn.",
       "period_hint": "ediacaran",
-      "uncertainty": [],
+      "uncertainty": [
+        "Parazoa 与真后生动物的分歧年代教材写逾十亿年，数值待确认"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+        "https://openstax.org/books/biology-2e/pages/28-introduction"
+      ],
+      "label_zh": "海绵"
     },
     "tetrapoda": {
       "zh": "四足类字面是四足，指登陆脊椎动物的谱系：两栖、爬行、鸟与哺乳；有的后裔把四肢改作别用，蛇类甚至次生失去四肢，仍算四足类后裔。颌口类包含鱼类与四足类。羊膜类从四足类再分出，以带四层胚外膜的卵适应陆地。",
@@ -252,14 +260,15 @@
       "label_zh": "恐龙"
     },
     "primates": {
-      "zh": "灵长目包括狐猴、眼镜猴、猴、猿与人，现生种类主要生活在热带与亚热带。教材把人与黑猩猩的分歧写在约六百万年前；人族指那次分裂之后更靠近人的种类。两足行走、脑量增大与完全对掌拇指是教材列出的人科标志。",
-      "en": "Primates include lemurs, tarsiers, monkeys, apes, and humans, living mostly in the tropics and subtropics. Textbooks place the human–chimpanzee split near six million years ago; hominins are the species closer to us after that split. Bipedalism, larger brains, and a fully opposable thumb are the listed hominoid markers.",
-      "period_hint": "neogene",
+      "zh": "灵长目属于有胎盘哺乳：狐猴、眼镜猴、猴、猿与人。教材写它们多半来自树栖祖先，特征包括立体视觉、扁平指甲取代爪、每胎通常一仔，以及身体趋向直立。两大支是卷鼻（原猴多数）与简鼻（眼镜猴与类人猿）。猿在中新世非洲由狭鼻类演化。树上只画现存灵长类。",
+      "en": "Primates are placental mammals: lemurs, tarsiers, monkeys, apes, and humans. The textbook treats them as descendants of arboreal ancestors, with stereoscopic vision, flattened nails instead of claws, typically one young per pregnancy, and a trend toward an upright body. Two groups are strepsirrhines and haplorhines. Apes evolved from catarrhines in Africa in the Miocene. Only living primates are drawn.",
+      "period_hint": "paleogene",
       "uncertainty": [
-        "解剖现代人起源路径仍有争论"
+        "原猴与类人猿的早期化石校准仍有争论"
       ],
       "sources": [
-        "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates"
+        "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
       ],
       "label_zh": "灵长类"
     },
@@ -302,15 +311,17 @@
       "label_zh": "蓝细菌"
     },
     "embryophyta": {
-      "zh": "胚胎植物（陆生植物主干）：从苔藓类到维管植物与种子植物的登陆辐射。维管组织、气孔与根系让绿色真正占领陆地，并反过来改变风化与大气。",
-      "en": "Embryophytes (land plants): the radiation from bryophytes to vascular and seed plants. Vasculature, stomata, and roots let green claim land—and feed back onto weathering and atmosphere.",
+      "zh": "陆地植物又称有胚植物：雌配子体保护并营养胚胎。教材把它们放进古色素体类，与红藻、绿藻共享一次蓝细菌内共生。登陆要对付干燥、缺少浮力与紫外线；成功方案包括世代交替、顶端分生组织、蜡质角质层与木质素。已编目植物逾三十万种，其中二十六万以上是种子植物。树上只见现存陆地植物。",
+      "en": "Land plants are embryophytes: the female gametophyte protects and nourishes the embryo. The textbook places them in Archaeplastida with red and green algae, sharing one cyanobacterial endosymbiosis. Life on land meant drought, no buoyancy, and ultraviolet light; answers include alternation of generations, apical meristems, a waxy cuticle, and lignin. More than 300,000 catalogued plants, over 260,000 of them seed plants. Only living land plants are drawn.",
       "period_hint": "ordovician",
-      "uncertainty": [],
+      "uncertainty": [
+        "绿藻是否全部算植物界，教材列出多种定义"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+        "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"
+      ],
+      "label_zh": "陆地植物"
     },
     "magnoliopsida": {
       "zh": "被子植物（广义双子叶等用法因系统而异）：具花与包被种子（果实）的植物。白垩纪崛起后与传粉昆虫协同，改写陆地初级生产与食物网底层。",
@@ -390,15 +401,17 @@
       ]
     },
     "annelida": {
-      "zh": "环节动物：身体分节的蠕虫，含蚯蚓与多毛类。分节与闭管循环是它们的标志创新。",
-      "en": "Annelids: segmented worms including earthworms and polychaetes. Segmentation and a closed circulatory system are key innovations.",
+      "zh": "环节动物门是真分节蠕虫，约两万两千种，栖于海、淡水与潮湿陆地。体节内外对应、器官重复，即异律分节。教材分多毛类与寡毛类；蚯蚓和水蛭组成多毛类之内的一支，故多毛类作为整体是并系。水蛭缺刚毛、两端有吸盘。树上只见现存蠕虫。",
+      "en": "Annelids are truly segmented worms: about 22,000 species in marine, freshwater, and humid terrestrial habitats. Metamerism repeats structures in internally partitioned segments. The textbook lists polychaetes and oligochaetes; earthworms and leeches form a clade inside polychaetes, so Polychaeta as a whole is paraphyletic. Leeches lack setae and have suckers. Only living annelids are drawn.",
       "period_hint": "ordovician",
-      "uncertainty": [],
+      "uncertainty": [
+        "环节动物内部拓扑随分子证据仍有调整"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+        "https://openstax.org/books/biology-2e/pages/28-chapter-summary"
+      ],
+      "label_zh": "环节动物"
     },
     "nematoda": {
       "zh": "线虫：极丰富的小型蠕虫，土壤、海洋与寄生生活几乎无处不在。模式生物秀丽隐杆线虫即属此类。",
@@ -412,15 +425,17 @@
       ]
     },
     "echinodermata": {
-      "zh": "棘皮动物：海星、海胆、海参等，五辐射成体与水管系统。与脊索动物同属后口动物。",
-      "en": "Echinoderms: stars, urchins, cucumbers—pentaradial adults and a water-vascular system. Deuterostomes with chordates.",
+      "zh": "棘皮动物门约七千现生种，全为海生底栖：海星、海胆、海参、蛇尾与海百合。成体五辐对称，内骨骼由钙质骨板组成，外包表皮。独特的水管系统驱动管足，用于运动与取食。幼体却是两侧对称。它们与脊索动物同属后口动物。树上只画现存棘皮。",
+      "en": "Echinoderms comprise about 7,000 living, exclusively marine bottom-dwellers: sea stars, urchins, cucumbers, brittle stars, and crinoids. Adults are pentaradial; a calcareous ossicle endoskeleton sits under the epidermis. A unique water-vascular system drives tube feet for walking and feeding. Larvae are bilateral. They share Deuterostomia with chordates. Only living echinoderms are drawn.",
       "period_hint": "ordovician",
-      "uncertainty": [],
+      "uncertainty": [
+        "成体五辐对称如何从两侧幼体发育而来，细节仍在讨论"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-7-superphylum-deuterostomia",
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      ],
+      "label_zh": "棘皮动物"
     },
     "hemichordata": {
       "zh": "半索动物：柱头虫与羽鳃类，常被用来讨论后口动物与脊索起源。化石笔石与它们相关。",
@@ -611,15 +626,17 @@
       ]
     },
     "hominidae": {
-      "zh": "人科：大猿与人。树栖臂行到两足的转变发生在中新世—上新世的林缘。",
-      "en": "Hominids: great apes and humans. The shift from suspensory climbing toward bipedalism sits in Miocene–Pliocene forest edges.",
+      "zh": "人科是灵长目里的大猿与人。教材据化石与人猿 DNA 写人与黑猩猩约在六百万年前分开。人族指这次分裂之后更靠近人的支系。与其他人科相比，人族标志包括两足行走、脑量增大与能对指小指的完全对掌拇指。现生只剩智人这一支；灭绝旁支不单独画出。",
+      "en": "Hominidae includes the great apes and humans. The textbook, using fossils and human–chimpanzee DNA, places the split at about six million years ago. Hominins are the species after that split that are closer to humans than to chimpanzees. Marker traits versus other hominoids include bipedalism, a larger brain, and a fully opposable thumb that can touch the little finger. Homo sapiens is the only surviving species; extinct side branches are not drawn as dead twigs.",
       "period_hint": "neogene",
-      "uncertainty": [],
+      "uncertainty": [
+        "人族内部化石种的祖先—旁支关系随新标本仍在改写"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+        "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      ],
+      "label_zh": "人科"
     },
     "pan": {
       "zh": "黑猩猩属：与人属最亲近的现存属。工具与社群行为是比较认知的关键对照。",
@@ -996,15 +1013,17 @@
       ]
     },
     "osteichthyes": {
-      "zh": "硬骨鱼类：辐鳍+肉鳍。颌口类里把骨质骨骼推向极致的一支。",
-      "en": "Osteichthyans: ray-fins plus lobe-fins. The bony-skeleton extreme among jawed vertebrates.",
+      "zh": "硬骨鱼类以骨质骨骼为标志，现生约三万种，是教材里最大的脊椎动物纲。几乎都有骨细胞维持的磷酸钙基质；少数如鲟鱼次生地变回软骨骨。鳃室有鳃盖；多数还有从消化道衍生的鳔，与肺鱼及陆生脊椎的肺同源。现生两支是辐鳍与肉鳍。树上只画现存硬骨鱼。",
+      "en": "Osteichthyes, the bony fishes, have an ossified skeleton: about 30,000 living species, the largest vertebrate class in the textbook. Most keep a calcium-phosphate matrix made by osteocytes; a few, such as sturgeons, secondarily have cartilaginous skeletons. An operculum covers the gills. Many have a swim bladder derived from the gut, homologous with lungfish and tetrapod lungs. Living clades are ray-finned and lobe-finned fishes. Only living bony fishes are drawn.",
       "period_hint": "devonian",
-      "uncertainty": [],
+      "uncertainty": [
+        "硬骨鱼是否应作并系（含四足类）因系统学处理而异"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-2-fishes",
+        "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      ],
+      "label_zh": "硬骨鱼"
     },
     "streptophyta": {
       "zh": "链型植物：轮藻与陆生植物。登陆的细胞学与激素预适应多在这条线上讨论。",
