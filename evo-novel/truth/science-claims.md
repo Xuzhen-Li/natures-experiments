@@ -15,6 +15,8 @@
 | S-011 | ch003 | 微生物席化石约 3.5 Ga；最初的席或取能于热液化学；叠层石为矿化席 | PASS | OpenStax Biology 2e 22.1 https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity | S | false | evidence_note: 教材写 fossil evidence starting about 3.5 billion years ago；first mats likely hydrothermal chemicals；confidence: high |
 | S-012 | ch003 | 化能无机自养：能量来自无机物、碳来自 CO2 | PASS | OpenStax Biology 2e 22.3 https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism | S | false | evidence_note: Chemolithoautotrophs obtain energy from inorganic compounds and build molecules from carbon dioxide；confidence: high |
 | S-013 | ch003 | 光合约 3 Ga 出现于席内部分类群 | 待确认 | OpenStax 22.1 写 about three billion years ago | B | false | 教材时间尺度，先后细节待确认；confidence: medium |
+| S-014 | ch004 | 不产氧光合以 H2S 等为电子供体，不放氧；通常一套光系统 | PASS | OpenStax Microbiology 8.6；Biology 2e 8.3 | S | false | evidence_note: 8.6 区分 oxygenic/anoxygenic 与 H2S 供体；8.3 写从一套到两套的转变；confidence: high |
+| S-015 | ch004 | 中太古代席外沿已有不产氧光合 | 待确认 | 22.1 写光合约 3 Ga；本纪 2.8 Ga 为叙事锚点 | B | false | 正文已标待确认；confidence: medium |
 
 ## 新主张登记规则（自 Ch.003 起）
 

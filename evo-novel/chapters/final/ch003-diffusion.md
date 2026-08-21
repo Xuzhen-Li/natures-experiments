@@ -106,6 +106,6 @@ scientific_name: Bacteria
 
 ## 🧭 选择下一步
 
-- ➡️ 主线 → [ch004 光合前奏](../../graph/stubs/ch004-photo-prelude.md)
+- ➡️ 主线 → [ch004 光合前奏](ch004-photo-prelude.md)
 - ↩️ [回 ch002 饥荒](ch002-first-famine.md)
 - 🗺️ [系统发育图](../../graph/map.md) · [探索页](../../graph/web/explore.html)

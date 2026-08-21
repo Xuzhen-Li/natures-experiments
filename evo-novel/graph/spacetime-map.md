@@ -18,7 +18,7 @@
 | ch002 | 饥荒 · 恩基 | 3.75 | 0.8 喷口 | bac | story | `final/ch002-first-famine.md` |
 | hub-luca | LUCA 分岔口 | 3.8 | 1.5 | mol→bac | hub | `hubs/hub-luca.md` |
 | ch003 | 扩散 · 乌尔 | 3.5 | 3.0 浅海开阔 | bac | final | `../chapters/final/ch003-diffusion.md` |
-| ch004 | 光合前奏（stub） | 2.8 | 3.5 透光带 | bac | stub | `stubs/ch004-photo-prelude.md` |
+| ch004 | 光合前奏 · 安努 | 2.8 | 3.5 透光带 | bac | final | `../chapters/final/ch004-photo-prelude.md` |
 | ch005 | 氧气是毒药 · 图拉 | 2.4 | 3.8 浅海透光 | bac | story | `final/ch005-goe.md` |
 | nd-bac-014 | 厌氧避难（stub） | 2.4 | 0.8 深水/沉积 | bac | stub | `stubs/nd-bac-014-anaerobe.md` |
 | ev-goe | 大氧化事件 | 2.4 | 5.0 全球海洋大气 | bac | event | `events/ev-goe.md` |

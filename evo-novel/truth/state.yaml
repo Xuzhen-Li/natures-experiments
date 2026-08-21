@@ -1,8 +1,8 @@
 project: evo-novel
 current_volume: 1
 volume_title: 起源
-next_chapter: ch004
-last_final: ch003
+next_chapter: ch006
+last_final: ch004
 pointer:
   workflow: next-chapter
   role: none
@@ -12,25 +12,25 @@ block_reason: ""
 overrides: []
 conflicts: []
 counters:
-  chapters_final: 3
-  pending_science: 4
+  chapters_final: 4
+  pending_science: 5
 updated: 2026-08-21
 reconcile_note: "ch001-hadean.md migrated to final/ch005-goe.md; blueprint remains Ch.001 basis"
 last_settle:
-  chapter: ch003
+  chapter: ch004
   science: PASS_WITH_PENDING
   craft: PASS_WITH_NOTES
-  path: chapters/final/ch003-diffusion.md
+  path: chapters/final/ch004-photo-prelude.md
 graph:
   enabled: true
   index: evo-novel/graph/index.json
   entry: evo-novel/graph/START.md
   viewer_3d: evo-novel/graph/viewer/spacetime-3d.html
-  active_node: ch003
+  active_node: ch004
   primary_path: [ch001, ch002, hub-luca, ch003, ch004, ch005]
   open_hubs: [hub-luca]
-  next_stub_to_write: ch004
-  nodes_final: [ch002, ch003, ch005]
-  nodes_stub: [ch004, nd-bac-014]
+  next_stub_to_write: nd-bac-014
+  nodes_final: [ch002, ch003, ch004, ch005]
+  nodes_stub: [nd-bac-014]
   events: [ev-goe]
   planned: [ch006-euk]
