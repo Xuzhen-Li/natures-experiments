@@ -86,7 +86,7 @@
     if (!t) return;
     var ott = t.getAttribute("data-fly-ott");
     var name = t.getAttribute("data-fly-name");
-    flyNode(ott, t.getAttribute("data-fly-pp"), name);
+    if (!flyNode(ott, t.getAttribute("data-fly-pp"), name)) return;
     if (name) {
       renderTaxonSheet({
         sci: String(name).replace(/_/g, " "),
@@ -342,14 +342,36 @@
       });
   }
 
+  function showFutureHook(msg) {
+    if (!hook) return;
+    document.getElementById("hookName").textContent = "尚未出现";
+    document.getElementById("hookMa").textContent = "";
+    document.getElementById("hookBlurb").textContent = msg;
+    var destEl = document.getElementById("hookDest");
+    if (destEl) {
+      destEl.innerHTML = "";
+      destEl.hidden = true;
+    }
+    hook.classList.add("show");
+    clearTimeout(hookTimer);
+    hookTimer = setTimeout(function () { hook.classList.remove("show"); }, 5000);
+  }
+
   function flyNode(ott, pinpoint, name) {
+    var intro = lookupIntro(name);
+    var block = R.futureCladeMessage(intro, clock.cursorMa(), clock.getPeriods());
+    if (block) {
+      showFutureHook(block);
+      return false;
+    }
     var tree = frameApi(treeFrame, "EvoTree");
-    if (!tree || !tree.flyTo) return;
+    if (!tree || !tree.flyTo) return false;
     tree.flyTo({
       ott: ott ? parseInt(ott, 10) : undefined,
       pinpoint: pinpoint || undefined,
       name: name ? String(name).replace(/\s+/g, "_") : undefined
     });
+    return true;
   }
 
   function bindEarthOrb() {

@@ -94,6 +94,76 @@
     return m ? m[0] : "";
   }
 
+  function periodFromMa(periods, id) {
+    if (!id || !periods) return null;
+    for (var i = 0; i < periods.length; i++) {
+      if (periods[i].id === id && typeof periods[i].from_ma === "number") {
+        return periods[i].from_ma;
+      }
+    }
+    return null;
+  }
+
+  function originMaForIntro(intro, periods) {
+    if (!intro) return null;
+    return periodFromMa(periods, intro.period_hint);
+  }
+
+  /** Cursor Ma older than the clade's period_hint start → not born yet. cursor ≤0 is present. */
+  function isFutureClade(intro, cursorMa, periods) {
+    if (!(cursorMa > 0)) return false;
+    var origin = originMaForIntro(intro, periods);
+    if (origin == null) return false;
+    return cursorMa > origin;
+  }
+
+  function futureCladeMessage(intro, cursorMa, periods) {
+    if (!isFutureClade(intro, cursorMa, periods)) return null;
+    var hint = intro.period_hint;
+    var when = hint;
+    (periods || []).some(function (x) {
+      if (x.id === hint) { when = x.name_zh || hint; return true; }
+      return false;
+    });
+    var lab = introLabel(intro, "") || "此支系";
+    return "此支系尚未出现（" + lab + "），拨到" + when + "再来。";
+  }
+
+  function periodFromMa(periods, id) {
+    if (!id || !periods) return null;
+    for (var i = 0; i < periods.length; i++) {
+      if (periods[i].id === id && typeof periods[i].from_ma === "number") {
+        return periods[i].from_ma;
+      }
+    }
+    return null;
+  }
+
+  function originMaForIntro(intro, periods) {
+    if (!intro) return null;
+    return periodFromMa(periods, intro.period_hint);
+  }
+
+  /** Cursor Ma older than the clade's period_hint start → not born yet. cursor ≤0 is present. */
+  function isFutureClade(intro, cursorMa, periods) {
+    if (!(cursorMa > 0)) return false;
+    var origin = originMaForIntro(intro, periods);
+    if (origin == null) return false;
+    return cursorMa > origin;
+  }
+
+  function futureCladeMessage(intro, cursorMa, periods) {
+    if (!isFutureClade(intro, cursorMa, periods)) return null;
+    var hint = intro.period_hint;
+    var when = hint;
+    (periods || []).some(function (x) {
+      if (x.id === hint) { when = x.name_zh || hint; return true; }
+      return false;
+    });
+    var lab = introLabel(intro, "") || "此支系";
+    return "此支系尚未出现（" + lab + "），拨到" + when + "再来。";
+  }
+
   function introLabel(rec, fallback) {
     if (rec && rec.label_zh) return rec.label_zh;
     return zhHead(rec && rec.zh) || fallback || "";
@@ -297,6 +367,9 @@
     uniqueUncertainty: uniqueUncertainty,
     zhHead: zhHead,
     introLabel: introLabel,
+    originMaForIntro: originMaForIntro,
+    isFutureClade: isFutureClade,
+    futureCladeMessage: futureCladeMessage,
     nzh: nzh,
     introReady: introReady,
     formatSourceHtml: formatSourceHtml,

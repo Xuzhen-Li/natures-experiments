@@ -339,6 +339,17 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
     };
   }
 
+  function evoCursorState(node) {
+    var cursorMa = (typeof window.OZ_TIME_CURSOR_MA === "number" && window.OZ_TIME_CURSOR_MA > 0)
+      ? window.OZ_TIME_CURSOR_MA : null;
+    if (cursorMa == null) return "live";
+    var parentMa = (node && node.upnode && node.upnode.lengthbr > 0) ? node.upnode.lengthbr : Infinity;
+    var ownMa = (node && !node.is_leaf && node.lengthbr && node.lengthbr > 0) ? node.lengthbr : 0;
+    if (cursorMa > parentMa) return "future";
+    if (cursorMa < ownMa) return "past";
+    return "live";
+  }
+
   function emitNodeTap(node) {
     var payload = nodeTapPayload(node);
     window.__evoTreeTapCbs.forEach(function (cb) {
@@ -380,6 +391,7 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
 
   window.globals = { UI_callbacks: {
     openLinkouts: function (data, type, node) {
+      if (evoCursorState(node) === "future") return;
       emitNodeTap(node);
       if (window.__ozPanelOn !== false) showInfoPanel(node);
     },

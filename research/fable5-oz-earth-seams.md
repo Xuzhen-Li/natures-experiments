@@ -63,3 +63,9 @@ Node contract test: `evo-novel/graph/web/js/evo-seams.test.js`.
 **Upstream `lang=zh`:** Probe 2026-08-21 `POST https://www.onezoom.org/API/node_details.json` with `lang=zh` returned `"lang":"zh"` and Han vernaculars (e.g. 黑头鹀, 细菌). Default call is English-only. This round does **not** crawl; `zh_names.json` stays curated. Later Wave B can optionally ingest `lang=zh` into `vern_ott`.
 
 Test: `python3 vendor/OZtree/localdb/test_zh_names.py`.
+
+## L3a soft-collapse (2026-08-21)
+
+- Parent `flyNode` refuses intros whose `period_hint.from_ma` is younger than the time-camera Ma (`isFutureClade` in `explore-resolve.js`). Hook copy: 「此支系尚未出现…拨到 XX 纪再来。」
+- Host `openLinkouts` copies `cursor_state`: future nodes emit neither tap nor panel.
+- Theme text-alpha=0 for future needs an engine rebuild; skipped (webpack hung). Future branches already sit at `FUTURE_ALPHA ≈ 0.02`.

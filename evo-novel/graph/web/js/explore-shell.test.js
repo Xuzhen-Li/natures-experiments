@@ -146,4 +146,24 @@ assert.strictEqual(R.destinationsForPeriod("cambrian", {
   by_name: { tardigrada: { zh: "缓步动物：微小。", period_hint: "cambrian", en: "Tiny.", sources: GATE_SRC } }
 }, []).length, 0, "unready dest dropped");
 
+var eras = [
+  { id: "cambrian", name_zh: "寒武纪", from_ma: 538.8 },
+  { id: "triassic", name_zh: "三叠纪", from_ma: 251.9 }
+];
+var mammal = {
+  zh: introsFix.by_name.bacteria.zh,
+  en: GATE_EN,
+  label_zh: "哺乳",
+  period_hint: "triassic",
+  sources: GATE_SRC
+};
+assert.strictEqual(R.originMaForIntro(mammal, eras), 251.9);
+assert.ok(R.isFutureClade(mammal, 538.8, eras), "cambrian cursor → mammal future");
+assert.ok(!R.isFutureClade(mammal, 200, eras), "later cursor → mammal live");
+assert.ok(!R.isFutureClade(mammal, 0, eras), "present cursor allows all");
+assert.ok(!R.isFutureClade(null, 538.8, eras), "unknown intro allowed");
+var hint = R.futureCladeMessage(mammal, 538.8, eras);
+assert.ok(hint && hint.indexOf("三叠纪") >= 0 && hint.indexOf("哺乳") >= 0, "future hook copy");
+assert.strictEqual(R.futureCladeMessage(mammal, 0, eras), null);
+
 console.log("ok — explore-shell resolve + text nav");
