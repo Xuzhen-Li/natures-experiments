@@ -358,6 +358,37 @@
     return html.join("");
   }
 
+  function timeViewPoints(intros, periods, nodes) {
+    var ottByName = {};
+    (nodes || []).forEach(function (n) {
+      var k = String(n.scientific_name || "").toLowerCase();
+      if (k && n.ott) ottByName[k] = n.ott;
+    });
+    var by = (intros && intros.by_name) || {};
+    var out = [];
+    Object.keys(by).forEach(function (k) {
+      var rec = by[k];
+      if (!introReady(rec)) return;
+      var origin = originMaForIntro(rec, periods);
+      if (origin == null) return;
+      out.push({
+        name: k,
+        label: introLabel(rec, k),
+        originMa: origin,
+        periodHint: rec.period_hint,
+        ott: ottByName[k] || null
+      });
+    });
+    out.sort(function (a, b) { return b.originMa - a.originMa; });
+    return out;
+  }
+
+  function timeViewVisible(points, cursorMa) {
+    return (points || []).filter(function (p) {
+      return !(cursorMa > 0) || cursorMa <= p.originMa;
+    });
+  }
+
   var api = {
     LEGACY_HASHES: LEGACY_HASHES,
     SITE_CAVEAT: SITE_CAVEAT,
@@ -380,7 +411,9 @@
     assemblePeriodBlocks: assemblePeriodBlocks,
     blocksToHtml: blocksToHtml,
     assembleAtlasHtml: assembleAtlasHtml,
-    renderSimpleMd: renderSimpleMd
+    renderSimpleMd: renderSimpleMd,
+    timeViewPoints: timeViewPoints,
+    timeViewVisible: timeViewVisible
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.EvoExploreResolve = api;

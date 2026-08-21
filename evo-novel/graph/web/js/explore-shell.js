@@ -26,6 +26,8 @@
   var lastTap = null;
   var sheetTab = "guide";
   var entry = R.resolveExploreEntry(location.hash, location.search);
+  var viewMode = "spiral";
+  var timePoints = [];
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -72,6 +74,34 @@
     renderSrcSheet(p, lastTap);
     syncAsideTab(p);
     markGuideEra(p.id);
+    renderTimeView();
+  }
+
+  function setView(mode) {
+    viewMode = mode === "time" ? "time" : "spiral";
+    document.body.classList.toggle("view-time", viewMode === "time");
+    var btn = document.getElementById("btnView");
+    if (btn) {
+      btn.textContent = viewMode === "time" ? "树" : "时";
+      btn.setAttribute("aria-label", viewMode === "time" ? "切回生命树" : "切换时间轴视图");
+    }
+    renderTimeView();
+  }
+
+  function renderTimeView() {
+    var box = document.getElementById("timeDots");
+    if (!box || viewMode !== "time") return;
+    var periods = clock.getPeriods();
+    var maxMa = 0;
+    periods.forEach(function (p) { if (p.from_ma > maxMa) maxMa = p.from_ma; });
+    var vis = R.timeViewVisible(timePoints, clock.cursorMa());
+    box.innerHTML = vis.map(function (p, i) {
+      var x = maxMa > 0 ? (1 - p.originMa / maxMa) * 84 + 8 : 50;
+      var y = 38 + (i % 5) * 8;
+      return '<button type="button" class="tv-dot dest" style="left:' + x + "%;top:" + y +
+        '%" data-fly-name="' + esc(p.name) + '" data-fly-ott="' + esc(p.ott || "") +
+        '">' + esc(p.label) + "</button>";
+    }).join("");
   }
 
   function destButtons(list) {
@@ -484,6 +514,12 @@
     return false;
   }
 
+  document.getElementById("btnView").onclick = function () {
+    setView(viewMode === "time" ? "spiral" : "time");
+  };
+  document.getElementById("timeDots").addEventListener("click", function (e) {
+    onNavClick(e.target);
+  });
   document.getElementById("btnSheet").onclick = function () { openSheet("guide"); };
   document.getElementById("sheetClose").onclick = closeSheet;
   document.querySelectorAll("#sheetHead [data-tab]").forEach(function (btn) {
@@ -521,6 +557,7 @@
     intros = pack[2] || { by_name: {} };
     thickBlurbs = pack[3] || {};
     clock.load(data);
+    timePoints = R.timeViewPoints(intros, clock.getPeriods(), storyNodes);
     navCatalog = R.buildNavCatalog(clock.getPeriods(), intros, storyNodes);
     renderGuideAtlas();
     scrub.max = Math.max(0, clock.getPeriods().length - 1);
@@ -531,6 +568,9 @@
     var wi = T.indexOfPeriod(clock.getPeriods(), want);
     if (wi >= 0) start = wi;
     clock.applyIndex(start);
+    try {
+      if (new URLSearchParams(location.search || "").get("view") === "time") setView("time");
+    } catch (eView) { /* ignore */ }
     if (entry.openAside) {
       syncAsideTab(clock.getPeriod());
       if (document.getElementById("tabAside").style.display !== "none") openSheet("aside");

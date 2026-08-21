@@ -166,4 +166,16 @@ var hint = R.futureCladeMessage(mammal, 538.8, eras);
 assert.ok(hint && hint.indexOf("三叠纪") >= 0 && hint.indexOf("哺乳") >= 0, "future hook copy");
 assert.strictEqual(R.futureCladeMessage(mammal, 0, eras), null);
 
+var tv = R.timeViewPoints({
+  by_name: {
+    mammalia: mammal,
+    tardigrada: { zh: "短", en: "Tiny.", period_hint: "cambrian", sources: GATE_SRC }
+  }
+}, eras, [{ scientific_name: "Mammalia", ott: 244265 }]);
+assert.strictEqual(tv.length, 1, "only ready intros with origin");
+assert.strictEqual(tv[0].ott, 244265);
+assert.strictEqual(R.timeViewVisible(tv, 538.8).length, 0, "cambrian hides mammals");
+assert.strictEqual(R.timeViewVisible(tv, 200).length, 1, "later cursor shows mammals");
+assert.strictEqual(R.timeViewVisible(tv, 0).length, 1, "present shows all");
+
 console.log("ok — explore-shell resolve + text nav");

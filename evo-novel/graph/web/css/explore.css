@@ -104,7 +104,27 @@ button.navlink:focus-visible {
 #stage {
   position: absolute; top: var(--bar-h); left: 0; right: 0; bottom: 0;
 }
-#paneTree { width: 100%; height: 100%; border: none; display: block; background: #fff; }
+#paneTree { width: 100%; height: 100%; border: none; display: block; background: #0b0d12; }
+#paneTime {
+  display: none; position: absolute; inset: 0; z-index: 2;
+  background: #0b0d12; overflow: hidden;
+}
+body.view-time #paneTime { display: block; }
+body.view-time #paneTree { visibility: hidden; }
+#timeRail {
+  position: absolute; left: 8%; right: 8%; top: 46%;
+  height: 2px; background: #2a2e3a;
+}
+#timeDots { position: absolute; inset: 0; }
+#timeDots .tv-dot {
+  position: absolute; transform: translate(-50%, -50%);
+  min-height: 44px; padding: 4px 8px;
+  background: #1e2230; border: 1px solid #3a4152; border-radius: 6px;
+  color: var(--ink); font: 13px/1.2 "Noto Sans SC", "Source Sans 3", sans-serif;
+  cursor: pointer;
+}
+#timeDots .tv-dot:hover, #timeDots .tv-dot:focus-visible { border-color: var(--gold); color: var(--ink-hi); }
+#btnView { min-height: 44px; min-width: 44px; }
 
 #earthOrb {
   position: absolute; top: 12px; right: 12px; z-index: 8;

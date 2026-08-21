@@ -7,7 +7,7 @@
   <meta name="description" content="科学探索：OneZoom 生命树是世界，时间是相机，小地球是罗盘。" />
   <link rel="preconnect" href="https://fonts.bunny.net" />
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:700|source-sans-3:400,600|noto-sans-sc:400,700&display=swap" />
-  <link rel="stylesheet" href="css/explore.css?v=20260820audit" />
+  <link rel="stylesheet" href="css/explore.css?v=20260821l4" />
 </head>
 <body>
   <div id="apiBanner" role="status">树图需要 <code>python3 serve_evo.py --port 8790 --offline</code>，不要用 http.server。</div>
@@ -24,11 +24,16 @@
     </div>
     <button id="next" type="button" aria-label="下一纪" title="下一纪">▶</button>
     <div id="label" role="button" tabindex="0" title="打开地质纪解说"><b>加载中…</b></div>
+    <button id="btnView" type="button" aria-label="切换时间轴视图" title="时间轴视图">时</button>
     <button id="btnSheet" type="button" aria-label="打开文字导读" title="打开文字导读">读</button>
   </header>
 
   <div id="stage">
     <iframe id="paneTree" title="OneZoom 生命树" src="../../../vendor/OZtree/local.html?embed=1"></iframe>
+    <div id="paneTime" aria-label="时间轴视图">
+      <div id="timeRail" aria-hidden="true"></div>
+      <div id="timeDots"></div>
+    </div>
     <div id="earthOrb" title="点开放大地球">
       <iframe id="paneEarth" title="小地球" src="../../../vendor/ancient-earth/earth-globe.html"></iframe>
       <div id="earthFlash" aria-hidden="true"></div>
