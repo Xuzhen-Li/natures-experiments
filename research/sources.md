@@ -65,6 +65,13 @@
 2. **ScienceQA 证据链**：每条科学主张 → `claim / source / quote_or_paraphrase / confidence`；无来源标 `[待确认]`，关键机制不得静默写成定论（学 VSA + science-agent）。
 3. **科普剂量控制**：章首科学概念 ≤~100 字；正文靠 POV 体验；章末注释给深度（已有配方）+ 可选「延伸阅读」1–2 条 DOI/教科书页（学 AuthorClaw research + Spec Kit research 分层）。
 
+## Related watchlist（B 站见闻；≠ 本仓）
+
+| Doc | Path |
+|-----|------|
+| 汽水猫自研 helper 测试片（无公开仓；勿 vendor） | [ai-use-note/tools/soda-cat-ai-novel-helper.md](../../../ai-use-note/tools/soda-cat-ai-novel-helper.md) |
+| 姚武酒番茄/飞卢副业实验（已不在默认收藏夹） | [ai-use-note/tools/yao-wujiu-ai-webnovel.md](../../../ai-use-note/tools/yao-wujiu-ai-webnovel.md) |
+
 ## Policy
 
 - Read upstream READMEs for patterns; **do not clone/vendor** into this project unless explicitly asked.

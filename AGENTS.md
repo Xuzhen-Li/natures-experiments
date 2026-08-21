@@ -1,8 +1,8 @@
 # AGENTS.md — EVO 进化史诗自动连载编排入口
 
 > Cursor / Claude Code 打开本项目时读取本文件。
-> **产品主策略：网状选线 × 开放世界**（见 `00-open-world-strategy.md`）。阅读壳主入口 = [`evo-novel/graph/web/app.html`](evo-novel/graph/web/app.html)（纵览 / 生命树 / 地球史）。线性 `next-chapter` 仍可用；图感知 `next-node` 见 `research/fable5-network-tree-design.md`。
-> **English Summary:** Router for filesystem-as-memory pipeline. Primary reader = unified `app.html`; novel graph + linear chapter loop coexist.
+> **现网产品：科学探索** — 主入口 [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)（OneZoom × 小地球；结构 [`research/fable5-science-first-shell.md`](research/fable5-science-first-shell.md)；视觉 [`DESIGN.md`](DESIGN.md)）。用 [`serve_evo.py`](serve_evo.py) 打开。网状选线小说是**库存图层**（[`00-open-world-strategy.md`](00-open-world-strategy.md)），不是主导航。线性 `next-chapter` 仍可写库存。
+> **English Summary:** Router for the writing pipeline. Live reader = `explore.html` science explorer (OneZoom × globe). Novel graph is an aside, not the nav.
 
 ## 铁律
 
@@ -11,7 +11,7 @@
 3. 世界观/弧线/角色正文只通过相对链接引用，不复制进 `truth/` / `bible/`。
 4. 未知科学标 `[待确认]`，禁止把领域通识伪装成某论文事实。科学优先引用 [`references/oa-library.md`](references/oa-library.md) 与 [`references/biology-sites.md`](references/biology-sites.md)。
 5. 主角 Mode C：命名多物种 POV。章配方：科学~100 → 故事~2500 → 钩子+注释~100，全章 2500–3000 字。
-6. 执行模型是 **Auto**；线性规格见 `research/fable5-workflow-design.md`；网状连载见 `research/fable5-network-tree-design.md`；**阅读壳主入口 = `evo-novel/graph/web/app.html`**（设计背景见 `research/fable5-poe-network-atlas-design.md`）。Ralph 循环见 [`.ralph/`](.ralph/)。
+6. 执行模型是 **Auto**；线性规格见 `research/fable5-workflow-design.md`；网状连载库存见 `research/fable5-network-tree-design.md`；**阅读壳主入口 = `evo-novel/graph/web/explore.html`**。Ralph 循环见 [`.ralph/`](.ralph/)。
 7. 书籍下载仅限公版 / OA；禁止镜像未授权商业电子书。
 
 ## 角色索引
@@ -36,6 +36,9 @@
 | [workflows/next-chapter.md](workflows/next-chapter.md) | 线性循环（现状默认） |
 | [workflows/audit-only.md](workflows/audit-only.md) | 只审不写 |
 | [workflows/science-fix.md](workflows/science-fix.md) | 修科学待办 |
+| [workflows/taxon-intro-fill.md](workflows/taxon-intro-fill.md) | 补旗舰类群介绍 |
+| [workflows/explore-audit.md](workflows/explore-audit.md) | 探索页审核门禁 |
+| [workflows/oa-aside-fill.md](workflows/oa-aside-fill.md) | 从 OA/公版书拆场面补旁白 |
 
 ## 记忆层
 
@@ -54,8 +57,10 @@
 
 - [references/oa-library.md](references/oa-library.md) — 合法开放书库
 - [references/biology-sites.md](references/biology-sites.md) — 科普网站分级
-- [00-open-world-strategy.md](00-open-world-strategy.md) — 开放世界产品策略
-- [research/fable5-poe-network-atlas-design.md](research/fable5-poe-network-atlas-design.md) — **网状天赋图**（主阅读壳）
+- [research/fable5-science-first-shell.md](research/fable5-science-first-shell.md) — **现网阅读壳**
+- [research/fable5-explorer-text-data.md](research/fable5-explorer-text-data.md) — 探索页文字接地（Wave A 类群介绍）
+- [00-open-world-strategy.md](00-open-world-strategy.md) — 开放世界小说（库存图层，非现网主导航）
+- [research/fable5-poe-network-atlas-design.md](research/fable5-poe-network-atlas-design.md) — 旧 PoE 天赋图（已退役）
 - [research/fable5-web-art-pipeline-design.md](research/fable5-web-art-pipeline-design.md) — **程序像素图**（纪/事件/徽章生成管线）
 - [research/storm/](research/storm/) — Storm 调研（ToL / PoE UX / pixel maps）
 - [research/fable5-evo-spacetime-book-design.md](research/fable5-evo-spacetime-book-design.md) — 旧版时空演化书（dendrogram）
@@ -65,13 +70,15 @@
 
 - 「写下一章」→ `next-chapter`
 - 「按网状方案落地」→ 实现 `fable5-network-tree-design.md` 的 graph 层
-- 「天赋图 / network atlas / 打开网状图 / 打开总页面」→ [`evo-novel/graph/web/app.html`](evo-novel/graph/web/app.html)
+- 「天赋图 / network atlas / 打开网状图 / 打开总页面」→ [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)
+- 「补类群介绍」→ [`workflows/taxon-intro-fill.md`](workflows/taxon-intro-fill.md)
+- 「审核探索页」→ [`workflows/explore-audit.md`](workflows/explore-audit.md)
+- 「拆书补旁白」→ [`workflows/oa-aside-fill.md`](workflows/oa-aside-fill.md)
 - 「重生像素图 / art pipeline / 艺术管线」→ [`workflows/art-pipeline.md`](workflows/art-pipeline.md)
-- 「小地球 / 地球史分区 / earth globe」→ [`workflows/earth-globe.md`](workflows/earth-globe.md)（设计 [`research/fable5-earth-globe-design.md`](research/fable5-earth-globe-design.md)；参照 `vendor/ancient-earth` MIT）
-- 「生命树×地球史时间轴 / 时间轴联动」→ [`evo-novel/graph/web/timeline.html`](evo-novel/graph/web/timeline.html)（树+小地球共享一条滑轨，见 `workflows/earth-globe.md` §Phase E）
-- 「演化书 / spacetime book」→ `app.html#tree`（旧 book.html 已删除）
+- 「小地球 / 地球史分区 / earth globe」→ [`workflows/earth-globe.md`](workflows/earth-globe.md)
+- 「生命树×地球史时间轴 / 时间轴联动 / 演化书」→ [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)
 
 ## 阅读壳优先级
 
-1. **总页面** `evo-novel/graph/web/app.html`（`#overview` · `#tree` · `#earth`）
-2. 外链权威：OneZoom · Lifemap · EarthViewer · ICS Chart
+1. **探索页** `evo-novel/graph/web/explore.html`（`serve_evo.py :8790`）
+2. 外链权威：OneZoom.org · Lifemap · EarthViewer · ICS Chart

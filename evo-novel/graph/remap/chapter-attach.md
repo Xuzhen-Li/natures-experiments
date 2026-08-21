@@ -1,16 +1,18 @@
 ---
-title: "Attach chapters to Network Atlas"
-tags: [evolution-novel, network-atlas, chapters]
+title: "Attach chapters to the explorer"
+tags: [evolution-novel, explorer, chapters]
 created: 2026-07-19
-updated: 2026-07-20
+updated: 2026-08-20
 status: budding
 ---
 
-# Attach future chapters to the network
+# Attach chapters (aside on the science explorer)
 
-1. Add a node to [`../index.json`](../index.json) with stable `id` (do not rename `ch001`/`ch002`/`ch005`).
-2. Set `path` to the Markdown file, `t_ga`, `clade`, optional `taxon_id` matching a `network-pack` taxon.
-3. Refresh `graph/web/data/graph-pack.js` embed if used; otherwise `fetch('../index.json')` is enough over HTTP.
-4. Open [`../web/app.html#tree`](../web/app.html) — chapter link on taxon when `chapter_path` present.
+1. Add a node to [`../index.json`](../index.json) with stable `id`.
+2. Set `path`, `t_ga`, `clade`, **`period_id`**, **`scientific_name`**.
+3. Run `python3 evo-novel/graph/web/data/resolve_story_otts.py` to fill `ott` / `oz_pinpoint` (or set `unresolved`).
+4. Open [`../web/explore.html`](../web/explore.html) — the node appears on the aside tab for that period; 「飞到树上」uses `ott`.
+
+From OA/public-domain books (short asides, not full chapters): [`../../../workflows/oa-aside-fill.md`](../../../workflows/oa-aside-fill.md).
 
 Remap inventory: [`vol01-network.md`](vol01-network.md).

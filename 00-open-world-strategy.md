@@ -1,7 +1,8 @@
-# 产品策略 — 网状选线 × 开放世界（Primary）
+# 产品策略 — 网状选线 × 开放世界（库存图层）
 
-> **English Summary:** Product strategy lock: EVO is primarily a **phylogenetic network / open-world selectable novel**, not a single linear web-novel feed. Linear 1000-chapter outline remains a remap substrate. Science OA library + biology sites feed evidence gates.
-> 锁定日期：2026-07-17
+> **2026-08-18：** 这是**库存 / 日后图层**，不是现网主导航。现网产品是科学探索页 [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)，见 [`research/fable5-science-first-shell.md`](research/fable5-science-first-shell.md)。
+>
+> **English Summary:** Inventory layer (2026-07-17 lock): phylogenetic open-world novel. **Not** the live reader nav as of 2026-08-18.
 
 ## 一句话
 

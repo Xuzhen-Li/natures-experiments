@@ -1,56 +1,48 @@
 ---
-title: "EVO Web Atlas — 本地打开说明"
+title: "EVO Web Explorer — 本地打开说明"
 tags: [evolution-novel, web-atlas, app]
 created: 2026-07-17
-updated: 2026-07-20
+updated: 2026-08-20
 status: budding
 ---
 
-# Web Atlas README
+# Web Explorer README
 
-> **English Summary:** Backend-free static shell. **Only product entry:** [`app.html`](app.html) — tabs: 纵览 / 生命树 / 地球史.
+> **English Summary:** Live entry is [`explore.html`](explore.html). Open with `serve_evo.py` from the **repo root** (static + `/API`). Dual-portal `app.html` and `timeline.html` redirect here.
 
-## Open locally
+## Open
 
 ```bash
-cd evo-novel
-python3 -m http.server 8765
-open http://127.0.0.1:8765/graph/web/app.html
+# from evolution-novel/ (repo root)
+python3 serve_evo.py --port 8790 --offline
+# http://127.0.0.1:8790/evo-novel/graph/web/explore.html
+# optional: ?period=cambrian
 ```
 
-| Hash | View |
-|------|------|
-| `#overview` | Tree + Earth side-by-side |
-| `#tree` | Full PoE-style Tree of Life (883 nodes) |
-| `#earth` | Full ICS / EarthViewer-style timeline |
+Do **not** use `python3 -m http.server` for this page (OneZoom thumbnails need `/API`).
 
-`index.html` redirects here.
+| URL | Role |
+|-----|------|
+| `explore.html` | Product |
+| `app.html` / `index.html` / `timeline.html` | Redirect → explore |
+| `#home` `#story` `#deeptime` `#tree` `#earth` `#overview` | Same page |
+
+Design: [`../../../research/fable5-science-first-shell.md`](../../../research/fable5-science-first-shell.md).
 
 ## Modules
 
 | Asset | Path |
 |-------|------|
-| Pack | `data/network-pack.{json,js}` — `python3 data/build_network_pack.py` |
-| Pixel art | `python3 -m art.cli` (`data/art/`) → 22 periods + events + 883 emblems · workflow [`../../../workflows/art-pipeline.md`](../../../workflows/art-pipeline.md) |
-| Media notes | `data/taxon-media.py` (examples only; thumbs prefer local emblems) |
-| App | `app.html` · `js/app-shell.js` · `css/app.css` |
-| Tree | `js/poe-{layout,render,main}.js` · `css/poe.css` |
-| Earth | `js/earth-viewer.js` |
-| Story graph | `../index.json` + `data/graph-pack.js` |
+| Explorer | `explore.html` · `js/explore-shell.js` · `js/explore-resolve.js` · `js/explore-time.js` · `css/explore.css` |
+| Tree | `../../../vendor/OZtree/local.html` (`EvoTree`) |
+| Globe | `../../../vendor/ancient-earth/earth-globe.html` (`EvoEarth`) |
+| Story asides | `../index.json` · `../asides/*.md` |
+| Legacy (not loaded) | `js/poe-*.js` · `js/earth-viewer.js` · `data/network-pack.js` |
 
-## Rebuild pack + art
+## Checks
 
 ```bash
-cd evo-novel/graph/web/data
-python3 -m art.cli                # periods / events / emblems + patch pack
-python3 build_network_pack.py     # layout rebuild (keeps local thumbs if present)
-python3 -m unittest discover -s . -p 'test_art*.py'
-python3 -m unittest test_gen_pixel_art.py
-node ../js/poe-layout.test.js
+node js/explore-shell.test.js
+node js/evo-seams.test.js
+python3 -m unittest data/test_index_tree_hooks.py data/test_period_gaps.py data/test_textures.py
 ```
-
-## Attach chapters
-
-1. Update `evo-novel/graph/index.json` (`id`, `path`, `t_ga`, `clade`, optional `taxon_id`).
-2. Rebuild / refresh `data/graph-pack.js` if needed.
-3. Open `app.html#tree` — node inspector shows chapter link when present.

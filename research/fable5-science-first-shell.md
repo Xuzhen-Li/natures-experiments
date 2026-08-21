@@ -1,0 +1,85 @@
+---
+title: "EVO Science-First Shell — 科学优先阅读壳"
+tags: [evolution-novel, design, deeptime, onezoom, product]
+created: 2026-08-18
+updated: 2026-08-20
+status: budding
+audience: team
+source_quality: A
+---
+
+# EVO Science-First Shell
+
+> **English Summary:** Live product is a **science explorer**: vendored OneZoom × small Earth, one page ([`explore.html`](../evo-novel/graph/web/explore.html)). Engines stay; we own the seams (`EvoTree` / `EvoEarth`). Novel chapters are on-demand asides, not a second product. Open only via `python3 serve_evo.py`.
+>
+> **中文摘要：** 现网产品是科学探索页。OneZoom 与小地球不扔掉，拆成可改接口。小说是旁白。只用 `serve_evo.py` 打开。
+
+**Status:** current product lock (2026-08-18). Supersedes dual-portal unify as the *shipped* surface. [`00-open-world-strategy.md`](../00-open-world-strategy.md) is an **inventory layer**, not the live nav.
+
+## 1. One sentence
+
+**树是世界。时间是相机。地球是活罗盘。字按需出现。**
+
+## 2. Identity
+
+| Is | Is not |
+|----|--------|
+| OneZoom local tree × period globe | Dual portal 「读故事 / 探索」 |
+| Thin time bar + on-demand sheet | Permanent 360px essay strip |
+| Story nodes as aside (`index.json`) | `#story` as a first-class mode |
+| Ownable seams on vendor engines | Rewrite of OZ projection / Three.js mesh |
+| `serve_evo.py :8790` | `python3 -m http.server` or `:8799` as the app |
+
+## 3. Seams (own these)
+
+```
+explore-shell
+  ├─ EvoTree   (iframe vendor/OZtree/local.html)
+  │    flyTo({ott|pinpoint|name})
+  │    setTimeCursor(ma)
+  │    onNodeTap({sci, ott, ma, isLeaf})
+  │    setOzPanel(false)
+  └─ EvoEarth  (iframe vendor/ancient-earth/earth-globe.html)
+       gotoIndex(i)
+       setChrome({timebar, panel})
+       onReady(cb)
+```
+
+**We change:** `geo_time_theme.js`, `taxon_intros.json`, `local.html` callbacks, globe `transitionTo`, parent sheet.
+
+**We do not rewrite:** completetree topology, midnode memory model, sphere geometry.
+
+Detail: [`fable5-oz-earth-seams.md`](fable5-oz-earth-seams.md).
+
+## 4. Information scope (finite)
+
+Fill only what the product can use:
+
+- 23 `index.json` nodes: `scientific_name` + `ott` or honest `unresolved`
+- Flagship taxon intros (~80–120), not 2.2M leaves
+- Period ecology gaps only — do not rewrite 27 essays
+- 27 globe textures must 200
+
+Workflow: [`workflows/taxon-intro-fill.md`](../workflows/taxon-intro-fill.md). Wave A intros: [`fable5-explorer-text-data.md`](fable5-explorer-text-data.md). Sources: [`references/oa-library.md`](../references/oa-library.md), [`references/biology-sites.md`](../references/biology-sites.md). Mark `[待确认]`.
+
+## 5. Kill / keep
+
+**Off the product surface:** `#home` dual gates, `#story` nav, `app.html` wrapping `timeline.html`, PoE/ICS as current product, `product-plan.html` / `fractal.html` / `onezoom.html` as entries.
+
+**On disk, not loaded:** `js/poe-*.js`, `earth-viewer.js`, `network-pack.json`, `spacetime-3d.html`, `promo-scroll-world/`.
+
+## 6. How to open
+
+```bash
+cd evolution-novel
+python3 serve_evo.py --port 8790 --offline
+# http://127.0.0.1:8790/evo-novel/graph/web/explore.html
+```
+
+Do not use bare `http.server` for the explorer (no `/API` → no tree pictures).
+
+Gate: `python3 evo-novel/graph/web/data/audit_explore.py` — [`../workflows/explore-audit.md`](../workflows/explore-audit.md).
+
+## 7. Legacy hashes
+
+`#home` `#story` `#deeptime` `#tree` `#earth` `#overview` → `explore.html` (optional `?period=`).

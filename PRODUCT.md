@@ -4,37 +4,37 @@
 product
 
 ## Name
-EVO 生命之树 (Tree of Life) / Earth History Atlas
+EVO · 生命树 × 地球史（science explorer）
 
 ## Users & Purpose
-Readers use **one page** [`app.html`](evo-novel/graph/web/app.html):
-1. **纵览** — tree + Earth side-by-side
-2. **生命树** — PoE-inspired full cladogram (883 emblematic taxa; homage, not GGG art)
-3. **地球史** — ICS multi-column + scrub + curated events
+Readers use **one page** [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html):
 
-Authority deep-links: OneZoom / Lifemap / ICS Chart / EarthViewer.
+1. **生命树** — vendored OneZoom (local topology + `/API` metadata). Full stage.
+2. **小地球** — period globe (Scotese / deeptime textures), docked as a compass orb.
+3. **时间条** — 27-period scrub; extinctions as ticks. Essays open on demand.
+4. **旁白** — `graph/index.json` chapters appear in a sheet when a period/taxon matches. Not a second app.
+
+Open with [`serve_evo.py`](serve_evo.py) (`:8790`, static + `/API`). Structure: [`research/fable5-science-first-shell.md`](research/fable5-science-first-shell.md). Visual lock: [`DESIGN.md`](DESIGN.md).
 
 ## Personality
-deep-time · phylogenetic · novelistic · cartographic
+deep-time · phylogenetic · cartographic · novel-as-aside
 
 ## References
 - OneZoom / Lifemap ([doi:10.1371/journal.pbio.1001406](https://doi.org/10.1371/journal.pbio.1001406), [doi:10.1371/journal.pbio.2001624](https://doi.org/10.1371/journal.pbio.2001624))
-- ICS Chart + HHMI EarthViewer
-- PoE skill-tree **interaction patterns only** (see `research/storm/storm-poe-skilltree-ux.md`)
+- ICS ages + HHMI EarthViewer / Scotese PALEOMAP (textures, not our UI)
 
 ## Anti-references
+- Dual portal 「读故事 / 探索」as the product
+- Self-built PoE 883 / ICS pixel Earth as the live explorer
 - Claiming NCBI-complete catalog
-- Spreadsheet / ledger as product surface
 - Pixel plates as real paleogeography
-- Official ICS colour export claim
-- Copying GGG art assets
+- Bare `python3 -m http.server` as the way to open the tree
 
 ## Art pipeline
-Procedural pixel assets (period / event / emblem): [`research/fable5-web-art-pipeline-design.md`](research/fable5-web-art-pipeline-design.md)
+Legacy pixel assets (period / event / emblem) stay on disk: [`research/fable5-web-art-pipeline-design.md`](research/fable5-web-art-pipeline-design.md). Not the live chrome.
 
 ## Strategic principles
-1. Stage is the product; chrome is thin.
-2. Topology decides tree shape (baked cladogram + elbow edges).
-3. Emblematic genus scaffold + LOD.
-4. Story pins first-class when chapter_path exists.
-5. **Only entry:** `app.html`. Legacy HTML removed 2026-07-20.
+1. Stage is the tree; chrome is thin; Earth is a compass.
+2. Own engine seams (`EvoTree` / `EvoEarth`); do not rewrite OZ projection.
+3. Story is an aside (`period_id` + `ott`), not a mode.
+4. **Only entry:** `explore.html` via `serve_evo.py`.
