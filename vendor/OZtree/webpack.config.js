@@ -83,8 +83,7 @@ var config = {
         ]
       }
     }}),
-    new CompressionPlugin(
-    )
+    ...(process.env.OZ_SKIP_COMPRESS ? [] : [new CompressionPlugin()])
   ]
 }
 

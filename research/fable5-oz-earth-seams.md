@@ -69,3 +69,7 @@ Test: `python3 vendor/OZtree/localdb/test_zh_names.py`.
 - Parent `flyNode` refuses intros whose `period_hint.from_ma` is younger than the time-camera Ma (`isFutureClade` in `explore-resolve.js`). Hook copy: 「此支系尚未出现…拨到 XX 纪再来。」
 - Host `openLinkouts` copies `cursor_state`: future nodes emit neither tap nor panel.
 - Theme text-alpha=0 for future needs an engine rebuild; skipped (webpack hung). Future branches already sit at `FUTURE_ALPHA ≈ 0.02`.
+
+## L3b hard-prune (2026-08-21)
+
+Hook: [`src/projection/time_prune.js`](../vendor/OZtree/OZprivate/rawJS/OZTreeModule/src/projection/time_prune.js) `should_prune_node` — same formula as `cursor_state === 'future'`. [`shape_manager.js`](../vendor/OZtree/OZprivate/rawJS/OZTreeModule/src/projection/shape_manager.js) skips those nodes and draws the live parent as a fake-leaf growth tip. Tests: `tests/run_time_prune_node.mjs`. Rebuild: `OZ_SKIP_COMPRESS=1 NODE_OPTIONS=--openssl-legacy-provider npm run compile_js` then update `local.html` hashes.

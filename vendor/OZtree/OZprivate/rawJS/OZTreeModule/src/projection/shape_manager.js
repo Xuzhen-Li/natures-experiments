@@ -4,6 +4,7 @@ import {ArrayPool} from '../util/index';
 import {reset_mr} from './move_restriction';
 import BezierShape from './shapes/bezier_shape';
 import TextShape from './shapes/text_shape';
+import { should_prune_current } from './time_prune';
 
 let visible_nodes = new ArrayPool(1300);
 let signpost_nodes = new ArrayPool(100);
@@ -134,6 +135,7 @@ function get_shapes_of_node(node, shapes) {
  * with node objects that are visible and should have a signpost respectively.
  */
 function get_visible_and_signpost_nodes(node, visible_nodes, signpost_nodes, under_signpost) {
+  if (should_prune_current(node)) return;
   if (node.gvar) {
     visible_nodes.push(node);
     node.under_signpost = under_signpost;
@@ -160,8 +162,15 @@ function get_visible_and_signpost_nodes(node, visible_nodes, signpost_nodes, und
       }
     } else {
       node.force_fake = false;
+      let drew = 0;
       for (let i=0; i<node.children.length; i++) {
+        if (should_prune_current(node.children[i])) continue;
+        drew++;
         get_visible_and_signpost_nodes(node.children[i], visible_nodes, signpost_nodes, under_signpost);
+      }
+      if (drew === 0 && node.children.length) {
+        node.force_fake = true;
+        if (!node.gvar) visible_nodes.push(node);
       }
     }
   }
