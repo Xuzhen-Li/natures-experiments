@@ -145,6 +145,7 @@ def run_tests() -> None:
          "evo-novel.graph.web.data.test_index_tree_hooks",
          "evo-novel.graph.web.data.test_period_gaps",
          "evo-novel.graph.web.data.test_textures", "-q"],
+        [sys.executable, str(ROOT / "vendor" / "OZtree" / "localdb" / "test_zh_names.py")],
         ["node", str(WEB / "js" / "explore-shell.test.js")],
         ["node", str(WEB / "js" / "evo-seams.test.js")],
     ]

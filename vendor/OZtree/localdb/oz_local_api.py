@@ -35,7 +35,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(HERE, "oz.sqlite")
+ZH_PATH = os.path.join(HERE, "zh_names.json")
 UPSTREAM = "https://www.onezoom.org/API"
+_ZH_BY_OTT = None
 
 # Column maps (from OZTreeModule/src/data/col_headers.js + a live header call).
 COLNAMES = {
@@ -226,7 +228,44 @@ def assemble(node_ids, leaf_ids, offline=False):
         out["vernacular_by_name"] = [list(r) for r in c.execute(q, names)]
     else:
         out["vernacular_by_name"] = []
+    _inject_zh_vernaculars(out, otts)
     return out
+
+
+def zh_by_ott():
+    """OTT → zh label from zh_names.json (module cache)."""
+    global _ZH_BY_OTT
+    if _ZH_BY_OTT is None:
+        try:
+            with open(ZH_PATH, encoding="utf-8") as f:
+                raw = json.load(f).get("by_ott") or {}
+        except OSError:
+            raw = {}
+        _ZH_BY_OTT = {str(k): v for k, v in raw.items() if v}
+    return _ZH_BY_OTT
+
+
+def _inject_zh_vernaculars(out, otts):
+    """Prepend curated Chinese vernaculars so the engine paints them as cname."""
+    names = zh_by_ott()
+    if not names or not otts:
+        return
+    wanted = {str(o) for o in otts if str(o) in names}
+    if not wanted:
+        return
+    kept = []
+    seen = set()
+    for ott, vern in out.get("vernacular_by_ott") or []:
+        key = str(ott)
+        if key in wanted:
+            if key not in seen:
+                kept.append([int(key), names[key]])
+                seen.add(key)
+            continue
+        kept.append([ott, vern])
+    for key in wanted - seen:
+        kept.insert(0, [int(key), names[key]])
+    out["vernacular_by_ott"] = kept
 
 
 def cached_proxy(path_and_query, offline=False, timeout=30):
