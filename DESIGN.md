@@ -2,7 +2,7 @@
 
 > **English Summary:** Visual lock for the live page [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html). Tree is the world. Time is a camera. Earth is a compass. Words appear on demand. Supersedes the 2026-08 “Spacetime Book” spec (ICS left column, lava/teal, Cinzel).
 >
-> Product architecture stays in [`research/fable5-science-first-shell.md`](research/fable5-science-first-shell.md). This file is tokens, type, chrome. Do not restyle OneZoom spirals or the globe mesh.
+> Product architecture stays in [`research/fable5-science-first-shell.md`](research/fable5-science-first-shell.md). This file is tokens, type, chrome. Globe mesh stays. OneZoom rebuild follows the L1–L4 ladder (canvas may go dark from L1).
 
 ## Product context
 
@@ -17,7 +17,7 @@
 - **Direction:** Deep-time cartography. Night lab HUD on a daylight specimen.
 - **Decoration:** Intentional. Texture lives in the tree and the globe, not in chrome.
 - **Mood:** Quiet, phylogenetic, official-color honest. Not museum gift-shop serif. Not SaaS dashboard.
-- **Material seam (accepted):** OneZoom canvas stays light. Our HUD stays near-black. Do not paint the spiral dark. Do not make the HUD cream paper.
+- **Material seam:** Canvas joins the dark HUD from L1 on (2026-08-21 unlock). Do not make the HUD cream paper.
 - **Anti-references:** Purple gradients. 3-column icon grids. Dual-portal `#home`. PoE 883. Cinzel as display. Permanent 360px essay strip. ICS column pinned left. Search box in the bar.
 
 ## Color
@@ -66,7 +66,7 @@ Load: Bunny or Google `Fraunces`, `Source Sans 3`, `Noto Sans SC`. `font-display
 
 - **Approach:** Hybrid. Stage is full-bleed. Chrome is a 56px top bar + floating orb + on-demand sheet.
 - **Do not:** ICS column on the left. That is geology-site grammar. It fights the camera.
-- **Stage:** `#paneTree` 100%. White OneZoom iframe is correct.
+- **Stage:** `#paneTree` 100%. Embed iframe background `#0b0d12` from L1.
 - **Earth:** 280px circle, top-right. Expand to `min(46vw, 560px)` rounded 16px. When the sheet opens, orb shifts left by `--sheet-w`.
 - **Sheet:** 480px (`--sheet-w`), slides from the right. Tabs: 导读 / 本纪 / 此类群 / 旁白 / 来源. 导读 is the text navigator.
 - **Hook:** Bottom-left toast on period change. Period copy opens 地质纪. If this era has places, **去往** chips fly on the tree.
@@ -114,7 +114,9 @@ Approach: minimal-functional.
 
 **We change:** `explore.css`, bar markup, sheet type, time-strip drawing, text navigator, `DESIGN.md`.
 
-**We do not rewrite:** OneZoom projection, `completetree` topology, globe sphere geometry, 27 `detail_*` essays for taste.
+**We do not rewrite:** `completetree` topology file, globe sphere geometry, 27 `detail_*` essays for taste.
+
+**OneZoom rebuild:** follows the L1–L4 ladder; projection changes allowed from L3, layout from L4, each behind its own acceptance gate.
 
 ## Live vs this spec (honest)
 
@@ -133,3 +135,4 @@ Chrome shipped 2026-08-20: ICS strip, gold caret, 16px sheet. Navigation is the 
 | 2026-08-20 | 文字导读 | Text is the nav. Volume comes from assembling thick blurbs + essays + intros + asides, not a query box. |
 | 2026-08-20 | Wave A intros | Ground `index.json` scientific names (plus plant/fungus/archaea signposts) to chapter URLs. Do not pad the remaining ~80 keys from memory. |
 | 2026-08-20 | Explore audit | `audit_explore.py` is the gate. 导读 only linkifies intros that pass length + page-URL. |
+| 2026-08-21 | OZ rebuild L1–L4 | 壳只包皮不算重构；四档分级解锁（净化 → 中文标签 → 时间生长 → 布局） |
