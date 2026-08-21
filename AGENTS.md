@@ -69,6 +69,7 @@
 ## 触发语
 
 - 「写下一章」→ `next-chapter`
+- 「跑一轮」→ 先过 [`workflows/explore-audit.md`](workflows/explore-audit.md)；再选 **A 轮**（[`workflows/taxon-intro-fill.md`](workflows/taxon-intro-fill.md) 补 10–15 条 Wave B 介绍）或 **B 轮**（[`workflows/next-chapter.md`](workflows/next-chapter.md) 写一章库存）。档间背景节奏：L1–L4 每验收一档插一轮。不复活搜索框、不编造介绍。
 - 「按网状方案落地」→ 实现 `fable5-network-tree-design.md` 的 graph 层
 - 「天赋图 / network atlas / 打开网状图 / 打开总页面」→ [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)
 - 「补类群介绍」→ [`workflows/taxon-intro-fill.md`](workflows/taxon-intro-fill.md)
