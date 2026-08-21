@@ -48,7 +48,52 @@ SOURCES = {
     "rosing1999": "Rosing 1999, '13C-Depleted Carbon Microparticles in >3700-Ma Sea-Floor Sedimentary Rocks from West Greenland', Science 283:674 (doi:10.1126/science.283.5402.674)",
     "noffke2013": "Noffke et al. 2013, 'Microbially Induced Sedimentary Structures Recording an Ancient Ecosystem in the ca. 3.48 Ga Dresser Formation', Astrobiology 13:1103 (doi:10.1089/ast.2013.1030)",
     "anbar2007": "Anbar et al. 2007, 'A Whiff of Oxygen Before the Great Oxidation Event?', Science 317:1903 (doi:10.1126/science.1140325)",
+    "wiki_extinction": "Wikipedia, 'Extinction event' (aggregates Stanley 2016 PNAS doi:10.1073/pnas.1613094113 + primary lit.) — en.wikipedia.org/wiki/Extinction_event",
+    "nps_fossils": "U.S. National Park Service, 'Mass Extinctions Through Geologic Time' — nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm",
+    "owid_extinctions": "Our World in Data, 'There have been five mass extinctions in Earth's history' — ourworldindata.org/mass-extinctions",
+    "geo_libretexts": "Bentley et al., Historical Geology, §11.2 'The Big Five' — geo.libretexts.org",
 }
+
+# The "Big Five" Phanerozoic mass extinctions. Dates pinned to the ICS period
+# boundaries already in earth_timeline.json (each ma below == that period's
+# to_ma), so they land exactly between two adjacent periods with no separate
+# lookup needed. Percentages are ranges because estimates vary by study/taxon
+# scope (genera vs species, marine vs all) — shown as ranges, not single
+# point values, to avoid false precision. Precambrian extinctions are NOT
+# listed: the fossil record before ~540 Ma is too sparse to quantify losses
+# (Our World in Data 2023), so none are claimed here.
+EXTINCTIONS = [
+    dict(id="end_ordovician", ma=443.8, period_before="ordovician", period_after="silurian",
+         name_zh="奥陶纪末大灭绝（赫南特）", name_en="End-Ordovician (Hirnantian) extinction",
+         genera_pct="~49–57%", species_pct="~85–86%",
+         cause_zh="冈瓦纳大陆冰盖扩张、海平面骤降压缩浅海生境；两幕式灭绝，第二幕与冰期消退、气候回暖相关。仅限海洋（陆地尚未被大量定居）。",
+         cause_en="Gondwanan ice-sheet expansion and sea-level fall compressed shallow-marine habitat; two extinction pulses, the second linked to deglaciation/warming. Marine-only (land not yet widely colonised).",
+         src=["wiki_extinction", "nps_fossils", "owid_extinctions"]),
+    dict(id="late_devonian", ma=358.9, period_before="devonian", period_after="carboniferous",
+         name_zh="晚泥盆纪大灭绝（凱尔瓦瑟/汉根堡事件）", name_en="Late Devonian extinction (Kellwasser/Hangenberg events)",
+         genera_pct="~31–35%", species_pct="~75%",
+         cause_zh="多幕式事件；主流假说之一是陆地植物快速扩张改变风化与营养输入，触发海洋缺氧 [具体驱动机制待确认]。",
+         cause_en="Multi-pulse event; one leading hypothesis links rapid land-plant expansion to altered weathering/nutrient runoff and marine anoxia [precise driver 待确认].",
+         src=["wiki_extinction", "owid_extinctions"]),
+    dict(id="end_permian", ma=251.902, period_before="permian", period_after="triassic",
+         name_zh="二叠纪末大灭绝（大灭绝之王 / Great Dying）", name_en="End-Permian (\"Great Dying\") extinction",
+         genera_pct="~56–84%（多研究集中~62%海洋属）", species_pct="~81–96%",
+         cause_zh="西伯利亚大火成岩省剧烈火山活动，驱动剧烈温室效应、海洋酸化与大范围缺氧；已知显生宙最严重的一次灭绝，陆地脊椎动物物种或仅~17%存活。",
+         cause_en="Siberian Traps volcanism drove intense warming, ocean acidification and widespread anoxia; the most severe extinction of the Phanerozoic — perhaps only ~17% of terrestrial vertebrate species survived.",
+         src=["wiki_extinction", "nps_fossils", "owid_extinctions", "geo_libretexts"]),
+    dict(id="end_triassic", ma=201.4, period_before="triassic", period_after="jurassic",
+         name_zh="三叠纪末大灭绝", name_en="End-Triassic extinction",
+         genera_pct="~47–48%", species_pct="~70–80%",
+         cause_zh="中大西洋岩浆省（CAMP）大规模玄武岩喷发驱动变暖与海洋化学剧变；清空生态位，为恐龙的辐射铺路。",
+         cause_en="Central Atlantic Magmatic Province (CAMP) flood-basalt volcanism drove warming and ocean-chemistry upheaval; cleared ecological space that dinosaurs subsequently radiated into.",
+         src=["wiki_extinction", "owid_extinctions"]),
+    dict(id="end_cretaceous", ma=66.0, period_before="cretaceous", period_after="paleogene",
+         name_zh="白垩纪末大灭绝（K–Pg 灭绝）", name_en="End-Cretaceous (K–Pg) extinction",
+         genera_pct="~40–47%", species_pct="~76%",
+         cause_zh="希克苏鲁伯陨石撞击尤卡坦半岛，叠加德干高原火山活动背景；终结了非鸟恐龙时代，为哺乳动物辐射让出空间。",
+         cause_en="Chicxulub asteroid impact (Yucatán) against a backdrop of Deccan Traps volcanism; ended the age of non-avian dinosaurs and opened ecological space for mammal radiation.",
+         src=["wiki_extinction", "nps_fossils", "owid_extinctions"]),
+]
 
 # Curated science layer keyed by earth_timeline period id.
 # co2_ppm: representative midpoint (approx); o2_pct: representative %; both order-of-magnitude.
@@ -146,17 +191,23 @@ SCI = {
 }
 
 
-def nearest_paleomap(base_ma):
-    """Nearest Scotese texture time point if the period base is within 0..600 Ma."""
-    if base_ma is None or base_ma > max(PALEOMAP_MA):
+# Scotese plates stop at 600 Ma; allow mid-period ages up to 750 Ma so Cryogenian
+# (~678 Ma mid) and Ediacaran (~587 Ma mid) resolve to 600/560 rather than missing
+# deeptime/*.jpg paths (those two ids were never generated).
+PALEOMAP_MAX_QUERY_MA = 750
+
+
+def nearest_paleomap(target_ma):
+    """Nearest Scotese texture time point if target is within 0..750 Ma."""
+    if target_ma is None or target_ma > PALEOMAP_MAX_QUERY_MA:
         return None
-    return min(PALEOMAP_MA, key=lambda m: abs(m - base_ma))
+    return min(PALEOMAP_MA, key=lambda m: abs(m - target_ma))
 
 
 def texture_for(pid, paleomap_ma):
     """Globe texture path relative to vendor/ancient-earth/.
-    Real Scotese plate when within 0..600 Ma; else our generated deep-time map
-    (see gen_deeptime_maps.py)."""
+    Real Scotese plate when a paleomap_ma is chosen; else generated deep-time map
+    (see gen_deeptime_maps.py) for >750 Ma periods."""
     if paleomap_ma is None:
         return "images/deeptime/" + pid + ".jpg"
     if paleomap_ma == 0:
@@ -165,9 +216,19 @@ def texture_for(pid, paleomap_ma):
     return "images/scrape/" + ("0" + s if len(s) < 3 else s) + "Marect.jpg"
 
 
+def load_ecology():
+    """Optional per-period ecology prose (period_ecology.json)."""
+    path = os.path.join(HERE, "period_ecology.json")
+    if not os.path.isfile(path):
+        return {}
+    data = json.load(open(path, encoding="utf-8"))
+    return data.get("periods", data) if isinstance(data, dict) else {}
+
+
 def main():
     tl = json.load(open(TIMELINE, encoding="utf-8"))
     periods = tl["periods"]
+    ecology_map = load_ecology()
     out_periods = []
     missing = []
     for p in periods:
@@ -176,13 +237,17 @@ def main():
         if not s:
             missing.append(pid)
             continue
+        # Mid-period paleomap reduces skew for long intervals (Cretaceous, Carboniferous).
         mid_ma = (p["from_ma"] + p["to_ma"]) / 2.0
+        paleo = nearest_paleomap(mid_ma)
+        eco = ecology_map.get(pid)
         rec = {
             "id": pid,
             "name_zh": p.get("name_zh", pid),
             "name_en": p.get("name_en", pid.capitalize()),
             "from_ma": p["from_ma"],
             "to_ma": p["to_ma"],
+            "mid_ma": mid_ma,
             "band": p.get("band", ""),
             "co2_ppm": s["co2_ppm"],
             "co2_note": "approx; GEOCARB III RCO2×280ppm" if s["co2_ppm"] else "Precambrian 待确认",
@@ -196,26 +261,46 @@ def main():
             "atmosphere_rgb": s["atmo"],
             "land_rgb": s["land"],
             "ocean_rgb": s["ocean"],
-            "paleomap_ma": nearest_paleomap(p["from_ma"]),
-            "texture": texture_for(pid, nearest_paleomap(p["from_ma"])),
-            "blurb_zh": s.get("note_zh", p.get("blurb_zh", "")),
-            "blurb_en": p.get("blurb_en", ""),
+            "paleomap_ma": paleo,
+            "texture": texture_for(pid, paleo),
+            "imagery": {
+                "globe_kind": "scotese" if paleo is not None else "deeptime",
+                "path": texture_for(pid, paleo),
+                "paleomap_ma": paleo,
+                "pick": "mid_period",
+                "not_paleogeography_photo": True,
+                "vignette": None,
+            },
+            # Reader-facing blurbs: earth_timeline.json is SoT (thickened 2026-07-23).
+            "blurb_zh": p.get("blurb_zh") or s.get("note_zh", ""),
+            "blurb_en": p.get("blurb_en") or "",
             "sources": [SOURCES[k] for k in s["src"]],
             "confidence": s["conf"],
             "pending": s["pending"],
         }
+        if eco:
+            rec["ecology"] = eco
         out_periods.append(rec)
+
+    extinction_events = []
+    for e in EXTINCTIONS:
+        rec = dict(e)
+        rec["sources"] = [SOURCES[k] for k in e["src"]]
+        del rec["src"]
+        extinction_events.append(rec)
 
     payload = {
         "meta": {
             "generator": "gen_earth_state.py",
             "note": "Per-period planetary STATE schematic (atmosphere/climate/sea/continents/ice/biota). "
-                    "Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values.",
+                    "Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values. "
+                    "extinction_events are the Phanerozoic 'Big Five' only (pre-540Ma losses unquantified).",
             "scale": {"co2_preindustrial_ppm": 280, "o2_modern_pct": 20.95},
             "paleomap_time_points_ma": PALEOMAP_MA,
             "sources": SOURCES,
         },
         "periods": out_periods,
+        "extinction_events": extinction_events,
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)

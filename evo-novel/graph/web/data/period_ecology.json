@@ -1,0 +1,456 @@
+{
+  "meta": {
+    "version": "2.1.0",
+    "updated": "2026-07-23",
+    "note": "detail_zh ≥350 chars: era essay + reading tip + field recap"
+  },
+  "periods": {
+    "hadean": {
+      "summary_zh": "地球刚刚成形：吸积与月球形成巨撞击后，表面长期是岩浆洋，随后缓慢冷却结壳。约 4.4–4.3 Ga 锆石暗示可能已有液态水，但大气仍富二氧化碳与水汽、几乎无氧。此刻还没有确证的生命——下一站太古宙才会出现最早的生命迹象。若能站在冥古宙地表：脚下是未冷却的岩浆壳与撞击疤痕，天空被二氧化碳与水汽染成浑浊的暖色，几乎没有自由氧。",
+      "summary_en": "Earth just assembled: after accretion and the Moon-forming impact, a long magma-ocean phase cooled into crust. Zircons near 4.4–4.3 Ga hint at liquid water, yet air stayed carbon-dioxide and steam rich and nearly oxygen-free. Life is not yet confirmed—earliest biosignatures appear in the Archean next.Standing on a Hadean surface: cooling magma crust and impact scars; a CO₂–steam sky, almost no free oxygen.",
+      "ocean_zh": "可能已有局部液态水（锆石线索），但全球水循环与稳定海洋仍不确定。撞击与岩浆活动主导能量输入；若有水体，也多是短暂的冷凝与再蒸发循环。",
+      "ocean_en": "Local liquid water is hinted by zircons; a stable global ocean remains uncertain.",
+      "land_zh": "岩浆洋逐渐结壳；大陆尚未成形，只有短暂的初生地壳碎片。没有稳定风化壳；撞击熔融反复重置地表。",
+      "land_en": "Magma ocean slowly crusts over; no continents yet—only ephemeral proto-crust.",
+      "atmosphere_zh": "富二氧化碳与水汽、缺氧；温室极强，表面可间歇极热。无臭氧层，地表紫外极强；温室效应使冷却过程漫长。",
+      "atmosphere_en": "CO₂- and steam-rich, anoxic; extreme greenhouse, intermittently searing surface.",
+      "biota_zh": "尚无确证生命；化学网络若存在，也只是前生物阶段。从化学到生命的门槛尚未跨过；任何有机分子都面临高温与辐射破坏。",
+      "biota_en": "No confirmed life; any chemistry is still prebiotic.",
+      "uncertainty": [
+        "liquid water extent",
+        "surface temperature swings"
+      ],
+      "detail_zh": "冥古宙（约 4567–4031 Ma）是地球刚成形的婴儿期。吸积与月球形成巨撞击之后，行星表面长期处于岩浆洋状态：熔融硅酸盐覆盖全球，撞击坑与火山喷发反复重置地壳。随着散热与分异，致密金属下沉形成地核，硅酸盐冷却结壳。约 4.4–4.3 Ga 的锆石暗示可能已有液态水，但全球稳定海洋是否存在仍不确定。大气富二氧化碳与水汽，几乎无氧，无臭氧层，地表紫外极强；温室效应使冷却过程漫长。此刻还没有确证的生命——若存在前生物化学网络，也只是分子尺度的试探。下一站太古宙，最古老岩石与最早生命迹象才会出现。贴图为示意岩浆洋，非实测古地理。阅读提示：把滑轨拖到最左，生命树上几乎只剩最深的活枝高亮，右侧小球呈现示意熔岩世界而非照片级古地理。冥古宙的科学诚实态度是承认未知——锆石、撞击与岩浆洋是骨架，生命与稳定海洋仍是开放问题。后续太古宙叠层石出现之前，地球主要是一颗在散热与结壳的行星。分项速写——大气：富二氧化碳与水汽、缺氧；温室极强，表面可间歇极热。无臭氧层，地表紫外极强；温室效应使冷却过程漫长。 海洋：可能已有局部液态水（锆石线索），但全球水循环与稳定海洋仍不确定。撞击与岩浆活动主导能量输入；若有水体，也多是短暂的冷凝与再蒸发循环。 陆地：岩浆洋逐渐结壳；大陆尚未成形，只有短暂的初生地壳碎片。没有稳定风化壳；撞击熔融反复重置地表。 生物：尚无确证生命；化学网络若存在，也只是前生物阶段。从化学到生命的门槛尚未跨过；任何有机分子都面临高温与辐射破坏。",
+      "detail_en": "The Hadean (≈4567–4031 Ma) is Earth’s infancy. After accretion and the Moon-forming impact, a long magma-ocean phase reset the surface with impacts and volcanism. As the planet cooled and differentiated, a metal core formed and silicate crust hardened. Zircons near 4.4–4.3 Ga hint at liquid water, yet a stable global ocean remains uncertain. Air was CO₂- and steam-rich, nearly oxygen-free, with no ozone and harsh UV. Life is not confirmed—any chemistry was still prebiotic. Archean rocks and earliest biosignatures come next. Globe textures here are schematic, not measured paleogeography."
+    },
+    "eoarchean": {
+      "summary_zh": "始太古代留下最古老岩石（如阿卡斯塔片麻岩）与小型陆核。格陵兰伊苏亚约 3.7–3.8 Ga 的碳同位素，被许多人解读为最早生命化学痕迹。阳光偏弱，大气靠甲烷与二氧化碳保温、整体仍缺氧；生命若存在，也只是极简的微生物化学网络。最古老陆核与可能的最早生命化学痕迹；世界仍是缺氧的岩石与浅海试探。",
+      "summary_en": "Oldest crustal rocks such as Acasta and tiny continental nuclei appear. Carbon isotopes near 3.7–3.8 Ga at Isua are widely read as earliest life chemistry. A faint young Sun, methane–carbon-dioxide greenhouse, still anoxic air—if life existed, it was a minimal microbial network.Oldest continental nuclei and possible earliest life chemistry; still an anoxic rock-and-sea world.",
+      "ocean_zh": "浅海与热液系统可能承载早期代谢；全球海洋格局待确认。还原性海水可能富含铁与其他金属离子，为原始代谢提供电子供体。",
+      "ocean_en": "Shelves and vents may host early metabolism; global ocean pattern uncertain.",
+      "land_zh": "小型陆核与火山活动；无土壤植被。陆核面积很小，海岸线极短；多数「地表过程」其实发生在水下。",
+      "land_en": "Tiny cratons and volcanism; no vegetated soils.",
+      "atmosphere_zh": "甲烷—二氧化碳温室，缺氧。甲烷可能来自地质或早期生物源，细节仍有争议。",
+      "atmosphere_en": "Methane–CO₂ greenhouse, anoxic.",
+      "biota_zh": "若存在生命，为极简微生物网络。若生命存在，种群规模与空间分布都很有限，化石记录天然稀疏。",
+      "biota_en": "If life exists, it is a minimal microbial network.",
+      "uncertainty": [
+        "Isua biosignature interpretation"
+      ],
+      "detail_zh": "始太古代（约 4031–3600 Ma）留下最古老的大陆岩石记录，如阿卡斯塔片麻岩所代表的小型陆核。格陵兰伊苏亚等地约 3.7–3.8 Ga 的碳同位素，被许多人解读为最早生命化学痕迹，但解释仍有争议。年轻太阳辐射偏弱，大气靠甲烷与二氧化碳保温，整体仍缺氧。陆地面积很小，多数过程发生在浅海与热液系统：还原性海水可能富含铁与其他金属离子，为原始代谢提供电子供体。若生命存在，也只是极简的微生物网络，化石记录天然稀疏。没有土壤植被，风化以物理与化学过程为主。这是「从岩石世界走向生命世界」的门槛纪元，证据稀薄但方向清晰。阅读提示：始太古代的证据像拼图碎屑——古老片麻岩、同位素异常、可能的热液环境。不要期待繁盛的化石丛林；要期待「生命是否已经开始」的谨慎讨论。把这一纪当作门槛：跨过去，微生物世界才会变得看得见。分项速写——大气：甲烷—二氧化碳温室，缺氧。甲烷可能来自地质或早期生物源，细节仍有争议。 海洋：浅海与热液系统可能承载早期代谢；全球海洋格局待确认。还原性海水可能富含铁与其他金属离子，为原始代谢提供电子供体。 陆地：小型陆核与火山活动；无土壤植被。陆核面积很小，海岸线极短；多数「地表过程」其实发生在水下。 生物：若存在生命，为极简微生物网络。若生命存在，种群规模与空间分布都很有限，化石记录天然稀疏。",
+      "detail_en": "The Eoarchean (≈4031–3600 Ma) preserves Earth’s oldest continental rocks—tiny nuclei such as Acasta gneiss. Carbon isotopes near 3.7–3.8 Ga at Isua are widely read as earliest life chemistry, though interpretation is debated. A faint young Sun, methane–CO₂ greenhouse, and anoxic air define the climate. Land area was tiny; most action was in shallow seas and vents, with reduced, metal-rich seawater as a possible metabolic stage. If life existed, it was a minimal microbial network with a sparse record. No vegetated soils—weathering was physical and chemical. A threshold eon from a rock world toward a living world."
+    },
+    "paleoarchean": {
+      "summary_zh": "古太古代是确凿的微生物纪元：皮尔巴拉与巴伯顿约 3.48 Ga 的叠层石、微生物席证明浅海已有群落。可能出现不产氧光合；海洋富铁、大气无氧。陆地仍零星，真正的世界在海底席与热液边——下一纪蓝细菌或将悄然登场。浅海与潮坪上铺着微生物席：叠层石记录着最早的确凿生态工程，陆地几乎荒芜，空气仍无氧。",
+      "summary_en": "A firmly microbial age: stromatolites and mats near 3.48 Ga in Pilbara and Barberton prove shallow communities. Anoxygenic photosynthesis was likely; oceans iron-rich, air still oxygen-free. Continents were scraps—the living world was seafloor mats and vents; cyanobacteria may arise next.Shallow seas and tidal flats carpeted by microbial mats; stromatolites record early ecological engineering; land barren, air anoxic.",
+      "ocean_zh": "富铁、缺氧的浅海；热液与席状群落主导营养循环。潮汐与风暴会反复淹没席状群落；叠层石是可见的生态建筑。",
+      "ocean_en": "Iron-rich, anoxic shelves; vents and mats dominate nutrient cycling.",
+      "land_zh": "零星陆核与火山岛弧；没有维管植物，海岸线由岩石与席控制。陆地上几乎没有有机质积累；真正的初级生产在水中。",
+      "land_en": "Scattered cratons and arcs; no vascular plants—rock and mats define coasts.",
+      "atmosphere_zh": "几乎无氧；甲烷与二氧化碳提供主要温室效应。氧气即便局部产生也会被迅速消耗，天空不会呈现现代蓝色。",
+      "atmosphere_en": "Nearly oxygen-free; methane and CO₂ supply the greenhouse.",
+      "biota_zh": "微生物席、可能的不产氧光合者；宏观动物尚未出现。群落以合作与化学梯度生存，而非宏观捕食关系。",
+      "biota_en": "Microbial mats and likely anoxygenic phototrophs; no macroscopic animals.",
+      "uncertainty": [
+        "timing of oxygenic photosynthesis"
+      ],
+      "detail_zh": "古太古代（约 3600–3200 Ma）是确凿的微生物纪元。澳大利亚皮尔巴拉与南非巴伯顿约 3.48 Ga 的叠层石、微生物席与微生物诱导沉积构造，证明浅海与潮坪已有持久群落。它们可能进行不产氧光合作用，把阳光与化学梯度变成生态工程：席状结构改变沉积界面与局部化学。海洋总体富铁、大气无氧；陆地仍是零星陆核与火山岛弧，没有维管植物。真正的「世界」在海底席与热液边。潮汐与风暴反复淹没又暴露这些席，叠层石因此成为可见的生态建筑。下一纪蓝细菌产氧的起源时间仍有争议，但微生物改造地球表面的能力已经确立。阅读提示：当叠层石出现，地球第一次有了「可拍照的生态」。它们不是恐龙式的宏体戏剧，而是席状群落用化学与沉积写下的慢叙事。若你在故事线里读到热液口与饥荒，科学背景板正是这类浅海—热液镶嵌的无氧世界。分项速写——大气：几乎无氧；甲烷与二氧化碳提供主要温室效应。氧气即便局部产生也会被迅速消耗，天空不会呈现现代蓝色。 海洋：富铁、缺氧的浅海；热液与席状群落主导营养循环。潮汐与风暴会反复淹没席状群落；叠层石是可见的生态建筑。 陆地：零星陆核与火山岛弧；没有维管植物，海岸线由岩石与席控制。陆地上几乎没有有机质积累；真正的初级生产在水中。 生物：微生物席、可能的不产氧光合者；宏观动物尚未出现。群落以合作与化学梯度生存，而非宏观捕食关系。",
+      "detail_en": "The Paleoarchean (≈3600–3200 Ma) is a firmly microbial age. Stromatolites, mats, and MISS near 3.48 Ga in Pilbara and Barberton prove persistent shelf and tidal communities. Anoxygenic photosynthesis was likely; mats engineered sediments and local chemistry. Oceans were iron-rich and air anoxic; land was scattered cratons and arcs without vascular plants. The living world was seafloor mats and vents. Tides and storms repeatedly flooded and exposed mats, building visible ecological architecture. When oxygenic cyanobacteria arise remains debated, but microbes already remade Earth’s surface."
+    },
+    "mesoarchean": {
+      "summary_zh": "中太古代叠层石更广、克拉通继续长大。产氧蓝细菌可能在此起源，但氧气多半被海洋里的铁与其他还原剂迅速消耗，大气整体仍缺氧（起源时间待确认）。这是漫长黑暗光合与即将到来的氧化革命之间的蓄力期，表面平静，化学暗流已动。叠层石更广，克拉通长大；产氧蓝细菌可能起源，但大气仍整体缺氧。",
+      "summary_en": "Stromatolites spread and cratons grow. Oxygenic cyanobacteria may originate here, yet iron and other reductants likely soaked up oxygen so air stayed anoxic (timing uncertain). A long quiet buildup before the oxidation revolution—calm surface, restless chemistry.Stromatolites spread and cratons grow; oxygenic cyanobacteria may arise while air stays largely anoxic.",
+      "ocean_zh": "富铁浅海继续主导；局部有氧微环境待确认。陆架扩大意味着更多光合生态位，但铁缓冲仍强。",
+      "ocean_en": "Iron-rich shelves dominate; local oxic niches uncertain.",
+      "land_zh": "陆核扩大但仍荒芜。克拉通稳定化带来更持久的滨岸带，仍无陆地植物。",
+      "land_en": "Cratons enlarge but remain barren.",
+      "atmosphere_zh": "整体缺氧；氧被还原剂迅速消耗。「看不见的产氧」阶段：氧在水中产生却难在大气中累积。",
+      "atmosphere_en": "Globally anoxic; reductants soak up oxygen.",
+      "biota_zh": "微生物席与可能的早期蓝细菌。蓝细菌若已出现，也尚未改写全球生物圈面貌。",
+      "biota_en": "Microbial mats and possible early cyanobacteria.",
+      "uncertainty": [
+        "cyanobacteria origin timing"
+      ],
+      "detail_zh": "中太古代（约 3200–2800 Ma）叠层石分布更广，克拉通继续长大，浅海光合生态位扩大。产氧蓝细菌可能在此起源，但海洋中的铁与其他还原剂会迅速消耗氧气，大气整体仍缺氧——这是「看不见的产氧」阶段：氧或许在水中局部产生，却难在全球大气中累积。陆地扩大但仍荒芜，没有绿色陆地生物群；风化与沉积仍由微生物与无机过程主导。表面看起来平静，化学暗流已为后来的大氧化事件蓄力。请把这一纪读成漫长的准备期：生态工程在扩展，行星氧化开关尚未按下。阅读提示：中太古代的关键戏剧发生在看不见的地方——氧是否已在细胞里产生、又被海洋还原剂吃掉。表面平静不等于无事发生。拖动时间轴时，树仍稀疏，球上陆地仍荒，但化学开关正在上膛。分项速写——大气：整体缺氧；氧被还原剂迅速消耗。「看不见的产氧」阶段：氧在水中产生却难在大气中累积。 海洋：富铁浅海继续主导；局部有氧微环境待确认。陆架扩大意味着更多光合生态位，但铁缓冲仍强。 陆地：陆核扩大但仍荒芜。克拉通稳定化带来更持久的滨岸带，仍无陆地植物。 生物：微生物席与可能的早期蓝细菌。蓝细菌若已出现，也尚未改写全球生物圈面貌。",
+      "detail_en": "In the Mesoarchean (≈3200–2800 Ma) stromatolites spread and cratons grow, widening photosynthetic shelf niches. Oxygenic cyanobacteria may originate here, yet iron and other reductants likely soak up oxygen so air stays anoxic—an age of “invisible oxygen” produced locally in water but not yet accumulated globally. Land expands but stays barren; weathering remains microbial and inorganic. The surface looks calm while chemistry tees up the Great Oxidation. Read this as a long preparation: ecological engineering expands, the planetary oxygen switch is not yet flipped."
+    },
+    "neoarchean": {
+      "summary_zh": "新太古代克拉通化高峰；约 2.5 Ga 前后出现局部氧气微涌，说明蓝细菌已在局部产氧。全球大气仍未彻底氧化，但大氧化事件的扳机已经扣上——下一纪游离氧将真正改写海洋与大气化学，厌氧世界被迫让出舞台。克拉通化高峰与氧气微涌：蓝细菌已在局部产氧，大氧化扳机扣上。",
+      "summary_en": "Peak cratonization; whiffs of oxygen near 2.5 Ga show cyanobacteria already making oxygen locally. Global air was not yet oxidized, but the Great Oxidation Event trigger was cocked—free oxygen remakes ocean and atmosphere next, and anaerobes lose ground.Peak cratonization and oxygen whiffs: cyanobacteria make oxygen locally; GOE trigger is cocked.",
+      "ocean_zh": "局部氧化与全球缺氧并存的镶嵌海洋。局部氧化事件在沉积记录中留下「氧微涌」指纹。",
+      "ocean_en": "Mosaic oceans: local oxidation amid global anoxia.",
+      "land_zh": "更大更稳定的陆块，仍无绿色陆地生物群。更大的陆地意味着更强的风化，但绿色仍未登陆。",
+      "land_en": "Larger stable landmasses; still no green terrestrial biota.",
+      "atmosphere_zh": "氧微涌但不稳定；远非现代大气。甲烷温室开始动摇，气候系统进入更不稳定的前奏。",
+      "atmosphere_en": "Oxygen whiffs without a stable modern atmosphere.",
+      "biota_zh": "产氧微生物扩张；厌氧者仍占多数生境。产氧与厌氧代谢的竞争加剧，生态镶嵌更明显。",
+      "biota_en": "Oxygenic microbes expand; anaerobes still hold most habitats.",
+      "uncertainty": [
+        "whiff magnitude"
+      ],
+      "detail_zh": "新太古代（约 2800–2500 Ma）是克拉通化高峰：陆块更稳定、更大，造山与沉积盖层重塑大陆边缘。约 2.5 Ga 前后沉积记录中出现氧气「微涌」，说明蓝细菌已在局部产氧。全球大气仍未彻底氧化，但甲烷温室开始动摇，有氧与缺氧生境的镶嵌更明显。厌氧微生物仍占多数生态位，却已面临氧化胁迫的前奏。对演化叙事而言，这是大氧化事件扣下扳机的纪元：下一纪游离氧将真正改写海洋与大气化学，避难所逻辑将成为厌氧谱系的生存关键。陆地依旧无绿色植被。阅读提示：氧微涌是大氧化的预告片。全球还没变蓝，局部已经「生锈」。厌氧者的好日子进入倒数；故事里「氧气是毒药」的伏笔，科学上在这一纪与下一纪之间扣下扳机。分项速写——大气：氧微涌但不稳定；远非现代大气。甲烷温室开始动摇，气候系统进入更不稳定的前奏。 海洋：局部氧化与全球缺氧并存的镶嵌海洋。局部氧化事件在沉积记录中留下「氧微涌」指纹。 陆地：更大更稳定的陆块，仍无绿色陆地生物群。更大的陆地意味着更强的风化，但绿色仍未登陆。 生物：产氧微生物扩张；厌氧者仍占多数生境。产氧与厌氧代谢的竞争加剧，生态镶嵌更明显。",
+      "detail_en": "The Neoarchean (≈2800–2500 Ma) is a cratonization peak: larger, more stable landmasses and remade continental margins. Oxygen “whiffs” near 2.5 Ga show cyanobacteria already making oxygen locally. Global air was not yet oxidized, but the methane greenhouse began to fray and oxic–anoxic mosaics sharpened. Anaerobes still held most niches, yet faced the overture of oxidative stress. Narratively, the GOE trigger is cocked—free oxygen remakes ocean and atmosphere next, and refuges become critical. Land still lacks green vegetation."
+    },
+    "siderian": {
+      "summary_zh": "成铁纪紧接大氧化开端：游离氧开始积累，海水中铁被氧化沉淀，条带状铁建造进入高峰语境。大气仍远非现代模样，但对厌氧世界已是剧变。厌氧微生物被迫退入缺氧避难所；请记住此后氧不是单调上升，而是长期波动。大氧化开端：海水中的铁被氧化沉淀，厌氧者被迫退入缺氧避难所；天空仍非现代蓝色。",
+      "summary_en": "Just after Great Oxidation onset: free oxygen rises and marine iron oxidizes into banded-iron-formation contexts. Air is still unmodern, but lethal to many anaerobes forced into anoxic refuges. Oxygen will keep oscillating for a long time—not a one-way climb.Great Oxidation onset: marine iron oxidizes and settles; anaerobes retreat to anoxic refuges; sky still unmodern.",
+      "ocean_zh": "条带状铁建造语境下的氧化浅海；氧水平波动而非单调上升。铁的大规模沉淀改变海水颜色与化学，是行星级「生锈」。",
+      "ocean_en": "Oxidizing shelves in BIF contexts; oxygen oscillates rather than climbs monotonically.",
+      "land_zh": "克拉通继续扩大；陆地仍无绿色植被。陆源铁输入与海洋沉淀形成耦合，海岸带成为关键界面。",
+      "land_en": "Cratons grow; land still lacks green vegetation.",
+      "atmosphere_zh": "游离氧开始积累，但对厌氧世界已具毒性；远非现代氧分压。氧气上升对厌氧者意味着栖息地收缩与氧化胁迫。",
+      "atmosphere_en": "Free oxygen begins to accumulate—toxic to many anaerobes; far below modern levels.",
+      "biota_zh": "蓝细菌产氧与厌氧微生物并存；生态分裂为有氧/缺氧镶嵌。避难所（深水、沉积物、缺氧盆地）成为厌氧谱系的生存关键。",
+      "biota_en": "Oxygenic cyanobacteria and anaerobes coexist in oxic–anoxic mosaics.",
+      "uncertainty": [
+        "exact pO2 trajectory"
+      ],
+      "detail_zh": "成铁纪（约 2500–2300 Ma）紧接大氧化开端。游离氧开始在海洋与大气中积累，海水中的溶解铁被氧化沉淀，条带状铁建造（BIF）进入高峰语境——这是行星级的「生锈」。氧化还原锋面移动，改变铁、锰与营养输送；缺氧深水与有氧表层可能分层并存。对厌氧世界，氧气已是剧变与毒药：许多谱系被迫退入深水、沉积物或缺氧盆地等避难所。请记住此后氧不是单调上升，而是长期波动。陆地仍无绿色植被；陆源铁输入与海洋沉淀形成耦合。故事中的「氧气是毒药」正发生在这一阶段。阅读提示：条带状铁建造是这一纪的视觉隐喻——海洋被氧化染上铁锈的颜色。生态上，这是避难所逻辑诞生的时刻：谁能躲进缺氧角落，谁就能把谱系传下去。树的淡色骨架不是灭绝，而是现存谱系的祖先枝。分项速写——大气：游离氧开始积累，但对厌氧世界已具毒性；远非现代氧分压。氧气上升对厌氧者意味着栖息地收缩与氧化胁迫。 海洋：条带状铁建造语境下的氧化浅海；氧水平波动而非单调上升。铁的大规模沉淀改变海水颜色与化学，是行星级「生锈」。 陆地：克拉通继续扩大；陆地仍无绿色植被。陆源铁输入与海洋沉淀形成耦合，海岸带成为关键界面。 生物：蓝细菌产氧与厌氧微生物并存；生态分裂为有氧/缺氧镶嵌。避难所（深水、沉积物、缺氧盆地）成为厌氧谱系的生存关键。",
+      "detail_en": "The Siderian (≈2500–2300 Ma) follows Great Oxidation onset. Free oxygen begins to accumulate; dissolved marine iron oxidizes and settles in banded-iron-formation contexts—a planetary rusting. Redox fronts remake iron, manganese, and nutrients; anoxic deep water may coexist with oxic surface layers. For anaerobes, oxygen is upheaval and poison: many lineages retreat into deep water, sediments, or anoxic basins. Oxygen will keep oscillating, not climb one-way. Land still lacks green plants. The story beat “oxygen as poison” lives here."
+    },
+    "rhyacian": {
+      "summary_zh": "层侵纪跨越大氧化核心时段附近：氧分压可能多次起伏，并与休伦大冰期等气候事件耦合（细节待确认）。微生物仍统治地球，但有氧微环境开始镶嵌进海洋化学。对生命而言，这是从无氧默认转向氧成为环境因子的关键转折带。大氧化核心时段附近：氧起伏可能与休伦冰期耦合，有氧微环境镶入海洋。",
+      "summary_en": "Near the Great Oxidation core: oxygen levels may oscillate and couple to Huronian glaciations (details uncertain). Microbes still rule, yet oxic micro-niches appear in ocean chemistry. Life shifts from anoxic-by-default toward oxygen as a lasting environmental factor.Near GOE core: oxygen swings may couple to Huronian ice; oxic micro-niches enter the ocean.",
+      "ocean_zh": "氧化还原分层加剧；冰期改变洋流与营养。冰期降低海平面，陆架生态位收缩；冰退后营养脉冲可能刺激生产力。",
+      "ocean_en": "Redox stratification intensifies; glaciations remake currents and nutrients.",
+      "land_zh": "冰期相关景观；陆地仍无维管植物。冰川侵蚀与冰碛改变地貌，陆地仍无绿色植被缓冲。",
+      "land_en": "Glacially influenced landscapes; no vascular plants on land.",
+      "atmosphere_zh": "氧分压波动；气候在温室与冰室之间摆动。氧与冰期的耦合使气候—化学反馈变得复杂。",
+      "atmosphere_en": "Oscillating pO₂; climate swings between greenhouse and icehouse.",
+      "biota_zh": "微生物统治；早期真核线索稀疏。能在氧化还原波动中存活的微生物谱系被优先筛选。",
+      "biota_en": "Microbes rule; early eukaryotic signals sparse.",
+      "uncertainty": [
+        "Huronian–oxygen coupling"
+      ],
+      "detail_zh": "层侵纪（约 2300–2050 Ma）跨越大氧化核心时段附近。氧分压可能多次起伏，并与休伦大冰期等气候事件耦合（细节待确认）：冰期降低海平面、收缩陆架生态位，冰退后营养脉冲可能刺激生产力。氧化还原分层加剧，有氧微环境镶入海洋化学。微生物仍统治地球，但「无氧默认」正在被打破——氧成为必须面对的环境因子。陆地上冰川侵蚀与冰碛改变地貌，仍无维管植物。早期真核线索稀疏。能在氧化还原波动中存活的谱系被优先筛选，为后文更复杂的细胞生命铺路。阅读提示：氧与冰期缠在一起，使这一纪难用单一叙事概括。海平面、营养与氧化还原同时抖动。把它读成大氧化的「震荡巩固期」：革命不是一天完成的，波动本身就是筛选。分项速写——大气：氧分压波动；气候在温室与冰室之间摆动。氧与冰期的耦合使气候—化学反馈变得复杂。 海洋：氧化还原分层加剧；冰期改变洋流与营养。冰期降低海平面，陆架生态位收缩；冰退后营养脉冲可能刺激生产力。 陆地：冰期相关景观；陆地仍无维管植物。冰川侵蚀与冰碛改变地貌，陆地仍无绿色植被缓冲。 生物：微生物统治；早期真核线索稀疏。能在氧化还原波动中存活的微生物谱系被优先筛选。",
+      "detail_en": "The Rhyacian (≈2300–2050 Ma) sits near the GOE core. Oxygen levels may oscillate and couple to Huronian glaciations (details uncertain): ice lowers seas and shrinks shelf niches; post-glacial nutrient pulses may boost productivity. Redox stratification intensifies; oxic micro-niches enter ocean chemistry. Microbes still rule, but anoxic-by-default is breaking—oxygen becomes a lasting environmental factor. Glacial erosion remakes barren land; early eukaryotic signals stay sparse. Lineages that survive redox swings are preferentially filtered."
+    },
+    "orosirian": {
+      "summary_zh": "造山纪之名来自活跃的造山与大陆增厚：陆块拼合、地壳变厚，浅海与陆源沉积格局重组（景观细节待确认）。氧已存在但水平仍低；生命依旧以微生物与早期真核线索为主。宏观动物尚未登场，演化主场仍在微观尺度缓慢推进。造山活跃、大陆增厚；生命仍以微生物与早期真核线索为主。",
+      "summary_en": "Named for orogeny: continents thicken and assemble, remaking shallow seas (landscape details uncertain). Oxygen exists but stays low; life is still microbial with early eukaryotic hints. No macroscopic animals yet—evolution advances quietly at microscopic scales.Active orogeny and continental thickening; life still microbial with early eukaryotic hints.",
+      "ocean_zh": "浅海与陆源沉积重组；氧化还原状态低氧。造山侵蚀把碎屑与营养送入陆架，改变浊度与沉积速率。",
+      "ocean_en": "Shelves and clastic systems remade; redox still low-oxygen.",
+      "land_zh": "增厚地壳与造山带；无森林。山脉与高原出现，但没有森林涵养水源或固土。",
+      "land_en": "Thickened crust and orogens; no forests.",
+      "atmosphere_zh": "氧已存在但水平低。低氧大气下，紫外与氧化胁迫仍限制复杂宏体生命。",
+      "atmosphere_en": "Oxygen present but low.",
+      "biota_zh": "微生物与稀疏真核线索；无宏观动物。真核生物可能已存在，但化石与生态角色仍不显眼；宏观动物群落尚未形成。",
+      "biota_en": "Microbes and sparse eukaryotic clues; no macro-animals.",
+      "uncertainty": [
+        "landscape details"
+      ],
+      "detail_zh": "造山纪（约 2050–1800 Ma）之名来自活跃的造山与大陆增厚：陆块拼合、地壳变厚，浅海与陆源沉积格局重组。造山带侵蚀把碎屑与营养送入陆架，改变浊度与沉积速率。氧已存在但水平仍低，大气远非现代；紫外与氧化还原仍是生命分布的强约束。生命依旧以微生物与早期真核线索为主，宏观动物尚未登场，演化主场在微观尺度缓慢推进。山地、冲积扇与干旱内陆可能并存（景观细节待确认），但没有森林涵养水源或固土。这是构造喧哗、生物仍「低声」的纪元。阅读提示：造山纪的陆地在长高，生物仍在低声说话。若界面看起来「什么都没发生」，那是因为主角还是微生物与早期真核线索。构造戏份很重，生态戏份在显微镜里。分项速写——大气：氧已存在但水平低。低氧大气下，紫外与氧化胁迫仍限制复杂宏体生命。 海洋：浅海与陆源沉积重组；氧化还原状态低氧。造山侵蚀把碎屑与营养送入陆架，改变浊度与沉积速率。 陆地：增厚地壳与造山带；无森林。山脉与高原出现，但没有森林涵养水源或固土。 生物：微生物与稀疏真核线索；无宏观动物。真核生物可能已存在，但化石与生态角色仍不显眼；宏观动物群落尚未形成。",
+      "detail_en": "The Orosirian (≈2050–1800 Ma) is named for orogeny: continents thicken and assemble, remaking shelves and clastic systems. Erosion delivers debris and nutrients seaward. Oxygen exists but stays low; UV and redox still constrain life. Biotas remain microbial with early eukaryotic hints—no macroscopic animals yet. Mountains, fans, and arid interiors may coexist (landscape details uncertain), but without forests to hold soil or water. A loud tectonic age with a still-quiet biosphere."
+    },
+    "statherian": {
+      "summary_zh": "固结纪更像稳定下来的过渡：克拉通盖层沉积增多，大陆更连贯（待确认）。真核生物的早期化石与分子线索开始变得重要，但记录仍稀疏。漫长的中元古代无聊十亿年即将拉开——表面平静的十亿年里，复杂生命在暗处积累条件。稳定克拉通盖层增多；中元古代「无聊十亿年」开场，复杂生命在暗处积累。",
+      "summary_en": "A settling interval: more platform cover on stable cratons (uncertain). Early eukaryotic signals matter more, yet fossils stay sparse. The long Mesoproterozoic boring billion begins—complexity accumulates offstage while the surface looks calm.Stable platform covers expand; the boring billion opens as complexity accumulates offstage.",
+      "ocean_zh": "广布浅海盖层；营养与氧化还原相对平稳（待确认）。稳定台地提供持久浅海生境，适合缓慢的藻类与微生物实验。",
+      "ocean_en": "Widespread shallow covers; nutrients and redox relatively steady (uncertain).",
+      "land_zh": "更连贯的大陆，仍无绿色植被。盖层沉积记录「安静」的滨岸退积/进积，缺少后生动物扰动构造。",
+      "land_en": "More coherent continents; still no green vegetation.",
+      "atmosphere_zh": "低氧；气候相对温和。长期低氧稳态可能抑制大型活动动物的出现。",
+      "atmosphere_en": "Low oxygen; relatively mild climates.",
+      "biota_zh": "早期真核信号变重要但化石仍稀。复杂细胞结构在分子与显微尺度积累，宏观生态仍单调。",
+      "biota_en": "Early eukaryotic signals matter more; fossils stay scarce.",
+      "uncertainty": [
+        "eukaryote fossil sparsity"
+      ],
+      "detail_zh": "固结纪（约 1800–1600 Ma）更像稳定下来的过渡：克拉通盖层沉积增多，大陆更连贯，台地碳酸盐与碎屑沉积记录「安静」的滨岸进退。真核生物的早期化石与分子线索开始变得重要，但记录仍稀疏。漫长的中元古代「无聊十亿年」即将拉开——表面平静的十亿年里，复杂生命在暗处积累条件。低氧、相对温和的气候缺少寒武式爆发的喧哗，却可能抑制大型活动动物的出现。微生物席与藻类线索仍是可见的生态主角；后生动物扰动构造几乎阙如。请把无聊读成巩固。阅读提示：无聊十亿年的开场需要耐心。稳定盖层、低氧、稀疏化石——正是复杂生命积累条件的温室。不要跳过；后面的雪球与寒武爆发，都建立在这段巩固之上。分项速写——大气：低氧；气候相对温和。长期低氧稳态可能抑制大型活动动物的出现。 海洋：广布浅海盖层；营养与氧化还原相对平稳（待确认）。稳定台地提供持久浅海生境，适合缓慢的藻类与微生物实验。 陆地：更连贯的大陆，仍无绿色植被。盖层沉积记录「安静」的滨岸退积/进积，缺少后生动物扰动构造。 生物：早期真核信号变重要但化石仍稀。复杂细胞结构在分子与显微尺度积累，宏观生态仍单调。",
+      "detail_en": "The Statherian (≈1800–1600 Ma) is a settling interval: more platform cover, more coherent continents, quiet shoreline advances and retreats in carbonates and clastics. Early eukaryotic fossils and molecular clues matter more, yet stay sparse. The long Mesoproterozoic boring billion begins—complexity accumulates offstage under mild, low-oxygen climates that lack Cambrian drama and may suppress large active animals. Mats and algal clues remain the visible leads; metazoan bioturbation is nearly absent. Read boredom as consolidation."
+    },
+    "calymmian": {
+      "summary_zh": "盖层纪浅海盖层广布，阳光透亮的陆架成了微生物席与早期真核实验场。化石仍少，但细胞结构复杂度在暗中积累（待确认）。气候相对温和，大陆配置缓慢漂移——为后文罗迪尼亚拼合积蓄构造背景，生命在巩固而非喧哗。阳光陆架成为微生物席与早期真核实验场；表面平静，细胞复杂度暗中积累。",
+      "summary_en": "Widespread shallow covers: sunlit shelves host mats and early eukaryotic experiments. Fossils remain scarce while cell complexity quietly builds (uncertain). Mild climates and slow continental drift set up later Rodinia assembly—life consolidates rather than shouts.Sunlit shelves host mats and early eukaryotic experiments; calm surface, quiet cell-complexity gains.",
+      "ocean_zh": "广布盖层浅海。透光带广阔，初级生产以微生物与藻类为主。",
+      "ocean_en": "Widespread platform seas.",
+      "land_zh": "稳定台地，荒芜陆地。陆地依旧是岩石荒漠，降雨直接冲刷进入海洋。",
+      "land_en": "Stable platforms; barren land.",
+      "atmosphere_zh": "低氧温室。温室低氧；气候波动幅度相对显生宙偏小。",
+      "atmosphere_en": "Low-oxygen greenhouse.",
+      "biota_zh": "藻类与微生物席；宏体动物未到。早期真核实验在显微镜下进行，肉眼看不见「动物」。",
+      "biota_en": "Algae and mats; macro-animals not yet.",
+      "uncertainty": [],
+      "detail_zh": "盖层纪（约 1600–1400 Ma）浅海盖层广布，阳光透亮的陆架成为微生物席与早期真核实验场。透光带广阔，初级生产以微生物与藻类为主；席状群落改变局部化学与沉积，却缺少后生动物扰动。化石仍少，细胞结构复杂度在暗中积累。陆地依旧是岩石荒漠，降雨直接冲刷入海；没有森林或土壤生物群。低氧温室下气候波动幅度相对显生宙偏小。大陆缓慢漂移，为后文罗迪尼亚拼合积蓄构造背景。生命在巩固而非喧哗——这是「无聊十亿年」前半段的典型面貌。阅读提示：阳光陆架上的席与藻，是这一纪的主角。宏观动物还没来，但细胞实验在进行。大陆漂移的慢镜头，是为罗迪尼亚与后来的冰期—辐射节奏铺路。分项速写——大气：低氧温室。温室低氧；气候波动幅度相对显生宙偏小。 海洋：广布盖层浅海。透光带广阔，初级生产以微生物与藻类为主。 陆地：稳定台地，荒芜陆地。陆地依旧是岩石荒漠，降雨直接冲刷进入海洋。 生物：藻类与微生物席；宏体动物未到。早期真核实验在显微镜下进行，肉眼看不见「动物」。",
+      "detail_en": "The Calymmian (≈1600–1400 Ma) has widespread shallow covers: sunlit shelves host mats and early eukaryotic experiments. Primary production is microbial and algal; mats remake chemistry and sediments without metazoan bioturbation. Fossils stay scarce while cell complexity quietly builds. Land is rocky desert—rain washes straight to sea—with no forests or soil biotas. A low-oxygen greenhouse with milder swings than the Phanerozoic. Slow continental drift tees up Rodinia. Life consolidates rather than shouts—classic early boring-billion mood."
+    },
+    "ectasian": {
+      "summary_zh": "延展纪延续稳定台地与缓慢的微生物—藻类世界：没有寒武式爆发，却有持久的生态工程——席状群落改变沉积与局部化学（待确认）。若觉得什么都没发生，那正是元古宙中段的特征：请把无聊读成巩固，生态工程比物种爆发更早改写地球。稳定台地与缓慢的微生物—藻类世界：生态工程比物种爆发更早改写沉积。",
+      "summary_en": "Stable platforms and a slowly evolving microbial–algal world: no Cambrian bang, but persistent ecological engineering by mats (uncertain). If it feels uneventful, that is the mid-Proterozoic mood—read boredom as consolidation; engineering precedes explosions.Stable platforms and a slow microbial–algal world: ecological engineering precedes explosions.",
+      "ocean_zh": "席状群落改变局部化学与沉积。席状群落长期改造沉积界面，留下层纹与微环境化学梯度。",
+      "ocean_en": "Mat communities remake local chemistry and sediments.",
+      "land_zh": "荒芜陆地。地貌演化缓慢，缺少生物固土与根系工程。",
+      "land_en": "Barren land.",
+      "atmosphere_zh": "低氧、相对稳定。稳定低氧支持「无聊」：没有大氧化或雪球那种断崖式切换。",
+      "atmosphere_en": "Low oxygen, relatively stable.",
+      "biota_zh": "微生物与藻类；无寒武式动物群。多样性在谱系树上悄悄增加，生态功能群却看起来差不多。",
+      "biota_en": "Microbes and algae; no Cambrian-style faunas.",
+      "uncertainty": [],
+      "detail_zh": "延展纪（约 1400–1200 Ma）延续稳定台地与缓慢的微生物—藻类世界。没有寒武式爆发，却有持久的生态工程：席状群落长期改造潮坪与浅海沉积界面，留下层纹与微环境化学梯度。多样性在谱系树上可能悄悄增加，生态功能群却看起来差不多——这是「无聊」的视觉欺骗。陆地荒芜，缺少生物固土与根系工程；地貌演化缓慢。低氧、相对稳定的大气缺少大氧化或雪球那种断崖式切换。请记住：生态工程比物种爆发更早改写地球表面，巩固期本身就是故事。阅读提示：若你觉得页面「信息重复」，那可能正是元古宙中段的真实感——变化在谱系与化学微环境里，不在宏体奇观里。分项里的海洋/陆地/生物，是把慢变化拆开读的方式。分项速写——大气：低氧、相对稳定。稳定低氧支持「无聊」：没有大氧化或雪球那种断崖式切换。 海洋：席状群落改变局部化学与沉积。席状群落长期改造沉积界面，留下层纹与微环境化学梯度。 陆地：荒芜陆地。地貌演化缓慢，缺少生物固土与根系工程。 生物：微生物与藻类；无寒武式动物群。多样性在谱系树上悄悄增加，生态功能群却看起来差不多。",
+      "detail_en": "The Ectasian (≈1400–1200 Ma) continues stable platforms and a slow microbial–algal world. No Cambrian bang, but persistent engineering: mats remake tidal flats and shelf interfaces with laminae and chemical micro-gradients. Diversity may rise on the tree while functional guilds look alike—the visual trick of “boredom.” Land is barren without root engineering; landscapes change slowly. Low, stable oxygen lacks GOE- or Snowball-style cliffs. Ecological engineering precedes explosions; consolidation is itself the story."
+    },
+    "stenian": {
+      "summary_zh": "狭带纪出现狭长造山带，罗迪尼亚超大陆拼合进入高潮语境（待确认）。陆地面积扩大，但绿色植物尚未登陆；海洋仍是主舞台。下一纪拉伸纪将迎来裂解与真核多样性抬头——超大陆的聚散会在后文直接牵动冰期与真核辐射的节奏。罗迪尼亚拼合语境：陆地扩大但仍无绿色植物登陆；海洋是主舞台。",
+      "summary_en": "Narrow orogens mark Rodinia assembly (uncertain). Land area grows, but green plants have not colonized; oceans remain the stage. Tonian rifting and rising eukaryotic diversity come next—supercontinent cycles will tug ice ages and radiations later.Rodinia assembly context: land area grows but green plants have not colonized; oceans remain the stage.",
+      "ocean_zh": "随超大陆聚合重组的洋盆与浅海。超大陆聚合改变洋盆连通性，沿岸上升流格局重组。",
+      "ocean_en": "Basins and shelves remade by supercontinent assembly.",
+      "land_zh": "扩大的陆地，仍无维管植物。造山带提供新鲜风化表面，营养脉冲进入边缘海。",
+      "land_en": "Expanded land still without vascular plants.",
+      "atmosphere_zh": "低氧。低氧背景未变，但构造活跃使局部环境更异质。",
+      "atmosphere_en": "Low oxygen.",
+      "biota_zh": "藻类与微生物；真核多样性蓄势。真核谱系蓄势；宏体动物革命仍需等待氧与生态位条件。",
+      "biota_en": "Algae and microbes; eukaryotic diversity building.",
+      "uncertainty": [
+        "Rodinia assembly details"
+      ],
+      "detail_zh": "狭带纪（约 1200–1000 Ma）出现狭长造山带，罗迪尼亚超大陆拼合进入高潮语境（细节待确认）。陆地面积扩大，造山带提供新鲜风化表面，营养脉冲进入边缘海；洋盆连通性与沿岸上升流格局重组。绿色植物尚未登陆，海洋仍是主舞台。低氧背景未变，但构造活跃使局部环境更异质。藻类与微生物主导；真核多样性蓄势，宏观动物革命仍需等待氧与生态位条件。超大陆的聚散将在后文直接牵动成冰纪冰期与真核—动物辐射的节奏——这一纪是构造伏笔。阅读提示：罗迪尼亚拼合是后文冰期与真核辐射的构造伏笔。陆地变大却仍无绿色植物，提醒我们：大陆面积≠陆地生态。主舞台仍在海里。分项速写——大气：低氧。低氧背景未变，但构造活跃使局部环境更异质。 海洋：随超大陆聚合重组的洋盆与浅海。超大陆聚合改变洋盆连通性，沿岸上升流格局重组。 陆地：扩大的陆地，仍无维管植物。造山带提供新鲜风化表面，营养脉冲进入边缘海。 生物：藻类与微生物；真核多样性蓄势。真核谱系蓄势；宏体动物革命仍需等待氧与生态位条件。",
+      "detail_en": "The Stenian (≈1200–1000 Ma) features narrow orogens marking Rodinia assembly (details uncertain). Land area grows; fresh orogenic surfaces weather into nutrient pulses for margins; basin connectivity and upwelling reorganize. Green plants have not colonized; oceans remain the stage. Background oxygen stays low, but tectonics increase local heterogeneity. Algae and microbes dominate; eukaryotic diversity builds while macro-animals wait on oxygen and niche conditions. Supercontinent cycles will later tug Cryogenian ice and eukaryotic–animal radiations—this age plants the tectonic fuse."
+    },
+    "tonian": {
+      "summary_zh": "拉伸纪：罗迪尼亚开始裂解，裂谷与新洋盆改变洋流与营养输送。真核多样性上升前夜，藻类与早期复杂生命线索增多（待确认）。成冰纪的极端冰室尚未到来，但这是雪球前最后的相对温和篇章之一，构造撕裂正在为气候极端化铺路。罗迪尼亚裂解前夜：裂谷与新洋盆改写洋流；真核多样性上升前奏。",
+      "summary_en": "Tonian: Rodinia breaks up; rifts and new basins remake currents and nutrients. Prelude to eukaryotic diversification; algal and complex-life clues rise (uncertain). Extreme Cryogenian icehouses are still ahead—this milder chapter already tees up climatic extremes.Eve of Rodinia breakup: rifts and new basins remake currents; prelude to eukaryotic diversification.",
+      "ocean_zh": "裂谷边缘浅海营养输送变化。裂谷边缘可能出现局限盆地，氧化还原条件更易波动。",
+      "ocean_en": "Rift-margin shelves see shifting nutrient delivery.",
+      "land_zh": "裂谷地形；无森林。断层与火山塑造新鲜地形，但仍无陆地生物群固着。",
+      "land_en": "Rift landscapes; no forests.",
+      "atmosphere_zh": "雪球前相对温和的章节。雪球前的「温和窗口」：温室气体与风化暂时平衡。",
+      "atmosphere_en": "A milder chapter before Snowball Earth.",
+      "biota_zh": "藻类与早期复杂生命线索增多。藻类与早期复杂生命线索增多，为冰期后辐射埋下谱系资本。",
+      "biota_en": "Algal and early complex-life clues rise.",
+      "uncertainty": [],
+      "detail_zh": "拉伸纪（约 1000–720 Ma）：罗迪尼亚开始裂解，裂谷与新洋盆改变洋流与营养输送。裂谷边缘可能出现局限盆地，氧化还原条件更易波动；藻类与早期复杂生命线索增多，真核多样性上升前夜。成冰纪的极端冰室尚未到来，但这是雪球前最后的相对温和篇章之一——温室气体与风化暂时平衡。陆地上断层崖、盆地与火山活动塑造荒芜景观，仍无森林。宏体动物尚未主导。构造撕裂正在为气候极端化与冰期后辐射铺路：下一纪，海冰可能逼近赤道。阅读提示：裂解开始，温和窗口即将结束。雪球前的最后宁静值得停留——下一纪海冰可能逼近低纬，避难所将决定谁能看见埃迪卡拉的浅海舞台。分项速写——大气：雪球前相对温和的章节。雪球前的「温和窗口」：温室气体与风化暂时平衡。 海洋：裂谷边缘浅海营养输送变化。裂谷边缘可能出现局限盆地，氧化还原条件更易波动。 陆地：裂谷地形；无森林。断层与火山塑造新鲜地形，但仍无陆地生物群固着。 生物：藻类与早期复杂生命线索增多。藻类与早期复杂生命线索增多，为冰期后辐射埋下谱系资本。",
+      "detail_en": "The Tonian (≈1000–720 Ma): Rodinia breaks up; rifts and new basins remake currents and nutrients. Restricted rift basins may swing redox; algal and early complex-life clues rise on the eve of eukaryotic diversification. Extreme Cryogenian icehouses are still ahead, but this milder chapter already tees them up—greenhouse gases and weathering in temporary balance. Fault scarps, basins, and volcanism shape barren land without forests. Macro-animals are not yet dominant. Tectonic tearing paves climatic extremes and post-glacial radiation: next, sea ice may reach low latitudes."
+    },
+    "cryogenian": {
+      "summary_zh": "成冰纪以雪球地球闻名：斯特蒂安、马里诺等冰期可能使海冰逼近赤道（假说强度仍有争议）。冰退后的盖帽碳酸盐岩记录快速回暖。极端气候筛选幸存者；冰期结束后，复杂宏体生命的舞台将被重新点亮，埃迪卡拉奇特生物群即将登场。雪球地球极端相：海冰可能逼近低纬，生命被挤进裂缝、赤道暖池与冰下水体；冰退后盖帽碳酸盐岩记录回暖。",
+      "summary_en": "Cryogenian Snowball Earth: Sturtian and Marinoan ice may have reached low latitudes (strength debated). Cap carbonates record rebound. Extremes filter survivors; after ice, the stage for complex macroscopic life relights—and the Ediacaran biota follows.Snowball extremes: sea ice may reach low latitudes; life squeezed into cracks, equatorial warm pools, and sub-ice waters; cap carbonates record rebound.",
+      "ocean_zh": "冰封限制光照与气体交换；冰间水道与冰下可能保留避难所。冰下与冰间水体的光照、气体与营养极度受限，生产力崩溃式下降。",
+      "ocean_en": "Ice limits light and gas exchange; leads and sub-ice waters may host refugia.",
+      "land_zh": "大陆上广布冰盖或冷荒漠；风化与碳循环被极端气候打断。冰盖研磨基岩，冰退后留下新鲜风化面，可能加速碳循环重启。",
+      "land_en": "Continents under ice sheets or cold deserts; weathering and carbon cycles disrupted.",
+      "atmosphere_zh": "温室气体可能被冰盖压制后在火山输入下积累，为冰期终结蓄力。冰期抑制气体交换；火山二氧化碳缓慢「充气」直到温室突破。",
+      "atmosphere_en": "Greenhouse gases may build under ice until volcanism helps end glaciations.",
+      "biota_zh": "幸存者多为微生物与早期真核/藻类线索；宏体动物尚未主导。避难所中的幸存者决定冰期后谁能辐射——筛选极其严酷。",
+      "biota_en": "Survivors are mostly microbes and early eukaryotic/algal lineages; macro-animals not yet dominant.",
+      "uncertainty": [
+        "Snowball completeness debate",
+        "refugia locations"
+      ],
+      "detail_zh": "成冰纪（约 720–635 Ma）以雪球地球假说闻名：斯特蒂安、马里诺等冰期可能使海冰逼近赤道（全球冰封的完整程度仍有争议）。冰封限制光照与气体交换，初级生产力崩溃式下降；生命被挤进冰间水道、赤道暖池、冰下水体等避难所。大陆上广布冰盖或冷荒漠，风化与碳循环被打断；火山二氧化碳可能在冰盖下缓慢积累，直到温室突破引发快速回暖——盖帽碳酸盐岩记录这一反弹。幸存者多为微生物与早期真核/藻类线索；宏体动物尚未主导。极端筛选会重塑冰期后的演化路径：下一纪，软躯体宏体生物群将铺满浅海与潮坪。球体贴图取 Scotese 约 600 Ma 近似，非精确雪球重建。阅读提示：雪球假说强度有争议，但「极端冰期筛选」是共识方向。球体贴图用约 600 Ma Scotese 近似，不能当成精确冰线。红菱形灭绝标记属于显生宙；前寒武的损失难以同样量化。分项速写——大气：温室气体可能被冰盖压制后在火山输入下积累，为冰期终结蓄力。冰期抑制气体交换；火山二氧化碳缓慢「充气」直到温室突破。 海洋：冰封限制光照与气体交换；冰间水道与冰下可能保留避难所。冰下与冰间水体的光照、气体与营养极度受限，生产力崩溃式下降。 陆地：大陆上广布冰盖或冷荒漠；风化与碳循环被极端气候打断。冰盖研磨基岩，冰退后留下新鲜风化面，可能加速碳循环重启。 生物：幸存者多为微生物与早期真核/藻类线索；宏体动物尚未主导。避难所中的幸存者决定冰期后谁能辐射——筛选极其严酷。",
+      "detail_en": "The Cryogenian (≈720–635 Ma) is the Snowball Earth interval: Sturtian and Marinoan ice may have reached low latitudes (how complete remains debated). Ice limits light and gas exchange; productivity collapses; life squeezes into leads, equatorial warm pools, and sub-ice waters. Continents host ice sheets or cold deserts; weathering and carbon cycles stall. Volcanic CO₂ may build under ice until greenhouse breakthrough triggers rapid thaw—cap carbonates record the rebound. Survivors are mostly microbes and early eukaryotic/algal lineages. Extreme filters reshape post-glacial paths: next, soft-bodied macroscopic biotas carpet shelves. Globe uses ≈600 Ma Scotese as proxy, not a precise snowball reconstruction."
+    },
+    "ediacaran": {
+      "summary_zh": "埃迪卡拉纪：冰期之后出现软躯体宏体生物群——盘状、叶状、袋状生命铺满浅海与潮坪。它们多数难归入现生门类，却预告动物革命。氧水平相对抬升（细节待确认）；下一纪寒武纪，硬壳与主动捕食将改写生态规则，可见的动物世界正式开幕。冰期之后软躯体宏体生物群铺满浅海与潮坪；多数难归现生门类，却预告动物革命。",
+      "summary_en": "Post-glacial Ediacaran: soft-bodied macroscopic biotas—discs, fronds, bags—carpet shelves and tidal flats. Many resist modern phylum labels, yet foreshadow the animal revolution. Oxygen relatively higher (details uncertain); Cambrian shells and predation open the visible animal world.Post-glacial soft-bodied macroscopic biotas carpet shelves and tidal flats; many resist modern phylum labels yet foreshadow animals.",
+      "ocean_zh": "软躯体群落占据潮坪与浅海；氧相对抬升（细节待确认）。潮坪与浅海成为宏体生物的舞台；沉积物表面开始出现更复杂的痕迹化石。",
+      "ocean_en": "Soft-bodied communities on flats and shelves; oxygen relatively higher (details uncertain).",
+      "land_zh": "仍无维管植物森林；海岸以席与沉积地貌为主。陆地仍无维管植物，但滨岸带生物扰动开始改变界面。",
+      "land_en": "No vascular forests; coasts dominated by mats and sedimentary landforms.",
+      "atmosphere_zh": "氧水平高于深时多数阶段，仍低于现代。氧抬升为更大体积提供可能，但具体阈值仍有争论。",
+      "atmosphere_en": "Oxygen higher than most deep time, still below modern.",
+      "biota_zh": "埃迪卡拉奇特生物群；硬壳动物即将在寒武纪登场。许多分类位置不明的宏体生物共存；它们不必都是现生动物的直接祖先。",
+      "biota_en": "Ediacaran biota; shelly animals arrive in the Cambrian.",
+      "uncertainty": [
+        "affinity of many Ediacaran taxa"
+      ],
+      "detail_zh": "埃迪卡拉纪（约 635–538.8 Ma）是冰期之后的宏体生命前夜。盘状、叶状、袋状等软躯体生物铺满浅海与潮坪，形成奇特生物群；它们多数难归入现生动物门类，却清楚预告「可见的动物世界」。潮坪与浅海成为舞台，沉积物表面开始出现更复杂的痕迹化石；氧水平相对抬升（具体轨迹待确认）为更大体积提供可能。陆地仍无维管植物森林，海岸以席、潮坪与沉积地貌为主。气候从冰期极端转向更宜居的过渡态。下一纪寒武纪，硬壳、眼睛与主动捕食将改写生态规则——埃迪卡拉是革命前的彩排，不是终章。阅读提示：软躯体宏体生物群是寒武爆发的彩排。许多分类位置不明，不必强行塞进现生门类。潮坪上的盘与叶，是「看得见的生命」第一次大规模登场。分项速写——大气：氧水平高于深时多数阶段，仍低于现代。氧抬升为更大体积提供可能，但具体阈值仍有争论。 海洋：软躯体群落占据潮坪与浅海；氧相对抬升（细节待确认）。潮坪与浅海成为宏体生物的舞台；沉积物表面开始出现更复杂的痕迹化石。 陆地：仍无维管植物森林；海岸以席与沉积地貌为主。陆地仍无维管植物，但滨岸带生物扰动开始改变界面。 生物：埃迪卡拉奇特生物群；硬壳动物即将在寒武纪登场。许多分类位置不明的宏体生物共存；它们不必都是现生动物的直接祖先。",
+      "detail_en": "The Ediacaran (≈635–538.8 Ma) is the macroscopic prelude after ice. Soft-bodied discs, fronds, and bags carpet shelves and tidal flats in the Ediacaran biota—many resist modern phylum labels yet foreshadow a visible animal world. Trace fossils grow more complex; relatively higher oxygen (trajectory uncertain) may enable larger bodies. Land still lacks vascular forests; coasts are mats, flats, and sedimentary landforms. Climate shifts from glacial extremes toward a more habitable transition. Next, Cambrian shells, eyes, and predation rewrite the rules—the Ediacaran is rehearsal, not finale."
+    },
+    "cambrian": {
+      "summary_zh": "寒武纪：动物门类在较短地质时间内大规模辐射，常称寒武爆发。三叶虫、奇虾类、海绵与各类带壳生物占据浅海；布尔吉斯式页岩保存了软躯体细节。生命几乎全在海洋，陆地仍荒芜。这是可见的动物世界真正开幕的一幕，生态从底栖席转向主动捕食网。可见的动物世界开幕：浅海布满带壳与软躯体动物，捕食网成形；陆地仍几乎无维管植物覆盖。",
+      "summary_en": "Cambrian: animal phyla radiate in a short span, the so-called explosion. Trilobites, anomalocaridids, sponges and shelly taxa fill shelves; Burgess-type shales preserve soft parts. Life is still almost wholly marine—the visible animal world opens as ecology shifts toward active food webs.The visible animal world opens: shelly and soft-bodied animals fill shelves; predation webs form; land still nearly bare of vascular plants.",
+      "ocean_zh": "广布浅海陆架；三叶虫、奇虾类、海绵与各类滤食/捕食者共处。眼睛、壳体与捕食迫使猎物演化防御与逃逸，食物网层级加深。",
+      "ocean_en": "Broad epicontinental seas; trilobites, anomalocaridids, sponges, and mixed feeders.",
+      "land_zh": "海岸与潮坪偶有微生物席与早期陆生线索，但森林尚未出现。陆地几乎仍是微生物与偶尔的潮上带试验，真正的陆地生态还在远处。",
+      "land_en": "Coasts may host mats and early terrestrial hints; no forests yet.",
+      "atmosphere_zh": "氧水平足以支持宏体动物代谢（细节待确认）；气候整体偏暖。氧与臭氧条件支持浅海宏体动物的高代谢活动。",
+      "atmosphere_en": "Oxygen adequate for macroscopic animals (details uncertain); generally warm climates.",
+      "biota_zh": "动物门跨辐射；生态从底栖席转向主动捕食与掘穴。门一级创新集中爆发；许多类群此后灭绝或边缘化，但生态规则已被改写。",
+      "biota_en": "Animal phyla radiate; ecology shifts from mats toward predation and bioturbation.",
+      "uncertainty": [
+        "exact O2 levels"
+      ],
+      "detail_zh": "寒武纪（约 538.8–485.4 Ma）常称寒武爆发：动物门类在较短地质时间内大规模辐射。三叶虫、奇虾类、海绵、腕足与各类带壳生物占据浅海；布尔吉斯页岩式特异埋藏保存了软躯体细节。眼睛、壳体与捕食迫使猎物演化防御与逃逸，食物网层级加深；掘穴扰动沉积，结束了漫长的「席状世界」默认态。生命几乎全在海洋，陆地仍几乎无维管植物覆盖。氧水平足以支持宏体动物代谢（细节待确认），气候整体偏暖。这是可见动物世界真正开幕的一幕，也是网状小说「寒武枢纽」的科学背景板——选线将从这里进入不同动物门类的演化故事。阅读提示：寒武是网状小说的关键枢纽之一。硬壳、眼睛、捕食网改写规则；陆地仍荒。从这里可以分叉进入不同动物门类的故事线，地球面板给出的是共同的海洋舞台。分项速写——大气：氧水平足以支持宏体动物代谢（细节待确认）；气候整体偏暖。氧与臭氧条件支持浅海宏体动物的高代谢活动。 海洋：广布浅海陆架；三叶虫、奇虾类、海绵与各类滤食/捕食者共处。眼睛、壳体与捕食迫使猎物演化防御与逃逸，食物网层级加深。 陆地：海岸与潮坪偶有微生物席与早期陆生线索，但森林尚未出现。陆地几乎仍是微生物与偶尔的潮上带试验，真正的陆地生态还在远处。 生物：动物门跨辐射；生态从底栖席转向主动捕食与掘穴。门一级创新集中爆发；许多类群此后灭绝或边缘化，但生态规则已被改写。",
+      "detail_en": "The Cambrian (≈538.8–485.4 Ma) hosts the so-called explosion: animal phyla radiate in a short span. Trilobites, anomalocaridids, sponges, brachiopods, and shelly taxa fill shelves; Burgess-type lagerstätten preserve soft parts. Eyes, shells, and predation deepen food webs; bioturbation ends the long mat-world default. Life is still almost wholly marine; land nearly lacks vascular plants. Oxygen supports macroscopic metabolism (details uncertain); climates are generally warm. The visible animal world opens—and the story’s Cambrian hub takes its scientific backdrop here."
+    },
+    "ordovician": {
+      "summary_zh": "奥陶纪海洋生物多样性冲上高峰：腕足、珊瑚礁、鹦鹉螺类与笔石等共同织成复杂食物网。末期冈瓦纳南极冰盖扩张，触发赫南特冰期两幕式大灭绝——显生宙第一次全球级清场。幸存者将进入志留纪的复苏海，登陆序章也在远处响起。海洋生物多样性高峰：腕足、珊瑚礁、鹦鹉螺与笔石织成复杂食物网；末期冰期大灭绝清场。",
+      "summary_en": "Ordovician marine diversity peaks: brachiopods, reefs, nautiloids and graptolites weave complex webs. End-Ordovician Gondwanan ice and the Hirnantian double-pulse extinction deliver the first Phanerozoic global wipe; survivors rebuild in the Silurian as land’s overture nears.Marine diversity peak: brachiopods, reefs, nautiloids, and graptolites weave complex webs; end-period ice extinction clears the stage.",
+      "ocean_zh": "广海与礁系统繁荣，随后赫南特冰期冲击。礁与游泳捕食者共同推高营养级；笔石记录开阔水域生产力。",
+      "ocean_en": "Open seas and reefs thrive, then Hirnantian ice hits.",
+      "land_zh": "陆地仍几乎无维管植物覆盖。仍无森林；冰期时高纬陆地被冰盖覆盖。",
+      "land_en": "Land still nearly bare of vascular plants.",
+      "atmosphere_zh": "末期变冷与冰盖扩张。末期降温迅速，海平面与氧条件同步恶化。",
+      "atmosphere_en": "Late cooling and ice-sheet growth.",
+      "biota_zh": "丰富的海生无脊椎动物；登陆序章尚未真正响起。高峰多样性后遭遇第一次显生宙大灭绝，生态位大洗牌。",
+      "biota_en": "Rich marine invertebrates; land’s overture not yet loud.",
+      "uncertainty": [],
+      "detail_zh": "奥陶纪（约 485.4–443.8 Ma）海洋生物多样性冲上显生宙早期高峰：腕足、珊瑚礁、鹦鹉螺类、笔石与三叶虫等共同织成复杂食物网；礁与游泳捕食者推高营养级。广海与陆架生产力支撑多层次生态。陆地仍几乎无维管植物覆盖。末期冈瓦纳南极冰盖扩张，触发赫南特冰期两幕式大灭绝——降温、海平面下降与缺氧事件重创浅海，这是显生宙第一次全球级清场。幸存者将进入志留纪的复苏海；登陆序章也在远处响起。滑轨上的红菱形标记这场灭绝边界。阅读提示：多样性高峰与第一次显生宙大灭绝背靠背。滑到纪末会触发灭绝弹窗——那是全球清场，不是树上某枝变灰。幸存者叙事从志留纪复苏海继续。分项速写——大气：末期变冷与冰盖扩张。末期降温迅速，海平面与氧条件同步恶化。 海洋：广海与礁系统繁荣，随后赫南特冰期冲击。礁与游泳捕食者共同推高营养级；笔石记录开阔水域生产力。 陆地：陆地仍几乎无维管植物覆盖。仍无森林；冰期时高纬陆地被冰盖覆盖。 生物：丰富的海生无脊椎动物；登陆序章尚未真正响起。高峰多样性后遭遇第一次显生宙大灭绝，生态位大洗牌。",
+      "detail_en": "The Ordovician (≈485.4–443.8 Ma) peaks early Phanerozoic marine diversity: brachiopods, reefs, nautiloids, graptolites, and trilobites weave complex webs; reefs and nektonic predators raise trophic levels. Land remains nearly bare of vascular plants. End-Ordovician Gondwanan ice triggers the Hirnantian double-pulse extinction—cooling, sea-level fall, and anoxia devastate shelves, the first Phanerozoic global wipe. Survivors rebuild in the Silurian; land’s overture nears. Red diamonds on the scrub mark this boundary."
+    },
+    "silurian": {
+      "summary_zh": "志留纪是复苏与登陆序章：海洋生态系统回暖重建，早期维管植物与节肢动物开始染绿滨海带（景观细节待确认）。珊瑚礁再次扩张。若寒武与奥陶是海中动物的时代，志留纪第一次让你闻到陆地变绿的味道，泥盆纪森林与鱼类时代已在前方。复苏海与登陆序章：珊瑚礁再扩张，早期维管植物与节肢动物开始染绿滨海带。",
+      "summary_en": "Silurian recovery and land’s overture: seas rebuild; early vascular plants and arthropods green the coasts (landscape uncertain). Reefs expand again. If Cambrian–Ordovician were animal seas, Silurian first smells of greening shores—Devonian forests and fishes await.Recovery seas and land’s overture: reefs expand again; early vascular plants and arthropods green the coasts.",
+      "ocean_zh": "礁与浅海重建食物网。礁系统重建，为鱼类与无脊椎动物提供立体生境。",
+      "ocean_en": "Reefs and shelves rebuild food webs.",
+      "land_zh": "滨海带出现早期陆地植物与节肢动物。最早的维管植物改变滨岸带蒸发与沉积，节肢动物跟随资源上岸。",
+      "land_en": "Early land plants and arthropods appear along coasts.",
+      "atmosphere_zh": "冰期后回暖。回暖稳定，有利于造礁与早期陆地定殖。",
+      "atmosphere_en": "Post-glacial warming.",
+      "biota_zh": "海生无脊椎动物复苏；陆地生命迈出第一步。海陆两条线同时复苏：海里修食物网，岸边试绿色。",
+      "biota_en": "Marine invertebrates recover; terrestrial life takes first steps.",
+      "uncertainty": [
+        "coastal landscape details"
+      ],
+      "detail_zh": "志留纪（约 443.8–419.2 Ma）是复苏与登陆序章。海洋生态系统回暖重建，珊瑚礁再次扩张，腕足、珊瑚与鱼类谱系重新占位。早期维管植物与节肢动物开始染绿滨海带：潮上带不再空白，虽然真正的森林时代仍在泥盆纪前方。冰期后气候相对温和，海事宜礁、陆事宜定殖。若寒武与奥陶是海中动物的时代，志留纪第一次让你闻到陆地变绿的味道——海陆两条线同时推进：海里修食物网，岸边试绿色。这对开放世界叙事意味着：可选的「征服陆地」支线开始有科学土壤。阅读提示：海陆双线：礁在修，岸在绿。登陆支线从这里有了科学土壤，但森林要等到泥盆。把志留读成序章，而不是征服陆地的终章。分项速写——大气：冰期后回暖。回暖稳定，有利于造礁与早期陆地定殖。 海洋：礁与浅海重建食物网。礁系统重建，为鱼类与无脊椎动物提供立体生境。 陆地：滨海带出现早期陆地植物与节肢动物。最早的维管植物改变滨岸带蒸发与沉积，节肢动物跟随资源上岸。 生物：海生无脊椎动物复苏；陆地生命迈出第一步。海陆两条线同时复苏：海里修食物网，岸边试绿色。",
+      "detail_en": "The Silurian (≈443.8–419.2 Ma) is recovery and land’s overture. Seas rebuild; reefs expand; brachiopods, corals, and fishes reclaim niches. Early vascular plants and arthropods green the coasts—the supratidal zone is no longer blank, though true forests await the Devonian. Post-glacial climates are relatively mild. If Cambrian–Ordovician were animal seas, Silurian first smells of greening shores: repair food webs at sea, test green on land. For the open-world story, the terrestrial fork now has scientific soil."
+    },
+    "devonian": {
+      "summary_zh": "泥盆纪常称鱼类时代：盾皮鱼、硬骨鱼辐射，四足动物祖先在浅水湿地试探登陆。陆地森林扩张，加速风化并可能压低二氧化碳（机制待确认）。晚期多幕式灭绝打击礁与浅海——石炭纪巨型煤沼与高氧世界即将接棒，羊膜卵的演化也在酝酿。鱼类时代：盾皮鱼与硬骨鱼辐射，四足祖先试探湿地；陆地森林扩张。",
+      "summary_en": "Devonian Age of Fishes: placoderms and osteichthyans radiate; tetrapod ancestors test swampy shallows. Forests expand, weathering may draw down carbon dioxide (mechanism uncertain). Late multi-pulse extinctions hit reefs—Carboniferous coal swamps and high oxygen come next.Age of Fishes: placoderms and osteichthyans radiate; tetrapod ancestors test wetlands; forests expand on land.",
+      "ocean_zh": "多样鱼类与礁系统；晚期多幕式灭绝打击浅海。鱼类占据几乎所有水层生态位；礁在晚期危机中受重创。",
+      "ocean_en": "Diverse fishes and reefs; late multi-pulse extinctions hit shelves.",
+      "land_zh": "早期森林加速风化，可能压低二氧化碳。森林出现意味着根系、土壤与河流泥沙动态被生物改写。",
+      "land_en": "Early forests accelerate weathering and may draw down CO₂.",
+      "atmosphere_zh": "整体偏暖，晚期危机。森林风化可能拉低二氧化碳，气候反馈开始带上「生物引擎」。",
+      "atmosphere_en": "Generally warm, with late crises.",
+      "biota_zh": "鱼、早期四足、蕨类与节肢动物。四足动物在水陆边缘出现，脊椎动物登陆剧本开场。",
+      "biota_en": "Fishes, early tetrapods, ferns, and arthropods.",
+      "uncertainty": [
+        "CO2 drawdown mechanism"
+      ],
+      "detail_zh": "泥盆纪（约 419.2–358.9 Ma）常称鱼类时代：盾皮鱼、硬骨鱼辐射，几乎占满水层生态位；四足动物祖先在浅水湿地与冲积平原试探登陆。陆地森林扩张，根系与土壤出现，河流泥沙动态被生物改写；加速风化可能压低二氧化碳（机制待确认），气候反馈开始带上「生物引擎」。晚期多幕式灭绝打击礁与浅海，生态位被清空再分配。石炭纪巨型煤沼与高氧世界已在前方；羊膜卵的演化也在酝酿。这是水陆规则同时改写的纪元——故事若走四足/登陆线，泥盆是关键枢纽。阅读提示：鱼的时代与腿的时代叠在一起。森林开始当气候的「生物引擎」。晚期灭绝清空浅海，石炭煤沼接棒。四足/登陆故事线的关键枢纽。分项速写——大气：整体偏暖，晚期危机。森林风化可能拉低二氧化碳，气候反馈开始带上「生物引擎」。 海洋：多样鱼类与礁系统；晚期多幕式灭绝打击浅海。鱼类占据几乎所有水层生态位；礁在晚期危机中受重创。 陆地：早期森林加速风化，可能压低二氧化碳。森林出现意味着根系、土壤与河流泥沙动态被生物改写。 生物：鱼、早期四足、蕨类与节肢动物。四足动物在水陆边缘出现，脊椎动物登陆剧本开场。",
+      "detail_en": "The Devonian (≈419.2–358.9 Ma), Age of Fishes: placoderms and osteichthyans radiate through the water column; tetrapod ancestors test wetlands and floodplains. Forests expand; roots and soils appear; rivers are biologically rewritten. Accelerated weathering may draw down CO₂ (mechanism uncertain)—climate gains a biotic engine. Late multi-pulse extinctions hit reefs and shelves. Carboniferous coal swamps and high oxygen await; amniote eggs are brewing. Land and sea rewrite the rules together—a hub age for tetrapod/land storylines."
+    },
+    "carboniferous": {
+      "summary_zh": "石炭纪热带煤沼泽广布：鳞木等石松乔木与蕨类堆积巨量有机碳，大气氧或升至远高于现代，为巨型昆虫提供背景（模型值近似）。冈瓦纳南部有冰盖。羊膜动物出现，真正摆脱产卵必依水体——二叠纪干旱泛大陆与大灭绝已在前方等待。热带煤沼泽与高氧世界：巨型昆虫与石松乔木堆积巨量有机碳；羊膜卵出现。",
+      "summary_en": "Carboniferous tropical coal swamps: arborescent lycopsids and ferns bury carbon; oxygen may far exceed modern levels, context for giant insects (model approx). Southern Gondwana ice. Amniotes appear—eggs freer of water—Pangean aridity and mass dying await in the Permian.Tropical coal swamps and high oxygen: giant insects and lycopsid trees bury carbon; amniote eggs appear.",
+      "ocean_zh": "浅海与三角洲煤系共存。暖水陆架与沼泽边缘交换有机质；三角洲是煤系的关键工厂。",
+      "ocean_en": "Shallow seas coexist with deltaic coal measures.",
+      "land_zh": "广布煤沼泽森林；南部冈瓦纳有冰盖。煤沼泽是巨型碳汇；倒伏的石松林把大气碳埋进地层。",
+      "land_en": "Widespread coal-swamp forests; southern Gondwana ice.",
+      "atmosphere_zh": "氧或远高于现代（模型近似）；为巨型节肢动物提供背景。高氧支持巨大体型与活跃飞行/跳跃的节肢动物。",
+      "atmosphere_en": "Oxygen may far exceed modern (model approx.); context for giant arthropods.",
+      "biota_zh": "石松乔木、蕨类、两栖与早期羊膜动物。羊膜卵解放繁殖对水体的依赖，陆地脊椎动物辐射加速。",
+      "biota_en": "Arborescent lycopsids, ferns, amphibians, and early amniotes.",
+      "uncertainty": [
+        "exact O2 model values"
+      ],
+      "detail_zh": "石炭纪（约 358.9–298.9 Ma）热带煤沼泽广布：鳞木等石松乔木与蕨类堆积巨量有机碳，把大气碳埋进地层。模型暗示大气氧或升至远高于现代，为巨型昆虫与活跃节肢动物提供背景（数值为近似）。暖水陆架与三角洲煤系共存；冈瓦纳南部有冰盖，全球同时存在湿热赤道与高纬冰室。羊膜动物出现，真正摆脱产卵必依开放水体——陆地脊椎动物辐射加速。二叠纪干旱泛大陆与大灭绝已在前方。煤沼泽是巨型碳汇，也是「高氧巨虫」想象的科学底座。阅读提示：高氧、煤沼、羊膜卵——三条线同时成立（氧值为模型近似）。巨虫想象有科学底座，但不是奇幻放大。二叠干旱与大灭绝是下一幕的阴影。分项速写——大气：氧或远高于现代（模型近似）；为巨型节肢动物提供背景。高氧支持巨大体型与活跃飞行/跳跃的节肢动物。 海洋：浅海与三角洲煤系共存。暖水陆架与沼泽边缘交换有机质；三角洲是煤系的关键工厂。 陆地：广布煤沼泽森林；南部冈瓦纳有冰盖。煤沼泽是巨型碳汇；倒伏的石松林把大气碳埋进地层。 生物：石松乔木、蕨类、两栖与早期羊膜动物。羊膜卵解放繁殖对水体的依赖，陆地脊椎动物辐射加速。",
+      "detail_en": "The Carboniferous (≈358.9–298.9 Ma) is the age of tropical coal swamps: arborescent lycopsids and ferns bury vast organic carbon. Models suggest oxygen may far exceed modern levels—context for giant insects (approximate values). Warm shelves coexist with deltaic coal measures; southern Gondwana ice means humid tropics and high-latitude icehouse at once. Amniotes appear, freeing eggs from open water. Pangean aridity and mass dying await in the Permian. Coal swamps are giant carbon sinks and the scientific base for “high-O₂ giant arthropod” imagery."
+    },
+    "permian": {
+      "summary_zh": "二叠纪泛大陆聚合，内陆干旱加强，煤沼退缩，沙漠与红层景观更常见。脊椎动物中兽孔类等谱系更迭，植物面貌转向耐旱类型。末期大灭绝之王清空约八成以上海洋种——三叠纪将在废墟上重新发明生态，恐龙时代的序幕由此拉开。泛大陆干旱加强：煤沼退缩，红层与沙漠更常见；末期大灭绝清空多数物种。",
+      "summary_en": "Permian Pangea: interior aridity rises, coal swamps retreat, redbeds spread. Synapsid lineages shuffle; floras turn more drought-tolerant. The end-Permian Great Dying clears most marine species—Triassic ecology must be reinvented, and the dinosaur age begins to stir.Pangean aridity rises: coal swamps retreat, redbeds and deserts spread; end-Permian dying clears most species.",
+      "ocean_zh": "浅海缩小，海洋物种在末期遭受重创。浅海面积缩小使海洋物种更易受全球扰动冲击。",
+      "ocean_en": "Epicontinental seas shrink; marine species devastated at the end.",
+      "land_zh": "内陆干旱与耐旱植物；景观更红、更干。泛大陆腹地干旱，耐旱植物与穴居/耐旱动物策略更重要。",
+      "land_en": "Interior aridity and drought-tolerant floras; redder, drier landscapes.",
+      "atmosphere_zh": "相对暖干，末期火山与环境崩溃。末期火山气溶胶与温室气体可能造成剧烈冷暖摇摆与缺氧。",
+      "atmosphere_en": "Warm-dry background, then end-period volcanic and environmental collapse.",
+      "biota_zh": "兽孔类等脊椎动物谱系更迭；植物转向耐旱类型。大灭绝留下稀疏的幸存者组合，生态功能群几乎重来。",
+      "biota_en": "Synapsid lineages shuffle; floras turn drought-tolerant.",
+      "uncertainty": [],
+      "detail_zh": "二叠纪（约 298.9–251.9 Ma）泛大陆聚合，内陆干旱加强，煤沼退缩，沙漠与红层景观更常见。浅海面积缩小，使海洋物种更易受全球扰动冲击。脊椎动物中兽孔类等谱系更迭，植物面貌转向耐旱类型；穴居与耐旱策略更重要。末期大灭绝之王（约 252 Ma）清空约八成以上海洋种，陆地亦遭重创——火山活动、升温、缺氧与化学扰动可能叠加（机制细节仍有争论）。三叠纪将在废墟上重新发明生态。滑轨红菱形标记这场「大灭绝之王」；灰色树色不是灭绝支系，而是现存谱系的祖先骨架。阅读提示：泛大陆干旱是基调，末灭绝是高潮。大灭绝之王改写几乎一切生态功能群。树不会画出死去的支系；请用红菱形与弹窗数据理解清场规模。分项速写——大气：相对暖干，末期火山与环境崩溃。末期火山气溶胶与温室气体可能造成剧烈冷暖摇摆与缺氧。 海洋：浅海缩小，海洋物种在末期遭受重创。浅海面积缩小使海洋物种更易受全球扰动冲击。 陆地：内陆干旱与耐旱植物；景观更红、更干。泛大陆腹地干旱，耐旱植物与穴居/耐旱动物策略更重要。 生物：兽孔类等脊椎动物谱系更迭；植物转向耐旱类型。大灭绝留下稀疏的幸存者组合，生态功能群几乎重来。",
+      "detail_en": "The Permian (≈298.9–251.9 Ma): Pangea assembles, interiors aridify, coal swamps retreat, redbeds and deserts spread. Shrinking epicontinental seas leave marine species exposed to global shocks. Synapsid lineages shuffle; floras turn drought-tolerant. The end-Permian Great Dying (~252 Ma) clears most marine species and devastates land—volcanism, warming, anoxia, and chemistry may stack (mechanisms debated). Triassic ecology must be reinvented from ruins. Red scrub diamonds mark this event; muted tree colours are ancestral stems of living tips, not extinct clades."
+    },
+    "triassic": {
+      "summary_zh": "三叠纪开局于大灭绝之后：生态系统从稀疏到重新复杂，早期恐龙与其他主龙类开始辐射。泛大陆仍连、气候炎热且季节性强（待确认）。末期又一场灭绝清空生态位，为侏罗纪恐龙霸权让路——中生代真正的恐龙盛世即将到来。大灭绝后重建：早期恐龙与主龙类辐射；炎热、季节性强的泛大陆世界。",
+      "summary_en": "Triassic opens after mass dying: ecosystems rebuild; early dinosaurs and other archosaurs radiate. Pangea still joined; climate hot and seasonal (uncertain). Another end-Triassic extinction clears space for Jurassic dinosaur dominance—the classic Mesozoic age of reptiles.Rebuild after mass dying: early dinosaurs and archosaurs radiate; hot, seasonal Pangean world.",
+      "ocean_zh": "海洋生态系统从稀疏走向复杂。海洋从「空荡」重新填满；新的爬行类与软体动物联盟出现。",
+      "ocean_en": "Marine ecosystems rebuild from sparse to complex.",
+      "land_zh": "干旱到半干旱陆地为主；植被逐渐恢复。干旱基调下，早期恐龙在冲积平原与干谷中站稳脚跟。",
+      "land_en": "Mostly arid to semi-arid land; vegetation gradually recovers.",
+      "atmosphere_zh": "炎热温室；末期再迎灭绝。炎热季节性强；季风气候可能塑造降水脉冲。",
+      "atmosphere_en": "Hot greenhouse; another extinction at the end.",
+      "biota_zh": "早期恐龙、其他主龙类与复苏中的植物群。主龙类崛起；末期灭绝再次清洗，为恐龙霸权清场。",
+      "biota_en": "Early dinosaurs, other archosaurs, and recovering floras.",
+      "uncertainty": [
+        "seasonality details"
+      ],
+      "detail_zh": "三叠纪（约 251.9–201.4 Ma）开局于大灭绝之后：生态系统从稀疏到重新复杂，海洋逐渐填满新的软体动物、鱼类与爬行类；陆地上早期恐龙与其他主龙类开始辐射。泛大陆仍连，气候炎热且季节性强（细节待确认），干旱到半干旱陆地为主，冲积平原与干谷是典型舞台。植被逐渐恢复。末期又一场灭绝清空生态位，为侏罗纪恐龙霸权让路——中生代真正的恐龙盛世即将到来。三叠纪是「废墟重建 + 新主角试镜」的纪元：谁能在炎热泛大陆站稳，谁就进入下一幕。阅读提示：废墟上的试镜纪。早期恐龙登场，末期再清洗一次，侏罗纪才迎来经典恐龙画卷。炎热泛大陆是舞台灯光。分项速写——大气：炎热温室；末期再迎灭绝。炎热季节性强；季风气候可能塑造降水脉冲。 海洋：海洋生态系统从稀疏走向复杂。海洋从「空荡」重新填满；新的爬行类与软体动物联盟出现。 陆地：干旱到半干旱陆地为主；植被逐渐恢复。干旱基调下，早期恐龙在冲积平原与干谷中站稳脚跟。 生物：早期恐龙、其他主龙类与复苏中的植物群。主龙类崛起；末期灭绝再次清洗，为恐龙霸权清场。",
+      "detail_en": "The Triassic (≈251.9–201.4 Ma) opens after mass dying: ecosystems rebuild from sparse to complex; seas refill with new molluscs, fishes, and reptiles; early dinosaurs and other archosaurs radiate on land. Pangea still joined; climate hot and seasonal (details uncertain); arid to semi-arid floodplains and dry valleys dominate. Vegetation gradually recovers. Another end-Triassic extinction clears space for Jurassic dinosaur dominance. An age of ruin-rebuild and casting calls for Mesozoic leads."
+    },
+    "jurassic": {
+      "summary_zh": "侏罗纪温室、浅海广布：针叶、苏铁、银杏与蕨类构成陆地植被，蜥脚类等恐龙繁盛，翼龙掠过天空，鸟类祖先出现。洋中脊扩张改变洋盆。这是公众印象中恐龙世界最经典的中生代中段画卷，白垩纪被子植物革命尚未全面展开。经典恐龙盛世：针叶—苏铁—银杏—蕨类植被，蜥脚类繁盛，翼龙与早期鸟类在天空。",
+      "summary_en": "Jurassic greenhouse and epicontinental seas: conifer–cycad–ginkgo–fern floras; sauropods and other dinosaurs thrive; pterosaurs aloft; early birds appear. Seafloor spreading remakes basins—the classic mid-Mesozoic dinosaur tableau before the Cretaceous angiosperm revolution.Classic dinosaur age: conifer–cycad–ginkgo–fern floras; sauropods thrive; pterosaurs and early birds aloft.",
+      "ocean_zh": "温室浅海广布。浅海生产力支撑大型海生爬行类；洋盆扩张改变环流。",
+      "ocean_en": "Greenhouse epicontinental seas.",
+      "land_zh": "中生代中段森林与冲积平原。巨型蜥脚类需要广阔的植物生产力与迁徙空间。",
+      "land_en": "Mid-Mesozoic forests and floodplains.",
+      "atmosphere_zh": "高二氧化碳温室。高二氧化碳维持温室，极地相对温和。",
+      "atmosphere_en": "High-CO₂ greenhouse.",
+      "biota_zh": "恐龙、翼龙、早期鸟类与多样海生爬行类。恐龙生态位高度分化：从巨型植食到敏捷掠食，天空有翼龙与早期鸟类。",
+      "biota_en": "Dinosaurs, pterosaurs, early birds, and diverse marine reptiles.",
+      "uncertainty": [],
+      "detail_zh": "侏罗纪（约 201.4–145.0 Ma）是公众印象中恐龙世界最经典的中生代中段：温室、浅海广布，针叶、苏铁、银杏与蕨类构成陆地植被，蜥脚类等恐龙繁盛，需要广阔的初级生产力与迁徙空间；翼龙掠过天空，鸟类祖先出现。洋中脊扩张改变洋盆与环流；海生爬行类与多样鱼类占据水体。高二氧化碳维持温室，极地多无巨冰。被子植物尚未全面占优。白垩纪的开花植物革命与更高海平面仍在前方——侏罗纪是「经典恐龙画卷」本身。阅读提示：经典恐龙盛世本身。浅海、裸子植物森林、蜥脚类与翼龙——公众印象的中生代中段。开花植物革命还在白垩。分项速写——大气：高二氧化碳温室。高二氧化碳维持温室，极地相对温和。 海洋：温室浅海广布。浅海生产力支撑大型海生爬行类；洋盆扩张改变环流。 陆地：中生代中段森林与冲积平原。巨型蜥脚类需要广阔的植物生产力与迁徙空间。 生物：恐龙、翼龙、早期鸟类与多样海生爬行类。恐龙生态位高度分化：从巨型植食到敏捷掠食，天空有翼龙与早期鸟类。",
+      "detail_en": "The Jurassic (≈201.4–145.0 Ma) is the classic mid-Mesozoic dinosaur tableau: greenhouse seas; conifer–cycad–ginkgo–fern floras; thriving sauropods needing vast primary production and range; pterosaurs aloft; early birds. Seafloor spreading remakes basins and currents; marine reptiles and fishes fill the water column. High CO₂, little polar ice. Angiosperms are not yet dominant. Cretaceous flowers and higher seas still ahead—the Jurassic is the iconic dinosaur canvas itself."
+    },
+    "cretaceous": {
+      "summary_zh": "白垩纪被子植物崛起并在晚期占优，传粉昆虫协同繁盛；恐龙高度分化，鸟类支系继续试验飞行与生态位。海平面偏高、极地多无巨冰。末期小行星撞击叠加火山背景，白垩纪末灭绝终结非鸟恐龙时代，哺乳动物的舞台被猛然打开。中生代晚期温室：被子植物与传粉昆虫协同扩张，恐龙高度分化；高海平面淹没大陆边缘。",
+      "summary_en": "Cretaceous angiosperms rise to Late Cretaceous dominance with pollinating insects; dinosaurs diversify; bird lineages keep testing flight. High seas, little polar ice. An end-Cretaceous impact plus volcanism ends non-avian dinosaurs and flings open the mammal stage.Late Mesozoic greenhouse: angiosperms and pollinators expand together; dinosaurs diversify; high seas flood margins.",
+      "ocean_zh": "温暖浅海广布；海洋爬行动物与多样鱼类占据水体。高海平面创造广阔陆架海，浮游生物与海洋爬行类繁荣。",
+      "ocean_en": "Warm shallow seas; marine reptiles and diverse fishes occupy the water column.",
+      "land_zh": "针叶与被子植物镶嵌的陆地植被；花粉与传粉网络改写陆地生态。开花植物改变食物网底层，果实、花粉与昆虫共同演化。",
+      "land_en": "Conifer–angiosperm mosaics on land; pollination networks rewrite terrestrial ecology.",
+      "atmosphere_zh": "整体高二氧化碳温室；极地多无巨冰。温室为主；末期撞击使光照与气温在短时间内崩溃。",
+      "atmosphere_en": "High-CO₂ greenhouse; little polar ice.",
+      "biota_zh": "非鸟恐龙、鸟类支系、开花植物与昆虫为标志性组合；末期迎来 K–Pg 清场。非鸟恐龙的末日也是哺乳动物与鸟类的机会窗口。",
+      "biota_en": "Non-avian dinosaurs, bird lineages, flowering plants, and insects dominate; K–Pg clearing awaits at the end.",
+      "uncertainty": [
+        "mid-period paleomap skew"
+      ],
+      "detail_zh": "白垩纪（约 145.0–66.0 Ma）被子植物崛起并在晚期占优，传粉昆虫协同繁盛，花粉、果实与昆虫共同改写陆地食物网底层。恐龙高度分化，鸟类支系继续试验飞行与生态位；高海平面淹没大陆边缘，温暖浅海与浮游生物繁荣，海洋爬行动物与多样鱼类占据水体。整体高二氧化碳温室，极地多无巨冰。末期小行星撞击叠加火山背景，白垩纪末灭绝终结非鸟恐龙时代，食物链在短时间内崩溃——哺乳动物与鸟类的空位竞赛正式开赛。球体贴图取纪中段附近 Scotese 年龄，长纪会有数千万年偏差，属政策取舍。阅读提示：花与虫改写陆地底层，恐龙在顶层分化，海平面偏高。末撞击是剧终锣鼓。贴图取纪中段年龄，长纪有偏差，分项与详细描述补生态信息。分项速写——大气：整体高二氧化碳温室；极地多无巨冰。温室为主；末期撞击使光照与气温在短时间内崩溃。 海洋：温暖浅海广布；海洋爬行动物与多样鱼类占据水体。高海平面创造广阔陆架海，浮游生物与海洋爬行类繁荣。 陆地：针叶与被子植物镶嵌的陆地植被；花粉与传粉网络改写陆地生态。开花植物改变食物网底层，果实、花粉与昆虫共同演化。 生物：非鸟恐龙、鸟类支系、开花植物与昆虫为标志性组合；末期迎来 K–Pg 清场。非鸟恐龙的末日也是哺乳动物与鸟类的机会窗口。",
+      "detail_en": "The Cretaceous (≈145.0–66.0 Ma): angiosperms rise to Late Cretaceous dominance with pollinating insects, rewriting terrestrial food-web bases via pollen, fruit, and insects. Dinosaurs diversify; bird lineages keep testing flight. High seas flood margins; warm shelves and plankton thrive; marine reptiles and fishes fill the seas. High-CO₂ greenhouse, little polar ice. An end-Cretaceous impact plus volcanism ends non-avian dinosaurs and collapses food webs—the vacancy race for mammals and birds begins. Globe textures use mid-period Scotese ages; long periods carry tens-of-Ma skew by policy."
+    },
+    "paleogene": {
+      "summary_zh": "古近纪：恐龙退场后，哺乳动物与鸟类迅速占据空出的生态位；灵长类祖先在树冠与林缘出现。始新世极暖后长期变冷，南极开始发育冰盖（节点待确认）。森林世界逐渐让出空间给更凉爽、更开阔的新生代景观，草原时代的种子已经埋下。恐龙退场后哺乳与鸟类占据空位；始新世极暖后长期变冷，南极开始发育冰盖。",
+      "summary_en": "Paleogene: mammals and birds fill vacated niches after dinosaurs; primate ancestors appear in canopy and forest edge. After early Eocene warmth, long cooling begins and Antarctic ice grows (nodes uncertain). Forests gradually yield to cooler, more open landscapes—grassland seeds are sown.After dinosaurs, mammals and birds fill vacancies; post–early Eocene cooling; Antarctic ice begins.",
+      "ocean_zh": "海洋生物群重组；洋流随大陆配置变化。洋流重组影响全球热量分配，海洋生物群随之改组。",
+      "ocean_en": "Marine biotas reorganize; currents shift with continents.",
+      "land_zh": "森林世界逐渐让出空间给更凉爽开阔景观。树冠成为灵长类祖先的三维舞台；地面哺乳动物快速填满空位。",
+      "land_en": "Forest worlds gradually yield cooler, more open landscapes.",
+      "atmosphere_zh": "从极暖转向长期变冷。从极暖到长期变冷，气候带向赤道收缩。",
+      "atmosphere_en": "From extreme warmth toward long-term cooling.",
+      "biota_zh": "哺乳动物辐射、鸟类多样化、灵长类祖先出现。哺乳与鸟类成为陆地脊椎动物主旋律；恐龙时代正式落幕。",
+      "biota_en": "Mammal radiation, bird diversification, primate ancestors appear.",
+      "uncertainty": [
+        "ice-sheet onset nodes"
+      ],
+      "detail_zh": "古近纪（约 66.0–23.03 Ma）：恐龙退场后，哺乳动物与鸟类迅速占据空出的生态位；灵长类祖先在树冠与林缘出现，树冠成为三维舞台。始新世极暖之后长期变冷，南极开始发育冰盖（节点细节待确认），气候带向赤道收缩；森林世界逐渐让出空间给更凉爽、更开阔的新生代景观。洋流随大陆配置重组，影响全球热量与营养输送。草原时代的种子已经埋下。对故事线而言，这是「K–Pg 幸存者 → 哺乳辐射 → 灵长」枢纽的地球背景：空位、降温与林缘共同塑造新主角。阅读提示：空位被哺乳与鸟类填满，灵长进树冠，地球在变冷。K–Pg 之后的新主角在这里拿到剧本。草原种子已埋下。分项速写——大气：从极暖转向长期变冷。从极暖到长期变冷，气候带向赤道收缩。 海洋：海洋生物群重组；洋流随大陆配置变化。洋流重组影响全球热量分配，海洋生物群随之改组。 陆地：森林世界逐渐让出空间给更凉爽开阔景观。树冠成为灵长类祖先的三维舞台；地面哺乳动物快速填满空位。 生物：哺乳动物辐射、鸟类多样化、灵长类祖先出现。哺乳与鸟类成为陆地脊椎动物主旋律；恐龙时代正式落幕。",
+      "detail_en": "The Paleogene (≈66.0–23.03 Ma): after dinosaurs, mammals and birds fill vacated niches; primate ancestors appear in canopy and forest edge. After early Eocene warmth, long cooling begins and Antarctic ice grows (nodes uncertain); climate belts contract equatorward; forests yield cooler, more open landscapes. Currents reorganize with continents. Seeds of the grassland age are sown. For storylines, this is the Earth backdrop of K–Pg survivors → mammal radiation → primates: vacancy, cooling, and forest edges cast new leads."
+    },
+    "neogene": {
+      "summary_zh": "新近纪草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化（细节待确认）。大陆接近现代排布，洋流重组助推变冷。第四纪冰期旋回的舞台已经搭好，只差两极冰量再上一个台阶，人类谱系即将走进聚光灯。草原与开阔生境扩张：有蹄类、食肉类与早期人科在稀树草原镶嵌中演化。",
+      "summary_en": "Neogene grasslands and open habitats expand; ungulates, carnivorans and early hominins evolve in woodland–savanna mosaics (details uncertain). Continents near-modern; currents reinforce cooling. The Quaternary ice-age stage is set—and the human lineage steps toward the spotlight.Grasslands and open habitats expand; ungulates, carnivorans, and early hominins evolve in woodland–savanna mosaics.",
+      "ocean_zh": "接近现代的洋盆与洋流助推变冷。接近现代的上升流系统支持高生产力沿岸生态。",
+      "ocean_en": "Near-modern basins and currents reinforce cooling.",
+      "land_zh": "草原、疏林与山地镶嵌接近今日格局。草原扩张改变食性：牙齿、消化与奔跑能力共同演化。",
+      "land_en": "Grassland, woodland, and mountain mosaics approach today’s pattern.",
+      "atmosphere_zh": "冰室加强；第四纪冰期舞台搭好。冰室加强，季节与年际变率上升，选择更灵活的行为与迁徙。",
+      "atmosphere_en": "Icehouse intensifies; Quaternary glacial stage is set.",
+      "biota_zh": "有蹄类、食肉类、草原植物与早期人科。人科在非洲稀树草原镶嵌中出现两足与工具使用的前奏。",
+      "biota_en": "Ungulates, carnivorans, grassland plants, and early hominins.",
+      "uncertainty": [
+        "savanna mosaic details"
+      ],
+      "detail_zh": "新近纪（约 23.03–2.58 Ma）草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化。牙齿、消化与奔跑能力随食性改变共同演化；季风与季节性降水塑造开阔生境。大陆接近现代排布，洋流重组助推变冷，接近现代的上升流系统支持高生产力沿岸生态。冰室加强，气候变率加大，选择更灵活的行为与迁徙。第四纪冰期旋回的舞台已经搭好；人科在非洲镶嵌景观中出现两足与工具使用的前奏——地质时间即将变成考古时间。阅读提示：草原、奔跑、人科前奏。大陆接近现代，冰期舞台搭好。地质时间即将变成考古时间——故事线若走向人类，这一纪是加速器。分项速写——大气：冰室加强；第四纪冰期舞台搭好。冰室加强，季节与年际变率上升，选择更灵活的行为与迁徙。 海洋：接近现代的洋盆与洋流助推变冷。接近现代的上升流系统支持高生产力沿岸生态。 陆地：草原、疏林与山地镶嵌接近今日格局。草原扩张改变食性：牙齿、消化与奔跑能力共同演化。 生物：有蹄类、食肉类、草原植物与早期人科。人科在非洲稀树草原镶嵌中出现两足与工具使用的前奏。",
+      "detail_en": "The Neogene (≈23.03–2.58 Ma): grasslands and open habitats expand; ungulates, carnivorans, and early hominins evolve in woodland–savanna mosaics. Teeth, guts, and running evolve with diet; monsoons and seasonal rains shape openness. Continents are near-modern; currents reinforce cooling; upwelling supports productive coasts. Icehouse intensifies; climate variability favors flexible behavior and migration. The Quaternary glacial stage is set; bipedalism and tools overture in African mosaics—geological time is about to become archaeological time."
+    },
+    "quaternary": {
+      "summary_zh": "第四纪以冰期与间冰期旋回定义近今地球：冰盖进退改写海平面、河流与生物分布。现代人在此扩散并深刻改造地表。景观看起来像今天，却仍剧烈波动——你脚下的稳定感，只是间冰期的短暂窗口，气候变化从未真正离开舞台。冰期—间冰期旋回定义近今地球：冰盖进退改写海平面与生物分布；现代人深刻改造地表。",
+      "summary_en": "Quaternary glacial–interglacial cycles define the recent Earth: ice advances rewrite seas, rivers and ranges. Modern humans spread and reshape the surface. Landscapes look familiar yet keep swinging—today’s stability is a brief interglacial window, and climate change never left the stage.Glacial–interglacial cycles define the recent Earth; ice advances rewrite seas and ranges; modern humans reshape the surface.",
+      "ocean_zh": "海平面随冰量大幅波动。冰期陆架暴露连接大陆，间冰期淹没分割种群与文化。",
+      "ocean_en": "Sea level swings with ice volume.",
+      "land_zh": "冰缘、苔原、温带与热带带状迁移。冰缘带进退驱动物种大迁徙；人类农业彻底改写植被格局。",
+      "land_en": "Ice-margin, tundra, temperate, and tropical belts migrate.",
+      "atmosphere_zh": "冰室旋回；今日稳定感只是间冰期窗口。轨道周期驱动冰期旋回；工业时代温室气体叠加其上。",
+      "atmosphere_en": "Icehouse cycles; today’s calm is an interglacial window.",
+      "biota_zh": "现代生物群与人类文化景观并存。现代生物群与人类世压力并存：灭绝、入侵与驯化同时加速。",
+      "biota_en": "Modern biotas coexist with human cultural landscapes.",
+      "uncertainty": [],
+      "detail_zh": "第四纪（约 2.58 Ma 至今）以冰期与间冰期旋回定义近今地球：冰盖进退改写海平面、河流与生物分布；陆架暴露与淹没反复改写海岸生态与人类迁徙通道。冰缘、苔原、温带与热带带状迁移；黄土、冰碛与河谷记录节奏。现代人在此扩散，农业与城市化在间冰期加速改写植被与地表。轨道周期驱动冰期旋回；工业时代温室气体叠加其上，正把气候推出全新世默认态。人类世命名仍有争议，但人类作为地质营力已清晰可见。你脚下的稳定感，只是间冰期的短暂窗口——气候变化从未真正离开舞台。阅读提示：冰期旋回是默认设定，间冰期稳定是例外窗口。人类既是迁徙者与改造者，也是正在把气候推离全新世默认态的营力。人类世名称待确认，力量已可见。分项速写——大气：冰室旋回；今日稳定感只是间冰期窗口。轨道周期驱动冰期旋回；工业时代温室气体叠加其上。 海洋：海平面随冰量大幅波动。冰期陆架暴露连接大陆，间冰期淹没分割种群与文化。 陆地：冰缘、苔原、温带与热带带状迁移。冰缘带进退驱动物种大迁徙；人类农业彻底改写植被格局。 生物：现代生物群与人类文化景观并存。现代生物群与人类世压力并存：灭绝、入侵与驯化同时加速。",
+      "detail_en": "The Quaternary (≈2.58 Ma–present) is defined by glacial–interglacial cycles: ice advances rewrite seas, rivers, and ranges; shelves expose and flood, remaking coasts and migration corridors. Ice-margin, tundra, temperate, and tropical belts migrate; loess, till, and valleys record the beat. Modern humans spread; agriculture and cities accelerate surface change in the interglacial. Orbital cycles drive ice ages; industrial greenhouse gases push beyond Holocene defaults. Anthropocene naming is contested, but humans as a geological force are clear. Today’s calm is a brief interglacial window—climate change never left the stage."
+    }
+  }
+}

@@ -1,0 +1,522 @@
+/**
+ * EVO science explorer — single-layer shell.
+ * Tree is the stage; Earth is an orb; essays live in an on-demand sheet.
+ */
+(function () {
+  "use strict";
+
+  var T = window.EvoExploreTime;
+  var R = window.EvoExploreResolve;
+  if (!T || !R) {
+    console.error("explore-time / explore-resolve missing");
+    return;
+  }
+
+  var treeFrame = document.getElementById("paneTree");
+  var earthFrame = document.getElementById("paneEarth");
+  var scrub = document.getElementById("scrub");
+  var label = document.getElementById("label");
+  var hook = document.getElementById("hook");
+  var hookTimer = null;
+  var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var storyNodes = [];
+  var intros = { by_name: {} };
+  var thickBlurbs = {};
+  var navCatalog = [];
+  var lastTap = null;
+  var sheetTab = "guide";
+  var entry = R.resolveExploreEntry(location.hash, location.search);
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function frameApi(frame, name) {
+    try { return frame && frame.contentWindow && frame.contentWindow[name]; }
+    catch (e) { return null; }
+  }
+
+  var clock = T.createClock({
+    getTree: function () { return frameApi(treeFrame, "EvoTree"); },
+    getEarth: function () { return frameApi(earthFrame, "EvoEarth") || frameApi(earthFrame, "EarthGlobe"); },
+    onApply: onPeriodApply,
+    onExtinction: showExtinction,
+    onPlayChange: function () { syncPlayBtn(); }
+  });
+
+  function checkApi() {
+    fetch("/API/node_details.json?leaf_ids=1").then(function (r) {
+      if (!r.ok) showApiBanner();
+    }).catch(showApiBanner);
+  }
+
+  function showApiBanner() {
+    var el = document.getElementById("apiBanner");
+    if (el) el.classList.add("show");
+  }
+
+  function onPeriodApply(p, idx, prev) {
+    if (!p) return;
+    scrub.value = idx;
+    label.innerHTML =
+      '<span class="sw" style="background:' + esc(p.band_color || "#888") + '"></span>' +
+      "<b>" + esc(p.name_zh) + "</b> <span class=\"en\">" + esc(p.name_en) + "</span>" +
+      '<span class="ma">' + esc(p.from_ma) + "–" + esc(p.to_ma) + " Ma</span>";
+    if (prev !== idx) {
+      flashHook(p);
+      flashEarth(p);
+    }
+    renderPeriodSheet(p);
+    renderAsideSheet(p);
+    renderSrcSheet(p, lastTap);
+    syncAsideTab(p);
+    markGuideEra(p.id);
+  }
+
+  function destButtons(list) {
+    return (list || []).map(function (d) {
+      return '<button type="button" class="dest" data-fly-ott="' + esc(d.ott || "") +
+        '" data-fly-pp="' + esc(d.pinpoint || "") +
+        '" data-fly-name="' + esc(d.name || "") + '">' + esc(d.label) + "</button>";
+    }).join("");
+  }
+
+  function goDest(t) {
+    if (!t) return;
+    var ott = t.getAttribute("data-fly-ott");
+    var name = t.getAttribute("data-fly-name");
+    flyNode(ott, t.getAttribute("data-fly-pp"), name);
+    if (name) {
+      renderTaxonSheet({
+        sci: String(name).replace(/_/g, " "),
+        ott: ott,
+        ma: 0,
+        isLeaf: false
+      });
+      openSheet("taxon");
+    }
+  }
+
+  function flashHook(p) {
+    if (!hook || !p) return;
+    document.getElementById("hookName").textContent = p.name_zh || p.id;
+    document.getElementById("hookMa").textContent = (p.from_ma || "") + "–" + (p.to_ma || "") + " Ma";
+    var thick = thickBlurbs[p.id];
+    document.getElementById("hookBlurb").textContent = (thick && thick.zh) || p.blurb_zh || "";
+    var destEl = document.getElementById("hookDest");
+    var dests = R.destinationsForPeriod(p.id, intros, storyNodes, 3);
+    if (destEl) {
+      destEl.innerHTML = destButtons(dests);
+      destEl.hidden = !dests.length;
+    }
+    hook.classList.add("show");
+    clearTimeout(hookTimer);
+    hookTimer = setTimeout(function () { hook.classList.remove("show"); }, dests.length ? 10000 : 4000);
+  }
+
+  function flashEarth(p) {
+    var el = document.getElementById("earthFlash");
+    if (!el || !p || reduceMotion) return;
+    var rgba = "rgba(201,160,74,0.55)";
+    var a = p.atmosphere_rgb;
+    if (Array.isArray(a) && a.length >= 3) {
+      rgba = "rgba(" + a[0] + "," + a[1] + "," + a[2] + ",0.62)";
+    }
+    el.style.background = "radial-gradient(circle at 50% 45%, " + rgba + " 0%, transparent 62%)";
+    if (window.gsap && !reduceMotion) {
+      gsap.killTweensOf(el);
+      gsap.fromTo(el, { autoAlpha: 0 }, {
+        autoAlpha: 1, duration: 0.16, ease: "power2.out",
+        onComplete: function () { gsap.to(el, { autoAlpha: 0, duration: 0.36 }); }
+      });
+    } else {
+      el.style.opacity = "1";
+      setTimeout(function () { el.style.opacity = "0"; }, 400);
+    }
+  }
+
+  function showExtinction(evt) {
+    var body = document.getElementById("extCalloutBody");
+    var box = document.getElementById("extCallout");
+    var flash = document.getElementById("extFlash");
+    if (!body || !box) return;
+    body.innerHTML =
+      "<h3>大灭绝 · " + esc(evt.name_zh) + "　<span class=\"ma\">" + esc(evt.ma) + " Ma</span></h3>" +
+      '<div class="en">' + esc(evt.name_en) + "</div>" +
+      "<p>" + esc(evt.cause_zh) + "</p>";
+    box.classList.add("show");
+    if (flash) { flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go"); }
+  }
+
+  function openSheet(tab) {
+    if (tab) setTab(tab);
+    document.body.classList.add("sheet-open");
+  }
+
+  function closeSheet() {
+    document.body.classList.remove("sheet-open");
+  }
+
+  function setTab(name) {
+    sheetTab = name;
+    ["guide", "period", "taxon", "aside", "src"].forEach(function (t) {
+      var pane = document.getElementById("tab-" + t);
+      var btn = document.querySelector('#sheetHead [data-tab="' + t + '"]');
+      if (pane) pane.classList.toggle("hidden", t !== name);
+      if (btn) btn.classList.toggle("on", t === name);
+    });
+  }
+
+  function guideCtx() {
+    return {
+      thick: thickBlurbs,
+      intros: intros,
+      nodes: storyNodes,
+      periods: clock.getPeriods(),
+      catalog: navCatalog
+    };
+  }
+
+  function markGuideEra(id) {
+    document.querySelectorAll("#tab-guide .guide-era").forEach(function (el) {
+      var on = el.getAttribute("data-period-id") === id;
+      el.classList.toggle("now", on);
+    });
+    var now = document.querySelector("#tab-guide .guide-era.now");
+    if (now && sheetTab === "guide" && !clock.isPlaying()) {
+      try { now.scrollIntoView({ block: "nearest" }); } catch (e) { /* ignore */ }
+    }
+  }
+
+  function renderGuideAtlas() {
+    var el = document.getElementById("tab-guide");
+    if (!el) return;
+    el.innerHTML =
+      "<p>从冥古宙读到现在。正文里的纪名会拨时间，类群名会飞到树上。不要检索，顺着字走。</p>" +
+      R.assembleAtlasHtml(guideCtx());
+  }
+
+  function fillPeriodAsides(p, el) {
+    nodesForPeriod(p.id).forEach(function (n) {
+      if (!n.path) return;
+      var url = R.resolveGraphPath(n.path);
+      fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
+        .then(function (txt) {
+          if (!el.isConnected) return;
+          var box = document.createElement("div");
+          box.className = "aside-inline";
+          box.innerHTML = "<h4>" + esc(n.title || n.id) + "</h4>" + R.renderSimpleMd(txt);
+          el.appendChild(box);
+        }).catch(function () { /* keep assembled cards */ });
+    });
+  }
+
+  function renderPeriodSheet(p) {
+    var el = document.getElementById("tab-period");
+    if (!el || !p) return;
+    var eco = p.ecology || {};
+    var L = T.LABELS;
+    var badges = [];
+    badges.push('<span class="badge">' + esc(L.climate[p.climate] || p.climate || "—") + "</span>");
+    badges.push('<span class="badge">冰 · ' + esc(L.ice[p.ice] || p.ice || "—") + "</span>");
+    badges.push('<span class="badge">海 · ' + esc(L.sea[p.sea_level] || p.sea_level || "—") + "</span>");
+    if (p.o2_pct != null) badges.push('<span class="badge">O₂ ≈ ' + esc(p.o2_pct) + "%</span>");
+    if (p.co2_ppm != null) badges.push('<span class="badge">CO₂ ≈ ' + esc(p.co2_ppm) + " ppm</span>");
+    var detailEn = R.stripEssayMeta(eco.detail_en || "");
+    el.innerHTML =
+      "<h3>" + esc(p.name_zh) + " <span class=\"en\">" + esc(p.name_en) + "</span></h3>" +
+      '<div class="badges">' + badges.join("") + "</div>" +
+      R.blocksToHtml(R.assemblePeriodBlocks(p, guideCtx()), navCatalog) +
+      (detailEn ? '<p class="en">' + R.linkifyNav(detailEn, navCatalog) + "</p>" : "");
+    fillPeriodAsides(p, el);
+  }
+
+  function lookupIntro(sci) {
+    if (!sci) return null;
+    return intros.by_name[String(sci).toLowerCase()] || null;
+  }
+
+  function renderTaxonSheet(payload) {
+    lastTap = payload;
+    var el = document.getElementById("tab-taxon");
+    if (!el) return;
+    if (!payload) {
+      el.innerHTML = "<p>点树上的节点，或读导读里的名字飞过去。</p>";
+      return;
+    }
+    var intro = lookupIntro(payload.sci);
+    var ma = payload.ma > 0
+      ? ((payload.ma >= 10 ? Math.round(payload.ma) : payload.ma.toFixed(1)) + " Ma")
+      : "—";
+    var zh = intro ? intro.zh : ((payload.sci || "未命名支系") +
+      " 是生命之树上的" + (payload.isLeaf ? "叶节点" : "支系") + "。");
+    var en = intro ? intro.en : "";
+    el.innerHTML =
+      "<h3><i>" + esc(payload.sci || "(未命名)") + "</i></h3>" +
+      "<p>" + R.linkifyNav(zh, navCatalog) + "</p>" +
+      (en ? '<p class="en">' + R.linkifyNav(en, navCatalog) + "</p>" : "") +
+      '<p class="src">OTT ' + esc(payload.ott || "—") + " · " + esc(ma) +
+      (payload.isLeaf ? " · 叶节点" : " · 支系") + "</p>";
+    renderSrcSheet(clock.getPeriod(), payload);
+  }
+
+  function nodesForPeriod(pid) {
+    return storyNodes.filter(function (n) { return n.period_id === pid; });
+  }
+
+  function syncAsideTab(p) {
+    var tab = document.getElementById("tabAside");
+    var nodes = p ? nodesForPeriod(p.id) : [];
+    if (tab) tab.style.display = nodes.length ? "" : "none";
+    if (!nodes.length && sheetTab === "aside") setTab("period");
+  }
+
+  function renderAsideSheet(p) {
+    var el = document.getElementById("tab-aside");
+    if (!el || !p) return;
+    var nodes = nodesForPeriod(p.id);
+    if (!nodes.length) {
+      el.innerHTML = "";
+      return;
+    }
+    el.innerHTML = nodes.map(function (n) {
+      var fly = (n.ott && !n.unresolved)
+        ? '<button type="button" data-fly-ott="' + esc(n.ott) + '" data-fly-pp="' +
+          esc(n.oz_pinpoint || "") + '" data-fly-name="' + esc(n.scientific_name || "") +
+          '">飞到树上</button>'
+        : "";
+      var open = n.path
+        ? '<button type="button" data-open-md="' + esc(n.id) + '">读旁白</button>'
+        : "";
+      return '<div class="aside-item" id="aside-' + esc(n.id) + '">' +
+        "<b>" + esc(n.title || n.id) + "</b>" +
+        (n.scientific_name ? ' · <i>' + esc(n.scientific_name) + "</i>" : "") +
+        (n.card_zh ? "<p>" + esc(n.card_zh) + "</p>" : "") +
+        fly + open +
+        '<div class="md" hidden></div></div>';
+    }).join("");
+  }
+
+  function renderSrcSheet(p, tap) {
+    var el = document.getElementById("tab-src");
+    if (!el) return;
+    var bits = ['<p class="src">' + esc(R.SITE_CAVEAT) + "</p>"];
+    if (p && p.sources && p.sources.length) {
+      bits.push("<h3>本纪</h3><p class=\"src\">" + R.formatSourceHtml(p.sources) + "</p>");
+    }
+    var ecoU = R.uniqueUncertainty((p && p.ecology && p.ecology.uncertainty) || []);
+    if (ecoU.length) {
+      bits.push("<p class=\"src\">本纪不确定：" + esc(ecoU.join(" · ")) + "</p>");
+    }
+    var intro = tap ? lookupIntro(tap.sci) : null;
+    if (intro && intro.sources && intro.sources.length) {
+      bits.push("<h3>此类群</h3><p class=\"src\">" + R.formatSourceHtml(intro.sources) + "</p>");
+    }
+    var u = intro ? R.uniqueUncertainty(intro.uncertainty) : [];
+    if (u.length) {
+      bits.push("<p class=\"src\">此类群不确定：" + esc(u.join(" · ")) + "</p>");
+    }
+    el.innerHTML = bits.join("");
+  }
+
+  function openMd(id) {
+    var n = storyNodes.filter(function (x) { return x.id === id; })[0];
+    if (!n || !n.path) return;
+    var box = document.querySelector("#aside-" + id + " .md");
+    if (!box) return;
+    if (box.getAttribute("data-loaded") === "1") {
+      box.hidden = !box.hidden;
+      return;
+    }
+    var url = R.resolveGraphPath(n.path);
+    fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
+      .then(function (txt) {
+        box.innerHTML = R.renderSimpleMd(txt);
+        box.hidden = false;
+        box.setAttribute("data-loaded", "1");
+      })
+      .catch(function () {
+        box.innerHTML = "<p>" + esc(n.card_zh || "无法加载正文") + "</p>";
+        box.hidden = false;
+      });
+  }
+
+  function flyNode(ott, pinpoint, name) {
+    var tree = frameApi(treeFrame, "EvoTree");
+    if (!tree || !tree.flyTo) return;
+    tree.flyTo({
+      ott: ott ? parseInt(ott, 10) : undefined,
+      pinpoint: pinpoint || undefined,
+      name: name ? String(name).replace(/\s+/g, "_") : undefined
+    });
+  }
+
+  function bindEarthOrb() {
+    var orb = document.getElementById("earthOrb");
+    if (!orb) return;
+    orb.addEventListener("click", function (e) {
+      if (e.target && e.target.closest && e.target.closest("iframe") &&
+          document.body.classList.contains("earth-expanded")) return;
+      document.body.classList.toggle("earth-expanded");
+    });
+  }
+
+  function wireTree() {
+    var api = frameApi(treeFrame, "EvoTree");
+    if (!api) return;
+    if (api.setOzPanel) api.setOzPanel(false);
+    if (api.onNodeTap) {
+      api.onNodeTap(function (payload) {
+        renderTaxonSheet(payload);
+        openSheet("taxon");
+      });
+    }
+    clock.applyHosts();
+  }
+
+  function wireEarth() {
+    var api = frameApi(earthFrame, "EvoEarth") || frameApi(earthFrame, "EarthGlobe");
+    if (!api) return;
+    if (api.setChrome) api.setChrome({ timebar: false, panel: false });
+    if (api.onReady) api.onReady(function () { clock.applyHosts(); });
+    else clock.applyHosts();
+  }
+
+  function buildIcsStrip() {
+    var strip = document.getElementById("icsStrip");
+    if (!strip) return;
+    strip.innerHTML = "";
+    clock.getPeriods().forEach(function (p) {
+      var el = document.createElement("span");
+      el.style.background = p.band_color || T.icsColor(p.id);
+      el.title = (p.name_zh || p.id) + (p.name_en ? " · " + p.name_en : "");
+      strip.appendChild(el);
+    });
+  }
+
+  function buildTicks() {
+    var ticks = document.getElementById("ticks");
+    ticks.innerHTML = "";
+    clock.getTicks().forEach(function (t) {
+      var el = document.createElement("div");
+      el.className = "tick";
+      el.title = t.evt.name_zh + " (" + t.evt.ma + " Ma)";
+      el.onclick = function (e) {
+        e.stopPropagation();
+        clock.stopPlay();
+        syncPlayBtn();
+        clock.applyIndex(t.afterIdx);
+      };
+      el.style.left = t.pct + "%";
+      ticks.appendChild(el);
+    });
+  }
+
+  function syncPlayBtn() {
+    var btn = document.getElementById("play");
+    if (!btn) return;
+    var playing = clock.isPlaying();
+    btn.textContent = playing ? "⏸" : "▶";
+    btn.setAttribute("aria-label", playing ? "暂停" : "播放");
+    btn.title = playing ? "暂停" : "播放";
+    btn.classList.toggle("active", playing);
+  }
+
+  document.getElementById("prev").onclick = function () { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(clock.getIndex() - 1); };
+  document.getElementById("next").onclick = function () { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(clock.getIndex() + 1); };
+  document.getElementById("now").onclick = function () { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(clock.getPeriods().length - 1); };
+  document.getElementById("play").onclick = function () {
+    if (clock.isPlaying()) clock.stopPlay();
+    else clock.startPlay(1400);
+    syncPlayBtn();
+  };
+  scrub.oninput = function () { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(parseInt(this.value, 10)); };
+  label.onclick = function () { openSheet("period"); };
+  label.onkeydown = function (e) {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet("period"); }
+  };
+  var hookLead = document.getElementById("hookLead");
+  if (hookLead) {
+    hookLead.onclick = function () { openSheet("period"); };
+    hookLead.onkeydown = function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet("period"); }
+    };
+  }
+  document.getElementById("hookDest").addEventListener("click", function (e) {
+    onNavClick(e.target);
+  });
+  function onNavClick(t) {
+    var b = t && t.closest ? t.closest(".navlink, .dest") : null;
+    if (!b) return false;
+    var pid = b.getAttribute("data-period");
+    if (pid) {
+      var i = T.indexOfPeriod(clock.getPeriods(), pid);
+      if (i >= 0) { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(i); }
+      return true;
+    }
+    if (b.getAttribute("data-fly-ott") || b.getAttribute("data-fly-name")) {
+      goDest(b);
+      return true;
+    }
+    return false;
+  }
+
+  document.getElementById("btnSheet").onclick = function () { openSheet("guide"); };
+  document.getElementById("sheetClose").onclick = closeSheet;
+  document.querySelectorAll("#sheetHead [data-tab]").forEach(function (btn) {
+    btn.onclick = function () { setTab(btn.getAttribute("data-tab")); };
+  });
+  document.querySelector("#extCallout .close").onclick = function () {
+    document.getElementById("extCallout").classList.remove("show");
+  };
+  document.getElementById("sheetBody").addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "BUTTON") return;
+    if (onNavClick(t)) return;
+    if (t.getAttribute("data-open-md")) openMd(t.getAttribute("data-open-md"));
+  });
+  window.addEventListener("message", function (ev) {
+    if (ev.data && ev.data.type === "evo-tree-tap") {
+      renderTaxonSheet(ev.data.payload);
+      openSheet("taxon");
+    }
+  });
+
+  treeFrame.addEventListener("load", wireTree);
+  earthFrame.addEventListener("load", wireEarth);
+  bindEarthOrb();
+  checkApi();
+
+  Promise.all([
+    fetch("data/earth_state.json").then(function (r) { return r.json(); }),
+    fetch("../index.json").then(function (r) { return r.json(); }).catch(function () { return { nodes: [] }; }),
+    fetch("../../../vendor/OZtree/taxon_intros.json").then(function (r) { return r.json(); }).catch(function () { return { by_name: {} }; }),
+    fetch("data/period_blurbs_thick.json").then(function (r) { return r.json(); }).catch(function () { return {}; })
+  ]).then(function (pack) {
+    var data = pack[0];
+    storyNodes = (pack[1] && pack[1].nodes) || [];
+    intros = pack[2] || { by_name: {} };
+    thickBlurbs = pack[3] || {};
+    clock.load(data);
+    navCatalog = R.buildNavCatalog(clock.getPeriods(), intros, storyNodes);
+    renderGuideAtlas();
+    scrub.max = Math.max(0, clock.getPeriods().length - 1);
+    buildIcsStrip();
+    buildTicks();
+    var start = 0;
+    var want = entry.periodId || T.periodQueryId(location.search, location.hash);
+    var wi = T.indexOfPeriod(clock.getPeriods(), want);
+    if (wi >= 0) start = wi;
+    clock.applyIndex(start);
+    if (entry.openAside) {
+      syncAsideTab(clock.getPeriod());
+      if (document.getElementById("tabAside").style.display !== "none") openSheet("aside");
+      else openSheet("guide");
+    } else {
+      openSheet("guide");
+    }
+  }).catch(function () {
+    label.innerHTML = '<b style="color:#e08">无法加载 earth_state.json</b>';
+  });
+})();

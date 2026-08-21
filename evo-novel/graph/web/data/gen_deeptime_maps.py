@@ -59,10 +59,16 @@ STYLE = {
     "rhyacian":   dict(land=0.28, clump=0.45, seeds=4),   # Nuna assembly (+ Huronian ice)
     "orosirian":  dict(land=0.32, clump=0.75, seeds=2),   # Nuna orogeny / supercontinent
     "statherian": dict(land=0.33, clump=0.80, seeds=2),   # Nuna supercontinent
-    "calymmian":  dict(land=0.30, clump=0.55, seeds=3),   # Nuna -> Rodinia
-    "ectasian":   dict(land=0.30, clump=0.55, seeds=3),   # Nuna -> Rodinia
-    "stenian":    dict(land=0.33, clump=0.80, seeds=2),   # Rodinia assembly
-    "tonian":     dict(land=0.31, clump=0.60, seeds=3),   # Rodinia begins breakup
+    # Mesoproterozoic: deliberately distinct land fractions / clumping so neighbouring
+    # "boring billion" maps are not lookalikes (Phase 3 imagery distinctness).
+    "calymmian":  dict(land=0.28, clump=0.45, seeds=4),   # Nuna -> Rodinia (more fragments)
+    "ectasian":   dict(land=0.32, clump=0.65, seeds=3),   # mid transition
+    "stenian":    dict(land=0.35, clump=0.85, seeds=2),   # Rodinia assembly
+    "tonian":     dict(land=0.31, clump=0.55, seeds=4),   # Rodinia begins breakup
+    # Optional snowball / Pannotia schematics (product globe uses Scotese 600 Ma for
+    # Cryogenian/Ediacaran; these exist if texture policy switches back to deeptime).
+    "cryogenian": dict(land=0.34, clump=0.50, seeds=3, ice="global"),
+    "ediacaran":  dict(land=0.30, clump=0.40, seeds=4),
 }
 
 
