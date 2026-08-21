@@ -40,7 +40,7 @@ source_quality: A
 
 ## 4. Files
 
-- Modify: `evo-novel/graph/web/app.html`, `js/app-shell.js`, `js/app-shell.test.js`, `css/app.css` (home foot), `README.md`, `AGENTS.md`, `product-plan.html`
+- Modify: `evo-novel/graph/web/app.html`, `js/app-shell.js`, `js/app-shell.test.js`, `css/app.css` (home foot), `README.md`, `AGENTS.md`, `product-plan.html` — **retired 2026-08-21 → [`../evo-novel/graph/web/attic/`](../evo-novel/graph/web/attic/)**; live page is `explore.html`
 - Design: this file
 - Workflow touch: `workflows/earth-globe.md` note U1
 

@@ -75,7 +75,7 @@ python3 -c "import json;d=json.load(open('earth_state.json'));print(len(d['perio
 用户诉求：「把生命树和这个地球结合在一起，用一个时间轴来控制」。方案：**外层壳 + 双 iframe**，
 不改树/球各自的独立可用性（各自仍可单独打开）：
 
-- 新页面 [`evo-novel/graph/web/timeline.html`](../evo-novel/graph/web/timeline.html)：顶部一条共享滑轨
+- 新页面 [`evo-novel/graph/web/attic/timeline.html`](../evo-novel/graph/web/attic/timeline.html)（retired 2026-08-21；现网入口 `explore.html`）：顶部一条共享滑轨
   （27 格，来自 `earth_state.json`），左 iframe = `vendor/OZtree/local.html`（树），右 iframe =
   `vendor/ancient-earth/earth-globe.html`（球）。两者同源（同一静态服务根），故可直接
   `iframe.contentWindow.xxx()` 互调，无需 postMessage。
@@ -91,22 +91,22 @@ python3 -c "import json;d=json.load(open('earth_state.json'));print(len(d['perio
 - 单测：`tests/test_themes_geo_time_theme.js`（cursor 开/关/淡出/常亮判定）、
   `tests/test_factory_geo_time.js`（27 纪覆盖、色彩唯一性）—— 均 `npm test` 相关文件通过。
 - **验收方式变化**：「树渲染未被改动」→「树默认渲染（无 cursor）完全不变；新增的 cursor 淡出效果
-  仅由 `timeline.html` 主动驱动，默认关闭」。
+  仅由外层壳（现 `explore.html`）主动驱动，默认关闭」。
 
 ### Phase F — 对比度三态 + 大灭绝证据层（已完成，2026-07-22）
 - `geo_time_theme.js` 淡出拆成 future / past / live 三态；单测通过。
-- `earth_state.json#extinction_events` Big Five + `timeline.html` 红◆/闪光/弹窗。
+- `earth_state.json#extinction_events` Big Five + 时间条红◆/闪光/弹窗（现 `explore.html`）。
 - 树面板标注：现存谱系树画不出已灭绝支系。
 
 ### Phase U1 — 产品收口：废弃 PoE/ICS 顶栏（已完成，2026-07-23）
 设计：[`research/fable5-deeptime-unify-design.md`](../research/fable5-deeptime-unify-design.md)。
-`app.html` 顶栏只留 首页 / 读故事 / 探索生命史；`#tree|#earth|#overview` 软跳 `#deeptime`；
+`app.html`（现 [`attic/app.html`](../evo-novel/graph/web/attic/app.html)）顶栏只留 首页 / 读故事 / 探索生命史；`#tree|#earth|#overview` 软跳 `#deeptime`；
 冷启动不再加载 `poe-*.js` / `earth-viewer.js`（文件仍留盘作 legacy）。
 
 ### Phase G — 文字密度 + 生态 + 生长剪影（已完成，2026-07-23）
 设计：[`research/fable5-deeptime-ecology-campaign.md`](../research/fable5-deeptime-ecology-campaign.md)、
 [`research/fable5-tree-time-cursor-ux.md`](../research/fable5-tree-time-cursor-ux.md)。
-- `timeline.html` 底部 `#readout` 展示 blurb / ecology；成冰纪/埃迪卡拉贴图改走 Scotese 600Ma。
+- 时间条底部 readout 展示 blurb / ecology（现 `explore.html` sheet）；成冰纪/埃迪卡拉贴图改走 Scotese 600Ma。
 - `period_ecology.json` → `gen_earth_state.py`（mid-period paleomap）；球面板「生态环境」。
 - 树 cursor：future α≈0；past = 降饱和纪色骨架（非灭绝暖灰）；引擎重打包 `OZentry.c32dc32d…`。
 - 故事节点 `period_id` + `?period=` 深链。
@@ -128,11 +128,11 @@ python3 -c "import json;d=json.load(open('earth_state.json'));print(len(d['perio
 - [ ] 拖时间轴：0–600Ma 大陆漂移可见；>600Ma 自制深时贴图不报错。
 - [ ] 任一纪一眼可答：陆/海比例、主生物、气候、O₂/CO₂ 量级。
 - [ ] OneZoom 树**默认渲染**（无 cursor）未被改动；新增的时间切片淡出效果默认关闭，仅
-      `timeline.html` 主动调用 `setTimeCursor()` 时生效。
+      `explore.html` 主动调用 `setTimeCursor()` 时生效。
 - [ ] 贴图球标「古地理近似」；自制深时贴图标「自制示意·非古地理」；`[待确认]` 保留。
-- [ ] `evo-novel/graph/web/timeline.html`：拖一条滑轨，树的淡出/常亮枝与球的纪同步切换。
+- [ ] `evo-novel/graph/web/explore.html`：拖一条滑轨，树的淡出/常亮枝与球的纪同步切换。
 - [ ] 淡出为三态（future α≈0 / past 降饱和纪色骨架 / live 饱和色），互不相同；past ≠ 灭绝。
-- [ ] `timeline.html` 底部 readout 随滑轨更新 blurb/ecology；球面板有「生态环境」。
+- [ ] `explore.html` 导读/本纪随滑轨更新 blurb/ecology；球面板有「生态环境」。
 - [ ] Cryogenian/Ediacaran 贴图文件存在（Scotese 或 deeptime）；27 步 scrub 无空白球。
 - [ ] `earth_state.json#extinction_events` 5 条（显生宙 Big Five），日期对齐纪边界，含区间数据+来源。
 - [ ] 滑轨越过灭绝边界触发闪光+弹窗；弹窗含双语名称/损失区间/成因/来源，可关闭。

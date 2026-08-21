@@ -66,11 +66,12 @@ Researched blurbs/prompts (no full art regen): `art/prompts/researched-prompts.j
 ### Step 4 — 缓存与静态服
 
 ```bash
-# bump app.html ?v= when art major changes
-cd evo-novel && python3 -m http.server 8765
-# 内置浏览器打开：
-# http://127.0.0.1:8765/graph/web/app.html?bust=<ver>#earth
-# http://127.0.0.1:8765/graph/web/img/emblems/_contact-sheet.png
+# bump explore.html cache query when art major changes
+# from repo root:
+# python3 serve_evo.py --port 8790
+# http://127.0.0.1:8790/evo-novel/graph/web/explore.html
+# http://127.0.0.1:8790/evo-novel/graph/web/img/emblems/_contact-sheet.png
+# retired 2026-08-21: attic/app.html was the old art host
 ```
 
 ### Step 5 — 手测清单
@@ -126,7 +127,7 @@ PY
 1) 确保 data/art/ 模块齐全；gen_pixel_art.py 为 thin wrapper
 2) 跑 unittest（test_art*.py + test_gen_pixel_art.py）
 3) python3 -m art.cli 重生 22 纪 + 全部事件 + 883 徽章并 patch network-pack
-4) bump app.html ?v=
+4) bump explore.html cache query if art major changes
 5) 内置浏览器验收 #earth / #tree / _contact-sheet.png
 只写 evolution-novel/。不要 AI 出图。不要阶/世出图。
 完成后用中英双语汇报 AT 结果与打开 URL。

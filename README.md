@@ -73,12 +73,13 @@ python3 serve_evo.py --port 8790 --offline
 2. 「按网状方案落地」→ 新手村可玩环
 3. 补 Ch.001 / Ch.003–004，并挂上 graph 边
 4. 平台选择与首发（可选）
-5. （可选）宣传试片：[`evo-novel/graph/web/promo-scroll-world/`](evo-novel/graph/web/promo-scroll-world/) — scroll-world 三场壳；需 Monid/Higgsfield 才生成镜头
+5. （可选）宣传试片已退役：[`evo-novel/graph/web/attic/promo-scroll-world/`](evo-novel/graph/web/attic/promo-scroll-world/)（retired 2026-08-21）
 
 ## 最近整理
 
 - 2026-08-13 网状设计附录：游戏无限地图只对齐 tile 规则，不引入 FrameRonin（见闻 [godot-idle-pixel-workflow.md](../../ai-use-note/tools/godot-idle-pixel-workflow.md)）
-- 2026-08-12 scroll-world 试片壳 `evo-novel/graph/web/promo-scroll-world/`（skill 已装；付费素材未生成）
+- 2026-08-21 死页面归档 `evo-novel/graph/web/attic/`（`app.html` / `timeline.html` / promo-scroll-world）
+- 2026-08-12 scroll-world 试片壳（现 `attic/promo-scroll-world/`；付费素材未生成）
 - 2026-07-22 **OneZoom 本地全量镜像完成并完全离线**（数据 560MB + 图片 0.53GB）；git 存档点 `03eff0c`；生成压缩备份；清理垃圾（历史 tree 版本 141→6、日志/fixture/Finder 副本）。详见 [vendor/OZtree/localdb/README.md](vendor/OZtree/localdb/README.md)。
 - 2026-07-17 开放世界策略锁定；OA/科普索引；网状树设计；线性技能包 + Ch.002 dry-run；~1000 章大纲
 - 2026-07-13 从 `novel_writing/` 迁入 `projects/evolution-novel/`

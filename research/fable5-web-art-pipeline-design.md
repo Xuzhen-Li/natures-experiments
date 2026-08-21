@@ -12,9 +12,9 @@ updated: 2026-07-20
 
 # EVO Web Art Pipeline · 程序像素图完整设计
 
-> **English Summary:** Canonical design for all procedural illustrations in [`evo-novel/graph/web/app.html`](../evo-novel/graph/web/app.html): **period dioramas**, **event vignettes**, and **tree emblems**. Locks visual grammar, asset schema, generator architecture (split modules), uniqueness rules, pack wiring, rebuild CLI, and acceptance tests. Illustration only — never paleogeography / fossil photos. Workflow: [`../workflows/art-pipeline.md`](../workflows/art-pipeline.md).
+> **English Summary:** Canonical design for all procedural illustrations originally hosted on [`attic/app.html`](../evo-novel/graph/web/attic/app.html) (retired 2026-08-21; live page is [`explore.html`](../evo-novel/graph/web/explore.html)): **period dioramas**, **event vignettes**, and **tree emblems**. Locks visual grammar, asset schema, generator architecture (split modules), uniqueness rules, pack wiring, rebuild CLI, and acceptance tests. Illustration only — never paleogeography / fossil photos. Workflow: [`../workflows/art-pipeline.md`](../workflows/art-pipeline.md).
 >
-> **中文摘要：** 规定 `app.html` 全部程序插图的视觉语法与生成架构。工作流见 [`../workflows/art-pipeline.md`](../workflows/art-pipeline.md)。
+> **中文摘要：** 规定程序插图的视觉语法与生成架构（原 `app.html`，2026-08-21 退役）。工作流见 [`../workflows/art-pipeline.md`](../workflows/art-pipeline.md)。
 
 **Status:** implemented (Phase A–C, `ART_VER=2.0.0`).  
 **Code:** `evo-novel/graph/web/data/art/` · CLI `python3 -m art.cli` · wrapper `gen_pixel_art.py`.

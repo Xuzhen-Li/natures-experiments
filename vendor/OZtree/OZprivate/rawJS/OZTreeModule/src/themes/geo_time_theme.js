@@ -11,7 +11,7 @@
  * geological time off the tree.
  *
  * Time-cursor ("growth silhouette") mode: when window.OZ_TIME_CURSOR_MA is set to a
- * positive Ma value (driven by timeline.html), every branch/leaf is classified into
+ * positive Ma value (driven by explore.html; attic/timeline.html retired 2026-08-21), every branch/leaf is classified into
  * one of three states relative to that instant:
  *   - 'live'    undivided lineage AT that time -> full saturated period colour
  *   - 'future'  not originated yet -> nearly invisible (α≈0); topology still

@@ -373,7 +373,7 @@
 
   // ---- Shared timeline API stub -------------------------------------------
   // Defined immediately (before the engine/tree finish loading) so the outer
-  // combined shell (../timeline.html) can call window.setTimeCursor(ma) at any
+  // combined shell (explore.html; attic/timeline.html retired 2026-08-21) can call window.setTimeCursor(ma) at any
   // time without waiting; calls made before on_tree_loaded are buffered and
   // flushed once the real implementation is installed below.
   window.__pendingTimeCursorMa = undefined;
@@ -412,7 +412,7 @@
         btn.textContent = '🌍 地质纪配色: ' + (geoOn ? '开' : '关');
       });
 
-      // ---- Shared timeline API (driven by ../timeline.html, the combined
+      // ---- Shared timeline API (driven by explore.html; attic/timeline.html retired 2026-08-21, the combined
       // tree + small-Earth shell). Setting the cursor and re-applying the SAME
       // theme name still forces a full colour redraw (controller.change_color_theme
       // calls trigger_refresh_loop() unconditionally) — see geo_time_theme.js for

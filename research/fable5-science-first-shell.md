@@ -64,9 +64,11 @@ Workflow: [`workflows/taxon-intro-fill.md`](../workflows/taxon-intro-fill.md). W
 
 ## 5. Kill / keep
 
-**Off the product surface:** `#home` dual gates, `#story` nav, `app.html` wrapping `timeline.html`, PoE/ICS as current product, `product-plan.html` / `fractal.html` / `onezoom.html` as entries.
+**Off the product surface:** `#home` dual gates, `#story` nav, PoE/ICS as current product.
 
-**On disk, not loaded:** `js/poe-*.js`, `earth-viewer.js`, `network-pack.json`, `spacetime-3d.html`, `promo-scroll-world/`.
+**Retired 2026-08-21** → [`evo-novel/graph/web/attic/`](../evo-novel/graph/web/attic/): `app.html`, `timeline.html`, `product-plan.html`, `fractal.html`, `onezoom.html`, `promo-scroll-world/`.
+
+**On disk, not loaded:** `js/poe-*.js`, `earth-viewer.js`, `network-pack.json`, `spacetime-3d.html`.
 
 ## 6. How to open
 

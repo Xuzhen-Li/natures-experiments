@@ -14,9 +14,9 @@
 
 ## UI
 
-- `timeline.html` `#readout` — badges + blurb/ecology summary on scrub
+- `explore.html` sheet — badges + blurb/ecology summary on scrub (`attic/timeline.html` retired 2026-08-21)
 - `vendor/ancient-earth/earth-globe.html` — 生态环境 section + biosphere tags
-- Story → deeptime: `index.json` `period_id` + `app-shell.js` `?period=`
+- Story → deeptime: `index.json` `period_id` + `explore-shell.js` `?period=`
 
 ## Imagery policy
 

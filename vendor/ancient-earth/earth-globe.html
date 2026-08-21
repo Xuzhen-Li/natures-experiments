@@ -142,7 +142,7 @@
     }
 
     // ---- Shared timeline API stub (see boot() for the real implementation) --
-    // Defined immediately so the outer combined shell (../../evo-novel/.../timeline.html)
+    // Defined immediately so the outer combined shell (explore.html; attic/timeline.html retired 2026-08-21)
     // can call window.EarthGlobe.gotoIndex(i) right after the iframe fires "load",
     // even though `periods` isn't populated until earth_state.json finishes fetching.
     var __pendingGlobeIdx;
@@ -435,7 +435,7 @@
       // oldest -> youngest (big Ma first) so the slider left=deep past, right=now
       periods = (data.periods || []).slice().sort(function (a, b) { return b.from_ma - a.from_ma; });
       document.getElementById("scrub").max = periods.length - 1;
-      // When embedded under timeline.html, parent owns the scrub — hide duplicate chrome
+      // When embedded under explore.html, parent owns the scrub — hide duplicate chrome
       // so the ecology panel can use more vertical space.
       try {
         if (window.parent && window.parent !== window) {

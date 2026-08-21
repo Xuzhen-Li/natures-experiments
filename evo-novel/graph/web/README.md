@@ -8,7 +8,7 @@ status: budding
 
 # Web Explorer README
 
-> **English Summary:** Live entry is [`explore.html`](explore.html). Open with `serve_evo.py` from the **repo root** (static + `/API`). Dual-portal `app.html` and `timeline.html` redirect here.
+> **English Summary:** Live entry is [`explore.html`](explore.html). Open with `serve_evo.py` from the **repo root** (static + `/API`). Dual-portal `app.html` / `timeline.html` retired 2026-08-21 → [`attic/`](attic/).
 
 ## Open
 
@@ -24,8 +24,8 @@ Do **not** use `python3 -m http.server` for this page (OneZoom thumbnails need `
 | URL | Role |
 |-----|------|
 | `explore.html` | Product |
-| `app.html` / `index.html` / `timeline.html` | Redirect → explore |
-| `#home` `#story` `#deeptime` `#tree` `#earth` `#overview` | Same page |
+| `index.html` | Redirect → explore |
+| `attic/` | Retired 2026-08-21 (`app.html`, `timeline.html`, …) |
 
 Design: [`../../../research/fable5-science-first-shell.md`](../../../research/fable5-science-first-shell.md).
 

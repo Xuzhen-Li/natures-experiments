@@ -160,4 +160,4 @@ source_quality: A
 - 输出 `vendor/ancient-earth/images/deeptime/<id>.jpg`（750×375，2:1）。
 - 贴图球统一读 `earth_state.json.texture`；深时标「自制示意·非古地理」徽标。
 
-**剩余待你定：** §5 承载位置——并入 OneZoom `local.html` 分栏（推荐）还是回 `app.html` 壳。
+**剩余待你定（已收口 2026-08-21）：** 现网入口是 `explore.html`；`app.html` 在 [`attic/`](../evo-novel/graph/web/attic/)。

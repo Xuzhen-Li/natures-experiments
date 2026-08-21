@@ -20,8 +20,8 @@ Warm grey read as “dead / extinct,” especially next to Big Five red diamonds
 
 - Theme: `vendor/OZtree/OZprivate/rawJS/OZTreeModule/src/themes/geo_time_theme.js`
 - Tests: `…/tests/test_themes_geo_time_theme.js`
-- Legend: `evo-novel/graph/web/timeline.html` `#legend`
-- Wire: `timeline.html` → `setTimeCursor(ma)` → `local.html` → `OZ_TIME_CURSOR_MA`
+- Legend: `evo-novel/graph/web/explore.html` `#legend` (`attic/timeline.html` retired 2026-08-21)
+- Wire: `explore.html` → `setTimeCursor(ma)` → `local.html` → `OZ_TIME_CURSOR_MA`
 
 ## Rebuild
 
