@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.3.0",
-    "note": "Curated taxon intros. Wave A 2026-08-20; Wave B batch 1 (period-essay signposts) 2026-08-21 from OpenStax Biology 2e pages.",
+    "version": "1.4.0",
+    "note": "Wave A 2026-08-20; Wave B batch 1 2026-08-21; batch 2 dest-gap + fishes/amphibia/gymnosperms 2026-08-21.",
     "count": 98
   },
   "by_name": {
@@ -357,26 +357,30 @@
       ]
     },
     "opisthokonta": {
-      "zh": "后鞭毛生物：动物、真菌与若干原生生物的共同支系。真核树上一块「我们」所在的区域。",
-      "en": "Opisthokonts: animals, fungi, and related protists. A region of the eukaryote tree that includes us.",
-      "period_hint": "orosirian",
-      "uncertainty": [],
+      "zh": "后鞭毛生物因鞭毛细胞有一根后鞭毛得名：别的原生生物鞭毛在前、把细胞拉走，它们被推着走。成员包括真菌、动物，以及动物形的领鞭毛虫。领鞭毛虫约二百四十四个已描述种，单细胞或群体，顶端鞭毛围着微绒毛收缩领，用来滤食细菌。海绵领细胞有相似滤食，教材据此写可能的动物联系。树上只见现存后裔。",
+      "en": "Opisthokonts are named for a single posterior flagellum: other protists pull with anterior flagella, these are pushed. The clade includes fungi, animals, and animal-like choanoflagellates. About 244 described choanoflagellate species are unicellular or colonial; an apical flagellum sits in a microvillar collar that filters bacteria. Sponge collar cells feed similarly, so the book suggests a possible animal link. Only living lineages are drawn.",
+      "period_hint": "statherian",
+      "uncertainty": [
+        "领鞭毛虫是否像全部动物的共祖，教材写的是假说"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom"
+      ],
+      "label_zh": "后鞭毛生物"
     },
     "choanoflagellata": {
-      "zh": "领鞭毛虫：与动物最近缘的单细胞类群之一。菌落与领细胞结构常被拿来讨论动物起源。",
-      "en": "Choanoflagellates: among the closest unicellular relatives of animals. Colonies and collar cells inform animal-origin debates.",
-      "period_hint": "orosirian",
-      "uncertainty": [],
+      "zh": "领鞭毛虫是后鞭毛生物里最像动物的原生生物。约二百四十四个已描述种，单细胞或群体。一根顶生鞭毛被微绒毛领圈住，水流经过领时把细菌滤下吞掉。海绵的领细胞用同一套滤食。教材写它们被认为像海绵、也许像全部动物的共祖。探索页只画现存种，不把寒武纪海绵画成它们的身体。",
+      "en": "Choanoflagellates are the most animal-like protists among opisthokonts. About 244 described species are unicellular or colonial. A single apical flagellum sits in a contractile microvillar collar that filters bacteria for ingestion. Sponge choanocytes use a similar mechanism. The textbook says they are believed to resemble the common ancestor of sponges and perhaps all animals. Only living species are drawn; Cambrian sponges are not their bodies.",
+      "period_hint": "calymmian",
+      "uncertainty": [
+        "与海绵的具体姐妹关系随分子树仍有调整"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera"
+      ],
+      "label_zh": "领鞭毛虫"
     },
     "ctenophora": {
       "zh": "栉水母：海洋胶质动物，运动靠栉带。它们在动物根部分支上的位置仍有争议。",
@@ -414,15 +418,17 @@
       "label_zh": "环节动物"
     },
     "nematoda": {
-      "zh": "线虫：极丰富的小型蠕虫，土壤、海洋与寄生生活几乎无处不在。模式生物秀丽隐杆线虫即属此类。",
-      "en": "Nematodes: immensely rich small worms in soil, seas, and hosts. C. elegans is the model face of the group.",
+      "zh": "线虫动物门是蜕皮动物里种类极多的一支：三胚层、两侧对称、假体腔，横切面圆，有口有肛。角质膜富胶原与几丁质，蜕皮生长。已描述种逾两万八千，其中约一万六千寄生；教材转述线虫学家估计未分类者或逾百万。它们几乎占满所有生境。肌肉只有纵肌，运动呈鞭打状。树上只见现存线虫。",
+      "en": "Nematodes are a huge ecdysozoan phylum: triploblastic, bilateral, pseudocoelomate, circular in cross-section, with a mouth and anus. A collagen-and-chitin cuticle is molted. More than 28,000 species are described, about 16,000 parasitic; nematologists guess over a million unnamed. They occupy nearly every habitat. Only longitudinal muscles produce a whiplike beat. Only living roundworms are drawn.",
       "period_hint": "cambrian",
-      "uncertainty": [],
+      "uncertainty": [
+        "未描述种数逾百万是估计，不是清点"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades",
+        "https://openstax.org/books/biology-2e/pages/28-introduction"
+      ],
+      "label_zh": "线虫"
     },
     "echinodermata": {
       "zh": "棘皮动物门约七千现生种，全为海生底栖：海星、海胆、海参、蛇尾与海百合。成体五辐对称，内骨骼由钙质骨板组成，外包表皮。独特的水管系统驱动管足，用于运动与取食。幼体却是两侧对称。它们与脊索动物同属后口动物。树上只画现存棘皮。",
@@ -471,48 +477,56 @@
       ]
     },
     "actinopterygii": {
-      "zh": "辐鳍鱼类：现生鱼类的主体。泥盆之后它们占据多数淡水与海水中上层生态。",
-      "en": "Ray-finned fishes: the bulk of living fishes. After the Devonian they dominate most mid-water habitats.",
+      "zh": "辐鳍鱼纲是硬骨鱼两支之一：鳍由一扇细骨支撑。金枪鱼、鲈、鳟、鲑都在这里。教材写它们约占全部脊椎动物种的一半。现生硬骨鱼绝大多数属于这一支。鳃室有鳃盖；许多还有鳔。探索页上的日常鱼类几乎都是辐鳍后裔，不是泥盆纪盾皮鱼。",
+      "en": "Actinopterygii, the ray-finned fishes, are one of two living bony-fish clades. Fins are supported by a fan of slender bones. Tuna, bass, trout, and salmon sit here. The textbook says they represent about half of all vertebrate species. Most living bony fishes belong to this clade. An operculum covers the gills; many have a swim bladder. Everyday fishes on this tree are living ray-fins, not Devonian placoderms.",
       "period_hint": "devonian",
-      "uncertainty": [],
+      "uncertainty": [
+        "「约占脊椎动物一半」是教材现生统计，不是泥盆纪比例"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-2-fishes",
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      ],
+      "label_zh": "辐鳍鱼"
     },
     "sarcopterygii": {
-      "zh": "肉鳍鱼类：肺鱼、腔棘鱼及四足的干细胞系。登陆故事从这条线的浅水试验开始。",
-      "en": "Lobe-finned fishes: lungfish, coelacanths, and the stem of tetrapods. Landfall begins as their shallow-water experiments.",
+      "zh": "肉鳍鱼纲的鳍肉质、呈叶状，内部骨头的类型与排列接近早期四足类的肢骨。现生只剩几种肺鱼，以及一度以为已灭绝、后来在非洲与马达加斯加之间被发现的腔棘鱼；现生腔棘鱼已描述两种。教材把硬骨鱼写成辐鳍加肉鳍。树上只画现存肉鳍，不画已灭的泥盆过渡型。",
+      "en": "Sarcopterygii have fleshy, lobed fins whose internal bones match the type and arrangement of early tetrapod limbs. Living members are a few lungfishes and coelacanths, once thought extinct until specimens were found between Africa and Madagascar; two living coelacanth species are described. The textbook splits bony fishes into ray-finned and lobe-finned clades. Only living lobe-fins are drawn; Devonian intermediates are not separate twigs.",
       "period_hint": "devonian",
-      "uncertainty": [],
+      "uncertainty": [
+        "现生腔棘鱼种数以教材「两种」为准，后续修订待确认"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-2-fishes",
+        "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      ],
+      "label_zh": "肉鳍鱼"
     },
     "chondrichthyes": {
-      "zh": "软骨鱼类：鲨、鳐与银鲛。软骨骨骼与齿旋是中生代以来海洋顶级消费者的经典形象。",
-      "en": "Cartilaginous fishes: sharks, rays, chimaeras. Cartilage skeletons and tooth whorls mark long-lived marine predators.",
+      "zh": "软骨鱼纲约一千种：鲨、鳐、魟与少数银鲛。有颌、成对鳍，骨骼是软骨。教材写它们约三亿七千万年前出现于泥盆纪早中期，或由硬骨质的盾皮鱼类演化，故软骨骨骼是次生的。多数海生；鲨无中性浮力机构，须连续游以免下沉。探索页只画现存软骨鱼，不复原盾皮鱼。",
+      "en": "Chondrichthyes comprise about 1,000 species: sharks, rays, skates, and a few chimaeras. They are jawed fishes with paired fins and a cartilaginous skeleton. The textbook places their origin about 370 million years ago in the early or middle Devonian, perhaps from bony placoderms, so cartilage is a secondary lightening. Most are marine. Sharks lack neutral buoyancy and must swim to stay up. Only living cartilaginous fishes are drawn; placoderms are extinct.",
       "period_hint": "devonian",
-      "uncertainty": [],
+      "uncertainty": [
+        "软骨鱼是否由盾皮鱼直接传下，教材写的是被认为"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-2-fishes",
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      ],
+      "label_zh": "软骨鱼"
     },
     "amphibia": {
-      "zh": "两栖类：现生的蛙、螈、蚓螈。多数生活史仍绑着淡水——羊膜卵把亲戚送上了更干的陆地。",
-      "en": "Amphibians: living frogs, salamanders, caecilians. Most life cycles still bind to fresh water; amniotic eggs sent relatives farther inland.",
+      "zh": "两栖纲是四足脊椎：蛙、蝾螈与蚓螈。名称近于「双重生活」，指许多种类的变态，以及生活史必须绑在水边。生殖离不开水。教材写它们在泥盆纪演化，是最早的陆地四足类，形态在过去三亿五千万年变化不大。现生约六千七百七十种，全属滑体两栖亚纲。树上只见现存两栖。",
+      "en": "Amphibians are tetrapod vertebrates: frogs, salamanders, and caecilians. The name loosely means dual life—metamorphosis in many, and a life cycle tied to water. They cannot stray far from water to breed. The textbook says they evolved in the Devonian as the earliest terrestrial tetrapods and have changed little in about 350 million years. About 6,770 living species sit in Lissamphibia. Only living amphibians are drawn.",
       "period_hint": "carboniferous",
-      "uncertainty": [],
+      "uncertainty": [
+        "早期四足类是否都算现生两栖纲，系统学处理不同"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/29-3-amphibians",
+        "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      ],
+      "label_zh": "两栖类"
     },
     "reptilia": {
       "zh": "爬行类：传统用法含龟、有鳞、鳄，有时含鸟。系统发育上「爬行」边界取决于你是否把鸟算进去。",
@@ -650,15 +664,17 @@
       ]
     },
     "gymnospermae": {
-      "zh": "裸子植物：种子外露，含松柏、苏铁、银杏等。中生代陆地森林的主角之一，后被被子植物挤到高纬与贫瘠地。",
-      "en": "Gymnosperms: exposed seeds—conifers, cycads, ginkgo. Mesozoic forest leads, later pushed to high latitudes and poor soils by angiosperms.",
+      "zh": "裸子植物的意思是裸露的种子：种子不包在子房里，只被孢子叶部分遮蔽。教材写它们在二叠较干的时期出现，三叠成为优势类群，中生代是优势门类。现生四门：松柏最多，苏铁、银杏只剩银杏一种，买麻藤位置未定。异孢，常靠风传粉。树上只画现存裸子植物。",
+      "en": "Gymnosperms means naked seeds: seeds are not enclosed in an ovary, only partly sheltered by sporophylls. The textbook says they appeared in the drier Permian, dominated in the Triassic, and were the dominant phylum in the Mesozoic. Living groups are four phyla: conifers are the largest; cycads; Ginkgo as a single species; gnetophytes remain phylogenetically unsettled. They are heterosporous and often wind-pollinated. Only living gymnosperms are drawn.",
       "period_hint": "permian",
-      "uncertainty": [],
+      "uncertainty": [
+        "买麻藤与被子植物的远近，教材并列两种假说"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms",
+        "https://openstax.org/books/biology-2e/pages/26-chapter-summary"
+      ],
+      "label_zh": "裸子植物"
     },
     "pinophyta": {
       "zh": "松柏类：针叶、球果。从二叠—三叠到现代泰加林，它们是寒冷与干旱针叶景观的工程师。",
@@ -727,15 +743,17 @@
       ]
     },
     "proteobacteria": {
-      "zh": "变形菌门：革兰氏阴性细菌巨支，含大肠杆菌、固氮根瘤菌与线粒体的远亲。代谢类型极广。",
-      "en": "Proteobacteria: a huge Gram-negative clade including E. coli, rhizobia, and mitochondrial relatives. Metabolic range is vast.",
-      "period_hint": "paleoarchean",
-      "uncertainty": [],
+      "zh": "变形菌门是韦斯一九八七年据基因组核苷酸相似、从「紫色细菌及其亲戚」划出的革兰氏阴性大支。教材把它分成甲乙丙丁戊五纲，既有人体正常微生物群，也有许多病原。甲纲里有根瘤菌等固氮者，也有立克次体一类必须进宿主细胞的种类。树上只见现存变形菌，不把太古宙细菌画成这一门。",
+      "en": "Proteobacteria are the gram-negative phylum Woese proposed in 1987 from genomic sequence similarity, once called purple bacteria and their relatives. The textbook splits them into alpha through epsilon classes. They include members of the normal human microbiota and many pathogens. Alphaproteobacteria include nitrogen-fixing Rhizobium and obligate intracellular Rickettsia. Only living proteobacteria are drawn; Archean cells are not this named phylum.",
+      "period_hint": "neoarchean",
+      "uncertainty": [
+        "把门名回推到新太古代只是探索页路标，不是化石定年"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/microbiology/pages/4-2-proteobacteria",
+        "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity"
+      ],
+      "label_zh": "变形菌"
     },
     "firmicutes": {
       "zh": "厚壁菌门：含芽孢杆菌与许多肠道菌。厚细胞壁与芽孢是它们熬过恶劣环境的策略。",
@@ -804,15 +822,17 @@
       ]
     },
     "myriapoda": {
-      "zh": "多足类：蜈蚣与马陆。登陆节肢中较早的林下猎手与分解者。",
-      "en": "Myriapods: centipedes and millipedes. Early terrestrial arthropod hunters and litter processors.",
+      "zh": "多足亚门是节肢动物里腿特别多的一支：名字像有千腿，实际常见十到七百五十条。约一万六千种，几乎全陆生、喜湿，常见蜈蚣与马陆。蜈蚣每节一对步足，第一节特化成毒爪，全为捕食者。马陆相邻体节愈合，每倍节两对足，多食植物或碎屑。志留到泥盆的巨型多足类已全部灭绝。树上只画现存后裔。",
+      "en": "Myriapods are many-legged arthropods. The name suggests thousands of legs; typical counts run from 10 to 750. About 16,000 species are almost all terrestrial and prefer humidity; millipedes and centipedes are the familiar ones. Centipedes have one pair of legs per segment, poison claws on the first segment, and are predators. Millipedes have two pairs per diplosegment and eat plants or detritus. Giant Silurian–Devonian myriapod-like arthropods are extinct. Only living lineages are drawn.",
       "period_hint": "silurian",
-      "uncertainty": [],
+      "uncertainty": [
+        "志留巨型种类与现生四纲的精确关系教材未展开"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+        "https://openstax.org/books/biology-2e/pages/28-introduction"
+      ],
+      "label_zh": "多足类"
     },
     "brachiopoda": {
       "zh": "腕足动物：具壳的触手冠滤食者。古生代海洋的常见底栖，现生种类已少。",
@@ -903,26 +923,30 @@
       ]
     },
     "rhodophyta": {
-      "zh": "红藻：藻胆蛋白着色，多海产。珊瑚礁与潮间带的钙化红藻参与造礁。",
-      "en": "Red algae: phycobilin-colored, mostly marine. Calcified forms help build reefs and intertidal crusts.",
+      "zh": "红藻门几乎全无鞭毛，从单细胞到大型海藻都有。第二层细胞壁含琼脂与琼脂糖的原料。红色来自辅助色素藻红蛋白，常盖过叶绿素的绿。糖类贮在细胞质而非质体。热带海水里可出现在二百六十米深处。生活史是少见的两世代交替，含两个孢子体阶段。树上只画现存红藻。",
+      "en": "Red algae, or rhodophytes, almost all lack flagella and range from unicells to large seaweeds. A second wall supplies agarose and agar. Red phycoerythrins often hide chlorophyll’s green. They store carbohydrates in the cytoplasm, not the plastid. Some tropical forms occur at 260 meters. Their life cycle is an unusual alternation of generations with two sporophyte phases. Only living red algae are drawn.",
       "period_hint": "stenian",
-      "uncertainty": [],
+      "uncertainty": [
+        "红藻最早化石年代教材未给数值"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life"
+      ],
+      "label_zh": "红藻"
     },
     "chlorophyta": {
-      "zh": "绿藻：淡水与海洋的绿色藻类。部分近缘走向陆地，成为陆生植物的姐妹。",
-      "en": "Green algae: freshwater and marine greens. Some relatives stepped landward as sisters to embryophytes.",
-      "period_hint": "stenian",
-      "uncertainty": [],
+      "zh": "绿藻是教材里最繁盛的藻类，质体结构接近陆地植物，糖贮在质体内。它们与有胚植物共祖的证据充分。绿藻分绿藻门与轮藻类：轮藻更近陆地植物。绿藻门多在淡水与湿土，是浮游常见成员。衣藻有眼点与一对前鞭毛；团藻是五百到六万细胞的群体；石莼已是真正多细胞。树上只见现存绿藻。",
+      "en": "Green algae are the most abundant algal group in the textbook. Chloroplast structure resembles land plants, and they store carbohydrates in the plastid. A relatively recent shared ancestor with land plants is well supported. They split into chlorophytes and charophytes; charophytes are closest to land plants. Chlorophytes mostly inhabit fresh water and damp soil and are common plankton. Chlamydomonas has an eyespot and two anterior flagella; Volvox colonies hold 500 to 60,000 cells; Ulva is truly multicellular. Only living green algae are drawn.",
+      "period_hint": "tonian",
+      "uncertainty": [
+        "绿藻是否全部算植物界，教材列出多种定义"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/25-2-green-algae-precursors-of-land-plants"
+      ],
+      "label_zh": "绿藻"
     },
     "angiospermae": {
       "zh": "被子植物：开花、果实包被种子。白垩纪崛起后与传粉者协同，改写陆地初级生产。",
@@ -1125,15 +1149,17 @@
       ]
     },
     "glaucophyta": {
-      "zh": "灰藻：原始质体的光合真核，种类极少。常被用来讨论质体内共生的早期步骤。",
-      "en": "Glaucophytes: few living species with archaic plastids. Used in discussions of early endosymbiosis.",
-      "period_hint": "stenian",
-      "uncertainty": [],
+      "zh": "灰藻是古色素体类里很小的一支。教材写它们值得看，是因为叶绿体还留着祖先蓝细菌细胞壁的肽聚糖残迹。它们与红藻一样，把糖贮在细胞质而非质体。现生种类少，却把一次蓝细菌内共生的中间状态留在细胞里。探索页只画现存灰藻，不复原那次内共生现场。",
+      "en": "Glaucophytes are a small Archaeplastida clade. The textbook flags them because their chloroplasts still retain peptidoglycan remnants of the ancestral cyanobacterial wall. Like red algae, they store carbohydrates in the cytoplasm rather than the plastid. Living diversity is small, yet the cell keeps a snapshot of primary cyanobacterial endosymbiosis. Only living glaucophytes are drawn; the ancient engulfment is not reconstructed.",
+      "period_hint": "ectasian",
+      "uncertainty": [
+        "灰藻与红绿藻的精确分支顺序仍随分子树改写"
+      ],
       "sources": [
-        "https://tree.opentreeoflife.org/",
-        "https://eol.org/",
-        "https://www.onezoom.org/"
-      ]
+        "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+        "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life"
+      ],
+      "label_zh": "灰藻"
     }
   }
 }

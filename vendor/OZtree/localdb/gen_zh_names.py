@@ -42,6 +42,18 @@ CURATED_OTT = {
     "echinodermata": 451020,
     "vertebrata": 801601,
     "hominidae": 770311,
+    "rhodophyta": 878953,
+    "chlorophyta": 979501,
+    "glaucophyta": 664970,
+    "opisthokonta": 332573,
+    "choanoflagellata": 202765,
+    "myriapoda": 177526,
+    "nematoda": 395057,
+    "chondrichthyes": 278108,
+    "actinopterygii": 773483,
+    "sarcopterygii": 458402,
+    "amphibia": 544595,
+    "gymnospermae": 5296507,
 }
 
 
