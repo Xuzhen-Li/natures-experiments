@@ -68,6 +68,15 @@ def check_chrome() -> None:
         FAIL.append("explore.css reintroduced dead tokens")
     if "focus-visible" not in css:
         FAIL.append("explore.css missing focus-visible")
+    local = read(ROOT / "vendor" / "OZtree" / "local.html")
+    if "EVO_EMBED" not in local:
+        FAIL.append("local.html missing EVO_EMBED")
+    for key in ("search_sponsor_api", "tour_list_api", "tour_search_api"):
+        m = re.search(key + r"\s*:\s*['\"]([^'\"]+)['\"]", local)
+        if not m:
+            FAIL.append("local.html missing " + key)
+        elif "onezoom.org" in m.group(1):
+            FAIL.append("local.html " + key + " still points at onezoom.org")
 
 
 def check_data() -> None:

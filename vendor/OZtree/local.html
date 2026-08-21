@@ -4,8 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>OneZoom (local build)</title>
+<script>
+var EVO_EMBED = (function () {
+  try {
+    if (new URLSearchParams(location.search).get("embed") === "1") return true;
+    return window.self !== window.top;
+  } catch (e) { return true; }
+})();
+if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
+</script>
 <style>
   html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #fff; }
+  html.evo-embed, html.evo-embed body { background: #0b0d12; }
+  html.evo-embed #hud, html.evo-embed #diag { display: none !important; }
+  html.evo-embed #loading { color: #9aa3b0; }
   #OneZoomCanvasID { display: block; width: 100vw; height: 100vh; touch-action: none; }
   #UI { position: absolute; inset: 0; pointer-events: none; }
   #hud {
@@ -56,7 +68,10 @@
   <script>
   (function(){
     var box=document.getElementById('diag');
-    function log(m){ box.style.display='block'; box.textContent += m + "\n"; }
+    function log(m){
+      if (window.EVO_EMBED) { console.warn(m); return; }
+      box.style.display='block'; box.textContent += m + "\n";
+    }
     window.__diag=log;
     window.addEventListener('error', function(e){
       log('❌ JS 错误: ' + (e.message||e.error) + (e.filename? ('  @'+e.filename.split('/').pop()+':'+e.lineno):'')); });
@@ -71,13 +86,19 @@
   <div id="hud">
     <div><b>OneZoom</b> — 本地引擎 + 官方数据 (v29194525)</div>
     <div>滚轮缩放 · 拖拽平移 · 双击进入</div>
-    <div style="margin-top:6px">
+    <div id="geo-toggle-wrap" style="margin-top:6px">
       <button id="geo-toggle" type="button"
         style="cursor:pointer;font-size:12px;padding:3px 8px;border-radius:4px;border:1px solid #888;background:#222;color:#eee">
         🌍 地质纪配色: 开
       </button>
     </div>
   </div>
+  <script>
+  if (EVO_EMBED) {
+    var wrap = document.getElementById("geo-toggle-wrap");
+    if (wrap) wrap.remove();
+  }
+  </script>
 
   <!-- jQuery is an external in the webpack build; served locally (no CDN, works offline) -->
   <script src="static/js/jquery.min.js"></script>
@@ -128,11 +149,11 @@
     node_details_api:  OZ_API + "/node_details.json",
     pinpoints_api:     OZ_API + "/pinpoints.json",
     search_api:        OZ_API + "/search_node.json",
-    search_sponsor_api:"https://www.onezoom.org/API/search_for_sponsor.json",
+    search_sponsor_api:"linkouts.stub.json",
     image_details_api: OZ_API + "/image_details.json",
     update_visit_count_api: OZ_API + "/update_visit_count.json",
-    tour_list_api:     "https://www.onezoom.org/tour/list.json",
-    tour_search_api:   "https://www.onezoom.org/tour/search.json",
+    tour_list_api:     "linkouts.stub.json",
+    tour_search_api:   "linkouts.stub.json",
     static_data_url_func: function (data_name) {
       var tmpl = 'static/FinalOutputs/data/BASEBASE_' + OZ_VER + '.EXTEXT';
       var p = data_name.split(".", 2);
