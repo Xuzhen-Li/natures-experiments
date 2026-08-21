@@ -8,7 +8,7 @@
 |--------|------|------|
 | ch001 | `chapter-001-blueprint.md` + 待写 `drafts/ch001-*.md` | 仅蓝图 |
 | ch002 | `final/ch002-first-famine.md` | 定稿 |
-| ch003 | 待写：扩散 | 空档 |
+| ch003 | `final/ch003-diffusion.md` | 定稿 |
 | ch004 | 待写：光合前奏 | 空档 |
 | ch005 | `final/ch005-goe.md` | 定稿 |
 
@@ -18,4 +18,4 @@ F&H 第 1–4 章（HIV、证据、选择、系统树）放在 **ch906–ch920**
 
 ## 下一章
 
-`state.yaml.next_chapter = ch003`，对应大纲「扩散」— 见 [volumes/vol01-origin.md](volumes/vol01-origin.md)。
+`state.yaml.next_chapter = ch004`，对应大纲「光合前奏」— 见 [volumes/vol01-origin.md](volumes/vol01-origin.md)。

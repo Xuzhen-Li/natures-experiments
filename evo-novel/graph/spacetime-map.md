@@ -17,7 +17,7 @@
 | ch001 | 熔岩与第一分子 | 4.0 | 2.5 浅海毒汤 | mol | tutorial | `chapters/chapter-001-blueprint.md` |
 | ch002 | 饥荒 · 恩基 | 3.75 | 0.8 喷口 | bac | story | `final/ch002-first-famine.md` |
 | hub-luca | LUCA 分岔口 | 3.8 | 1.5 | mol→bac | hub | `hubs/hub-luca.md` |
-| ch003 | 扩散（stub） | 3.5 | 3.0 浅海开阔 | bac | stub | `stubs/ch003-diffusion.md` |
+| ch003 | 扩散 · 乌尔 | 3.5 | 3.0 浅海开阔 | bac | final | `../chapters/final/ch003-diffusion.md` |
 | ch004 | 光合前奏（stub） | 2.8 | 3.5 透光带 | bac | stub | `stubs/ch004-photo-prelude.md` |
 | ch005 | 氧气是毒药 · 图拉 | 2.4 | 3.8 浅海透光 | bac | story | `final/ch005-goe.md` |
 | nd-bac-014 | 厌氧避难（stub） | 2.4 | 0.8 深水/沉积 | bac | stub | `stubs/nd-bac-014-anaerobe.md` |
