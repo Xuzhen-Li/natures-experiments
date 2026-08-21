@@ -57,7 +57,7 @@ explore-shell
 | L2 | Chinese labels via `/API` vernacular inject | flagship clades show `label_zh` |
 | L3a | Soft-collapse: no fly/tap into future clades | Cambrian cannot open mammals |
 | L3b | Hard-prune: future subtrees not drawn | scrub grows the tree |
-| L4 | Layout brief then `?view=time` prototype | brief approved first |
+| L4 | Layout brief then `?view=time` prototype | [`fable5-oz-rebuild-design.md`](fable5-oz-rebuild-design.md); B-lite shipped, default stays spiral |
 
 Detail: [`fable5-oz-earth-seams.md`](fable5-oz-earth-seams.md). L4 brief: [`fable5-oz-rebuild-design.md`](fable5-oz-rebuild-design.md) (written in the L4 step).
 
