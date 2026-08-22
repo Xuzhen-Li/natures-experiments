@@ -54,6 +54,11 @@ CURATED_OTT = {
     "sarcopterygii": 458402,
     "amphibia": 544595,
     "gymnospermae": 5296507,
+    "euryarchaeota": 635958,
+    "tardigrada": 111438,
+    "chelicerata": 1041457,
+    "hexapoda": 568991,
+    "foraminifera": 936399,
 }
 
 

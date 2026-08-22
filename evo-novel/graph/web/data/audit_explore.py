@@ -144,6 +144,7 @@ def run_tests() -> None:
          "evo-novel.graph.web.data.test_wave_a_intros",
          "evo-novel.graph.web.data.test_wave_b_batch1",
          "evo-novel.graph.web.data.test_wave_b_batch2",
+         "evo-novel.graph.web.data.test_wave_b_batch3",
          "evo-novel.graph.web.data.test_index_tree_hooks",
          "evo-novel.graph.web.data.test_period_gaps",
          "evo-novel.graph.web.data.test_textures", "-q"],

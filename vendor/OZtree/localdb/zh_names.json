@@ -2,10 +2,15 @@
   "meta": {
     "note": "OTT → zh label. Sources: taxon_intros label_zh + index.json / curated OTT.",
     "updated": "2026-08-21",
-    "count": 41,
+    "count": 46,
     "unresolved": [
+      "pinophyta",
       "proteobacteria",
-      "osteichthyes"
+      "firmicutes",
+      "crustacea",
+      "angiospermae",
+      "osteichthyes",
+      "radiolaria"
     ]
   },
   "by_ott": {
@@ -46,9 +51,14 @@
     "35888": "有鳞类",
     "770311": "人科",
     "5296507": "裸子植物",
+    "635958": "广古菌",
+    "1041457": "螯肢类",
     "177526": "多足类",
+    "111438": "缓步类",
+    "936399": "有孔虫",
     "878953": "红藻",
     "979501": "绿藻",
+    "568991": "六足类",
     "664970": "灰藻"
   }
 }
