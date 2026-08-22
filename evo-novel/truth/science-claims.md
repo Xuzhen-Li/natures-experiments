@@ -17,6 +17,12 @@
 | S-013 | ch003 | 光合约 3 Ga 出现于席内部分类群 | 待确认 | OpenStax 22.1 写 about three billion years ago | B | false | 教材时间尺度，先后细节待确认；confidence: medium |
 | S-014 | ch004 | 不产氧光合以 H2S 等为电子供体，不放氧；通常一套光系统 | PASS | OpenStax Microbiology 8.6；Biology 2e 8.3 | S | false | evidence_note: 8.6 区分 oxygenic/anoxygenic 与 H2S 供体；8.3 写从一套到两套的转变；confidence: high |
 | S-015 | ch004 | 中太古代席外沿已有不产氧光合 | 待确认 | 22.1 写光合约 3 Ga；本纪 2.8 Ga 为叙事锚点 | B | false | 正文已标待确认；confidence: medium |
+| S-016 | ch006 | 大氧化/氧革命是一次大灭绝；多数细胞扛不住活性氧 | PASS | OpenStax Microbiology 9.2 https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth | S | false | evidence_note: 该页写 Great Oxygenation Event or Oxygen Revolution caused a massive extinction; most organisms could not survive ROS；confidence: high |
+| S-017 | ch006 | 专性厌氧者被氧气杀死；通常缺少 SOD、过氧化物酶与过氧化氢酶 | PASS | OpenStax Microbiology 9.2 | S | false | evidence_note: obligate anaerobes are killed by oxygen; usually lack all three enzymes；confidence: high |
+| S-018 | ch006 | 兼性厌氧者有氧能长，无氧靠发酵或无氧呼吸也能长 | PASS | OpenStax Microbiology 9.2 | S | false | evidence_note: facultative anaerobes thrive with oxygen but also grow in its absence by fermentation or anaerobic respiration；confidence: high |
+| S-019 | ch006 | 本章事件锚定约 2.4 Ga | 待确认 | 9.2 未给数值；与 ch005/timeline 叙事锚对齐 | B | false | 正文已标待确认；confidence: medium |
+| S-020 | ch006 | 蓝细菌放氧后，海铁先吸收，随后大气氧上升 | PASS | OpenStax Microbiology 9.2 | S | false | evidence_note: cyanobacteria released oxygen; ocean iron capacity exhausted, then atmosphere increased；confidence: high |
+| S-021 | ch006 | 氧气对梭菌等专性厌氧者是毒药；发酵与无氧呼吸都可在无氧下再生 NAD+ | PASS | OpenStax Biology 2e 7.5 https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen | S | false | evidence_note: Clostridia are obligate anaerobes, oxygen is a poison; fermentation uses organic acceptor, anaerobic respiration uses inorganic acceptor；confidence: high |
 
 ## 新主张登记规则（自 Ch.003 起）
 

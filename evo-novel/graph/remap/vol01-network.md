@@ -26,16 +26,17 @@ status: budding
 | ch003 | chapter stub | 3.5 | 3.0 | bac | stub |
 | ch004 | chapter stub | 2.8 | 3.5 | bac | stub |
 | ch005 | story | 2.4 | 3.8 | bac | **final** |
-| nd-bac-014 | branch stub | 2.4 | 0.8 | bac | stub (厌氧) |
+| ch006 | story | 2.4 | 0.8 | bac | **final**（氧气是毒） |
+| nd-bac-014 | branch stub | 2.4 | 0.8 | bac | stub→ch006 |
 | — | **ev-goe** | 2.4 | 5.0 | — | event |
 | ch006-euk | foreshadow | 2.0 | 4.0 | euk | planned |
 
 ## 原路径（primary_path）
 
 ```
-ch001 → ch002 → hub-luca → ch003 → ch004 → ch005
+ch001 → ch002 → hub-luca → ch003 → ch004 → ch005 → ch006
                                     ↘ nd-bac-014 ──┐
-                                      ch005 ───────┼→ ev-goe（共享事件）
+                                      ch005/ch006 ─┼→ ev-goe（共享事件）
                                       ch005 ─·─→ ch006-euk（内共生伏笔）
 ```
 

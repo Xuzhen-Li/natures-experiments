@@ -18,4 +18,4 @@ F&H 第 1–4 章（HIV、证据、选择、系统树）放在 **ch906–ch920**
 
 ## 下一章
 
-`state.yaml.next_chapter = ch006`（ch005 已定稿）— 见 [volumes/vol01-origin.md](volumes/vol01-origin.md)。
+`state.yaml.next_chapter = ch007`（ch006 已定稿）— 见 [volumes/vol01-origin.md](volumes/vol01-origin.md)。

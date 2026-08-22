@@ -19,7 +19,7 @@ canon_ref: ../canon/life-history.md#ev-goe
 | 视角 | 节点 | 结局感 |
 |------|------|--------|
 | 赢家 · 产氧者 | [ch005 图拉](../../chapters/final/ch005-goe.md) | 阳光成了工厂；天空变蓝 |
-| 留守 · 厌氧 | [nd-bac-014 stub](../stubs/nd-bac-014-anaerobe.md) | 氧气是毒；躲进深水/沉积 |
+| 留守 · 厌氧 | [ch006 伊辛](../../chapters/final/ch006-oxygen-poison.md) | 氧气是毒；躲进深水/沉积 |
 
 ## 科学锚
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "0.4",
-  "updated": "2026-08-20",
+  "updated": "2026-08-22",
   "note": "Single source of truth for the network. Coordinates mirror each chapter's frontmatter spacetime. Axes: T = Ga before present (older = larger); S = niche 0-10 (0 deep vent -> 5 intertidal -> 9 aerial/open); clade enum -> lane. Canon refs point into evo-novel/canon/.",
   "axes": {
     "T": "Ga before present (approx); older = larger",
@@ -147,6 +147,24 @@
       "ott_source": "curated"
     },
     {
+      "id": "ch006",
+      "kind": "story",
+      "title": "氧气是毒 · 伊辛",
+      "path": "../chapters/final/ch006-oxygen-poison.md",
+      "t_ga": 2.4,
+      "s_niche": 0.8,
+      "clade": "bac",
+      "era": "GOE anaerobe refuge",
+      "status": "final",
+      "card_zh": "约 2.4 Ga：同一场氧革命，伊辛退进深泥。浅滩亮了。亮的地方不能活。",
+      "card_en": "~2.4 Ga: same oxygen revolution; Isin’s line retreats into still mud. The shallows light up. Light is unsurvivable.",
+      "period_id": "siderian",
+      "scientific_name": "Bacteria",
+      "ott": 844192,
+      "oz_pinpoint": "@Bacteria=844192",
+      "ott_source": "curated"
+    },
+    {
       "id": "nd-bac-014",
       "kind": "chapter",
       "title": "厌氧避难所",
@@ -157,8 +175,8 @@
       "era": "post-GOE refuge",
       "status": "stub",
       "branch": "bacteria_anaerobic",
-      "card_zh": "支线：逃入深水与沉积物的厌氧避难所。与 ch005 同事件、另一视角——存活不等于胜利叙事。",
-      "card_en": "Side branch: anaerobic refuge in deep water and sediment. Same event as ch005, other POV—survival is not the victory story.",
+      "card_zh": "支线：厌氧避难。正文见 ch006 · 伊辛——同一场氧革命，存活不是胜利叙事。",
+      "card_en": "Side branch: anaerobic refuge. Story in ch006 · Isin—same revolution; survival is not the victory story.",
       "period_id": "siderian",
       "scientific_name": "Bacteria",
       "ott": 844192,
@@ -735,6 +753,18 @@
       "to": "ev-anthropocene",
       "type": "shared-event",
       "label": "人类世（争议）"
+    },
+    {
+      "from": "ch005",
+      "to": "ch006",
+      "type": "descent",
+      "label": "厌氧视角 · 氧气是毒"
+    },
+    {
+      "from": "ch006",
+      "to": "ev-goe",
+      "type": "shared-event",
+      "label": "同一场灭绝 · 逃进深泥"
     }
   ],
   "primary_path": [
@@ -744,6 +774,7 @@
     "ch003",
     "ch004",
     "ch005",
+    "ch006",
     "ch006-euk",
     "hub-eukarya"
   ],
@@ -756,7 +787,8 @@
     "recommended_before_branch": [
       "ch003",
       "ch004",
-      "ch005"
+      "ch005",
+      "ch006"
     ]
   }
 }

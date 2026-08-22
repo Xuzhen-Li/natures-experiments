@@ -226,7 +226,7 @@ RNA链滑了进去。
 
 ## 🧭 选择下一步
 
-- ➡️ **主线 · 雪球前奏** → *ch006 stub 待建*（元古宙 / 卷二）
-- 🔁 **同场另一视角** → [ev-goe 事件页](../../graph/events/ev-goe.md) / [厌氧避难 nd-bac-014](../../graph/stubs/nd-bac-014-anaerobe.md)
+- ➡️ **主线 · 氧气是毒** → [ch006 伊辛](ch006-oxygen-poison.md)
+- 🔁 **同场另一视角** → [ev-goe 事件页](../../graph/events/ev-goe.md) / [ch006 厌氧避难](ch006-oxygen-poison.md)
 - 🧬 **内共生伏笔** → 真核枢纽 *stub 待建*（与古菌宿主谱系合并）
 - 🗺️ [map](../../graph/map.md) · [3D 时空](../../graph/viewer/spacetime-3d.html) · [START](../../graph/START.md)

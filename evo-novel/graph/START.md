@@ -20,6 +20,7 @@
 
 - [ch002 · 饥荒 · 恩基（化能）](../chapters/final/ch002-first-famine.md)
 - [ch005 · 大氧化 · 图拉（光合）](../chapters/final/ch005-goe.md)
+- [ch006 · 氧气是毒 · 伊辛（厌氧）](../chapters/final/ch006-oxygen-poison.md)
 
 ## 地图
 

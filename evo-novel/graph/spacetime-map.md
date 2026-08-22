@@ -20,7 +20,8 @@
 | ch003 | 扩散 · 乌尔 | 3.5 | 3.0 浅海开阔 | bac | final | `../chapters/final/ch003-diffusion.md` |
 | ch004 | 光合前奏 · 安努 | 2.8 | 3.5 透光带 | bac | final | `../chapters/final/ch004-photo-prelude.md` |
 | ch005 | 氧气是毒药 · 图拉 | 2.4 | 3.8 浅海透光 | bac | story | `final/ch005-goe.md` |
-| nd-bac-014 | 厌氧避难（stub） | 2.4 | 0.8 深水/沉积 | bac | stub | `stubs/nd-bac-014-anaerobe.md` |
+| ch006 | 氧气是毒 · 伊辛 | 2.4 | 0.8 深水/沉积 | bac | final | `../chapters/final/ch006-oxygen-poison.md` |
+| nd-bac-014 | 厌氧避难（stub→ch006） | 2.4 | 0.8 深水/沉积 | bac | stub | `stubs/nd-bac-014-anaerobe.md` |
 | ev-goe | 大氧化事件 | 2.4 | 5.0 全球海洋大气 | bac | event | `events/ev-goe.md` |
 | ch006-euk | 真核枢纽（预留） | 2.0 | 4.0 | euk | planned | — |
 | hub-eukarya | 真核辐射 | 1.8 | 4.0 | euk | hub | `hubs/hub-eukarya.md` |
@@ -50,7 +51,7 @@ S 生境
  4 |    ch004·····ch005 · hub-eukarya · hub-cambrian
  3 |  ch003····
  2 |ch001
- 1 |   hub-luca    nd-bac-014
+ 1 |   hub-luca    ch006 / nd-bac-014
  0 |________|________|________|________|________|__→ 更近今
      4.0Ga   2.4Ga    1.8      0.54     0.066     T
 ```

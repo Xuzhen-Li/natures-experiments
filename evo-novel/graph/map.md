@@ -10,8 +10,10 @@ graph TD
     HUB -->|fork 细菌主线| CH003[ch003 扩散 stub]
     CH003 -->|descent| CH004[ch004 光合前奏 stub]
     CH004 -->|descent| CH005[ch005 氧气是毒药 图拉<br/>产氧光合 bac]
+    CH005 -->|descent| CH006[ch006 氧气是毒 伊辛<br/>厌氧避难 bac]
     CH005 -.->|branch 同事件另一视角| ND014[nd-bac-014 厌氧避难 stub]
     CH005 -.->|shared-event| GOE[[ev-goe 大氧化事件]]
+    CH006 -.->|shared-event| GOE
     ND014 -.->|shared-event| GOE
     CH005 -.->|foreshadow 内共生伏笔| EUKPRE[ch006-euk 预留]
     EUKPRE -->|descent| HUBEUK{{hub-eukarya 真核辐射}}
@@ -35,7 +37,7 @@ graph TD
     classDef event fill:#fde2e2,stroke:#d94a4a;
     classDef stub fill:#f5f5f5,stroke:#999,stroke-dasharray: 4 4;
     class CH001 tut;
-    class CH002,CH005 story;
+    class CH002,CH005,CH006 story;
     class HUB,HUBEUK,HUBCAM,HUBLAND,HUBAMN,HUBSURV,HUBMAM,HUBPRI hub;
     class CH003,CH004,ND014,EUKPRE stub;
     class GOE,SNOW,ORD,DEV,PERM,TRI,KPG,ANTH event;
