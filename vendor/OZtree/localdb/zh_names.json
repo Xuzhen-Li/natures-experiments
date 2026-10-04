@@ -2,16 +2,15 @@
   "meta": {
     "note": "OTT → zh label. Sources: taxon_intros label_zh + index.json / curated OTT.",
     "updated": "2026-08-21",
-    "count": 44,
+    "count": 45,
     "unresolved": [
       "archaea",
+      "dinosauria",
       "pinophyta",
       "proteobacteria",
       "firmicutes",
       "crustacea",
       "rhodophyta",
-      "angiospermae",
-      "osteichthyes",
       "radiolaria"
     ]
   },
@@ -33,11 +32,10 @@
     "641033": "刺胞动物",
     "67819": "海绵",
     "229562": "四足类",
-    "229558": "羊膜类",
-    "90215": "恐龙",
+    "229560": "羊膜类",
     "913935": "灵长类",
     "770315": "智人",
-    "877769": "蓝细菌",
+    "225495": "蓝细菌",
     "56610": "陆地植物",
     "332573": "后鞭毛生物",
     "202765": "领鞭毛虫",
@@ -58,7 +56,9 @@
     "111438": "缓步类",
     "936399": "有孔虫",
     "979501": "绿藻",
+    "99252": "开花植物",
     "568991": "六足类",
+    "114654": "硬骨鱼",
     "664970": "灰藻"
   }
 }

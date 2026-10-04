@@ -44,6 +44,9 @@ assert.strictEqual(R.originMaForIntro("fungi", periods), 950);
 assert.ok(!R.isFutureClade(intro("fungi", "ordovician"), 900, periods), "fungi live at 900 Ma");
 assert.strictEqual(R.originMaForIntro("opisthokonta", periods), 1350);
 assert.ok(R.isFutureClade(intro("opisthokonta", "statherian"), 1500, periods), "opisthokonta future at 1500 Ma");
+var opisMsg = R.futureCladeMessage(intro("opisthokonta", "statherian"), 1500, periods);
+assert.ok(opisMsg && opisMsg.indexOf("延展纪") >= 0, "period containing 1350 Ma: " + opisMsg);
+assert.ok(opisMsg.indexOf("固结纪") < 0, "do not name period_hint when origin is on the spine: " + opisMsg);
 
 var pin = row("pinophyta");
 assert.ok(pin && pin.origin_ma == null, "pinophyta spine origin stays null");
@@ -57,6 +60,15 @@ assert.strictEqual(
 );
 assert.ok(R.isFutureClade(intro("pinophyta", "permian"), permian.from_ma + 1, periods));
 assert.ok(!R.isFutureClade(intro("pinophyta", "permian"), permian.from_ma, periods));
+var pinMsg = R.futureCladeMessage(intro("pinophyta", "permian"), permian.from_ma + 1, periods);
+assert.ok(pinMsg && pinMsg.indexOf(permian.name_zh) >= 0, "null spine origin keeps period_hint: " + pinMsg);
+var skewed = [
+  { id: "wide", name_zh: "宽纪", from_ma: 400, to_ma: 0 },
+  { id: "permian", name_zh: "二叠纪", from_ma: permian.from_ma, to_ma: 0 }
+];
+var hintMsg = R.futureCladeMessage(intro("pinophyta", "permian"), permian.from_ma + 1, skewed);
+assert.ok(hintMsg && hintMsg.indexOf("二叠纪") >= 0, hintMsg);
+assert.ok(hintMsg.indexOf("宽纪") < 0, "hint path must not use the period that merely contains the hint start: " + hintMsg);
 
 var bySpine = {};
 spine.forEach(function (r) { bySpine[r.key] = r; });

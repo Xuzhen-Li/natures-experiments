@@ -47,11 +47,13 @@
       "canon_ref": "../canon/life-history.md#origin-of-life",
       "card_zh": "冥古宙末：岩浆冷却、分子在热液与潮汐带试探复制。教程章——学会读故事如何嵌进地质时间，并随时跳到「探索生命史」看当时地球。",
       "card_en": "Late Hadean: cooling magma, molecules testing replication. Tutorial—learn how story sits in deep time, and jump to deeptime for that Earth.",
-      "period_id": "hadean",
+      "scene_ma": 4000,
+      "pov_clade": "biota",
+      "period_id": "eoarchean",
       "scientific_name": "Biota",
       "ott": 93302,
       "oz_pinpoint": "@Biota=93302",
-      "ott_source": "curated"
+      "ott_source": "spine"
     },
     {
       "id": "ch002",
@@ -66,11 +68,13 @@
       "canon_ref": "../canon/life-history.md#luca",
       "card_zh": "约 3.75 Ga：热液口边，恩基的化学饥荒。第一篇正式故事——资源天花板如何逼出代谢创新；对应古太古代前后的微生物世界。",
       "card_en": "~3.75 Ga: chemotroph famine at a vent, Enki’s POV. First full story—resource ceilings force metabolic invention; Paleoarchean microbial world.",
+      "scene_ma": 3750,
+      "pov_clade": "biota",
       "period_id": "eoarchean",
-      "scientific_name": "Bacteria",
-      "ott": 844192,
-      "oz_pinpoint": "@Bacteria=844192",
-      "ott_source": "curated"
+      "scientific_name": "Biota",
+      "ott": 93302,
+      "oz_pinpoint": "@Biota=93302",
+      "ott_source": "spine"
     },
     {
       "id": "hub-luca",
@@ -103,11 +107,13 @@
       "status": "final",
       "card_zh": "约 3.5 Ga：喷口封死，乌尔这一支把黏液铺成席。活着从一条缝变成一张湿的界面。",
       "card_en": "~3.5 Ga: the vent seals; Ur’s line spreads as a microbial mat. Life moves from a crack to a wet interface.",
+      "scene_ma": 3500,
+      "pov_clade": "bacteria",
       "period_id": "paleoarchean",
       "scientific_name": "Bacteria",
       "ott": 844192,
       "oz_pinpoint": "@Bacteria=844192",
-      "ott_source": "curated"
+      "ott_source": "spine"
     },
     {
       "id": "ch004",
@@ -121,11 +127,13 @@
       "status": "final",
       "card_zh": "约 2.8 Ga：席外沿，安努用硫化氢补电子，光变成粮食。还不劈水，还不放氧。",
       "card_en": "~2.8 Ga: at the mat edge, Anu replaces electrons with hydrogen sulfide. Light becomes food. Water is not split; oxygen is not a product.",
-      "period_id": "mesoarchean",
-      "scientific_name": "Cyanobacteria",
-      "ott": 877769,
-      "oz_pinpoint": "@Cyanobacteria=877769",
-      "ott_source": "curated"
+      "scene_ma": 2800,
+      "pov_clade": "bacteria",
+      "period_id": "neoarchean",
+      "scientific_name": "Bacteria",
+      "ott": 844192,
+      "oz_pinpoint": "@Bacteria=844192",
+      "ott_source": "spine"
     },
     {
       "id": "ch005",
@@ -140,11 +148,13 @@
       "canon_ref": "../canon/life-history.md#ev-goe",
       "card_zh": "大氧化余波：对厌氧者，氧气是毒药。图拉视角——同一场革命，有人窒息，有人趁乱扩张。",
       "card_en": "GOE aftermath: oxygen as poison to anaerobes. Tula’s POV—same revolution, some choke, some expand.",
+      "scene_ma": 2400,
+      "pov_clade": "bacteria",
       "period_id": "siderian",
       "scientific_name": "Bacteria",
       "ott": 844192,
       "oz_pinpoint": "@Bacteria=844192",
-      "ott_source": "curated"
+      "ott_source": "spine"
     },
     {
       "id": "ch006",
@@ -158,11 +168,13 @@
       "status": "final",
       "card_zh": "约 2.4 Ga：同一场氧革命，伊辛退进深泥。浅滩亮了。亮的地方不能活。",
       "card_en": "~2.4 Ga: same oxygen revolution; Isin’s line retreats into still mud. The shallows light up. Light is unsurvivable.",
+      "scene_ma": 2400,
+      "pov_clade": "bacteria",
       "period_id": "siderian",
       "scientific_name": "Bacteria",
       "ott": 844192,
       "oz_pinpoint": "@Bacteria=844192",
-      "ott_source": "curated"
+      "ott_source": "spine"
     },
     {
       "id": "nd-bac-014",
@@ -177,11 +189,13 @@
       "branch": "bacteria_anaerobic",
       "card_zh": "支线：厌氧避难。正文见 ch006 · 伊辛——同一场氧革命，存活不是胜利叙事。",
       "card_en": "Side branch: anaerobic refuge. Story in ch006 · Isin—same revolution; survival is not the victory story.",
+      "scene_ma": 2400,
+      "pov_clade": "bacteria",
       "period_id": "siderian",
       "scientific_name": "Bacteria",
       "ott": 844192,
       "oz_pinpoint": "@Bacteria=844192",
-      "ott_source": "curated"
+      "ott_source": "spine"
     },
     {
       "id": "ev-goe",
@@ -215,11 +229,13 @@
       "canon_ref": "../canon/life-history.md",
       "card_zh": "预留：真核枢纽章（内共生伏笔）。路径未写——先占位，再连到真核辐射枢纽。",
       "card_en": "Planned: eukaryote hub chapter (endosymbiosis foreshadow). No path yet—placeholder into the eukarya radiation hub.",
+      "scene_ma": 2000,
+      "pov_clade": "euk",
       "period_id": "orosirian",
       "scientific_name": "Eukaryota",
       "ott": 304358,
       "oz_pinpoint": "@Eukaryota=304358",
-      "ott_source": "curated"
+      "ott_source": "spine"
     },
     {
       "id": "hub-eukarya",

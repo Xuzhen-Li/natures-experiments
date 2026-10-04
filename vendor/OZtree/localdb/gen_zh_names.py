@@ -9,6 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 INTROS = os.path.join(ROOT, "vendor", "OZtree", "taxon_intros.json")
 INDEX = os.path.join(ROOT, "evo-novel", "graph", "index.json")
+SPINE = os.path.join(ROOT, "evo-novel", "graph", "web", "data", "clade_spine.json")
 OUT = os.path.join(HERE, "zh_names.json")
 
 # Same table as resolve_story_otts.CURATED_OTT — keep in sync.
@@ -71,12 +72,36 @@ def index_otts() -> dict[str, int]:
     return out
 
 
+def spine_otts() -> dict[str, int | None]:
+    """Spine key and sci_name → ott. Null means the spine owns the name and index must not fill it."""
+    with open(SPINE, encoding="utf-8") as f:
+        rows = json.load(f)
+    out: dict[str, int | None] = {}
+    for row in rows:
+        ott = row.get("ott")
+        value = int(ott) if ott else None
+        for raw in (row.get("key"), row.get("sci_name")):
+            name = (raw or "").strip().lower()
+            if name:
+                out[name] = value
+    return out
+
+
 def main() -> int:
     intros = json.load(open(INTROS, encoding="utf-8"))["by_name"]
     want = {k: rec["label_zh"] for k, rec in intros.items() if rec.get("label_zh")}
+    spine = spine_otts()
     otts = {}
     otts.update(CURATED_OTT)
-    otts.update(index_otts())
+    for name, ott in index_otts().items():
+        if name in spine:
+            continue
+        otts[name] = ott
+    for name, ott in spine.items():
+        if ott:
+            otts[name] = ott
+        else:
+            otts.pop(name, None)
 
     by_ott = {}
     unresolved = []

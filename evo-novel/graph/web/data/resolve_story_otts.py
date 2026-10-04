@@ -101,6 +101,9 @@ def main() -> int:
         data = json.load(f)
     failed = []
     for n in data["nodes"]:
+        # place_chapters.py owns ott for nodes that author pov_clade (including null).
+        if "pov_clade" in n:
+            continue
         name = (n.get("scientific_name") or "").strip()
         ott, src = resolve_one(name)
         if ott is None:

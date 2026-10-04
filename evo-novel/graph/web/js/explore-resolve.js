@@ -143,14 +143,32 @@
     return cursorMa > origin;
   }
 
+  /** Period whose from_ma >= ma > to_ma, or null. */
+  function periodContainingMa(periods, ma) {
+    if (ma == null || !periods) return null;
+    for (var i = 0; i < periods.length; i++) {
+      var p = periods[i];
+      if (typeof p.from_ma !== "number" || typeof p.to_ma !== "number") continue;
+      if (p.from_ma >= ma && ma > p.to_ma) return p;
+    }
+    return null;
+  }
+
   function futureCladeMessage(intro, cursorMa, periods) {
     if (!isFutureClade(intro, cursorMa, periods)) return null;
     var hint = intro.period_hint;
+    var row = spineRowFor(introSpineKey(intro));
+    var fromSpine = !!(row && row.origin_ma != null);
     var when = hint;
-    (periods || []).some(function (x) {
-      if (x.id === hint) { when = x.name_zh || hint; return true; }
-      return false;
-    });
+    if (fromSpine) {
+      var holder = periodContainingMa(periods, row.origin_ma);
+      when = holder ? (holder.name_zh || holder.id) : (row.origin_ma + " Ma");
+    } else {
+      (periods || []).some(function (x) {
+        if (x.id === hint) { when = x.name_zh || hint; return true; }
+        return false;
+      });
+    }
     var lab = introLabel(intro, "") || "此支系";
     return "此支系尚未出现（" + lab + "），拨到" + when + "再来。";
   }

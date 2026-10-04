@@ -315,7 +315,7 @@
       return;
     }
     el.innerHTML = nodes.map(function (n) {
-      var fly = (n.ott && !n.unresolved)
+      var fly = (n.ott && !n.unresolved && n.status !== "planned")
         ? '<button type="button" data-fly-ott="' + esc(n.ott) + '" data-fly-pp="' +
           esc(n.oz_pinpoint || "") + '" data-fly-name="' + esc(n.scientific_name || "") +
           '">飞到树上</button>'
