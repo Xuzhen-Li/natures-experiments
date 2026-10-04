@@ -27,5 +27,5 @@ canon_ref: ../canon/life-history.md#ev-kpg
   trade-off：夜行遗产 / 体型辐射
 - ➡️ **其他幸存** → `nd-other-survive` stub 🚧  
   trade-off：鳄鱼/龟/植物等库存支线
-- 🔁 **回看** → [ev-kpg](../events/ev-kpg.md) · [START](../START.md)
+- 🔁 **回看** → [ev-kpg](../events/ev-kpg.md) · [START](../../../research/attic/START.md)
 - 🗺️ [2D](../map.md) · [3D](../viewer/spacetime-3d.html)

@@ -27,4 +27,4 @@ canon_ref: ../canon/life-history.md#ev-permian
 - OpenStax Biology 2e; classic end-Permian reviews
 - Siberian Traps / anoxia mechanisms — chapter claims need DOI
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)

@@ -27,4 +27,4 @@ canon_ref: ../canon/life-history.md#ev-ordovician
 - Classic big-five mass extinction framework（教材级）
 - OpenStax Biology 2e; Understanding Evolution
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)

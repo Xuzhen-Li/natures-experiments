@@ -119,6 +119,6 @@ path: evo-novel/chapters/final/ch002-first-famine.md
 ## 🧭 选择下一步
 
 - ➡️ **到达 LUCA 分岔** → [hub-luca](../../graph/hubs/hub-luca.md)
-- ➡️ 经枢纽后 **细菌主线 · 扩散** → [ch003 stub](../../graph/stubs/ch003-diffusion.md) → [ch005 大氧化](ch005-goe.md)
+- ➡️ 经枢纽后 **细菌主线 · 扩散** → [ch003 stub](ch003-diffusion.md) → [ch005 大氧化](ch005-goe.md)
 - 🌿 厌氧支线在 **GOE 之后**才开：见 [nd-bac-014](../../graph/stubs/nd-bac-014-anaerobe.md)（同事件另一视角）
-- 🗺️ [系统发育图](../../graph/map.md) · [3D 时空](../../graph/viewer/spacetime-3d.html) · [START](../../graph/START.md)
+- 🗺️ [系统发育图](../../graph/map.md) · [3D 时空](../../graph/viewer/spacetime-3d.html) · [START](../../../research/attic/START.md)

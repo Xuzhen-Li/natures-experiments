@@ -297,8 +297,8 @@ python3 -m unittest discover -s . -p 'test_art*.py'
 | Doc | Relation |
 |-----|----------|
 | [`PRODUCT.md`](../PRODUCT.md) | 产品入口 `app.html`；本设计服务其视觉层 |
-| [`fable5-poe-network-atlas-design.md`](fable5-poe-network-atlas-design.md) | 阅读壳交互；本设计只负责像素资产 |
-| [`fable5-pixel-canon-enrich-design.md`](fable5-pixel-canon-enrich-design.md) | 旧台账页；**不**再作为主阅读壳美术规范 |
+| [`fable5-poe-network-atlas-design.md`](attic/fable5-poe-network-atlas-design.md) | 阅读壳交互；本设计只负责像素资产 |
+| [`fable5-pixel-canon-enrich-design.md`](attic/fable5-pixel-canon-enrich-design.md) | 旧台账页；**不**再作为主阅读壳美术规范 |
 | `data/gen_pixel_art.py` | 现状实现；Phase A 起降级为 wrapper |
 
 ---

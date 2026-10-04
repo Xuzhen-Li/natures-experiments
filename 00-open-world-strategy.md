@@ -6,7 +6,7 @@
 
 ## 一句话
 
-**EVO = 可探索的生命之树开放世界**：分子新手村入场 → 系统发育树选线 → 横向网（HGT/内共生/协同）→ 共享大事件多视角重玩。
+**库存图层：** 生命之树选线（分子新手村 → 系统发育树选线 → 横向网 → 共享大事件）。读者默认入口是 [`explore.html`](evo-novel/graph/web/explore.html)；小说是旁白，定稿 ch002–ch006。
 
 ## 为什么「开放世界」讨人喜欢（要保留的体验）
 
@@ -22,7 +22,7 @@
 ## 与线性大纲的关系
 
 ```
-开放世界体验（产品主叙事）
+开放世界体验（库存图层；默认入口是 explore.html）
         ↑ 图层
 graph / next-node / BranchPlanner …
         ↑ remap
@@ -32,15 +32,15 @@ OA 书 + biology-sites + 本地 F&H PDF（只读）
 ```
 
 - **内容生产**：仍可按卷写；写入时带 graph frontmatter。
-- **读者默认路径**：`START.md`（新手村）而非 ch001→ch1000 强制顺序。
+- **读者默认路径**：`explore.html`。小说是旁白；定稿 ch002–ch006，不是 ch001→ch1000 强制顺序。
 - **权威设计**：[`research/fable5-network-tree-design.md`](../research/fable5-network-tree-design.md)
 
 ## 落地优先级（建议）
 
 1. **信源层**（本轮）— `references/oa-library.md` + `biology-sites.md` + 公版书下载  
-2. **图层脚手架** — `graph/START.md` / `map.md` / `index.json` + 三新角色（待「按网状方案落地」）  
+2. **图层脚手架** — graph 层已在（`map.md` / `index.json`），作库存；START 入口已退役  
 3. **新手村 3–5 节点可玩环** — 教学选择 → LUCA hub  
-4. **把 ch002 / ch005 挂上网** — 零改名  
+4. **定稿 ch002–ch006** — 下一章 ch007  
 5. **再扩支线** — 细菌/古菌/真核干道
 
 ## 明确不做（防范围爆炸）

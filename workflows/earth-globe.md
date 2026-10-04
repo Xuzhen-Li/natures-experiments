@@ -99,7 +99,7 @@ python3 -c "import json;d=json.load(open('earth_state.json'));print(len(d['perio
 - 树面板标注：现存谱系树画不出已灭绝支系。
 
 ### Phase U1 — 产品收口：废弃 PoE/ICS 顶栏（已完成，2026-07-23）
-设计：[`research/fable5-deeptime-unify-design.md`](../research/fable5-deeptime-unify-design.md)。
+设计：[`research/attic/fable5-deeptime-unify-design.md`](../research/attic/fable5-deeptime-unify-design.md)。
 `app.html`（现 [`attic/app.html`](../evo-novel/graph/web/attic/app.html)）顶栏只留 首页 / 读故事 / 探索生命史；`#tree|#earth|#overview` 软跳 `#deeptime`；
 冷启动不再加载 `poe-*.js` / `earth-viewer.js`（文件仍留盘作 legacy）。
 

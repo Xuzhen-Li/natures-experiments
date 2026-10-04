@@ -28,4 +28,4 @@ canon_ref: ../canon/life-history.md#ev-goe
 - F&H Ch.17；OpenStax Biology 2e Evolutionary Processes
 - 科普节奏可参考 [BioLogos Evolution Basics](https://biologos.org/series/evolution-basics)（只取科学机制）
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md)

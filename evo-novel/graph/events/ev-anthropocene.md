@@ -29,4 +29,4 @@ confidence: 待确认
 - OpenStax / UE on human impacts & extinction rates
 - Chapter claims need specific DOI for rates / start GSSP proposals
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)

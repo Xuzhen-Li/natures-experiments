@@ -5,13 +5,13 @@
 
 ## 目标
 
-- 建成可探索的进化开放世界（选线 + 跨支线联系）
+- 现网产品是科学探索页（OneZoom 生命树 × 小地球）；小说是旁白
 - 用科学门禁保证科普深度；信源用合法 OA / 公版书 + 分级科普站
 - Auto 执行写作；Fable 5 负责设计规格
 
 ## 状态
 
-- 线性技能包已落地；Ch.002 / Ch.005 定稿；游标 `ch003`
+- 定稿 ch002–ch006；下一章 ch007；ch001 仍是蓝图
 - ~1000 章大纲已建（remap 基底）
 - **探索壳已落地**（`explore.html` · OneZoom × 小地球）；网状小说图层仍是库存
 - 合法书库索引 + 科普网站索引已建（`references/`）
@@ -39,7 +39,7 @@ python3 serve_evo.py --port 8790 --offline
 | 科普网站 | [references/biology-sites.md](references/biology-sites.md) |
 | 章表大纲 | [evo-novel/outline/00-series-outline.md](evo-novel/outline/00-series-outline.md) |
 
-触发：「写下一章」→ 线性循环；「按网状方案落地」→ 建 `graph/` 与 next-node。
+触发：「写下一章」→ 线性循环；「按网状方案落地」→ graph 层已在，作库存。
 
 ## 运行方式
 
@@ -70,8 +70,8 @@ python3 serve_evo.py --port 8790 --offline
 ## 下一步
 
 1. 本机运行 `bash references/fetch-oa-books.sh`，并浏览器下载 OpenStax Biology 2e PDF
-2. 「按网状方案落地」→ 新手村可玩环
-3. 补 Ch.001 / Ch.003–004，并挂上 graph 边
+2. 网状 graph 层已在，作库存
+3. ch003 / ch004 已定稿；下一章是 ch007
 4. 平台选择与首发（可选）
 5. （可选）宣传试片已退役：[`evo-novel/graph/web/attic/promo-scroll-world/`](evo-novel/graph/web/attic/promo-scroll-world/)（retired 2026-08-21）
 

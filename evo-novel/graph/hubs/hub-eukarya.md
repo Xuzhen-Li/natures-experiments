@@ -28,5 +28,5 @@ canon_ref: ../canon/tree-of-life.md
 - ➡️ **动物支（metazoa）** → `nd-metazoa-001` stub 🚧  
   trade-off：运动与吞噬 / 通向 [hub-cambrian](hub-cambrian.md)
 - ℹ️ **拓扑争议** → [canon/tree-of-life](../../canon/tree-of-life.md)：三域 vs 二域（Asgard）`confidence: 待确认`
-- 🔁 **回看** → [ev-goe](../events/ev-goe.md) · [START](../START.md)
+- 🔁 **回看** → [ev-goe](../events/ev-goe.md) · [START](../../../research/attic/START.md)
 - 🗺️ [2D](../map.md) · [3D](../viewer/spacetime-3d.html) · [坐标](../spacetime-map.md)

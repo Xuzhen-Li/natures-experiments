@@ -1,5 +1,7 @@
 # EVO 进化史诗 — 无限连载总纲
 
+> 已被取代：章节与卷图以 [00-series-outline.md](outline/00-series-outline.md) 为准（11 卷、仅 Mode C）。本文件是早期提案，仅存档。
+
 > 基于 Freeman & Herron《Evolutionary Analysis》20 章体系
 > 46 亿年时间线 · 万亿物种 · 五次大灭绝 · 无限卷
 

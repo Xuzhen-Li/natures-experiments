@@ -6,7 +6,7 @@
 
 | 主题 | 路径 |
 |------|------|
-| 总纲 / 卷图 / 章配方 | [../00-master-plan.md](../00-master-plan.md) |
+| 章节与卷图（仅 Mode C） | [../outline/00-series-outline.md](../outline/00-series-outline.md) |
 | **全书章表 (~1000章)** | [../outline/00-series-outline.md](../outline/00-series-outline.md) |
 | 进化即系统 | [../world/evolution-as-system.md](../world/evolution-as-system.md) |
 | 故事弧线 | [../arcs/story-arcs.md](../arcs/story-arcs.md) |

@@ -28,4 +28,4 @@ canon_ref: ../canon/life-history.md#ev-kpg
 - Alvarez et al. 1980 *Science* https://doi.org/10.1126/science.208.4448.1095
 - Deccan Traps contribution weight `[待确认]` — state both when writing chapters
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)

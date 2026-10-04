@@ -24,5 +24,5 @@ canon_ref: ../canon/life-history.md
   trade-off：森林专化 / 与人族分道
 - ➡️ **人族（→Homo）· 主线** → `nd-hominin-001` stub 🚧  
   trade-off：两足与脑容量 / 通向 [ev-anthropocene](../events/ev-anthropocene.md)
-- 🔁 **回看** → [hub-mammal-radiation](hub-mammal-radiation.md) · [START](../START.md)
+- 🔁 **回看** → [hub-mammal-radiation](hub-mammal-radiation.md) · [START](../../../research/attic/START.md)
 - 🗺️ [2D](../map.md) · [3D](../viewer/spacetime-3d.html)

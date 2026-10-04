@@ -26,4 +26,4 @@ canon_ref: ../canon/life-history.md#ev-triassic
 - ICS Triassic–Jurassic boundary ~201.4 Ma
 - OpenStax; CAMP volcanism literature (chapter-level DOI)
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)

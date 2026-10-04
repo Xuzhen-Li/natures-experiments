@@ -24,12 +24,11 @@ last_settle:
 graph:
   enabled: true
   index: evo-novel/graph/index.json
-  entry: evo-novel/graph/START.md
-  viewer_3d: evo-novel/graph/viewer/spacetime-3d.html
+  entry: evo-novel/graph/web/explore.html
   active_node: ch006
   primary_path: [ch001, ch002, hub-luca, ch003, ch004, ch005, ch006]
   open_hubs: [hub-luca]
-  next_stub_to_write: nd-bac-014
+  # nd-bac-014 prose became ch006; next chapter is ch007 (see next_chapter)
   nodes_final: [ch002, ch003, ch004, ch005, ch006]
   nodes_stub: [nd-bac-014]
   events: [ev-goe]

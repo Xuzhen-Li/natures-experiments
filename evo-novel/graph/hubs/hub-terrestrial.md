@@ -27,5 +27,5 @@ canon_ref: ../canon/earth-history.md
   trade-off：书肺/气管 / 体型天花板
 - ➡️ **四足登陆（tetrapoda）** → `nd-tetrapoda-land` stub 🚧  
   trade-off：肢与颈 / 通向 [hub-amniota](hub-amniota.md) 与 [ev-devonian](../events/ev-devonian.md)
-- 🔁 **回看** → [hub-cambrian](hub-cambrian.md) · [START](../START.md)
+- 🔁 **回看** → [hub-cambrian](hub-cambrian.md) · [START](../../../research/attic/START.md)
 - 🗺️ [2D](../map.md) · [3D](../viewer/spacetime-3d.html)

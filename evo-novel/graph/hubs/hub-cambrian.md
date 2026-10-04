@@ -28,5 +28,5 @@ canon_ref: ../canon/life-history.md
 - ➡️ **其他门类** → `nd-metazoa-other` stub 🚧  
   trade-off：多样性库存 / 多数支线远期 stub
 - ℹ️ **基底争议** → 海绵 vs 栉水母 `[待确认]` · [tree-of-life](../../canon/tree-of-life.md)
-- 🔁 **回看** → [hub-eukarya](hub-eukarya.md) · [START](../START.md)
+- 🔁 **回看** → [hub-eukarya](hub-eukarya.md) · [START](../../../research/attic/START.md)
 - 🗺️ [2D](../map.md) · [3D](../viewer/spacetime-3d.html)

@@ -1,5 +1,7 @@
 # 时空地图 — Time × Space × Clade
 
+> 3D 页 spacetime-3d.html 已退役；本表仅作 T×S×C 坐标库存。
+
 > **English Summary:** 3-axis map for the network novel. **T** = time before present (Ga); **S** = habitat / space niche; **C** = phylogenetic lane (clade). Interactive 3D: [viewer/spacetime-3d.html](viewer/spacetime-3d.html). Web shell: [web/index.html](web/index.html).
 
 ## 坐标约定

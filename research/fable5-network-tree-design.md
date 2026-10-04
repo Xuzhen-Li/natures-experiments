@@ -11,7 +11,7 @@ source_quality: A
 # Fable 5 Network-Tree Design — EVO 系统发育网状连载
 
 > **CN 标题**：EVO 进化史诗 · 系统发育树网状（网文式选线）连载设计
-> **角色**：本文件是 *设计文档*（design-only）。Auto 模型据此落地 `graph/`、章节 frontmatter、新增角色/工作流。**本文件不实现任何图文件、不写章节正文**（只在 §11 给短选择卡样例）。不改 `research/fable5-network-tree-brief.md`。
+> **角色**：本文件是 *设计文档*（design-only）。Auto 模型据此落地 `graph/`、章节 frontmatter、新增角色/工作流。**本文件不实现任何图文件、不写章节正文**（只在 §11 给短选择卡样例）。不改 `research/attic/fable5-network-tree-brief.md`。
 > **关系**：本文件 **扩展** [`fable5-workflow-design.md`](fable5-workflow-design.md)（下称"线性设计"）。线性设计的 8 角色 + 5 工作流 + truth 五表 + 双门禁 **全部保留**；本文件只叠加"图层（graph layer）"：数据模型、拓扑、remap、3 个新角色、next-node 循环。冲突时以本文件的图层规则为准，其余以线性设计为准。
 
 ---

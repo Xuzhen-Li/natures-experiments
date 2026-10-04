@@ -28,4 +28,4 @@ canon_ref: ../canon/life-history.md#ev-snowball
 - OpenStax Biology 2e Evolutionary Processes
 - 年代区间见 [canon/life-history](../../canon/life-history.md)
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)
