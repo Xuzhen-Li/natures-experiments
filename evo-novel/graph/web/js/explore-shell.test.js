@@ -202,6 +202,11 @@ var layerHtml = Shell.layerCluesHtml(fakeLayers);
 assert.strictEqual((layerHtml.match(/<li>/g) || []).length, 3, "layer list N items");
 assert.ok(layerHtml.indexOf("这一纪的线索") >= 0, "layer heading");
 assert.ok(layerHtml.indexOf("首现") >= 0 && layerHtml.indexOf("事件") >= 0 && layerHtml.indexOf("环境") >= 0, "kind labels");
+var lifeHtml = Shell.layerCluesHtml([{ text: "光合", kind: "life" }]);
+assert.ok(lifeHtml.indexOf('class="layer-kind">生物<') >= 0, "life kind label");
+var unkHtml = Shell.layerCluesHtml([{ text: "别的", kind: "mystery" }]);
+assert.ok(unkHtml.indexOf("layer-kind") < 0, "unknown kind has no label");
+assert.ok(unkHtml.indexOf("别的") >= 0, "unknown kind keeps text");
 assert.ok(layerHtml.indexOf('href="https://example.org/e"') >= 0, "layer source url");
 assert.ok(layerHtml.indexOf('rel="noopener"') >= 0, "layer source rel");
 assert.ok(layerHtml.indexOf("<script>") < 0, "layer text escaped");
@@ -260,7 +265,26 @@ var extHtml = Shell.extinctionLineHtml({
 });
 assert.ok(extHtml.indexOf("奥陶纪末大灭绝：属损失 ~49–57%，种损失 ~85–86%") >= 0, "extinction line");
 assert.ok(extHtml.indexOf("Stanley 2016") >= 0, "extinction source");
+assert.ok(extHtml.indexOf("更多见来源") < 0, "short single citation stays whole");
 assert.strictEqual(Shell.extinctionLineHtml({}), "", "no extinction line");
+var longCite = "Wikipedia, 'Extinction event' (aggregates Stanley 2016 PNAS doi:10.1073/pnas.1613094113 + primary lit.) — en.wikipedia.org/wiki/Extinction_event";
+var longSrc = longCite + "；U.S. National Park Service, 'Mass Extinctions Through Geologic Time'";
+var extLong = Shell.extinctionLineHtml({
+  extinction: {
+    name_zh: "奥陶纪末大灭绝",
+    genus_loss_pct: "~49–57%",
+    species_loss_pct: "~85–86%",
+    source: longSrc
+  }
+});
+assert.ok(longCite.length > 60, "fixture citation is long");
+assert.ok(extLong.indexOf(longCite.slice(0, 60) + "…") >= 0, "first citation truncated");
+assert.ok(extLong.indexOf(longCite) < 0, "full first citation not in the sheet line");
+assert.ok(extLong.indexOf("National Park") < 0, "later citations hidden on the line");
+assert.ok(extLong.indexOf("（更多见来源）") >= 0, "more-sources hint");
+var extFull = Shell.extinctionSourceFullHtml(longSrc);
+assert.ok(extFull.indexOf(longCite) >= 0 && extFull.indexOf("National Park") >= 0, "来源 tab keeps the full list");
+assert.ok(extFull.indexOf("<br>") >= 0, "full list is one citation per line");
 
 var fakePeriod = {
   id: "x",
@@ -290,5 +314,16 @@ var dupProse = Shell.periodProseHtml({
 }, [], R);
 assert.ok(dupProse.indexOf("<p>重复导语</p>") < 0, "duplicate lead paragraph dropped");
 assert.ok(dupProse.indexOf("重复导语在正文里") >= 0, "essay kept after dropping lead");
+
+var toast = Shell.openExtinctionToast("ordovician");
+assert.strictEqual(toast.open, true);
+assert.strictEqual(toast.periodId, "ordovician");
+var toastStay = Shell.nextExtinctionToast(toast, "ordovician");
+assert.strictEqual(toastStay.open, true, "same period keeps the toast");
+var toastLeave = Shell.nextExtinctionToast(toast, "silurian");
+assert.strictEqual(toastLeave.open, false, "other period closes the toast");
+assert.strictEqual(toastLeave.periodId, null);
+assert.strictEqual(Shell.nextExtinctionToast({ periodId: null, open: false }, "jurassic").open, false, "closed toast stays closed");
+assert.strictEqual(Shell.openExtinctionToast("").open, false);
 
 console.log("ok — explore-shell resolve + text nav");

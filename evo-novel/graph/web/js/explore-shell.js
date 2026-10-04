@@ -14,7 +14,8 @@
   var LAYER_KIND = {
     first_appearance: "首现",
     event: "事件",
-    environment: "环境"
+    environment: "环境",
+    life: "生物"
   };
 
   function layerSourceHtml(item) {
@@ -43,11 +44,45 @@
       lis + "</ul></section>";
   }
 
+  function extinctionCitations(source) {
+    return String(source || "").split("；").map(function (s) { return s.trim(); }).filter(Boolean);
+  }
+
+  /** Sheet line: first citation, ~60 chars, plus a pointer at the 来源 tab. */
+  function compactExtinctionSource(source) {
+    var cites = extinctionCitations(source);
+    if (!cites.length) return "";
+    var first = cites[0];
+    var truncated = first.length > 60;
+    var shown = truncated ? first.slice(0, 60) + "…" : first;
+    var hint = (truncated || cites.length > 1) ? "（更多见来源）" : "";
+    return esc(shown) + hint;
+  }
+
+  function extinctionSourceFullHtml(source) {
+    return extinctionCitations(source).map(function (c) { return esc(c); }).join("<br>");
+  }
+
+  function openExtinctionToast(periodId) {
+    return periodId ? { periodId: periodId, open: true } : { periodId: null, open: false };
+  }
+
+  /** Close when the clock leaves the period that opened the toast. */
+  function nextExtinctionToast(toast, periodId) {
+    if (toast && toast.open && toast.periodId && toast.periodId !== periodId) {
+      return { periodId: null, open: false };
+    }
+    if (toast && toast.open && toast.periodId) {
+      return { periodId: toast.periodId, open: true };
+    }
+    return { periodId: null, open: false };
+  }
+
   function extinctionLineHtml(p) {
     var x = p && p.extinction;
     if (!x || !String(x.name_zh || "").trim()) return "";
     var line = esc(x.name_zh) + "：属损失 " + esc(x.genus_loss_pct) + "，种损失 " + esc(x.species_loss_pct);
-    var src = x.source ? ' <span class="src">' + esc(x.source) + "</span>" : "";
+    var src = x.source ? ' <span class="src">' + compactExtinctionSource(x.source) + "</span>" : "";
     return '<p class="ext-line">' + line + src + "</p>";
   }
 
@@ -117,6 +152,9 @@
     esc: esc,
     layerCluesHtml: layerCluesHtml,
     extinctionLineHtml: extinctionLineHtml,
+    extinctionSourceFullHtml: extinctionSourceFullHtml,
+    openExtinctionToast: openExtinctionToast,
+    nextExtinctionToast: nextExtinctionToast,
     formatLinkedSources: formatLinkedSources,
     periodBadgesHtml: periodBadgesHtml,
     dropDuplicateLead: dropDuplicateLead,
@@ -146,6 +184,7 @@
   var navCatalog = [];
   var lastTap = null;
   var sheetTab = "guide";
+  var extToast = { periodId: null, open: false };
   var entry = R.resolveExploreEntry(location.hash, location.search);
   var viewMode = "spiral";
   var timePoints = [];
@@ -176,6 +215,12 @@
 
   function onPeriodApply(p, idx, prev) {
     if (!p) return;
+    var nextToast = nextExtinctionToast(extToast, p.id);
+    if (extToast.open && !nextToast.open) {
+      var extBox = document.getElementById("extCallout");
+      if (extBox) extBox.classList.remove("show");
+    }
+    extToast = nextToast;
     scrub.value = idx;
     label.innerHTML =
       '<span class="sw" style="background:' + esc(p.band_color || "#888") + '"></span>' +
@@ -291,6 +336,8 @@
       "<h3>大灭绝 · " + esc(evt.name_zh) + "　<span class=\"ma\">" + esc(evt.ma) + " Ma</span></h3>" +
       '<div class="en">' + esc(evt.name_en) + "</div>" +
       "<p>" + esc(evt.cause_zh) + "</p>";
+    var cur = clock.getPeriod();
+    extToast = openExtinctionToast(cur && cur.id);
     box.classList.add("show");
     if (flash) { flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go"); }
   }
@@ -447,6 +494,10 @@
     var bits = ['<p class="src">' + esc(R.SITE_CAVEAT) + "</p>"];
     if (p && p.sources && p.sources.length) {
       bits.push("<h3>本纪</h3><p class=\"src\">" + formatLinkedSources(p.sources, p.sources_link, R.formatSourceHtml) + "</p>");
+    }
+    var extFull = p && p.extinction && extinctionSourceFullHtml(p.extinction.source);
+    if (extFull) {
+      bits.push("<h3>大灭绝</h3><p class=\"src\">" + extFull + "</p>");
     }
     var ecoU = R.uniqueUncertainty((p && p.ecology && p.ecology.uncertainty) || []);
     if (ecoU.length) {
@@ -639,7 +690,9 @@
     btn.onclick = function () { setTab(btn.getAttribute("data-tab")); };
   });
   document.querySelector("#extCallout .close").onclick = function () {
-    document.getElementById("extCallout").classList.remove("show");
+    var box = document.getElementById("extCallout");
+    if (box) box.classList.remove("show");
+    extToast = { periodId: null, open: false };
   };
   document.getElementById("sheetBody").addEventListener("click", function (e) {
     var t = e.target;

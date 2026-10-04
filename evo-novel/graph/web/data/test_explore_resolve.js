@@ -107,4 +107,23 @@ assert.strictEqual(fungiChips.length, 1);
 assert.strictEqual(fungiChips[0].ott, 352914);
 assert.strictEqual(fungiChips[0].pinpoint, null, "stale pinpoint is not used");
 
+var atlas = R.assembleAtlasHtml({
+  periods: [{
+    id: "triassic",
+    name_zh: "三叠纪",
+    name_en: "Triassic",
+    from_ma: 251.9,
+    to_ma: 201.4,
+    blurb_zh: "三叠纪里恐龙兴起，真菌仍在。",
+    ecology: {}
+  }],
+  intros: fake,
+  nodes: [],
+  thick: {}
+});
+assert.ok(atlas.indexOf("恐龙兴起") >= 0, "null-ott name text stays");
+assert.ok(atlas.indexOf('data-fly-name="dinosauria"') < 0, "spine ott null is not a fly link");
+assert.ok(atlas.indexOf('data-fly-name="fungi"') >= 0, "spine ott name is a fly link");
+assert.ok(atlas.indexOf('data-period="triassic"') >= 0, "period name still links");
+
 console.log("ok — explore-resolve spine origins");

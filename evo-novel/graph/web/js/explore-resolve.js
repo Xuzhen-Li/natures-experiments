@@ -268,6 +268,14 @@
       .sort(function (a, b) { return b.t.length - a.t.length; });
   }
 
+  /** Once the spine is loaded, a fly link needs that row's ott. Period links stay. */
+  function flyLinkBlocked(term) {
+    if (!term || (!term.name && term.ott == null)) return false;
+    if (!spineByKey) return false;
+    var row = spineRowFor(term.name);
+    return !row || row.ott == null;
+  }
+
   function linkifyNav(text, catalog) {
     var s = escapeHtml(text);
     if (!s || !catalog || !catalog.length) return s;
@@ -282,13 +290,21 @@
     });
     used.forEach(function (u) {
       var term = u.term;
+      var token = "\u0000" + u.i + "\u0000";
+      var plain = escapeHtml(term.t);
+      if (flyLinkBlocked(term) && !term.period) {
+        s = s.split(token).join(plain);
+        return;
+      }
       var attrs = "";
       if (term.period) attrs += " data-period=\"" + escapeHtml(term.period) + "\"";
-      if (term.name) attrs += " data-fly-name=\"" + escapeHtml(term.name) + "\"";
-      if (term.ott) attrs += " data-fly-ott=\"" + escapeHtml(term.ott) + "\"";
-      if (term.pinpoint) attrs += " data-fly-pp=\"" + escapeHtml(term.pinpoint) + "\"";
-      var html = "<button type=\"button\" class=\"navlink\"" + attrs + ">" + escapeHtml(term.t) + "</button>";
-      s = s.split("\u0000" + u.i + "\u0000").join(html);
+      if (!flyLinkBlocked(term)) {
+        if (term.name) attrs += " data-fly-name=\"" + escapeHtml(term.name) + "\"";
+        if (term.ott) attrs += " data-fly-ott=\"" + escapeHtml(term.ott) + "\"";
+        if (term.pinpoint) attrs += " data-fly-pp=\"" + escapeHtml(term.pinpoint) + "\"";
+      }
+      var html = "<button type=\"button\" class=\"navlink\"" + attrs + ">" + plain + "</button>";
+      s = s.split(token).join(html);
     });
     return s;
   }
