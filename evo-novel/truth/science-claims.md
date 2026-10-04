@@ -2,8 +2,8 @@
 
 | claim_id | chapter_id | claim | status | evidence | level | blocking | resolution |
 |----------|------------|-------|--------|----------|-------|----------|------------|
-| S-001 | ch005 | 产氧光合改变大气 O₂ | PASS | F&H; Kasting 1993 Science（章末注释） | A | false | 定稿注释已引用 |
-| S-002 | ch005 | 有氧呼吸相对无氧产能数量级优势 | PASS | Lane & Martin 2010 Nature（章末注释） | A | false | 定稿注释已引用 |
+| S-001 | ch005 | 产氧光合改变大气 O₂ | PASS | F&H; Kasting 1993 Science（章末注释） | A | false | 2026-10-04 science-fix：精确大气氧百分数已撤，见 S-023 |
+| S-002 | ch005 | 有氧呼吸 ATP 产量不锁死倍数（详见 S-022） | PASS | OpenStax Biology 2e 7.4 https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation | S | false | 2026-10-04 science-fix：正文 36 与注释 30–32 已撤，精确倍数不再作为主张，见 S-022 |
 | S-003 | ch005 | 线粒体内共生起源 | PASS | Margulis 1970（章末注释） | A | false | 定稿注释已引用 |
 | S-004 | ch001 | Miller-Urey → 氨基酸 | PASS | Miller-Urey 1952；蓝图陈述 | A | false | 蓝图阶段 |
 | S-005 | ch001 | RNA 世界为早期生命候选 | 待确认 | 假说主流但非定论 | B | false | 注释须诚实标注假说性 |
@@ -23,6 +23,11 @@
 | S-019 | ch006 | 本章事件锚定约 2.4 Ga | 待确认 | 9.2 未给数值；与 ch005/timeline 叙事锚对齐 | B | false | 正文已标待确认；confidence: medium |
 | S-020 | ch006 | 蓝细菌放氧后，海铁先吸收，随后大气氧上升 | PASS | OpenStax Microbiology 9.2 | S | false | evidence_note: cyanobacteria released oxygen; ocean iron capacity exhausted, then atmosphere increased；confidence: high |
 | S-021 | ch006 | 氧气对梭菌等专性厌氧者是毒药；发酵与无氧呼吸都可在无氧下再生 NAD+ | PASS | OpenStax Biology 2e 7.5 https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen | S | false | evidence_note: Clostridia are obligate anaerobes, oxygen is a poison; fermentation uses organic acceptor, anaerobic respiration uses inorganic acceptor；confidence: high |
+| S-022 | ch005 | 葡萄糖有氧分解得到的 ATP 数量并不固定，远多于发酵不再分解丙酮酸时的 2 个；不把 36 或 30–32 当教条 | PASS | OpenStax Biology 2e 7.4 https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation ；7.2 https://openstax.org/books/biology-2e/pages/7-2-glycolysis | S | false | evidence_note: 7.4 ATP Yield 写 The number of ATP molecules generated from the catabolism of glucose varies，该页未见 30、32 或 36；同页写 chemiosmosis generates 90 percent of the ATP made during aerobic glucose catabolism。7.2 写若不能继续分解丙酮酸，一个葡萄糖只得到 two ATP。正典 life-history 只取「远多于发酵」，不把精确 ATP 比当教条。confidence: high |
+| S-023 | ch005 | 大氧化时大气氧上升；过程可能非单调，更早或有氧气微息；精确百分数不当教条 | 待确认 | Lyons, Reinhard & Planavsky 2014 Nature https://doi.org/10.1038/nature13068 ；Kasting 1993 Science；evo-novel/canon/life-history.md `ev-goe` | B | false | evidence_note: 正典写 GOE 约 2.4–2.3 Ga，过程可能非单调，更早可有氧气微息，并写勿把精确 %PAL 当教条。机制表中的 ≪0.001% 至 ~1–2% 被标为数量级教材值，精确百分数非教条。本章已删除该百分数，注释保留定性表述并标 [待确认]。本次未重读 Lyons 2014 原文。confidence: medium |
+| S-024 | ch005 | 水氧化的分步起源；叙事只写成一步：反应中心丢失的电子由水补上，水被拆开并放出氧气 | 待确认 | OpenStax Biology 2e 8.2 https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis | B | false | evidence_note: 8.2 写 In the photosystem II reaction center, energy from sunlight is used to extract electrons from water；P680’s missing electron is replaced by extracting a low-energy electron from water; water is split；splitting two H2O forms one O2。该页未写锰簇，也未写由一次突变完成。用户所给单数 slug reaction 返回 404，正文引用能打开的 reactions 页。分步起源标 [待确认]。confidence: medium |
+| S-025 | ch005 | 本章菌体基因组是一条环状 DNA，不是 RNA | PASS | OpenStax Biology 2e 10.5 https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division | S | false | evidence_note: 10.5 写 bacterial cells, the genome consists of a single, circular DNA chromosome。confidence: high |
+| S-026 | ch005 | 蓝细菌大约 26 亿年前出现；精确年代不锁死 | 待确认 | OpenStax Biology 2e 22.2 https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea | B | false | evidence_note: 22.2 写 advent of cyanobacteria (about 2.6 billion years ago)，并写 Cyanobacteria were probably responsible for the production of oxygen on the ancient earth。已删「约30-27亿年前首先进化出产氧光合作用」和「效率接近100%量子产率」。精确年代标 [待确认]。confidence: medium |
 
 ## 新主张登记规则（自 Ch.003 起）
 
