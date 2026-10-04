@@ -94,39 +94,27 @@
     return m ? m[0] : "";
   }
 
-  function periodFromMa(periods, id) {
-    if (!id || !periods) return null;
-    for (var i = 0; i < periods.length; i++) {
-      if (periods[i].id === id && typeof periods[i].from_ma === "number") {
-        return periods[i].from_ma;
-      }
-    }
-    return null;
-  }
+  /** null until loadCladeSpine; then key → spine row. */
+  var spineByKey = null;
 
-  function originMaForIntro(intro, periods) {
-    if (!intro) return null;
-    return periodFromMa(periods, intro.period_hint);
-  }
-
-  /** Cursor Ma older than the clade's period_hint start → not born yet. cursor ≤0 is present. */
-  function isFutureClade(intro, cursorMa, periods) {
-    if (!(cursorMa > 0)) return false;
-    var origin = originMaForIntro(intro, periods);
-    if (origin == null) return false;
-    return cursorMa > origin;
-  }
-
-  function futureCladeMessage(intro, cursorMa, periods) {
-    if (!isFutureClade(intro, cursorMa, periods)) return null;
-    var hint = intro.period_hint;
-    var when = hint;
-    (periods || []).some(function (x) {
-      if (x.id === hint) { when = x.name_zh || hint; return true; }
-      return false;
+  function loadCladeSpine(rows) {
+    spineByKey = {};
+    (rows || []).forEach(function (r) {
+      if (r && r.key) spineByKey[normQuery(r.key)] = r;
     });
-    var lab = introLabel(intro, "") || "此支系";
-    return "此支系尚未出现（" + lab + "），拨到" + when + "再来。";
+    return spineByKey;
+  }
+
+  function spineRowFor(name) {
+    if (!spineByKey || !name) return null;
+    return spineByKey[normQuery(name)] || null;
+  }
+
+  function introSpineKey(intro) {
+    if (!intro) return "";
+    if (typeof intro === "string") return normQuery(intro);
+    if (intro.key) return normQuery(intro.key);
+    return "";
   }
 
   function periodFromMa(periods, id) {
@@ -139,12 +127,15 @@
     return null;
   }
 
+  /** Spine origin_ma when the row exists and origin_ma is set; else period_hint start. */
   function originMaForIntro(intro, periods) {
-    if (!intro) return null;
+    var row = spineRowFor(introSpineKey(intro));
+    if (row && row.origin_ma != null) return row.origin_ma;
+    if (!intro || typeof intro === "string") return null;
     return periodFromMa(periods, intro.period_hint);
   }
 
-  /** Cursor Ma older than the clade's period_hint start → not born yet. cursor ≤0 is present. */
+  /** Cursor Ma older than the clade origin → not born yet. cursor ≤0 is present. */
   function isFutureClade(intro, cursorMa, periods) {
     if (!(cursorMa > 0)) return false;
     var origin = originMaForIntro(intro, periods);
@@ -193,11 +184,25 @@
       if (!sci && !n.ott) return;
       var intro = sci ? byName[normQuery(sci)] : null;
       var label = introLabel(intro, sci) || n.title;
+      if (spineByKey) {
+        var row = spineRowFor(sci);
+        if (!row || row.ott == null) return;
+        var pp = n.oz_pinpoint && String(n.oz_pinpoint).indexOf("=" + row.ott) >= 0
+          ? n.oz_pinpoint : null;
+        push(sci, row.ott, pp, label);
+        return;
+      }
       push(sci, n.unresolved ? null : n.ott, n.oz_pinpoint, label);
     });
     Object.keys(byName).forEach(function (k) {
       var intro = byName[k];
       if (!intro || intro.period_hint !== periodId || !introReady(intro)) return;
+      if (spineByKey) {
+        var row = spineRowFor(k);
+        if (!row || row.ott == null) return;
+        push(k, row.ott, null, introLabel(intro, k));
+        return;
+      }
       push(k, null, null, introLabel(intro, k));
     });
     return unlimited ? out : out.slice(0, cap);
@@ -369,14 +374,15 @@
     Object.keys(by).forEach(function (k) {
       var rec = by[k];
       if (!introReady(rec)) return;
-      var origin = originMaForIntro(rec, periods);
+      var origin = originMaForIntro({ key: k, period_hint: rec.period_hint }, periods);
       if (origin == null) return;
+      var spineOtt = spineRowFor(k);
       out.push({
         name: k,
         label: introLabel(rec, k),
         originMa: origin,
         periodHint: rec.period_hint,
-        ott: ottByName[k] || null
+        ott: (spineOtt && spineOtt.ott != null) ? spineOtt.ott : (ottByName[k] || null)
       });
     });
     out.sort(function (a, b) { return b.originMa - a.originMa; });
@@ -398,6 +404,7 @@
     uniqueUncertainty: uniqueUncertainty,
     zhHead: zhHead,
     introLabel: introLabel,
+    loadCladeSpine: loadCladeSpine,
     originMaForIntro: originMaForIntro,
     isFutureClade: isFutureClade,
     futureCladeMessage: futureCladeMessage,

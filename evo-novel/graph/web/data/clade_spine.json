@@ -383,11 +383,11 @@
     "ott": 225495,
     "oz_name": "Cyanobacteria",
     "oz_age_ma": null,
-    "origin_ma": null,
-    "origin_kind": null,
-    "origin_source": null,
+    "origin_ma": 2600,
+    "origin_kind": "text",
+    "origin_source": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea",
     "signpost_period": "siderian",
-    "note": "The often-cited ott 877769 is not in this sqlite. [待确认]."
+    "note": "The often-cited ott 877769 is not in this sqlite. Quoted age: The work further suggests that stromatolites that formed prior to the advent of cyanobacteria (about 2.6 billion years ago) photosynthesized in an anoxic environment and that because of the modifications of the Terrabacteria for land (resistance to drying and the possession of compounds that protect the organism from excess light), photosynthesis using oxygen may be closely linked to adaptations to survive on land."
   },
   {
     "key": "embryophyta",

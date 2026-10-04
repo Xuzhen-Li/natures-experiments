@@ -73,7 +73,7 @@ def test_spine():
             check(row["label_zh"] is None, row["key"])
             check(row["signpost_period"] is None, row["key"])
         if row["origin_ma"] is not None:
-            check(row["origin_kind"] in ("oz_node", "canon"), row["key"])
+            check(row["origin_kind"] in ("oz_node", "canon", "text"), row["key"])
             check(row["origin_source"], row["key"])
         else:
             check(row["origin_kind"] is None, row["key"])
@@ -84,6 +84,12 @@ def test_spine():
             check(row["origin_source"] == spine.OZ_SOURCE, row["key"])
         if row["origin_kind"] == "canon":
             check(row["oz_age_ma"] is None, row["key"])
+        if row["origin_kind"] == "text":
+            spec = spine.TEXT_ORIGINS.get(row["key"])
+            check(spec, f"{row['key']} text origin missing from TEXT_ORIGINS")
+            check(row["origin_ma"] == spine.tidy(spec["origin_ma"]), row["key"])
+            check(row["origin_source"] == spec["url"], row["key"])
+            check(spec["quote"] in (row["note"] or ""), row["key"])
 
     con = sqlite3.connect(f"file:{SQLITE_PATH}?mode=ro", uri=True)
     try:
@@ -139,6 +145,12 @@ def test_spine():
     check(by["cyanobacteria"]["ott"] == 225495, by["cyanobacteria"])
     check(by["cyanobacteria"]["ott"] != 877769, "stale cyanobacteria ott")
     check(by["cyanobacteria"]["oz_name"] == "Cyanobacteria", by["cyanobacteria"]["oz_name"])
+    check(by["cyanobacteria"]["origin_ma"] == 2600, by["cyanobacteria"]["origin_ma"])
+    check(by["cyanobacteria"]["origin_kind"] == "text", by["cyanobacteria"]["origin_kind"])
+    for key, spec in spine.TEXT_ORIGINS.items():
+        check(isinstance(spec.get("url"), str) and spec["url"].startswith("http"), key)
+        check(isinstance(spec.get("quote"), str) and spec["quote"].strip(), key)
+        check(key in by, key)
     check(by["embryophyta"]["ott"] == 56610, by["embryophyta"])
     check(by["embryophyta"]["ott"] != 5342317, "stale embryophyta ott")
     check(by["embryophyta"]["origin_ma"] == 470, by["embryophyta"]["origin_ma"])

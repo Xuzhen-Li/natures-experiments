@@ -24,6 +24,23 @@ OUT_PATH = HERE / "clade_spine.json"
 
 OZ_SOURCE = "OneZoom node date (local oz.sqlite)"
 
+# Ages copied only from a sentence in that intro's sources. Never invent.
+# Applied only when oz_node and canon both leave origin_ma null.
+TEXT_ORIGINS = {
+    "cyanobacteria": {
+        "origin_ma": 2600,
+        "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea",
+        "quote": (
+            "The work further suggests that stromatolites that formed prior to the "
+            "advent of cyanobacteria (about 2.6 billion years ago) photosynthesized "
+            "in an anoxic environment and that because of the modifications of the "
+            "Terrabacteria for land (resistance to drying and the possession of "
+            "compounds that protect the organism from excess light), photosynthesis "
+            "using oxygen may be closely linked to adaptations to survive on land."
+        ),
+    },
+}
+
 # Output order: clade-lanes spine, then taxon_intros keys not already listed.
 SEED_KEYS = [
     "mol", "bac", "arc", "euk", "plantae", "fungi", "metazoa", "arthropoda",
@@ -361,6 +378,11 @@ def _check_seed() -> None:
     unknown = sorted(set(LOOKUP) - set(seed))
     if unknown:
         raise SystemExit(f"LOOKUP keys not in seed: {unknown}")
+    for key, rec in TEXT_ORIGINS.items():
+        if key not in seed:
+            raise SystemExit(f"TEXT_ORIGINS key not in seed: {key}")
+        if rec.get("origin_ma") is None or not rec.get("url") or not str(rec.get("quote") or "").strip():
+            raise SystemExit(f"TEXT_ORIGINS {key} needs origin_ma, url, and quote")
 
 
 def spec_for(key: str) -> dict:
@@ -510,12 +532,16 @@ def build_rows(con: sqlite3.Connection) -> list[dict]:
         checked = load_checked(con, hit) if hit else None
         canon_age, canon_source, canon_cell = canon_for(key, spec, lanes, life)
         oz_age = checked["age"] if checked else None
+        text = TEXT_ORIGINS.get(key)
         if oz_age is not None:
             origin, kind, source = oz_age, "oz_node", OZ_SOURCE
             used_canon = False
         elif canon_age is not None:
             origin, kind, source = canon_age, "canon", canon_source
             used_canon = True
+        elif text and text.get("origin_ma") is not None:
+            origin, kind, source = tidy(text["origin_ma"]), "text", text["url"]
+            used_canon = False
         else:
             origin, kind, source = None, None, None
             used_canon = False
@@ -571,6 +597,9 @@ def build_rows(con: sqlite3.Connection) -> list[dict]:
             parts.append(f"Canon age from {row['_canon_source']}{clause}")
         if row["_used_canon"] and "[待确认]" in (row["_canon_cell"] or ""):
             parts.append("Source age is marked [待确认]; the older bound was used")
+        if row["origin_kind"] == "text":
+            quoted = TEXT_ORIGINS[row["key"]]["quote"]
+            parts.append("Quoted age: " + quoted)
         hits = row["_all_hits"]
         if len(hits) > 1:
             others = []

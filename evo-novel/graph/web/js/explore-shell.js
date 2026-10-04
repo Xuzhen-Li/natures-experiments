@@ -264,7 +264,11 @@
 
   function lookupIntro(sci) {
     if (!sci) return null;
-    return intros.by_name[String(sci).toLowerCase()] || null;
+    var key = String(sci).toLowerCase();
+    var rec = intros.by_name[key] || null;
+    if (!rec) return null;
+    if (!rec.key) rec.key = key;
+    return rec;
   }
 
   function renderTaxonSheet(payload) {
@@ -550,12 +554,14 @@
     fetch("data/earth_state.json").then(function (r) { return r.json(); }),
     fetch("../index.json").then(function (r) { return r.json(); }).catch(function () { return { nodes: [] }; }),
     fetch("../../../vendor/OZtree/taxon_intros.json").then(function (r) { return r.json(); }).catch(function () { return { by_name: {} }; }),
-    fetch("data/period_blurbs_thick.json").then(function (r) { return r.json(); }).catch(function () { return {}; })
+    fetch("data/period_blurbs_thick.json").then(function (r) { return r.json(); }).catch(function () { return {}; }),
+    fetch("data/clade_spine.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
   ]).then(function (pack) {
     var data = pack[0];
     storyNodes = (pack[1] && pack[1].nodes) || [];
     intros = pack[2] || { by_name: {} };
     thickBlurbs = pack[3] || {};
+    if (pack[4]) R.loadCladeSpine(pack[4]);
     clock.load(data);
     timePoints = R.timeViewPoints(intros, clock.getPeriods(), storyNodes);
     navCatalog = R.buildNavCatalog(clock.getPeriods(), intros, storyNodes);
