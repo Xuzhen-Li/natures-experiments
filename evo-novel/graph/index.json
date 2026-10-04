@@ -45,8 +45,8 @@
       "era": "Hadean–Eoarchean",
       "status": "blueprint",
       "canon_ref": "../canon/life-history.md#origin-of-life",
-      "card_zh": "冥古宙末：岩浆冷却、分子在热液与潮汐带试探复制。教程章——学会读故事如何嵌进地质时间，并随时跳到「探索生命史」看当时地球。",
-      "card_en": "Late Hadean: cooling magma, molecules testing replication. Tutorial—learn how story sits in deep time, and jump to deeptime for that Earth.",
+      "card_zh": "约 4.0 Ga，始太古代初：岩浆冷却、分子在热液与潮汐带试探复制。教程章——学会读故事如何嵌进地质时间，并随时跳到「探索生命史」看当时地球。",
+      "card_en": "~4.0 Ga, earliest Eoarchean: cooling magma, molecules testing replication. Tutorial—learn how story sits in deep time, and jump to deeptime for that Earth.",
       "scene_ma": 4000,
       "pov_clade": "biota",
       "period_id": "eoarchean",
@@ -66,8 +66,8 @@
       "era": "Archean chemotroph",
       "status": "final",
       "canon_ref": "../canon/life-history.md#luca",
-      "card_zh": "约 3.75 Ga：热液口边，恩基的化学饥荒。第一篇正式故事——资源天花板如何逼出代谢创新；对应古太古代前后的微生物世界。",
-      "card_en": "~3.75 Ga: chemotroph famine at a vent, Enki’s POV. First full story—resource ceilings force metabolic invention; Paleoarchean microbial world.",
+      "card_zh": "约 3.75 Ga：热液口边，恩基的化学饥荒。第一篇正式故事——资源天花板如何逼出代谢创新；对应始太古代前后的微生物世界。",
+      "card_en": "~3.75 Ga: chemotroph famine at a vent, Enki’s POV. First full story—resource ceilings force metabolic invention; Eoarchean microbial world.",
       "scene_ma": 3750,
       "pov_clade": "biota",
       "period_id": "eoarchean",
@@ -212,9 +212,9 @@
       "card_en": "World-event card: Great Oxidation remakes air and iron chemistry. Jump to the Siderian Earth panel for state + ecology.",
       "period_id": "siderian",
       "scientific_name": "Cyanobacteria",
-      "ott": 877769,
-      "oz_pinpoint": "@Cyanobacteria=877769",
-      "ott_source": "curated"
+      "ott": 225495,
+      "oz_pinpoint": "@Cyanobacteria=225495",
+      "ott_source": "spine"
     },
     {
       "id": "ch006-euk",
@@ -366,9 +366,9 @@
       "card_en": "Amniote radiation hub: eggs free reproduction from open water. Lineage wars on arid Pangea are about to begin.",
       "period_id": "carboniferous",
       "scientific_name": "Amniota",
-      "ott": 229558,
-      "oz_pinpoint": "@Amniota=229558",
-      "ott_source": "curated"
+      "ott": 229560,
+      "oz_pinpoint": "@Amniota=229560",
+      "ott_source": "spine"
     },
     {
       "id": "ev-permian",
@@ -385,9 +385,9 @@
       "card_en": "End-Permian Great Dying: most marine and many land species cleared. Triassic ecology must be reinvented from ruins.",
       "period_id": "permian",
       "scientific_name": "Amniota",
-      "ott": 229558,
-      "oz_pinpoint": "@Amniota=229558",
-      "ott_source": "curated"
+      "ott": 229560,
+      "oz_pinpoint": "@Amniota=229560",
+      "ott_source": "spine"
     },
     {
       "id": "ev-triassic",
@@ -404,9 +404,10 @@
       "card_en": "End-Triassic extinction: another clearing that opens Jurassic dinosaur dominance. The classic Mesozoic age of reptiles nears.",
       "period_id": "triassic",
       "scientific_name": "Dinosauria",
-      "ott": 90215,
-      "oz_pinpoint": "@Dinosauria=90215",
-      "ott_source": "curated"
+      "ott": null,
+      "ott_source": "spine",
+      "unresolved": true,
+      "unresolved_reason": "no ott for 'Dinosauria'"
     },
     {
       "id": "ev-kpg",
@@ -423,9 +424,10 @@
       "card_en": "K–Pg extinction: impact plus volcanism ends non-avian dinosaurs. Maps to the end-Cretaceous clearing.",
       "period_id": "cretaceous",
       "scientific_name": "Dinosauria",
-      "ott": 90215,
-      "oz_pinpoint": "@Dinosauria=90215",
-      "ott_source": "curated"
+      "ott": null,
+      "ott_source": "spine",
+      "unresolved": true,
+      "unresolved_reason": "no ott for 'Dinosauria'"
     },
     {
       "id": "hub-kpg-survivors",

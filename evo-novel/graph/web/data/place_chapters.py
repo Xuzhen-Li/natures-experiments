@@ -5,14 +5,21 @@ Authored on each chapter/stub node (kinds tutorial, story, chapter):
   scene_ma   — when the scene happens, in Ma
   pov_clade  — clade_spine.json key, or null when the chapter has no tree taxon
 
-Derived:
+Derived for those nodes:
   period_id  — the earth_timeline.json period with from_ma >= scene_ma > to_ma
   ott        — spine[pov_clade].ott, or null
   oz_pinpoint — kept when it already ends at that ott; otherwise rebuilt
                as @SciName=ott (same shape as resolve_story_otts.py) or dropped
 
 Validity: a non-null origin_ma must be >= scene_ma. Null origin_ma warns.
-Hubs and ev-* events are not in scope.
+
+Every node with a scientific_name and/or ott (hubs, events, asides, chapters)
+must use the clade_spine ott for that name. Match key, sci_name, or oz_name,
+case-insensitive. A null spine ott requires ott null and no oz_pinpoint. --write also marks
+that node unresolved (the tree hook allows a missing OneZoom id only then).
+A scientific_name with no spine row is a warning. --write sets ott, rebuilds
+oz_pinpoint as @Name=ott when the stored pinpoint does not already end at
+that ott, and sets ott_source to spine.
 
   python3 evo-novel/graph/web/data/place_chapters.py --check
   python3 evo-novel/graph/web/data/place_chapters.py --write
@@ -177,6 +184,101 @@ def stored_mismatches(node: dict, derived: dict) -> list[str]:
     return problems
 
 
+def norm_ott(value):
+    if value is None:
+        return None
+    if is_number(value):
+        return int(value)
+    return value
+
+
+def spine_rows_for_name(spine: dict[str, dict], name: str) -> list[dict]:
+    needle = name.casefold()
+    hits = []
+    for row in spine.values():
+        for field in ("key", "sci_name", "oz_name"):
+            val = row.get(field)
+            if isinstance(val, str) and val.casefold() == needle:
+                hits.append(row)
+                break
+    return hits
+
+
+def has_named_taxon(node: dict) -> bool:
+    name = node.get("scientific_name")
+    if isinstance(name, str) and name.strip():
+        return True
+    if node.get("ott") is not None:
+        return True
+    return bool(node.get("oz_pinpoint"))
+
+
+def named_taxon_report(node: dict, spine: dict[str, dict]):
+    """Return (errors, warnings, fix or None).
+
+    fix is {"ott", "name"} when the spine names this taxon, including when
+    the stored ott already matches. None means do not write an ott.
+    """
+    nid = node.get("id") or "?"
+    if not has_named_taxon(node):
+        return [], [], None
+    raw_name = node.get("scientific_name")
+    name = raw_name.strip() if isinstance(raw_name, str) else ""
+    if not name:
+        return [f"{nid}: ott/oz_pinpoint set without scientific_name"], [], None
+    hits = spine_rows_for_name(spine, name)
+    if not hits:
+        return [], [f"{nid}: scientific_name {name!r} has no spine row"], None
+    otts = {norm_ott(row.get("ott")) for row in hits}
+    if len(otts) != 1:
+        listed = ", ".join(sorted(repr(item) for item in otts))
+        return [
+            f"{nid}: scientific_name {name!r} matches spine rows with otts {listed}"
+        ], [], None
+    expected = next(iter(otts))
+    errors = []
+    if norm_ott(node.get("ott")) != expected:
+        errors.append(
+            f"{nid}: ott {node.get('ott')!r} != spine ott {expected!r} for {name!r}"
+        )
+    pinpoint = node.get("oz_pinpoint")
+    if expected is None:
+        if pinpoint:
+            errors.append(f"{nid}: oz_pinpoint should be absent when spine ott is null")
+    elif pinpoint_ott(pinpoint) != expected:
+        errors.append(
+            f"{nid}: oz_pinpoint {pinpoint!r} does not use ott {expected}"
+        )
+    return errors, [], {"ott": expected, "name": name}
+
+
+def named_needs_write(node: dict, expected: dict | None, problems: list[str]) -> bool:
+    """True when --write should apply the spine ott, including a null-ott flag."""
+    if expected is None:
+        return False
+    if problems:
+        return True
+    if expected["ott"] is None:
+        return not node.get("unresolved") or not node.get("unresolved_reason")
+    return bool(node.get("unresolved") or node.get("unresolved_reason"))
+
+
+def apply_named_taxon(node: dict, expected: dict) -> None:
+    ott = expected["ott"]
+    node["ott"] = ott
+    node["ott_source"] = "spine"
+    if ott is None:
+        node.pop("oz_pinpoint", None)
+        node["unresolved"] = True
+        node["unresolved_reason"] = f"no ott for {expected['name']!r}"
+        return
+    node.pop("unresolved", None)
+    node.pop("unresolved_reason", None)
+    if pinpoint_ott(node.get("oz_pinpoint")) == ott:
+        return
+    node["oz_pinpoint"] = build_pinpoint(expected["name"], ott)
+
+
 def apply_derived(node: dict, derived: dict) -> None:
     node["period_id"] = derived["period_id"]
     node["ott"] = derived["ott"]
@@ -224,6 +326,10 @@ def collect(data: dict, periods: list[dict], spine: dict[str, dict]):
         if derived is not None and not node_errors:
             derived_by_id[node["id"]] = (node, derived)
             errors.extend(stored_mismatches(node, derived))
+    for node in data.get("nodes") or []:
+        node_errors, node_warnings, _expected = named_taxon_report(node, spine)
+        errors.extend(node_errors)
+        warnings.extend(node_warnings)
     errors.extend(planned_fly_errors())
     return errors, warnings, derived_by_id
 
@@ -261,6 +367,10 @@ def main(argv: list[str] | None = None) -> int:
                 print("WARN", line)
             print(f"place_chapters FAIL  {len(pre_errors)} error(s), not written")
             return 1
+        for node in data.get("nodes") or []:
+            problems, _node_warnings, expected = named_taxon_report(node, spine)
+            if named_needs_write(node, expected, problems):
+                apply_named_taxon(node, expected)
     errors, warnings, derived_by_id = collect(data, periods, spine)
     if write and not errors:
         dump_index(data)
