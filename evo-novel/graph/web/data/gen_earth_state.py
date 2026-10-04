@@ -25,6 +25,7 @@ Usage: python3 gen_earth_state.py
 """
 import json
 import os
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TIMELINE = os.path.join(HERE, "earth_timeline.json")
@@ -216,6 +217,445 @@ def texture_for(pid, paleomap_ma):
     return "images/scrape/" + ("0" + s if len(s) < 3 else s) + "Marect.jpg"
 
 
+# Repo root is four levels up from this file (data/web/graph/evo-novel).
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(HERE))))
+EARTH_REL = "evo-novel/canon/earth-history.md"
+LIFE_REL = "evo-novel/canon/life-history.md"
+SPINE_PATH = os.path.join(HERE, "clade_spine.json")
+LAYER_MAX = 8
+
+# Opening-range fix only: essays still say the old Cambrian/Ordovician
+# boundary 485.4. earth_timeline.json and canon use 486.9.
+BOUNDARY_AGE_FIX = {
+    "cambrian": ("485.4", "486.9"),
+    "ordovician": ("485.4", "486.9"),
+}
+
+# Extinctions whose stated age sits on, or rounds across, the next period's
+# from_ma. Lock them to the period the canon names.
+NAME_LOCK = (
+    ("人类世", "quaternary"),
+    ("奥陶纪末", "ordovician"),
+    ("泥盆纪晚期", "devonian"),
+    ("二叠纪末", "permian"),
+    ("三叠纪末", "triassic"),
+    ("白垩纪末", "cretaceous"),
+    ("K–Pg", "cretaceous"),
+    ("K-Pg", "cretaceous"),
+)
+
+# Milestone titles are English in earth-history.md. Chinese is a gloss of that
+# title only; the age and any 待确认 clause are copied from the same row.
+MILESTONE_ZH = {
+    "Moon-forming giant impact": "月球形成（大碰撞）",
+    "Banded iron formations peak": "条带状铁建造高峰",
+    "Sturtian snowball": "Sturtian 雪球",
+    "Marinoan snowball": "Marinoan 雪球",
+    "Ediacaran base": "埃迪卡拉纪底界",
+    "Cambrian base": "寒武系底界",
+    "Land plants (early)": "早期陆地植物",
+    "Tetrapod landward": "四足动物向陆",
+}
+# Life-history already states these in Chinese. Do not emit a second sentence.
+SKIP_MILESTONES = {
+    "Permian–Triassic extinction",
+    "K–Pg extinction",
+}
+
+_RANGE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*[\u2012\u2013\u2014\-]\s*(\d+(?:\.\d+)?)\s*(Ga|Ma|ka)\b",
+    re.IGNORECASE,
+)
+_SINGLE = re.compile(r"(\d+(?:\.\d+)?)\s*(Ga|Ma|ka)\b", re.IGNORECASE)
+_NUM = re.compile(r"\d+(?:\.\d+)?")
+_OPENSTAX = re.compile(r"https://openstax\.org/[^\s)\]>]+")
+
+
+def _scale_ma(unit, number):
+    n = float(number)
+    u = unit.lower()
+    if u == "ga":
+        n = n * 1000.0
+    elif u == "ka":
+        n = n * 0.001
+    # 4.031 Ga * 1000 is 4030.9999999999995; snap so it stays on the 4031 boundary.
+    return round(n, 4)
+
+
+def ages_ma(text):
+    """Explicit Ga/Ma/ka ages in text, as Ma. A range contributes both ends."""
+    if not text:
+        return []
+    vals = []
+    masked = list(text)
+    for m in _RANGE.finditer(text):
+        vals.append(_scale_ma(m.group(3), m.group(1)))
+        vals.append(_scale_ma(m.group(3), m.group(2)))
+        for i in range(m.start(), m.end()):
+            masked[i] = " "
+    for m in _SINGLE.finditer("".join(masked)):
+        vals.append(_scale_ma(m.group(2), m.group(1)))
+    return vals
+
+
+def assignment_ages(text):
+    """Ages used to place a canon row. Drop ± uncertainty and 非正式 ages."""
+    t = text or ""
+    t = re.sub(r"±\s*\d+(?:\.\d+)?", " ", t)
+    t = re.sub(
+        r"非正式\s*~?\s*\d+(?:\.\d+)?\s*(?:Ga|Ma|ka)",
+        " ",
+        t,
+        flags=re.IGNORECASE,
+    )
+    return ages_ma(t)
+
+
+def interior_overlap(period, young, old):
+    """Canon interval [young, old] overlaps (to_ma, from_ma] in its interior.
+
+    A range that only touches the younger period's from_ma (the stated end of
+    the canon interval) stays with the older period. A point age equal to
+    from_ma does belong to the younger period.
+    """
+    hi = min(old, period["from_ma"])
+    lo = max(young, period["to_ma"])
+    if hi > lo:
+        return True
+    if young == old and period["to_ma"] < young <= period["from_ma"]:
+        return True
+    return False
+
+
+def periods_for(title, age_text, periods):
+    blob = (title or "") + " " + (age_text or "")
+    for needle, pid in NAME_LOCK:
+        if needle in blob:
+            return [pid]
+    vals = assignment_ages(age_text if age_text else title)
+    if not vals:
+        return []
+    young, old = min(vals), max(vals)
+    return [p["id"] for p in periods if interior_overlap(p, young, old)]
+
+
+def clean_md(s):
+    s = re.sub(r"<[^>]+>", "", s or "")
+    s = s.replace("**", "").replace("`", "")
+    s = s.replace("[待确认]", "待确认")
+    s = s.replace("“", "").replace("”", "")
+    s = s.replace("/whiffs", "")
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def polish_age(age):
+    age = clean_md(age)
+    age = re.sub(r"~\s*(?=\d)", "约 ", age)
+    age = age.replace("~", "")
+    age = age.replace("(F–F)", "F–F").replace("(F-F)", "F–F")
+    age = re.sub(r"及\s+约\s+", "及约 ", age)
+    age = re.sub(r"\s+", " ", age).strip()
+    age = re.sub(r"(\S)\s+待确认", r"\1，待确认", age)
+    return age
+
+
+def confidence_note(conf, already):
+    c = clean_md(conf)
+    if "待确认" not in c or "待确认" in already:
+        return ""
+    if "分幕" in c:
+        return "分幕待确认"
+    if "精确值" in c:
+        return "精确值待确认"
+    if "最早陆地维管细节" in c:
+        return "最早陆地维管细节待确认"
+    return "待确认"
+
+
+def one_sentence(title, age, note=""):
+    title = clean_md(title)
+    age_p = polish_age(age) if age else ""
+    if note and note not in age_p and note not in title:
+        if age_p.endswith("）"):
+            age_p = age_p[:-1] + "，" + note + "）"
+        elif age_p:
+            age_p = age_p + "，" + note
+        else:
+            age_p = note
+    if not age_p:
+        return title + "。"
+    if "（" in age_p:
+        return title + "，" + age_p + "。"
+    return title + "（" + age_p + "）。"
+
+
+def iter_section_rows(md_text, heading):
+    in_sec = False
+    for line in md_text.splitlines():
+        if line.startswith("#"):
+            in_sec = line.lstrip("#").strip() == heading
+            continue
+        if not in_sec or not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if not cells or set("".join(cells)) <= set("-: "):
+            continue
+        if cells[0] in (
+            "宙 Eon",
+            "Period",
+            "Milestone",
+            "event_id / anchor",
+            "Claim",
+        ):
+            continue
+        yield cells
+
+
+def section_body(md_text, heading):
+    lines = md_text.splitlines()
+    start = None
+    for i, line in enumerate(lines):
+        if line.startswith("#") and line.lstrip("#").strip() == heading:
+            start = i
+            break
+    if start is None:
+        raise SystemExit("canon heading missing: " + heading)
+    buf = []
+    for line in lines[start + 1:]:
+        if line.startswith("## ") or line.startswith("# "):
+            break
+        buf.append(line)
+    return "\n".join(buf)
+
+
+def assert_numbers_in_section(text, source, bodies):
+    rel, _, heading = source.partition("#")
+    body = bodies.get((rel, heading))
+    if body is None:
+        raise SystemExit("no canon section for " + source)
+    missing = [n for n in _NUM.findall(text) if n not in set(_NUM.findall(body))]
+    if missing:
+        raise SystemExit(
+            "layer sentence has numbers not in " + source + ": " + ",".join(missing)
+            + "\n" + text
+        )
+
+
+def canon_layer_by_period(periods):
+    """Event/environment sentences copied from the two canon files.
+
+    A period with no overlapping canon row is simply absent (empty layer).
+    """
+    earth = open(os.path.join(ROOT, EARTH_REL), encoding="utf-8").read()
+    life = open(os.path.join(ROOT, LIFE_REL), encoding="utf-8").read()
+    bodies = {
+        (EARTH_REL, "Eon / Era skeleton"): section_body(earth, "Eon / Era skeleton"),
+        (EARTH_REL, "Phanerozoic period boundaries (ICS-aligned, approx)"): section_body(
+            earth, "Phanerozoic period boundaries (ICS-aligned, approx)"
+        ),
+        (EARTH_REL, "Geological milestones (secondary ledger)"): section_body(
+            earth, "Geological milestones (secondary ledger)"
+        ),
+        (LIFE_REL, "Event ledger"): section_body(life, "Event ledger"),
+        (LIFE_REL, "Key mechanism claims (for ScienceQA)"): section_body(
+            life, "Key mechanism claims (for ScienceQA)"
+        ),
+    }
+    buckets = {p["id"]: [] for p in periods}
+
+    def add(pid, text, kind, source):
+        assert_numbers_in_section(text, source, bodies)
+        buckets[pid].append({"text": text, "kind": kind, "source": source})
+
+    h_eon = "Eon / Era skeleton"
+    src_eon = EARTH_REL + "#" + h_eon
+    for cells in iter_section_rows(earth, h_eon):
+        eon, _era, span, bg, _src = cells[:5]
+        if "Hadean" not in eon and "Archean" not in eon:
+            continue
+        bg_main = bg.split("；")[0]
+        text = one_sentence(bg_main, span)
+        for pid in periods_for(eon, span, periods):
+            add(pid, text, "environment", src_eon)
+        if "Acasta" in bg and "；" in bg:
+            clause = bg.split("；", 1)[1]
+            clause = clean_md(clause)
+            clause = re.sub(r"~\s*(?=\d)", "约 ", clause)
+            if not clause.endswith("。"):
+                clause += "。"
+            for pid in periods_for(clause, clause, periods):
+                add(pid, clause, "event", src_eon)
+
+    h_b = "Phanerozoic period boundaries (ICS-aligned, approx)"
+    src_b = EARTH_REL + "#" + h_b
+    for cells in iter_section_rows(earth, h_b):
+        period_name, base, notes = cells[0], cells[1], cells[2] if len(cells) > 2 else ""
+        if "显生宙" not in notes:
+            continue
+        text = one_sentence(notes, base)
+        for pid in periods_for(period_name + notes, base, periods):
+            add(pid, text, "event", src_b)
+
+    h_m = "Geological milestones (secondary ledger)"
+    src_m = EARTH_REL + "#" + h_m
+    for cells in iter_section_rows(earth, h_m):
+        title, age, conf = cells[0], cells[1], cells[2]
+        if title in SKIP_MILESTONES:
+            continue
+        if title not in MILESTONE_ZH:
+            raise SystemExit("unmapped earth-history milestone: " + title)
+        note = confidence_note(conf, age + title)
+        text = one_sentence(MILESTONE_ZH[title], age, note)
+        for pid in periods_for(MILESTONE_ZH[title] + " " + title, age, periods):
+            add(pid, text, "event", src_m)
+
+    h_ev = "Event ledger"
+    src_ev = LIFE_REL + "#" + h_ev
+    for cells in iter_section_rows(life, h_ev):
+        if len(cells) < 4:
+            continue
+        title, age, conf = cells[1], cells[2], cells[3]
+        note = confidence_note(conf, title + age)
+        text = one_sentence(title, age, note)
+        for pid in periods_for(title, age, periods):
+            add(pid, text, "event", src_ev)
+
+    h_mech = "Key mechanism claims (for ScienceQA)"
+    src_mech = LIFE_REL + "#" + h_mech
+    goe_claim = (
+        "GOE：大气氧从远低于 0.001% PAL 升向约 1–2%"
+        "（数量级，精确百分比非教条）。"
+    )
+    for cells in iter_section_rows(life, h_mech):
+        if not cells[0].startswith("GOE:"):
+            continue
+        assert_numbers_in_section(goe_claim, src_mech, bodies)
+        for pid, items in buckets.items():
+            if any("大氧化事件" in it["text"] for it in items):
+                items.append({"text": goe_claim, "kind": "environment", "source": src_mech})
+
+    for pid, items in buckets.items():
+        seen = set()
+        uniq = []
+        for it in items:
+            if it["text"] in seen:
+                continue
+            seen.add(it["text"])
+            uniq.append(it)
+        buckets[pid] = uniq
+    return buckets
+
+
+def fmt_ma(ma):
+    ma = float(ma)
+    if abs(ma - round(ma)) < 1e-9:
+        return str(int(round(ma)))
+    s = format(ma, ".10f").rstrip("0").rstrip(".")
+    if abs(float(s) - ma) > 1e-6:
+        s = json.dumps(ma)
+    return s
+
+
+def select_first_appearances(rows, period, limit):
+    """Spine rows whose origin_ma falls in (to_ma, from_ma]. Prefer label_zh."""
+    if limit <= 0:
+        return []
+    cand = []
+    for r in rows:
+        ma = r.get("origin_ma")
+        src = r.get("origin_source")
+        if ma is None or not src:
+            continue
+        if not (period["from_ma"] >= ma > period["to_ma"]):
+            continue
+        if not (r.get("label_zh") or r.get("sci_name")):
+            continue
+        cand.append(r)
+    cand.sort(key=lambda r: (0 if r.get("label_zh") else 1, -float(r["origin_ma"]), r.get("key") or ""))
+    kept = []
+    seen_ott = set()
+    seen_name = set()
+    for r in cand:
+        ott = r.get("ott")
+        sci = (r.get("sci_name") or "").strip().lower()
+        name_key = (sci, float(r["origin_ma"])) if sci else None
+        if ott and ott in seen_ott:
+            continue
+        if name_key and name_key in seen_name:
+            continue
+        kept.append(r)
+        if ott:
+            seen_ott.add(ott)
+        if name_key:
+            seen_name.add(name_key)
+        if len(kept) >= limit:
+            break
+    kept.sort(key=lambda r: -float(r["origin_ma"]))
+    out = []
+    for r in kept:
+        name = r.get("label_zh") or r.get("sci_name")
+        src = r["origin_source"]
+        ma = fmt_ma(r["origin_ma"])
+        if "OneZoom" in src:
+            text = "首现（据 OneZoom 节点年代）：" + name + "（约 " + ma + " Ma）"
+        else:
+            text = "首现：" + name + "（约 " + ma + " Ma）"
+        out.append({"text": text, "kind": "first_appearance", "source": src})
+    return out
+
+
+def build_layer(period, spine_rows, canon_items):
+    canon = list(canon_items or [])
+    canon.sort(key=lambda it: 0 if it["kind"] == "event" else 1)
+    if len(canon) > LAYER_MAX:
+        canon = canon[:LAYER_MAX]
+    firsts = select_first_appearances(spine_rows, period, LAYER_MAX - len(canon))
+    return firsts + canon
+
+
+def source_link(text):
+    """URL only when it is already an OpenStax page, the ICS chart, or a canon path."""
+    if "stratigraphy.org/chart" in text:
+        return {"label": "ICS Chronostratigraphic Chart", "url": "https://stratigraphy.org/chart"}
+    m = _OPENSTAX.search(text)
+    if m:
+        return {"label": "OpenStax", "url": m.group(0).rstrip(".,;")}
+    m = re.search(r"evo-novel/canon/\S+", text)
+    if m:
+        return {"label": m.group(0).split("/")[-1], "url": m.group(0)}
+    label = text.split(" — ")[0].strip() if " — " in text else text
+    return {"label": label, "url": None}
+
+
+def o2_badge_for(src_keys):
+    """False when the only source behind the oxygen figure is the ICS chart."""
+    return not (list(src_keys) == ["ics"])
+
+
+def fix_boundary_age(pid, eco):
+    """Replace a wrong period-boundary number inside the essay. Nothing else."""
+    pair = BOUNDARY_AGE_FIX.get(pid)
+    if not pair or not eco:
+        return eco
+    old, new = pair
+    eco = dict(eco)
+    for key in ("detail_zh", "detail_en"):
+        text = eco.get(key)
+        if isinstance(text, str) and old in text:
+            eco[key] = text.replace(old, new)
+    return eco
+
+
+def load_spine():
+    if not os.path.isfile(SPINE_PATH):
+        raise SystemExit("clade_spine.json missing")
+    data = json.load(open(SPINE_PATH, encoding="utf-8"))
+    if not isinstance(data, list):
+        raise SystemExit("clade_spine.json must be a list")
+    return data
+
+
 def load_ecology():
     """Optional per-period ecology prose (period_ecology.json)."""
     path = os.path.join(HERE, "period_ecology.json")
@@ -229,6 +669,8 @@ def main():
     tl = json.load(open(TIMELINE, encoding="utf-8"))
     periods = tl["periods"]
     ecology_map = load_ecology()
+    spine_rows = load_spine()
+    canon_by = canon_layer_by_period(periods)
     out_periods = []
     missing = []
     for p in periods:
@@ -240,7 +682,7 @@ def main():
         # Mid-period paleomap reduces skew for long intervals (Cretaceous, Carboniferous).
         mid_ma = (p["from_ma"] + p["to_ma"]) / 2.0
         paleo = nearest_paleomap(mid_ma)
-        eco = ecology_map.get(pid)
+        eco = fix_boundary_age(pid, ecology_map.get(pid))
         rec = {
             "id": pid,
             "name_zh": p.get("name_zh", pid),
@@ -277,9 +719,12 @@ def main():
             "sources": [SOURCES[k] for k in s["src"]],
             "confidence": s["conf"],
             "pending": s["pending"],
+            "o2_badge": o2_badge_for(s["src"]),
         }
         if eco:
             rec["ecology"] = eco
+        rec["layer_zh"] = build_layer(p, spine_rows, canon_by.get(pid, []))
+        rec["sources_link"] = {src: source_link(src) for src in rec["sources"]}
         out_periods.append(rec)
 
     extinction_events = []
@@ -288,13 +733,27 @@ def main():
         rec["sources"] = [SOURCES[k] for k in e["src"]]
         del rec["src"]
         extinction_events.append(rec)
+    ext_by_period = {}
+    for e in extinction_events:
+        ext_by_period[e["period_before"]] = {
+            "name_zh": e["name_zh"],
+            "genus_loss_pct": e["genera_pct"],
+            "species_loss_pct": e["species_pct"],
+            "source": "；".join(e["sources"]),
+        }
+    for rec in out_periods:
+        ext = ext_by_period.get(rec["id"])
+        if ext:
+            rec["extinction"] = ext
 
     payload = {
         "meta": {
             "generator": "gen_earth_state.py",
             "note": "Per-period planetary STATE schematic (atmosphere/climate/sea/continents/ice/biota). "
                     "Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values. "
-                    "extinction_events are the Phanerozoic 'Big Five' only (pre-540Ma losses unquantified).",
+                    "extinction_events are the Phanerozoic 'Big Five' only (pre-540Ma losses unquantified). "
+                    "layer_zh is a separate sourced aside. o2_badge is false when the only source is the ICS chart. "
+                    "periods[].extinction repeats the Big Five loss ranges on the ending period.",
             "scale": {"co2_preindustrial_ppm": 280, "o2_modern_pct": 20.95},
             "paleomap_time_points_ma": PALEOMAP_MA,
             "sources": SOURCES,
@@ -305,6 +764,10 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
     print("wrote", os.path.relpath(OUT, HERE), "periods:", len(out_periods))
+    empty = [p["id"] for p in out_periods if not p.get("layer_zh")]
+    off = [p["id"] for p in out_periods if p.get("o2_badge") is False]
+    print("layer_zh empty:", ", ".join(empty) or "(none)")
+    print("o2_badge false:", ", ".join(off))
     if missing:
         print("WARNING missing science for:", missing)
 
