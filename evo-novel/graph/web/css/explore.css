@@ -234,6 +234,12 @@ body.sheet-open #sheet { transform: none; }
   border: 1px solid #3a4152; border-radius: 5px; padding: 3px 8px; font-size: 12px;
 }
 #sheetBody .src { font-size: 11px; color: #8a8274; }
+#sheetBody .layer-clues { margin: 2px 0 12px; }
+#sheetBody .layer-list { list-style: none; margin: 0; padding: 0; }
+#sheetBody .layer-list li { margin: 0 0 8px; font-size: 16px; line-height: 1.5; }
+#sheetBody .layer-kind { font-size: 12px; color: var(--muted); margin-right: 6px; }
+#sheetBody .layer-list .src { display: block; margin-top: 2px; }
+#sheetBody .ext-line { color: var(--event); }
 #sheetBody a { color: var(--gold); word-break: break-all; }
 #sheetBody a:hover { color: var(--ink-hi); }
 

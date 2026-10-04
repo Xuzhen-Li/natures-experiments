@@ -3,6 +3,7 @@
 var assert = require("assert");
 var R = require("./explore-resolve.js");
 var T = require("./explore-time.js");
+var Shell = require("./explore-shell.js");
 
 var cases = [
   ["", "", null, false],
@@ -177,5 +178,117 @@ assert.strictEqual(tv[0].ott, 244265);
 assert.strictEqual(R.timeViewVisible(tv, 538.8).length, 0, "cambrian hides mammals");
 assert.strictEqual(R.timeViewVisible(tv, 200).length, 1, "later cursor shows mammals");
 assert.strictEqual(R.timeViewVisible(tv, 0).length, 1, "present shows all");
+
+var badgeLabels = {
+  climate: { greenhouse: "温室" },
+  ice: { none: "无冰盖" },
+  sea: { high: "高" }
+};
+var o2Off = Shell.periodBadgesHtml({
+  climate: "greenhouse", ice: "none", sea_level: "high", o2_pct: 2, o2_badge: false
+}, badgeLabels);
+assert.ok(o2Off.indexOf("O₂") < 0, "o2 badge hidden when o2_badge false");
+var o2On = Shell.periodBadgesHtml({
+  climate: "greenhouse", ice: "none", sea_level: "high", o2_pct: 21, o2_badge: true
+}, badgeLabels);
+assert.ok(o2On.indexOf("O₂ ≈ 21%") >= 0, "o2 badge shown when o2_badge true");
+
+var fakeLayers = [
+  { text: "甲", kind: "first_appearance", source: "src-a" },
+  { text: "乙", kind: "event", source: "src-b", url: "https://example.org/e" },
+  { text: "丙<script>", kind: "environment", source: "src-c" }
+];
+var layerHtml = Shell.layerCluesHtml(fakeLayers);
+assert.strictEqual((layerHtml.match(/<li>/g) || []).length, 3, "layer list N items");
+assert.ok(layerHtml.indexOf("这一纪的线索") >= 0, "layer heading");
+assert.ok(layerHtml.indexOf("首现") >= 0 && layerHtml.indexOf("事件") >= 0 && layerHtml.indexOf("环境") >= 0, "kind labels");
+assert.ok(layerHtml.indexOf('href="https://example.org/e"') >= 0, "layer source url");
+assert.ok(layerHtml.indexOf('rel="noopener"') >= 0, "layer source rel");
+assert.ok(layerHtml.indexOf("<script>") < 0, "layer text escaped");
+assert.strictEqual(Shell.layerCluesHtml([]), "", "empty layer renders nothing");
+assert.ok(Shell.layerCluesHtml([]).indexOf("这一纪的线索") < 0, "empty layer renders no heading");
+assert.ok(Shell.layerCluesHtml(null).indexOf("线索") < 0, "null layer renders no heading");
+
+var linkedSrc = Shell.formatLinkedSources(
+  ["Berner 2001"],
+  { "Berner 2001": { label: "Berner GEOCARB", url: "https://example.org/berner" } },
+  R.formatSourceHtml
+);
+assert.ok(linkedSrc.indexOf("<a ") >= 0, "sources_link url becomes an a");
+assert.ok(linkedSrc.indexOf('href="https://example.org/berner"') >= 0, "sources_link href");
+assert.ok(linkedSrc.indexOf("Berner GEOCARB") >= 0, "sources_link label");
+assert.ok(linkedSrc.indexOf('target="_blank"') >= 0 && linkedSrc.indexOf("noopener") >= 0, "sources_link blank");
+var plainSrc = Shell.formatLinkedSources(
+  ["plain cite"],
+  { "plain cite": { label: "ignored label", url: null } },
+  R.formatSourceHtml
+);
+assert.ok(plainSrc.indexOf("<a") < 0, "null sources_link url stays plain");
+assert.ok(plainSrc.indexOf("plain cite") >= 0, "null url keeps the source string");
+assert.ok(Shell.formatLinkedSources(
+  ["cite"],
+  { cite: { label: "nope", url: "javascript:alert(1)" } },
+  R.formatSourceHtml
+).indexOf("href") < 0, "sources_link rejects javascript url");
+
+var keptLead = Shell.dropDuplicateLead(
+  ["另一段导语，不是正文。", "正文很长。"],
+  "正文很长。后面还有。",
+  "正文很长。"
+);
+assert.strictEqual(keptLead[0], "另一段导语，不是正文。", "different lead kept");
+var droppedLead = Shell.dropDuplicateLead(
+  ["氧起来了。", "成铁纪。氧起来了。铁沉淀。"],
+  "成铁纪。氧起来了。铁沉淀。阅读提示：略",
+  "成铁纪。氧起来了。铁沉淀。"
+);
+assert.strictEqual(droppedLead[0], "成铁纪。氧起来了。铁沉淀。", "prefix lead dropped");
+var essayKept = Shell.dropDuplicateLead(
+  ["成铁纪。氧起来了。", "大气缺氧。"],
+  "成铁纪。氧起来了。阅读提示：略",
+  "成铁纪。氧起来了。"
+);
+assert.strictEqual(essayKept[0], "成铁纪。氧起来了。", "essay itself kept");
+
+var extHtml = Shell.extinctionLineHtml({
+  extinction: {
+    name_zh: "奥陶纪末大灭绝",
+    genus_loss_pct: "~49–57%",
+    species_loss_pct: "~85–86%",
+    source: "Stanley 2016"
+  }
+});
+assert.ok(extHtml.indexOf("奥陶纪末大灭绝：属损失 ~49–57%，种损失 ~85–86%") >= 0, "extinction line");
+assert.ok(extHtml.indexOf("Stanley 2016") >= 0, "extinction source");
+assert.strictEqual(Shell.extinctionLineHtml({}), "", "no extinction line");
+
+var fakePeriod = {
+  id: "x",
+  ecology: { detail_zh: "测试纪正文。", atmosphere_zh: "大气一句。" },
+  layer_zh: [{ text: "线索一", kind: "event", source: "canon" }],
+  extinction: { name_zh: "测试灭绝", genus_loss_pct: "1%", species_loss_pct: "2%", source: "s" }
+};
+var prose = Shell.periodProseHtml(fakePeriod, {
+  thick: {}, intros: { by_name: {} }, nodes: [], periods: [fakePeriod]
+}, [], R);
+assert.ok(prose.indexOf("测试纪正文") >= 0, "essay stays");
+assert.ok(prose.indexOf("这一纪的线索") >= 0 && prose.indexOf("线索一") >= 0, "clues under essay");
+assert.ok(prose.indexOf("这一纪的线索") < prose.indexOf("大气一句"), "clues before ecology lines");
+assert.ok(prose.indexOf("测试灭绝：属损失 1%，种损失 2%") >= 0, "extinction in sheet prose");
+var bare = Shell.periodProseHtml({
+  id: "y", ecology: { detail_zh: "只有正文。" }, layer_zh: []
+}, { thick: {}, intros: { by_name: {} }, nodes: [], periods: [] }, [], R);
+assert.ok(bare.indexOf("这一纪的线索") < 0, "empty layer in prose has no heading");
+var dupProse = Shell.periodProseHtml({
+  id: "z",
+  ecology: { detail_zh: "重复导语在正文里。后续。" }
+}, {
+  thick: { z: { zh: "重复导语" } },
+  intros: { by_name: {} },
+  nodes: [],
+  periods: []
+}, [], R);
+assert.ok(dupProse.indexOf("<p>重复导语</p>") < 0, "duplicate lead paragraph dropped");
+assert.ok(dupProse.indexOf("重复导语在正文里") >= 0, "essay kept after dropping lead");
 
 console.log("ok — explore-shell resolve + text nav");

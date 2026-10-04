@@ -1,7 +1,7 @@
 {
  "meta": {
   "generator": "gen_earth_state.py",
-  "note": "Per-period planetary STATE schematic (atmosphere/climate/sea/continents/ice/biota). Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values. extinction_events are the Phanerozoic 'Big Five' only (pre-540Ma losses unquantified). layer_zh is a separate sourced aside. o2_badge is false when the only source is the ICS chart. periods[].extinction repeats the Big Five loss ranges on the ending period.",
+  "note": "Per-period planetary STATE schematic (atmosphere/climate/sea/continents/ice/biota). Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values. extinction_events are the Phanerozoic 'Big Five' only (pre-540Ma losses unquantified). layer_zh is a separate sourced aside; rows with url and quote come from period_layer_sources.json and follow the canon and spine lines. o2_badge is false when the only source is the ICS chart. periods[].extinction repeats the Big Five loss ranges on the ending period.",
   "scale": {
    "co2_preindustrial_ppm": 280,
    "o2_modern_pct": 20.95
@@ -452,6 +452,13 @@
      "text": "首个大陆地壳、还原性大气、热液系统（4.031–2.5 Ga）。",
      "kind": "environment",
      "source": "evo-novel/canon/earth-history.md#Eon / Era skeleton"
+    },
+    {
+     "text": "大约30亿年前光合作用演化出来；微生物席里有的原核生物改用更易得到的阳光，有的仍靠热液口的化学物质为食。",
+     "kind": "life",
+     "source": "OpenStax Concepts of Biology 13.1",
+     "url": "https://openstax.org/books/concepts-biology/pages/13-1-prokaryotic-diversity",
+     "quote": "With the evolution of photosynthesis about 3 billion years ago, some prokaryotes in microbial mats came to use a more widely available energy source—sunlight—whereas others were still dependent on chemicals from hydrothermal vents for food."
     }
    ],
    "sources_link": {
@@ -1007,7 +1014,22 @@
     "detail_zh": "盖层纪（约 1600–1400 Ma）浅海盖层广布，阳光透亮的陆架成为微生物席与早期真核实验场。透光带广阔，初级生产以微生物与藻类为主；席状群落改变局部化学与沉积，却缺少后生动物扰动。化石仍少，细胞结构复杂度在暗中积累。陆地依旧是岩石荒漠，降雨直接冲刷入海；没有森林或土壤生物群。低氧温室下气候波动幅度相对显生宙偏小。大陆缓慢漂移，为后文罗迪尼亚拼合积蓄构造背景。生命在巩固而非喧哗——这是「无聊十亿年」前半段的典型面貌。阅读提示：阳光陆架上的席与藻，是这一纪的主角。宏观动物还没来，但细胞实验在进行。大陆漂移的慢镜头，是为罗迪尼亚与后来的冰期—辐射节奏铺路。分项速写——大气：低氧温室。温室低氧；气候波动幅度相对显生宙偏小。 海洋：广布盖层浅海。透光带广阔，初级生产以微生物与藻类为主。 陆地：稳定台地，荒芜陆地。陆地依旧是岩石荒漠，降雨直接冲刷进入海洋。 生物：藻类与微生物席；宏体动物未到。早期真核实验在显微镜下进行，肉眼看不见「动物」。",
     "detail_en": "The Calymmian (≈1600–1400 Ma) has widespread shallow covers: sunlit shelves host mats and early eukaryotic experiments. Primary production is microbial and algal; mats remake chemistry and sediments without metazoan bioturbation. Fossils stay scarce while cell complexity quietly builds. Land is rocky desert—rain washes straight to sea—with no forests or soil biotas. A low-oxygen greenhouse with milder swings than the Phanerozoic. Slow continental drift tees up Rodinia. Life consolidates rather than shouts—classic early boring-billion mood."
    },
-   "layer_zh": [],
+   "layer_zh": [
+    {
+     "text": "今天多细胞真核生物的祖先，被认为大约在15亿年前演化出现。",
+     "kind": "life",
+     "source": "OpenStax Concepts of Biology 13.2",
+     "url": "https://openstax.org/books/concepts-biology/pages/13-2-eukaryotic-origins",
+     "quote": "The ancestors of today’s multicellular eukaryotes are thought to have evolved about 1.5 billion years ago."
+    },
+    {
+     "text": "照片里的叠层石将近15亿年，发现于蒙大拿州冰川国家公园。",
+     "kind": "life",
+     "source": "OpenStax Concepts of Biology 13.1",
+     "url": "https://openstax.org/books/concepts-biology/pages/13-1-prokaryotic-diversity",
+     "quote": "This photo shows stromatolites that are nearly 1.5 billion years old, found in Glacier National Park, Montana."
+    }
+   ],
    "sources_link": {
     "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart": {
      "label": "ICS Chronostratigraphic Chart",
@@ -1257,6 +1279,27 @@
      "text": "首现（据 OneZoom 节点年代）：真菌（约 950 Ma）",
      "kind": "first_appearance",
      "source": "OneZoom node date (local oz.sqlite)"
+    },
+    {
+     "text": "澳大利亚中部苦泉组的一块叠层石燧石样品大约有8.5亿年。",
+     "kind": "life",
+     "source": "UCMP Proterozoic",
+     "url": "https://ucmp.berkeley.edu/precambrian/proterozoic.php",
+     "quote": "A sample of stromatolitic chert from the Bitter Springs Formation of central Australia, about 850 million years old."
+    },
+    {
+     "text": "叠层石多样性在元古宙大部分时间里增加；直到大约10亿年前，它们在全世界浅水中繁盛。",
+     "kind": "life",
+     "source": "UCMP Proterozoic",
+     "url": "https://ucmp.berkeley.edu/precambrian/proterozoic.php",
+     "quote": "Stromatolite diversity increased through most of the Proterozoic. Until about one billion years ago, they flourished in shallow waters throughout the world."
+    },
+    {
+     "text": "遗迹化石和分子生物学给出线索：动物可能早在10亿年前就已出现。",
+     "kind": "life",
+     "source": "UCMP Proterozoic",
+     "url": "https://ucmp.berkeley.edu/precambrian/proterozoic.php",
+     "quote": "There are tantalizing hints from trace fossils and molecular biology that animals may have appeared as much as one billion years ago."
     }
    ],
    "sources_link": {
@@ -2154,6 +2197,34 @@
      "text": "二叠纪末大灭绝（约 251.9 Ma）。",
      "kind": "event",
      "source": "evo-novel/canon/life-history.md#Event ledger"
+    },
+    {
+     "text": "现代松柏类是今天最熟悉的裸子植物，在化石记录中最早出现于二叠纪。",
+     "kind": "life",
+     "source": "UCMP Permian",
+     "url": "https://ucmp.berkeley.edu/permian/permian.php",
+     "quote": "Modern conifers, the most familiar gymnosperms of today, first appear in the fossil record of the Permian."
+    },
+    {
+     "text": "银杏类仅存银杏一种，是早二叠世最早出现的裸子植物。",
+     "kind": "life",
+     "source": "OpenStax Biology 2e 26.1",
+     "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+     "quote": "The Ginkgoales, a group of gymnosperms with only one surviving species—the Ginkgo biloba—were the first gymnosperms to appear during the early Permian."
+    },
+    {
+     "text": "犬齿兽（“狗的牙齿”）在晚二叠世、2.6亿年前首次出现，被认为是现代哺乳动物的祖先。",
+     "kind": "life",
+     "source": "OpenStax Biology 2e 29.6",
+     "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals",
+     "quote": "Cynodonts (\"dog teeth\"), which first appeared in the Late Permian period 260 million years ago, are thought to be the ancestors of modern mammals."
+    },
+    {
+     "text": "玻璃山的二叠纪化石属于温暖浅水中的海洋生物。",
+     "kind": "life",
+     "source": "UCMP Permian",
+     "url": "https://ucmp.berkeley.edu/permian/permian.php",
+     "quote": "Permian fossils from the Glass Mountains are of shallow, warm-water marine life."
     }
    ],
    "sources_link": {
@@ -2385,6 +2456,27 @@
      "text": "首现（据 OneZoom 节点年代）：哺乳（约 180 Ma）",
      "kind": "first_appearance",
      "source": "OneZoom node date (local oz.sqlite)"
+    },
+    {
+     "text": "侏罗纪的其他植食恐龙包括带骨板的剑龙类。",
+     "kind": "life",
+     "source": "UCMP Jurassic",
+     "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php",
+     "quote": "Other herbivorous dinosaurs of the Jurassic included the plated stegosaurs."
+    },
+    {
+     "text": "侏罗纪头足类包括有旋卷外壳的菊石，以及箭石；箭石是现代乌贼的近亲，但具有沉重、钙化、子弹形且部分内置的壳。",
+     "kind": "life",
+     "source": "UCMP Jurassic",
+     "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php",
+     "quote": "Jurassic cephalopods included the ammonites, with their coiled external shells (upper left), and the belemnites, close relatives of modern squid but with heavy, calcified, bullet-shaped, partially internal shells."
+    },
+    {
+     "text": "从侏罗纪地质材料中回收的花粉化石，曾被归为被子植物。",
+     "kind": "life",
+     "source": "OpenStax Biology 2e 26.1",
+     "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+     "quote": "Fossilized pollen recovered from Jurassic geological material has been attributed to angiosperms."
     }
    ],
    "sources_link": {
@@ -2748,6 +2840,27 @@
      "text": "首现：Homo（约 2.8 Ma）",
      "kind": "first_appearance",
      "source": "evo-novel/canon/clade-lanes.md#homo"
+    },
+    {
+     "text": "化石记录以及人类与黑猩猩DNA的比较表明，二者大约在600万年前从共同的人猿祖先处分歧。",
+     "kind": "life",
+     "source": "OpenStax Biology 2e 29.7",
+     "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+     "quote": "Evidence from the fossil record and from a comparison of human and chimpanzee DNA suggests that humans and chimpanzees diverged from a common hominoid ancestor approximately six million years ago."
+    },
+    {
+     "text": "对另一种早期物种南方古猿阿法种了解更多，它生活在390万至290万年前。",
+     "kind": "life",
+     "source": "OpenStax Biology 2e 29.7",
+     "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+     "quote": "More is known about another early species, Australopithecus afarensis, which lived between 3.9 and 2.9 million years ago."
+    },
+    {
+     "text": "加州海岸山脉出露大片中新世地层，化石包括大型藻类、微体化石、贝壳、蟹和鼠海豚。",
+     "kind": "life",
+     "source": "UCMP Cenozoic",
+     "url": "https://ucmp.berkeley.edu/cenozoic/cenozoic.php",
+     "quote": "Monterey Formation: Vast area of exposed Miocene outcrops along the coastal ranges of California. Fossils include macroalgae, microfossils, shells, crabs, and porpoises."
     }
    ],
    "sources_link": {

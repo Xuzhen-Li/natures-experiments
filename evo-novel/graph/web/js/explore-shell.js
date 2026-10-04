@@ -2,11 +2,132 @@
  * EVO science explorer — single-layer shell.
  * Tree is the stage; Earth is an orb; essays live in an on-demand sheet.
  */
-(function () {
+(function (root) {
   "use strict";
 
-  var T = window.EvoExploreTime;
-  var R = window.EvoExploreResolve;
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  var LAYER_KIND = {
+    first_appearance: "首现",
+    event: "事件",
+    environment: "环境"
+  };
+
+  function layerSourceHtml(item) {
+    if (!item || !item.source) return "";
+    var url = item.url;
+    if (url && /^https?:\/\//i.test(String(url))) {
+      return '<span class="src"><a href="' + esc(url) + '" target="_blank" rel="noopener">' +
+        esc(item.source) + "</a></span>";
+    }
+    return '<span class="src">' + esc(item.source) + "</span>";
+  }
+
+  function layerCluesHtml(items) {
+    var list = [];
+    (items || []).forEach(function (item) {
+      if (!item || !String(item.text || "").trim()) return;
+      list.push(item);
+    });
+    if (!list.length) return "";
+    var lis = list.map(function (item) {
+      var kind = LAYER_KIND[item.kind];
+      var kindHtml = kind ? '<span class="layer-kind">' + kind + "</span>" : "";
+      return "<li>" + kindHtml + esc(item.text) + layerSourceHtml(item) + "</li>";
+    }).join("");
+    return '<section class="layer-clues"><h4>这一纪的线索</h4><ul class="layer-list">' +
+      lis + "</ul></section>";
+  }
+
+  function extinctionLineHtml(p) {
+    var x = p && p.extinction;
+    if (!x || !String(x.name_zh || "").trim()) return "";
+    var line = esc(x.name_zh) + "：属损失 " + esc(x.genus_loss_pct) + "，种损失 " + esc(x.species_loss_pct);
+    var src = x.source ? ' <span class="src">' + esc(x.source) + "</span>" : "";
+    return '<p class="ext-line">' + line + src + "</p>";
+  }
+
+  function formatLinkedSources(sources, sourcesLink, formatSourceHtml) {
+    var linkMap = sourcesLink || {};
+    return (sources || []).filter(Boolean).map(function (src) {
+      var raw = String(src);
+      var meta = linkMap[raw];
+      var url = meta && meta.url;
+      if (url && /^https?:\/\//i.test(String(url))) {
+        var label = meta.label != null && String(meta.label) !== "" ? String(meta.label) : raw;
+        return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(label) + "</a>";
+      }
+      if (typeof formatSourceHtml === "function") return formatSourceHtml([raw]);
+      if (/^https?:\/\//i.test(raw)) {
+        return '<a href="' + esc(raw) + '" target="_blank" rel="noopener noreferrer">' + esc(raw) + "</a>";
+      }
+      return esc(raw);
+    }).join("<br>");
+  }
+
+  function periodBadgesHtml(p, labels) {
+    var L = labels || {};
+    var climate = (L.climate && L.climate[p.climate]) || p.climate || "—";
+    var ice = (L.ice && L.ice[p.ice]) || p.ice || "—";
+    var sea = (L.sea && L.sea[p.sea_level]) || p.sea_level || "—";
+    var badges = [
+      '<span class="badge">' + esc(climate) + "</span>",
+      '<span class="badge">冰 · ' + esc(ice) + "</span>",
+      '<span class="badge">海 · ' + esc(sea) + "</span>"
+    ];
+    if (p.o2_badge === true && p.o2_pct != null) {
+      badges.push('<span class="badge">O₂ ≈ ' + esc(p.o2_pct) + "%</span>");
+    }
+    if (p.co2_ppm != null) badges.push('<span class="badge">CO₂ ≈ ' + esc(p.co2_ppm) + " ppm</span>");
+    return '<div class="badges">' + badges.join("") + "</div>";
+  }
+
+  /** Drop the opening block only when that exact text already sits inside detail_zh. */
+  function dropDuplicateLead(blocks, detailZh, essayText) {
+    var out = (blocks || []).slice();
+    if (out.length < 2) return out;
+    var detail = String(detailZh || "");
+    var lead = String(out[0] || "").trim();
+    var essay = String(essayText == null ? "" : essayText).trim();
+    if (!lead || !detail) return out;
+    if (essay && lead === essay) return out;
+    if (detail.indexOf(lead) >= 0) out.shift();
+    return out;
+  }
+
+  function periodProseHtml(p, ctx, catalog, resolve) {
+    var eco = (p && p.ecology) || {};
+    var detail = eco.detail_zh || "";
+    var essay = String(resolve.stripEssayMeta(detail || eco.summary_zh || (p && p.blurb_zh) || "")).trim();
+    var blocks = dropDuplicateLead(resolve.assemblePeriodBlocks(p, ctx), detail, essay);
+    var idx = essay ? blocks.indexOf(essay) : -1;
+    var head = idx >= 0 ? blocks.slice(0, idx + 1) : blocks;
+    var tail = idx >= 0 ? blocks.slice(idx + 1) : [];
+    return resolve.blocksToHtml(head, catalog) +
+      layerCluesHtml(p && p.layer_zh) +
+      extinctionLineHtml(p) +
+      resolve.blocksToHtml(tail, catalog);
+  }
+
+  var shellApi = {
+    esc: esc,
+    layerCluesHtml: layerCluesHtml,
+    extinctionLineHtml: extinctionLineHtml,
+    formatLinkedSources: formatLinkedSources,
+    periodBadgesHtml: periodBadgesHtml,
+    dropDuplicateLead: dropDuplicateLead,
+    periodProseHtml: periodProseHtml
+  };
+  if (typeof module !== "undefined" && module.exports) module.exports = shellApi;
+  if (root) root.EvoExploreShell = shellApi;
+  if (typeof document === "undefined") return;
+
+  var T = root.EvoExploreTime;
+  var R = root.EvoExploreResolve;
   if (!T || !R) {
     console.error("explore-time / explore-resolve missing");
     return;
@@ -28,11 +149,6 @@
   var entry = R.resolveExploreEntry(location.hash, location.search);
   var viewMode = "spiral";
   var timePoints = [];
-
-  function esc(s) {
-    return String(s == null ? "" : s)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  }
 
   function frameApi(frame, name) {
     try { return frame && frame.contentWindow && frame.contentWindow[name]; }
@@ -246,18 +362,11 @@
     var el = document.getElementById("tab-period");
     if (!el || !p) return;
     var eco = p.ecology || {};
-    var L = T.LABELS;
-    var badges = [];
-    badges.push('<span class="badge">' + esc(L.climate[p.climate] || p.climate || "—") + "</span>");
-    badges.push('<span class="badge">冰 · ' + esc(L.ice[p.ice] || p.ice || "—") + "</span>");
-    badges.push('<span class="badge">海 · ' + esc(L.sea[p.sea_level] || p.sea_level || "—") + "</span>");
-    if (p.o2_pct != null) badges.push('<span class="badge">O₂ ≈ ' + esc(p.o2_pct) + "%</span>");
-    if (p.co2_ppm != null) badges.push('<span class="badge">CO₂ ≈ ' + esc(p.co2_ppm) + " ppm</span>");
     var detailEn = R.stripEssayMeta(eco.detail_en || "");
     el.innerHTML =
       "<h3>" + esc(p.name_zh) + " <span class=\"en\">" + esc(p.name_en) + "</span></h3>" +
-      '<div class="badges">' + badges.join("") + "</div>" +
-      R.blocksToHtml(R.assemblePeriodBlocks(p, guideCtx()), navCatalog) +
+      periodBadgesHtml(p, T.LABELS) +
+      periodProseHtml(p, guideCtx(), navCatalog, R) +
       (detailEn ? '<p class="en">' + R.linkifyNav(detailEn, navCatalog) + "</p>" : "");
     fillPeriodAsides(p, el);
   }
@@ -337,7 +446,7 @@
     if (!el) return;
     var bits = ['<p class="src">' + esc(R.SITE_CAVEAT) + "</p>"];
     if (p && p.sources && p.sources.length) {
-      bits.push("<h3>本纪</h3><p class=\"src\">" + R.formatSourceHtml(p.sources) + "</p>");
+      bits.push("<h3>本纪</h3><p class=\"src\">" + formatLinkedSources(p.sources, p.sources_link, R.formatSourceHtml) + "</p>");
     }
     var ecoU = R.uniqueUncertainty((p && p.ecology && p.ecology.uncertainty) || []);
     if (ecoU.length) {
@@ -587,4 +696,4 @@
   }).catch(function () {
     label.innerHTML = '<b style="color:#e08">无法加载 earth_state.json</b>';
   });
-})();
+})(typeof window !== "undefined" ? window : global);

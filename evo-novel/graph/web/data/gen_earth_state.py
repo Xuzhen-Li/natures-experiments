@@ -222,7 +222,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(HERE))))
 EARTH_REL = "evo-novel/canon/earth-history.md"
 LIFE_REL = "evo-novel/canon/life-history.md"
 SPINE_PATH = os.path.join(HERE, "clade_spine.json")
+WEB_LAYER = os.path.join(HERE, "period_layer_sources.json")
 LAYER_MAX = 8
+LAYER_TOTAL_MAX = 10
+WEB_KINDS = {"event", "life", "environment"}
 
 # Opening-range fix only: essays still say the old Cambrian/Ordovician
 # boundary 485.4. earth_timeline.json and canon use 486.9.
@@ -605,13 +608,63 @@ def select_first_appearances(rows, period, limit):
     return out
 
 
-def build_layer(period, spine_rows, canon_items):
+def load_web_layer():
+    """period_id -> extra {text_zh, kind, source, url, quote} rows."""
+    if not os.path.isfile(WEB_LAYER):
+        return {}
+    data = json.load(open(WEB_LAYER, encoding="utf-8"))
+    rows = data.get("items") if isinstance(data, dict) else data
+    if not isinstance(rows, list):
+        raise SystemExit("period_layer_sources.json items must be a list")
+    by = {}
+    for row in rows:
+        pid = row.get("period_id")
+        if not pid:
+            raise SystemExit("period_layer_sources.json row missing period_id")
+        by.setdefault(pid, []).append(row)
+    return by
+
+
+def append_web_layer(pid, layer, web_by):
+    """Keep canon and spine lines, then sourced web lines, capped at 10."""
+    out = list(layer)
+    for row in web_by.get(pid, []):
+        if len(out) >= LAYER_TOTAL_MAX:
+            break
+        kind = row.get("kind")
+        text = row.get("text_zh")
+        quote = row.get("quote")
+        url = row.get("url")
+        source = row.get("source")
+        if kind not in WEB_KINDS:
+            raise SystemExit(pid + " web layer kind " + str(kind))
+        if not isinstance(text, str) or not text.strip():
+            raise SystemExit(pid + " web layer empty text_zh")
+        if not isinstance(quote, str) or not quote.strip():
+            raise SystemExit(pid + " web layer empty quote")
+        if not isinstance(url, str) or not url.strip():
+            raise SystemExit(pid + " web layer empty url")
+        if not isinstance(source, str) or not source.strip():
+            raise SystemExit(pid + " web layer empty source")
+        out.append({
+            "text": text,
+            "kind": kind,
+            "source": source,
+            "url": url,
+            "quote": quote,
+        })
+    return out
+
+
+def build_layer(period, spine_rows, canon_items, web_by=None):
     canon = list(canon_items or [])
     canon.sort(key=lambda it: 0 if it["kind"] == "event" else 1)
     if len(canon) > LAYER_MAX:
         canon = canon[:LAYER_MAX]
     firsts = select_first_appearances(spine_rows, period, LAYER_MAX - len(canon))
-    return firsts + canon
+    if web_by is None:
+        web_by = load_web_layer()
+    return append_web_layer(period["id"], firsts + canon, web_by)
 
 
 def source_link(text):
@@ -671,6 +724,7 @@ def main():
     ecology_map = load_ecology()
     spine_rows = load_spine()
     canon_by = canon_layer_by_period(periods)
+    web_by = load_web_layer()
     out_periods = []
     missing = []
     for p in periods:
@@ -723,7 +777,7 @@ def main():
         }
         if eco:
             rec["ecology"] = eco
-        rec["layer_zh"] = build_layer(p, spine_rows, canon_by.get(pid, []))
+        rec["layer_zh"] = build_layer(p, spine_rows, canon_by.get(pid, []), web_by)
         rec["sources_link"] = {src: source_link(src) for src in rec["sources"]}
         out_periods.append(rec)
 
@@ -752,7 +806,8 @@ def main():
             "note": "Per-period planetary STATE schematic (atmosphere/climate/sea/continents/ice/biota). "
                     "Not paleogeography or fossil imagery. CO2/O2 are order-of-magnitude model values. "
                     "extinction_events are the Phanerozoic 'Big Five' only (pre-540Ma losses unquantified). "
-                    "layer_zh is a separate sourced aside. o2_badge is false when the only source is the ICS chart. "
+                    "layer_zh is a separate sourced aside; rows with url and quote come from period_layer_sources.json and follow the canon and spine lines. "
+                    "o2_badge is false when the only source is the ICS chart. "
                     "periods[].extinction repeats the Big Five loss ranges on the ending period.",
             "scale": {"co2_preindustrial_ppm": 280, "o2_modern_pct": 20.95},
             "paleomap_time_points_ma": PALEOMAP_MA,

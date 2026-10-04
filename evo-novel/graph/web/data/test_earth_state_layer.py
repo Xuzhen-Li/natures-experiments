@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlparse
 
 import gen_earth_state as gen
 
@@ -18,7 +19,20 @@ TIMELINE = HERE / "earth_timeline.json"
 SPINE = HERE / "clade_spine.json"
 
 FA = re.compile(r"^首现(?:（据 OneZoom 节点年代）)?：(.+)（约 ([0-9.]+) Ma）$")
-KINDS = {"first_appearance", "event", "environment"}
+KINDS = {"first_appearance", "event", "life", "environment"}
+# Hosts allowed on sourced layer rows. ICS is boundary ages only.
+ALLOWED_HOSTS = {
+    "openstax.org",
+    "www.openstax.org",
+    "ucmp.berkeley.edu",
+    "www.ucmp.berkeley.edu",
+    "evolution.berkeley.edu",
+    "www.evolution.berkeley.edu",
+    "naturalhistory.si.edu",
+    "www.naturalhistory.si.edu",
+    "stratigraphy.org",
+    "www.stratigraphy.org",
+}
 # Periods whose earth-state sources list is only the ICS chart.
 CHART_ONLY = {
     "mesoarchean",
@@ -99,7 +113,7 @@ def test_layer_shape_and_spine(data, spine, timeline_periods):
     for p in data["periods"]:
         layer = p.get("layer_zh")
         check(isinstance(layer, list), p["id"] + " layer_zh")
-        check(len(layer) <= 8, p["id"] + " layer longer than 8")
+        check(len(layer) <= 10, p["id"] + " layer longer than 10")
         expect = gen.build_layer(by_tl[p["id"]], spine, canon.get(p["id"], []))
         check(layer == expect, p["id"] + " layer_zh drifted from generator")
         for it in layer:
@@ -129,7 +143,7 @@ def test_event_numbers(data):
     cache = {}
     for p in data["periods"]:
         for it in p["layer_zh"]:
-            if it["kind"] == "first_appearance":
+            if it["kind"] == "first_appearance" or it.get("url"):
                 continue
             rel, _, heading = it["source"].partition("#")
             check(rel.startswith("evo-novel/canon/") and heading, it["source"])
@@ -159,6 +173,21 @@ def test_extinction(data):
             check(src in ext["source"], p["id"] + " dropped extinction source")
 
 
+def test_web_layer_quotes(data):
+    """Sourced add-ons: a url requires a quote, and the host is on the allow-list."""
+    for p in data["periods"]:
+        layer = p["layer_zh"]
+        check(len(layer) <= 10, p["id"] + " has more than 10 layer items")
+        for it in layer:
+            url = it.get("url")
+            if not url:
+                continue
+            quote = it.get("quote")
+            check(isinstance(quote, str) and quote.strip(), p["id"] + " url without quote")
+            host = (urlparse(url).hostname or "").lower()
+            check(host in ALLOWED_HOSTS, p["id"] + " host not allowed: " + host)
+
+
 def test_assignment_locks(timeline_periods):
     check(gen.periods_for("冥古宙 Hadean", "4.567–4.031 Ga", timeline_periods) == ["hadean"],
           "hadean span leaked")
@@ -181,6 +210,7 @@ def main():
     test_sources_link(data)
     test_layer_shape_and_spine(data, spine, timeline_periods)
     test_event_numbers(data)
+    test_web_layer_quotes(data)
     test_extinction(data)
     test_assignment_locks(timeline_periods)
     print("ok earth_state layer", len(data["periods"]), "periods")

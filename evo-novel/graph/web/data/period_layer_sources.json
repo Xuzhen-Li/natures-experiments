@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "note": "Extra sentences appended to periods[].layer_zh by gen_earth_state.py. Each quote is copied from the url. text_zh does not add facts beyond that quote."
+  },
+  "items": [
+    {
+      "period_id": "mesoarchean",
+      "kind": "life",
+      "text_zh": "大约30亿年前光合作用演化出来；微生物席里有的原核生物改用更易得到的阳光，有的仍靠热液口的化学物质为食。",
+      "source": "OpenStax Concepts of Biology 13.1",
+      "url": "https://openstax.org/books/concepts-biology/pages/13-1-prokaryotic-diversity",
+      "quote": "With the evolution of photosynthesis about 3 billion years ago, some prokaryotes in microbial mats came to use a more widely available energy source—sunlight—whereas others were still dependent on chemicals from hydrothermal vents for food."
+    },
+    {
+      "period_id": "calymmian",
+      "kind": "life",
+      "text_zh": "今天多细胞真核生物的祖先，被认为大约在15亿年前演化出现。",
+      "source": "OpenStax Concepts of Biology 13.2",
+      "url": "https://openstax.org/books/concepts-biology/pages/13-2-eukaryotic-origins",
+      "quote": "The ancestors of today’s multicellular eukaryotes are thought to have evolved about 1.5 billion years ago."
+    },
+    {
+      "period_id": "calymmian",
+      "kind": "life",
+      "text_zh": "照片里的叠层石将近15亿年，发现于蒙大拿州冰川国家公园。",
+      "source": "OpenStax Concepts of Biology 13.1",
+      "url": "https://openstax.org/books/concepts-biology/pages/13-1-prokaryotic-diversity",
+      "quote": "This photo shows stromatolites that are nearly 1.5 billion years old, found in Glacier National Park, Montana."
+    },
+    {
+      "period_id": "tonian",
+      "kind": "life",
+      "text_zh": "澳大利亚中部苦泉组的一块叠层石燧石样品大约有8.5亿年。",
+      "source": "UCMP Proterozoic",
+      "url": "https://ucmp.berkeley.edu/precambrian/proterozoic.php",
+      "quote": "A sample of stromatolitic chert from the Bitter Springs Formation of central Australia, about 850 million years old."
+    },
+    {
+      "period_id": "tonian",
+      "kind": "life",
+      "text_zh": "叠层石多样性在元古宙大部分时间里增加；直到大约10亿年前，它们在全世界浅水中繁盛。",
+      "source": "UCMP Proterozoic",
+      "url": "https://ucmp.berkeley.edu/precambrian/proterozoic.php",
+      "quote": "Stromatolite diversity increased through most of the Proterozoic. Until about one billion years ago, they flourished in shallow waters throughout the world."
+    },
+    {
+      "period_id": "tonian",
+      "kind": "life",
+      "text_zh": "遗迹化石和分子生物学给出线索：动物可能早在10亿年前就已出现。",
+      "source": "UCMP Proterozoic",
+      "url": "https://ucmp.berkeley.edu/precambrian/proterozoic.php",
+      "quote": "There are tantalizing hints from trace fossils and molecular biology that animals may have appeared as much as one billion years ago."
+    },
+    {
+      "period_id": "permian",
+      "kind": "life",
+      "text_zh": "现代松柏类是今天最熟悉的裸子植物，在化石记录中最早出现于二叠纪。",
+      "source": "UCMP Permian",
+      "url": "https://ucmp.berkeley.edu/permian/permian.php",
+      "quote": "Modern conifers, the most familiar gymnosperms of today, first appear in the fossil record of the Permian."
+    },
+    {
+      "period_id": "permian",
+      "kind": "life",
+      "text_zh": "银杏类仅存银杏一种，是早二叠世最早出现的裸子植物。",
+      "source": "OpenStax Biology 2e 26.1",
+      "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+      "quote": "The Ginkgoales, a group of gymnosperms with only one surviving species—the Ginkgo biloba—were the first gymnosperms to appear during the early Permian."
+    },
+    {
+      "period_id": "permian",
+      "kind": "life",
+      "text_zh": "犬齿兽（“狗的牙齿”）在晚二叠世、2.6亿年前首次出现，被认为是现代哺乳动物的祖先。",
+      "source": "OpenStax Biology 2e 29.6",
+      "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals",
+      "quote": "Cynodonts (\"dog teeth\"), which first appeared in the Late Permian period 260 million years ago, are thought to be the ancestors of modern mammals."
+    },
+    {
+      "period_id": "permian",
+      "kind": "life",
+      "text_zh": "玻璃山的二叠纪化石属于温暖浅水中的海洋生物。",
+      "source": "UCMP Permian",
+      "url": "https://ucmp.berkeley.edu/permian/permian.php",
+      "quote": "Permian fossils from the Glass Mountains are of shallow, warm-water marine life."
+    },
+    {
+      "period_id": "jurassic",
+      "kind": "life",
+      "text_zh": "侏罗纪的其他植食恐龙包括带骨板的剑龙类。",
+      "source": "UCMP Jurassic",
+      "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php",
+      "quote": "Other herbivorous dinosaurs of the Jurassic included the plated stegosaurs."
+    },
+    {
+      "period_id": "jurassic",
+      "kind": "life",
+      "text_zh": "侏罗纪头足类包括有旋卷外壳的菊石，以及箭石；箭石是现代乌贼的近亲，但具有沉重、钙化、子弹形且部分内置的壳。",
+      "source": "UCMP Jurassic",
+      "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php",
+      "quote": "Jurassic cephalopods included the ammonites, with their coiled external shells (upper left), and the belemnites, close relatives of modern squid but with heavy, calcified, bullet-shaped, partially internal shells."
+    },
+    {
+      "period_id": "jurassic",
+      "kind": "life",
+      "text_zh": "从侏罗纪地质材料中回收的花粉化石，曾被归为被子植物。",
+      "source": "OpenStax Biology 2e 26.1",
+      "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+      "quote": "Fossilized pollen recovered from Jurassic geological material has been attributed to angiosperms."
+    },
+    {
+      "period_id": "neogene",
+      "kind": "life",
+      "text_zh": "化石记录以及人类与黑猩猩DNA的比较表明，二者大约在600万年前从共同的人猿祖先处分歧。",
+      "source": "OpenStax Biology 2e 29.7",
+      "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+      "quote": "Evidence from the fossil record and from a comparison of human and chimpanzee DNA suggests that humans and chimpanzees diverged from a common hominoid ancestor approximately six million years ago."
+    },
+    {
+      "period_id": "neogene",
+      "kind": "life",
+      "text_zh": "对另一种早期物种南方古猿阿法种了解更多，它生活在390万至290万年前。",
+      "source": "OpenStax Biology 2e 29.7",
+      "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+      "quote": "More is known about another early species, Australopithecus afarensis, which lived between 3.9 and 2.9 million years ago."
+    },
+    {
+      "period_id": "neogene",
+      "kind": "life",
+      "text_zh": "加州海岸山脉出露大片中新世地层，化石包括大型藻类、微体化石、贝壳、蟹和鼠海豚。",
+      "source": "UCMP Cenozoic",
+      "url": "https://ucmp.berkeley.edu/cenozoic/cenozoic.php",
+      "quote": "Monterey Formation: Vast area of exposed Miocene outcrops along the coastal ranges of California. Fossils include macroalgae, microfossils, shells, crabs, and porpoises."
+    }
+  ]
+}
