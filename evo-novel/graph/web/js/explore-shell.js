@@ -44,6 +44,63 @@
       lis + "</ul></section>";
   }
 
+  function storyDetailHtml(ch) {
+    var bits = [];
+    if (ch.science) {
+      bits.push('<p><span class="story-k">科学点</span>' + esc(ch.science) + "</p>");
+    }
+    if (ch.hook) {
+      bits.push('<p><span class="story-k">故事钩子</span>' + esc(ch.hook) + "</p>");
+    }
+    var badges = [];
+    if (ch.pending) badges.push('<span class="badge warn">待确认</span>');
+    (ch.tag_names || []).forEach(function (name) {
+      badges.push('<span class="badge">' + esc(name) + "</span>");
+    });
+    if (badges.length) bits.push('<div class="badges">' + badges.join("") + "</div>");
+    return bits.join("");
+  }
+
+  function storyListHtml(chapters, listId) {
+    var idAttr = listId ? ' id="' + esc(listId) + '"' : "";
+    return '<ul class="story-list"' + idAttr + ">" + (chapters || []).map(function (ch) {
+      return '<li><details class="story-chap"><summary>' + esc(ch.id) + " " + esc(ch.title) +
+        "</summary><div class=\"story-detail\">" + storyDetailHtml(ch) + "</div></details></li>";
+    }).join("") + "</ul>";
+  }
+
+  /** Fetch payload → chapter rows. A missing file, a bad body, or a non-array yields []. */
+  function chaptersFromOutline(data) {
+    if (!data || !Array.isArray(data.chapters)) return [];
+    return data.chapters;
+  }
+
+  /** First paint has no rendered id, so it still draws. The same id does not redraw. */
+  function shouldRenderPeriodSheet(renderedId, periodId) {
+    return renderedId !== periodId;
+  }
+
+  /** Compact primary lists, then one collapsed line per side lane. Empty → "". */
+  function periodStoriesHtml(grouped) {
+    if (!grouped) return "";
+    var primary = grouped.primary || [];
+    var sides = grouped.sides || [];
+    if (!primary.length && !sides.length) return "";
+    var html = '<details class="period-stories" open><summary><h4>这一纪的故事</h4></summary>';
+    primary.forEach(function (group) {
+      html += '<div class="story-primary"><h5>主线 · ' + esc(group.lane_name_zh || group.lane) +
+        "</h5>" + storyListHtml(group.chapters) + "</div>";
+    });
+    sides.forEach(function (group, index) {
+      var n = (group.chapters || []).length;
+      var listId = "story-side-" + String(group.lane || index);
+      html += '<div class="story-side"><button type="button" class="story-side-toggle" aria-expanded="false" aria-controls="' +
+        esc(listId) + '">' + esc(group.lane_name_zh || group.lane) + " · " + n + " 章</button>" +
+        storyListHtml(group.chapters, listId) + "</div>";
+    });
+    return html + "</details>";
+  }
+
   function extinctionCitations(source) {
     return String(source || "").split("；").map(function (s) { return s.trim(); }).filter(Boolean);
   }
@@ -142,8 +199,15 @@
     var idx = essay ? blocks.indexOf(essay) : -1;
     var head = idx >= 0 ? blocks.slice(0, idx + 1) : blocks;
     var tail = idx >= 0 ? blocks.slice(idx + 1) : [];
+    var stories = "";
+    if (resolve && resolve.groupPeriodStories && ctx && ctx.outlineChapters) {
+      stories = periodStoriesHtml(resolve.groupPeriodStories(
+        ctx.outlineChapters, p && p.id, ctx.tagNames || {}
+      ));
+    }
     return resolve.blocksToHtml(head, catalog) +
       layerCluesHtml(p && p.layer_zh) +
+      stories +
       extinctionLineHtml(p) +
       resolve.blocksToHtml(tail, catalog);
   }
@@ -151,6 +215,9 @@
   var shellApi = {
     esc: esc,
     layerCluesHtml: layerCluesHtml,
+    periodStoriesHtml: periodStoriesHtml,
+    chaptersFromOutline: chaptersFromOutline,
+    shouldRenderPeriodSheet: shouldRenderPeriodSheet,
     extinctionLineHtml: extinctionLineHtml,
     extinctionSourceFullHtml: extinctionSourceFullHtml,
     openExtinctionToast: openExtinctionToast,
@@ -179,6 +246,9 @@
   var hookTimer = null;
   var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   var storyNodes = [];
+  var outlineChapters = [];
+  var tagNames = {};
+  var renderedPeriodId = null;
   var intros = { by_name: {} };
   var thickBlurbs = {};
   var navCatalog = [];
@@ -230,7 +300,10 @@
       flashHook(p);
       flashEarth(p);
     }
-    renderPeriodSheet(p);
+    if (shouldRenderPeriodSheet(renderedPeriodId, p.id)) {
+      renderPeriodSheet(p);
+      renderedPeriodId = p.id;
+    }
     renderAsideSheet(p);
     renderSrcSheet(p, lastTap);
     syncAsideTab(p);
@@ -367,7 +440,9 @@
       intros: intros,
       nodes: storyNodes,
       periods: clock.getPeriods(),
-      catalog: navCatalog
+      catalog: navCatalog,
+      outlineChapters: outlineChapters,
+      tagNames: tagNames
     };
   }
 
@@ -696,7 +771,16 @@
   };
   document.getElementById("sheetBody").addEventListener("click", function (e) {
     var t = e.target;
-    if (!t || t.tagName !== "BUTTON") return;
+    if (!t || !t.closest) return;
+    var sideBtn = t.closest(".story-side-toggle");
+    if (sideBtn) {
+      var box = sideBtn.closest(".story-side");
+      if (!box) return;
+      var open = box.classList.toggle("is-open");
+      sideBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      return;
+    }
+    if (t.tagName !== "BUTTON") return;
     if (onNavClick(t)) return;
     if (t.getAttribute("data-open-md")) openMd(t.getAttribute("data-open-md"));
   });
@@ -717,13 +801,17 @@
     fetch("../index.json").then(function (r) { return r.json(); }).catch(function () { return { nodes: [] }; }),
     fetch("../../../vendor/OZtree/taxon_intros.json").then(function (r) { return r.json(); }).catch(function () { return { by_name: {} }; }),
     fetch("data/period_blurbs_thick.json").then(function (r) { return r.json(); }).catch(function () { return {}; }),
-    fetch("data/clade_spine.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    fetch("data/clade_spine.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+    fetch("data/outline_v2.json").then(function (r) { return r.ok ? r.json() : { chapters: [] }; }).catch(function () { return { chapters: [] }; }),
+    fetch("data/story_network.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (pack) {
     var data = pack[0];
     storyNodes = (pack[1] && pack[1].nodes) || [];
     intros = pack[2] || { by_name: {} };
     thickBlurbs = pack[3] || {};
     if (pack[4]) R.loadCladeSpine(pack[4]);
+    outlineChapters = chaptersFromOutline(pack[5]);
+    tagNames = R.crossingNames(pack[6] || {});
     clock.load(data);
     timePoints = R.timeViewPoints(intros, clock.getPeriods(), storyNodes);
     navCatalog = R.buildNavCatalog(clock.getPeriods(), intros, storyNodes);

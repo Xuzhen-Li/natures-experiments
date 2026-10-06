@@ -1,6 +1,6 @@
 # 全书连载大纲索引 — v2
 
-> **English Summary:** Index of the v2 story grid: lanes × geological periods, 835 rows. Primary chapters (`chNNN`) walk toward humans. Side lanes, forks, crossings, and laterals share that grid. V11 and V12 are off-grid asides; their outlines are not written yet.
+> **English Summary:** Index of the v2 story grid: lanes × geological periods, 835 rows. Primary chapters (`chNNN`) walk toward humans. Side lanes, forks, crossings, and laterals share that grid. V11 and V12 are off-grid asides (outlines in `v2/asides/`).
 
 网格是车道 × 地质时期。一格是一条血脉在一个纪里的位置。读者沿当前车道往更年轻的纪走。岔口可以进入子车道。交汇是共享的地球事件，这一纪还活着的车道可以换道。横线是写了出处的非祖裔连线，例如内共生。不另选时走主线，主线走向人类。
 
@@ -35,10 +35,10 @@ V01 的主线是已经写完的 ch001–ch006。这一卷名义上多出的 14 �
 
 | 卷 | 名称 | 章数 | 大纲 |
 |----|------|------|------|
-| V11 | 他星 | 70 | 未写 |
-| V12 | 框架 | 95 | 未写 |
+| V11 | 他星 | 70 | [V11-xeno](v2/asides/V11-xeno.md) |
+| V12 | 框架 | 95 | [V12-frame](v2/asides/V12-frame.md) |
 
-这两卷是旁白，不占网格格子。
+这两卷是旁白，不占网格格子；每行用「挂点」列指向它评注的网格章。V12 的 F&H 列覆盖第 1–6、14、19 章。
 
 ## 游标
 
@@ -46,4 +46,6 @@ ch001–ch006 已定稿。下一章是 ch007，格子 L01@rhyacian，行在 [V02
 
 ## 未决
 
-旧大纲的 Freeman & Herron 二十章覆盖矩阵还在 [v1 归档](../../research/attic/outline-v1/00-series-outline-v1.md) 的「F&H 二十章覆盖矩阵」一节，尚未改挂到 v2 章号。
+旧大纲的 Freeman & Herron 二十章覆盖矩阵还在 [v1 归档](../../research/attic/outline-v1/00-series-outline-v1.md) 的「F&H 二十章覆盖矩阵」一节，第 1–6、14、19 章已由 V12 覆盖；其余章（7–13、15–18、20）尚未改挂到网格章号。
+
+V10 的 `[待确认]` 已试点核源：[V10-sources](v2/sources/V10-sources.md)（核对报告 [V10-sources-verify](v2/review/V10-sources-verify.md)）。其余卷待办。

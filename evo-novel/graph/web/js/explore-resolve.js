@@ -429,6 +429,77 @@
     });
   }
 
+  /** id → name_zh for crossings (and laterals, when they have a Chinese name). */
+  function crossingNames(network) {
+    var map = {};
+    ["crossings", "laterals"].forEach(function (key) {
+      var rows = network && network[key];
+      if (!Array.isArray(rows)) return;
+      rows.forEach(function (row) {
+        if (!row || !row.id || !row.name_zh) return;
+        map[row.id] = String(row.name_zh);
+      });
+    });
+    return map;
+  }
+
+  /**
+   * Chapters of one period, in outline order.
+   * Primary runs split when the lane changes. Side lanes collapse to one bucket each.
+   * Returns null when the period has no chapters.
+   */
+  function groupPeriodStories(chapters, periodId, tagNames) {
+    var names = tagNames || {};
+    var rows = [];
+    (chapters || []).forEach(function (ch) {
+      if (ch && ch.period === periodId) rows.push(ch);
+    });
+    if (!rows.length) return null;
+    var primary = [];
+    var sides = [];
+    var sideByLane = {};
+
+    function present(ch) {
+      var labels = [];
+      (ch.tags || []).forEach(function (id) {
+        if (names[id]) labels.push(names[id]);
+      });
+      return {
+        id: ch.id,
+        title: ch.title || "",
+        science: ch.science || "",
+        hook: ch.hook || "",
+        pending: !!ch.pending,
+        tags: (ch.tags || []).slice(),
+        tag_names: labels,
+        lane: ch.lane,
+        lane_name_zh: ch.lane_name_zh || ch.lane || ""
+      };
+    }
+
+    rows.forEach(function (ch) {
+      var item = present(ch);
+      if (ch.primary) {
+        var last = primary.length ? primary[primary.length - 1] : null;
+        if (!last || last.lane !== ch.lane) {
+          last = { lane: ch.lane, lane_name_zh: item.lane_name_zh, chapters: [] };
+          primary.push(last);
+        }
+        last.chapters.push(item);
+        return;
+      }
+      var bucket = sideByLane[ch.lane];
+      if (!bucket) {
+        bucket = { lane: ch.lane, lane_name_zh: item.lane_name_zh, chapters: [] };
+        sideByLane[ch.lane] = bucket;
+        sides.push(bucket);
+      }
+      bucket.chapters.push(item);
+    });
+    if (!primary.length && !sides.length) return null;
+    return { primary: primary, sides: sides };
+  }
+
   var api = {
     LEGACY_HASHES: LEGACY_HASHES,
     SITE_CAVEAT: SITE_CAVEAT,
@@ -454,7 +525,9 @@
     assembleAtlasHtml: assembleAtlasHtml,
     renderSimpleMd: renderSimpleMd,
     timeViewPoints: timeViewPoints,
-    timeViewVisible: timeViewVisible
+    timeViewVisible: timeViewVisible,
+    crossingNames: crossingNames,
+    groupPeriodStories: groupPeriodStories
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.EvoExploreResolve = api;

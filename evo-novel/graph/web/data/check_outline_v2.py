@@ -17,7 +17,7 @@ ROOT = HERE.parents[3]
 OUTLINE_DIR = ROOT / "evo-novel" / "outline" / "v2"
 
 HEADING = re.compile(
-    r"^##\s+(L\d+)@([A-Za-z0-9_]+)\s+[—–-]\s+.+?\((primary|side),\s*(\d+)\s*章\)\s*$"
+    r"^##\s+(L\d+)@([A-Za-z0-9_]+)\s+[—–-]\s+(.+?)\s+\((primary|side),\s*(\d+)\s*章\)\s*$"
 )
 VOLUME = re.compile(r"^\s*-?\s*volume:\s*(V\d+)\s*$", re.M)
 RANGE = re.compile(r"^ch(\d+)\s*[–—-]\s*ch(\d+)$")
@@ -46,10 +46,11 @@ def parse_outline(text: str) -> tuple[str | None, list[dict]]:
     for lineno, line in enumerate(text.splitlines(), 1):
         heading = HEADING.match(line.strip())
         if heading:
-            lane, period, kind, declared = heading.groups()
+            lane, period, lane_name, kind, declared = heading.groups()
             current = {
                 "line": lineno,
                 "lane": lane,
+                "lane_name": lane_name.strip(),
                 "period": period,
                 "slot": f"{lane}@{period}",
                 "kind": kind,
