@@ -609,8 +609,8 @@
     "not_paleogeography_photo": true,
     "vignette": null
    },
-   "blurb_zh": "成铁纪紧接大氧化开端：游离氧开始积累，海水中铁被氧化沉淀，条带状铁建造进入高峰语境。大气仍远非现代模样，但对厌氧世界已是剧变。厌氧微生物被迫退入缺氧避难所；请记住此后氧不是单调上升，而是长期波动。",
-   "blurb_en": "Just after Great Oxidation onset: free oxygen rises and marine iron oxidizes into banded-iron-formation contexts. Air is still unmodern, but lethal to many anaerobes forced into anoxic refuges. Oxygen will keep oscillating for a long time—not a one-way climb.",
+   "blurb_zh": "成铁纪紧接大氧化开端：游离氧开始积累，海水中的铁会被氧化沉淀。条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，体积最大的一段约在 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇。约 1.88 Ga（年代待确认）另有一波，其后基本消失；成冰纪雪球时期曾短暂再出现（年代待确认）。大气仍远非现代模样，但对厌氧世界已是剧变。厌氧微生物被迫退入缺氧避难所；请记住此后氧不是单调上升，而是长期波动。",
+   "blurb_en": "Just after Great Oxidation onset: free oxygen rises, and marine iron can oxidize and settle. Banded iron formations were already abundant from the Archean to about 2.4 Ga (age unconfirmed), with the largest volume near 2.5–2.4 Ga (age unconfirmed). They largely pause after the Great Oxidation, pulse again near 1.88 Ga (age unconfirmed), then mostly disappear, with a brief return in Cryogenian snowball times (age unconfirmed). Air is still unmodern, but lethal to many anaerobes forced into anoxic refuges. Oxygen will keep oscillating for a long time—not a one-way climb.",
    "sources": [
     "Lyons, Reinhard & Planavsky 2014, 'The rise of oxygen in Earth's early ocean and atmosphere', Nature 506:307 (doi:10.1038/nature13068)",
     "International Chronostratigraphic Chart v2023 — stratigraphy.org/chart"
@@ -619,10 +619,10 @@
    "pending": true,
    "o2_badge": true,
    "ecology": {
-    "summary_zh": "成铁纪紧接大氧化开端：游离氧开始积累，海水中铁被氧化沉淀，条带状铁建造进入高峰语境。大气仍远非现代模样，但对厌氧世界已是剧变。厌氧微生物被迫退入缺氧避难所；请记住此后氧不是单调上升，而是长期波动。大氧化开端：海水中的铁被氧化沉淀，厌氧者被迫退入缺氧避难所；天空仍非现代蓝色。",
-    "summary_en": "Just after Great Oxidation onset: free oxygen rises and marine iron oxidizes into banded-iron-formation contexts. Air is still unmodern, but lethal to many anaerobes forced into anoxic refuges. Oxygen will keep oscillating for a long time—not a one-way climb.Great Oxidation onset: marine iron oxidizes and settles; anaerobes retreat to anoxic refuges; sky still unmodern.",
-    "ocean_zh": "条带状铁建造语境下的氧化浅海；氧水平波动而非单调上升。铁的大规模沉淀改变海水颜色与化学，是行星级「生锈」。",
-    "ocean_en": "Oxidizing shelves in BIF contexts; oxygen oscillates rather than climbs monotonically.",
+    "summary_zh": "成铁纪紧接大氧化开端：游离氧开始积累，海水中的铁会被氧化沉淀。条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，体积最大的一段约在 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇。约 1.88 Ga（年代待确认）另有一波，其后基本消失；成冰纪雪球时期曾短暂再出现（年代待确认）。大气仍远非现代模样，但对厌氧世界已是剧变。厌氧微生物被迫退入缺氧避难所；请记住此后氧不是单调上升，而是长期波动。大氧化开端：海水中的铁被氧化沉淀，厌氧者被迫退入缺氧避难所；天空仍非现代蓝色。",
+    "summary_en": "Just after Great Oxidation onset: free oxygen rises, and marine iron can oxidize and settle. Banded iron formations were already abundant from the Archean to about 2.4 Ga (age unconfirmed), with the largest volume near 2.5–2.4 Ga (age unconfirmed). They largely pause after the Great Oxidation, pulse again near 1.88 Ga (age unconfirmed), then mostly disappear, with a brief return in Cryogenian snowball times (age unconfirmed). Air is still unmodern, but lethal to many anaerobes forced into anoxic refuges. Oxygen will keep oscillating for a long time—not a one-way climb.Great Oxidation onset: marine iron oxidizes and settles; anaerobes retreat to anoxic refuges; sky still unmodern.",
+    "ocean_zh": "氧水平波动而非单调上升。条带状铁建造的最大体积靠近成铁纪开头，约 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇。",
+    "ocean_en": "Oxygen oscillates rather than climbs monotonically. The largest banded-iron volume sits near the start of this period, about 2.5–2.4 Ga (age unconfirmed); deposition largely pauses after the Great Oxidation.",
     "land_zh": "克拉通继续扩大；陆地仍无绿色植被。陆源铁输入与海洋沉淀形成耦合，海岸带成为关键界面。",
     "land_en": "Cratons grow; land still lacks green vegetation.",
     "atmosphere_zh": "游离氧开始积累，但对厌氧世界已具毒性；远非现代氧分压。氧气上升对厌氧者意味着栖息地收缩与氧化胁迫。",
@@ -632,12 +632,12 @@
     "uncertainty": [
      "exact pO2 trajectory"
     ],
-    "detail_zh": "成铁纪（约 2500–2300 Ma）紧接大氧化开端。游离氧开始在海洋与大气中积累，海水中的溶解铁被氧化沉淀，条带状铁建造（BIF）进入高峰语境——这是行星级的「生锈」。氧化还原锋面移动，改变铁、锰与营养输送；缺氧深水与有氧表层可能分层并存。对厌氧世界，氧气已是剧变与毒药：许多谱系被迫退入深水、沉积物或缺氧盆地等避难所。请记住此后氧不是单调上升，而是长期波动。陆地仍无绿色植被；陆源铁输入与海洋沉淀形成耦合。故事中的「氧气是毒药」正发生在这一阶段。阅读提示：条带状铁建造是这一纪的视觉隐喻——海洋被氧化染上铁锈的颜色。生态上，这是避难所逻辑诞生的时刻：谁能躲进缺氧角落，谁就能把谱系传下去。树的淡色骨架不是灭绝，而是现存谱系的祖先枝。分项速写——大气：游离氧开始积累，但对厌氧世界已具毒性；远非现代氧分压。氧气上升对厌氧者意味着栖息地收缩与氧化胁迫。 海洋：条带状铁建造语境下的氧化浅海；氧水平波动而非单调上升。铁的大规模沉淀改变海水颜色与化学，是行星级「生锈」。 陆地：克拉通继续扩大；陆地仍无绿色植被。陆源铁输入与海洋沉淀形成耦合，海岸带成为关键界面。 生物：蓝细菌产氧与厌氧微生物并存；生态分裂为有氧/缺氧镶嵌。避难所（深水、沉积物、缺氧盆地）成为厌氧谱系的生存关键。",
-    "detail_en": "The Siderian (≈2500–2300 Ma) follows Great Oxidation onset. Free oxygen begins to accumulate; dissolved marine iron oxidizes and settles in banded-iron-formation contexts—a planetary rusting. Redox fronts remake iron, manganese, and nutrients; anoxic deep water may coexist with oxic surface layers. For anaerobes, oxygen is upheaval and poison: many lineages retreat into deep water, sediments, or anoxic basins. Oxygen will keep oscillating, not climb one-way. Land still lacks green plants. The story beat “oxygen as poison” lives here."
+    "detail_zh": "成铁纪（约 2500–2300 Ma）紧接大氧化开端。游离氧开始在海洋与大气中积累，海水中的溶解铁会被氧化沉淀。条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，体积最大的一段约在 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇；约 1.88 Ga（年代待确认）另有一波，其后基本消失，成冰纪雪球时期曾短暂再出现（年代待确认）。氧化还原锋面移动，改变铁、锰与营养输送；缺氧深水与有氧表层可能分层并存。对厌氧世界，氧气已是剧变与毒药：许多谱系被迫退入深水、沉积物或缺氧盆地等避难所。请记住此后氧不是单调上升，而是长期波动。陆地仍无绿色植被；陆源铁输入与海洋沉淀形成耦合。故事中的「氧气是毒药」正发生在这一阶段。阅读提示：海水里的铁会沉淀。条带状铁建造的最大体积靠近纪初，约 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇。生态上，这是避难所逻辑诞生的时刻：谁能躲进缺氧角落，谁就能把谱系传下去。树的淡色骨架不是灭绝，而是现存谱系的祖先枝。分项速写——大气：游离氧开始积累，但对厌氧世界已具毒性；远非现代氧分压。氧气上升对厌氧者意味着栖息地收缩与氧化胁迫。 海洋：氧水平波动而非单调上升。条带状铁建造的最大体积靠近纪初，约 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇。 陆地：克拉通继续扩大；陆地仍无绿色植被。陆源铁输入与海洋沉淀形成耦合，海岸带成为关键界面。 生物：蓝细菌产氧与厌氧微生物并存；生态分裂为有氧/缺氧镶嵌。避难所（深水、沉积物、缺氧盆地）成为厌氧谱系的生存关键。",
+    "detail_en": "The Siderian (≈2500–2300 Ma) follows Great Oxidation onset. Free oxygen begins to accumulate, and dissolved marine iron can oxidize and settle. Banded iron formations were already abundant from the Archean to about 2.4 Ga (age unconfirmed), with the largest volume near 2.5–2.4 Ga (age unconfirmed). They largely pause after the Great Oxidation, pulse again near 1.88 Ga (age unconfirmed), then mostly disappear, with a brief return in Cryogenian snowball times (age unconfirmed). Redox fronts remake iron, manganese, and nutrients; anoxic deep water may coexist with oxic surface layers. For anaerobes, oxygen is upheaval and poison: many lineages retreat into deep water, sediments, or anoxic basins. Oxygen will keep oscillating, not climb one-way. Land still lacks green plants. The story beat “oxygen as poison” lives here."
    },
    "layer_zh": [
     {
-     "text": "条带状铁建造高峰（约 2.4–1.8 Ga）。",
+     "text": "条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，体积最大的一段约在 2.5–2.4 Ga（年代待确认）。大氧化之后大体停歇。",
      "kind": "event",
      "source": "evo-novel/canon/earth-history.md#Geological milestones (secondary ledger)"
     },
@@ -742,7 +742,7 @@
      "source": "OneZoom node date (local oz.sqlite)"
     },
     {
-     "text": "条带状铁建造高峰（约 2.4–1.8 Ga）。",
+     "text": "大氧化之后，条带状铁建造大体停歇（年代待确认）。",
      "kind": "event",
      "source": "evo-novel/canon/earth-history.md#Geological milestones (secondary ledger)"
     },
@@ -841,7 +841,7 @@
      "source": "OneZoom node date (local oz.sqlite)"
     },
     {
-     "text": "条带状铁建造高峰（约 2.4–1.8 Ga）。",
+     "text": "约 1.88 Ga（年代待确认）条带状铁建造另有一波，其后基本消失。",
      "kind": "event",
      "source": "evo-novel/canon/earth-history.md#Geological milestones (secondary ledger)"
     },
@@ -1388,6 +1388,11 @@
      "text": "首现（据 OneZoom 节点年代）：动物（约 650 Ma）",
      "kind": "first_appearance",
      "source": "OneZoom node date (local oz.sqlite)"
+    },
+    {
+     "text": "成冰纪雪球时期，条带状铁建造曾短暂再出现（年代待确认）。",
+     "kind": "event",
+     "source": "evo-novel/canon/earth-history.md#Geological milestones (secondary ledger)"
     },
     {
      "text": "Sturtian 雪球（约 717 Ma）。",

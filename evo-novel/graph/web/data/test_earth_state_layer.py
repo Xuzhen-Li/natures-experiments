@@ -188,6 +188,43 @@ def test_web_layer_quotes(data):
             check(host in ALLOWED_HOSTS, p["id"] + " host not allowed: " + host)
 
 
+def test_bif_wording(data):
+    """The 2.4–1.8 Ga peak line is gone. Pending ages need not be in the canon row."""
+    by = {p["id"]: p for p in data["periods"]}
+    want = {
+        "siderian": "2.5–2.4 Ga（年代待确认）",
+        "rhyacian": "大体停歇（年代待确认）",
+        "orosirian": "1.88 Ga（年代待确认）",
+        "cryogenian": "曾短暂再出现（年代待确认）",
+    }
+    for pid, needle in want.items():
+        texts = [it["text"] for it in by[pid]["layer_zh"]]
+        check(any(needle in t for t in texts), pid + " missing " + needle)
+    for p in data["periods"]:
+        blob = p.get("blurb_zh") or ""
+        eco = p.get("ecology") or {}
+        joined = blob + "\n" + "\n".join(
+            str(eco.get(k) or "") for k in ("summary_zh", "ocean_zh", "detail_zh")
+        )
+        for it in p["layer_zh"]:
+            joined += "\n" + it["text"]
+        check("条带状铁建造高峰" not in joined, p["id"] + " still says 高峰")
+        check("进入高峰语境" not in joined, p["id"] + " still says 高峰语境")
+        check("2.4–1.8" not in joined and "2.4-1.8" not in joined, p["id"] + " still says 2.4–1.8")
+    earth = (ROOT / "evo-novel/canon/earth-history.md").read_text(encoding="utf-8")
+    body = gen.section_body(earth, "Geological milestones (secondary ledger)")
+    key = ("evo-novel/canon/earth-history.md", "Geological milestones (secondary ledger)")
+    src = "evo-novel/canon/earth-history.md#Geological milestones (secondary ledger)"
+    bodies = {key: body}
+    bif = next(it["text"] for it in by["siderian"]["layer_zh"] if "2.5–2.4" in it["text"])
+    gen.assert_numbers_in_section(bif, src, bodies)
+    try:
+        gen.assert_numbers_in_section("虚构事件（约 9.99 Ga）。", src, bodies)
+    except SystemExit:
+        return
+    raise AssertionError("bare invented age was accepted")
+
+
 def test_assignment_locks(timeline_periods):
     check(gen.periods_for("冥古宙 Hadean", "4.567–4.031 Ga", timeline_periods) == ["hadean"],
           "hadean span leaked")
@@ -211,6 +248,7 @@ def main():
     test_layer_shape_and_spine(data, spine, timeline_periods)
     test_event_numbers(data)
     test_web_layer_quotes(data)
+    test_bif_wording(data)
     test_extinction(data)
     test_assignment_locks(timeline_periods)
     print("ok earth_state layer", len(data["periods"]), "periods")

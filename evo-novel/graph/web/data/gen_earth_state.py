@@ -123,7 +123,7 @@ SCI = {
     # ---- Proterozoic (no paleogeography texture; >538.8 Ma, most >750 Ma) ----
     "siderian":     dict(co2_ppm=None, o2_pct=1.0,  climate="transitional", sea_level="mid", continents="Kenorland breakup / Nuna 拼合前", ice="none",
                          bio=["microbes"], cast=["cell"], atmo=[120,90,60], land=[110,95,80], ocean=[60,90,120], conf="C",
-                         note_zh="大氧化事件后不久，游离氧刚开始积累，海洋铁化学活跃（条带状铁建造）。", src=["lyons2014","ics"], pending=True),
+                         note_zh="游离氧开始积累。条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，体积最大的一段约在 2.5–2.4 Ga（年代待确认），大氧化之后大体停歇。约 1.88 Ga（年代待确认）另有一波，其后基本消失。成冰纪雪球时期曾短暂再出现（年代待确认）。", src=["lyons2014","ics"], pending=True),
     "rhyacian":     dict(co2_ppm=None, o2_pct=2.0,  climate="icehouse", sea_level="mid", continents="Nuna 拼合期", ice="extensive",
                          bio=["microbes"], cast=["cell"], atmo=[130,120,90], land=[110,95,80], ocean=[70,100,130], conf="C",
                          note_zh="大氧化事件（GOE, ~2.4 Ga）前后；休伦冰期可能与氧上升耦合。", src=["lyons2014","ics"], pending=True),
@@ -249,9 +249,20 @@ NAME_LOCK = (
 
 # Milestone titles are English in earth-history.md. Chinese is a gloss of that
 # title only; the age and any 待确认 clause are copied from the same row.
+# "Banded iron formations peak" is not glossed: its canon window ~2.4–1.8 Ga
+# is the wrong peak. Period lines below are the textbook sequence, ages pending.
+BIF_LAYER_ZH = {
+    "siderian": (
+        "条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，"
+        "体积最大的一段约在 2.5–2.4 Ga（年代待确认）。"
+        "大氧化之后大体停歇。"
+    ),
+    "rhyacian": "大氧化之后，条带状铁建造大体停歇（年代待确认）。",
+    "orosirian": "约 1.88 Ga（年代待确认）条带状铁建造另有一波，其后基本消失。",
+    "cryogenian": "成冰纪雪球时期，条带状铁建造曾短暂再出现（年代待确认）。",
+}
 MILESTONE_ZH = {
     "Moon-forming giant impact": "月球形成（大碰撞）",
-    "Banded iron formations peak": "条带状铁建造高峰",
     "Sturtian snowball": "Sturtian 雪球",
     "Marinoan snowball": "Marinoan 雪球",
     "Ediacaran base": "埃迪卡拉纪底界",
@@ -432,12 +443,20 @@ def section_body(md_text, heading):
     return "\n".join(buf)
 
 
+# Ages written as "2.5–2.4 Ga（年代待确认）" are not quotations from the canon row.
+_PENDING_AGE = re.compile(
+    r"\d+(?:\.\d+)?(?:\s*[\u2012\u2013\u2014\-]\s*\d+(?:\.\d+)?)?(?:\s*(?:Ga|Ma|ka))?\s*（年代待确认）",
+    re.IGNORECASE,
+)
+
+
 def assert_numbers_in_section(text, source, bodies):
     rel, _, heading = source.partition("#")
     body = bodies.get((rel, heading))
     if body is None:
         raise SystemExit("no canon section for " + source)
-    missing = [n for n in _NUM.findall(text) if n not in set(_NUM.findall(body))]
+    checked = _PENDING_AGE.sub(" ", text)
+    missing = [n for n in _NUM.findall(checked) if n not in set(_NUM.findall(body))]
     if missing:
         raise SystemExit(
             "layer sentence has numbers not in " + source + ": " + ",".join(missing)
@@ -505,6 +524,10 @@ def canon_layer_by_period(periods):
     for cells in iter_section_rows(earth, h_m):
         title, age, conf = cells[0], cells[1], cells[2]
         if title in SKIP_MILESTONES:
+            continue
+        if title == "Banded iron formations peak":
+            for pid, text in BIF_LAYER_ZH.items():
+                add(pid, text, "event", src_m)
             continue
         if title not in MILESTONE_ZH:
             raise SystemExit("unmapped earth-history milestone: " + title)

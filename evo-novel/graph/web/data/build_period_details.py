@@ -115,15 +115,21 @@ DETAILS: dict[str, dict[str, str]] = {
     "siderian": {
         "zh": (
             "成铁纪（约 2500–2300 Ma）紧接大氧化开端。游离氧开始在海洋与大气中积累，海水中的溶解铁"
-            "被氧化沉淀，条带状铁建造（BIF）进入高峰语境——这是行星级的「生锈」。氧化还原锋面移动，"
+            "会被氧化沉淀。条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，体积最大的一段约在 "
+            "2.5–2.4 Ga（年代待确认），大氧化之后大体停歇；约 1.88 Ga（年代待确认）另有一波，其后基本消失，"
+            "成冰纪雪球时期曾短暂再出现（年代待确认）。氧化还原锋面移动，"
             "改变铁、锰与营养输送；缺氧深水与有氧表层可能分层并存。对厌氧世界，氧气已是剧变与毒药："
             "许多谱系被迫退入深水、沉积物或缺氧盆地等避难所。请记住此后氧不是单调上升，而是长期波动。"
             "陆地仍无绿色植被；陆源铁输入与海洋沉淀形成耦合。故事中的「氧气是毒药」正发生在这一阶段。"
         ),
         "en": (
             "The Siderian (≈2500–2300 Ma) follows Great Oxidation onset. Free oxygen begins to "
-            "accumulate; dissolved marine iron oxidizes and settles in banded-iron-formation "
-            "contexts—a planetary rusting. Redox fronts remake iron, manganese, and nutrients; "
+            "accumulate, and dissolved marine iron can oxidize and settle. Banded iron formations "
+            "were already abundant from the Archean to about 2.4 Ga (age unconfirmed), with the "
+            "largest volume near 2.5–2.4 Ga (age unconfirmed). They largely pause after the Great "
+            "Oxidation, pulse again near 1.88 Ga (age unconfirmed), then mostly disappear, with a "
+            "brief return in Cryogenian snowball times (age unconfirmed). Redox fronts remake iron, "
+            "manganese, and nutrients; "
             "anoxic deep water may coexist with oxic surface layers. For anaerobes, oxygen is "
             "upheaval and poison: many lineages retreat into deep water, sediments, or anoxic "
             "basins. Oxygen will keep oscillating, not climb one-way. Land still lacks green "

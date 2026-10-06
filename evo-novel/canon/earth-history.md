@@ -47,7 +47,7 @@ source_quality: S
 | Milestone | Age (approx) | Confidence | source |
 |-----------|--------------|------------|--------|
 | Moon-forming giant impact | ~4.5 Ga | `[待确认]` 精确值 | textbook summary; OpenStax |
-| Banded iron formations peak | ~2.4–1.8 Ga | A | OpenStax; Lyons et al. 2014 *Nature* https://doi.org/10.1038/nature13068 |
+| Banded iron formations: most voluminous before the GOE, largely pause after it, late pulse, then mostly gone (brief Cryogenian return) | largest ~2.5–2.4 Ga; late pulse ~1.88 Ga | `[待确认]` 年代 | textbook summary; OpenStax |
 | Sturtian snowball | ~717 Ma | A | ICS Cryogenian base ~720 Ma (changelog); Hoffman et al. reviews |
 | Marinoan snowball | ~650–635 Ma | A | ICS; Marinoan termination ~635 Ma |
 | Ediacaran base | ~635 Ma | A | ICS |
