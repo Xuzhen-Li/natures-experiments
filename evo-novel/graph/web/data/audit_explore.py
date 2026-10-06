@@ -151,6 +151,8 @@ def run_tests() -> None:
         [sys.executable, str(HERE / "test_clade_spine.py")],
         [sys.executable, str(HERE / "test_story_network.py")],
         [sys.executable, str(HERE / "build_story_network.py"), "--check"],
+        [sys.executable, str(HERE / "test_check_outline_v2.py")],
+        [sys.executable, str(HERE / "check_outline_v2.py")],
         [sys.executable, str(HERE / "test_earth_state_layer.py")],
         [sys.executable, str(HERE / "place_chapters.py"), "--check"],
         [sys.executable, str(HERE / "test_place_chapters.py")],
