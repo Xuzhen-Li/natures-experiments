@@ -8,6 +8,8 @@ audience: team
 source_quality: A
 ---
 
+> 拓扑已由 [fable5-story-network-v2.md](fable5-story-network-v2.md) 取代。
+
 # Fable 5 Network-Tree Design — EVO 系统发育网状连载
 
 > **CN 标题**：EVO 进化史诗 · 系统发育树网状（网文式选线）连载设计

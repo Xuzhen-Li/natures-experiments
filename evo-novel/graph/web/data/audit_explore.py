@@ -149,6 +149,8 @@ def run_tests() -> None:
          "evo-novel.graph.web.data.test_period_gaps",
          "evo-novel.graph.web.data.test_textures", "-q"],
         [sys.executable, str(HERE / "test_clade_spine.py")],
+        [sys.executable, str(HERE / "test_story_network.py")],
+        [sys.executable, str(HERE / "build_story_network.py"), "--check"],
         [sys.executable, str(HERE / "test_earth_state_layer.py")],
         [sys.executable, str(HERE / "place_chapters.py"), "--check"],
         [sys.executable, str(HERE / "test_place_chapters.py")],

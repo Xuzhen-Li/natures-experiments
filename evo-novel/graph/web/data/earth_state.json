@@ -1495,6 +1495,16 @@
      "source": "OneZoom node date (local oz.sqlite)"
     },
     {
+     "text": "首现：软体动物（约 550 Ma）",
+     "kind": "first_appearance",
+     "source": "https://ucmp.berkeley.edu/taxa/inverts/mollusca/mollusca.php"
+    },
+    {
+     "text": "首现（据 OneZoom 节点年代）：Ctenophora（约 550 Ma）",
+     "kind": "first_appearance",
+     "source": "OneZoom node date (local oz.sqlite)"
+    },
+    {
      "text": "首现（据 OneZoom 节点年代）：脊索动物（约 540 Ma）",
      "kind": "first_appearance",
      "source": "OneZoom node date (local oz.sqlite)"

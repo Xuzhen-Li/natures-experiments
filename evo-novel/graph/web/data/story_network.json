@@ -1,0 +1,2722 @@
+{
+  "lanes": [
+    {
+      "id": "L00",
+      "name_zh": "起源",
+      "root_key": "biota",
+      "parent_lane": null,
+      "stations": [
+        "biota"
+      ],
+      "root_origin_ma": 4100,
+      "root_period": "hadean",
+      "missing_keys": [],
+      "undated_stations": []
+    },
+    {
+      "id": "L01",
+      "name_zh": "细菌",
+      "root_key": "bacteria",
+      "parent_lane": "L00",
+      "stations": [
+        "cyanobacteria",
+        "proteobacteria",
+        "firmicutes",
+        "actinobacteria"
+      ],
+      "root_origin_ma": 3500,
+      "root_period": "paleoarchean",
+      "missing_keys": [],
+      "undated_stations": [
+        "proteobacteria",
+        "firmicutes",
+        "actinobacteria"
+      ]
+    },
+    {
+      "id": "L02",
+      "name_zh": "古菌",
+      "root_key": "archaea",
+      "parent_lane": "L00",
+      "stations": [
+        "euryarchaeota",
+        "asgardarchaeota"
+      ],
+      "root_origin_ma": 3500,
+      "root_period": "paleoarchean",
+      "missing_keys": [],
+      "undated_stations": [
+        "euryarchaeota",
+        "asgardarchaeota"
+      ]
+    },
+    {
+      "id": "L03",
+      "name_zh": "原生真核",
+      "root_key": "eukaryota",
+      "parent_lane": "L00",
+      "stations": [
+        "alveolata",
+        "dinoflagellata",
+        "ciliophora",
+        "apicomplexa",
+        "foraminifera",
+        "radiolaria",
+        "amoebozoa",
+        "oomycota",
+        "opisthokonta",
+        "choanoflagellata"
+      ],
+      "root_origin_ma": 2150,
+      "root_period": "rhyacian",
+      "missing_keys": [],
+      "undated_stations": [
+        "alveolata",
+        "dinoflagellata",
+        "ciliophora",
+        "apicomplexa",
+        "foraminifera",
+        "radiolaria",
+        "amoebozoa",
+        "oomycota",
+        "choanoflagellata"
+      ]
+    },
+    {
+      "id": "L04",
+      "name_zh": "植物",
+      "root_key": "plantae",
+      "parent_lane": "L03",
+      "stations": [
+        "glaucophyta",
+        "rhodophyta",
+        "chlorophyta",
+        "viridiplantae",
+        "streptophyta",
+        "charophyta",
+        "embryophyta",
+        "bryophyta",
+        "lycopodiophyta",
+        "polypodiopsida",
+        "gymnospermae",
+        "pinophyta",
+        "ginkgoales",
+        "cycadales",
+        "angiospermae",
+        "monocots",
+        "eudicots"
+      ],
+      "root_origin_ma": 1850,
+      "root_period": "orosirian",
+      "missing_keys": [],
+      "undated_stations": [
+        "glaucophyta",
+        "rhodophyta",
+        "chlorophyta",
+        "viridiplantae",
+        "streptophyta",
+        "charophyta",
+        "bryophyta",
+        "lycopodiophyta",
+        "polypodiopsida",
+        "gymnospermae",
+        "pinophyta",
+        "ginkgoales",
+        "cycadales",
+        "angiospermae",
+        "monocots",
+        "eudicots"
+      ]
+    },
+    {
+      "id": "L05",
+      "name_zh": "真菌",
+      "root_key": "fungi",
+      "parent_lane": "L03",
+      "stations": [
+        "ascomycota",
+        "basidiomycota"
+      ],
+      "root_origin_ma": 950,
+      "root_period": "tonian",
+      "missing_keys": [],
+      "undated_stations": [
+        "ascomycota",
+        "basidiomycota"
+      ]
+    },
+    {
+      "id": "L06",
+      "name_zh": "动物主干",
+      "root_key": "metazoa",
+      "parent_lane": "L03",
+      "stations": [
+        "porifera",
+        "ctenophora",
+        "cnidaria"
+      ],
+      "root_origin_ma": 650,
+      "root_period": "cryogenian",
+      "missing_keys": [],
+      "undated_stations": []
+    },
+    {
+      "id": "L07",
+      "name_zh": "节肢",
+      "root_key": "arthropoda",
+      "parent_lane": "L06",
+      "stations": [
+        "chelicerata",
+        "myriapoda",
+        "crustacea",
+        "hexapoda",
+        "insecta",
+        "onychophora",
+        "tardigrada"
+      ],
+      "root_origin_ma": 538,
+      "root_period": "cambrian",
+      "missing_keys": [],
+      "undated_stations": [
+        "chelicerata",
+        "myriapoda",
+        "crustacea",
+        "hexapoda",
+        "insecta",
+        "onychophora",
+        "tardigrada"
+      ]
+    },
+    {
+      "id": "L08",
+      "name_zh": "其他两侧对称",
+      "root_key": "mollusca",
+      "parent_lane": "L06",
+      "stations": [
+        "annelida",
+        "brachiopoda",
+        "bryozoa",
+        "platyhelminthes",
+        "rotifera",
+        "nematoda",
+        "echinodermata",
+        "hemichordata"
+      ],
+      "root_origin_ma": 550,
+      "root_period": "ediacaran",
+      "missing_keys": [],
+      "undated_stations": [
+        "annelida",
+        "brachiopoda",
+        "bryozoa",
+        "platyhelminthes",
+        "rotifera",
+        "nematoda",
+        "hemichordata"
+      ]
+    },
+    {
+      "id": "L09",
+      "name_zh": "早期脊索与脊椎",
+      "root_key": "chordata",
+      "parent_lane": "L06",
+      "stations": [
+        "cephalochordata",
+        "tunicata",
+        "vertebrata"
+      ],
+      "root_origin_ma": 540,
+      "root_period": "ediacaran",
+      "missing_keys": [],
+      "undated_stations": [
+        "cephalochordata",
+        "tunicata"
+      ]
+    },
+    {
+      "id": "L10",
+      "name_zh": "软骨鱼",
+      "root_key": "chondrichthyes",
+      "parent_lane": "L09",
+      "stations": [],
+      "root_origin_ma": 420,
+      "root_period": "silurian",
+      "missing_keys": [],
+      "undated_stations": []
+    },
+    {
+      "id": "L11",
+      "name_zh": "辐鳍鱼",
+      "root_key": "actinopterygii",
+      "parent_lane": "L09",
+      "stations": [
+        "osteichthyes"
+      ],
+      "root_origin_ma": 382.6,
+      "root_period": "devonian",
+      "missing_keys": [],
+      "undated_stations": []
+    },
+    {
+      "id": "L12",
+      "name_zh": "肉鳍→四足→两栖",
+      "root_key": "sarcopterygii",
+      "parent_lane": "L09",
+      "stations": [
+        "tetrapoda",
+        "amphibia"
+      ],
+      "root_origin_ma": 420,
+      "root_period": "silurian",
+      "missing_keys": [],
+      "undated_stations": []
+    },
+    {
+      "id": "L13",
+      "name_zh": "合弓→哺乳→人",
+      "root_key": "amniota",
+      "parent_lane": "L12",
+      "stations": [
+        "synapsida",
+        "mammalia",
+        "rodentia",
+        "chiroptera",
+        "carnivora",
+        "artiodactyla",
+        "cetacea",
+        "primates",
+        "hominidae",
+        "pan",
+        "homo",
+        "homo sapiens"
+      ],
+      "root_origin_ma": 320,
+      "root_period": "carboniferous",
+      "missing_keys": [],
+      "undated_stations": [
+        "synapsida"
+      ]
+    },
+    {
+      "id": "L14",
+      "name_zh": "蜥形→恐龙→鸟",
+      "root_key": "sauropsida",
+      "parent_lane": "L13",
+      "stations": [
+        "reptilia",
+        "testudines",
+        "squamata",
+        "crocodylia",
+        "dinosauria",
+        "theropoda",
+        "aves",
+        "passeriformes",
+        "columba"
+      ],
+      "root_origin_ma": 300,
+      "root_period": "carboniferous",
+      "missing_keys": [],
+      "undated_stations": [
+        "reptilia",
+        "theropoda"
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "id": "L00@hadean",
+      "lane": "L00",
+      "period_id": "hadean",
+      "anchor_key": "biota",
+      "new_stations": [
+        "biota"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L00@eoarchean",
+      "lane": "L00",
+      "period_id": "eoarchean",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": [
+        "ch001",
+        "ch002"
+      ]
+    },
+    {
+      "id": "L00@paleoarchean",
+      "lane": "L00",
+      "period_id": "paleoarchean",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@mesoarchean",
+      "lane": "L00",
+      "period_id": "mesoarchean",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@neoarchean",
+      "lane": "L00",
+      "period_id": "neoarchean",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@siderian",
+      "lane": "L00",
+      "period_id": "siderian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@rhyacian",
+      "lane": "L00",
+      "period_id": "rhyacian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@orosirian",
+      "lane": "L00",
+      "period_id": "orosirian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@statherian",
+      "lane": "L00",
+      "period_id": "statherian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@calymmian",
+      "lane": "L00",
+      "period_id": "calymmian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@ectasian",
+      "lane": "L00",
+      "period_id": "ectasian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@stenian",
+      "lane": "L00",
+      "period_id": "stenian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@tonian",
+      "lane": "L00",
+      "period_id": "tonian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@cryogenian",
+      "lane": "L00",
+      "period_id": "cryogenian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@ediacaran",
+      "lane": "L00",
+      "period_id": "ediacaran",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@cambrian",
+      "lane": "L00",
+      "period_id": "cambrian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@ordovician",
+      "lane": "L00",
+      "period_id": "ordovician",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@silurian",
+      "lane": "L00",
+      "period_id": "silurian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@devonian",
+      "lane": "L00",
+      "period_id": "devonian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@carboniferous",
+      "lane": "L00",
+      "period_id": "carboniferous",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@permian",
+      "lane": "L00",
+      "period_id": "permian",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@triassic",
+      "lane": "L00",
+      "period_id": "triassic",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@jurassic",
+      "lane": "L00",
+      "period_id": "jurassic",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@cretaceous",
+      "lane": "L00",
+      "period_id": "cretaceous",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@paleogene",
+      "lane": "L00",
+      "period_id": "paleogene",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@neogene",
+      "lane": "L00",
+      "period_id": "neogene",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L00@quaternary",
+      "lane": "L00",
+      "period_id": "quaternary",
+      "anchor_key": "biota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@paleoarchean",
+      "lane": "L01",
+      "period_id": "paleoarchean",
+      "anchor_key": "bacteria",
+      "new_stations": [
+        "bacteria"
+      ],
+      "chapters": [
+        "ch003"
+      ]
+    },
+    {
+      "id": "L01@mesoarchean",
+      "lane": "L01",
+      "period_id": "mesoarchean",
+      "anchor_key": "bacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@neoarchean",
+      "lane": "L01",
+      "period_id": "neoarchean",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [
+        "cyanobacteria"
+      ],
+      "chapters": [
+        "ch004"
+      ]
+    },
+    {
+      "id": "L01@siderian",
+      "lane": "L01",
+      "period_id": "siderian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": [
+        "ch005",
+        "ch006",
+        "nd-bac-014"
+      ]
+    },
+    {
+      "id": "L01@rhyacian",
+      "lane": "L01",
+      "period_id": "rhyacian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@orosirian",
+      "lane": "L01",
+      "period_id": "orosirian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@statherian",
+      "lane": "L01",
+      "period_id": "statherian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@calymmian",
+      "lane": "L01",
+      "period_id": "calymmian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@ectasian",
+      "lane": "L01",
+      "period_id": "ectasian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@stenian",
+      "lane": "L01",
+      "period_id": "stenian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@tonian",
+      "lane": "L01",
+      "period_id": "tonian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@cryogenian",
+      "lane": "L01",
+      "period_id": "cryogenian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@ediacaran",
+      "lane": "L01",
+      "period_id": "ediacaran",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@cambrian",
+      "lane": "L01",
+      "period_id": "cambrian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@ordovician",
+      "lane": "L01",
+      "period_id": "ordovician",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@silurian",
+      "lane": "L01",
+      "period_id": "silurian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@devonian",
+      "lane": "L01",
+      "period_id": "devonian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@carboniferous",
+      "lane": "L01",
+      "period_id": "carboniferous",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@permian",
+      "lane": "L01",
+      "period_id": "permian",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@triassic",
+      "lane": "L01",
+      "period_id": "triassic",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@jurassic",
+      "lane": "L01",
+      "period_id": "jurassic",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@cretaceous",
+      "lane": "L01",
+      "period_id": "cretaceous",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@paleogene",
+      "lane": "L01",
+      "period_id": "paleogene",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@neogene",
+      "lane": "L01",
+      "period_id": "neogene",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L01@quaternary",
+      "lane": "L01",
+      "period_id": "quaternary",
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@paleoarchean",
+      "lane": "L02",
+      "period_id": "paleoarchean",
+      "anchor_key": "archaea",
+      "new_stations": [
+        "archaea"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L02@mesoarchean",
+      "lane": "L02",
+      "period_id": "mesoarchean",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@neoarchean",
+      "lane": "L02",
+      "period_id": "neoarchean",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@siderian",
+      "lane": "L02",
+      "period_id": "siderian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@rhyacian",
+      "lane": "L02",
+      "period_id": "rhyacian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@orosirian",
+      "lane": "L02",
+      "period_id": "orosirian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@statherian",
+      "lane": "L02",
+      "period_id": "statherian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@calymmian",
+      "lane": "L02",
+      "period_id": "calymmian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@ectasian",
+      "lane": "L02",
+      "period_id": "ectasian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@stenian",
+      "lane": "L02",
+      "period_id": "stenian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@tonian",
+      "lane": "L02",
+      "period_id": "tonian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@cryogenian",
+      "lane": "L02",
+      "period_id": "cryogenian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@ediacaran",
+      "lane": "L02",
+      "period_id": "ediacaran",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@cambrian",
+      "lane": "L02",
+      "period_id": "cambrian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@ordovician",
+      "lane": "L02",
+      "period_id": "ordovician",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@silurian",
+      "lane": "L02",
+      "period_id": "silurian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@devonian",
+      "lane": "L02",
+      "period_id": "devonian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@carboniferous",
+      "lane": "L02",
+      "period_id": "carboniferous",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@permian",
+      "lane": "L02",
+      "period_id": "permian",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@triassic",
+      "lane": "L02",
+      "period_id": "triassic",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@jurassic",
+      "lane": "L02",
+      "period_id": "jurassic",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@cretaceous",
+      "lane": "L02",
+      "period_id": "cretaceous",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@paleogene",
+      "lane": "L02",
+      "period_id": "paleogene",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@neogene",
+      "lane": "L02",
+      "period_id": "neogene",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L02@quaternary",
+      "lane": "L02",
+      "period_id": "quaternary",
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@rhyacian",
+      "lane": "L03",
+      "period_id": "rhyacian",
+      "anchor_key": "eukaryota",
+      "new_stations": [
+        "eukaryota"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L03@orosirian",
+      "lane": "L03",
+      "period_id": "orosirian",
+      "anchor_key": "eukaryota",
+      "new_stations": [],
+      "chapters": [
+        "ch006-euk"
+      ]
+    },
+    {
+      "id": "L03@statherian",
+      "lane": "L03",
+      "period_id": "statherian",
+      "anchor_key": "eukaryota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@calymmian",
+      "lane": "L03",
+      "period_id": "calymmian",
+      "anchor_key": "eukaryota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@ectasian",
+      "lane": "L03",
+      "period_id": "ectasian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [
+        "opisthokonta"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L03@stenian",
+      "lane": "L03",
+      "period_id": "stenian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@tonian",
+      "lane": "L03",
+      "period_id": "tonian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@cryogenian",
+      "lane": "L03",
+      "period_id": "cryogenian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@ediacaran",
+      "lane": "L03",
+      "period_id": "ediacaran",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@cambrian",
+      "lane": "L03",
+      "period_id": "cambrian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@ordovician",
+      "lane": "L03",
+      "period_id": "ordovician",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@silurian",
+      "lane": "L03",
+      "period_id": "silurian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@devonian",
+      "lane": "L03",
+      "period_id": "devonian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@carboniferous",
+      "lane": "L03",
+      "period_id": "carboniferous",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@permian",
+      "lane": "L03",
+      "period_id": "permian",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@triassic",
+      "lane": "L03",
+      "period_id": "triassic",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@jurassic",
+      "lane": "L03",
+      "period_id": "jurassic",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@cretaceous",
+      "lane": "L03",
+      "period_id": "cretaceous",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@paleogene",
+      "lane": "L03",
+      "period_id": "paleogene",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@neogene",
+      "lane": "L03",
+      "period_id": "neogene",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L03@quaternary",
+      "lane": "L03",
+      "period_id": "quaternary",
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@orosirian",
+      "lane": "L04",
+      "period_id": "orosirian",
+      "anchor_key": "plantae",
+      "new_stations": [
+        "plantae"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L04@statherian",
+      "lane": "L04",
+      "period_id": "statherian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@calymmian",
+      "lane": "L04",
+      "period_id": "calymmian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@ectasian",
+      "lane": "L04",
+      "period_id": "ectasian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@stenian",
+      "lane": "L04",
+      "period_id": "stenian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@tonian",
+      "lane": "L04",
+      "period_id": "tonian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@cryogenian",
+      "lane": "L04",
+      "period_id": "cryogenian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@ediacaran",
+      "lane": "L04",
+      "period_id": "ediacaran",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@cambrian",
+      "lane": "L04",
+      "period_id": "cambrian",
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@ordovician",
+      "lane": "L04",
+      "period_id": "ordovician",
+      "anchor_key": "embryophyta",
+      "new_stations": [
+        "embryophyta"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L04@silurian",
+      "lane": "L04",
+      "period_id": "silurian",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@devonian",
+      "lane": "L04",
+      "period_id": "devonian",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@carboniferous",
+      "lane": "L04",
+      "period_id": "carboniferous",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@permian",
+      "lane": "L04",
+      "period_id": "permian",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@triassic",
+      "lane": "L04",
+      "period_id": "triassic",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@jurassic",
+      "lane": "L04",
+      "period_id": "jurassic",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@cretaceous",
+      "lane": "L04",
+      "period_id": "cretaceous",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@paleogene",
+      "lane": "L04",
+      "period_id": "paleogene",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@neogene",
+      "lane": "L04",
+      "period_id": "neogene",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L04@quaternary",
+      "lane": "L04",
+      "period_id": "quaternary",
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@tonian",
+      "lane": "L05",
+      "period_id": "tonian",
+      "anchor_key": "fungi",
+      "new_stations": [
+        "fungi"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L05@cryogenian",
+      "lane": "L05",
+      "period_id": "cryogenian",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@ediacaran",
+      "lane": "L05",
+      "period_id": "ediacaran",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@cambrian",
+      "lane": "L05",
+      "period_id": "cambrian",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@ordovician",
+      "lane": "L05",
+      "period_id": "ordovician",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@silurian",
+      "lane": "L05",
+      "period_id": "silurian",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@devonian",
+      "lane": "L05",
+      "period_id": "devonian",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@carboniferous",
+      "lane": "L05",
+      "period_id": "carboniferous",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@permian",
+      "lane": "L05",
+      "period_id": "permian",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@triassic",
+      "lane": "L05",
+      "period_id": "triassic",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@jurassic",
+      "lane": "L05",
+      "period_id": "jurassic",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@cretaceous",
+      "lane": "L05",
+      "period_id": "cretaceous",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@paleogene",
+      "lane": "L05",
+      "period_id": "paleogene",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@neogene",
+      "lane": "L05",
+      "period_id": "neogene",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L05@quaternary",
+      "lane": "L05",
+      "period_id": "quaternary",
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@cryogenian",
+      "lane": "L06",
+      "period_id": "cryogenian",
+      "anchor_key": "metazoa",
+      "new_stations": [
+        "metazoa"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L06@ediacaran",
+      "lane": "L06",
+      "period_id": "ediacaran",
+      "anchor_key": "ctenophora",
+      "new_stations": [
+        "porifera",
+        "ctenophora"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L06@cambrian",
+      "lane": "L06",
+      "period_id": "cambrian",
+      "anchor_key": "cnidaria",
+      "new_stations": [
+        "cnidaria"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L06@ordovician",
+      "lane": "L06",
+      "period_id": "ordovician",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@silurian",
+      "lane": "L06",
+      "period_id": "silurian",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@devonian",
+      "lane": "L06",
+      "period_id": "devonian",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@carboniferous",
+      "lane": "L06",
+      "period_id": "carboniferous",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@permian",
+      "lane": "L06",
+      "period_id": "permian",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@triassic",
+      "lane": "L06",
+      "period_id": "triassic",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@jurassic",
+      "lane": "L06",
+      "period_id": "jurassic",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@cretaceous",
+      "lane": "L06",
+      "period_id": "cretaceous",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@paleogene",
+      "lane": "L06",
+      "period_id": "paleogene",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@neogene",
+      "lane": "L06",
+      "period_id": "neogene",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L06@quaternary",
+      "lane": "L06",
+      "period_id": "quaternary",
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@cambrian",
+      "lane": "L07",
+      "period_id": "cambrian",
+      "anchor_key": "arthropoda",
+      "new_stations": [
+        "arthropoda"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L07@ordovician",
+      "lane": "L07",
+      "period_id": "ordovician",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@silurian",
+      "lane": "L07",
+      "period_id": "silurian",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@devonian",
+      "lane": "L07",
+      "period_id": "devonian",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@carboniferous",
+      "lane": "L07",
+      "period_id": "carboniferous",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@permian",
+      "lane": "L07",
+      "period_id": "permian",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@triassic",
+      "lane": "L07",
+      "period_id": "triassic",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@jurassic",
+      "lane": "L07",
+      "period_id": "jurassic",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@cretaceous",
+      "lane": "L07",
+      "period_id": "cretaceous",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@paleogene",
+      "lane": "L07",
+      "period_id": "paleogene",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@neogene",
+      "lane": "L07",
+      "period_id": "neogene",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L07@quaternary",
+      "lane": "L07",
+      "period_id": "quaternary",
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@ediacaran",
+      "lane": "L08",
+      "period_id": "ediacaran",
+      "anchor_key": "mollusca",
+      "new_stations": [
+        "mollusca"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L08@cambrian",
+      "lane": "L08",
+      "period_id": "cambrian",
+      "anchor_key": "echinodermata",
+      "new_stations": [
+        "echinodermata"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L08@ordovician",
+      "lane": "L08",
+      "period_id": "ordovician",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@silurian",
+      "lane": "L08",
+      "period_id": "silurian",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@devonian",
+      "lane": "L08",
+      "period_id": "devonian",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@carboniferous",
+      "lane": "L08",
+      "period_id": "carboniferous",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@permian",
+      "lane": "L08",
+      "period_id": "permian",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@triassic",
+      "lane": "L08",
+      "period_id": "triassic",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@jurassic",
+      "lane": "L08",
+      "period_id": "jurassic",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@cretaceous",
+      "lane": "L08",
+      "period_id": "cretaceous",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@paleogene",
+      "lane": "L08",
+      "period_id": "paleogene",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@neogene",
+      "lane": "L08",
+      "period_id": "neogene",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L08@quaternary",
+      "lane": "L08",
+      "period_id": "quaternary",
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@ediacaran",
+      "lane": "L09",
+      "period_id": "ediacaran",
+      "anchor_key": "chordata",
+      "new_stations": [
+        "chordata"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L09@cambrian",
+      "lane": "L09",
+      "period_id": "cambrian",
+      "anchor_key": "vertebrata",
+      "new_stations": [
+        "vertebrata"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L09@ordovician",
+      "lane": "L09",
+      "period_id": "ordovician",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@silurian",
+      "lane": "L09",
+      "period_id": "silurian",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@devonian",
+      "lane": "L09",
+      "period_id": "devonian",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@carboniferous",
+      "lane": "L09",
+      "period_id": "carboniferous",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@permian",
+      "lane": "L09",
+      "period_id": "permian",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@triassic",
+      "lane": "L09",
+      "period_id": "triassic",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@jurassic",
+      "lane": "L09",
+      "period_id": "jurassic",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@cretaceous",
+      "lane": "L09",
+      "period_id": "cretaceous",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@paleogene",
+      "lane": "L09",
+      "period_id": "paleogene",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@neogene",
+      "lane": "L09",
+      "period_id": "neogene",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L09@quaternary",
+      "lane": "L09",
+      "period_id": "quaternary",
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@silurian",
+      "lane": "L10",
+      "period_id": "silurian",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [
+        "chondrichthyes"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L10@devonian",
+      "lane": "L10",
+      "period_id": "devonian",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@carboniferous",
+      "lane": "L10",
+      "period_id": "carboniferous",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@permian",
+      "lane": "L10",
+      "period_id": "permian",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@triassic",
+      "lane": "L10",
+      "period_id": "triassic",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@jurassic",
+      "lane": "L10",
+      "period_id": "jurassic",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@cretaceous",
+      "lane": "L10",
+      "period_id": "cretaceous",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@paleogene",
+      "lane": "L10",
+      "period_id": "paleogene",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@neogene",
+      "lane": "L10",
+      "period_id": "neogene",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L10@quaternary",
+      "lane": "L10",
+      "period_id": "quaternary",
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@devonian",
+      "lane": "L11",
+      "period_id": "devonian",
+      "anchor_key": "osteichthyes",
+      "new_stations": [
+        "actinopterygii"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L11@carboniferous",
+      "lane": "L11",
+      "period_id": "carboniferous",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@permian",
+      "lane": "L11",
+      "period_id": "permian",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@triassic",
+      "lane": "L11",
+      "period_id": "triassic",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@jurassic",
+      "lane": "L11",
+      "period_id": "jurassic",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@cretaceous",
+      "lane": "L11",
+      "period_id": "cretaceous",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@paleogene",
+      "lane": "L11",
+      "period_id": "paleogene",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@neogene",
+      "lane": "L11",
+      "period_id": "neogene",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L11@quaternary",
+      "lane": "L11",
+      "period_id": "quaternary",
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@silurian",
+      "lane": "L12",
+      "period_id": "silurian",
+      "anchor_key": "sarcopterygii",
+      "new_stations": [
+        "sarcopterygii"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L12@devonian",
+      "lane": "L12",
+      "period_id": "devonian",
+      "anchor_key": "sarcopterygii",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@carboniferous",
+      "lane": "L12",
+      "period_id": "carboniferous",
+      "anchor_key": "amphibia",
+      "new_stations": [
+        "tetrapoda",
+        "amphibia"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L12@permian",
+      "lane": "L12",
+      "period_id": "permian",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@triassic",
+      "lane": "L12",
+      "period_id": "triassic",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@jurassic",
+      "lane": "L12",
+      "period_id": "jurassic",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@cretaceous",
+      "lane": "L12",
+      "period_id": "cretaceous",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@paleogene",
+      "lane": "L12",
+      "period_id": "paleogene",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@neogene",
+      "lane": "L12",
+      "period_id": "neogene",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L12@quaternary",
+      "lane": "L12",
+      "period_id": "quaternary",
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L13@carboniferous",
+      "lane": "L13",
+      "period_id": "carboniferous",
+      "anchor_key": "amniota",
+      "new_stations": [
+        "amniota"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L13@permian",
+      "lane": "L13",
+      "period_id": "permian",
+      "anchor_key": "amniota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L13@triassic",
+      "lane": "L13",
+      "period_id": "triassic",
+      "anchor_key": "amniota",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L13@jurassic",
+      "lane": "L13",
+      "period_id": "jurassic",
+      "anchor_key": "mammalia",
+      "new_stations": [
+        "mammalia"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L13@cretaceous",
+      "lane": "L13",
+      "period_id": "cretaceous",
+      "anchor_key": "rodentia",
+      "new_stations": [
+        "rodentia"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L13@paleogene",
+      "lane": "L13",
+      "period_id": "paleogene",
+      "anchor_key": "primates",
+      "new_stations": [
+        "chiroptera",
+        "carnivora",
+        "artiodactyla",
+        "cetacea",
+        "primates"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L13@neogene",
+      "lane": "L13",
+      "period_id": "neogene",
+      "anchor_key": "homo",
+      "new_stations": [
+        "hominidae",
+        "homo"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L13@quaternary",
+      "lane": "L13",
+      "period_id": "quaternary",
+      "anchor_key": "homo sapiens",
+      "new_stations": [
+        "pan",
+        "homo sapiens"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L14@carboniferous",
+      "lane": "L14",
+      "period_id": "carboniferous",
+      "anchor_key": "sauropsida",
+      "new_stations": [
+        "sauropsida"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L14@permian",
+      "lane": "L14",
+      "period_id": "permian",
+      "anchor_key": "sauropsida",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L14@triassic",
+      "lane": "L14",
+      "period_id": "triassic",
+      "anchor_key": "dinosauria",
+      "new_stations": [
+        "testudines",
+        "squamata",
+        "dinosauria"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L14@jurassic",
+      "lane": "L14",
+      "period_id": "jurassic",
+      "anchor_key": "dinosauria",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L14@cretaceous",
+      "lane": "L14",
+      "period_id": "cretaceous",
+      "anchor_key": "passeriformes",
+      "new_stations": [
+        "crocodylia",
+        "aves",
+        "passeriformes"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L14@paleogene",
+      "lane": "L14",
+      "period_id": "paleogene",
+      "anchor_key": "passeriformes",
+      "new_stations": [],
+      "chapters": []
+    },
+    {
+      "id": "L14@neogene",
+      "lane": "L14",
+      "period_id": "neogene",
+      "anchor_key": "columba",
+      "new_stations": [
+        "columba"
+      ],
+      "chapters": []
+    },
+    {
+      "id": "L14@quaternary",
+      "lane": "L14",
+      "period_id": "quaternary",
+      "anchor_key": "columba",
+      "new_stations": [],
+      "chapters": []
+    }
+  ],
+  "forks": [
+    {
+      "from": "L00@paleoarchean",
+      "to": "L01@paleoarchean",
+      "clade": "bacteria",
+      "ma": 3500
+    },
+    {
+      "from": "L00@paleoarchean",
+      "to": "L02@paleoarchean",
+      "clade": "archaea",
+      "ma": 3500
+    },
+    {
+      "from": "L00@rhyacian",
+      "to": "L03@rhyacian",
+      "clade": "eukaryota",
+      "ma": 2150
+    },
+    {
+      "from": "L03@orosirian",
+      "to": "L04@orosirian",
+      "clade": "plantae",
+      "ma": 1850
+    },
+    {
+      "from": "L03@tonian",
+      "to": "L05@tonian",
+      "clade": "fungi",
+      "ma": 950
+    },
+    {
+      "from": "L03@cryogenian",
+      "to": "L06@cryogenian",
+      "clade": "metazoa",
+      "ma": 650
+    },
+    {
+      "from": "L06@cambrian",
+      "to": "L07@cambrian",
+      "clade": "arthropoda",
+      "ma": 538
+    },
+    {
+      "from": "L06@ediacaran",
+      "to": "L08@ediacaran",
+      "clade": "mollusca",
+      "ma": 550
+    },
+    {
+      "from": "L06@ediacaran",
+      "to": "L09@ediacaran",
+      "clade": "chordata",
+      "ma": 540
+    },
+    {
+      "from": "L09@silurian",
+      "to": "L10@silurian",
+      "clade": "chondrichthyes",
+      "ma": 420
+    },
+    {
+      "from": "L09@devonian",
+      "to": "L11@devonian",
+      "clade": "actinopterygii",
+      "ma": 382.6
+    },
+    {
+      "from": "L09@silurian",
+      "to": "L12@silurian",
+      "clade": "sarcopterygii",
+      "ma": 420
+    },
+    {
+      "from": "L12@carboniferous",
+      "to": "L13@carboniferous",
+      "clade": "amniota",
+      "ma": 320
+    },
+    {
+      "from": "L13@carboniferous",
+      "to": "L14@carboniferous",
+      "clade": "sauropsida",
+      "ma": 300
+    }
+  ],
+  "crossings": [
+    {
+      "id": "goe",
+      "name_zh": "大氧化",
+      "period_id": "siderian",
+      "ma": 2400,
+      "source": "evo-novel/canon/life-history.md#ev-goe ~2.4–2.3 Ga（过程可能非单调；更早可有氧气“微息/whiffs”）",
+      "slots": [
+        "L00@siderian",
+        "L01@siderian",
+        "L02@siderian"
+      ]
+    },
+    {
+      "id": "snowball",
+      "name_zh": "雪球地球",
+      "period_id": "cryogenian",
+      "ma": 650,
+      "source": "evo-novel/canon/life-history.md#ev-snowball ~717 及 ~650–635 Ma（纪底 ~720 Ma）",
+      "slots": [
+        "L00@cryogenian",
+        "L01@cryogenian",
+        "L02@cryogenian",
+        "L03@cryogenian",
+        "L04@cryogenian",
+        "L05@cryogenian",
+        "L06@cryogenian"
+      ]
+    },
+    {
+      "id": "cambrian_explosion",
+      "name_zh": "寒武大爆发",
+      "period_id": "cambrian",
+      "ma": 538.8,
+      "source": "evo-novel/canon/life-history.md hub-cambrian 起 ~538.8 Ma",
+      "slots": [
+        "L00@cambrian",
+        "L01@cambrian",
+        "L02@cambrian",
+        "L03@cambrian",
+        "L04@cambrian",
+        "L05@cambrian",
+        "L06@cambrian",
+        "L07@cambrian",
+        "L08@cambrian",
+        "L09@cambrian"
+      ]
+    },
+    {
+      "id": "land_plants",
+      "name_zh": "植物登陆",
+      "period_id": "ordovician",
+      "ma": 470,
+      "source": "evo-novel/canon/earth-history.md Land plants (early) ~470 Ma; earth_state ordovician paleomap_ma 470",
+      "slots": [
+        "L00@ordovician",
+        "L01@ordovician",
+        "L02@ordovician",
+        "L03@ordovician",
+        "L04@ordovician",
+        "L05@ordovician",
+        "L06@ordovician",
+        "L07@ordovician",
+        "L08@ordovician",
+        "L09@ordovician"
+      ]
+    },
+    {
+      "id": "tetrapod_land",
+      "name_zh": "四足动物登陆",
+      "period_id": "devonian",
+      "ma": 375,
+      "source": "evo-novel/canon/earth-history.md Tetrapod landward ~375–360 Ma; earth_state devonian blurb names 四足动物",
+      "slots": [
+        "L00@devonian",
+        "L01@devonian",
+        "L02@devonian",
+        "L03@devonian",
+        "L04@devonian",
+        "L05@devonian",
+        "L06@devonian",
+        "L07@devonian",
+        "L08@devonian",
+        "L09@devonian",
+        "L10@devonian",
+        "L11@devonian",
+        "L12@devonian"
+      ]
+    },
+    {
+      "id": "end_ordovician",
+      "name_zh": "奥陶纪末大灭绝（赫南特）",
+      "period_id": "ordovician",
+      "ma": 443.8,
+      "source": "evo-novel/graph/web/data/earth_state.json#extinction_events/end_ordovician placed on period_before (ending period)",
+      "slots": [
+        "L00@ordovician",
+        "L01@ordovician",
+        "L02@ordovician",
+        "L03@ordovician",
+        "L04@ordovician",
+        "L05@ordovician",
+        "L06@ordovician",
+        "L07@ordovician",
+        "L08@ordovician",
+        "L09@ordovician"
+      ]
+    },
+    {
+      "id": "late_devonian",
+      "name_zh": "晚泥盆纪大灭绝（凱尔瓦瑟/汉根堡事件）",
+      "period_id": "devonian",
+      "ma": 358.9,
+      "source": "evo-novel/graph/web/data/earth_state.json#extinction_events/late_devonian placed on period_before (ending period)",
+      "slots": [
+        "L00@devonian",
+        "L01@devonian",
+        "L02@devonian",
+        "L03@devonian",
+        "L04@devonian",
+        "L05@devonian",
+        "L06@devonian",
+        "L07@devonian",
+        "L08@devonian",
+        "L09@devonian",
+        "L10@devonian",
+        "L11@devonian",
+        "L12@devonian"
+      ]
+    },
+    {
+      "id": "end_permian",
+      "name_zh": "二叠纪末大灭绝（大灭绝之王 / Great Dying）",
+      "period_id": "permian",
+      "ma": 251.902,
+      "source": "evo-novel/graph/web/data/earth_state.json#extinction_events/end_permian placed on period_before (ending period)",
+      "slots": [
+        "L00@permian",
+        "L01@permian",
+        "L02@permian",
+        "L03@permian",
+        "L04@permian",
+        "L05@permian",
+        "L06@permian",
+        "L07@permian",
+        "L08@permian",
+        "L09@permian",
+        "L10@permian",
+        "L11@permian",
+        "L12@permian",
+        "L13@permian",
+        "L14@permian"
+      ]
+    },
+    {
+      "id": "end_triassic",
+      "name_zh": "三叠纪末大灭绝",
+      "period_id": "triassic",
+      "ma": 201.4,
+      "source": "evo-novel/graph/web/data/earth_state.json#extinction_events/end_triassic placed on period_before (ending period)",
+      "slots": [
+        "L00@triassic",
+        "L01@triassic",
+        "L02@triassic",
+        "L03@triassic",
+        "L04@triassic",
+        "L05@triassic",
+        "L06@triassic",
+        "L07@triassic",
+        "L08@triassic",
+        "L09@triassic",
+        "L10@triassic",
+        "L11@triassic",
+        "L12@triassic",
+        "L13@triassic",
+        "L14@triassic"
+      ]
+    },
+    {
+      "id": "end_cretaceous",
+      "name_zh": "白垩纪末大灭绝（K–Pg 灭绝）",
+      "period_id": "cretaceous",
+      "ma": 66.0,
+      "source": "evo-novel/graph/web/data/earth_state.json#extinction_events/end_cretaceous placed on period_before (ending period)",
+      "slots": [
+        "L00@cretaceous",
+        "L01@cretaceous",
+        "L02@cretaceous",
+        "L03@cretaceous",
+        "L04@cretaceous",
+        "L05@cretaceous",
+        "L06@cretaceous",
+        "L07@cretaceous",
+        "L08@cretaceous",
+        "L09@cretaceous",
+        "L10@cretaceous",
+        "L11@cretaceous",
+        "L12@cretaceous",
+        "L13@cretaceous",
+        "L14@cretaceous"
+      ]
+    }
+  ],
+  "laterals": [
+    {
+      "id": "lat-mitochondria",
+      "type": "endosymbiosis",
+      "from_slot": "L01@orosirian",
+      "to_slot": "L03@orosirian",
+      "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+      "quote": "Most mitochondria are shaped like alpha-proteobacteria and are surrounded by two membranes; the inner membrane is bacterial in nature whereas the outer membrane is eukaryotic in nature.",
+      "note": "同时段引文：Recall that the first fossils that we believe to be eukaryotes date to about 2 billion years old. Also, recall that all extant eukaryotes descended from an ancestor with mitochondria. 2000 Ma 落在造山纪；L01 与 L03 当时都已有格子。"
+    },
+    {
+      "id": "lat-plastid",
+      "type": "endosymbiosis",
+      "from_slot": "L01@calymmian",
+      "to_slot": "L04@calymmian",
+      "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+      "quote": "We now know that plastids are derived from cyanobacteria that lived inside the cells of an ancestral, aerobic, heterotrophic eukaryote.",
+      "note": "时段引文：Researchers have suggested that the endosymbiotic event that led to Archaeplastida occurred 1 to 1.5 billion years ago. 取较老一端 1.5 Ga = 1500 Ma（盖层纪）。较年轻一端 1 Ga 落在拉伸纪起点，区间跨多个纪，格子只钉较老一端。"
+    },
+    {
+      "id": "lat-mycorrhizae",
+      "type": "mutualism",
+      "from_slot": "L05@ordovician",
+      "to_slot": "L04@ordovician",
+      "url": "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+      "quote": "Plants also established early symbiotic relationships with fungi, creating mycorrhizae: a relationship in which the fungal network of filaments increases the efficiency of the plant root system, and the plants provide the fungi with byproducts of photosynthesis.",
+      "note": "同一页：The major event to mark the Ordovician, more than 500 million years ago, was the colonization of land by the ancestors of modern land plants. 正典 earth-history 写登陆植物约 470 Ma，按时间轴落在奥陶纪。候选是双向 L05↔L04，这里记成一条互惠边，方向不表示谁先。"
+    },
+    {
+      "id": "lat-flower-insect",
+      "type": "coevolution",
+      "from_slot": "L04@cretaceous",
+      "to_slot": "L07@cretaceous",
+      "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+      "quote": "By the mid-Cretaceous, a staggering number of diverse flowering plants crowd the fossil record. The same geological period is also marked by the appearance of many modern groups of insects, suggesting that pollinating insects played a key role in the evolution of flowering plants.",
+      "note": "同一页：flowering plants first appeared about 125 million years ago in the Lower Cretaceous. 125 Ma 在白垩纪内。候选 L04↔L07 记成一条协同边。"
+    },
+    {
+      "id": "lat-flight-insect-bird",
+      "type": "convergence",
+      "from_slot": "L07@cretaceous",
+      "to_slot": "L14@cretaceous",
+      "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+      "quote": "The (c) wing of a honeybee is similar in shape to a (b) bird wing and (a) bat wing, and it serves the same function. However, the honeybee wing is not composed of bones and has a distinctly different structure and embryonic origin. These wing types (insect versus bat and bird) illustrate an analogy—similar structures that do not share an evolutionary history.",
+      "note": "引文没有年代。昆虫车道更早，鸟翼用 aves 的 spine 起源所在纪（较晚的飞行类群）。同一句也写了蝙蝠，蝙蝠边另按 chiroptera 的起源纪。"
+    },
+    {
+      "id": "lat-flight-insect-bat",
+      "type": "convergence",
+      "from_slot": "L07@paleogene",
+      "to_slot": "L13@paleogene",
+      "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+      "quote": "The (c) wing of a honeybee is similar in shape to a (b) bird wing and (a) bat wing, and it serves the same function. However, the honeybee wing is not composed of bones and has a distinctly different structure and embryonic origin. These wing types (insect versus bat and bird) illustrate an analogy—similar structures that do not share an evolutionary history.",
+      "note": "与昆虫–鸟同一条 OpenStax 引文。格子用 chiroptera 起源所在纪，因为蝙蝠是三者里最晚出现的。"
+    },
+    {
+      "id": "lat-flight-bird-bat",
+      "type": "convergence",
+      "from_slot": "L14@paleogene",
+      "to_slot": "L13@paleogene",
+      "url": "https://ucmp.berkeley.edu/vertebrates/flight/converge.html",
+      "quote": "Possibly the most amazing example of convergent evolution among vertebrates is the evolution of flight in three different taxa. In their similarities, we see indications of common constraints imposed by the phylogeny and the biomechanics of organisms. In their differences, we see how evolution has taken unique routes to comply with these constraints, resulting in different functional patterns. The evolution of flight is a classic example of macroevolution — the fossil record shows that once powered flight is attained, flying lineages tend to evolve quickly and radiate into diverse niches. You might be surprised, but the evolution of flight is, for the most part, well documented with transitional forms. Let's investigate the origin and evolution of flight in our representative taxa: the Pterosauria (pterosaurs), Aves (birds), and Chiroptera (bats).",
+      "note": "页上的第三类是翼龙，不是车道。鸟与蝙蝠用这条。格子取较晚的 chiroptera 起源纪。OpenStax 20.2 把鸟翼骨和蝙蝠翼骨写成同源，飞行趋同以 UCMP 这一页为准。"
+    }
+  ],
+  "laterals_dropped": [],
+  "primary": {
+    "slots": [
+      "L00@hadean",
+      "L00@eoarchean",
+      "L00@paleoarchean",
+      "L01@paleoarchean",
+      "L01@mesoarchean",
+      "L01@neoarchean",
+      "L01@siderian",
+      "L01@rhyacian",
+      "L01@orosirian",
+      "L03@orosirian",
+      "L03@statherian",
+      "L03@calymmian",
+      "L03@ectasian",
+      "L03@stenian",
+      "L03@tonian",
+      "L03@cryogenian",
+      "L06@cryogenian",
+      "L06@ediacaran",
+      "L09@ediacaran",
+      "L09@cambrian",
+      "L09@ordovician",
+      "L09@silurian",
+      "L12@silurian",
+      "L12@devonian",
+      "L12@carboniferous",
+      "L13@carboniferous",
+      "L13@permian",
+      "L13@triassic",
+      "L13@jurassic",
+      "L13@cretaceous",
+      "L13@paleogene",
+      "L13@neogene",
+      "L13@quaternary"
+    ],
+    "switches": [
+      {
+        "at": "L01@paleoarchean",
+        "via": "fork"
+      },
+      {
+        "at": "L03@orosirian",
+        "via": "lateral"
+      },
+      {
+        "at": "L06@cryogenian",
+        "via": "fork"
+      },
+      {
+        "at": "L09@ediacaran",
+        "via": "fork"
+      },
+      {
+        "at": "L12@silurian",
+        "via": "fork"
+      },
+      {
+        "at": "L13@carboniferous",
+        "via": "fork"
+      }
+    ]
+  },
+  "placement": [
+    {
+      "id": "ch001",
+      "lane": "L00",
+      "slot": "L00@eoarchean",
+      "on_primary": true
+    },
+    {
+      "id": "ch002",
+      "lane": "L00",
+      "slot": "L00@eoarchean",
+      "on_primary": true
+    },
+    {
+      "id": "ch003",
+      "lane": "L01",
+      "slot": "L01@paleoarchean",
+      "on_primary": true
+    },
+    {
+      "id": "ch004",
+      "lane": "L01",
+      "slot": "L01@neoarchean",
+      "on_primary": true
+    },
+    {
+      "id": "ch005",
+      "lane": "L01",
+      "slot": "L01@siderian",
+      "on_primary": true
+    },
+    {
+      "id": "ch006",
+      "lane": "L01",
+      "slot": "L01@siderian",
+      "on_primary": true
+    },
+    {
+      "id": "nd-bac-014",
+      "lane": "L01",
+      "slot": "L01@siderian",
+      "on_primary": true
+    },
+    {
+      "id": "ch006-euk",
+      "lane": "L03",
+      "slot": "L03@orosirian",
+      "on_primary": true
+    }
+  ]
+}

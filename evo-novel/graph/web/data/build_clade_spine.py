@@ -39,6 +39,15 @@ TEXT_ORIGINS = {
             "using oxygen may be closely linked to adaptations to survive on land."
         ),
     },
+    "mollusca": {
+        "origin_ma": 550,
+        "url": "https://ucmp.berkeley.edu/taxa/inverts/mollusca/mollusca.php",
+        "quote": (
+            "They also have a very long and rich fossil record going back more than "
+            "550 million years, making them one of the most common types of organism "
+            "used by paleontologists to study the history of life."
+        ),
+    },
 }
 
 # Output order: clade-lanes spine, then taxon_intros keys not already listed.
@@ -64,6 +73,19 @@ SEED_KEYS = [
     "charophyta", "ginkgoales", "cycadales", "apicomplexa", "oomycota",
     "radiolaria", "onychophora", "rotifera", "glaucophyta",
 ]
+
+# Pin a local ott when several nodes share a scientific name and popularity
+# picks the wrong clade. Checked against oz.sqlite; never invented.
+OTT_OVERRIDE = {
+    "ctenophora": 641212,
+}
+OTT_OVERRIDE_NOTE = {
+    "ctenophora": (
+        "Two local nodes are named Ctenophora. The higher-popularity ott 1043126 "
+        "is a crane-fly genus under Tipulidae (Insecta) and was not used. This row "
+        "uses ott 641212, the OneZoom node Ctenophora under Metazoa"
+    ),
+}
 
 # Non-default lookup / canon. sci_name None means this key is not a taxon.
 # synonyms are tried only when the exact scientific name is absent.
@@ -529,6 +551,12 @@ def build_rows(con: sqlite3.Connection) -> list[dict]:
         spec = spec_for(key)
         sci = spec["sci_name"]
         hit, all_hits, used_syn = lookup_name(node_ix, leaf_ix, sci, tuple(spec["synonyms"]))
+        forced = OTT_OVERRIDE.get(key)
+        if forced is not None:
+            picked = next((h for h in all_hits if h["ott"] == forced), None)
+            if picked is None:
+                raise SystemExit(f"{key} override ott {forced} is not a local node named {sci}")
+            hit = picked
         checked = load_checked(con, hit) if hit else None
         canon_age, canon_source, canon_cell = canon_for(key, spec, lanes, life)
         oz_age = checked["age"] if checked else None
@@ -601,7 +629,10 @@ def build_rows(con: sqlite3.Connection) -> list[dict]:
             quoted = TEXT_ORIGINS[row["key"]]["quote"]
             parts.append("Quoted age: " + quoted)
         hits = row["_all_hits"]
-        if len(hits) > 1:
+        forced = OTT_OVERRIDE.get(row["key"])
+        if len(hits) > 1 and forced is not None and row["ott"] == forced:
+            parts.append(OTT_OVERRIDE_NOTE[row["key"]])
+        elif len(hits) > 1:
             others = []
             for h in hits:
                 if h["ott"] == row["ott"]:

@@ -344,11 +344,11 @@
     "ott": 802117,
     "oz_name": "Mollusca",
     "oz_age_ma": null,
-    "origin_ma": null,
-    "origin_kind": null,
-    "origin_source": null,
+    "origin_ma": 550,
+    "origin_kind": "text",
+    "origin_source": "https://ucmp.berkeley.edu/taxa/inverts/mollusca/mollusca.php",
     "signpost_period": "ordovician",
-    "note": "[待确认]."
+    "note": "Quoted age: They also have a very long and rich fossil record going back more than 550 million years, making them one of the most common types of organism used by paleontologists to study the history of life."
   },
   {
     "key": "cnidaria",
@@ -458,14 +458,14 @@
     "key": "ctenophora",
     "sci_name": "Ctenophora",
     "label_zh": null,
-    "ott": 1043126,
+    "ott": 641212,
     "oz_name": "Ctenophora",
-    "oz_age_ma": null,
-    "origin_ma": null,
-    "origin_kind": null,
-    "origin_source": null,
+    "oz_age_ma": 550,
+    "origin_ma": 550,
+    "origin_kind": "oz_node",
+    "origin_source": "OneZoom node date (local oz.sqlite)",
     "signpost_period": "cambrian",
-    "note": "2 local nodes are named Ctenophora; kept the higher-popularity ott 1043126 (others: ott 641212 age 550). [待确认]."
+    "note": "Two local nodes are named Ctenophora. The higher-popularity ott 1043126 is a crane-fly genus under Tipulidae (Insecta) and was not used. This row uses ott 641212, the OneZoom node Ctenophora under Metazoa."
   },
   {
     "key": "platyhelminthes",

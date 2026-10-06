@@ -147,6 +147,8 @@ def test_spine():
     check(by["cyanobacteria"]["oz_name"] == "Cyanobacteria", by["cyanobacteria"]["oz_name"])
     check(by["cyanobacteria"]["origin_ma"] == 2600, by["cyanobacteria"]["origin_ma"])
     check(by["cyanobacteria"]["origin_kind"] == "text", by["cyanobacteria"]["origin_kind"])
+    check(by["mollusca"]["origin_ma"] == 550, by["mollusca"]["origin_ma"])
+    check(by["mollusca"]["origin_kind"] == "text", by["mollusca"]["origin_kind"])
     for key, spec in spine.TEXT_ORIGINS.items():
         check(isinstance(spec.get("url"), str) and spec["url"].startswith("http"), key)
         check(isinstance(spec.get("quote"), str) and spec["quote"].strip(), key)
@@ -174,6 +176,61 @@ def test_spine():
     check(by["arthropoda"]["oz_age_ma"] is None and by["arthropoda"]["origin_ma"] == 538, by["arthropoda"])
     check(by["xeno"]["ott"] is None and by["xeno"]["origin_ma"] is None, by["xeno"])
     check("[待确认]" in by["xeno"]["note"], by["xeno"]["note"])
+    check(by["ctenophora"]["ott"] == 641212, by["ctenophora"]["ott"])
+    check(by["ctenophora"]["ott"] != 1043126, "ctenophora must not be the crane-fly genus")
+    check(by["ctenophora"]["oz_name"] == "Ctenophora", by["ctenophora"]["oz_name"])
+    check(by["ctenophora"]["origin_ma"] == 550, by["ctenophora"]["origin_ma"])
+    check_ctenophora_ancestors(con_path=SQLITE_PATH)
+
+
+def ancestor_names(con, node_id: int) -> list[str]:
+    """Names of this node and its interior ancestors in the local OneZoom tree.
+
+    completetree assigns interior metacodes in opening-bracket order, and that
+    metacode is node.id. Walk until this id, then resolve names from sqlite.
+    """
+    tree_dir = SQLITE_PATH.parents[1] / "static" / "FinalOutputs" / "data"
+    files = sorted(tree_dir.glob("completetree_*.js"))
+    check(len(files) == 1, files)
+    raw_file = files[0].read_text(encoding="utf-8")
+    start = raw_file.find("'")
+    end = raw_file.rfind("'")
+    check(start >= 0 and end > start, "completetree string missing")
+    raw = raw_file[start + 1:end]
+    stack: list[int] = []
+    found = None
+    nid = 0
+    for ch in raw:
+        if ch in "({":
+            nid += 1
+            stack.append(nid)
+            if nid == node_id:
+                found = list(stack)
+                break
+        elif ch in ")}":
+            stack.pop()
+    check(found, f"node id {node_id} not in completetree")
+    names = []
+    for anc in found:
+        row = con.execute("SELECT json_extract(row, '$[4]') FROM node WHERE id=?", (anc,)).fetchone()
+        if row and row[0]:
+            names.append(row[0])
+    return names
+
+
+def check_ctenophora_ancestors(con_path: Path):
+    con = sqlite3.connect(f"file:{con_path}?mode=ro", uri=True)
+    try:
+        row = con.execute("SELECT id, row FROM node WHERE ott=?", (641212,)).fetchone()
+        check(row, "ott 641212 missing")
+        arr = json.loads(row[1])
+        check(arr[4] == "Ctenophora", arr[4])
+        names = ancestor_names(con, int(row[0]))
+        check("Ctenophora" in names, names[-5:])
+        check("Metazoa" in names, "ctenophora has no Metazoa ancestor")
+        check("Insecta" not in names, "ctenophora resolved under Insecta")
+    finally:
+        con.close()
 
 
 def main():
