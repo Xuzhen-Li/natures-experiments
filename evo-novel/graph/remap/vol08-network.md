@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：`outline/volumes/vol08-*.md` 仍是权威目录。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol08-human.md](../../../research/attic/outline-v1/volumes/vol08-human.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点

@@ -2,7 +2,7 @@
 title: "Attach chapters to the explorer"
 tags: [evolution-novel, explorer, chapters]
 created: 2026-07-19
-updated: 2026-10-04
+updated: 2026-10-06
 status: budding
 ---
 
@@ -28,22 +28,9 @@ status: budding
 改完两个手写字段后运行 `python3 evo-novel/graph/web/data/place_chapters.py --write`，再用 `--check` 验收。
 已经带有 `pov_clade` 的节点，`resolve_story_otts.py` 会跳过，避免第二个脚本改写 ott。
 
-## 卷一放置建议 ch007–ch016
+## 下一章落位
 
-建议只写在这里，不改正文大纲。`period_id` 按上面的界线从 `scene_ma` 推出。011–016 的大纲只写「物种POV」，卷一这时还没到真核，所以用 `bacteria`。
-
-| 章 | scene_ma | pov_clade | period_id | 理由 |
-|----|----------|-----------|-----------|------|
-| ch007 | 2350 | cyanobacteria | siderian | 大纲：太古宙、POV 蓝藻、蓝藻与氧气累积；接在已写的 24 亿年大氧化之后。 |
-| ch008 | 2200 | null | rhyacian | 大纲：POV 化学沉积，概念是条带状铁建造，没有树上的类群。 |
-| ch009 | 2100 | null | rhyacian | 大纲：POV 叙述者，概念是遗传变异来源；时代只写太古宙，没有百万年。 |
-| ch010 | 2000 | bacteria | orosirian | 大纲：POV 原核细胞，概念是突变与选择。 |
-| ch011 | 1800 | bacteria | statherian | 大纲：元古宙前中期，物种 POV，标题是膜蛋白升级。 |
-| ch012 | 1700 | bacteria | statherian | 大纲：元古宙前中期，物种 POV，标题是水平基因转移。 |
-| ch013 | 1600 | bacteria | calymmian | 大纲：元古宙前中期，物种 POV，标题是 CRISPR 前奏。 |
-| ch014 | 1500 | bacteria | calymmian | 大纲：元古宙前中期，物种 POV，标题是孢子休眠。 |
-| ch015 | 1400 | bacteria | ectasian | 大纲：元古宙前中期，物种 POV，标题是紫外护盾。 |
-| ch016 | 1300 | bacteria | ectasian | 大纲：元古宙前中期，物种 POV，标题是固氮代价。 |
+ch007–ch016 的放置建议已作废。这些章的 `scene_ma` 和 `pov_clade` 以 [V02 大纲](../../outline/v2/V02-rhyacian-tonian.md) 的表格行为准。下一章是 ch007，格子 L01@rhyacian。
 
 1. Add a node to [`../index.json`](../index.json) with stable `id`.
 2. Set `path`, `t_ga`, `clade`, **`period_id`**, **`scientific_name`**.

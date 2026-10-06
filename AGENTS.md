@@ -10,7 +10,7 @@
 2. [PRODUCT.md](PRODUCT.md) — 产品定义
 3. [research/fable5-science-first-shell.md](research/fable5-science-first-shell.md) — 现网阅读壳
 4. [DESIGN.md](DESIGN.md) — 视觉
-5. [evo-novel/outline/00-series-outline.md](evo-novel/outline/00-series-outline.md) — 章节与卷图（11 卷，仅 Mode C）
+5. [evo-novel/outline/00-series-outline.md](evo-novel/outline/00-series-outline.md) — 章节与卷图（v2 车道×纪网格）
 6. [evo-novel/truth/state.yaml](evo-novel/truth/state.yaml) — 连载游标
 7. [evo-novel/graph/remap/chapter-attach.md](evo-novel/graph/remap/chapter-attach.md) — 章如何挂到树上
 8. [workflows/explore-audit.md](workflows/explore-audit.md) / [workflows/next-chapter.md](workflows/next-chapter.md) — 探索页审核 / 写下一章
@@ -55,7 +55,7 @@
 
 - [evo-novel/bible/bible.md](evo-novel/bible/bible.md)
 - [evo-novel/truth/](evo-novel/truth/) — ledger / foreshadow / timeline / science-claims / state.yaml
-- [evo-novel/outline/00-series-outline.md](evo-novel/outline/00-series-outline.md) — ~1000 章库存（remap 到图）
+- [evo-novel/outline/00-series-outline.md](evo-novel/outline/00-series-outline.md) — v2 网格索引（835 格，主线走向人类）
 - **网状图层（已脚手架）**
   - [evo-novel/graph/web/explore.html](evo-novel/graph/web/explore.html) — 现网入口
   - [evo-novel/graph/index.json](evo-novel/graph/index.json) — 节点/边权威数据

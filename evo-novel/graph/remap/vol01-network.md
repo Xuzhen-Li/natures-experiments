@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：`ch002-first-famine` / `ch005-goe` 文件名保留。
-2. **线性 outline = 内容库存 + 原路径**：`outline/volumes/vol01-*.md` 仍是权威目录。
+2. **线性 outline = 内容库存 + 原路径**：v1 卷表已退役，见 [vol01-origin.md](../../../research/attic/outline-v1/volumes/vol01-origin.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json) 定义边与时空坐标。
 
 ## 已落地节点（新手村 → GOE）

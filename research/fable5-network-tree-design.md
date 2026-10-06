@@ -244,7 +244,7 @@ graph TD
 
 ### 5.1 Remap 算法（Auto 可执行）
 
-对 `outline/00-series-outline.md` 的每一卷、每一章块：
+对 [00-series-outline-v1.md](attic/outline-v1/00-series-outline-v1.md) 的每一卷、每一章块：
 
 1. **定车道（clade）**：按该章 F&H 主轴 + 地质代，从 §4.3 词表选一个 `clade`。卷↔车道大致映射见 §4.2 表（vol1→mol/bac/arc，vol2→euk，vol3→metazoa/arthropoda/chordata，…）。
 2. **连主干 `descent`**：同车道内，`chN` 的 `parents = [chN-1 的同车道前驱]`；`children` 加 `{to: chN+1, kind: primary}`。→ 保证线性可读性（老读者顺着 primary 走 = 原线性小说）。

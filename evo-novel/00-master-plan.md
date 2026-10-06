@@ -1,6 +1,6 @@
 # EVO 进化史诗 — 无限连载总纲
 
-> 已被取代：章节与卷图以 [00-series-outline.md](outline/00-series-outline.md) 为准（11 卷、仅 Mode C）。本文件是早期提案，仅存档。
+> 已被取代：章节与卷图以 [00-series-outline.md](outline/00-series-outline.md) 为准（v2 车道×纪网格）。本文件是早期提案，仅存档。
 
 > 基于 Freeman & Herron《Evolutionary Analysis》20 章体系
 > 46 亿年时间线 · 万亿物种 · 五次大灭绝 · 无限卷
@@ -114,9 +114,11 @@
 
 ## 章级大纲（canonical）
 
-全书 **~1000 章** 逐章规划（覆盖 Freeman & Herron 二十章并可扩展）见：
+现网网格索引：[outline/00-series-outline.md](outline/00-series-outline.md)。
 
-→ [outline/00-series-outline.md](outline/00-series-outline.md)
+旧版全书 **~1000 章** 逐章规划（覆盖 Freeman & Herron 二十章并可扩展）已退役：
+
+→ [00-series-outline-v1.md](../research/attic/outline-v1/00-series-outline-v1.md)
 
 ---
 

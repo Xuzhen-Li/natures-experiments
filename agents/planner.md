@@ -4,9 +4,9 @@
 
 ## 必读
 
-- evo-novel/outline/00-series-outline.md（全书 ~1000 章索引）
-- evo-novel/outline/volumes/vol*.md（当前章 ±2 的行）
-- evo-novel/outline/00-series-outline.md（章节与卷图，仅 Mode C）
+- evo-novel/outline/00-series-outline.md（v2 网格索引）
+- evo-novel/outline/v2/（当前章所在卷，该行 ±2）
+- evo-novel/outline/00-series-outline.md（v2 卷表）
 - evo-novel/arcs/story-arcs.md（单元故事五段式、跨卷伏笔表）
 - evo-novel/truth/timeline.md（当前时间锚点）
 - evo-novel/truth/ledger.md（上一章结尾状态、遗留钩子）

@@ -2,6 +2,8 @@ project: evo-novel
 current_volume: 1
 volume_title: 起源
 next_chapter: ch007
+next_slot: L01@rhyacian
+outline: evo-novel/outline/v2/V02-rhyacian-tonian.md
 last_final: ch006
 pointer:
   workflow: next-chapter

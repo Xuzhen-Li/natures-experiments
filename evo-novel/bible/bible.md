@@ -6,8 +6,8 @@
 
 | 主题 | 路径 |
 |------|------|
-| 章节与卷图（仅 Mode C） | [../outline/00-series-outline.md](../outline/00-series-outline.md) |
-| **全书章表 (~1000章)** | [../outline/00-series-outline.md](../outline/00-series-outline.md) |
+| 章节与卷图（v2 网格） | [../outline/00-series-outline.md](../outline/00-series-outline.md) |
+| **全书章表（v2）** | [../outline/00-series-outline.md](../outline/00-series-outline.md) |
 | 进化即系统 | [../world/evolution-as-system.md](../world/evolution-as-system.md) |
 | 故事弧线 | [../arcs/story-arcs.md](../arcs/story-arcs.md) |
 | 物种原型 | [../characters/species-archetypes.md](../characters/species-archetypes.md) |
