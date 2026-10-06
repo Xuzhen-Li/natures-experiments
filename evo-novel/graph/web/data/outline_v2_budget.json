@@ -1,0 +1,8182 @@
+{
+  "meta": {
+    "grid_total": 835,
+    "primary_total": 426,
+    "side_total": 409,
+    "primary_slots": 33,
+    "side_slots": 197,
+    "aside_xeno": 70,
+    "aside_frame": 95,
+    "v01": {
+      "nominal_primary": 20,
+      "frozen_primary": 6,
+      "unspent_primary_moved_to_side": 14,
+      "side": 24,
+      "side_lanes_with_budget": [
+        "L00",
+        "L02"
+      ],
+      "text": "V01 nominal primary 20 (30 × 65/100). Frozen prefix holds 6 written chapters and V01 has no primary slot after L01@siderian, so 14 unspent primary chapters move onto V01 side slots (L00, L02). V01 = 6 frozen primary + 24 side."
+    },
+    "method": "Per-volume editorial totals. Primary share rounded half up, then Hamilton largest-remainder on spotlighted weights inside the volume. V01 primary is the frozen prefix only.",
+    "conflicts": [
+      "V01 nominal primary 20 (30 × 65/100). Frozen prefix holds 6 written chapters and V01 has no primary slot after L01@siderian, so 14 unspent primary chapters move onto V01 side slots (L00, L02). V01 = 6 frozen primary + 24 side. L01 has no side slot inside V01; the side chapters land on L00 and L02.",
+      "Primary share is round-half-up of volume×share (32.5→33, 42.5→43, 60.5→61, 80.5→81). Within a volume, raw weights times spotlight go through largest-remainder. Zero primary budgets exist only on the frozen prefix.",
+      "ch007 starts at the first primary slot after L01@siderian, so numeric order matches reading order.",
+      "nd-bac-014 and ch006-euk are graph nodes, not outline rows, and do not take a budget seat.",
+      "Equal keyword ties (boilerplate 植物/节肢/鱼类/四足) stay unplaced. A strict majority still places the row at low confidence when the title is boilerplate.",
+      "Bare 鱼 is L11 from the Devonian onward and L09 before that. L10 is only 软骨鱼/鲨/鳐. 寒武 with no taxon defaults to L07@cambrian (low). 奥陶 with no taxon stays unplaced.",
+      "A Ma age in the era overrides the period name (太古宙晚期 24亿年 → siderian). Coarse bands that disagree with a title event (线粒体, 雪球, 叶绿体) use the event period.",
+      "第六次灭绝 has no crossing in story_network; 全新世/人类世 map to quaternary. 上新世 maps to neogene.",
+      "Side floors: fork targets and lateral endpoints get at least 1 when that volume's side budget is positive. Other side slots may be 0."
+    ]
+  },
+  "volumes": [
+    {
+      "id": "V01",
+      "kind": "grid",
+      "periods": [
+        "hadean",
+        "eoarchean",
+        "paleoarchean",
+        "mesoarchean",
+        "neoarchean",
+        "siderian"
+      ],
+      "nominal_primary": 20,
+      "primary_moved_to_side": 14,
+      "primary_chapters": 6,
+      "side_chapters": 24,
+      "aside_chapters": 0,
+      "total": 30,
+      "primary_id_range": "ch001–ch006"
+    },
+    {
+      "id": "V02",
+      "kind": "grid",
+      "periods": [
+        "rhyacian",
+        "orosirian",
+        "statherian",
+        "calymmian",
+        "ectasian",
+        "stenian",
+        "tonian"
+      ],
+      "nominal_primary": 36,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 36,
+      "side_chapters": 19,
+      "aside_chapters": 0,
+      "total": 55,
+      "primary_id_range": "ch007–ch042"
+    },
+    {
+      "id": "V03",
+      "kind": "grid",
+      "periods": [
+        "cryogenian",
+        "ediacaran"
+      ],
+      "nominal_primary": 33,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 33,
+      "side_chapters": 17,
+      "aside_chapters": 0,
+      "total": 50,
+      "primary_id_range": "ch043–ch075"
+    },
+    {
+      "id": "V04",
+      "kind": "grid",
+      "periods": [
+        "cambrian",
+        "ordovician"
+      ],
+      "nominal_primary": 50,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 50,
+      "side_chapters": 50,
+      "aside_chapters": 0,
+      "total": 100,
+      "primary_id_range": "ch076–ch125"
+    },
+    {
+      "id": "V05",
+      "kind": "grid",
+      "periods": [
+        "silurian",
+        "devonian"
+      ],
+      "nominal_primary": 45,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 45,
+      "side_chapters": 45,
+      "aside_chapters": 0,
+      "total": 90,
+      "primary_id_range": "ch126–ch170"
+    },
+    {
+      "id": "V06",
+      "kind": "grid",
+      "periods": [
+        "carboniferous",
+        "permian"
+      ],
+      "nominal_primary": 43,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 43,
+      "side_chapters": 42,
+      "aside_chapters": 0,
+      "total": 85,
+      "primary_id_range": "ch171–ch213"
+    },
+    {
+      "id": "V07",
+      "kind": "grid",
+      "periods": [
+        "triassic",
+        "jurassic"
+      ],
+      "nominal_primary": 39,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 39,
+      "side_chapters": 71,
+      "aside_chapters": 0,
+      "total": 110,
+      "primary_id_range": "ch214–ch252"
+    },
+    {
+      "id": "V08",
+      "kind": "grid",
+      "periods": [
+        "cretaceous"
+      ],
+      "nominal_primary": 32,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 32,
+      "side_chapters": 58,
+      "aside_chapters": 0,
+      "total": 90,
+      "primary_id_range": "ch253–ch284"
+    },
+    {
+      "id": "V09",
+      "kind": "grid",
+      "periods": [
+        "paleogene",
+        "neogene"
+      ],
+      "nominal_primary": 61,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 61,
+      "side_chapters": 49,
+      "aside_chapters": 0,
+      "total": 110,
+      "primary_id_range": "ch285–ch345"
+    },
+    {
+      "id": "V10",
+      "kind": "grid",
+      "periods": [
+        "quaternary"
+      ],
+      "nominal_primary": 81,
+      "primary_moved_to_side": 0,
+      "primary_chapters": 81,
+      "side_chapters": 34,
+      "aside_chapters": 0,
+      "total": 115,
+      "primary_id_range": "ch346–ch426"
+    },
+    {
+      "id": "V11",
+      "name_zh": "他星",
+      "kind": "aside",
+      "periods": [],
+      "primary_chapters": 0,
+      "side_chapters": 0,
+      "aside_chapters": 70,
+      "total": 70,
+      "primary_id_range": null,
+      "aside_id_range": "as-xeno-001–as-xeno-070",
+      "old_volume": 10
+    },
+    {
+      "id": "V12",
+      "name_zh": "框架",
+      "kind": "aside",
+      "periods": [],
+      "primary_chapters": 0,
+      "side_chapters": 0,
+      "aside_chapters": 95,
+      "total": 95,
+      "primary_id_range": null,
+      "aside_id_range": "as-frame-001–as-frame-095",
+      "old_volume": 11
+    }
+  ],
+  "side_lanes": [
+    {
+      "lane": "L00",
+      "name_zh": "起源",
+      "budget": 42,
+      "slots": 24,
+      "slots_with_budget": 23
+    },
+    {
+      "lane": "L01",
+      "name_zh": "细菌",
+      "budget": 28,
+      "slots": 19,
+      "slots_with_budget": 16
+    },
+    {
+      "lane": "L02",
+      "name_zh": "古菌",
+      "budget": 38,
+      "slots": 25,
+      "slots_with_budget": 17
+    },
+    {
+      "lane": "L03",
+      "name_zh": "原生真核",
+      "budget": 23,
+      "slots": 14,
+      "slots_with_budget": 13
+    },
+    {
+      "lane": "L04",
+      "name_zh": "植物",
+      "budget": 47,
+      "slots": 20,
+      "slots_with_budget": 16
+    },
+    {
+      "lane": "L05",
+      "name_zh": "真菌",
+      "budget": 27,
+      "slots": 15,
+      "slots_with_budget": 12
+    },
+    {
+      "lane": "L06",
+      "name_zh": "动物主干",
+      "budget": 17,
+      "slots": 12,
+      "slots_with_budget": 10
+    },
+    {
+      "lane": "L07",
+      "name_zh": "节肢",
+      "budget": 36,
+      "slots": 12,
+      "slots_with_budget": 10
+    },
+    {
+      "lane": "L08",
+      "name_zh": "其他两侧对称",
+      "budget": 21,
+      "slots": 13,
+      "slots_with_budget": 10
+    },
+    {
+      "lane": "L09",
+      "name_zh": "早期脊索与脊椎",
+      "budget": 12,
+      "slots": 9,
+      "slots_with_budget": 7
+    },
+    {
+      "lane": "L10",
+      "name_zh": "软骨鱼",
+      "budget": 16,
+      "slots": 10,
+      "slots_with_budget": 8
+    },
+    {
+      "lane": "L11",
+      "name_zh": "辐鳍鱼",
+      "budget": 16,
+      "slots": 9,
+      "slots_with_budget": 7
+    },
+    {
+      "lane": "L12",
+      "name_zh": "肉鳍→四足→两栖",
+      "budget": 10,
+      "slots": 7,
+      "slots_with_budget": 6
+    },
+    {
+      "lane": "L13",
+      "name_zh": "合弓→哺乳→人",
+      "budget": 0,
+      "slots": 0,
+      "slots_with_budget": 0
+    },
+    {
+      "lane": "L14",
+      "name_zh": "蜥形→恐龙→鸟",
+      "budget": 76,
+      "slots": 8,
+      "slots_with_budget": 8
+    }
+  ],
+  "top_slots": [
+    {
+      "slot": "L13@quaternary",
+      "primary": true,
+      "budget": 81,
+      "anchor": "homo sapiens",
+      "new_stations": [
+        "pan",
+        "homo sapiens"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 10,
+      "spotlight": 1,
+      "effective_weight": 10
+    },
+    {
+      "slot": "L13@paleogene",
+      "primary": true,
+      "budget": 41,
+      "anchor": "primates",
+      "new_stations": [
+        "chiroptera",
+        "carnivora",
+        "artiodactyla",
+        "cetacea",
+        "primates"
+      ],
+      "crossings": [],
+      "laterals": [
+        "lat-flight-insect-bat",
+        "lat-flight-bird-bat"
+      ],
+      "weight": 20,
+      "spotlight": 1,
+      "effective_weight": 20
+    },
+    {
+      "slot": "L13@cretaceous",
+      "primary": true,
+      "budget": 32,
+      "anchor": "rodentia",
+      "new_stations": [
+        "rodentia"
+      ],
+      "crossings": [
+        "end_cretaceous"
+      ],
+      "laterals": [],
+      "weight": 11,
+      "spotlight": 1,
+      "effective_weight": 11
+    },
+    {
+      "slot": "L09@ordovician",
+      "primary": true,
+      "budget": 26,
+      "anchor": "vertebrata",
+      "new_stations": [],
+      "crossings": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "laterals": [],
+      "weight": 12,
+      "spotlight": 1,
+      "effective_weight": 12
+    },
+    {
+      "slot": "L09@cambrian",
+      "primary": true,
+      "budget": 24,
+      "anchor": "vertebrata",
+      "new_stations": [
+        "vertebrata"
+      ],
+      "crossings": [
+        "cambrian_explosion"
+      ],
+      "laterals": [],
+      "weight": 11,
+      "spotlight": 1,
+      "effective_weight": 11
+    },
+    {
+      "slot": "L14@cretaceous",
+      "primary": false,
+      "budget": 22,
+      "anchor": "passeriformes",
+      "new_stations": [
+        "crocodylia",
+        "aves",
+        "passeriformes"
+      ],
+      "crossings": [
+        "end_cretaceous"
+      ],
+      "laterals": [
+        "lat-flight-insect-bird"
+      ],
+      "weight": 11,
+      "spotlight": 3,
+      "effective_weight": 33
+    },
+    {
+      "slot": "L14@jurassic",
+      "primary": false,
+      "budget": 22,
+      "anchor": "dinosauria",
+      "new_stations": [],
+      "crossings": [],
+      "laterals": [],
+      "weight": 1,
+      "spotlight": 3,
+      "effective_weight": 3
+    },
+    {
+      "slot": "L12@devonian",
+      "primary": true,
+      "budget": 21,
+      "anchor": "sarcopterygii",
+      "new_stations": [],
+      "crossings": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "laterals": [],
+      "weight": 12,
+      "spotlight": 1,
+      "effective_weight": 12
+    },
+    {
+      "slot": "L13@triassic",
+      "primary": true,
+      "budget": 21,
+      "anchor": "amniota",
+      "new_stations": [],
+      "crossings": [
+        "end_triassic"
+      ],
+      "laterals": [],
+      "weight": 9,
+      "spotlight": 1,
+      "effective_weight": 9
+    },
+    {
+      "slot": "L13@neogene",
+      "primary": true,
+      "budget": 20,
+      "anchor": "homo",
+      "new_stations": [
+        "hominidae",
+        "homo"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 10,
+      "spotlight": 1,
+      "effective_weight": 10
+    },
+    {
+      "slot": "L13@jurassic",
+      "primary": true,
+      "budget": 18,
+      "anchor": "mammalia",
+      "new_stations": [
+        "mammalia"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 8,
+      "spotlight": 1,
+      "effective_weight": 8
+    },
+    {
+      "slot": "L14@triassic",
+      "primary": false,
+      "budget": 18,
+      "anchor": "dinosauria",
+      "new_stations": [
+        "testudines",
+        "squamata",
+        "dinosauria"
+      ],
+      "crossings": [
+        "end_triassic"
+      ],
+      "laterals": [],
+      "weight": 9,
+      "spotlight": 3,
+      "effective_weight": 27
+    },
+    {
+      "slot": "L12@carboniferous",
+      "primary": true,
+      "budget": 16,
+      "anchor": "amphibia",
+      "new_stations": [
+        "tetrapoda",
+        "amphibia"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 10,
+      "spotlight": 1,
+      "effective_weight": 10
+    },
+    {
+      "slot": "L12@silurian",
+      "primary": true,
+      "budget": 14,
+      "anchor": "sarcopterygii",
+      "new_stations": [
+        "sarcopterygii"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 8,
+      "spotlight": 1,
+      "effective_weight": 8
+    },
+    {
+      "slot": "L13@permian",
+      "primary": true,
+      "budget": 14,
+      "anchor": "amniota",
+      "new_stations": [],
+      "crossings": [
+        "end_permian"
+      ],
+      "laterals": [],
+      "weight": 9,
+      "spotlight": 1,
+      "effective_weight": 9
+    },
+    {
+      "slot": "L13@carboniferous",
+      "primary": true,
+      "budget": 13,
+      "anchor": "amniota",
+      "new_stations": [
+        "amniota"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 8,
+      "spotlight": 1,
+      "effective_weight": 8
+    },
+    {
+      "slot": "L09@silurian",
+      "primary": true,
+      "budget": 10,
+      "anchor": "vertebrata",
+      "new_stations": [],
+      "crossings": [],
+      "laterals": [],
+      "weight": 6,
+      "spotlight": 1,
+      "effective_weight": 6
+    },
+    {
+      "slot": "L06@cryogenian",
+      "primary": true,
+      "budget": 9,
+      "anchor": "metazoa",
+      "new_stations": [
+        "metazoa"
+      ],
+      "crossings": [
+        "snowball"
+      ],
+      "laterals": [],
+      "weight": 11,
+      "spotlight": 1,
+      "effective_weight": 11
+    },
+    {
+      "slot": "L06@ediacaran",
+      "primary": true,
+      "budget": 9,
+      "anchor": "ctenophora",
+      "new_stations": [
+        "porifera",
+        "ctenophora"
+      ],
+      "crossings": [],
+      "laterals": [],
+      "weight": 10,
+      "spotlight": 1,
+      "effective_weight": 10
+    },
+    {
+      "slot": "L03@cryogenian",
+      "primary": true,
+      "budget": 8,
+      "anchor": "opisthokonta",
+      "new_stations": [],
+      "crossings": [
+        "snowball"
+      ],
+      "laterals": [],
+      "weight": 9,
+      "spotlight": 1,
+      "effective_weight": 9
+    }
+  ],
+  "slots": [
+    {
+      "id": "L00@hadean",
+      "lane": "L00",
+      "period_id": "hadean",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "biota",
+      "new_stations": [
+        "biota"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L00@eoarchean",
+      "lane": "L00",
+      "period_id": "eoarchean",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 2,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [
+        "ch001",
+        "ch002"
+      ],
+      "chapter_ids": [
+        "ch001",
+        "ch002"
+      ]
+    },
+    {
+      "id": "L00@paleoarchean",
+      "lane": "L00",
+      "period_id": "paleoarchean",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L00@mesoarchean",
+      "lane": "L00",
+      "period_id": "mesoarchean",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-001",
+        "nd-L00-002"
+      ]
+    },
+    {
+      "id": "L00@neoarchean",
+      "lane": "L00",
+      "period_id": "neoarchean",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-003",
+        "nd-L00-004"
+      ]
+    },
+    {
+      "id": "L00@siderian",
+      "lane": "L00",
+      "period_id": "siderian",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "goe"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 6,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-005",
+        "nd-L00-006",
+        "nd-L00-007",
+        "nd-L00-008",
+        "nd-L00-009",
+        "nd-L00-010"
+      ]
+    },
+    {
+      "id": "L00@rhyacian",
+      "lane": "L00",
+      "period_id": "rhyacian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-011"
+      ]
+    },
+    {
+      "id": "L00@orosirian",
+      "lane": "L00",
+      "period_id": "orosirian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-012"
+      ]
+    },
+    {
+      "id": "L00@statherian",
+      "lane": "L00",
+      "period_id": "statherian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-013"
+      ]
+    },
+    {
+      "id": "L00@calymmian",
+      "lane": "L00",
+      "period_id": "calymmian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-014"
+      ]
+    },
+    {
+      "id": "L00@ectasian",
+      "lane": "L00",
+      "period_id": "ectasian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-015"
+      ]
+    },
+    {
+      "id": "L00@stenian",
+      "lane": "L00",
+      "period_id": "stenian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-016"
+      ]
+    },
+    {
+      "id": "L00@tonian",
+      "lane": "L00",
+      "period_id": "tonian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-017"
+      ]
+    },
+    {
+      "id": "L00@cryogenian",
+      "lane": "L00",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-018",
+        "nd-L00-019"
+      ]
+    },
+    {
+      "id": "L00@ediacaran",
+      "lane": "L00",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-020"
+      ]
+    },
+    {
+      "id": "L00@cambrian",
+      "lane": "L00",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-021",
+        "nd-L00-022"
+      ]
+    },
+    {
+      "id": "L00@ordovician",
+      "lane": "L00",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-023",
+        "nd-L00-024"
+      ]
+    },
+    {
+      "id": "L00@silurian",
+      "lane": "L00",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-025"
+      ]
+    },
+    {
+      "id": "L00@devonian",
+      "lane": "L00",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-026",
+        "nd-L00-027"
+      ]
+    },
+    {
+      "id": "L00@carboniferous",
+      "lane": "L00",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L00@permian",
+      "lane": "L00",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-028",
+        "nd-L00-029"
+      ]
+    },
+    {
+      "id": "L00@triassic",
+      "lane": "L00",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-030",
+        "nd-L00-031"
+      ]
+    },
+    {
+      "id": "L00@jurassic",
+      "lane": "L00",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-032"
+      ]
+    },
+    {
+      "id": "L00@cretaceous",
+      "lane": "L00",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-033",
+        "nd-L00-034",
+        "nd-L00-035"
+      ]
+    },
+    {
+      "id": "L00@paleogene",
+      "lane": "L00",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-036",
+        "nd-L00-037"
+      ]
+    },
+    {
+      "id": "L00@neogene",
+      "lane": "L00",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-038",
+        "nd-L00-039"
+      ]
+    },
+    {
+      "id": "L00@quaternary",
+      "lane": "L00",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "biota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L00-040",
+        "nd-L00-041",
+        "nd-L00-042"
+      ]
+    },
+    {
+      "id": "L01@paleoarchean",
+      "lane": "L01",
+      "period_id": "paleoarchean",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "bacteria",
+      "new_stations": [
+        "bacteria"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [
+        "ch003"
+      ],
+      "chapter_ids": [
+        "ch003"
+      ]
+    },
+    {
+      "id": "L01@mesoarchean",
+      "lane": "L01",
+      "period_id": "mesoarchean",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "bacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L01@neoarchean",
+      "lane": "L01",
+      "period_id": "neoarchean",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [
+        "cyanobacteria"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [
+        "ch004"
+      ],
+      "chapter_ids": [
+        "ch004"
+      ]
+    },
+    {
+      "id": "L01@siderian",
+      "lane": "L01",
+      "period_id": "siderian",
+      "volume": "V01",
+      "primary": true,
+      "frozen": true,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "goe"
+      ],
+      "lateral_ids": [],
+      "weight": 9,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 9,
+      "floor": 2,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [
+        "ch005",
+        "ch006"
+      ],
+      "chapter_ids": [
+        "ch005",
+        "ch006"
+      ]
+    },
+    {
+      "id": "L01@rhyacian",
+      "lane": "L01",
+      "period_id": "rhyacian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 1,
+      "protected": false,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch007",
+        "ch008",
+        "ch009",
+        "ch010"
+      ]
+    },
+    {
+      "id": "L01@orosirian",
+      "lane": "L01",
+      "period_id": "orosirian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-mitochondria"
+      ],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 6,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch011",
+        "ch012",
+        "ch013",
+        "ch014",
+        "ch015",
+        "ch016"
+      ]
+    },
+    {
+      "id": "L01@statherian",
+      "lane": "L01",
+      "period_id": "statherian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-001"
+      ]
+    },
+    {
+      "id": "L01@calymmian",
+      "lane": "L01",
+      "period_id": "calymmian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-plastid"
+      ],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-002",
+        "nd-L01-003"
+      ]
+    },
+    {
+      "id": "L01@ectasian",
+      "lane": "L01",
+      "period_id": "ectasian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-004"
+      ]
+    },
+    {
+      "id": "L01@stenian",
+      "lane": "L01",
+      "period_id": "stenian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L01@tonian",
+      "lane": "L01",
+      "period_id": "tonian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L01@cryogenian",
+      "lane": "L01",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-005",
+        "nd-L01-006"
+      ]
+    },
+    {
+      "id": "L01@ediacaran",
+      "lane": "L01",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-007"
+      ]
+    },
+    {
+      "id": "L01@cambrian",
+      "lane": "L01",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-008",
+        "nd-L01-009"
+      ]
+    },
+    {
+      "id": "L01@ordovician",
+      "lane": "L01",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-010",
+        "nd-L01-011"
+      ]
+    },
+    {
+      "id": "L01@silurian",
+      "lane": "L01",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-012"
+      ]
+    },
+    {
+      "id": "L01@devonian",
+      "lane": "L01",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-013",
+        "nd-L01-014"
+      ]
+    },
+    {
+      "id": "L01@carboniferous",
+      "lane": "L01",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L01@permian",
+      "lane": "L01",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-015",
+        "nd-L01-016"
+      ]
+    },
+    {
+      "id": "L01@triassic",
+      "lane": "L01",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-017",
+        "nd-L01-018"
+      ]
+    },
+    {
+      "id": "L01@jurassic",
+      "lane": "L01",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-019"
+      ]
+    },
+    {
+      "id": "L01@cretaceous",
+      "lane": "L01",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-020",
+        "nd-L01-021"
+      ]
+    },
+    {
+      "id": "L01@paleogene",
+      "lane": "L01",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-022",
+        "nd-L01-023"
+      ]
+    },
+    {
+      "id": "L01@neogene",
+      "lane": "L01",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-024",
+        "nd-L01-025"
+      ]
+    },
+    {
+      "id": "L01@quaternary",
+      "lane": "L01",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cyanobacteria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L01-026",
+        "nd-L01-027",
+        "nd-L01-028"
+      ]
+    },
+    {
+      "id": "L02@paleoarchean",
+      "lane": "L02",
+      "period_id": "paleoarchean",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [
+        "archaea"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-001",
+        "nd-L02-002",
+        "nd-L02-003",
+        "nd-L02-004",
+        "nd-L02-005"
+      ]
+    },
+    {
+      "id": "L02@mesoarchean",
+      "lane": "L02",
+      "period_id": "mesoarchean",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-006",
+        "nd-L02-007"
+      ]
+    },
+    {
+      "id": "L02@neoarchean",
+      "lane": "L02",
+      "period_id": "neoarchean",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-008",
+        "nd-L02-009"
+      ]
+    },
+    {
+      "id": "L02@siderian",
+      "lane": "L02",
+      "period_id": "siderian",
+      "volume": "V01",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "goe"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-010",
+        "nd-L02-011",
+        "nd-L02-012",
+        "nd-L02-013",
+        "nd-L02-014"
+      ]
+    },
+    {
+      "id": "L02@rhyacian",
+      "lane": "L02",
+      "period_id": "rhyacian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@orosirian",
+      "lane": "L02",
+      "period_id": "orosirian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@statherian",
+      "lane": "L02",
+      "period_id": "statherian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@calymmian",
+      "lane": "L02",
+      "period_id": "calymmian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@ectasian",
+      "lane": "L02",
+      "period_id": "ectasian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@stenian",
+      "lane": "L02",
+      "period_id": "stenian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@tonian",
+      "lane": "L02",
+      "period_id": "tonian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@cryogenian",
+      "lane": "L02",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-015",
+        "nd-L02-016"
+      ]
+    },
+    {
+      "id": "L02@ediacaran",
+      "lane": "L02",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-017"
+      ]
+    },
+    {
+      "id": "L02@cambrian",
+      "lane": "L02",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-018",
+        "nd-L02-019"
+      ]
+    },
+    {
+      "id": "L02@ordovician",
+      "lane": "L02",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-020",
+        "nd-L02-021"
+      ]
+    },
+    {
+      "id": "L02@silurian",
+      "lane": "L02",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-022"
+      ]
+    },
+    {
+      "id": "L02@devonian",
+      "lane": "L02",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-023",
+        "nd-L02-024"
+      ]
+    },
+    {
+      "id": "L02@carboniferous",
+      "lane": "L02",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L02@permian",
+      "lane": "L02",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-025",
+        "nd-L02-026"
+      ]
+    },
+    {
+      "id": "L02@triassic",
+      "lane": "L02",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-027",
+        "nd-L02-028"
+      ]
+    },
+    {
+      "id": "L02@jurassic",
+      "lane": "L02",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-029"
+      ]
+    },
+    {
+      "id": "L02@cretaceous",
+      "lane": "L02",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-030",
+        "nd-L02-031"
+      ]
+    },
+    {
+      "id": "L02@paleogene",
+      "lane": "L02",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-032",
+        "nd-L02-033"
+      ]
+    },
+    {
+      "id": "L02@neogene",
+      "lane": "L02",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-034",
+        "nd-L02-035"
+      ]
+    },
+    {
+      "id": "L02@quaternary",
+      "lane": "L02",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "archaea",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L02-036",
+        "nd-L02-037",
+        "nd-L02-038"
+      ]
+    },
+    {
+      "id": "L03@rhyacian",
+      "lane": "L03",
+      "period_id": "rhyacian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "eukaryota",
+      "new_stations": [
+        "eukaryota"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-001",
+        "nd-L03-002"
+      ]
+    },
+    {
+      "id": "L03@orosirian",
+      "lane": "L03",
+      "period_id": "orosirian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "eukaryota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-mitochondria"
+      ],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch017",
+        "ch018",
+        "ch019",
+        "ch020",
+        "ch021"
+      ]
+    },
+    {
+      "id": "L03@statherian",
+      "lane": "L03",
+      "period_id": "statherian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "eukaryota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 1,
+      "protected": false,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch022",
+        "ch023",
+        "ch024",
+        "ch025"
+      ]
+    },
+    {
+      "id": "L03@calymmian",
+      "lane": "L03",
+      "period_id": "calymmian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "eukaryota",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 1,
+      "protected": false,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch026",
+        "ch027",
+        "ch028",
+        "ch029"
+      ]
+    },
+    {
+      "id": "L03@ectasian",
+      "lane": "L03",
+      "period_id": "ectasian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [
+        "opisthokonta"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch030",
+        "ch031",
+        "ch032",
+        "ch033",
+        "ch034"
+      ]
+    },
+    {
+      "id": "L03@stenian",
+      "lane": "L03",
+      "period_id": "stenian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 1,
+      "protected": false,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch035",
+        "ch036",
+        "ch037",
+        "ch038"
+      ]
+    },
+    {
+      "id": "L03@tonian",
+      "lane": "L03",
+      "period_id": "tonian",
+      "volume": "V02",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 1,
+      "protected": false,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch039",
+        "ch040",
+        "ch041",
+        "ch042"
+      ]
+    },
+    {
+      "id": "L03@cryogenian",
+      "lane": "L03",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 9,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 9,
+      "floor": 1,
+      "protected": false,
+      "budget": 8,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch043",
+        "ch044",
+        "ch045",
+        "ch046",
+        "ch047",
+        "ch048",
+        "ch049",
+        "ch050"
+      ]
+    },
+    {
+      "id": "L03@ediacaran",
+      "lane": "L03",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-003"
+      ]
+    },
+    {
+      "id": "L03@cambrian",
+      "lane": "L03",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-004"
+      ]
+    },
+    {
+      "id": "L03@ordovician",
+      "lane": "L03",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-005",
+        "nd-L03-006"
+      ]
+    },
+    {
+      "id": "L03@silurian",
+      "lane": "L03",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-007"
+      ]
+    },
+    {
+      "id": "L03@devonian",
+      "lane": "L03",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-008",
+        "nd-L03-009"
+      ]
+    },
+    {
+      "id": "L03@carboniferous",
+      "lane": "L03",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L03@permian",
+      "lane": "L03",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-010",
+        "nd-L03-011"
+      ]
+    },
+    {
+      "id": "L03@triassic",
+      "lane": "L03",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-012",
+        "nd-L03-013"
+      ]
+    },
+    {
+      "id": "L03@jurassic",
+      "lane": "L03",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-014"
+      ]
+    },
+    {
+      "id": "L03@cretaceous",
+      "lane": "L03",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-015",
+        "nd-L03-016"
+      ]
+    },
+    {
+      "id": "L03@paleogene",
+      "lane": "L03",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-017",
+        "nd-L03-018"
+      ]
+    },
+    {
+      "id": "L03@neogene",
+      "lane": "L03",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-019",
+        "nd-L03-020"
+      ]
+    },
+    {
+      "id": "L03@quaternary",
+      "lane": "L03",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "opisthokonta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L03-021",
+        "nd-L03-022",
+        "nd-L03-023"
+      ]
+    },
+    {
+      "id": "L04@orosirian",
+      "lane": "L04",
+      "period_id": "orosirian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [
+        "plantae"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-001",
+        "nd-L04-002"
+      ]
+    },
+    {
+      "id": "L04@statherian",
+      "lane": "L04",
+      "period_id": "statherian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L04@calymmian",
+      "lane": "L04",
+      "period_id": "calymmian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-plastid"
+      ],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-003",
+        "nd-L04-004"
+      ]
+    },
+    {
+      "id": "L04@ectasian",
+      "lane": "L04",
+      "period_id": "ectasian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L04@stenian",
+      "lane": "L04",
+      "period_id": "stenian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L04@tonian",
+      "lane": "L04",
+      "period_id": "tonian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L04@cryogenian",
+      "lane": "L04",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-005",
+        "nd-L04-006"
+      ]
+    },
+    {
+      "id": "L04@ediacaran",
+      "lane": "L04",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-007"
+      ]
+    },
+    {
+      "id": "L04@cambrian",
+      "lane": "L04",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "plantae",
+      "new_stations": [],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-008"
+      ]
+    },
+    {
+      "id": "L04@ordovician",
+      "lane": "L04",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [
+        "embryophyta"
+      ],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [
+        "lat-mycorrhizae"
+      ],
+      "weight": 9,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 4,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 9,
+      "floor": 1,
+      "protected": true,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-009",
+        "nd-L04-010",
+        "nd-L04-011",
+        "nd-L04-012"
+      ]
+    },
+    {
+      "id": "L04@silurian",
+      "lane": "L04",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 2,
+      "floor": 0,
+      "protected": false,
+      "budget": 4,
+      "override": 4,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-013",
+        "nd-L04-014",
+        "nd-L04-015",
+        "nd-L04-016"
+      ]
+    },
+    {
+      "id": "L04@devonian",
+      "lane": "L04",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 10,
+      "floor": 0,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-017",
+        "nd-L04-018",
+        "nd-L04-019",
+        "nd-L04-020",
+        "nd-L04-021"
+      ]
+    },
+    {
+      "id": "L04@carboniferous",
+      "lane": "L04",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 2,
+      "floor": 0,
+      "protected": false,
+      "budget": 6,
+      "override": 6,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-022",
+        "nd-L04-023",
+        "nd-L04-024",
+        "nd-L04-025",
+        "nd-L04-026",
+        "nd-L04-027"
+      ]
+    },
+    {
+      "id": "L04@permian",
+      "lane": "L04",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-028",
+        "nd-L04-029"
+      ]
+    },
+    {
+      "id": "L04@triassic",
+      "lane": "L04",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-030",
+        "nd-L04-031"
+      ]
+    },
+    {
+      "id": "L04@jurassic",
+      "lane": "L04",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-032"
+      ]
+    },
+    {
+      "id": "L04@cretaceous",
+      "lane": "L04",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [
+        "lat-flower-insect"
+      ],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 2
+      },
+      "spotlight": 2,
+      "effective_weight": 10,
+      "floor": 1,
+      "protected": true,
+      "budget": 8,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-033",
+        "nd-L04-034",
+        "nd-L04-035",
+        "nd-L04-036",
+        "nd-L04-037",
+        "nd-L04-038",
+        "nd-L04-039",
+        "nd-L04-040"
+      ]
+    },
+    {
+      "id": "L04@paleogene",
+      "lane": "L04",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-041",
+        "nd-L04-042"
+      ]
+    },
+    {
+      "id": "L04@neogene",
+      "lane": "L04",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-043",
+        "nd-L04-044"
+      ]
+    },
+    {
+      "id": "L04@quaternary",
+      "lane": "L04",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "embryophyta",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L04-045",
+        "nd-L04-046",
+        "nd-L04-047"
+      ]
+    },
+    {
+      "id": "L05@tonian",
+      "lane": "L05",
+      "period_id": "tonian",
+      "volume": "V02",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [
+        "fungi"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-001",
+        "nd-L05-002"
+      ]
+    },
+    {
+      "id": "L05@cryogenian",
+      "lane": "L05",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-003",
+        "nd-L05-004"
+      ]
+    },
+    {
+      "id": "L05@ediacaran",
+      "lane": "L05",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L05@cambrian",
+      "lane": "L05",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-005"
+      ]
+    },
+    {
+      "id": "L05@ordovician",
+      "lane": "L05",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [
+        "lat-mycorrhizae"
+      ],
+      "weight": 7,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 2
+      },
+      "spotlight": 2,
+      "effective_weight": 14,
+      "floor": 1,
+      "protected": true,
+      "budget": 6,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-006",
+        "nd-L05-007",
+        "nd-L05-008",
+        "nd-L05-009",
+        "nd-L05-010",
+        "nd-L05-011"
+      ]
+    },
+    {
+      "id": "L05@silurian",
+      "lane": "L05",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-012"
+      ]
+    },
+    {
+      "id": "L05@devonian",
+      "lane": "L05",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-013",
+        "nd-L05-014"
+      ]
+    },
+    {
+      "id": "L05@carboniferous",
+      "lane": "L05",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L05@permian",
+      "lane": "L05",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-015",
+        "nd-L05-016"
+      ]
+    },
+    {
+      "id": "L05@triassic",
+      "lane": "L05",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-017",
+        "nd-L05-018"
+      ]
+    },
+    {
+      "id": "L05@jurassic",
+      "lane": "L05",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L05@cretaceous",
+      "lane": "L05",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-019",
+        "nd-L05-020"
+      ]
+    },
+    {
+      "id": "L05@paleogene",
+      "lane": "L05",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-021",
+        "nd-L05-022"
+      ]
+    },
+    {
+      "id": "L05@neogene",
+      "lane": "L05",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-023",
+        "nd-L05-024"
+      ]
+    },
+    {
+      "id": "L05@quaternary",
+      "lane": "L05",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "fungi",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 3,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L05-025",
+        "nd-L05-026",
+        "nd-L05-027"
+      ]
+    },
+    {
+      "id": "L06@cryogenian",
+      "lane": "L06",
+      "period_id": "cryogenian",
+      "volume": "V03",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "metazoa",
+      "new_stations": [
+        "metazoa"
+      ],
+      "crossing_ids": [
+        "snowball"
+      ],
+      "lateral_ids": [],
+      "weight": 11,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 11,
+      "floor": 1,
+      "protected": false,
+      "budget": 9,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch051",
+        "ch052",
+        "ch053",
+        "ch054",
+        "ch055",
+        "ch056",
+        "ch057",
+        "ch058",
+        "ch059"
+      ]
+    },
+    {
+      "id": "L06@ediacaran",
+      "lane": "L06",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "ctenophora",
+      "new_stations": [
+        "porifera",
+        "ctenophora"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 10,
+      "weight_terms": {
+        "base": 6,
+        "stations": 4,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 10,
+      "floor": 1,
+      "protected": false,
+      "budget": 9,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch060",
+        "ch061",
+        "ch062",
+        "ch063",
+        "ch064",
+        "ch065",
+        "ch066",
+        "ch067",
+        "ch068"
+      ]
+    },
+    {
+      "id": "L06@cambrian",
+      "lane": "L06",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [
+        "cnidaria"
+      ],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-001",
+        "nd-L06-002"
+      ]
+    },
+    {
+      "id": "L06@ordovician",
+      "lane": "L06",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-003",
+        "nd-L06-004"
+      ]
+    },
+    {
+      "id": "L06@silurian",
+      "lane": "L06",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-005"
+      ]
+    },
+    {
+      "id": "L06@devonian",
+      "lane": "L06",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-006",
+        "nd-L06-007"
+      ]
+    },
+    {
+      "id": "L06@carboniferous",
+      "lane": "L06",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L06@permian",
+      "lane": "L06",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-008",
+        "nd-L06-009"
+      ]
+    },
+    {
+      "id": "L06@triassic",
+      "lane": "L06",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-010",
+        "nd-L06-011"
+      ]
+    },
+    {
+      "id": "L06@jurassic",
+      "lane": "L06",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L06@cretaceous",
+      "lane": "L06",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-012",
+        "nd-L06-013"
+      ]
+    },
+    {
+      "id": "L06@paleogene",
+      "lane": "L06",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-014"
+      ]
+    },
+    {
+      "id": "L06@neogene",
+      "lane": "L06",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-015"
+      ]
+    },
+    {
+      "id": "L06@quaternary",
+      "lane": "L06",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "cnidaria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L06-016",
+        "nd-L06-017"
+      ]
+    },
+    {
+      "id": "L07@cambrian",
+      "lane": "L07",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [
+        "arthropoda"
+      ],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 3,
+      "effective_weight": 15,
+      "floor": 1,
+      "protected": true,
+      "budget": 7,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-001",
+        "nd-L07-002",
+        "nd-L07-003",
+        "nd-L07-004",
+        "nd-L07-005",
+        "nd-L07-006",
+        "nd-L07-007"
+      ]
+    },
+    {
+      "id": "L07@ordovician",
+      "lane": "L07",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 10,
+      "floor": 0,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-008",
+        "nd-L07-009",
+        "nd-L07-010",
+        "nd-L07-011",
+        "nd-L07-012"
+      ]
+    },
+    {
+      "id": "L07@silurian",
+      "lane": "L07",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L07@devonian",
+      "lane": "L07",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-013",
+        "nd-L07-014"
+      ]
+    },
+    {
+      "id": "L07@carboniferous",
+      "lane": "L07",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 2,
+      "floor": 0,
+      "protected": false,
+      "budget": 6,
+      "override": 6,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-015",
+        "nd-L07-016",
+        "nd-L07-017",
+        "nd-L07-018",
+        "nd-L07-019",
+        "nd-L07-020"
+      ]
+    },
+    {
+      "id": "L07@permian",
+      "lane": "L07",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-021",
+        "nd-L07-022"
+      ]
+    },
+    {
+      "id": "L07@triassic",
+      "lane": "L07",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-023",
+        "nd-L07-024"
+      ]
+    },
+    {
+      "id": "L07@jurassic",
+      "lane": "L07",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L07@cretaceous",
+      "lane": "L07",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [
+        "lat-flower-insect",
+        "lat-flight-insect-bird"
+      ],
+      "weight": 7,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 4
+      },
+      "spotlight": 1,
+      "effective_weight": 7,
+      "floor": 1,
+      "protected": true,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-025",
+        "nd-L07-026",
+        "nd-L07-027",
+        "nd-L07-028",
+        "nd-L07-029"
+      ]
+    },
+    {
+      "id": "L07@paleogene",
+      "lane": "L07",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-flight-insect-bat"
+      ],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-030",
+        "nd-L07-031",
+        "nd-L07-032",
+        "nd-L07-033"
+      ]
+    },
+    {
+      "id": "L07@neogene",
+      "lane": "L07",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-034"
+      ]
+    },
+    {
+      "id": "L07@quaternary",
+      "lane": "L07",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "arthropoda",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L07-035",
+        "nd-L07-036"
+      ]
+    },
+    {
+      "id": "L08@ediacaran",
+      "lane": "L08",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "mollusca",
+      "new_stations": [
+        "mollusca"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-001",
+        "nd-L08-002"
+      ]
+    },
+    {
+      "id": "L08@cambrian",
+      "lane": "L08",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [
+        "echinodermata"
+      ],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 10,
+      "floor": 0,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-003",
+        "nd-L08-004",
+        "nd-L08-005",
+        "nd-L08-006",
+        "nd-L08-007"
+      ]
+    },
+    {
+      "id": "L08@ordovician",
+      "lane": "L08",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-008",
+        "nd-L08-009"
+      ]
+    },
+    {
+      "id": "L08@silurian",
+      "lane": "L08",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L08@devonian",
+      "lane": "L08",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-010",
+        "nd-L08-011"
+      ]
+    },
+    {
+      "id": "L08@carboniferous",
+      "lane": "L08",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L08@permian",
+      "lane": "L08",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-012",
+        "nd-L08-013"
+      ]
+    },
+    {
+      "id": "L08@triassic",
+      "lane": "L08",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-014",
+        "nd-L08-015"
+      ]
+    },
+    {
+      "id": "L08@jurassic",
+      "lane": "L08",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L08@cretaceous",
+      "lane": "L08",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-016",
+        "nd-L08-017"
+      ]
+    },
+    {
+      "id": "L08@paleogene",
+      "lane": "L08",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-018"
+      ]
+    },
+    {
+      "id": "L08@neogene",
+      "lane": "L08",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-019"
+      ]
+    },
+    {
+      "id": "L08@quaternary",
+      "lane": "L08",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "echinodermata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L08-020",
+        "nd-L08-021"
+      ]
+    },
+    {
+      "id": "L09@ediacaran",
+      "lane": "L09",
+      "period_id": "ediacaran",
+      "volume": "V03",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "chordata",
+      "new_stations": [
+        "chordata"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 7,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch069",
+        "ch070",
+        "ch071",
+        "ch072",
+        "ch073",
+        "ch074",
+        "ch075"
+      ]
+    },
+    {
+      "id": "L09@cambrian",
+      "lane": "L09",
+      "period_id": "cambrian",
+      "volume": "V04",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [
+        "vertebrata"
+      ],
+      "crossing_ids": [
+        "cambrian_explosion"
+      ],
+      "lateral_ids": [],
+      "weight": 11,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 11,
+      "floor": 1,
+      "protected": false,
+      "budget": 24,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch076",
+        "ch077",
+        "ch078",
+        "ch079",
+        "ch080",
+        "ch081",
+        "ch082",
+        "ch083",
+        "ch084",
+        "ch085",
+        "ch086",
+        "ch087",
+        "ch088",
+        "ch089",
+        "ch090",
+        "ch091",
+        "ch092",
+        "ch093",
+        "ch094",
+        "ch095",
+        "ch096",
+        "ch097",
+        "ch098",
+        "ch099"
+      ]
+    },
+    {
+      "id": "L09@ordovician",
+      "lane": "L09",
+      "period_id": "ordovician",
+      "volume": "V04",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [
+        "land_plants",
+        "end_ordovician"
+      ],
+      "lateral_ids": [],
+      "weight": 12,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 6,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 12,
+      "floor": 1,
+      "protected": false,
+      "budget": 26,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch100",
+        "ch101",
+        "ch102",
+        "ch103",
+        "ch104",
+        "ch105",
+        "ch106",
+        "ch107",
+        "ch108",
+        "ch109",
+        "ch110",
+        "ch111",
+        "ch112",
+        "ch113",
+        "ch114",
+        "ch115",
+        "ch116",
+        "ch117",
+        "ch118",
+        "ch119",
+        "ch120",
+        "ch121",
+        "ch122",
+        "ch123",
+        "ch124",
+        "ch125"
+      ]
+    },
+    {
+      "id": "L09@silurian",
+      "lane": "L09",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 6,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 6,
+      "floor": 1,
+      "protected": false,
+      "budget": 10,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch126",
+        "ch127",
+        "ch128",
+        "ch129",
+        "ch130",
+        "ch131",
+        "ch132",
+        "ch133",
+        "ch134",
+        "ch135"
+      ]
+    },
+    {
+      "id": "L09@devonian",
+      "lane": "L09",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 5,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-001",
+        "nd-L09-002"
+      ]
+    },
+    {
+      "id": "L09@carboniferous",
+      "lane": "L09",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L09@permian",
+      "lane": "L09",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-003",
+        "nd-L09-004"
+      ]
+    },
+    {
+      "id": "L09@triassic",
+      "lane": "L09",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-005",
+        "nd-L09-006"
+      ]
+    },
+    {
+      "id": "L09@jurassic",
+      "lane": "L09",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L09@cretaceous",
+      "lane": "L09",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-007",
+        "nd-L09-008"
+      ]
+    },
+    {
+      "id": "L09@paleogene",
+      "lane": "L09",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-009"
+      ]
+    },
+    {
+      "id": "L09@neogene",
+      "lane": "L09",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-010"
+      ]
+    },
+    {
+      "id": "L09@quaternary",
+      "lane": "L09",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "vertebrata",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L09-011",
+        "nd-L09-012"
+      ]
+    },
+    {
+      "id": "L10@silurian",
+      "lane": "L10",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [
+        "chondrichthyes"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-001"
+      ]
+    },
+    {
+      "id": "L10@devonian",
+      "lane": "L10",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 5,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 10,
+      "floor": 0,
+      "protected": false,
+      "budget": 5,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-002",
+        "nd-L10-003",
+        "nd-L10-004",
+        "nd-L10-005",
+        "nd-L10-006"
+      ]
+    },
+    {
+      "id": "L10@carboniferous",
+      "lane": "L10",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L10@permian",
+      "lane": "L10",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-007",
+        "nd-L10-008"
+      ]
+    },
+    {
+      "id": "L10@triassic",
+      "lane": "L10",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-009",
+        "nd-L10-010"
+      ]
+    },
+    {
+      "id": "L10@jurassic",
+      "lane": "L10",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L10@cretaceous",
+      "lane": "L10",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-011",
+        "nd-L10-012"
+      ]
+    },
+    {
+      "id": "L10@paleogene",
+      "lane": "L10",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-013"
+      ]
+    },
+    {
+      "id": "L10@neogene",
+      "lane": "L10",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-014"
+      ]
+    },
+    {
+      "id": "L10@quaternary",
+      "lane": "L10",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "chondrichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L10-015",
+        "nd-L10-016"
+      ]
+    },
+    {
+      "id": "L11@devonian",
+      "lane": "L11",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [
+        "actinopterygii"
+      ],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 7,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 4,
+        "laterals": 0
+      },
+      "spotlight": 2,
+      "effective_weight": 14,
+      "floor": 1,
+      "protected": true,
+      "budget": 6,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-001",
+        "nd-L11-002",
+        "nd-L11-003",
+        "nd-L11-004",
+        "nd-L11-005",
+        "nd-L11-006"
+      ]
+    },
+    {
+      "id": "L11@carboniferous",
+      "lane": "L11",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L11@permian",
+      "lane": "L11",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-007",
+        "nd-L11-008"
+      ]
+    },
+    {
+      "id": "L11@triassic",
+      "lane": "L11",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-009",
+        "nd-L11-010"
+      ]
+    },
+    {
+      "id": "L11@jurassic",
+      "lane": "L11",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L11@cretaceous",
+      "lane": "L11",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-011",
+        "nd-L11-012"
+      ]
+    },
+    {
+      "id": "L11@paleogene",
+      "lane": "L11",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-013"
+      ]
+    },
+    {
+      "id": "L11@neogene",
+      "lane": "L11",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-014"
+      ]
+    },
+    {
+      "id": "L11@quaternary",
+      "lane": "L11",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "osteichthyes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L11-015",
+        "nd-L11-016"
+      ]
+    },
+    {
+      "id": "L12@silurian",
+      "lane": "L12",
+      "period_id": "silurian",
+      "volume": "V05",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "sarcopterygii",
+      "new_stations": [
+        "sarcopterygii"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 14,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch136",
+        "ch137",
+        "ch138",
+        "ch139",
+        "ch140",
+        "ch141",
+        "ch142",
+        "ch143",
+        "ch144",
+        "ch145",
+        "ch146",
+        "ch147",
+        "ch148",
+        "ch149"
+      ]
+    },
+    {
+      "id": "L12@devonian",
+      "lane": "L12",
+      "period_id": "devonian",
+      "volume": "V05",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "sarcopterygii",
+      "new_stations": [],
+      "crossing_ids": [
+        "tetrapod_land",
+        "late_devonian"
+      ],
+      "lateral_ids": [],
+      "weight": 12,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 6,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 12,
+      "floor": 1,
+      "protected": false,
+      "budget": 21,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch150",
+        "ch151",
+        "ch152",
+        "ch153",
+        "ch154",
+        "ch155",
+        "ch156",
+        "ch157",
+        "ch158",
+        "ch159",
+        "ch160",
+        "ch161",
+        "ch162",
+        "ch163",
+        "ch164",
+        "ch165",
+        "ch166",
+        "ch167",
+        "ch168",
+        "ch169",
+        "ch170"
+      ]
+    },
+    {
+      "id": "L12@carboniferous",
+      "lane": "L12",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [
+        "tetrapoda",
+        "amphibia"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 10,
+      "weight_terms": {
+        "base": 6,
+        "stations": 4,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 10,
+      "floor": 1,
+      "protected": false,
+      "budget": 16,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch171",
+        "ch172",
+        "ch173",
+        "ch174",
+        "ch175",
+        "ch176",
+        "ch177",
+        "ch178",
+        "ch179",
+        "ch180",
+        "ch181",
+        "ch182",
+        "ch183",
+        "ch184",
+        "ch185",
+        "ch186"
+      ]
+    },
+    {
+      "id": "L12@permian",
+      "lane": "L12",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L12-001",
+        "nd-L12-002"
+      ]
+    },
+    {
+      "id": "L12@triassic",
+      "lane": "L12",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L12-003",
+        "nd-L12-004"
+      ]
+    },
+    {
+      "id": "L12@jurassic",
+      "lane": "L12",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 0,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": []
+    },
+    {
+      "id": "L12@cretaceous",
+      "lane": "L12",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L12-005",
+        "nd-L12-006"
+      ]
+    },
+    {
+      "id": "L12@paleogene",
+      "lane": "L12",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L12-007"
+      ]
+    },
+    {
+      "id": "L12@neogene",
+      "lane": "L12",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 1,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L12-008"
+      ]
+    },
+    {
+      "id": "L12@quaternary",
+      "lane": "L12",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "amphibia",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L12-009",
+        "nd-L12-010"
+      ]
+    },
+    {
+      "id": "L13@carboniferous",
+      "lane": "L13",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "amniota",
+      "new_stations": [
+        "amniota"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 13,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch187",
+        "ch188",
+        "ch189",
+        "ch190",
+        "ch191",
+        "ch192",
+        "ch193",
+        "ch194",
+        "ch195",
+        "ch196",
+        "ch197",
+        "ch198",
+        "ch199"
+      ]
+    },
+    {
+      "id": "L13@permian",
+      "lane": "L13",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "amniota",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 9,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 9,
+      "floor": 1,
+      "protected": false,
+      "budget": 14,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch200",
+        "ch201",
+        "ch202",
+        "ch203",
+        "ch204",
+        "ch205",
+        "ch206",
+        "ch207",
+        "ch208",
+        "ch209",
+        "ch210",
+        "ch211",
+        "ch212",
+        "ch213"
+      ]
+    },
+    {
+      "id": "L13@triassic",
+      "lane": "L13",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "amniota",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 9,
+      "weight_terms": {
+        "base": 6,
+        "stations": 0,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 9,
+      "floor": 1,
+      "protected": false,
+      "budget": 21,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch214",
+        "ch215",
+        "ch216",
+        "ch217",
+        "ch218",
+        "ch219",
+        "ch220",
+        "ch221",
+        "ch222",
+        "ch223",
+        "ch224",
+        "ch225",
+        "ch226",
+        "ch227",
+        "ch228",
+        "ch229",
+        "ch230",
+        "ch231",
+        "ch232",
+        "ch233",
+        "ch234"
+      ]
+    },
+    {
+      "id": "L13@jurassic",
+      "lane": "L13",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "mammalia",
+      "new_stations": [
+        "mammalia"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 8,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 8,
+      "floor": 1,
+      "protected": false,
+      "budget": 18,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch235",
+        "ch236",
+        "ch237",
+        "ch238",
+        "ch239",
+        "ch240",
+        "ch241",
+        "ch242",
+        "ch243",
+        "ch244",
+        "ch245",
+        "ch246",
+        "ch247",
+        "ch248",
+        "ch249",
+        "ch250",
+        "ch251",
+        "ch252"
+      ]
+    },
+    {
+      "id": "L13@cretaceous",
+      "lane": "L13",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "rodentia",
+      "new_stations": [
+        "rodentia"
+      ],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [],
+      "weight": 11,
+      "weight_terms": {
+        "base": 6,
+        "stations": 2,
+        "crossings": 3,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 11,
+      "floor": 1,
+      "protected": false,
+      "budget": 32,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch253",
+        "ch254",
+        "ch255",
+        "ch256",
+        "ch257",
+        "ch258",
+        "ch259",
+        "ch260",
+        "ch261",
+        "ch262",
+        "ch263",
+        "ch264",
+        "ch265",
+        "ch266",
+        "ch267",
+        "ch268",
+        "ch269",
+        "ch270",
+        "ch271",
+        "ch272",
+        "ch273",
+        "ch274",
+        "ch275",
+        "ch276",
+        "ch277",
+        "ch278",
+        "ch279",
+        "ch280",
+        "ch281",
+        "ch282",
+        "ch283",
+        "ch284"
+      ]
+    },
+    {
+      "id": "L13@paleogene",
+      "lane": "L13",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "primates",
+      "new_stations": [
+        "chiroptera",
+        "carnivora",
+        "artiodactyla",
+        "cetacea",
+        "primates"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-flight-insect-bat",
+        "lat-flight-bird-bat"
+      ],
+      "weight": 20,
+      "weight_terms": {
+        "base": 6,
+        "stations": 10,
+        "crossings": 0,
+        "laterals": 4
+      },
+      "spotlight": 1,
+      "effective_weight": 20,
+      "floor": 1,
+      "protected": false,
+      "budget": 41,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch285",
+        "ch286",
+        "ch287",
+        "ch288",
+        "ch289",
+        "ch290",
+        "ch291",
+        "ch292",
+        "ch293",
+        "ch294",
+        "ch295",
+        "ch296",
+        "ch297",
+        "ch298",
+        "ch299",
+        "ch300",
+        "ch301",
+        "ch302",
+        "ch303",
+        "ch304",
+        "ch305",
+        "ch306",
+        "ch307",
+        "ch308",
+        "ch309",
+        "ch310",
+        "ch311",
+        "ch312",
+        "ch313",
+        "ch314",
+        "ch315",
+        "ch316",
+        "ch317",
+        "ch318",
+        "ch319",
+        "ch320",
+        "ch321",
+        "ch322",
+        "ch323",
+        "ch324",
+        "ch325"
+      ]
+    },
+    {
+      "id": "L13@neogene",
+      "lane": "L13",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "homo",
+      "new_stations": [
+        "hominidae",
+        "homo"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 10,
+      "weight_terms": {
+        "base": 6,
+        "stations": 4,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 10,
+      "floor": 1,
+      "protected": false,
+      "budget": 20,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch326",
+        "ch327",
+        "ch328",
+        "ch329",
+        "ch330",
+        "ch331",
+        "ch332",
+        "ch333",
+        "ch334",
+        "ch335",
+        "ch336",
+        "ch337",
+        "ch338",
+        "ch339",
+        "ch340",
+        "ch341",
+        "ch342",
+        "ch343",
+        "ch344",
+        "ch345"
+      ]
+    },
+    {
+      "id": "L13@quaternary",
+      "lane": "L13",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": true,
+      "frozen": false,
+      "anchor_key": "homo sapiens",
+      "new_stations": [
+        "pan",
+        "homo sapiens"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 10,
+      "weight_terms": {
+        "base": 6,
+        "stations": 4,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 10,
+      "floor": 1,
+      "protected": false,
+      "budget": 81,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "ch346",
+        "ch347",
+        "ch348",
+        "ch349",
+        "ch350",
+        "ch351",
+        "ch352",
+        "ch353",
+        "ch354",
+        "ch355",
+        "ch356",
+        "ch357",
+        "ch358",
+        "ch359",
+        "ch360",
+        "ch361",
+        "ch362",
+        "ch363",
+        "ch364",
+        "ch365",
+        "ch366",
+        "ch367",
+        "ch368",
+        "ch369",
+        "ch370",
+        "ch371",
+        "ch372",
+        "ch373",
+        "ch374",
+        "ch375",
+        "ch376",
+        "ch377",
+        "ch378",
+        "ch379",
+        "ch380",
+        "ch381",
+        "ch382",
+        "ch383",
+        "ch384",
+        "ch385",
+        "ch386",
+        "ch387",
+        "ch388",
+        "ch389",
+        "ch390",
+        "ch391",
+        "ch392",
+        "ch393",
+        "ch394",
+        "ch395",
+        "ch396",
+        "ch397",
+        "ch398",
+        "ch399",
+        "ch400",
+        "ch401",
+        "ch402",
+        "ch403",
+        "ch404",
+        "ch405",
+        "ch406",
+        "ch407",
+        "ch408",
+        "ch409",
+        "ch410",
+        "ch411",
+        "ch412",
+        "ch413",
+        "ch414",
+        "ch415",
+        "ch416",
+        "ch417",
+        "ch418",
+        "ch419",
+        "ch420",
+        "ch421",
+        "ch422",
+        "ch423",
+        "ch424",
+        "ch425",
+        "ch426"
+      ]
+    },
+    {
+      "id": "L14@carboniferous",
+      "lane": "L14",
+      "period_id": "carboniferous",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "sauropsida",
+      "new_stations": [
+        "sauropsida"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-001",
+        "nd-L14-002"
+      ]
+    },
+    {
+      "id": "L14@permian",
+      "lane": "L14",
+      "period_id": "permian",
+      "volume": "V06",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "sauropsida",
+      "new_stations": [],
+      "crossing_ids": [
+        "end_permian"
+      ],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-003",
+        "nd-L14-004"
+      ]
+    },
+    {
+      "id": "L14@triassic",
+      "lane": "L14",
+      "period_id": "triassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "dinosauria",
+      "new_stations": [
+        "testudines",
+        "squamata",
+        "dinosauria"
+      ],
+      "crossing_ids": [
+        "end_triassic"
+      ],
+      "lateral_ids": [],
+      "weight": 9,
+      "weight_terms": {
+        "base": 1,
+        "stations": 6,
+        "crossings": 2,
+        "laterals": 0
+      },
+      "spotlight": 3,
+      "effective_weight": 27,
+      "floor": 0,
+      "protected": false,
+      "budget": 18,
+      "override": 18,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-005",
+        "nd-L14-006",
+        "nd-L14-007",
+        "nd-L14-008",
+        "nd-L14-009",
+        "nd-L14-010",
+        "nd-L14-011",
+        "nd-L14-012",
+        "nd-L14-013",
+        "nd-L14-014",
+        "nd-L14-015",
+        "nd-L14-016",
+        "nd-L14-017",
+        "nd-L14-018",
+        "nd-L14-019",
+        "nd-L14-020",
+        "nd-L14-021",
+        "nd-L14-022"
+      ]
+    },
+    {
+      "id": "L14@jurassic",
+      "lane": "L14",
+      "period_id": "jurassic",
+      "volume": "V07",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "dinosauria",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 3,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 22,
+      "override": 22,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-023",
+        "nd-L14-024",
+        "nd-L14-025",
+        "nd-L14-026",
+        "nd-L14-027",
+        "nd-L14-028",
+        "nd-L14-029",
+        "nd-L14-030",
+        "nd-L14-031",
+        "nd-L14-032",
+        "nd-L14-033",
+        "nd-L14-034",
+        "nd-L14-035",
+        "nd-L14-036",
+        "nd-L14-037",
+        "nd-L14-038",
+        "nd-L14-039",
+        "nd-L14-040",
+        "nd-L14-041",
+        "nd-L14-042",
+        "nd-L14-043",
+        "nd-L14-044"
+      ]
+    },
+    {
+      "id": "L14@cretaceous",
+      "lane": "L14",
+      "period_id": "cretaceous",
+      "volume": "V08",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "passeriformes",
+      "new_stations": [
+        "crocodylia",
+        "aves",
+        "passeriformes"
+      ],
+      "crossing_ids": [
+        "end_cretaceous"
+      ],
+      "lateral_ids": [
+        "lat-flight-insect-bird"
+      ],
+      "weight": 11,
+      "weight_terms": {
+        "base": 1,
+        "stations": 6,
+        "crossings": 2,
+        "laterals": 2
+      },
+      "spotlight": 3,
+      "effective_weight": 33,
+      "floor": 1,
+      "protected": true,
+      "budget": 22,
+      "override": 22,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-045",
+        "nd-L14-046",
+        "nd-L14-047",
+        "nd-L14-048",
+        "nd-L14-049",
+        "nd-L14-050",
+        "nd-L14-051",
+        "nd-L14-052",
+        "nd-L14-053",
+        "nd-L14-054",
+        "nd-L14-055",
+        "nd-L14-056",
+        "nd-L14-057",
+        "nd-L14-058",
+        "nd-L14-059",
+        "nd-L14-060",
+        "nd-L14-061",
+        "nd-L14-062",
+        "nd-L14-063",
+        "nd-L14-064",
+        "nd-L14-065",
+        "nd-L14-066"
+      ]
+    },
+    {
+      "id": "L14@paleogene",
+      "lane": "L14",
+      "period_id": "paleogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "passeriformes",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [
+        "lat-flight-bird-bat"
+      ],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 2
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 1,
+      "protected": true,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-067",
+        "nd-L14-068",
+        "nd-L14-069",
+        "nd-L14-070"
+      ]
+    },
+    {
+      "id": "L14@neogene",
+      "lane": "L14",
+      "period_id": "neogene",
+      "volume": "V09",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "columba",
+      "new_stations": [
+        "columba"
+      ],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 3,
+      "weight_terms": {
+        "base": 1,
+        "stations": 2,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 3,
+      "floor": 0,
+      "protected": false,
+      "budget": 4,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-071",
+        "nd-L14-072",
+        "nd-L14-073",
+        "nd-L14-074"
+      ]
+    },
+    {
+      "id": "L14@quaternary",
+      "lane": "L14",
+      "period_id": "quaternary",
+      "volume": "V10",
+      "primary": false,
+      "frozen": false,
+      "anchor_key": "columba",
+      "new_stations": [],
+      "crossing_ids": [],
+      "lateral_ids": [],
+      "weight": 1,
+      "weight_terms": {
+        "base": 1,
+        "stations": 0,
+        "crossings": 0,
+        "laterals": 0
+      },
+      "spotlight": 1,
+      "effective_weight": 1,
+      "floor": 0,
+      "protected": false,
+      "budget": 2,
+      "override": null,
+      "fixed_chapter_ids": [],
+      "chapter_ids": [
+        "nd-L14-075",
+        "nd-L14-076"
+      ]
+    }
+  ]
+}
