@@ -249,8 +249,8 @@ NAME_LOCK = (
 
 # Milestone titles are English in earth-history.md. Chinese is a gloss of that
 # title only; the age and any 待确认 clause are copied from the same row.
-# "Banded iron formations peak" is not glossed: its canon window ~2.4–1.8 Ga
-# is the wrong peak. Period lines below are the textbook sequence, ages pending.
+# "Banded iron formations" spans several periods, so it is split into the
+# per-period lines below instead of one glossed sentence; ages pending.
 BIF_LAYER_ZH = {
     "siderian": (
         "条带状铁建造从太古宙到约 2.4 Ga（年代待确认）已经很多，"
@@ -525,7 +525,7 @@ def canon_layer_by_period(periods):
         title, age, conf = cells[0], cells[1], cells[2]
         if title in SKIP_MILESTONES:
             continue
-        if title == "Banded iron formations peak":
+        if title == "Banded iron formations":
             for pid, text in BIF_LAYER_ZH.items():
                 add(pid, text, "event", src_m)
             continue
