@@ -631,8 +631,11 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
     };
   }
 
+  var hybridCacheStarted = false;
+  var HYBRID_CACHE_WAIT_MS = 2500;
+
   function loadHybridCache() {
-    return nativeFetch(OZ_CACHE_URL, { cache: "no-store" }).then(function (r) {
+    var fetchP = nativeFetch(OZ_CACHE_URL, { cache: "no-store" }).then(function (r) {
       if (!r.ok) return hybridCache;
       return r.json().then(function (j) {
         if (j && typeof j === "object") {
@@ -658,6 +661,19 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
     }).catch(function () {
       return hybridCache;
     });
+    // Unblock metadata waiters if the CDN is slow; the fetch still fills hybridCache.
+    var timeoutP = new Promise(function (resolve) {
+      setTimeout(function () { resolve(hybridCache); }, HYBRID_CACHE_WAIT_MS);
+    });
+    return Promise.race([fetchP, timeoutP]);
+  }
+
+  function ensureHybridCache() {
+    if (!hybridCacheStarted) {
+      hybridCacheStarted = true;
+      hybridReady = loadHybridCache();
+    }
+    return hybridReady;
   }
 
   function applyApiMode(mode) {
@@ -666,7 +682,7 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
     if (mode === "hybrid") {
       IMAGES_LOCAL = false;
       OZ_API = localBase;
-      hybridReady = loadHybridCache();
+      ensureHybridCache();
       installHybridInterceptors();
     } else {
       IMAGES_LOCAL = true;
@@ -919,7 +935,7 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
     if (!dest && spec.name) dest = '@' + spec.name;
     if (!dest) return Promise.resolve(null);
     var oz = window.onezoom;
-    if (!oz || !oz.controller || typeof oz.controller.default_move_to !== 'function') {
+    if (!oz || !oz.controller || typeof oz.controller.default_move_to !== 'function' || !oz.controller.root) {
       window.__pendingFlyTo = spec;
       return Promise.resolve(null);
     }
@@ -1005,33 +1021,59 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
       };
       window.EvoTree.setTimeCursor = function (ma) { return window.setTimeCursor(ma); };
       window.EvoTree.flyTo = flyToSpec;
-      if (window.__pendingTimeCursorMa !== undefined) {
-        window.setTimeCursor(window.__pendingTimeCursorMa);
+
+      // OneZoom flips tree_state.url_parsed 5s after OZentry evaluates. If the
+      // first set_treestate() runs after that, setup_page_by_state treats it as
+      // a later navigation and skips rebuild_tree, leaving factory.root empty
+      // and the canvas blank. Rebuild here if the root is still missing.
+      function ensureTreeRoot() {
+        var ctrl = window.onezoom && window.onezoom.controller;
+        if (!ctrl) return false;
+        if (ctrl.root) return true;
+        try {
+          ctrl.rebuild_tree();
+          if (typeof ctrl.trigger_refresh_loop === "function") ctrl.trigger_refresh_loop();
+        } catch (e) {
+          window.__diag("⚠ 补建生命树失败: " + (e && e.message ? e.message : e));
+        }
+        return !!ctrl.root;
       }
-      if (window.__pendingFlyTo) {
-        var pending = window.__pendingFlyTo;
-        window.__pendingFlyTo = null;
-        flyToSpec(pending);
+      function flushPendingTreeOps() {
+        if (window.__pendingTimeCursorMa !== undefined) {
+          var pendingMa = window.__pendingTimeCursorMa;
+          window.__pendingTimeCursorMa = undefined;
+          window.setTimeCursor(pendingMa);
+        }
+        if (window.__pendingFlyTo && window.onezoom.controller && window.onezoom.controller.root) {
+          var pendingFly = window.__pendingFlyTo;
+          window.__pendingFlyTo = null;
+          flyToSpec(pendingFly);
+        }
       }
+      ensureTreeRoot();
+      flushPendingTreeOps();
+      setTimeout(function () { ensureTreeRoot(); flushPendingTreeOps(); }, 50);
+      setTimeout(function () { ensureTreeRoot(); flushPendingTreeOps(); }, 400);
     });
   }
 
+  function startEngineWhenReady() {
+    if (document.readyState === "loading") $(document).ready(bootEngine);
+    else bootEngine();
+  }
+
+  // Prefetch cache in parallel with API-mode probe. Do not block bootEngine on
+  // oz_static_cache.json: a slow CDN wait can push the first set_treestate()
+  // past OneZoom's 5s url_parsed timeout and skip the initial tree build.
+  ensureHybridCache();
+
   detectApiMode().then(function (mode) {
-    var ready = Promise.resolve();
     applyApiMode(mode);
-    if (mode === "hybrid") ready = hybridReady;
-    return ready.then(function () {
-      if (document.readyState === "loading") {
-        $(document).ready(bootEngine);
-      } else {
-        bootEngine();
-      }
-    });
+    startEngineWhenReady();
   }).catch(function (err) {
     window.__diag('⚠ API 模式探测失败, 回退 local: ' + (err && err.message ? err.message : err));
     applyApiMode("local");
-    if (document.readyState === "loading") $(document).ready(bootEngine);
-    else bootEngine();
+    startEngineWhenReady();
   });
   </script>
 </body>
