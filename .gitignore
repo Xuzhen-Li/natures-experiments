@@ -34,3 +34,7 @@ vendor/OZtree/static/FinalOutputs/img/
 vendor/OZtree/node_modules/
 # Local backups of the DB + thumbnails (compressed snapshots, kept off git)
 vendor/OZtree/localdb/backups/
+
+# Local agent state — never push (may contain tokens / plans / screenshots)
+.superpowers/
+.cursor/

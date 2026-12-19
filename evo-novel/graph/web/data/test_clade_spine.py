@@ -58,7 +58,7 @@ def test_spine():
     check(isinstance(rows, list) and rows, "spine must be a non-empty list")
     keys = [r["key"] for r in rows]
     check(len(keys) == len(set(keys)), "duplicate keys")
-    check(set(keys) == spine.source_keys(), "spine keys != intros ∪ index taxa ∪ clade-lanes")
+    check(set(keys) == spine.source_keys(), "spine keys != intros ∪ clade-lanes")
     check(keys == spine.SEED_KEYS, "row order drifted from SEED_KEYS")
 
     intros = json.loads(INTROS_PATH.read_text(encoding="utf-8"))["by_name"]
@@ -91,7 +91,7 @@ def test_spine():
             check(row["origin_source"] == spec["url"], row["key"])
             check(spec["quote"] in (row["note"] or ""), row["key"])
 
-    con = sqlite3.connect(f"file:{SQLITE_PATH}?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{SQLITE_PATH}?mode=ro&immutable=1", uri=True)
     try:
         for row in rows:
             ott = row["ott"]
@@ -219,7 +219,7 @@ def ancestor_names(con, node_id: int) -> list[str]:
 
 
 def check_ctenophora_ancestors(con_path: Path):
-    con = sqlite3.connect(f"file:{con_path}?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{con_path}?mode=ro&immutable=1", uri=True)
     try:
         row = con.execute("SELECT id, row FROM node WHERE ott=?", (641212,)).fetchone()
         check(row, "ott 641212 missing")

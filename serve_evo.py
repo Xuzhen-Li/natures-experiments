@@ -125,8 +125,9 @@ def main():
     ap.add_argument("--offline", action="store_true",
                     help="never fetch misses from onezoom.org")
     args = ap.parse_args()
-    oz.init_db()
     oz.Handler.offline = args.offline
+    if not args.offline:
+        oz.init_db()
     # Bind all interfaces like http.server default; API still local-use
     httpd = ThreadingHTTPServer(("127.0.0.1", args.port), EvoHandler)
     print(

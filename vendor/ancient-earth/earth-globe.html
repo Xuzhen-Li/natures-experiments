@@ -186,11 +186,12 @@
       }
     };
 
-    // Try a few paths so it works whether served from project root or vendor dir.
+    // Repo-relative first so GitHub Pages /<repo>/ subpaths resolve before any
+    // origin-root fallback. earth_state.json remains a same-folder fallback.
     var DATA_CANDIDATES = [
-      "/evo-novel/graph/web/data/earth_state.json",
       "../../evo-novel/graph/web/data/earth_state.json",
-      "earth_state.json"
+      "earth_state.json",
+      "/evo-novel/graph/web/data/earth_state.json"
     ];
 
     function fetchFirst(list) {

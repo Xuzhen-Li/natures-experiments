@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Plain asserts for species dossiers and the three atlas artifacts.
+
+Run from anywhere: python3 evo-novel/graph/web/data/test_species_atlas.py
+"""
+from __future__ import annotations
+
+import json
+import sqlite3
+from pathlib import Path
+
+import build_species_atlas as atlas
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+SPECIES_DIR = ROOT / "species"
+SQLITE_PATH = ROOT / "vendor" / "OZtree" / "localdb" / "oz.sqlite"
+EARTH_PATH = HERE / "earth_state.json"
+SPINE_PATH = HERE / "clade_spine.json"
+ATLAS_PATH = HERE / "species_atlas.json"
+PROBLEM_PATH = HERE / "problem_index.json"
+CACHE_PATH = HERE / "oz_static_cache.json"
+
+FOCAL = (
+    ("giraffe", "giraffe.md", "giraffa-camelopardalis", 768674, "Giraffa camelopardalis", "classic_solved"),
+    ("welwitschia-mirabilis", "welwitschia-mirabilis.md", "welwitschia-mirabilis", 47947, "Welwitschia mirabilis", "classic_solved"),
+    ("turritopsis-dohrnii", "turritopsis-dohrnii.md", "turritopsis-dohrnii", 566397, "Turritopsis dohrnii", "emerging_model"),
+    ("moloch-horridus", "moloch-horridus.md", "moloch-horridus", 116307, "Moloch horridus", "understudied_experiment"),
+)
+
+
+def check(cond, msg):
+    if not cond:
+        raise AssertionError(msg)
+
+
+def load(path: Path):
+    check(path.is_file(), f"missing {path}")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def connect():
+    return sqlite3.connect(atlas.sqlite_uri(SQLITE_PATH), uri=True)
+
+
+def lookup(con, ott: int):
+    leaf = con.execute("SELECT id, row FROM leaf WHERE ott=?", (ott,)).fetchone()
+    node = con.execute("SELECT id, row FROM node WHERE ott=?", (ott,)).fetchone()
+    check(not (leaf and node), f"ott {ott} in both leaf and node")
+    if leaf:
+        row = json.loads(leaf[1])
+        return "leaf", int(leaf[0]), row, row[3], -int(leaf[0])
+    if node:
+        row = json.loads(node[1])
+        return "node", int(node[0]), row, row[4], int(node[0])
+    raise AssertionError(f"ott {ott} missing from oz.sqlite")
+
+
+def test_dossiers():
+    period_ids = {p["id"] for p in load(EARTH_PATH)["periods"]}
+    check(len(period_ids) == 27, period_ids)
+    con = connect()
+    try:
+        for slug, filename, species_id, ott, sci, intake in FOCAL:
+            path = SPECIES_DIR / filename
+            rec = atlas.parse_dossier_json(path)
+            check(set(rec) == set(atlas.DOSSIER_KEYS), f"{filename} keys {sorted(set(rec) ^ set(atlas.DOSSIER_KEYS))}")
+            check(len(rec) == 41, f"{filename} key count {len(rec)}")
+            check(rec["species_id"] == species_id, rec["species_id"])
+            check(rec["oz_ott"] == ott, rec["oz_ott"])
+            check(rec["sci_name"] == sci, rec["sci_name"])
+            check(rec["intake_type"] == intake, rec["intake_type"])
+            check(rec["schema_version"] == atlas.SCHEMA_VERSION, rec["schema_version"])
+            tags = rec["problem_tags"]
+            check(1 <= len(tags) <= 5, tags)
+            for tag in tags:
+                check(tag in atlas.PROBLEM_TAG_IDS, f"{filename} bad tag {tag}")
+            for pid in rec["earth_periods"]:
+                check(pid in period_ids, f"{filename} bad period {pid}")
+            table, _id, _row, name, _ozid = lookup(con, ott)
+            check(table == rec["oz_table"], f"{filename} table")
+            check(name == rec["oz_name"], f"{filename} oz_name {name!r}")
+            if rec["oz_table"] == "leaf":
+                check(rec["oz_age_ma"] is None, f"{filename} leaf age")
+            check(rec["close_negative_controls"], f"{filename} missing close controls")
+            for ctrl in rec["close_negative_controls"] + rec["distant_convergent_peers"]:
+                ctable, _cid, _crow, cname, _cozid = lookup(con, int(ctrl["oz_ott"]))
+                check(cname == ctrl["oz_name"], f"{filename} control {ctrl['oz_ott']} {cname!r} != {ctrl['oz_name']!r}")
+                check(ctable in ("leaf", "node"), ctable)
+            check(slug == Path(filename).stem, slug)
+    finally:
+        con.close()
+
+
+def test_atlas_files():
+    atlas_obj = load(ATLAS_PATH)
+    problem_obj = load(PROBLEM_PATH)
+    cache = load(CACHE_PATH)
+    check(atlas_obj["schema_version"] == atlas.SCHEMA_VERSION, atlas_obj["schema_version"])
+    check(atlas_obj["brand"] == atlas.BRAND, atlas_obj["brand"])
+    check(atlas_obj["species_count"] == 4, atlas_obj["species_count"])
+    check(isinstance(atlas_obj["generated_at"], str) and atlas_obj["generated_at"], "generated_at")
+    check(len(atlas_obj["species"]) == 4, len(atlas_obj["species"]))
+    for key in ("by_ott", "by_slug", "by_period"):
+        check(isinstance(atlas_obj[key], dict) and atlas_obj[key], key)
+
+    period_ids = [p["id"] for p in load(EARTH_PATH)["periods"]]
+    check(set(atlas_obj["by_period"]) == set(period_ids), atlas_obj["by_period"].keys())
+
+    by_id = {row["species_id"]: row for row in atlas_obj["species"]}
+    con = connect()
+    try:
+        for slug, filename, species_id, ott, sci, intake in FOCAL:
+            rec = atlas.parse_dossier_json(SPECIES_DIR / filename)
+            pub = by_id[species_id]
+            check(pub["source_file"] == f"species/{filename}", pub["source_file"])
+            for key in atlas.DOSSIER_KEYS:
+                check(pub[key] == rec[key], f"{species_id} field {key} drifted from Markdown JSON")
+            check(atlas_obj["by_ott"][str(ott)] == species_id, atlas_obj["by_ott"])
+            check(atlas_obj["by_slug"][slug] == species_id, atlas_obj["by_slug"])
+            check(atlas_obj["by_slug"][species_id] == species_id, atlas_obj["by_slug"])
+            for pid in rec["earth_periods"]:
+                check(species_id in atlas_obj["by_period"][pid], f"{species_id} missing from by_period[{pid}]")
+            check(pub["intake_type"] == intake, pub["intake_type"])
+            check(pub["sci_name"] == sci, pub["sci_name"])
+            table, lid, row, name, ozid = lookup(con, ott)
+            check(str(ott) in cache["pinpoints_by_ott"], f"cache missing pinpoint {ott}")
+            pp = cache["pinpoints_by_ott"][str(ott)]
+            check(pp["lang"] == "en", pp)
+            check(pp["results"][0]["ott"] == ott, pp)
+            check(pp["results"][0]["ozid"] == ozid, pp)
+            check(pp["results"][0]["pinpoint"] == f"@={ott}", pp)
+            if table == "leaf":
+                check(str(lid) in cache["leaves"], f"cache missing leaf {lid}")
+                check(cache["leaves"][str(lid)] == row, f"leaf row mismatch {lid}")
+            else:
+                check(str(lid) in cache["nodes"], f"cache missing node {lid}")
+                check(cache["nodes"][str(lid)] == row, f"node row mismatch {lid}")
+            for ctrl in rec["close_negative_controls"] + rec["distant_convergent_peers"]:
+                cott = int(ctrl["oz_ott"])
+                ctable, cid, crow, _cname, cozid = lookup(con, cott)
+                check(str(cott) in cache["pinpoints_by_ott"], f"cache missing control pinpoint {cott}")
+                cpp = cache["pinpoints_by_ott"][str(cott)]
+                check(cpp["results"][0]["ozid"] == cozid, cpp)
+                if ctable == "leaf":
+                    check(cache["leaves"][str(cid)] == crow, f"control leaf {cid}")
+                else:
+                    check(cache["nodes"][str(cid)] == crow, f"control node {cid}")
+    finally:
+        con.close()
+
+    problems = problem_obj["problems"]
+    check(problem_obj["problem_count"] == 18, problem_obj["problem_count"])
+    check(len(problems) == 18, len(problems))
+    check([p["id"] for p in problems] == list(atlas.PROBLEM_TAG_IDS), [p["id"] for p in problems])
+    for spec, row in zip(atlas.PROBLEM_TAGS, problems):
+        check(row["id"] == spec["id"], row)
+        check(row["label_zh"] == spec["label_zh"], row)
+        check(row["label_en"] == spec["label_en"], row)
+        check(row["description_zh"] == spec["description_zh"], row)
+        check(row["count"] == len(row["species_slugs"]) == len(row["species_otts"]), row)
+        check(row["count"] >= 0, row)
+    empty = [p["id"] for p in problems if p["count"] == 0]
+    check(empty, "expected some empty tags so the UI can show the full 18-problem landscape")
+    intake = problem_obj["by_intake_type"]
+    check(set(intake) == set(atlas.INTAKE_TYPES), intake)
+    check(intake["classic_solved"] == 2, intake)
+    check(intake["emerging_model"] == 1, intake)
+    check(intake["understudied_experiment"] == 1, intake)
+
+    check(cache["version"] == 1, cache["version"])
+    check(isinstance(cache["generated_at"], str) and cache["generated_at"], "cache generated_at")
+    for key in ("pinpoints_by_ott", "leaves", "nodes"):
+        check(isinstance(cache[key], dict) and cache[key], key)
+
+    spine = load(SPINE_PATH)
+    spine_otts = sorted({int(r["ott"]) for r in spine if r.get("ott") is not None})
+    con = connect()
+    try:
+        for ott in spine_otts:
+            table, lid, row, _name, ozid = lookup(con, ott)
+            check(str(ott) in cache["pinpoints_by_ott"], f"spine ott {ott} missing pinpoint")
+            check(cache["pinpoints_by_ott"][str(ott)]["results"][0]["ozid"] == ozid, ott)
+            if table == "leaf":
+                check(str(lid) in cache["leaves"], f"spine leaf {lid} ott {ott}")
+                check(cache["leaves"][str(lid)][1] == ott, cache["leaves"][str(lid)])
+            else:
+                check(str(lid) in cache["nodes"], f"spine node {lid} ott {ott}")
+                check(cache["nodes"][str(lid)][1] == ott, cache["nodes"][str(lid)])
+        check("1" in cache["nodes"], "root node id 1 missing")
+        check(cache["nodes"]["1"][1] == 93302, cache["nodes"]["1"][:5])
+    finally:
+        con.close()
+
+    # zh_names injection: curated clade labels that exist in zh_names.json
+    zh = load(ROOT / "vendor" / "OZtree" / "localdb" / "zh_names.json")["by_ott"]
+    first_vern = {}
+    for ott, name in cache.get("vernacular_by_ott") or []:
+        first_vern.setdefault(str(ott), name)
+    for ott_str, label in zh.items():
+        if ott_str in cache["pinpoints_by_ott"]:
+            check(
+                first_vern.get(ott_str) == label,
+                f"zh inject {ott_str}: {first_vern.get(ott_str)!r} != {label!r}",
+            )
+
+    size = CACHE_PATH.stat().st_size
+    check(size < 1_000_000, f"oz_static_cache.json {size} bytes exceeds 1 MB")
+
+    # Live-format pinpoints: giraffe leaf ozid is negative leaf id.
+    giraffe_pp = cache["pinpoints_by_ott"]["768674"]
+    check(giraffe_pp == {"lang": "en", "results": [{"pinpoint": "@=768674", "ozid": -886240, "ott": 768674}]}, giraffe_pp)
+
+
+def test_rebuild_matches_disk():
+    fresh_atlas, fresh_problems, fresh_cache = atlas.build_all(generated_at="TEST")
+    disk_atlas = load(ATLAS_PATH)
+    disk_problems = load(PROBLEM_PATH)
+    disk_cache = load(CACHE_PATH)
+    check(atlas.strip_generated_at(disk_atlas) == atlas.strip_generated_at(fresh_atlas), "species_atlas.json stale")
+    check(atlas.strip_generated_at(disk_problems) == atlas.strip_generated_at(fresh_problems), "problem_index.json stale")
+    check(atlas.strip_generated_at(disk_cache) == atlas.strip_generated_at(fresh_cache), "oz_static_cache.json stale")
+
+
+def main():
+    test_dossiers()
+    test_atlas_files()
+    test_rebuild_matches_disk()
+    print("ok 4 species dossiers + species_atlas.json + problem_index.json + oz_static_cache.json")
+
+
+if __name__ == "__main__":
+    main()

@@ -326,4 +326,120 @@ assert.strictEqual(toastLeave.periodId, null);
 assert.strictEqual(Shell.nextExtinctionToast({ periodId: null, open: false }, "jurassic").open, false, "closed toast stays closed");
 assert.strictEqual(Shell.openExtinctionToast("").open, false);
 
+var atlas = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/species_atlas.json"), "utf8"));
+var problems = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/problem_index.json"), "utf8"));
+R.loadSpeciesAtlas(atlas);
+R.loadProblemIndex(problems);
+
+assert.strictEqual(R.atlasSpeciesList().length, 4, "four curated species");
+assert.strictEqual(R.speciesByOtt(768674).common_zh, "长颈鹿");
+assert.strictEqual(R.speciesById("giraffe").species_id, "giraffa-camelopardalis");
+assert.strictEqual(R.intakeLabelZh("classic_solved"), "已解经典");
+assert.strictEqual(R.intakeLabelZh("emerging_model"), "新兴模型");
+assert.strictEqual(R.intakeLabelZh("understudied_experiment"), "待解天然实验");
+assert.strictEqual(R.resolveTreeOtt(768674).kind, "focal");
+var okapi = R.resolveTreeOtt(207426);
+assert.strictEqual(okapi.kind, "control", "okapi is a control ott");
+assert.strictEqual(okapi.hits[0].focal_zh, "长颈鹿");
+assert.strictEqual(okapi.hits[0].role, "close");
+var desert = R.resolveTreeOtt(671419);
+assert.strictEqual(desert.kind, "control");
+assert.ok(desert.hits.some(function (h) { return h.focal_zh.indexOf("澳洲棘蜥") >= 0; }), "desert horned lizard maps to moloch");
+assert.strictEqual(R.problemList().length, 18, "18 controlled problems");
+assert.strictEqual(problems.by_intake_type.classic_solved, 2);
+assert.strictEqual(R.speciesForPeriod("neogene").length >= 1, true);
+assert.strictEqual(R.speciesForPeriod("hadean").length, 0);
+assert.strictEqual(R.atlasDestinationsForPeriod("quaternary", 3).length, 3);
+assert.strictEqual(R.speciesMatchingFilter("understudied_experiment", null).length, 1);
+assert.strictEqual(R.speciesMatchingFilter("all", "cardiovascular_extreme")[0].common_zh, "长颈鹿");
+
+var giraffe = R.speciesByOtt(768674);
+var dossier = Shell.speciesDossierHtml(giraffe, { resolve: R, periods: earth.periods });
+assert.ok(dossier.indexOf("长颈鹿") >= 0, "dossier chinese name");
+assert.ok(dossier.indexOf("<i>Giraffa camelopardalis</i>") >= 0, "scientific name italic");
+assert.ok(dossier.indexOf(giraffe.documentary_story.slice(0, 20)) >= 0, "documentary story");
+assert.ok(dossier.indexOf("在生命树中定位") >= 0, "locate button");
+assert.ok(dossier.indexOf('data-fly-pp="@=768674"') >= 0, "pinpoint @=OTT");
+assert.ok(dossier.indexOf("近缘阴性对照") >= 0 && dossier.indexOf("霍加狓") >= 0, "close control");
+assert.ok(dossier.indexOf("远缘趋同对照") >= 0 && dossier.indexOf("鸵鸟") >= 0, "distant control");
+assert.ok(dossier.indexOf("飞去生命树") >= 0, "control fly button");
+assert.ok(dossier.indexOf("layer-deep") >= 0, "deep layer details");
+assert.ok(dossier.indexOf("[推测]") >= 0, "speculation badge");
+assert.ok(dossier.indexOf("FGFRL1") >= 0, "solved mechanism gene");
+assert.ok(dossier.indexOf("verbatim") >= 0, "verbatim quote block");
+assert.ok(dossier.indexOf("待确认") >= 0, "pending badge visible");
+assert.ok(dossier.indexOf('data-problem="cardiovascular_extreme"') >= 0, "problem chip");
+assert.ok(dossier.indexOf('data-period="neogene"') >= 0, "period jump");
+
+var moloch = R.speciesById("moloch-horridus");
+var molochHtml = Shell.speciesDossierHtml(moloch, { resolve: R, periods: earth.periods });
+assert.ok(molochHtml.indexOf("尚无已闭合的分子遗传机制——待解天然实验空位（见下方对照与开放设想）") >= 0, "empty mechanism callout");
+assert.ok(molochHtml.indexOf("中部须蜥") >= 0 && molochHtml.indexOf("沙漠角蜥") >= 0, "moloch controls");
+
+var switcher = Shell.speciesSwitcherHtml(R.atlasSpeciesList(), "giraffa-camelopardalis", R);
+assert.ok(switcher.indexOf("长颈鹿") >= 0 && switcher.indexOf("百岁兰") >= 0, "switcher names");
+assert.ok(switcher.indexOf("灯塔水母") >= 0 && switcher.indexOf("澳洲棘蜥") >= 0, "switcher all four");
+assert.ok(switcher.indexOf("已解经典") >= 0 && switcher.indexOf("新兴模型") >= 0, "maturity badges");
+
+var hitHtml = Shell.controlHitsHtml(okapi.hits, { sci: "Okapia johnstoni", ott: 207426 });
+assert.ok(hitHtml.indexOf("这是【长颈鹿】的近缘阴性对照") >= 0, "control reverse banner");
+assert.ok(hitHtml.indexOf('data-open-species="giraffa-camelopardalis"') >= 0, "open focal dossier");
+
+var hadeanList = Shell.periodSpeciesHtml("hadean", R, earth.periods);
+assert.ok(hadeanList.indexOf("本纪尚未入库奇特物种") >= 0, "empty period fallback");
+assert.ok(hadeanList.indexOf("长颈鹿") >= 0, "empty period still lists curated anchors");
+var neoList = Shell.periodSpeciesHtml("neogene", R, earth.periods);
+assert.ok(neoList.indexOf("长颈鹿") >= 0 && neoList.indexOf("读档案") >= 0, "period species cards");
+
+var problemHtml = Shell.problemTabHtml(R, { intake: "all", tag: "" });
+assert.strictEqual((problemHtml.match(/data-problem-filter="/g) || []).length, 18, "all 18 tags rendered");
+assert.ok(problemHtml.indexOf("全部 (4)") >= 0, "maturity all pill");
+assert.ok(problemHtml.indexOf("待填补空位") >= 0, "empty tags muted section");
+assert.ok(problemHtml.indexOf("cancer_resistance") >= 0, "zero-count tag still listed");
+var filtered = Shell.problemTabHtml(R, { intake: "classic_solved", tag: "cardiovascular_extreme" });
+assert.ok(filtered.indexOf("长颈鹿") >= 0, "filter keeps giraffe");
+assert.ok(filtered.indexOf("灯塔水母") < 0, "filter drops unmatched species");
+
+var hybrid = Shell.apiChromeState(false, "hybrid");
+assert.strictEqual(hybrid.error, false);
+assert.strictEqual(hybrid.badge, "线上探索模式");
+var local = Shell.apiChromeState(true, null);
+assert.strictEqual(local.error, false);
+assert.strictEqual(local.badge, "本机离线模式");
+var localMode = Shell.apiChromeState(false, "local");
+assert.strictEqual(localMode.badge, "本机离线模式");
+var down = Shell.apiChromeState(false, null);
+assert.strictEqual(down.error, true, "error only when neither local nor hybrid");
+
+var html = fs.readFileSync(path.join(__dirname, "../explore.html"), "utf8");
+assert.ok(html.indexOf("天然实验 · Nature's Experiments") >= 0, "brand title");
+assert.ok(html.indexOf(">物种<") >= 0 && html.indexOf(">地球史<") >= 0 && html.indexOf(">遗传学问题<") >= 0, "three tabs");
+assert.ok(html.indexOf('id="paneTree"') >= 0 && html.indexOf('id="paneEarth"') >= 0, "tree and earth panes stay");
+assert.ok(html.indexOf('id="scrub"') >= 0, "period scrubber stays");
+assert.ok(html.indexOf('id="scrub" type="range" min="0" max="26" step="1" value="26"') >= 0, "scrub defaults to Present");
+assert.ok(!/type=["']search["']/.test(html), "no search box");
+
+var css = fs.readFileSync(path.join(__dirname, "../css/explore.css"), "utf8");
+assert.ok(/\.species-switch\s*\{[^}]*flex-wrap:\s*wrap/.test(css), "species switcher wraps");
+
+assert.strictEqual(Shell.defaultStartIndex(earth.periods, null), earth.periods.length - 1, "no override starts at Present");
+assert.strictEqual(earth.periods[Shell.defaultStartIndex(earth.periods, null)].id, "quaternary");
+assert.strictEqual(Shell.defaultStartIndex(earth.periods, "hadean"), 0, "explicit hadean still wins");
+assert.strictEqual(Shell.defaultStartIndex(earth.periods, "cambrian"), T.indexOfPeriod(earth.periods, "cambrian"));
+assert.strictEqual(Shell.needsPresentJump(0, 27), true, "hadean needs jump before flying a living species");
+assert.strictEqual(Shell.needsPresentJump(26, 27), false, "already Present stays put");
+
+var shellSrc = fs.readFileSync(path.join(__dirname, "explore-shell.js"), "utf8");
+assert.ok(shellSrc.indexOf('fetch("../index.json")') < 0, "no index.json fetch");
+assert.ok(shellSrc.indexOf("outline_v2.json") < 0, "no outline fetch");
+assert.ok(shellSrc.indexOf("story_network.json") < 0, "no story network fetch");
+assert.ok(shellSrc.indexOf('fetch("../../../API/node_details.json?leaf_ids=1")') >= 0, "relative API probe");
+assert.ok(shellSrc.indexOf("/API/node_details.json?leaf_ids=1") >= 0, "API path present");
+assert.ok(shellSrc.indexOf('fetch("/API/node_details.json?leaf_ids=1")') < 0, "no root-absolute API probe");
+assert.ok(shellSrc.indexOf("evo-tree-mode") >= 0, "listen for tree mode");
+assert.ok(shellSrc.indexOf('fetch("data/species_atlas.json")') >= 0, "load atlas");
+assert.ok(shellSrc.indexOf('fetch("data/problem_index.json")') >= 0, "load problem index");
+assert.ok(shellSrc.indexOf("defaultStartIndex(clock.getPeriods(), want)") >= 0, "boot uses Present default");
+assert.ok(shellSrc.indexOf("ensurePresentForLivingFly") >= 0, "species fly jumps to Present when needed");
+
 console.log("ok — explore-shell resolve + text nav");

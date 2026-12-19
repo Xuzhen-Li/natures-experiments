@@ -1,6 +1,6 @@
 /**
- * EVO science explorer — single-layer shell.
- * Tree is the stage; Earth is an orb; essays live in an on-demand sheet.
+ * Nature's Experiments explorer shell.
+ * Tree is the stage; Earth is an orb; dossiers live in an on-demand sheet.
  */
 (function (root) {
   "use strict";
@@ -17,6 +17,8 @@
     environment: "环境",
     life: "生物"
   };
+
+  var INTAKE_ORDER = ["classic_solved", "emerging_model", "understudied_experiment"];
 
   function layerSourceHtml(item) {
     if (!item || !item.source) return "";
@@ -212,6 +214,376 @@
       resolve.blocksToHtml(tail, catalog);
   }
 
+  function markPendingHtml(text) {
+    return esc(text)
+      .replace(/\[待确认\]/g, '<span class="badge warn">[待确认]</span>')
+      .replace(/\[推测\]/g, '<span class="badge spec">[推测]</span>');
+  }
+
+  function linkOrText(url, label) {
+    var raw = String(url || "");
+    var shown = label != null && String(label) !== "" ? String(label) : raw;
+    if (/^https?:\/\//i.test(raw)) {
+      return '<a href="' + esc(raw) + '" target="_blank" rel="noopener noreferrer">' + esc(shown) + "</a>";
+    }
+    return esc(shown);
+  }
+
+  function flyBtn(ott, name, label, extraClass) {
+    if (ott == null || ott === "") return "";
+    return '<button type="button" class="dest' + (extraClass ? " " + extraClass : "") +
+      '" data-fly-ott="' + esc(ott) + '" data-fly-pp="@=' + esc(ott) +
+      '" data-fly-name="' + esc(name || "") + '">' + esc(label) + "</button>";
+  }
+
+  function intakeBadgeHtml(kind, resolve) {
+    var lab = resolve && resolve.intakeLabelZh ? resolve.intakeLabelZh(kind) : kind;
+    var cls = kind === "understudied_experiment" ? "badge warn" : "badge";
+    return '<span class="' + cls + '">' + esc(lab) + "</span>";
+  }
+
+  function metricHtml(label, rec) {
+    if (rec == null || rec === "") return "";
+    if (typeof rec === "string" || typeof rec === "number") {
+      return '<div class="cell"><h4>' + esc(label) + "</h4><p>" + markPendingHtml(rec) + "</p></div>";
+    }
+    var bits = [];
+    if (rec.value != null && rec.value !== "") {
+      bits.push(esc(rec.value) + (rec.unit ? " " + esc(rec.unit) : ""));
+    }
+    if (rec.status) bits.push(esc(rec.status));
+    if (rec.note) bits.push(markPendingHtml(rec.note));
+    if (!bits.length) return "";
+    return '<div class="cell"><h4>' + esc(label) + "</h4><p>" + bits.join(" · ") + "</p></div>";
+  }
+
+  function controlCardHtml(ctrl, role, resolve) {
+    if (!ctrl) return "";
+    var name = ctrl.common_zh || ctrl.sci_name || ("OTT " + ctrl.oz_ott);
+    var why = role === "close"
+      ? (ctrl.why_close_zh || ctrl.difference_zh || ctrl.relationship_zh || "")
+      : (ctrl.shared_trait_zh || ctrl.independence_zh || "");
+    var genome = ctrl.has_full_dossier
+      ? "对照已有完整档案"
+      : "对照未单独收录基因组字段";
+    var focalHit = resolve && resolve.speciesByOtt ? resolve.speciesByOtt(ctrl.oz_ott) : null;
+    if (focalHit && focalHit.genome_profile) {
+      genome = focalHit.genome_profile.has_reference_genome
+        ? ("参考基因组 " + (focalHit.genome_profile.assembly_accession || "已收录"))
+        : "尚无参考基因组";
+    }
+    return '<article class="control-card">' +
+      "<b>" + esc(name) + "</b>" +
+      (ctrl.sci_name ? ' · <i>' + esc(ctrl.sci_name) + "</i>" : "") +
+      '<p class="src">OTT ' + esc(ctrl.oz_ott || "—") + " · " + esc(genome) + "</p>" +
+      (why ? "<p>" + markPendingHtml(why) + "</p>" : "") +
+      flyBtn(ctrl.oz_ott, ctrl.sci_name, "飞去生命树") +
+      "</article>";
+  }
+
+  function mechanismHtml(row) {
+    if (!row) return "";
+    var genes = (row.genes_or_pathways || []).filter(Boolean);
+    return '<article class="mech-card">' +
+      "<p>" + markPendingHtml(row.claim_zh || "") + "</p>" +
+      (row.verbatim_quote
+        ? '<blockquote class="verbatim">' + esc(row.verbatim_quote) + "</blockquote>"
+        : "") +
+      '<p class="src">' +
+      (row.doi_or_url ? linkOrText(row.doi_or_url, row.doi_or_url) : "") +
+      (row.evidence_level ? " · " + esc(row.evidence_level) : "") +
+      (genes.length ? " · " + esc(genes.join(", ")) : "") +
+      "</p></article>";
+  }
+
+  function puzzleHtml(row) {
+    if (!row) return "";
+    var jumps = [];
+    if (row.negative_ott != null) jumps.push(flyBtn(row.negative_ott, "", "阴性对照 @" + row.negative_ott));
+    if (row.convergent_ott != null) jumps.push(flyBtn(row.convergent_ott, "", "趋同对照 @" + row.convergent_ott));
+    return '<article class="puzzle-card">' +
+      '<span class="badge spec">[推测]</span>' +
+      "<p>" + markPendingHtml(row.question_zh || "") + "</p>" +
+      (row.recommended_strategy_zh ? "<p>" + markPendingHtml(row.recommended_strategy_zh) + "</p>" : "") +
+      (row.bottleneck_zh ? '<p class="src">' + markPendingHtml(row.bottleneck_zh) + "</p>" : "") +
+      (jumps.length ? '<div class="dests">' + jumps.join("") + "</div>" : "") +
+      "</article>";
+  }
+
+  function sourceItemHtml(src) {
+    if (!src) return "";
+    var cite = src.citation || src.source_id || "";
+    var link = src.doi_or_url ? linkOrText(src.doi_or_url, src.doi_or_url) : "";
+    return "<li><b>" + esc(src.source_id || "") + "</b> " + markPendingHtml(cite) +
+      (link ? '<div class="src">' + link + "</div>" : "") + "</li>";
+  }
+
+  function speciesSwitcherHtml(list, activeId, resolve) {
+    return '<div class="species-switch" role="tablist" aria-label="已入库物种">' +
+      (list || []).map(function (sp) {
+        var on = sp.species_id === activeId ? " on" : "";
+        return '<button type="button" class="switch-chip' + on + '" data-open-species="' +
+          esc(sp.species_id) + '">' + esc(sp.common_zh || sp.sci_name) +
+          intakeBadgeHtml(sp.intake_type, resolve) + "</button>";
+      }).join("") + "</div>";
+  }
+
+  function speciesDossierHtml(sp, ctx) {
+    ctx = ctx || {};
+    var resolve = ctx.resolve || {};
+    if (!sp) return "<p>尚未选中已入库物种。点上方物种，或点生命树上的节点。</p>";
+    var periods = ctx.periods || [];
+    var periodBtns = (sp.earth_periods || []).map(function (pid) {
+      var hit = null;
+      periods.forEach(function (p) { if (p.id === pid) hit = p; });
+      var lab = hit ? (hit.name_zh || pid) : pid;
+      return '<button type="button" class="dest" data-period="' + esc(pid) + '">' + esc(lab) + "</button>";
+    }).join("");
+    var tags = (sp.problem_tags || []).map(function (id) {
+      var prob = resolve.problemById ? resolve.problemById(id) : null;
+      var lab = prob ? (prob.label_zh || id) : id;
+      return '<button type="button" class="chip problem-chip" data-problem="' + esc(id) + '">' +
+        esc(lab) + "</button>";
+    }).join("");
+    var lineage = [sp.kingdom_or_clade, sp.oz_rank, sp.display_species || sp.sci_name]
+      .filter(Boolean).join(" · ");
+    var lh = sp.life_history || {};
+    var gp = sp.genome_profile || {};
+    var et = sp.experimental_tractability || {};
+    var ap = sp.anatomy_physiology || {};
+    var traits = (sp.extreme_traits || []).map(function (t) {
+      return '<div class="cell"><h4>' + esc(t.name_zh || t.trait_id) + "</h4><p>" +
+        markPendingHtml(t.description_zh || "") +
+        (t.value ? '<span class="src"> ' + esc(t.value) + (t.unit ? " " + esc(t.unit) : "") + "</span>" : "") +
+        "</p></div>";
+    }).join("");
+    var closeHtml = (sp.close_negative_controls || []).map(function (c) {
+      return controlCardHtml(c, "close", resolve);
+    }).join("");
+    var farHtml = (sp.distant_convergent_peers || []).map(function (c) {
+      return controlCardHtml(c, "distant", resolve);
+    }).join("");
+    var mechs = sp.solved_mechanisms || [];
+    var mechHtml = mechs.length
+      ? mechs.map(mechanismHtml).join("")
+      : '<div class="callout empty-mech">尚无已闭合的分子遗传机制——待解天然实验空位（见下方对照与开放设想）</div>';
+    var puzzles = (sp.open_genetic_puzzles || []).map(puzzleHtml).join("");
+    var sources = (sp.sources || []).map(sourceItemHtml).join("");
+    var pending = (sp.pending_notes || []).map(function (n) {
+      return "<li>" + markPendingHtml(n) + "</li>";
+    }).join("");
+    return '<article class="dossier" data-species-id="' + esc(sp.species_id) + '">' +
+      "<h3>" + esc(sp.common_zh || "") + ' <i>' + esc(sp.sci_name || "") + "</i></h3>" +
+      '<p class="src">OTT ' + esc(sp.oz_ott || "—") +
+      (lineage ? " · " + esc(lineage) : "") + "</p>" +
+      '<div class="badges">' + intakeBadgeHtml(sp.intake_type, resolve) +
+      (sp.iucn_status ? '<span class="badge">IUCN ' + esc(sp.iucn_status) + "</span>" : "") +
+      "</div>" +
+      (tags ? '<div class="chips">' + tags + "</div>" : "") +
+      '<div class="dests">' + flyBtn(sp.oz_ott, sp.sci_name, "在生命树中定位") + "</div>" +
+      '<section class="layer-doc">' +
+      "<h4>表层纪录片读本</h4>" +
+      (sp.hook_title ? '<p class="hook-title">' + markPendingHtml(sp.hook_title) + "</p>" : "") +
+      "<p>" + markPendingHtml(sp.documentary_story || "") + "</p>" +
+      '<div class="earth-card"><h4>地球史坐标</h4><p>' + markPendingHtml(sp.earth_context || "") +
+      "</p>" + (periodBtns ? '<div class="dests">' + periodBtns + "</div>" : "") + "</div>" +
+      "</section>" +
+      '<details class="layer-deep"><summary>展开专业层：底账、对照、机制与开放设想</summary>' +
+      "<h4>物种底账与基因组就绪度</h4>" +
+      (traits ? '<div class="grid4">' + traits + "</div>" : "") +
+      '<div class="grid4">' +
+      metricHtml("寿命", lh.lifespan) +
+      metricHtml("世代时间", lh.generation_time) +
+      metricHtml("繁殖", lh.reproduction) +
+      metricHtml("迁徙或休眠", lh.migration_or_dormancy) +
+      metricHtml("食性", lh.diet_or_nutrition) +
+      metricHtml("解剖", ap.anatomy_zh) +
+      metricHtml("生理", ap.physiology_zh) +
+      metricHtml("代价", ap.cost_zh) +
+      metricHtml("参考基因组", gp.has_reference_genome ? "有" : "无") +
+      metricHtml("组装", gp.assembly_accession || gp.assembly_level) +
+      metricHtml("基因组大小", gp.genome_size) +
+      metricHtml("染色体", gp.chromosome_number) +
+      metricHtml("倍性", gp.ploidy) +
+      metricHtml("测序说明", gp.sequencing_note) +
+      metricHtml("实验场景", et.lab_or_field) +
+      metricHtml("采样难度", et.sampling_difficulty) +
+      metricHtml("遗传工具", et.genetic_tools) +
+      metricHtml("伦理与许可", et.ethics_or_permit) +
+      "</div>" +
+      (pending ? '<ul class="pending-list">' + pending + "</ul>" : "") +
+      "<h4>生命树对照组（选材核心）</h4>" +
+      "<h5>近缘阴性对照</h5>" + (closeHtml || "<p>本次档案未列近缘阴性对照。</p>") +
+      "<h5>远缘趋同对照</h5>" + (farHtml || "<p>本次档案未列远缘趋同对照。</p>") +
+      (sp.convergent_search_note ? "<p>" + markPendingHtml(sp.convergent_search_note) + "</p>" : "") +
+      "<h4>已解分子与比较基因组机制</h4>" + mechHtml +
+      "<h4>未来可解遗传学问题</h4>" + (puzzles || "<p>本次档案未列开放设想。</p>") +
+      "<h4>一手来源清单</h4>" +
+      (sources ? '<ol class="source-list">' + sources + "</ol>" : "<p>本次档案未列来源。</p>") +
+      "</details></article>";
+  }
+
+  function controlHitsHtml(hits, payload) {
+    var list = hits || [];
+    if (!list.length) return "";
+    var cards = list.map(function (hit) {
+      var role = hit.role === "close" ? "近缘阴性对照" : "远缘趋同对照";
+      var c = hit.control || {};
+      var cname = c.common_zh || c.sci_name || (payload && payload.sci) || "";
+      return '<div class="callout control-hit">' +
+        "<p>这是【" + esc(hit.focal_zh || hit.focal_sci) + "】的" + role +
+        (cname ? "（" + esc(cname) + "）" : "") + "。</p>" +
+        (c.why_close_zh || c.shared_trait_zh
+          ? "<p>" + markPendingHtml(c.why_close_zh || c.shared_trait_zh) + "</p>"
+          : "") +
+        '<button type="button" class="dest" data-open-species="' + esc(hit.focal_id) +
+        '">打开' + esc(hit.focal_zh || "焦点物种") + "档案</button>" +
+        flyBtn(hit.focal_ott, hit.focal_sci, "飞去焦点种") +
+        "</div>";
+    }).join("");
+    return cards;
+  }
+
+  function signpostHtml(payload, intro, resolve, catalog) {
+    var sci = payload && payload.sci;
+    var ma = payload && payload.ma > 0
+      ? ((payload.ma >= 10 ? Math.round(payload.ma) : payload.ma.toFixed(1)) + " Ma")
+      : "—";
+    var zh = intro ? intro.zh : ((sci || "未命名支系") +
+      " 是生命之树上的" + (payload && payload.isLeaf ? "叶节点" : "支系") + "。尚无深度档案。");
+    var en = intro ? intro.en : "";
+    var linkify = resolve && resolve.linkifyNav ? resolve.linkifyNav : function (t) { return esc(t); };
+    return "<h3><i>" + esc(sci || "(未命名)") + "</i></h3>" +
+      "<p>" + linkify(zh, catalog) + "</p>" +
+      (en ? '<p class="en">' + linkify(en, catalog) + "</p>" : "") +
+      '<p class="src">OTT ' + esc((payload && payload.ott) || "—") + " · " + esc(ma) +
+      (payload && payload.isLeaf ? " · 叶节点" : " · 支系") + "</p>";
+  }
+
+  function periodSpeciesHtml(periodId, resolve, periods) {
+    var list = resolve && resolve.speciesForPeriod ? resolve.speciesForPeriod(periodId) : [];
+    if (list.length) {
+      return '<section class="period-species"><h4>本纪已入库物种</h4>' +
+        list.map(function (sp) {
+          return '<div class="species-item"><b>' + esc(sp.common_zh) + "</b> · <i>" +
+            esc(sp.sci_name) + "</i> " + intakeBadgeHtml(sp.intake_type, resolve) +
+            '<div class="dests">' +
+            flyBtn(sp.oz_ott, sp.sci_name, "飞到树上") +
+            '<button type="button" class="dest" data-open-species="' + esc(sp.species_id) +
+            '">读档案</button></div></div>';
+        }).join("") + "</section>";
+    }
+    var all = resolve && resolve.atlasSpeciesList ? resolve.atlasSpeciesList() : [];
+    var jumps = all.map(function (sp) {
+      var pid = (sp.earth_periods || [])[0];
+      var hit = null;
+      (periods || []).forEach(function (p) { if (p.id === pid) hit = p; });
+      return '<button type="button" class="dest" data-period="' + esc(pid || "") +
+        '" data-open-species="' + esc(sp.species_id) + '">' +
+        esc(sp.common_zh) + " · " + esc(hit ? hit.name_zh : pid) + "</button>";
+    }).join("");
+    return '<section class="period-species empty"><h4>本纪尚未入库奇特物种</h4>' +
+      "<p>可以先跳到这 4 个已入库物种所锚定的地质纪。</p>" +
+      '<div class="dests">' + jumps + "</div></section>";
+  }
+
+  function problemTabHtml(resolve, filter) {
+    filter = filter || {};
+    var intake = filter.intake || "all";
+    var tag = filter.tag || "";
+    var counts = { all: 0, classic_solved: 0, emerging_model: 0, understudied_experiment: 0 };
+    var species = resolve && resolve.atlasSpeciesList ? resolve.atlasSpeciesList() : [];
+    counts.all = species.length;
+    species.forEach(function (sp) {
+      if (counts[sp.intake_type] != null) counts[sp.intake_type] += 1;
+    });
+    var pills = [
+      ["all", "全部 (" + counts.all + ")"],
+      ["classic_solved", "已解经典"],
+      ["emerging_model", "新兴模型"],
+      ["understudied_experiment", "待解天然实验"]
+    ].map(function (row) {
+      return '<button type="button" class="pill' + (intake === row[0] ? " on" : "") +
+        '" data-intake-filter="' + esc(row[0]) + '">' + esc(row[1]) + "</button>";
+    }).join("");
+    var problems = resolve && resolve.problemList ? resolve.problemList() : [];
+    var active = [];
+    var empty = [];
+    problems.forEach(function (p) {
+      if ((p.count || 0) > 0) active.push(p);
+      else empty.push(p);
+    });
+    function tagBtn(p, muted) {
+      var on = tag === p.id ? " on" : "";
+      return '<button type="button" class="problem-tag' + (muted ? " muted" : "") + on +
+        '" data-problem-filter="' + esc(p.id) + '"><b>' + esc(p.label_zh) + "</b>" +
+        ' <span class="en">' + esc(p.id) + "</span>" +
+        ' <span class="count">' + esc(p.count || 0) + "</span>" +
+        "<small>" + esc(p.description_zh || "") + "</small></button>";
+    }
+    var matched = resolve && resolve.speciesMatchingFilter
+      ? resolve.speciesMatchingFilter(intake, tag || null)
+      : [];
+    var cards = matched.map(function (sp) {
+      var trait = ((sp.extreme_traits || [])[0] && (sp.extreme_traits[0].name_zh || sp.extreme_traits[0].description_zh)) ||
+        sp.hook_title || "";
+      var close = (sp.close_negative_controls || [])[0];
+      var far = (sp.distant_convergent_peers || [])[0];
+      return '<article class="species-item problem-card">' +
+        "<b>" + esc(sp.common_zh) + "</b> · <i>" + esc(sp.sci_name) + "</i> " +
+        intakeBadgeHtml(sp.intake_type, resolve) +
+        (trait ? "<p>" + markPendingHtml(trait) + "</p>" : "") +
+        '<p class="src">对照 ' +
+        esc(close ? ((close.common_zh || close.sci_name) + " @" + close.oz_ott) : "—") +
+        " / " +
+        esc(far ? ((far.common_zh || far.sci_name) + " @" + far.oz_ott) : "—") +
+        "</p>" +
+        '<button type="button" class="dest" data-open-species="' + esc(sp.species_id) +
+        '">打开档案并飞到树上</button></article>';
+    }).join("");
+    return '<div class="problem-engine">' +
+      '<div class="pills">' + pills + "</div>" +
+      '<div class="problem-tags">' + active.map(function (p) { return tagBtn(p, false); }).join("") + "</div>" +
+      (empty.length
+        ? '<details class="empty-problems"><summary>待填补空位 · ' + empty.length +
+          "</summary><div class=\"problem-tags\">" +
+          empty.map(function (p) { return tagBtn(p, true); }).join("") + "</div></details>"
+        : "") +
+      '<div class="problem-cards">' + (cards || "<p>当前筛选下没有已入库物种。</p>") + "</div></div>";
+  }
+
+  /**
+   * Dual-mode chrome: local API or hybrid Pages → calm badge.
+   * Error banner only when neither local API nor hybrid/local tree mode is active.
+   */
+  function apiChromeState(localOk, treeMode) {
+    if (treeMode === "hybrid") {
+      return { error: false, badge: "线上探索模式", mode: "hybrid" };
+    }
+    if (localOk || treeMode === "local") {
+      return { error: false, badge: "本机离线模式", mode: "local" };
+    }
+    return { error: true, badge: "", mode: "none" };
+  }
+
+  /** No period override → last stop (Present / 第四纪). Explicit period id still wins. */
+  function defaultStartIndex(periods, periodId) {
+    var list = periods || [];
+    if (!list.length) return 0;
+    if (periodId) {
+      for (var i = 0; i < list.length; i++) {
+        if (list[i] && list[i].id === periodId) return i;
+      }
+    }
+    return list.length - 1;
+  }
+
+  /** Living curated tips are drawn at Present (cursor Ma 0). */
+  function needsPresentJump(index, periodCount) {
+    if (!(periodCount > 0)) return false;
+    return index !== periodCount - 1;
+  }
+
   var shellApi = {
     esc: esc,
     layerCluesHtml: layerCluesHtml,
@@ -225,7 +597,17 @@
     formatLinkedSources: formatLinkedSources,
     periodBadgesHtml: periodBadgesHtml,
     dropDuplicateLead: dropDuplicateLead,
-    periodProseHtml: periodProseHtml
+    periodProseHtml: periodProseHtml,
+    markPendingHtml: markPendingHtml,
+    speciesSwitcherHtml: speciesSwitcherHtml,
+    speciesDossierHtml: speciesDossierHtml,
+    controlHitsHtml: controlHitsHtml,
+    signpostHtml: signpostHtml,
+    periodSpeciesHtml: periodSpeciesHtml,
+    problemTabHtml: problemTabHtml,
+    apiChromeState: apiChromeState,
+    defaultStartIndex: defaultStartIndex,
+    needsPresentJump: needsPresentJump
   };
   if (typeof module !== "undefined" && module.exports) module.exports = shellApi;
   if (root) root.EvoExploreShell = shellApi;
@@ -245,19 +627,21 @@
   var hook = document.getElementById("hook");
   var hookTimer = null;
   var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  var storyNodes = [];
-  var outlineChapters = [];
-  var tagNames = {};
   var renderedPeriodId = null;
   var intros = { by_name: {} };
-  var thickBlurbs = {};
   var navCatalog = [];
   var lastTap = null;
-  var sheetTab = "guide";
+  var lastSpeciesId = null;
+  var sheetTab = "species";
   var extToast = { periodId: null, open: false };
   var entry = R.resolveExploreEntry(location.hash, location.search);
   var viewMode = "spiral";
   var timePoints = [];
+  var problemFilter = { intake: "all", tag: "" };
+  var localApiOk = false;
+  var treeMode = null;
+  var apiWaitTimer = null;
+  var apiWaitDone = false;
 
   function frameApi(frame, name) {
     try { return frame && frame.contentWindow && frame.contentWindow[name]; }
@@ -272,15 +656,36 @@
     onPlayChange: function () { syncPlayBtn(); }
   });
 
-  function checkApi() {
-    fetch("/API/node_details.json?leaf_ids=1").then(function (r) {
-      if (!r.ok) showApiBanner();
-    }).catch(showApiBanner);
+  function applyApiChrome() {
+    var state = apiChromeState(localApiOk, treeMode);
+    if (!apiWaitDone && !localApiOk && !treeMode) {
+      state = { error: false, badge: "", mode: "pending" };
+    }
+    var banner = document.getElementById("apiBanner");
+    var badge = document.getElementById("modeBadge");
+    if (banner) banner.classList.toggle("show", !!state.error);
+    if (badge) {
+      badge.textContent = state.badge || "";
+      badge.hidden = !state.badge;
+      badge.setAttribute("data-mode", state.mode);
+    }
   }
 
-  function showApiBanner() {
-    var el = document.getElementById("apiBanner");
-    if (el) el.classList.add("show");
+  function checkApi() {
+    fetch("../../../API/node_details.json?leaf_ids=1").then(function (r) {
+      localApiOk = !!r.ok;
+      applyApiChrome();
+    }).catch(function () {
+      localApiOk = false;
+      applyApiChrome();
+    });
+    clearTimeout(apiWaitTimer);
+    apiWaitTimer = setTimeout(function () {
+      apiWaitDone = true;
+      var api = frameApi(treeFrame, "EvoTree");
+      if (api && api.apiMode) treeMode = api.apiMode;
+      applyApiChrome();
+    }, 2500);
   }
 
   function onPeriodApply(p, idx, prev) {
@@ -304,10 +709,6 @@
       renderPeriodSheet(p);
       renderedPeriodId = p.id;
     }
-    renderAsideSheet(p);
-    renderSrcSheet(p, lastTap);
-    syncAsideTab(p);
-    markGuideEra(p.id);
     renderTimeView();
   }
 
@@ -334,6 +735,7 @@
       var y = 38 + (i % 5) * 8;
       return '<button type="button" class="tv-dot dest" style="left:' + x + "%;top:" + y +
         '%" data-fly-name="' + esc(p.name) + '" data-fly-ott="' + esc(p.ott || "") +
+        '" data-fly-pp="' + (p.ott ? "@=" + esc(p.ott) : "") +
         '">' + esc(p.label) + "</button>";
     }).join("");
   }
@@ -346,30 +748,52 @@
     }).join("");
   }
 
+  function ensurePresentForLivingFly(ott) {
+    var resolved = R.resolveTreeOtt(ott);
+    if (resolved.kind !== "focal" && resolved.kind !== "control") return;
+    var periods = clock.getPeriods();
+    if (!needsPresentJump(clock.getIndex(), periods.length)) return;
+    clock.stopPlay();
+    syncPlayBtn();
+    clock.applyIndex(periods.length - 1);
+  }
+
+  function openSpecies(id, fly) {
+    var sp = R.speciesById(id);
+    if (!sp) return;
+    lastSpeciesId = sp.species_id;
+    if (fly !== false) {
+      if (viewMode === "time") setView("spiral");
+      ensurePresentForLivingFly(sp.oz_ott);
+      flyNode(sp.oz_ott, "@=" + sp.oz_ott, sp.sci_name);
+    }
+    renderSpeciesPane();
+    openSheet("species");
+  }
+
   function goDest(t) {
     if (!t) return;
     var ott = t.getAttribute("data-fly-ott");
     var name = t.getAttribute("data-fly-name");
+    if (viewMode === "time") setView("spiral");
+    ensurePresentForLivingFly(ott);
     if (!flyNode(ott, t.getAttribute("data-fly-pp"), name)) return;
-    if (name) {
-      renderTaxonSheet({
-        sci: String(name).replace(/_/g, " "),
-        ott: ott,
-        ma: 0,
-        isLeaf: false
-      });
-      openSheet("taxon");
-    }
+    handleTreePayload({
+      sci: name ? String(name).replace(/_/g, " ") : "",
+      ott: ott,
+      ma: 0,
+      isLeaf: true
+    });
   }
 
   function flashHook(p) {
     if (!hook || !p) return;
     document.getElementById("hookName").textContent = p.name_zh || p.id;
     document.getElementById("hookMa").textContent = (p.from_ma || "") + "–" + (p.to_ma || "") + " Ma";
-    var thick = thickBlurbs[p.id];
-    document.getElementById("hookBlurb").textContent = (thick && thick.zh) || p.blurb_zh || "";
+    document.getElementById("hookBlurb").textContent = p.blurb_zh || "";
     var destEl = document.getElementById("hookDest");
-    var dests = R.destinationsForPeriod(p.id, intros, storyNodes, 3);
+    var dests = R.atlasDestinationsForPeriod(p.id, 3);
+    if (!dests.length) dests = R.destinationsForPeriod(p.id, intros, [], 3);
     if (destEl) {
       destEl.innerHTML = destButtons(dests);
       destEl.hidden = !dests.length;
@@ -425,8 +849,10 @@
   }
 
   function setTab(name) {
+    if (name === "taxon" || name === "guide" || name === "aside" || name === "src") name = "species";
+    if (name === "period") name = "earth";
     sheetTab = name;
-    ["guide", "period", "taxon", "aside", "src"].forEach(function (t) {
+    ["species", "earth", "problem"].forEach(function (t) {
       var pane = document.getElementById("tab-" + t);
       var btn = document.querySelector('#sheetHead [data-tab="' + t + '"]');
       if (pane) pane.classList.toggle("hidden", t !== name);
@@ -436,61 +862,12 @@
 
   function guideCtx() {
     return {
-      thick: thickBlurbs,
+      thick: {},
       intros: intros,
-      nodes: storyNodes,
+      nodes: [],
       periods: clock.getPeriods(),
-      catalog: navCatalog,
-      outlineChapters: outlineChapters,
-      tagNames: tagNames
+      catalog: navCatalog
     };
-  }
-
-  function markGuideEra(id) {
-    document.querySelectorAll("#tab-guide .guide-era").forEach(function (el) {
-      var on = el.getAttribute("data-period-id") === id;
-      el.classList.toggle("now", on);
-    });
-    var now = document.querySelector("#tab-guide .guide-era.now");
-    if (now && sheetTab === "guide" && !clock.isPlaying()) {
-      try { now.scrollIntoView({ block: "nearest" }); } catch (e) { /* ignore */ }
-    }
-  }
-
-  function renderGuideAtlas() {
-    var el = document.getElementById("tab-guide");
-    if (!el) return;
-    el.innerHTML =
-      "<p>从冥古宙读到现在。正文里的纪名会拨时间，类群名会飞到树上。不要检索，顺着字走。</p>" +
-      R.assembleAtlasHtml(guideCtx());
-  }
-
-  function fillPeriodAsides(p, el) {
-    nodesForPeriod(p.id).forEach(function (n) {
-      if (!n.path) return;
-      var url = R.resolveGraphPath(n.path);
-      fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
-        .then(function (txt) {
-          if (!el.isConnected) return;
-          var box = document.createElement("div");
-          box.className = "aside-inline";
-          box.innerHTML = "<h4>" + esc(n.title || n.id) + "</h4>" + R.renderSimpleMd(txt);
-          el.appendChild(box);
-        }).catch(function () { /* keep assembled cards */ });
-    });
-  }
-
-  function renderPeriodSheet(p) {
-    var el = document.getElementById("tab-period");
-    if (!el || !p) return;
-    var eco = p.ecology || {};
-    var detailEn = R.stripEssayMeta(eco.detail_en || "");
-    el.innerHTML =
-      "<h3>" + esc(p.name_zh) + " <span class=\"en\">" + esc(p.name_en) + "</span></h3>" +
-      periodBadgesHtml(p, T.LABELS) +
-      periodProseHtml(p, guideCtx(), navCatalog, R) +
-      (detailEn ? '<p class="en">' + R.linkifyNav(detailEn, navCatalog) + "</p>" : "");
-    fillPeriodAsides(p, el);
   }
 
   function lookupIntro(sci) {
@@ -502,113 +879,72 @@
     return rec;
   }
 
-  function renderTaxonSheet(payload) {
+  function renderSpeciesPane(extraHtml) {
+    var el = document.getElementById("tab-species");
+    if (!el) return;
+    var list = R.atlasSpeciesList();
+    var html = speciesSwitcherHtml(list, lastSpeciesId, R);
+    if (extraHtml) html += extraHtml;
+    var sp = lastSpeciesId ? R.speciesById(lastSpeciesId) : null;
+    if (sp) html += speciesDossierHtml(sp, { resolve: R, periods: clock.getPeriods() });
+    else if (!extraHtml) html += "<p>点树上的节点，或用上方四个物种进入双层档案。</p>";
+    el.innerHTML = html;
+  }
+
+  function handleTreePayload(payload) {
     lastTap = payload;
-    var el = document.getElementById("tab-taxon");
-    if (!el) return;
-    if (!payload) {
-      el.innerHTML = "<p>点树上的节点，或读导读里的名字飞过去。</p>";
+    var resolved = R.resolveTreeOtt(payload && payload.ott);
+    if (resolved.kind === "focal") {
+      lastSpeciesId = resolved.species.species_id;
+      renderSpeciesPane();
+      openSheet("species");
       return;
     }
-    var intro = lookupIntro(payload.sci);
-    var ma = payload.ma > 0
-      ? ((payload.ma >= 10 ? Math.round(payload.ma) : payload.ma.toFixed(1)) + " Ma")
-      : "—";
-    var zh = intro ? intro.zh : ((payload.sci || "未命名支系") +
-      " 是生命之树上的" + (payload.isLeaf ? "叶节点" : "支系") + "。");
-    var en = intro ? intro.en : "";
-    el.innerHTML =
-      "<h3><i>" + esc(payload.sci || "(未命名)") + "</i></h3>" +
-      "<p>" + R.linkifyNav(zh, navCatalog) + "</p>" +
-      (en ? '<p class="en">' + R.linkifyNav(en, navCatalog) + "</p>" : "") +
-      '<p class="src">OTT ' + esc(payload.ott || "—") + " · " + esc(ma) +
-      (payload.isLeaf ? " · 叶节点" : " · 支系") + "</p>";
-    renderSrcSheet(clock.getPeriod(), payload);
+    if (resolved.kind === "control") {
+      renderSpeciesPane(controlHitsHtml(resolved.hits, payload) +
+        signpostHtml(payload, lookupIntro(payload && payload.sci), R, navCatalog));
+      openSheet("species");
+      return;
+    }
+    var byName = R.speciesByName(payload && payload.sci);
+    if (byName) {
+      lastSpeciesId = byName.species_id;
+      renderSpeciesPane();
+      openSheet("species");
+      return;
+    }
+    var intro = lookupIntro(payload && payload.sci);
+    renderSpeciesPane(signpostHtml(payload, intro, R, navCatalog));
+    openSheet("species");
   }
 
-  function nodesForPeriod(pid) {
-    return storyNodes.filter(function (n) { return n.period_id === pid; });
-  }
-
-  function syncAsideTab(p) {
-    var tab = document.getElementById("tabAside");
-    var nodes = p ? nodesForPeriod(p.id) : [];
-    if (tab) tab.style.display = nodes.length ? "" : "none";
-    if (!nodes.length && sheetTab === "aside") setTab("period");
-  }
-
-  function renderAsideSheet(p) {
-    var el = document.getElementById("tab-aside");
+  function renderPeriodSheet(p) {
+    var el = document.getElementById("tab-earth");
     if (!el || !p) return;
-    var nodes = nodesForPeriod(p.id);
-    if (!nodes.length) {
-      el.innerHTML = "";
-      return;
+    var eco = p.ecology || {};
+    var detailEn = R.stripEssayMeta(eco.detail_en || "");
+    var srcHtml = "";
+    if (p.sources && p.sources.length) {
+      srcHtml = "<h4>本纪来源</h4><p class=\"src\">" +
+        formatLinkedSources(p.sources, p.sources_link, R.formatSourceHtml) + "</p>";
     }
-    el.innerHTML = nodes.map(function (n) {
-      var fly = (n.ott && !n.unresolved && n.status !== "planned")
-        ? '<button type="button" data-fly-ott="' + esc(n.ott) + '" data-fly-pp="' +
-          esc(n.oz_pinpoint || "") + '" data-fly-name="' + esc(n.scientific_name || "") +
-          '">飞到树上</button>'
-        : "";
-      var open = n.path
-        ? '<button type="button" data-open-md="' + esc(n.id) + '">读旁白</button>'
-        : "";
-      return '<div class="aside-item" id="aside-' + esc(n.id) + '">' +
-        "<b>" + esc(n.title || n.id) + "</b>" +
-        (n.scientific_name ? ' · <i>' + esc(n.scientific_name) + "</i>" : "") +
-        (n.card_zh ? "<p>" + esc(n.card_zh) + "</p>" : "") +
-        fly + open +
-        '<div class="md" hidden></div></div>';
-    }).join("");
+    var extFull = p.extinction && extinctionSourceFullHtml(p.extinction.source);
+    if (extFull) srcHtml += "<h4>大灭绝来源</h4><p class=\"src\">" + extFull + "</p>";
+    el.innerHTML =
+      "<h3>" + esc(p.name_zh) + " <span class=\"en\">" + esc(p.name_en) + "</span></h3>" +
+      '<p class="src">' + esc(p.from_ma) + "–" + esc(p.to_ma) + " Ma</p>" +
+      periodBadgesHtml(p, T.LABELS) +
+      periodProseHtml(p, guideCtx(), navCatalog, R) +
+      (detailEn ? '<p class="en">' + R.linkifyNav(detailEn, navCatalog) + "</p>" : "") +
+      periodSpeciesHtml(p.id, R, clock.getPeriods()) +
+      srcHtml +
+      '<p class="src">' + esc(R.SITE_CAVEAT) + "</p>";
   }
 
-  function renderSrcSheet(p, tap) {
-    var el = document.getElementById("tab-src");
+  function renderProblemSheet() {
+    var el = document.getElementById("tab-problem");
     if (!el) return;
-    var bits = ['<p class="src">' + esc(R.SITE_CAVEAT) + "</p>"];
-    if (p && p.sources && p.sources.length) {
-      bits.push("<h3>本纪</h3><p class=\"src\">" + formatLinkedSources(p.sources, p.sources_link, R.formatSourceHtml) + "</p>");
-    }
-    var extFull = p && p.extinction && extinctionSourceFullHtml(p.extinction.source);
-    if (extFull) {
-      bits.push("<h3>大灭绝</h3><p class=\"src\">" + extFull + "</p>");
-    }
-    var ecoU = R.uniqueUncertainty((p && p.ecology && p.ecology.uncertainty) || []);
-    if (ecoU.length) {
-      bits.push("<p class=\"src\">本纪不确定：" + esc(ecoU.join(" · ")) + "</p>");
-    }
-    var intro = tap ? lookupIntro(tap.sci) : null;
-    if (intro && intro.sources && intro.sources.length) {
-      bits.push("<h3>此类群</h3><p class=\"src\">" + R.formatSourceHtml(intro.sources) + "</p>");
-    }
-    var u = intro ? R.uniqueUncertainty(intro.uncertainty) : [];
-    if (u.length) {
-      bits.push("<p class=\"src\">此类群不确定：" + esc(u.join(" · ")) + "</p>");
-    }
-    el.innerHTML = bits.join("");
-  }
-
-  function openMd(id) {
-    var n = storyNodes.filter(function (x) { return x.id === id; })[0];
-    if (!n || !n.path) return;
-    var box = document.querySelector("#aside-" + id + " .md");
-    if (!box) return;
-    if (box.getAttribute("data-loaded") === "1") {
-      box.hidden = !box.hidden;
-      return;
-    }
-    var url = R.resolveGraphPath(n.path);
-    fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
-      .then(function (txt) {
-        box.innerHTML = R.renderSimpleMd(txt);
-        box.hidden = false;
-        box.setAttribute("data-loaded", "1");
-      })
-      .catch(function () {
-        box.innerHTML = "<p>" + esc(n.card_zh || "无法加载正文") + "</p>";
-        box.hidden = false;
-      });
+    el.innerHTML = problemTabHtml(R, problemFilter);
   }
 
   function showFutureHook(msg) {
@@ -637,7 +973,7 @@
     if (!tree || !tree.flyTo) return false;
     tree.flyTo({
       ott: ott ? parseInt(ott, 10) : undefined,
-      pinpoint: pinpoint || undefined,
+      pinpoint: pinpoint || (ott ? "@=" + ott : undefined),
       name: name ? String(name).replace(/\s+/g, "_") : undefined
     });
     return true;
@@ -656,11 +992,14 @@
   function wireTree() {
     var api = frameApi(treeFrame, "EvoTree");
     if (!api) return;
+    if (api.apiMode) {
+      treeMode = api.apiMode;
+      applyApiChrome();
+    }
     if (api.setOzPanel) api.setOzPanel(false);
     if (api.onNodeTap) {
       api.onNodeTap(function (payload) {
-        renderTaxonSheet(payload);
-        openSheet("taxon");
+        handleTreePayload(payload);
       });
     }
     clock.applyHosts();
@@ -723,34 +1062,64 @@
     syncPlayBtn();
   };
   scrub.oninput = function () { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(parseInt(this.value, 10)); };
-  label.onclick = function () { openSheet("period"); };
+  label.onclick = function () { openSheet("earth"); };
   label.onkeydown = function (e) {
-    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet("period"); }
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet("earth"); }
   };
   var hookLead = document.getElementById("hookLead");
   if (hookLead) {
-    hookLead.onclick = function () { openSheet("period"); };
+    hookLead.onclick = function () { openSheet("earth"); };
     hookLead.onkeydown = function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet("period"); }
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet("earth"); }
     };
   }
   document.getElementById("hookDest").addEventListener("click", function (e) {
     onNavClick(e.target);
   });
+
+  function jumpPeriod(pid) {
+    var i = T.indexOfPeriod(clock.getPeriods(), pid);
+    if (i >= 0) { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(i); }
+  }
+
   function onNavClick(t) {
-    var b = t && t.closest ? t.closest(".navlink, .dest") : null;
+    var b = t && t.closest ? t.closest("[data-open-species], [data-problem], [data-problem-filter], [data-intake-filter], [data-period], [data-fly-ott], [data-fly-name], .navlink, .dest") : null;
     if (!b) return false;
+    var openId = b.getAttribute("data-open-species");
     var pid = b.getAttribute("data-period");
-    if (pid) {
-      var i = T.indexOfPeriod(clock.getPeriods(), pid);
-      if (i >= 0) { clock.stopPlay(); syncPlayBtn(); clock.applyIndex(i); }
+    if (pid) jumpPeriod(pid);
+    if (openId) {
+      openSpecies(openId, true);
+      return true;
+    }
+    var problemJump = b.getAttribute("data-problem");
+    if (problemJump) {
+      problemFilter.tag = problemJump;
+      renderProblemSheet();
+      openSheet("problem");
+      return true;
+    }
+    var problemFilterId = b.getAttribute("data-problem-filter");
+    if (problemFilterId) {
+      problemFilter.tag = problemFilter.tag === problemFilterId ? "" : problemFilterId;
+      renderProblemSheet();
+      return true;
+    }
+    var intake = b.getAttribute("data-intake-filter");
+    if (intake) {
+      problemFilter.intake = intake;
+      renderProblemSheet();
+      return true;
+    }
+    if (pid && !b.getAttribute("data-fly-ott") && !b.getAttribute("data-fly-name")) {
+      openSheet("earth");
       return true;
     }
     if (b.getAttribute("data-fly-ott") || b.getAttribute("data-fly-name")) {
       goDest(b);
       return true;
     }
-    return false;
+    return !!pid;
   }
 
   document.getElementById("btnView").onclick = function () {
@@ -759,7 +1128,7 @@
   document.getElementById("timeDots").addEventListener("click", function (e) {
     onNavClick(e.target);
   });
-  document.getElementById("btnSheet").onclick = function () { openSheet("guide"); };
+  document.getElementById("btnSheet").onclick = function () { openSheet("species"); };
   document.getElementById("sheetClose").onclick = closeSheet;
   document.querySelectorAll("#sheetHead [data-tab]").forEach(function (btn) {
     btn.onclick = function () { setTab(btn.getAttribute("data-tab")); };
@@ -772,22 +1141,16 @@
   document.getElementById("sheetBody").addEventListener("click", function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
-    var sideBtn = t.closest(".story-side-toggle");
-    if (sideBtn) {
-      var box = sideBtn.closest(".story-side");
-      if (!box) return;
-      var open = box.classList.toggle("is-open");
-      sideBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      return;
-    }
-    if (t.tagName !== "BUTTON") return;
-    if (onNavClick(t)) return;
-    if (t.getAttribute("data-open-md")) openMd(t.getAttribute("data-open-md"));
+    onNavClick(t);
   });
   window.addEventListener("message", function (ev) {
-    if (ev.data && ev.data.type === "evo-tree-tap") {
-      renderTaxonSheet(ev.data.payload);
-      openSheet("taxon");
+    if (!ev.data) return;
+    if (ev.data.type === "evo-tree-mode" && (ev.data.mode === "local" || ev.data.mode === "hybrid")) {
+      treeMode = ev.data.mode;
+      applyApiChrome();
+    }
+    if (ev.data.type === "evo-tree-tap") {
+      handleTreePayload(ev.data.payload);
     }
   });
 
@@ -798,43 +1161,40 @@
 
   Promise.all([
     fetch("data/earth_state.json").then(function (r) { return r.json(); }),
-    fetch("../index.json").then(function (r) { return r.json(); }).catch(function () { return { nodes: [] }; }),
-    fetch("../../../vendor/OZtree/taxon_intros.json").then(function (r) { return r.json(); }).catch(function () { return { by_name: {} }; }),
-    fetch("data/period_blurbs_thick.json").then(function (r) { return r.json(); }).catch(function () { return {}; }),
+    fetch("data/species_atlas.json").then(function (r) { return r.json(); }),
+    fetch("data/problem_index.json").then(function (r) { return r.json(); }),
     fetch("data/clade_spine.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-    fetch("data/outline_v2.json").then(function (r) { return r.ok ? r.json() : { chapters: [] }; }).catch(function () { return { chapters: [] }; }),
-    fetch("data/story_network.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    fetch("../../../vendor/OZtree/taxon_intros.json").then(function (r) { return r.json(); }).catch(function () { return { by_name: {} }; })
   ]).then(function (pack) {
     var data = pack[0];
-    storyNodes = (pack[1] && pack[1].nodes) || [];
-    intros = pack[2] || { by_name: {} };
-    thickBlurbs = pack[3] || {};
-    if (pack[4]) R.loadCladeSpine(pack[4]);
-    outlineChapters = chaptersFromOutline(pack[5]);
-    tagNames = R.crossingNames(pack[6] || {});
+    R.loadSpeciesAtlas(pack[1] || { species: [] });
+    R.loadProblemIndex(pack[2] || { problems: [] });
+    if (pack[3]) R.loadCladeSpine(pack[3]);
+    intros = pack[4] || { by_name: {} };
     clock.load(data);
-    timePoints = R.timeViewPoints(intros, clock.getPeriods(), storyNodes);
-    navCatalog = R.buildNavCatalog(clock.getPeriods(), intros, storyNodes);
-    renderGuideAtlas();
+    timePoints = R.atlasTimePoints(clock.getPeriods());
+    if (!timePoints.length) timePoints = R.timeViewPoints(intros, clock.getPeriods(), []);
+    navCatalog = R.buildNavCatalog(clock.getPeriods(), intros, []);
+    renderSpeciesPane();
+    renderProblemSheet();
     scrub.max = Math.max(0, clock.getPeriods().length - 1);
     buildIcsStrip();
     buildTicks();
-    var start = 0;
     var want = entry.periodId || T.periodQueryId(location.search, location.hash);
-    var wi = T.indexOfPeriod(clock.getPeriods(), want);
-    if (wi >= 0) start = wi;
-    clock.applyIndex(start);
+    clock.applyIndex(defaultStartIndex(clock.getPeriods(), want));
     try {
-      if (new URLSearchParams(location.search || "").get("view") === "time") setView("time");
+      var q = new URLSearchParams(location.search || "");
+      if (q.get("view") === "time") setView("time");
+      if (q.get("species")) openSpecies(q.get("species"), true);
+      if (q.get("problem")) {
+        problemFilter.tag = q.get("problem");
+        renderProblemSheet();
+        openSheet("problem");
+      }
     } catch (eView) { /* ignore */ }
-    if (entry.openAside) {
-      syncAsideTab(clock.getPeriod());
-      if (document.getElementById("tabAside").style.display !== "none") openSheet("aside");
-      else openSheet("guide");
-    } else {
-      openSheet("guide");
-    }
+    if (entry.openAside) openSheet("species");
+    else openSheet("species");
   }).catch(function () {
-    label.innerHTML = '<b style="color:#e08">无法加载 earth_state.json</b>';
+    label.innerHTML = '<b style="color:#e08">无法加载地球史或物种档案</b>';
   });
 })(typeof window !== "undefined" ? window : global);

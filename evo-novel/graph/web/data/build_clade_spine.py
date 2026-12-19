@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build clade_spine.json: one origin time and one verified local OTT per clade.
 
-The seed roster is SEED_KEYS. Rows are the union of taxon_intros keys, index.json
-taxa (scientific_name / clade / taxon), and clade-lanes.md. Names are resolved
+The seed roster is SEED_KEYS. Rows are the union of taxon_intros keys and
+clade-lanes.md. If the archived novel graph index.json is still present, its
+taxa (scientific_name / clade / taxon) are also unioned. Names are resolved
 with one node scan and, for binomials only, one leaf scan. ott is never invented.
 """
 from __future__ import annotations
@@ -373,17 +374,18 @@ def source_keys() -> set[str]:
     keys = set(intros)
     lanes = parse_lane_cells(LANES_PATH.read_text(encoding="utf-8"))
     keys.update(lanes)
-    index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
-    for node in index.get("nodes") or []:
-        clade = (node.get("clade") or "").strip()
-        if clade:
-            keys.add(clade)
-        sci = (node.get("scientific_name") or "").strip().lower()
-        if sci:
-            keys.add(sci)
-        taxon = node.get("taxon")
-        if isinstance(taxon, str) and taxon.strip():
-            keys.add(taxon.strip().lower())
+    if INDEX_PATH.is_file():
+        index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
+        for node in index.get("nodes") or []:
+            clade = (node.get("clade") or "").strip()
+            if clade:
+                keys.add(clade)
+            sci = (node.get("scientific_name") or "").strip().lower()
+            if sci:
+                keys.add(sci)
+            taxon = node.get("taxon")
+            if isinstance(taxon, str) and taxon.strip():
+                keys.add(taxon.strip().lower())
     return keys
 
 
@@ -675,7 +677,7 @@ def build_rows(con: sqlite3.Connection) -> list[dict]:
 
 def build() -> list[dict]:
     _check_seed()
-    con = sqlite3.connect(f"file:{SQLITE_PATH}?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{SQLITE_PATH}?mode=ro&immutable=1", uri=True)
     try:
         con.execute("PRAGMA query_only=ON")
         rows = build_rows(con)

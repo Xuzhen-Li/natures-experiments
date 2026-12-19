@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Explore product audit: FAIL blocks ship; WARN is Wave B leftover."""
+"""Explore product audit for 天然实验 · Nature's Experiments.
+
+FAIL blocks ship; WARN is leftover intro work.
+"""
 from __future__ import annotations
 
 import json
@@ -14,7 +17,12 @@ ROOT = HERE.parents[3]
 WEB = HERE.parent
 GLOBE = ROOT / "vendor" / "ancient-earth"
 INTROS = ROOT / "vendor" / "OZtree" / "taxon_intros.json"
-INDEX = ROOT / "evo-novel" / "graph" / "index.json"
+SPECIES_DIR = ROOT / "species"
+ATLAS_PATH = HERE / "species_atlas.json"
+PROBLEM_PATH = HERE / "problem_index.json"
+CACHE_PATH = HERE / "oz_static_cache.json"
+SPINE_PATH = HERE / "clade_spine.json"
+EARTH_PATH = HERE / "earth_state.json"
 
 PAGE_SRC = re.compile(
     r"openstax\.org/books/|evolution\.berkeley\.edu/evolution-101|"
@@ -23,6 +31,12 @@ PAGE_SRC = re.compile(
     r"stratigraphy\.org/(chart|news)"
 )
 HAN = re.compile(r"[\u4e00-\u9fff]")
+JSON_FENCE = re.compile(r"```json\n(.*?)```", re.S)
+RETIRED_JSON = (
+    ("index.json", re.compile(r"(?<!problem_)index\.json")),
+    ("outline_v2.json", re.compile(r"outline_v2\.json")),
+    ("story_network.json", re.compile(r"story_network\.json")),
+)
 
 FAIL: list[str] = []
 WARN: list[str] = []
@@ -45,6 +59,29 @@ def read(p: Path) -> str:
     return p.read_text(encoding="utf-8")
 
 
+def load_json(p: Path):
+    if not p.is_file():
+        FAIL.append(f"missing {p.relative_to(ROOT)}")
+        return None
+    try:
+        return json.loads(read(p))
+    except json.JSONDecodeError as e:
+        FAIL.append(f"invalid JSON {p.relative_to(ROOT)}: {e}")
+        return None
+
+
+def parse_dossier(path: Path) -> dict | None:
+    text = read(path)
+    m = JSON_FENCE.search(text)
+    if not m:
+        return None
+    try:
+        rec = json.loads(m.group(1))
+    except json.JSONDecodeError:
+        return None
+    return rec if isinstance(rec, dict) else None
+
+
 def check_chrome() -> None:
     html = read(WEB / "explore.html")
     css = read(WEB / "css" / "explore.css")
@@ -55,11 +92,13 @@ def check_chrome() -> None:
         FAIL.append("explore.html has a search box")
     if 'id="btnSheet"' not in html or ">读<" not in html:
         FAIL.append("bar is missing 读")
-    for tab in ("导读", "本纪", "此类群", "旁白", "来源"):
+    if "天然实验" not in html or "Nature's Experiments" not in html:
+        FAIL.append("explore.html missing 天然实验 · Nature's Experiments brand")
+    for tab in ("物种", "地球史", "遗传学问题"):
         if tab not in html:
             FAIL.append(f"missing sheet tab {tab}")
     if "explore.html" not in idx:
-        FAIL.append("index.html does not point at explore.html")
+        FAIL.append("web/index.html does not point at explore.html")
     if "--sheet-w: 480px" not in css:
         FAIL.append("explore.css --sheet-w is not 480px")
     if "min-height: 44px" not in css:
@@ -79,12 +118,35 @@ def check_chrome() -> None:
             FAIL.append("local.html " + key + " still points at onezoom.org")
 
 
+def check_pages() -> None:
+    root_index = ROOT / "index.html"
+    nojekyll = ROOT / ".nojekyll"
+    if not root_index.is_file():
+        FAIL.append("missing root index.html for GitHub Pages")
+    else:
+        text = read(root_index)
+        if "evo-novel/graph/web/explore.html" not in text:
+            FAIL.append("root index.html does not point at explore.html")
+    if not nojekyll.is_file():
+        FAIL.append("missing .nojekyll for GitHub Pages")
+
+
+def check_retired_refs() -> None:
+    for rel in (WEB / "explore.html", WEB / "js" / "explore-shell.js"):
+        text = read(rel)
+        for name, pat in RETIRED_JSON:
+            if pat.search(text):
+                FAIL.append(f"{rel.relative_to(ROOT)} still references archived {name}")
+
+
 def check_data() -> None:
-    st = json.loads(read(HERE / "earth_state.json"))
-    thick = json.loads(read(HERE / "period_blurbs_thick.json"))
-    eco = json.loads(read(HERE / "period_ecology.json"))
-    intros = json.loads(read(INTROS))["by_name"]
-    idx = json.loads(read(INDEX))
+    st = load_json(EARTH_PATH)
+    thick = load_json(HERE / "period_blurbs_thick.json")
+    eco = load_json(HERE / "period_ecology.json")
+    intros_obj = load_json(INTROS)
+    spine = load_json(SPINE_PATH)
+    if st is None or thick is None or eco is None:
+        return
     periods = st.get("periods") or []
     ids = [p["id"] for p in periods]
     if len(ids) != 27:
@@ -103,28 +165,73 @@ def check_data() -> None:
             FAIL.append(f"texture missing {pid}:{tex}")
         if not p.get("sources"):
             FAIL.append(f"earth_state sources missing {pid}")
-    wave_a = sorted({
-        n["scientific_name"].lower()
-        for n in idx.get("nodes", [])
-        if n.get("scientific_name")
-    })
-    if len(wave_a) < 18:
-        FAIL.append(f"index scientific_name count {len(wave_a)} < 18")
-    unready_a = [k for k in wave_a if k not in intros or not intro_ready(intros[k])]
-    if unready_a:
-        FAIL.append("Wave A not ready: " + ", ".join(unready_a))
-    bad_lab = [
-        k for k in wave_a
-        if k in intros and not (1 <= nzh(intros[k].get("label_zh") or "") <= 8)
-    ]
-    if bad_lab:
-        FAIL.append("Wave A missing short label_zh: " + ", ".join(bad_lab))
-    short_b = sorted(
-        k for k, rec in intros.items()
-        if k not in wave_a and not intro_ready(rec)
-    )
+    if spine is not None and not isinstance(spine, (list, dict)):
+        FAIL.append("clade_spine.json is not a JSON list or object")
+    if intros_obj is None:
+        return
+    intros = intros_obj.get("by_name") or {}
+    short_b = sorted(k for k, rec in intros.items() if not intro_ready(rec))
     if short_b:
         WARN.append(f"Wave B unready intros: {len(short_b)} (do not pad from memory)")
+
+
+def check_species_stack() -> None:
+    atlas = load_json(ATLAS_PATH)
+    problems = load_json(PROBLEM_PATH)
+    cache = load_json(CACHE_PATH)
+    if atlas is None:
+        return
+    species = atlas.get("species") or []
+    if not isinstance(species, list) or len(species) < 4:
+        FAIL.append(f"species_atlas.json species count {len(species) if isinstance(species, list) else 'n/a'} < 4")
+        return
+    if atlas.get("species_count") is not None and atlas.get("species_count") != len(species):
+        FAIL.append("species_atlas.json species_count does not match species list")
+    if problems is not None and not (problems.get("problems") or problems.get("topics")):
+        FAIL.append("problem_index.json has no problems")
+    if cache is not None:
+        for key in ("pinpoints_by_ott", "leaves", "nodes"):
+            if not cache.get(key):
+                FAIL.append(f"oz_static_cache.json missing {key}")
+
+    dossiers: dict[str, Path] = {}
+    if not SPECIES_DIR.is_dir():
+        FAIL.append("missing species/")
+        return
+    for path in sorted(SPECIES_DIR.glob("*.md")):
+        rec = parse_dossier(path)
+        if rec is None:
+            FAIL.append(f"species/{path.name} is not a valid JSON dossier")
+            continue
+        sid = rec.get("species_id")
+        if not sid:
+            FAIL.append(f"species/{path.name} missing species_id")
+            continue
+        dossiers[str(sid)] = path
+
+    matched = 0
+    for row in species:
+        sid = row.get("species_id")
+        src = row.get("source_file") or ""
+        path = ROOT / src if src else dossiers.get(str(sid))
+        if path is None or not path.is_file():
+            FAIL.append(f"no species dossier for atlas {sid}")
+            continue
+        rec = parse_dossier(path)
+        if rec is None:
+            FAIL.append(f"{path.relative_to(ROOT)} is not a valid JSON dossier")
+            continue
+        if rec.get("species_id") != sid:
+            FAIL.append(f"{path.relative_to(ROOT)} species_id {rec.get('species_id')!r} != atlas {sid!r}")
+            continue
+        if rec.get("sci_name") != row.get("sci_name"):
+            FAIL.append(f"{sid} sci_name mismatch between dossier and atlas")
+            continue
+        matched += 1
+    if matched < 4:
+        FAIL.append(f"species/ has {matched} valid dossiers matching species_atlas.json, want >= 4")
+    if len(dossiers) < 4:
+        FAIL.append(f"species/ has {len(dossiers)} parseable dossiers, want >= 4")
 
 
 def check_js_gate() -> None:
@@ -136,49 +243,51 @@ def check_js_gate() -> None:
     shell = read(WEB / "js" / "explore-shell.js")
     if "formatSourceHtml" not in shell:
         FAIL.append("explore-shell.js does not render source links")
+    if 'fetch("data/species_atlas.json")' not in shell:
+        FAIL.append("explore-shell.js does not fetch species_atlas.json")
+    if 'fetch("data/problem_index.json")' not in shell:
+        FAIL.append("explore-shell.js does not fetch problem_index.json")
+
+
+def run_cmd(cmd: list[str], timeout: int = 60) -> None:
+    env = os.environ.copy()
+    env["PYTHONPATH"] = str(ROOT) + os.pathsep + env.get("PYTHONPATH", "")
+    try:
+        r = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, timeout=timeout)
+    except (OSError, subprocess.TimeoutExpired) as e:
+        FAIL.append("test spawn failed: " + " ".join(cmd) + " :: " + str(e))
+        return
+    if r.returncode != 0:
+        tail = (r.stderr or r.stdout or "").strip().splitlines()[-8:]
+        FAIL.append(" ".join(cmd[-2:]) + " failed: " + " | ".join(tail))
 
 
 def run_tests() -> None:
-    cmds = [
-        [sys.executable, "-m", "unittest",
-         "evo-novel.graph.web.data.test_wave_a_intros",
-         "evo-novel.graph.web.data.test_wave_b_batch1",
-         "evo-novel.graph.web.data.test_wave_b_batch2",
-         "evo-novel.graph.web.data.test_wave_b_batch3",
-         "evo-novel.graph.web.data.test_index_tree_hooks",
-         "evo-novel.graph.web.data.test_period_gaps",
-         "evo-novel.graph.web.data.test_textures", "-q"],
-        [sys.executable, str(HERE / "test_clade_spine.py")],
-        [sys.executable, str(HERE / "test_story_network.py")],
-        [sys.executable, str(HERE / "build_story_network.py"), "--check"],
-        [sys.executable, str(HERE / "test_check_outline_v2.py")],
-        [sys.executable, str(HERE / "check_outline_v2.py")],
-        [sys.executable, str(HERE / "build_outline_v2_json.py"), "--check"],
-        ["node", str(HERE / "test_outline_period_stories.js")],
-        [sys.executable, str(HERE / "test_earth_state_layer.py")],
-        [sys.executable, str(HERE / "place_chapters.py"), "--check"],
-        [sys.executable, str(HERE / "test_place_chapters.py")],
-        [sys.executable, str(ROOT / "vendor" / "OZtree" / "localdb" / "test_zh_names.py")],
-        ["node", str(HERE / "test_explore_resolve.js")],
-        ["node", str(WEB / "js" / "explore-shell.test.js")],
-        ["node", str(WEB / "js" / "evo-seams.test.js")],
+    cmds: list[tuple[list[str], int]] = [
+        ([sys.executable, "-m", "unittest",
+          "evo-novel.graph.web.data.test_wave_b_batch1",
+          "evo-novel.graph.web.data.test_wave_b_batch2",
+          "evo-novel.graph.web.data.test_wave_b_batch3",
+          "evo-novel.graph.web.data.test_textures", "-q"], 60),
+        ([sys.executable, str(HERE / "test_clade_spine.py")], 60),
+        ([sys.executable, str(HERE / "build_species_atlas.py"), "--check"], 180),
+        ([sys.executable, str(HERE / "test_species_atlas.py")], 180),
+        ([sys.executable, str(HERE / "test_earth_state_layer.py")], 60),
+        ([sys.executable, str(ROOT / "vendor" / "OZtree" / "localdb" / "test_zh_names.py")], 60),
+        (["node", str(HERE / "test_explore_resolve.js")], 60),
+        (["node", str(WEB / "js" / "explore-shell.test.js")], 60),
+        (["node", str(WEB / "js" / "evo-seams.test.js")], 60),
     ]
-    env = os.environ.copy()
-    env["PYTHONPATH"] = str(ROOT) + os.pathsep + env.get("PYTHONPATH", "")
-    for cmd in cmds:
-        try:
-            r = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, timeout=60)
-        except (OSError, subprocess.TimeoutExpired) as e:
-            FAIL.append("test spawn failed: " + " ".join(cmd) + " :: " + str(e))
-            continue
-        if r.returncode != 0:
-            tail = (r.stderr or r.stdout or "").strip().splitlines()[-8:]
-            FAIL.append(" ".join(cmd[-2:]) + " failed: " + " | ".join(tail))
+    for cmd, timeout in cmds:
+        run_cmd(cmd, timeout=timeout)
 
 
 def main() -> int:
     check_chrome()
+    check_pages()
+    check_retired_refs()
     check_data()
+    check_species_stack()
     check_js_gate()
     run_tests()
     for w in WARN:

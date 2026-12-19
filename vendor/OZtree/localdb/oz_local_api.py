@@ -58,16 +58,39 @@ PIC_OTT = COLNAMES["colnames_images"]["ott"]
 _local = threading.local()
 
 
+def _offline():
+    """True when the process was started with --offline (Handler.offline)."""
+    return bool(getattr(Handler, "offline", False))
+
+
 def db():
     if getattr(_local, "conn", None) is None:
-        c = sqlite3.connect(DB_PATH, timeout=30)
-        c.execute("PRAGMA journal_mode=WAL")
-        c.execute("PRAGMA synchronous=NORMAL")
+        if _offline():
+            # Read-only + immutable: no WAL/SHM writes (macOS iCloud / locked disks).
+            c = sqlite3.connect(
+                f"file:{DB_PATH}?mode=ro&immutable=1", uri=True, timeout=30
+            )
+        else:
+            c = sqlite3.connect(DB_PATH, timeout=30)
+            c.execute("PRAGMA journal_mode=WAL")
+            c.execute("PRAGMA synchronous=NORMAL")
         _local.conn = c
     return _local.conn
 
 
 def init_db():
+    if _offline():
+        # Read-only verify only: never CREATE TABLE / WAL when serving --offline.
+        if not os.path.isfile(DB_PATH):
+            raise FileNotFoundError("offline mode requires existing DB: %s" % DB_PATH)
+        c = sqlite3.connect(
+            f"file:{DB_PATH}?mode=ro&immutable=1", uri=True, timeout=30
+        )
+        try:
+            c.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone()
+        finally:
+            c.close()
+        return
     c = sqlite3.connect(DB_PATH)
     c.executescript(
         """
@@ -268,12 +291,47 @@ def _inject_zh_vernaculars(out, otts):
     out["vernacular_by_ott"] = kept
 
 
+def _pinpoint_otts(path_and_query):
+    """Extract @=<ott> tokens from a pinpoints API path."""
+    path = urllib.parse.urlparse(path_and_query).path
+    if "/pinpoints" not in path:
+        return []
+    otts = []
+    for part in path.split("/"):
+        if part.startswith("@="):
+            raw = part[2:]
+            if raw.isdigit():
+                otts.append(int(raw))
+    return otts
+
+
+def pinpoints_from_db(path_and_query):
+    """Read-only leaf/node lookup for /API/pinpoints.json/@=OTT. None if not a pinpoints path."""
+    otts = _pinpoint_otts(path_and_query)
+    if not otts:
+        return None
+    c = db()
+    results = []
+    for ott in otts:
+        row = c.execute("SELECT id, ott FROM leaf WHERE ott=?", (ott,)).fetchone()
+        if row:
+            results.append({"pinpoint": "@=%d" % ott, "ozid": -int(row[0]), "ott": int(row[1])})
+            continue
+        row = c.execute("SELECT id, ott FROM node WHERE ott=?", (ott,)).fetchone()
+        if row:
+            results.append({"pinpoint": "@=%d" % ott, "ozid": int(row[0]), "ott": int(row[1])})
+    return json.dumps({"lang": "en", "results": results}, ensure_ascii=False)
+
+
 def cached_proxy(path_and_query, offline=False, timeout=30):
     """Verbatim cache for pinpoints/search/image_details keyed by full path+query."""
     c = db()
     row = c.execute("SELECT body FROM http_cache WHERE url=?", (path_and_query,)).fetchone()
     if row:
         return row[0]
+    fallback = pinpoints_from_db(path_and_query)
+    if fallback is not None:
+        return fallback
     if offline:
         return "{}"
     url = "https://www.onezoom.org" + path_and_query
@@ -345,8 +403,9 @@ def main():
     ap.add_argument("--port", type=int, default=8800)
     ap.add_argument("--offline", action="store_true", help="never touch onezoom.org; serve DB only")
     args = ap.parse_args()
-    init_db()
     Handler.offline = args.offline
+    if not args.offline:
+        init_db()
     srv = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     print("OZ local API on http://127.0.0.1:%d  (offline=%s, db=%s)" % (args.port, args.offline, DB_PATH), flush=True)
     srv.serve_forever()

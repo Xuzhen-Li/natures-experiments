@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** Spine origins and destination OTTs for explore-resolve.js. */
+/** Spine origins, atlas OTTs, and control reverse lookup for explore-resolve.js. */
 var assert = require("assert");
 var fs = require("fs");
 var path = require("path");
@@ -19,13 +19,22 @@ var src = fs.readFileSync(RESOLVE, "utf8");
 var shell = fs.readFileSync(SHELL, "utf8");
 assert.ok(shell.indexOf('fetch("data/clade_spine.json")') >= 0, "shell fetches clade_spine.json");
 assert.ok(shell.indexOf("loadCladeSpine") >= 0, "shell loads the spine");
+assert.ok(shell.indexOf('fetch("data/species_atlas.json")') >= 0, "shell fetches species_atlas.json");
+assert.ok(shell.indexOf('fetch("data/problem_index.json")') >= 0, "shell fetches problem_index.json");
+assert.ok(shell.indexOf('fetch("data/earth_state.json")') >= 0, "shell fetches earth_state.json");
+assert.ok(shell.indexOf("../index.json") < 0, "shell no longer fetches index.json");
+assert.ok(shell.indexOf("outline_v2.json") < 0, "shell no longer fetches outline_v2.json");
+assert.ok(shell.indexOf("story_network.json") < 0, "shell no longer fetches story_network.json");
 
 var spine = JSON.parse(fs.readFileSync(path.join(HERE, "clade_spine.json"), "utf8"));
 var earth = JSON.parse(fs.readFileSync(path.join(HERE, "earth_state.json"), "utf8"));
 var intros = JSON.parse(fs.readFileSync(path.join(ROOT, "vendor", "OZtree", "taxon_intros.json"), "utf8"));
-var index = JSON.parse(fs.readFileSync(path.join(ROOT, "evo-novel", "graph", "index.json"), "utf8"));
+var atlas = JSON.parse(fs.readFileSync(path.join(HERE, "species_atlas.json"), "utf8"));
+var problems = JSON.parse(fs.readFileSync(path.join(HERE, "problem_index.json"), "utf8"));
 var periods = earth.periods;
 R.loadCladeSpine(spine);
+R.loadSpeciesAtlas(atlas);
+R.loadProblemIndex(problems);
 
 function row(key) {
   for (var i = 0; i < spine.length; i++) {
@@ -83,7 +92,7 @@ function assertDests(periodId, introPack, nodes) {
 }
 
 periods.forEach(function (p) {
-  assertDests(p.id, intros, index.nodes || []);
+  assertDests(p.id, intros, []);
 });
 
 var GATE_EN = "Textbooks treat the tree as a revisable hypothesis and this explorer draws living tips only, never extinct side branches as missing limbs on the spiral. Claims stay on an OpenStax chapter page rather than a site homepage. A stub without enough English words must not pass the science gate.";
@@ -107,7 +116,7 @@ assert.strictEqual(fungiChips.length, 1);
 assert.strictEqual(fungiChips[0].ott, 352914);
 assert.strictEqual(fungiChips[0].pinpoint, null, "stale pinpoint is not used");
 
-var atlas = R.assembleAtlasHtml({
+var atlasHtml = R.assembleAtlasHtml({
   periods: [{
     id: "triassic",
     name_zh: "三叠纪",
@@ -121,9 +130,40 @@ var atlas = R.assembleAtlasHtml({
   nodes: [],
   thick: {}
 });
-assert.ok(atlas.indexOf("恐龙兴起") >= 0, "null-ott name text stays");
-assert.ok(atlas.indexOf('data-fly-name="dinosauria"') < 0, "spine ott null is not a fly link");
-assert.ok(atlas.indexOf('data-fly-name="fungi"') >= 0, "spine ott name is a fly link");
-assert.ok(atlas.indexOf('data-period="triassic"') >= 0, "period name still links");
+assert.ok(atlasHtml.indexOf("恐龙兴起") >= 0, "null-ott name text stays");
+assert.ok(atlasHtml.indexOf('data-fly-name="dinosauria"') < 0, "spine ott null is not a fly link");
+assert.ok(atlasHtml.indexOf('data-fly-name="fungi"') >= 0, "spine ott name is a fly link");
+assert.ok(atlasHtml.indexOf('data-period="triassic"') >= 0, "period name still links");
+
+assert.strictEqual(atlas.species.length, 4);
+assert.strictEqual(R.speciesByOtt(768674).sci_name, "Giraffa camelopardalis");
+assert.strictEqual(R.speciesByOtt(47947).common_zh, "百岁兰");
+assert.strictEqual(R.speciesByOtt(566397).intake_type, "emerging_model");
+assert.strictEqual(R.speciesByOtt(116307).solved_mechanisms.length, 0);
+assert.strictEqual(R.speciesById("giraffe").oz_ott, 768674);
+
+var okapiHits = R.controlsForOtt(207426);
+assert.ok(okapiHits.length >= 1, "okapi reverse lookup");
+assert.strictEqual(okapiHits[0].role, "close");
+assert.strictEqual(okapiHits[0].focal_id, "giraffa-camelopardalis");
+var pogonaHits = R.controlsForOtt(913382);
+assert.ok(pogonaHits.some(function (h) { return h.focal_id === "moloch-horridus" && h.role === "close"; }));
+var phrynoHits = R.controlsForOtt(671419);
+assert.ok(phrynoHits.some(function (h) { return h.focal_id === "moloch-horridus" && h.role === "distant"; }));
+
+assert.strictEqual(R.flyLinkBlocked({ name: "Giraffa camelopardalis", ott: 768674 }), false, "atlas ott stays flyable");
+assert.strictEqual(R.flyLinkBlocked({ name: "Okapia johnstoni", ott: 207426 }), false, "control ott stays flyable");
+assert.strictEqual(R.flyLinkBlocked({ name: "dinosauria" }), true, "null spine ott still blocked");
+
+var neo = R.atlasDestinationsForPeriod("neogene", 0);
+assert.ok(neo.some(function (d) { return d.ott === 768674 && d.pinpoint === "@=768674"; }), "giraffe neogene dest");
+assert.strictEqual(R.speciesForPeriod("cambrian")[0].species_id, "turritopsis-dohrnii");
+assert.strictEqual(problems.problems.length, 18);
+assert.strictEqual(R.problemById("desiccation_tolerance").count, 2);
+assert.strictEqual(R.speciesMatchingFilter("emerging_model", "regeneration")[0].common_zh, "灯塔水母");
+
+var catalog = R.buildNavCatalog(periods, intros, []);
+var linked = R.linkifyNav("新近纪的长颈鹿值得一看。", catalog);
+assert.ok(linked.indexOf("data-fly-ott=\"768674\"") >= 0, "atlas common name flies");
 
 console.log("ok — explore-resolve spine origins");

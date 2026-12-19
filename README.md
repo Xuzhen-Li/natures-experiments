@@ -1,85 +1,65 @@
-# Evolution Novel — 进化小说项目 / Evolution Novel Project
+# 天然实验 · Nature's Experiments
 
-> **现网产品：科学探索** — [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)（OneZoom × 小地球）。网状选线小说是库存图层。线性连载是写作管线。
-> **English Summary:** Live reader is a science explorer (`explore.html`). Writing pipeline + OA library remain; the open-world novel is inventory, not the nav.
+生命树 × 地球史 × 遗传学研究对象选材引擎（深化版动植物世界）。
 
-## 目标
+单页入口把 OneZoom 生命树、可旋转古地球和 27 纪时间条放在一起。表层是大众能读进去的深度自然观察；深层是物种底账、近缘/趋同对照，以及按成熟度筛选的遗传学选材问题。
 
-- 现网产品是科学探索页（OneZoom 生命树 × 小地球）；小说是旁白
-- 用科学门禁保证科普深度；信源用合法 OA / 公版书 + 分级科普站
-- Auto 执行写作；Fable 5 负责设计规格
+## 在线演示
 
-## 状态
+GitHub Pages：<https://Xuzhen-Li.github.io/natures-experiments/>
 
-- 定稿 ch002–ch006；下一章 ch007；ch001 仍是蓝图
-- ~1000 章大纲已建（remap 基底）
-- **探索壳已落地**（`explore.html` · OneZoom × 小地球）；网状小说图层仍是库存
-- 合法书库索引 + 科普网站索引已建（`references/`）
+线上是**零后端混合交互**：仓库内预烘焙 JSON（`species_atlas.json`、`problem_index.json`、`oz_static_cache.json`）覆盖已收录物种、对照组与生命树主干；自由探索其余约 220 万物种时，浏览器回源 OneZoom 公开 API（`https://www.onezoom.org/API`）。页面不依赖本机 Python 服务。
 
-## 打开探索页
+本机完整离线（含本地缩略图与 `oz.sqlite`）见下方「本地开发与离线」。
+
+## 已核验物种档案
+
+四份档案均已对照本地 OneZoom 库与开放文献写成。成熟度三档：`classic_solved`（极端表型已有可引用机制论文）、`emerging_model`（基因组已有、机制未闭合）、`understudied_experiment`（表型清楚、比较基因组明显不足）。
+
+| 物种 | 档案 | OTT | 成熟度 | 关键对照 |
+|------|------|-----|--------|----------|
+| 长颈鹿 *Giraffa camelopardalis* | [`species/giraffe.md`](species/giraffe.md) | 768674 | `classic_solved` | 近缘阴性：霍加狓 *Okapia johnstoni*（207426）；远缘趋同：鸵鸟 *Struthio camelus*（647692） |
+| 百岁兰 *Welwitschia mirabilis* | [`species/welwitschia-mirabilis.md`](species/welwitschia-mirabilis.md) | 47947 | `classic_solved` | 近缘阴性：小叶买麻藤 *Gnetum montanum*（673440）、草麻黄 *Ephedra sinica*（332582） |
+| 灯塔水母 *Turritopsis dohrnii* | [`species/turritopsis-dohrnii.md`](species/turritopsis-dohrnii.md) | 566397 | `emerging_model` | 近缘对照：*Turritopsis rubra*（975495）；远缘再生对照：水螅 *Hydra vulgaris*（111442） |
+| 澳洲棘蜥 *Moloch horridus* | [`species/moloch-horridus.md`](species/moloch-horridus.md) | 116307 | `understudied_experiment` | 近缘阴性：鬃狮蜥 *Pogona vitticeps*（913382）；趋同：角蜥 *Phrynosoma cornutum*（968168） |
+
+编译进页面的机器数据由档案生成：
+
+```bash
+python3 evo-novel/graph/web/data/build_species_atlas.py
+python3 evo-novel/graph/web/data/audit_explore.py
+```
+
+## 本地开发与离线
+
+需要本机已有 OneZoom 本地镜像。`oz.sqlite`（约 561 MB）和缩略图目录 `vendor/OZtree/static/FinalOutputs/img/`（约 517 MB）只留在本机，已由 `.gitignore` 排除，不进 git。重建方法见 [`vendor/OZtree/localdb/README.md`](vendor/OZtree/localdb/README.md)。
 
 ```bash
 python3 serve_evo.py --port 8790 --offline
 # http://127.0.0.1:8790/evo-novel/graph/web/explore.html
 ```
 
-不要用裸 `python3 -m http.server` 开树（没有 `/API` 就没有缩略图）。
+`--offline` 以只读、`immutable=1` 打开 `oz.sqlite`，不写库、不访问 onezoom.org。不要用裸 `python3 -m http.server` 代替本机离线服务：没有 `/API` 时，本机树拿不到本地元数据。
 
-## 关键入口
+## 目录
 
-| 入口 | 路径 |
+| 路径 | 内容 |
 |------|------|
-| 现网阅读壳 | [research/fable5-science-first-shell.md](research/fable5-science-first-shell.md) · [explore.html](evo-novel/graph/web/explore.html) |
-| 开放世界策略（库存） | [00-open-world-strategy.md](00-open-world-strategy.md) |
-| 网状设计（Fable 5） | [research/fable5-network-tree-design.md](research/fable5-network-tree-design.md) |
-| 见闻：游戏无限地图 ↔ 选线（只偷规则） | [../../ai-use-note/tools/godot-idle-pixel-workflow.md](../../ai-use-note/tools/godot-idle-pixel-workflow.md) §7.1 |
-| 线性工作流设计 | [research/fable5-workflow-design.md](research/fable5-workflow-design.md) |
-| 编排铁律 | [AGENTS.md](AGENTS.md) |
-| 合法书库 | [references/oa-library.md](references/oa-library.md) |
-| 科普网站 | [references/biology-sites.md](references/biology-sites.md) |
-| 章表大纲 | [evo-novel/outline/00-series-outline.md](evo-novel/outline/00-series-outline.md) |
+| [`species/`](species/) | 四份已核验物种档案（Markdown 真源） |
+| [`evo-novel/graph/web/`](evo-novel/graph/web/) | 现网探索页、编译脚本与预烘焙 JSON |
+| [`research/rethink-2026/`](research/rethink-2026/) | 2026 产品重构设计、Schema 与样板过程稿 |
+| [`archive/novel-era/`](archive/novel-era/) | 旧小说连载与 v2 大纲封存（零删除迁入） |
+| [`vendor/OZtree/`](vendor/OZtree/) | OneZoom 客户端与本地 API 镜像 |
+| [`vendor/ancient-earth/`](vendor/ancient-earth/) | 古地球仪 |
 
-触发：「写下一章」→ 线性循环；「按网状方案落地」→ graph 层已在，作库存。
+根目录 [`index.html`](index.html) 跳转到探索页。
 
-## 运行方式
+## 归属与许可
 
-- 纯 Markdown + Cursor/Claude agent。无 Python 小说引擎。
-- 书籍：只下载公版 / OA；OpenStax PDF 请用浏览器从官网保存（见 `references/fetch-oa-books.sh`）。
+本仓库把第三方数据与可视化嵌进探索页，使用范围受原许可约束。
 
-## 项目结构
+- **OneZoom**（生命树客户端、拓扑与元数据）：见 [`vendor/OZtree/OneZoom_License_V1.pdf`](vendor/OZtree/OneZoom_License_V1.pdf)。许可限定为**非商业 / 科学用途**。公开站点 <https://www.onezoom.org>。
+- **IUCN Red List** 受威胁等级：经 OneZoom 元数据进入本地库与页面展示，按 IUCN **非商业**条款使用。来源 <https://www.iucnredlist.org>。
+- **Ancient Earth** 古地球仪：© Ian Webster。古地理重建：C.R. Scotese / PALEOMAP。见 [`vendor/ancient-earth/`](vendor/ancient-earth/)。
 
-| 目录 | 大小 | 内容 |
-|------|------|------|
-| `evo-novel/` | ~98M | 正文、bible、truth、outline、chapters、graph web 阅读壳 |
-| `vendor/OZtree/` | ~2.2G | **OneZoom 本地全量镜像**（客户端 + 拓扑 + 元数据库 + 缩略图），见下 |
-| `agents/` / `workflows/` / `prompts/` | 小 | 自动连载技能包 |
-| `research/` | 小 | Fable 5 设计 + 外部参考 |
-| `references/` | ~123M | OA 书库、科普站、写作书单（PDF 不进 git） |
-| `analysis/` / `notes/` / `templates/` | 小 | 拆书与写作资产 |
-
-## OneZoom 本地镜像（可完全离线）
-
-生命之树阅读体验直接复刻 OneZoom，并本地化了它的**全量数据库**，作为后续大改的基座。
-
-- **开发日志 / 运行说明**：[vendor/OZtree/localdb/README.md](vendor/OZtree/localdb/README.md)
-- **打开产品**：仓库根 `python3 serve_evo.py --port 8790 --offline` → `explore.html`（静态 + `/API`）
-- **仅调试树**：`cd vendor/OZtree/localdb && CRAWL=0 bash start_local.sh` → <http://127.0.0.1:8799/local.html>（不是产品入口）
-- **数据规模**：2.21M 节点 + 2.228M 叶子（连续无缺口）、俗名/IUCN/图片记录齐全、77,777 张缩略图，`oz.sqlite` ~560MB。
-- **git 策略**：代码进版本；巨型可重建产物（`oz.sqlite`、`static/FinalOutputs/img/`、`node_modules/`、`backups/`）按 `.gitignore` 排除，用脚本重建。
-
-## 下一步
-
-1. 本机运行 `bash references/fetch-oa-books.sh`，并浏览器下载 OpenStax Biology 2e PDF
-2. 网状 graph 层已在，作库存
-3. ch003 / ch004 已定稿；下一章是 ch007
-4. 平台选择与首发（可选）
-5. （可选）宣传试片已退役：[`evo-novel/graph/web/attic/promo-scroll-world/`](evo-novel/graph/web/attic/promo-scroll-world/)（retired 2026-08-21）
-
-## 最近整理
-
-- 2026-08-13 网状设计附录：游戏无限地图只对齐 tile 规则，不引入 FrameRonin（见闻 [godot-idle-pixel-workflow.md](../../ai-use-note/tools/godot-idle-pixel-workflow.md)）
-- 2026-08-21 死页面归档 `evo-novel/graph/web/attic/`（`app.html` / `timeline.html` / promo-scroll-world）
-- 2026-08-12 scroll-world 试片壳（现 `attic/promo-scroll-world/`；付费素材未生成）
-- 2026-07-22 **OneZoom 本地全量镜像完成并完全离线**（数据 560MB + 图片 0.53GB）；git 存档点 `03eff0c`；生成压缩备份；清理垃圾（历史 tree 版本 141→6、日志/fixture/Finder 副本）。详见 [vendor/OZtree/localdb/README.md](vendor/OZtree/localdb/README.md)。
-- 2026-07-17 开放世界策略锁定；OA/科普索引；网状树设计；线性技能包 + Ch.002 dry-run；~1000 章大纲
-- 2026-07-13 从 `novel_writing/` 迁入 `projects/evolution-novel/`
+物种档案中的论文主张以各档引用的开放全文、PubMed 摘要或数据库字段为准；未核对处标 `[待确认]`，开放设想标 `[推测]`。

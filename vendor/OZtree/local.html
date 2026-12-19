@@ -111,55 +111,605 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
   <script src="OZprivate/rawJS/OZTreeModule/dist/OZui.36473f52bf88faff097f.js"></script>
 
   <script>
-  // Point the engine at OneZoom's live data + metadata API (tree version 29194525).
-  // Copied verbatim from https://www.onezoom.org/life so data & styling match exactly.
+  // Dual-mode metadata API (tree version 29194525):
+  //   local  — serve_evo.py /API + oz.sqlite, IMAGES_LOCAL=true
+  //   hybrid — GitHub Pages / static server: oz_static_cache.json, then onezoom.org
+  // Engine transport is window.jQuery.ajax (XHR). This page also uses fetch.
   var OZ_VER = 29194525;
-  // Metadata API (names / pic IDs / vernaculars):
-  //   - Prefer same-origin /API (serve_evo.py on :8790 — static + API in one process)
-  //   - Classic split stack: static :8799 + oz_local_api.py :8800
-  //   - ?oz_api=http://host:port/API overrides
-  var OZ_API = (function () {
+  var OZ_REMOTE_API = "https://www.onezoom.org/API";
+  var LOCAL_API_BASE = (function () {
     try {
-      var q = new URLSearchParams(location.search || "");
-      var override = q.get("oz_api");
-      if (override) return override.replace(/\/$/, "");
-    } catch (e) { /* ignore */ }
-    if (location.port === "8799") return "http://127.0.0.1:8800/API";
-    return location.origin + "/API";
-  })();
-  // Thumbnails under this page dir (static/FinalOutputs/img/). Same-origin when
-  // served via serve_evo.py / :8790 or OZtree :8799.
-  var IMAGES_LOCAL = true;
-  var OZ_DIR = (function () {
-    try {
-      return location.href.replace(/[^\/]*$/, "").replace(/\/$/, "");
-    } catch (e) { return ""; }
-  })();
-  var IMG_BASE = IMAGES_LOCAL ? (OZ_DIR || "http://127.0.0.1:8799") : "https://www.onezoom.org";
-  window.server_urls = {
-    data_path_pics: function (src, src_id, preferred_px, square) {
-      if (src === 'static') {
-        return IMAGES_LOCAL
-          ? (IMG_BASE + "/static/images/" + src_id)
-          : (IMG_BASE + "/OZtree/static/images/" + src_id);
-      }
-      return IMG_BASE + "/static/FinalOutputs/img/" + src + "/" +
-             src_id.toString().slice(-3) + "/" + src_id + ".jpg";
-    },
-    node_details_api:  OZ_API + "/node_details.json",
-    pinpoints_api:     OZ_API + "/pinpoints.json",
-    search_api:        OZ_API + "/search_node.json",
-    search_sponsor_api:"linkouts.stub.json",
-    image_details_api: OZ_API + "/image_details.json",
-    update_visit_count_api: OZ_API + "/update_visit_count.json",
-    tour_list_api:     "linkouts.stub.json",
-    tour_search_api:   "linkouts.stub.json",
-    static_data_url_func: function (data_name) {
-      var tmpl = 'static/FinalOutputs/data/BASEBASE_' + OZ_VER + '.EXTEXT';
-      var p = data_name.split(".", 2);
-      return tmpl.replace("BASEBASE", p[0]).replace("EXTEXT", p[1]);
+      return new URL("../../API", location.href).href.replace(/\/$/, "");
+    } catch (e) {
+      return (location.origin || "") + "/API";
     }
+  })();
+  var OZ_CACHE_URL = (function () {
+    try {
+      return new URL("../../evo-novel/graph/web/data/oz_static_cache.json", location.href).href;
+    } catch (e) {
+      return "../../evo-novel/graph/web/data/oz_static_cache.json";
+    }
+  })();
+  var OZ_COLNAMES = {
+    colnames_leaves: {name: 3, price: 5, popularity: 2, extinction_date: 4, ott: 1, id: 0},
+    colnames_images: {rating: 3, src_id: 1, ott: 0, src: 2},
+    colnames_nodes: {"{pic}8": 21, iucnDD: 6, id: 0, iucnCR: 11, iucnEN: 10, iucnVU: 9,
+      "{pic}1": 14, "{pic}2": 15, "{pic}3": 16, "{pic}4": 17, "{pic}5": 18, "{pic}6": 19,
+      "{pic}7": 20, iucnEX: 13, ott: 1, iucnEW: 12, iucnNT: 8, name: 4,
+      age: 3, popularity: 2, iucnNE: 5, iucnLC: 7},
+    colnames_reservations: {verified_kind: 1, verified_more_info: 3, verified_url: 4,
+      verified_name: 2, OTT_ID: 0}
   };
+
+  var nativeFetch = window.fetch.bind(window);
+  var OZ_API = LOCAL_API_BASE;
+  var IMAGES_LOCAL = true;
+  var API_MODE = "local";
+  var OZ_HYBRID_API = LOCAL_API_BASE;
+  var hybridCache = {
+    version: 1,
+    pinpoints_by_ott: {},
+    leaves: {},
+    nodes: {},
+    vernacular_by_ott: [],
+    vernacular_by_name: [],
+    leafIucn: [],
+    leafPic: [],
+    reservations: [],
+    tours_by_ott: []
+  };
+  var hybridReady = Promise.resolve();
+
+  function queryParam(name) {
+    try { return new URLSearchParams(location.search || "").get(name); }
+    catch (e) { return null; }
+  }
+
+  function resolveLocalApiBase() {
+    var override = queryParam("oz_api");
+    if (override) return String(override).replace(/\/$/, "");
+    if (location.port === "8799") return "http://127.0.0.1:8800/API";
+    return LOCAL_API_BASE;
+  }
+
+  function probeLocalApi(base) {
+    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 800);
+    var opts = { cache: "no-store" };
+    if (ctrl) opts.signal = ctrl.signal;
+    return nativeFetch(base + "/node_details.json?leaf_ids=1", opts).then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) return false;
+      return r.json().then(function (j) {
+        return !!(j && (j.leaves || j.nodes || j.colnames_leaves));
+      }).catch(function () { return false; });
+    }).catch(function () {
+      clearTimeout(timer);
+      return false;
+    });
+  }
+
+  function detectApiMode() {
+    var forced = (queryParam("api") || "").toLowerCase();
+    if (forced === "local" || forced === "hybrid") return Promise.resolve(forced);
+    return probeLocalApi(resolveLocalApiBase()).then(function (ok) {
+      return ok ? "local" : "hybrid";
+    });
+  }
+
+  function notifyApiMode(mode) {
+    API_MODE = mode;
+    if (window.EvoTree) window.EvoTree.apiMode = mode;
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: "evo-tree-mode", mode: mode }, "*");
+      }
+    } catch (e) { /* cross-origin */ }
+  }
+
+  function emptyDetails() {
+    return {
+      colnames_leaves: OZ_COLNAMES.colnames_leaves,
+      colnames_images: OZ_COLNAMES.colnames_images,
+      colnames_nodes: OZ_COLNAMES.colnames_nodes,
+      colnames_reservations: OZ_COLNAMES.colnames_reservations,
+      lang: "en",
+      nodes: [],
+      leaves: [],
+      vernacular_by_ott: [],
+      vernacular_by_name: [],
+      leafIucn: [],
+      leafPic: [],
+      reservations: [],
+      tours_by_ott: []
+    };
+  }
+
+  function asDetailPayload(entry, kind) {
+    if (entry == null) return null;
+    if (Array.isArray(entry)) {
+      var rowWrap = emptyDetails();
+      if (kind === "leaf") rowWrap.leaves = [entry];
+      else rowWrap.nodes = [entry];
+      return rowWrap;
+    }
+    if (typeof entry !== "object") return null;
+    if (entry.leaves || entry.nodes || entry.colnames_leaves || entry.vernacular_by_ott) {
+      return entry;
+    }
+    if (Array.isArray(entry.row)) {
+      var wrapped = emptyDetails();
+      if (kind === "leaf") wrapped.leaves = [entry.row];
+      else wrapped.nodes = [entry.row];
+      if (entry.vernacular_by_ott) wrapped.vernacular_by_ott = entry.vernacular_by_ott;
+      if (entry.leafPic) wrapped.leafPic = entry.leafPic;
+      if (entry.leafIucn) wrapped.leafIucn = entry.leafIucn;
+      return wrapped;
+    }
+    return null;
+  }
+
+  function rowId(row) {
+    return row && row.length ? String(row[0]) : "";
+  }
+
+  function mergeDetailPayloads(parts) {
+    var out = emptyDetails();
+    var seenN = {}, seenL = {}, seenV = {}, seenI = {}, seenP = {}, seenR = {}, seenT = {}, seenVN = {};
+    var cachedVernOtts = {};
+    (parts || []).forEach(function (part, idx) {
+      if (!part) return;
+      if (part.colnames_leaves) out.colnames_leaves = part.colnames_leaves;
+      if (part.colnames_nodes) out.colnames_nodes = part.colnames_nodes;
+      if (part.colnames_images) out.colnames_images = part.colnames_images;
+      if (part.colnames_reservations) out.colnames_reservations = part.colnames_reservations;
+      if (part.lang) out.lang = part.lang;
+      (part.nodes || []).forEach(function (row) {
+        var id = rowId(row);
+        if (!id || seenN[id]) return;
+        seenN[id] = 1;
+        out.nodes.push(row);
+      });
+      (part.leaves || []).forEach(function (row) {
+        var id = rowId(row);
+        if (!id || seenL[id]) return;
+        seenL[id] = 1;
+        out.leaves.push(row);
+      });
+      (part.vernacular_by_ott || []).forEach(function (row) {
+        var ott = String(row[0]);
+        var key = ott + "\t" + String(row[1]);
+        if (idx === 0) cachedVernOtts[ott] = 1;
+        if (idx > 0 && cachedVernOtts[ott]) return;
+        if (seenV[key]) return;
+        seenV[key] = 1;
+        out.vernacular_by_ott.push(row);
+      });
+      (part.vernacular_by_name || []).forEach(function (row) {
+        var key = String(row[0]) + "\t" + String(row[1]);
+        if (seenVN[key]) return;
+        seenVN[key] = 1;
+        out.vernacular_by_name.push(row);
+      });
+      (part.leafIucn || []).forEach(function (row) {
+        var key = String(row[0]);
+        if (seenI[key]) return;
+        seenI[key] = 1;
+        out.leafIucn.push(row);
+      });
+      (part.leafPic || []).forEach(function (row) {
+        var key = String(row[0]);
+        if (seenP[key]) return;
+        seenP[key] = 1;
+        out.leafPic.push(row);
+      });
+      (part.reservations || []).forEach(function (row) {
+        var key = String(row[0]);
+        if (seenR[key]) return;
+        seenR[key] = 1;
+        out.reservations.push(row);
+      });
+      (part.tours_by_ott || []).forEach(function (row) {
+        var key = String(row[0]);
+        if (seenT[key]) return;
+        seenT[key] = 1;
+        out.tours_by_ott.push(row);
+      });
+    });
+    return out;
+  }
+
+  function parseIdList(raw) {
+    return String(raw || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+  }
+
+  function ottsFromDetailRows(nodes, leaves) {
+    var otts = {};
+    (leaves || []).forEach(function (row) {
+      if (row && row[1] != null) otts[String(row[1])] = 1;
+    });
+    (nodes || []).forEach(function (row) {
+      if (row && row[1] != null) otts[String(row[1])] = 1;
+      for (var i = 14; i <= 21; i++) {
+        if (row && row[i]) otts[String(row[i])] = 1;
+      }
+    });
+    return otts;
+  }
+
+  function filterRowsByOtt(rows, otts) {
+    return (rows || []).filter(function (row) {
+      return row && otts[String(row[0])];
+    });
+  }
+
+  function attachCacheSideTables(payload) {
+    var otts = ottsFromDetailRows(payload.nodes, payload.leaves);
+    payload.vernacular_by_ott = filterRowsByOtt(hybridCache.vernacular_by_ott, otts);
+    payload.leafIucn = filterRowsByOtt(hybridCache.leafIucn, otts);
+    payload.leafPic = filterRowsByOtt(hybridCache.leafPic, otts);
+    payload.reservations = filterRowsByOtt(hybridCache.reservations, otts);
+    payload.tours_by_ott = filterRowsByOtt(hybridCache.tours_by_ott, otts);
+    if (hybridCache.vernacular_by_name && hybridCache.vernacular_by_name.length) {
+      var names = {};
+      (payload.nodes || []).forEach(function (row) { if (row && row[4]) names[String(row[4])] = 1; });
+      (payload.leaves || []).forEach(function (row) { if (row && row[3]) names[String(row[3])] = 1; });
+      payload.vernacular_by_name = (hybridCache.vernacular_by_name || []).filter(function (row) {
+        return row && names[String(row[0])];
+      });
+    }
+    return payload;
+  }
+
+  function readNodeDetailIds(url, body) {
+    var nodeIds = [], leafIds = [];
+    try {
+      var u = new URL(url, location.href);
+      if (u.searchParams.get("node_ids") != null) nodeIds = parseIdList(u.searchParams.get("node_ids"));
+      if (u.searchParams.get("leaf_ids") != null) leafIds = parseIdList(u.searchParams.get("leaf_ids"));
+    } catch (e) { /* ignore */ }
+    if (body) {
+      try {
+        var params = new URLSearchParams(typeof body === "string" ? body : String(body));
+        if (params.get("node_ids") != null) nodeIds = parseIdList(params.get("node_ids"));
+        if (params.get("leaf_ids") != null) leafIds = parseIdList(params.get("leaf_ids"));
+      } catch (e2) { /* ignore */ }
+    }
+    return { node_ids: nodeIds, leaf_ids: leafIds };
+  }
+
+  function ottFromPinpoint(pp) {
+    if (pp == null || pp === "") return null;
+    var s = String(pp);
+    if (/^\d+$/.test(s)) return s;
+    var m = s.match(/@=([0-9]+)/) || s.match(/=([0-9]+)\s*$/);
+    return m ? m[1] : null;
+  }
+
+  function pinpointsFromRequest(url) {
+    var out = [];
+    try {
+      var u = new URL(url, location.href);
+      var path = u.pathname || "";
+      var marker = "/pinpoints.json/";
+      var idx = path.indexOf(marker);
+      if (idx < 0) {
+        marker = "/pinpoints/";
+        idx = path.indexOf(marker);
+      }
+      if (idx >= 0) {
+        path.slice(idx + marker.length).split("/").forEach(function (seg) {
+          if (!seg) return;
+          try { out.push(decodeURIComponent(seg)); }
+          catch (e) { out.push(seg); }
+        });
+      }
+      var ott = u.searchParams.get("ott");
+      var otts = u.searchParams.get("otts");
+      if (ott) out.push(String(ott));
+      if (otts) parseIdList(otts).forEach(function (x) { out.push(x); });
+    } catch (e2) { /* ignore */ }
+    return out;
+  }
+
+  function cachedPinpointResponse(pps) {
+    if (!pps.length) return { lang: "en", results: [] };
+    var results = [];
+    for (var i = 0; i < pps.length; i++) {
+      var ott = ottFromPinpoint(pps[i]);
+      if (!ott) return null;
+      var hit = hybridCache.pinpoints_by_ott && hybridCache.pinpoints_by_ott[ott];
+      if (!hit) return null;
+      var row = null;
+      if (hit.results && hit.results.length) row = hit.results[0];
+      else if (hit.ozid || hit.ott) row = hit;
+      if (!row) return null;
+      var cloned = {};
+      Object.keys(row).forEach(function (k) { cloned[k] = row[k]; });
+      cloned.pinpoint = pps[i];
+      if (cloned.ott == null) cloned.ott = parseInt(ott, 10);
+      results.push(cloned);
+    }
+    return { lang: "en", results: results };
+  }
+
+  function hybridPathAfterApi(url) {
+    try {
+      var u = new URL(url, location.href);
+      var bases = [OZ_HYBRID_API, LOCAL_API_BASE, resolveLocalApiBase()];
+      for (var i = 0; i < bases.length; i++) {
+        var b = bases[i];
+        if (!b) continue;
+        if (u.href.indexOf(b) === 0) return u.href.slice(b.length) || "/";
+      }
+      var p = u.pathname || "";
+      var at = p.indexOf("/API/");
+      if (at >= 0) return p.slice(at + 4) + (u.search || "");
+    } catch (e) { /* ignore */ }
+    return null;
+  }
+
+  function isHybridApiUrl(url) {
+    if (!url) return false;
+    try {
+      var abs = new URL(url, location.href).href;
+      var bases = [OZ_HYBRID_API, LOCAL_API_BASE];
+      for (var i = 0; i < bases.length; i++) {
+        if (bases[i] && abs.indexOf(bases[i]) === 0) return true;
+      }
+    } catch (e) { /* ignore */ }
+    return false;
+  }
+
+  function remoteApiUrl(url) {
+    var rest = hybridPathAfterApi(url);
+    if (rest == null) return OZ_REMOTE_API;
+    if (rest.charAt(0) !== "/") rest = "/" + rest;
+    return OZ_REMOTE_API + rest;
+  }
+
+  function jsonResponse(obj, status) {
+    return {
+      status: status || 200,
+      body: JSON.stringify(obj),
+      contentType: "application/json; charset=utf-8"
+    };
+  }
+
+  function fetchRemoteJson(url, method, body) {
+    var opts = { method: method || "GET", cache: "no-store" };
+    if (opts.method !== "GET" && opts.method !== "HEAD" && body != null) {
+      opts.headers = { "Content-Type": "application/x-www-form-urlencoded" };
+      opts.body = typeof body === "string" ? body : String(body);
+    }
+    return nativeFetch(url, opts).then(function (r) {
+      if (!r.ok) throw new Error("remote " + r.status);
+      return r.json();
+    });
+  }
+
+  function fulfillNodeDetails(url, method, body) {
+    var ids = readNodeDetailIds(url, body);
+    var cachedParts = [];
+    var missLeaves = [];
+    var missNodes = [];
+    ids.leaf_ids.forEach(function (id) {
+      var hit = hybridCache.leaves && hybridCache.leaves[id];
+      var payload = asDetailPayload(hit, "leaf");
+      if (payload) cachedParts.push(payload);
+      else missLeaves.push(id);
+    });
+    ids.node_ids.forEach(function (id) {
+      var hit = hybridCache.nodes && hybridCache.nodes[id];
+      var payload = asDetailPayload(hit, "node");
+      if (payload) cachedParts.push(payload);
+      else missNodes.push(id);
+    });
+    var cachedMerged = attachCacheSideTables(mergeDetailPayloads(cachedParts));
+    var headerOnly = !ids.leaf_ids.length && !ids.node_ids.length;
+    if (headerOnly) {
+      if (hybridCache.colnames_leaves || hybridCache.colnames_nodes) {
+        var header = emptyDetails();
+        if (hybridCache.colnames_leaves) header.colnames_leaves = hybridCache.colnames_leaves;
+        if (hybridCache.colnames_nodes) header.colnames_nodes = hybridCache.colnames_nodes;
+        if (hybridCache.colnames_images) header.colnames_images = hybridCache.colnames_images;
+        if (hybridCache.colnames_reservations) header.colnames_reservations = hybridCache.colnames_reservations;
+        return Promise.resolve(jsonResponse(header));
+      }
+      return fetchRemoteJson(remoteApiUrl(url), method, body).then(function (remote) {
+        return jsonResponse(remote);
+      }).catch(function () {
+        return jsonResponse(emptyDetails());
+      });
+    }
+    if (!missLeaves.length && !missNodes.length) {
+      return Promise.resolve(jsonResponse(cachedMerged));
+    }
+    var remoteBody = new URLSearchParams();
+    remoteBody.set("node_ids", missNodes.join(","));
+    remoteBody.set("leaf_ids", missLeaves.join(","));
+    remoteBody.set("image_source", "best_any");
+    return fetchRemoteJson(OZ_REMOTE_API + "/node_details.json", "POST", remoteBody.toString()).then(function (remote) {
+      return jsonResponse(mergeDetailPayloads([cachedMerged, remote]));
+    }).catch(function () {
+      return jsonResponse(cachedMerged);
+    });
+  }
+
+  function fulfillPinpoints(url) {
+    var pps = pinpointsFromRequest(url);
+    var cached = cachedPinpointResponse(pps);
+    if (cached) return Promise.resolve(jsonResponse(cached));
+    return fetchRemoteJson(remoteApiUrl(url), "GET").then(function (remote) {
+      return jsonResponse(remote);
+    }).catch(function () {
+      return jsonResponse({
+        lang: "en",
+        results: pps.map(function (pp) { return { pinpoint: pp }; })
+      });
+    });
+  }
+
+  function fulfillHybrid(method, url, body) {
+    return hybridReady.then(function () {
+      var path = "";
+      try { path = new URL(url, location.href).pathname + (new URL(url, location.href).search || ""); }
+      catch (e) { path = String(url); }
+      var m = String(method || "GET").toUpperCase();
+      if (path.indexOf("/node_details") >= 0) return fulfillNodeDetails(url, m, body);
+      if (path.indexOf("/pinpoints") >= 0) return fulfillPinpoints(url);
+      if (path.indexOf("/update_visit_count") >= 0 || path.indexOf("/tour/") >= 0) {
+        return Promise.resolve(jsonResponse({}));
+      }
+      return fetchRemoteJson(remoteApiUrl(url), m, body).then(function (remote) {
+        return jsonResponse(remote);
+      }).catch(function () {
+        return jsonResponse({});
+      });
+    });
+  }
+
+  function installHybridInterceptors() {
+    if (window.__ozHybridInstalled) return;
+    window.__ozHybridInstalled = true;
+
+    window.fetch = function (input, init) {
+      var url = typeof input === "string" ? input : (input && input.url);
+      if (!isHybridApiUrl(url)) return nativeFetch(input, init);
+      var method = (init && init.method) || (input && input.method) || "GET";
+      var body = init && init.body;
+      return fulfillHybrid(method, url, body).then(function (res) {
+        return new Response(res.body, {
+          status: res.status,
+          headers: { "Content-Type": res.contentType }
+        });
+      });
+    };
+
+    var xhrProto = XMLHttpRequest.prototype;
+    var origOpen = xhrProto.open;
+    var origSend = xhrProto.send;
+    xhrProto.open = function (method, url) {
+      this.__ozHybridUrl = url;
+      this.__ozHybridMethod = method;
+      return origOpen.apply(this, arguments);
+    };
+    xhrProto.send = function (body) {
+      var url = this.__ozHybridUrl;
+      if (!isHybridApiUrl(url)) return origSend.apply(this, arguments);
+      var xhr = this;
+      var aborted = false;
+      var origAbort = xhr.abort;
+      xhr.abort = function () {
+        aborted = true;
+        if (typeof origAbort === "function") {
+          try { origAbort.call(xhr); } catch (e) { /* ignore */ }
+        }
+      };
+      fulfillHybrid(this.__ozHybridMethod || "GET", url, body).then(function (res) {
+        if (aborted) return;
+        try {
+          Object.defineProperty(xhr, "readyState", { configurable: true, get: function () { return 4; } });
+          Object.defineProperty(xhr, "status", { configurable: true, get: function () { return res.status; } });
+          Object.defineProperty(xhr, "statusText", { configurable: true, get: function () { return "OK"; } });
+          Object.defineProperty(xhr, "responseText", { configurable: true, get: function () { return res.body; } });
+          Object.defineProperty(xhr, "response", { configurable: true, get: function () { return res.body; } });
+        } catch (e) { /* ignore */ }
+        xhr.getResponseHeader = function (name) {
+          return String(name || "").toLowerCase() === "content-type" ? res.contentType : null;
+        };
+        xhr.getAllResponseHeaders = function () {
+          return "content-type: " + res.contentType + "\r\n";
+        };
+        if (typeof xhr.onreadystatechange === "function") xhr.onreadystatechange();
+        if (typeof xhr.onload === "function") xhr.onload();
+      }).catch(function () {
+        if (aborted) return;
+        if (typeof xhr.onerror === "function") xhr.onerror();
+      });
+    };
+  }
+
+  function loadHybridCache() {
+    return nativeFetch(OZ_CACHE_URL, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) return hybridCache;
+      return r.json().then(function (j) {
+        if (j && typeof j === "object") {
+          hybridCache = {
+            version: j.version || 1,
+            pinpoints_by_ott: j.pinpoints_by_ott || {},
+            leaves: j.leaves || {},
+            nodes: j.nodes || {},
+            vernacular_by_ott: j.vernacular_by_ott || [],
+            vernacular_by_name: j.vernacular_by_name || [],
+            leafIucn: j.leafIucn || [],
+            leafPic: j.leafPic || [],
+            reservations: j.reservations || [],
+            tours_by_ott: j.tours_by_ott || [],
+            colnames_leaves: j.colnames_leaves,
+            colnames_nodes: j.colnames_nodes,
+            colnames_images: j.colnames_images,
+            colnames_reservations: j.colnames_reservations
+          };
+        }
+        return hybridCache;
+      });
+    }).catch(function () {
+      return hybridCache;
+    });
+  }
+
+  function applyApiMode(mode) {
+    var localBase = resolveLocalApiBase();
+    OZ_HYBRID_API = localBase;
+    if (mode === "hybrid") {
+      IMAGES_LOCAL = false;
+      OZ_API = localBase;
+      hybridReady = loadHybridCache();
+      installHybridInterceptors();
+    } else {
+      IMAGES_LOCAL = true;
+      OZ_API = localBase;
+    }
+    notifyApiMode(mode);
+    setupServerUrls();
+  }
+
+  function setupServerUrls() {
+    var OZ_DIR = (function () {
+      try {
+        return location.href.replace(/[^\/]*$/, "").replace(/\/$/, "");
+      } catch (e) { return ""; }
+    })();
+    var IMG_BASE = IMAGES_LOCAL ? (OZ_DIR || "http://127.0.0.1:8799") : "https://www.onezoom.org";
+    window.server_urls = {
+      data_path_pics: function (src, src_id, preferred_px, square) {
+        if (src === "static") {
+          return IMAGES_LOCAL
+            ? (IMG_BASE + "/static/images/" + src_id)
+            : (IMG_BASE + "/OZtree/static/images/" + src_id);
+        }
+        return IMG_BASE + "/static/FinalOutputs/img/" + src + "/" +
+               src_id.toString().slice(-3) + "/" + src_id + ".jpg";
+      },
+      node_details_api:  OZ_API + "/node_details.json",
+      pinpoints_api:     OZ_API + "/pinpoints.json",
+      search_api:        OZ_API + "/search_node.json",
+      search_sponsor_api:"linkouts.stub.json",
+      image_details_api: OZ_API + "/image_details.json",
+      update_visit_count_api: OZ_API + "/update_visit_count.json",
+      tour_list_api:     "linkouts.stub.json",
+      tour_search_api:   "linkouts.stub.json",
+      static_data_url_func: function (data_name) {
+        var tmpl = "static/FinalOutputs/data/BASEBASE_" + OZ_VER + ".EXTEXT";
+        var p = data_name.split(".", 2);
+        return tmpl.replace("BASEBASE", p[0]).replace("EXTEXT", p[1]);
+      }
+    };
+    window.server_urls.OZ_node_json_url_func = function () { return "linkouts.stub.json"; };
+    window.server_urls.OZ_leaf_json_url_func = function () { return "linkouts.stub.json"; };
+  }
 
   // ---- Info panel: taxon intro + geological context ------------------------
   // openLinkouts fires on tap (before AJAX). We show: (1) curated/template
@@ -386,7 +936,8 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
       window.__ozPanelOn = !!on;
       var p = document.getElementById('info-panel');
       if (p && !on) p.style.display = 'none';
-    }
+    },
+    apiMode: null
   };
 
   window.globals = { UI_callbacks: {
@@ -398,9 +949,6 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
     populateLinkouts: function () { },
     closeAll: function () { var p = document.getElementById('info-panel'); if (p) p.style.display = 'none'; }
   } };
-  // Point the engine's linkout URL funcs at a harmless stub (see populateLinkouts note above).
-  window.server_urls.OZ_node_json_url_func = function () { return 'linkouts.stub.json'; };
-  window.server_urls.OZ_leaf_json_url_func = function () { return 'linkouts.stub.json'; };
   window.pagetitle_func = function (t) { return t ? 'OneZoom: ' + t : 'OneZoom'; };
   window.tree_config = {};
 
@@ -412,10 +960,10 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
   window.__pendingTimeCursorMa = undefined;
   window.setTimeCursor = function (ma) { window.__pendingTimeCursorMa = ma; };
 
-  if (typeof jQuery === 'undefined') { window.__diag('❌ jQuery 没加载'); }
-  else { window.__diag('② jQuery ✓  OZentry=' + (typeof OZentry) + '  OZui=' + (typeof OZui)); }
-  $(document).ready(function () {
-    window.__diag('③ 初始化引擎…');
+  function bootEngine() {
+    if (typeof jQuery === 'undefined') { window.__diag('❌ jQuery 没加载'); }
+    else { window.__diag('② jQuery ✓  OZentry=' + (typeof OZentry) + '  OZui=' + (typeof OZui)); }
+    window.__diag('③ 初始化引擎…  apiMode=' + API_MODE);
     window.onezoom = OZentry.default(
       window.server_urls,
       window.globals.UI_callbacks,
@@ -466,6 +1014,24 @@ if (EVO_EMBED) document.documentElement.classList.add("evo-embed");
         flyToSpec(pending);
       }
     });
+  }
+
+  detectApiMode().then(function (mode) {
+    var ready = Promise.resolve();
+    applyApiMode(mode);
+    if (mode === "hybrid") ready = hybridReady;
+    return ready.then(function () {
+      if (document.readyState === "loading") {
+        $(document).ready(bootEngine);
+      } else {
+        bootEngine();
+      }
+    });
+  }).catch(function (err) {
+    window.__diag('⚠ API 模式探测失败, 回退 local: ' + (err && err.message ? err.message : err));
+    applyApiMode("local");
+    if (document.readyState === "loading") $(document).ready(bootEngine);
+    else bootEngine();
   });
   </script>
 </body>

@@ -97,6 +97,21 @@
   /** null until loadCladeSpine; then key → spine row. */
   var spineByKey = null;
 
+  /** null until loadSpeciesAtlas. */
+  var atlasState = null;
+  var atlasByOtt = null;
+  var atlasById = null;
+  var controlByOtt = null;
+
+  /** null until loadProblemIndex. */
+  var problemState = null;
+
+  var INTAKE_LABEL = {
+    classic_solved: "已解经典",
+    emerging_model: "新兴模型",
+    understudied_experiment: "待解天然实验"
+  };
+
   function loadCladeSpine(rows) {
     spineByKey = {};
     (rows || []).forEach(function (r) {
@@ -264,13 +279,180 @@
       add(n.scientific_name, spec);
       if (n.title && n.title.length >= 4) add(n.title, spec);
     });
+    atlasSpeciesList().forEach(function (sp) {
+      if (!sp) return;
+      var spec = {
+        name: sp.sci_name || null,
+        ott: sp.oz_ott || null,
+        pinpoint: sp.oz_ott != null ? "@=" + sp.oz_ott : null
+      };
+      add(sp.common_zh, spec);
+      add(sp.sci_name, spec);
+    });
     return Object.keys(byTerm).map(function (k) { return byTerm[k]; })
       .sort(function (a, b) { return b.t.length - a.t.length; });
   }
 
-  /** Once the spine is loaded, a fly link needs that row's ott. Period links stay. */
+  function atlasSpeciesList() {
+    return (atlasState && atlasState.species) || [];
+  }
+
+  function speciesById(id) {
+    if (!id || !atlasById) return null;
+    var slug = (atlasState && atlasState.by_slug && atlasState.by_slug[id]) || id;
+    return atlasById[slug] || atlasById[id] || null;
+  }
+
+  function speciesByOtt(ott) {
+    if (ott == null || ott === "" || !atlasByOtt) return null;
+    var id = atlasByOtt[String(ott)];
+    return id ? speciesById(id) : null;
+  }
+
+  function speciesByName(name) {
+    if (!name || !atlasState) return null;
+    var want = normQuery(name);
+    var list = atlasSpeciesList();
+    for (var i = 0; i < list.length; i++) {
+      var sp = list[i];
+      if (normQuery(sp.sci_name) === want || normQuery(sp.common_zh) === want ||
+          normQuery(sp.oz_name) === want || normQuery(sp.display_species) === want) {
+        return sp;
+      }
+    }
+    return null;
+  }
+
+  function controlsForOtt(ott) {
+    if (ott == null || ott === "" || !controlByOtt) return [];
+    return controlByOtt[String(ott)] || [];
+  }
+
+  function resolveTreeOtt(ott) {
+    var focal = speciesByOtt(ott);
+    if (focal) return { kind: "focal", species: focal, hits: [] };
+    var hits = controlsForOtt(ott);
+    if (hits.length) return { kind: "control", species: null, hits: hits };
+    return { kind: "other", species: null, hits: [] };
+  }
+
+  function intakeLabelZh(kind) {
+    return INTAKE_LABEL[kind] || kind || "";
+  }
+
+  function speciesForPeriod(periodId) {
+    if (!periodId || !atlasState) return [];
+    var ids = (atlasState.by_period && atlasState.by_period[periodId]) || [];
+    if (ids.length) {
+      return ids.map(speciesById).filter(Boolean);
+    }
+    return atlasSpeciesList().filter(function (sp) {
+      return (sp.earth_periods || []).indexOf(periodId) >= 0;
+    });
+  }
+
+  function atlasDestinationsForPeriod(periodId, limit) {
+    var list = speciesForPeriod(periodId);
+    var cap = limit == null ? 3 : limit;
+    var out = list.map(function (sp) {
+      return {
+        name: sp.sci_name || null,
+        ott: sp.oz_ott || null,
+        pinpoint: sp.oz_ott != null ? "@=" + sp.oz_ott : null,
+        label: sp.common_zh || sp.sci_name || String(sp.oz_ott)
+      };
+    });
+    return cap === 0 ? out : out.slice(0, cap);
+  }
+
+  function loadSpeciesAtlas(atlas) {
+    atlasState = atlas && Array.isArray(atlas.species) ? atlas : { species: [], by_ott: {}, by_slug: {}, by_period: {} };
+    atlasByOtt = {};
+    atlasById = {};
+    controlByOtt = {};
+    atlasSpeciesList().forEach(function (sp) {
+      if (!sp) return;
+      if (sp.species_id) atlasById[sp.species_id] = sp;
+      if (sp.oz_ott != null) atlasByOtt[String(sp.oz_ott)] = sp.species_id;
+      function addControls(rows, role) {
+        (rows || []).forEach(function (c) {
+          if (!c || c.oz_ott == null) return;
+          var key = String(c.oz_ott);
+          if (!controlByOtt[key]) controlByOtt[key] = [];
+          controlByOtt[key].push({
+            focal_id: sp.species_id,
+            focal_zh: sp.common_zh,
+            focal_sci: sp.sci_name,
+            focal_ott: sp.oz_ott,
+            role: role,
+            control: c
+          });
+        });
+      }
+      addControls(sp.close_negative_controls, "close");
+      addControls(sp.distant_convergent_peers, "distant");
+    });
+    if (atlasState.by_ott) {
+      Object.keys(atlasState.by_ott).forEach(function (ott) {
+        atlasByOtt[String(ott)] = atlasState.by_ott[ott];
+      });
+    }
+    return atlasState;
+  }
+
+  function loadProblemIndex(idx) {
+    problemState = idx && Array.isArray(idx.problems) ? idx : { problems: [], by_intake_type: {} };
+    return problemState;
+  }
+
+  function problemList() {
+    return (problemState && problemState.problems) || [];
+  }
+
+  function problemById(id) {
+    var list = problemList();
+    for (var i = 0; i < list.length; i++) {
+      if (list[i] && list[i].id === id) return list[i];
+    }
+    return null;
+  }
+
+  function speciesMatchingFilter(intakeFilter, tagId) {
+    return atlasSpeciesList().filter(function (sp) {
+      if (intakeFilter && intakeFilter !== "all" && sp.intake_type !== intakeFilter) return false;
+      if (tagId && (sp.problem_tags || []).indexOf(tagId) < 0) return false;
+      return true;
+    });
+  }
+
+  function atlasTimePoints(periods) {
+    var out = [];
+    atlasSpeciesList().forEach(function (sp) {
+      var pid = (sp.earth_periods || [])[0];
+      var origin = periodFromMa(periods, pid);
+      if (origin == null && sp.origin_ma != null) origin = sp.origin_ma;
+      if (origin == null) return;
+      out.push({
+        name: sp.sci_name,
+        label: sp.common_zh || sp.sci_name,
+        originMa: origin,
+        periodHint: pid,
+        ott: sp.oz_ott || null,
+        curated: true
+      });
+    });
+    out.sort(function (a, b) { return b.originMa - a.originMa; });
+    return out;
+  }
+
+  /** Once the spine is loaded, a fly link needs that row's ott. Period links stay.
+   *  Atlas focal / control OTTs stay flyable even when the spine has no row. */
   function flyLinkBlocked(term) {
     if (!term || (!term.name && term.ott == null)) return false;
+    if (atlasState) {
+      if (term.ott != null && (speciesByOtt(term.ott) || controlsForOtt(term.ott).length)) return false;
+      if (term.name && speciesByName(term.name)) return false;
+    }
     if (!spineByKey) return false;
     var row = spineRowFor(term.name);
     return !row || row.ott == null;
@@ -510,6 +692,21 @@
     zhHead: zhHead,
     introLabel: introLabel,
     loadCladeSpine: loadCladeSpine,
+    loadSpeciesAtlas: loadSpeciesAtlas,
+    loadProblemIndex: loadProblemIndex,
+    atlasSpeciesList: atlasSpeciesList,
+    speciesById: speciesById,
+    speciesByOtt: speciesByOtt,
+    speciesByName: speciesByName,
+    controlsForOtt: controlsForOtt,
+    resolveTreeOtt: resolveTreeOtt,
+    intakeLabelZh: intakeLabelZh,
+    speciesForPeriod: speciesForPeriod,
+    atlasDestinationsForPeriod: atlasDestinationsForPeriod,
+    problemList: problemList,
+    problemById: problemById,
+    speciesMatchingFilter: speciesMatchingFilter,
+    atlasTimePoints: atlasTimePoints,
     originMaForIntro: originMaForIntro,
     isFutureClade: isFutureClade,
     futureCladeMessage: futureCladeMessage,
@@ -519,6 +716,7 @@
     destinationsForPeriod: destinationsForPeriod,
     escapeHtml: escapeHtml,
     buildNavCatalog: buildNavCatalog,
+    flyLinkBlocked: flyLinkBlocked,
     linkifyNav: linkifyNav,
     assemblePeriodBlocks: assemblePeriodBlocks,
     blocksToHtml: blocksToHtml,

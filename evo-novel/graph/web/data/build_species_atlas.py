@@ -1,0 +1,806 @@
+#!/usr/bin/env python3
+"""Build species_atlas.json, problem_index.json, and oz_static_cache.json.
+
+Reads the four formal dossiers in species/*.md, validates the 02 schema against
+local oz.sqlite (?mode=ro&immutable=1) and earth_state.json, then writes the
+three page artifacts. Does not modify species Markdown or oz.sqlite.
+
+Run from anywhere:
+  python3 evo-novel/graph/web/data/build_species_atlas.py
+  python3 evo-novel/graph/web/data/build_species_atlas.py --check
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sqlite3
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+SPECIES_DIR = ROOT / "species"
+SQLITE_PATH = ROOT / "vendor" / "OZtree" / "localdb" / "oz.sqlite"
+ZH_PATH = ROOT / "vendor" / "OZtree" / "localdb" / "zh_names.json"
+EARTH_PATH = HERE / "earth_state.json"
+SPINE_PATH = HERE / "clade_spine.json"
+ATLAS_PATH = HERE / "species_atlas.json"
+PROBLEM_PATH = HERE / "problem_index.json"
+CACHE_PATH = HERE / "oz_static_cache.json"
+
+SCHEMA_VERSION = "02-2026-12-19"
+BRAND = "天然实验 · Nature's Experiments"
+GENERATOR = "build_species_atlas.py"
+JSON_FENCE = re.compile(r"```json\n(.*?)```", re.S)
+
+SPECIES_FILES = (
+    ("giraffe", "giraffe.md"),
+    ("welwitschia-mirabilis", "welwitschia-mirabilis.md"),
+    ("turritopsis-dohrnii", "turritopsis-dohrnii.md"),
+    ("moloch-horridus", "moloch-horridus.md"),
+)
+
+# 02 §3.9: 34 required + 7 optional-valued keys. Every dossier JSON writes all 41.
+DOSSIER_KEYS = (
+    "schema_version",
+    "species_id",
+    "sci_name",
+    "display_species",
+    "common_zh",
+    "common_en",
+    "kingdom_or_clade",
+    "intake_type",
+    "synonyms",
+    "ncbi_taxid",
+    "oz_ott",
+    "oz_name",
+    "oz_table",
+    "oz_rank",
+    "oz_age_ma",
+    "oz_note",
+    "origin_ma",
+    "origin_kind",
+    "origin_source",
+    "origin_quote",
+    "earth_periods",
+    "habitat_biome",
+    "iucn_status",
+    "retrieved_on",
+    "authors",
+    "hook_title",
+    "documentary_story",
+    "earth_context",
+    "life_history",
+    "extreme_traits",
+    "anatomy_physiology",
+    "genome_profile",
+    "experimental_tractability",
+    "close_negative_controls",
+    "distant_convergent_peers",
+    "convergent_search_note",
+    "solved_mechanisms",
+    "open_genetic_puzzles",
+    "problem_tags",
+    "sources",
+    "pending_notes",
+)
+
+INTAKE_TYPES = ("classic_solved", "emerging_model", "understudied_experiment")
+
+# 02 §3.7.3 controlled vocabulary, table order.
+PROBLEM_TAGS = (
+    {
+        "id": "regeneration",
+        "label_zh": "再生",
+        "label_en": "regeneration",
+        "description_zh": "损伤后器官或附肢如何重建，哪些近缘失去了这种能力",
+    },
+    {
+        "id": "cancer_resistance",
+        "label_zh": "抗癌 / 肿瘤抑制",
+        "label_en": "cancer resistance",
+        "description_zh": "大体型、长寿或高再生背景下如何压低肿瘤发生",
+    },
+    {
+        "id": "cardiovascular_extreme",
+        "label_zh": "极端心血管",
+        "label_en": "cardiovascular extreme",
+        "description_zh": "高血压、长颈供血、潜水心率等循环极限",
+    },
+    {
+        "id": "desiccation_tolerance",
+        "label_zh": "耐脱水 / 复苏",
+        "label_en": "desiccation tolerance",
+        "description_zh": "失水后仍能存活或复苏的细胞与个体机制",
+    },
+    {
+        "id": "longevity",
+        "label_zh": "长寿",
+        "label_en": "longevity",
+        "description_zh": "寿命显著超出近缘的遗传与生理基础",
+    },
+    {
+        "id": "dormancy",
+        "label_zh": "休眠 / 滞育",
+        "label_en": "dormancy",
+        "description_zh": "代谢压低、季节或胁迫休眠、复苏时序",
+    },
+    {
+        "id": "polyploidy",
+        "label_zh": "多倍性",
+        "label_en": "polyploidy",
+        "description_zh": "全基因组加倍及其对表型、减数分裂、基因表达的影响",
+    },
+    {
+        "id": "genome_expansion",
+        "label_zh": "基因组巨型化",
+        "label_en": "genome expansion",
+        "description_zh": "C 值或组装长度极端增大，重复序列与调控后果",
+    },
+    {
+        "id": "genome_reduction",
+        "label_zh": "基因组缩小 / 丢失",
+        "label_en": "genome reduction",
+        "description_zh": "寄生、共生或极端精简导致的基因与内含子丢失",
+    },
+    {
+        "id": "extreme_metabolism",
+        "label_zh": "极端代谢",
+        "label_en": "extreme metabolism",
+        "description_zh": "高血糖、低代谢、特殊能量底物、季节性代谢重编程",
+    },
+    {
+        "id": "hypoxia_tolerance",
+        "label_zh": "缺氧耐受",
+        "label_en": "hypoxia tolerance",
+        "description_zh": "潜水、高原、淤泥、潮间带低氧下的存活",
+    },
+    {
+        "id": "cold_tolerance",
+        "label_zh": "极寒耐受",
+        "label_en": "cold tolerance",
+        "description_zh": "冰点下膜稳定性、抗冻、过冷却",
+    },
+    {
+        "id": "symbiosis",
+        "label_zh": "特殊共生",
+        "label_en": "symbiosis",
+        "description_zh": "固氮、光合共生、专性菌群等跨物种整合",
+    },
+    {
+        "id": "terrestrialization",
+        "label_zh": "登陆 / 陆生适应",
+        "label_en": "terrestrialization",
+        "description_zh": "从水生到陆生或二次回到极端陆地环境的结构与基因变化",
+    },
+    {
+        "id": "secondary_metabolism",
+        "label_zh": "特殊次生代谢",
+        "label_en": "secondary metabolism",
+        "description_zh": "毒素、防御化合物、药用分子的合成与调控",
+    },
+    {
+        "id": "sensory_extreme",
+        "label_zh": "极端感官或生物电",
+        "label_en": "sensory extreme",
+        "description_zh": "电感受、回声定位、红外、极端视觉等",
+    },
+    {
+        "id": "appendage_innovation",
+        "label_zh": "附肢或角的创新",
+        "label_en": "appendage innovation",
+        "description_zh": "角、鳍改肢、特殊附肢的发育与再生（鹿角等）",
+    },
+    {
+        "id": "salinity_tolerance",
+        "label_zh": "极端盐度耐受",
+        "label_en": "salinity tolerance",
+        "description_zh": "高盐或快速盐度变化下的渗透调节",
+    },
+)
+PROBLEM_TAG_IDS = tuple(row["id"] for row in PROBLEM_TAGS)
+
+# Copied from vendor/OZtree/localdb/oz_local_api.py COLNAMES so the baked
+# node_details rows stay identical to /API/node_details.json.
+COLNAMES = {
+    "colnames_leaves": {
+        "name": 3,
+        "price": 5,
+        "popularity": 2,
+        "extinction_date": 4,
+        "ott": 1,
+        "id": 0,
+    },
+    "colnames_images": {"rating": 3, "src_id": 1, "ott": 0, "src": 2},
+    "colnames_nodes": {
+        "{pic}8": 21,
+        "iucnDD": 6,
+        "id": 0,
+        "iucnCR": 11,
+        "iucnEN": 10,
+        "iucnVU": 9,
+        "{pic}1": 14,
+        "{pic}2": 15,
+        "{pic}3": 16,
+        "{pic}4": 17,
+        "{pic}5": 18,
+        "{pic}6": 19,
+        "{pic}7": 20,
+        "iucnEX": 13,
+        "ott": 1,
+        "iucnEW": 12,
+        "iucnNT": 8,
+        "name": 4,
+        "age": 3,
+        "popularity": 2,
+        "iucnNE": 5,
+        "iucnLC": 7,
+    },
+    "colnames_reservations": {
+        "verified_kind": 1,
+        "verified_more_info": 3,
+        "verified_url": 4,
+        "verified_name": 2,
+        "OTT_ID": 0,
+    },
+}
+NODE_PIC_IDX = [COLNAMES["colnames_nodes"]["{pic}%d" % i] for i in range(1, 9)]
+LEAF_NAME_IDX = COLNAMES["colnames_leaves"]["name"]
+NODE_NAME_IDX = COLNAMES["colnames_nodes"]["name"]
+NODE_AGE_IDX = COLNAMES["colnames_nodes"]["age"]
+
+
+class BuildError(Exception):
+    pass
+
+
+def fail(msg: str) -> None:
+    raise BuildError(msg)
+
+
+def sqlite_uri(path: Path) -> str:
+    return f"file:{path.resolve()}?mode=ro&immutable=1"
+
+
+def connect_ro(path: Path = SQLITE_PATH) -> sqlite3.Connection:
+    if not path.is_file():
+        fail(f"oz.sqlite missing: {path}")
+    return sqlite3.connect(sqlite_uri(path), uri=True)
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def dump_json(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
+
+
+def load_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def parse_dossier_json(md_path: Path) -> dict:
+    text = md_path.read_text(encoding="utf-8")
+    blocks = JSON_FENCE.findall(text)
+    if not blocks:
+        fail(f"{md_path.name}: no ```json block")
+    try:
+        obj = json.loads(blocks[-1])
+    except json.JSONDecodeError as exc:
+        fail(f"{md_path.name}: JSON parse error: {exc}")
+    if not isinstance(obj, dict):
+        fail(f"{md_path.name}: JSON root must be an object")
+    return obj
+
+
+def period_ids() -> list[str]:
+    earth = load_json(EARTH_PATH)
+    ids = [p["id"] for p in earth.get("periods") or []]
+    if len(ids) != 27:
+        fail(f"earth_state.json periods count {len(ids)} != 27")
+    return ids
+
+
+def lookup_ott(con: sqlite3.Connection, ott: int) -> dict:
+    leaf = con.execute("SELECT id, ott, row FROM leaf WHERE ott=?", (ott,)).fetchone()
+    node = con.execute("SELECT id, ott, row FROM node WHERE ott=?", (ott,)).fetchone()
+    if leaf and node:
+        fail(f"ott {ott} is in both leaf and node")
+    if leaf:
+        row = json.loads(leaf[2])
+        return {
+            "table": "leaf",
+            "id": int(leaf[0]),
+            "ott": int(leaf[1]),
+            "row": row,
+            "name": row[LEAF_NAME_IDX],
+            "ozid": -int(leaf[0]),
+            "age": None,
+        }
+    if node:
+        row = json.loads(node[2])
+        return {
+            "table": "node",
+            "id": int(node[0]),
+            "ott": int(node[1]) if node[1] is not None else None,
+            "row": row,
+            "name": row[NODE_NAME_IDX],
+            "ozid": int(node[0]),
+            "age": row[NODE_AGE_IDX],
+        }
+    fail(f"ott {ott} missing from oz.sqlite leaf/node")
+    raise AssertionError("unreachable")
+
+
+def lookup_node_id(con: sqlite3.Connection, node_id: int) -> dict:
+    row = con.execute("SELECT id, ott, row FROM node WHERE id=?", (node_id,)).fetchone()
+    if not row:
+        fail(f"node id {node_id} missing from oz.sqlite")
+    parsed = json.loads(row[2])
+    return {
+        "table": "node",
+        "id": int(row[0]),
+        "ott": int(row[1]) if row[1] is not None else None,
+        "row": parsed,
+        "name": parsed[NODE_NAME_IDX],
+        "ozid": int(row[0]),
+        "age": parsed[NODE_AGE_IDX],
+    }
+
+
+def lookup_leaf_id(con: sqlite3.Connection, leaf_id: int) -> dict | None:
+    row = con.execute("SELECT id, ott, row FROM leaf WHERE id=?", (leaf_id,)).fetchone()
+    if not row:
+        return None
+    parsed = json.loads(row[2])
+    return {
+        "table": "leaf",
+        "id": int(row[0]),
+        "ott": int(row[1]) if row[1] is not None else None,
+        "row": parsed,
+        "name": parsed[LEAF_NAME_IDX],
+        "ozid": -int(row[0]),
+        "age": None,
+    }
+
+
+def lookup_leaf_by_ott(con: sqlite3.Connection, ott: int) -> dict | None:
+    row = con.execute("SELECT id, ott, row FROM leaf WHERE ott=?", (ott,)).fetchone()
+    if not row:
+        return None
+    parsed = json.loads(row[2])
+    return {
+        "table": "leaf",
+        "id": int(row[0]),
+        "ott": int(row[1]),
+        "row": parsed,
+        "name": parsed[LEAF_NAME_IDX],
+        "ozid": -int(row[0]),
+        "age": None,
+    }
+
+
+def zh_by_ott() -> dict[str, str]:
+    try:
+        raw = load_json(ZH_PATH).get("by_ott") or {}
+    except OSError:
+        raw = {}
+    return {str(k): v for k, v in raw.items() if v}
+
+
+def inject_zh_vernaculars(vern_rows: list, otts: set[int], names: dict[str, str]) -> list:
+    """Same algorithm as oz_local_api._inject_zh_vernaculars."""
+    if not names or not otts:
+        return vern_rows
+    wanted = {str(o) for o in otts if str(o) in names}
+    if not wanted:
+        return vern_rows
+    kept = []
+    seen = set()
+    for ott, vern in vern_rows:
+        key = str(ott)
+        if key in wanted:
+            if key not in seen:
+                kept.append([int(key), names[key]])
+                seen.add(key)
+            continue
+        kept.append([ott, vern])
+    for key in sorted(wanted - seen, key=lambda x: int(x)):
+        kept.insert(0, [int(key), names[key]])
+    return kept
+
+
+def pinpoint_response(ott: int, ozid: int) -> dict:
+    """Exact default /API/pinpoints.json/@=<ott> body observed from onezoom.org."""
+    return {
+        "lang": "en",
+        "results": [
+            {
+                "pinpoint": f"@={ott}",
+                "ozid": ozid,
+                "ott": ott,
+            }
+        ],
+    }
+
+
+def collect_control_otts(rec: dict) -> list[tuple[int, str, str]]:
+    out = []
+    for row in rec.get("close_negative_controls") or []:
+        out.append((int(row["oz_ott"]), row.get("oz_name"), "close_negative_controls"))
+    for row in rec.get("distant_convergent_peers") or []:
+        out.append((int(row["oz_ott"]), row.get("oz_name"), "distant_convergent_peers"))
+    return out
+
+
+def validate_dossier(slug: str, filename: str, rec: dict, con: sqlite3.Connection, periods: set[str]) -> None:
+    keys = set(rec)
+    expected = set(DOSSIER_KEYS)
+    if keys != expected:
+        missing = sorted(expected - keys)
+        extra = sorted(keys - expected)
+        fail(f"{filename}: top-level keys mismatch missing={missing} extra={extra}")
+    if rec["schema_version"] != SCHEMA_VERSION:
+        fail(f"{filename}: schema_version {rec['schema_version']!r}")
+    if rec["intake_type"] not in INTAKE_TYPES:
+        fail(f"{filename}: intake_type {rec['intake_type']!r}")
+    tags = rec["problem_tags"]
+    if not isinstance(tags, list) or not (1 <= len(tags) <= 5):
+        fail(f"{filename}: problem_tags must have 1–5 items")
+    if len(tags) != len(set(tags)):
+        fail(f"{filename}: duplicate problem_tags")
+    bad_tags = [t for t in tags if t not in PROBLEM_TAG_IDS]
+    if bad_tags:
+        fail(f"{filename}: problem_tags not in 18-tag vocabulary: {bad_tags}")
+    earth = rec["earth_periods"]
+    if not isinstance(earth, list) or not earth:
+        fail(f"{filename}: earth_periods empty")
+    bad_periods = [p for p in earth if p not in periods]
+    if bad_periods:
+        fail(f"{filename}: earth_periods not in earth_state.json: {bad_periods}")
+    hit = lookup_ott(con, int(rec["oz_ott"]))
+    if hit["table"] != rec["oz_table"]:
+        fail(f"{filename}: oz_table {rec['oz_table']!r} != sqlite {hit['table']!r}")
+    if hit["name"] != rec["oz_name"]:
+        fail(f"{filename}: oz_name {rec['oz_name']!r} != sqlite {hit['name']!r}")
+    if rec["oz_table"] == "leaf" and rec["oz_age_ma"] is not None:
+        fail(f"{filename}: leaf oz_age_ma must be null")
+    if not rec.get("close_negative_controls"):
+        fail(f"{filename}: close_negative_controls empty")
+    for ott, oz_name, field in collect_control_otts(rec):
+        chit = lookup_ott(con, ott)
+        if oz_name and chit["name"] != oz_name:
+            fail(f"{filename}: {field} ott {ott} oz_name {oz_name!r} != sqlite {chit['name']!r}")
+    source_file = f"species/{filename}"
+    if slug != Path(filename).stem:
+        fail(f"slug {slug} != filename stem {filename}")
+    rec["_source_file"] = source_file
+    rec["_slug"] = slug
+
+
+def load_species(con: sqlite3.Connection) -> list[dict]:
+    periods = set(period_ids())
+    records = []
+    for slug, filename in SPECIES_FILES:
+        path = SPECIES_DIR / filename
+        if not path.is_file():
+            fail(f"missing {path}")
+        rec = parse_dossier_json(path)
+        validate_dossier(slug, filename, rec, con, periods)
+        records.append(rec)
+    if len(records) != 4:
+        fail(f"expected 4 species, got {len(records)}")
+    return records
+
+
+def public_record(rec: dict) -> dict:
+    out = {k: rec[k] for k in DOSSIER_KEYS}
+    out["source_file"] = rec["_source_file"]
+    return out
+
+
+def build_atlas(records: list[dict], generated_at: str) -> dict:
+    species = [public_record(r) for r in records]
+    by_ott = {}
+    by_slug = {}
+    by_period = {pid: [] for pid in period_ids()}
+    for rec, pub in zip(records, species):
+        sid = pub["species_id"]
+        slug = rec["_slug"]
+        by_ott[str(pub["oz_ott"])] = sid
+        by_slug[slug] = sid
+        by_slug[sid] = sid
+        for pid in pub["earth_periods"]:
+            by_period[pid].append(sid)
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": generated_at,
+        "brand": BRAND,
+        "species_count": len(species),
+        "species": species,
+        "by_ott": by_ott,
+        "by_slug": by_slug,
+        "by_period": by_period,
+        "generator": GENERATOR,
+    }
+
+
+def build_problem_index(records: list[dict], generated_at: str) -> dict:
+    problems = []
+    for spec in PROBLEM_TAGS:
+        slugs = []
+        otts = []
+        for rec in records:
+            if spec["id"] in rec["problem_tags"]:
+                slugs.append(rec["_slug"])
+                otts.append(rec["oz_ott"])
+        problems.append(
+            {
+                "id": spec["id"],
+                "label_zh": spec["label_zh"],
+                "label_en": spec["label_en"],
+                "description_zh": spec["description_zh"],
+                "species_slugs": slugs,
+                "species_otts": otts,
+                "count": len(slugs),
+            }
+        )
+    by_intake = {k: 0 for k in INTAKE_TYPES}
+    for rec in records:
+        by_intake[rec["intake_type"]] += 1
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": generated_at,
+        "brand": BRAND,
+        "problem_count": 18,
+        "problems": problems,
+        "by_intake_type": by_intake,
+        "generator": GENERATOR,
+    }
+
+
+def spine_otts() -> list[int]:
+    rows = load_json(SPINE_PATH)
+    otts = []
+    seen = set()
+    for row in rows:
+        ott = row.get("ott")
+        if ott is None:
+            continue
+        ott = int(ott)
+        if ott not in seen:
+            seen.add(ott)
+            otts.append(ott)
+    return otts
+
+
+def curated_otts(records: list[dict]) -> list[int]:
+    seen = set()
+    out = []
+    for ott in spine_otts():
+        if ott not in seen:
+            seen.add(ott)
+            out.append(ott)
+    for rec in records:
+        for ott in [int(rec["oz_ott"])] + [c[0] for c in collect_control_otts(rec)]:
+            if ott not in seen:
+                seen.add(ott)
+                out.append(ott)
+    return out
+
+
+def rows_for_otts(con: sqlite3.Connection, table: str, col: str, otts: list[int], order: str = "") -> list:
+    if not otts:
+        return []
+    q = "SELECT %s FROM %s WHERE ott IN (%s) %s" % (col, table, ",".join("?" * len(otts)), order)
+    return [list(r) for r in con.execute(q, otts)]
+
+
+def build_cache(records: list[dict], con: sqlite3.Connection, generated_at: str) -> dict:
+    otts = curated_otts(records)
+    pinpoints_by_ott = {}
+    leaves = {}
+    nodes = {}
+    ott_index = {}
+    baked_otts: set[int] = set()
+
+    def add_leaf(hit: dict) -> None:
+        leaves[str(hit["id"])] = hit["row"]
+        if hit["ott"] is not None:
+            baked_otts.add(int(hit["ott"]))
+
+    def add_node(hit: dict) -> None:
+        nodes[str(hit["id"])] = hit["row"]
+        if hit["ott"] is not None:
+            baked_otts.add(int(hit["ott"]))
+
+    for ott in otts:
+        hit = lookup_ott(con, ott)
+        pinpoints_by_ott[str(ott)] = pinpoint_response(ott, hit["ozid"])
+        ott_index[str(ott)] = {
+            "table": hit["table"],
+            "id": hit["id"],
+            "ozid": hit["ozid"],
+            "name": hit["name"],
+        }
+        if hit["table"] == "leaf":
+            add_leaf(hit)
+        else:
+            add_node(hit)
+
+    # Root / biota backbone, even if already present via ott 93302.
+    root = lookup_node_id(con, 1)
+    add_node(root)
+
+    # High-level named nodes that carry an age and sit on the spine.
+    spine = load_json(SPINE_PATH)
+    for row in spine:
+        if row.get("ott") is None:
+            continue
+        if row.get("oz_age_ma") is None:
+            continue
+        hit = lookup_ott(con, int(row["ott"]))
+        if hit["table"] == "node":
+            add_node(hit)
+
+    # Representative thumbnail leaves referenced by baked nodes, matching
+    # oz_local_api.assemble() which pulls leaf rows for node pic otts.
+    pic_otts = []
+    for row in nodes.values():
+        for idx in NODE_PIC_IDX:
+            if idx < len(row) and row[idx]:
+                pic_otts.append(int(row[idx]))
+    for pic_ott in pic_otts:
+        leaf = lookup_leaf_by_ott(con, pic_ott)
+        if leaf:
+            add_leaf(leaf)
+
+    zh_names = zh_by_ott()
+    vern = rows_for_otts(con, "vern_ott", "ott,vern", sorted(baked_otts), "ORDER BY rowid")
+    vern = inject_zh_vernaculars(vern, baked_otts, zh_names)
+    names = []
+    for row in nodes.values():
+        if row[NODE_NAME_IDX]:
+            names.append(row[NODE_NAME_IDX])
+    for row in leaves.values():
+        if row[LEAF_NAME_IDX]:
+            names.append(row[LEAF_NAME_IDX])
+    vernacular_by_name = []
+    if names:
+        q = "SELECT name,vern FROM vern_name WHERE name IN (%s) ORDER BY name, vern" % ",".join("?" * len(names))
+        vernacular_by_name = [list(r) for r in con.execute(q, names)]
+
+    leaf_iucn = rows_for_otts(con, "iucn", "ott,status", sorted(baked_otts), "ORDER BY ott")
+    leaf_pic = []
+    reservations = []
+    tours = []
+    if baked_otts:
+        ott_list = sorted(baked_otts)
+        placeholders = ",".join("?" * len(ott_list))
+        leaf_pic = [
+            json.loads(r[0])
+            for r in con.execute(
+                f"SELECT row FROM pic WHERE ott IN ({placeholders}) ORDER BY ott", ott_list
+            )
+        ]
+        reservations = [
+            json.loads(r[0])
+            for r in con.execute(
+                f"SELECT row FROM reservation WHERE ott IN ({placeholders}) ORDER BY ott",
+                ott_list,
+            )
+        ]
+        tours = [
+            [r[0], json.loads(r[1])]
+            for r in con.execute(
+                f"SELECT ott,js FROM tours WHERE ott IN ({placeholders}) ORDER BY ott",
+                ott_list,
+            )
+        ]
+
+    zh_subset = {k: zh_names[k] for k in sorted(zh_names, key=lambda x: int(x) if str(x).isdigit() else 0) if k in {str(o) for o in baked_otts} or k in zh_names}
+
+    cache = {
+        "version": 1,
+        "generated_at": generated_at,
+        "pinpoints_by_ott": pinpoints_by_ott,
+        "leaves": leaves,
+        "nodes": nodes,
+        "lang": "en",
+        "colnames_leaves": COLNAMES["colnames_leaves"],
+        "colnames_nodes": COLNAMES["colnames_nodes"],
+        "colnames_images": COLNAMES["colnames_images"],
+        "colnames_reservations": COLNAMES["colnames_reservations"],
+        "ott_index": ott_index,
+        "vernacular_by_ott": vern,
+        "vernacular_by_name": vernacular_by_name,
+        "leafIucn": leaf_iucn,
+        "leafPic": leaf_pic,
+        "reservations": reservations,
+        "tours_by_ott": tours,
+        "zh_names_by_ott": {k: zh_names[k] for k in zh_names},
+        "zh_names_baked": {k: v for k, v in zh_subset.items() if k in {str(o) for o in baked_otts}},
+    }
+    return cache
+
+
+def strip_generated_at(obj):
+    if isinstance(obj, dict):
+        return {k: strip_generated_at(v) for k, v in obj.items() if k != "generated_at"}
+    if isinstance(obj, list):
+        return [strip_generated_at(v) for v in obj]
+    return obj
+
+
+def build_all(generated_at: str | None = None) -> tuple[dict, dict, dict]:
+    generated_at = generated_at or utc_now()
+    con = connect_ro()
+    try:
+        records = load_species(con)
+        atlas = build_atlas(records, generated_at)
+        problems = build_problem_index(records, generated_at)
+        cache = build_cache(records, con, generated_at)
+    finally:
+        con.close()
+    return atlas, problems, cache
+
+
+def write_outputs(atlas: dict, problems: dict, cache: dict) -> None:
+    ATLAS_PATH.write_text(dump_json(atlas), encoding="utf-8")
+    PROBLEM_PATH.write_text(dump_json(problems), encoding="utf-8")
+    CACHE_PATH.write_text(dump_json(cache), encoding="utf-8")
+
+
+def check_outputs() -> None:
+    atlas, problems, cache = build_all(generated_at="CHECK")
+    for path, fresh in (
+        (ATLAS_PATH, atlas),
+        (PROBLEM_PATH, problems),
+        (CACHE_PATH, cache),
+    ):
+        if not path.is_file():
+            fail(f"--check missing {path.name}")
+        disk = load_json(path)
+        if strip_generated_at(disk) != strip_generated_at(fresh):
+            fail(f"--check {path.name} differs from rebuild")
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--check", action="store_true", help="rebuild and compare with disk JSON")
+    args = ap.parse_args(argv)
+    try:
+        if args.check:
+            check_outputs()
+            print("check PASS species_atlas.json problem_index.json oz_static_cache.json")
+            return 0
+        atlas, problems, cache = build_all()
+        write_outputs(atlas, problems, cache)
+        cache_bytes = CACHE_PATH.stat().st_size
+        print(
+            "wrote %s species=%d  %s problems=%d  %s pinpoints=%d leaves=%d nodes=%d bytes=%d"
+            % (
+                ATLAS_PATH.name,
+                atlas["species_count"],
+                PROBLEM_PATH.name,
+                problems["problem_count"],
+                CACHE_PATH.name,
+                len(cache["pinpoints_by_ott"]),
+                len(cache["leaves"]),
+                len(cache["nodes"]),
+                cache_bytes,
+            )
+        )
+        if cache_bytes >= 1_000_000:
+            fail(f"oz_static_cache.json is {cache_bytes} bytes; target < 1 MB")
+        return 0
+    except BuildError as exc:
+        print(f"FAIL {exc}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

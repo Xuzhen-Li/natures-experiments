@@ -1,0 +1,2974 @@
+{
+  "schema_version": "02-2026-12-19",
+  "generated_at": "2026-12-19T11:55:13Z",
+  "brand": "天然实验 · Nature's Experiments",
+  "species_count": 4,
+  "species": [
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "giraffa-camelopardalis",
+      "sci_name": "Giraffa camelopardalis",
+      "display_species": "Giraffa camelopardalis",
+      "common_zh": "长颈鹿",
+      "common_en": "Giraffe",
+      "kingdom_or_clade": "Metazoa",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Cervus camelopardalis"
+      ],
+      "ncbi_taxid": 9894,
+      "oz_ott": 768674,
+      "oz_name": "Giraffa camelopardalis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": null,
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": null,
+      "origin_quote": null,
+      "earth_periods": [
+        "neogene",
+        "quaternary"
+      ],
+      "habitat_biome": "savanna_woodland",
+      "iucn_status": "VU",
+      "retrieved_on": "2026-12-19",
+      "authors": [
+        "R2a"
+      ],
+      "hook_title": "脖子越长，心脏越要扛住更高的血压",
+      "documentary_story": "非洲开阔林地里，长颈鹿把脖子和四肢一起拉长，成为陆地上最高的哺乳动物。[S1] 它偏好金合欢一类树木占优势、树冠稀疏的稀树草原林地，取食树叶与嫩枝，抬头就能扫视地平线，寻找捕食者或竞争者。[S7][S1] 高个子带来食物和视野，也带来负担：血液要送到高处的大脑，全身血压明显高于多数哺乳动物，心脏和细动脉壁因此增厚；低头饮水或猛然抬头时，循环系统还要挡住血压的突然变化。[S1] 长腿让起身、休息和饮水都更危险，睡眠时间落在已有记录中最短的一档，因为躺下后再站直需要更长时间。[S1] 骨骼长得极快，仍要维持正常的骨密度。[S1] 代价写在全身：神经信号要走更长的路径，项韧带必须加粗才能托住沉重的长颈，嗅觉相关基因大量丢失，警戒更多交给眼睛。[S1] 同科的近亲生活在茂密雨林，体态远没有这样极端，正好衬出这套高个子方案有多特殊。[S2][S9]",
+      "earth_context": "长颈鹿科冠群的生命树节点估计为 6.475714 Ma，落在新近纪。[S5] 该纪草原与开阔生境扩张，大陆接近现代。[S16] 长颈鹿偏好开阔的稀树草原林地；现存种群延续进入第四纪。[S7] 物种本身的起源百万年数本次没有合格文献，标 [待确认]。科节点年代代表冠群，不当化石首次出现。",
+      "life_history": {
+        "lifespan": {
+          "status": "measured",
+          "value": 39.5,
+          "unit": "year",
+          "note": "AnAge Maximum longevity 39.5 years (captivity)",
+          "source_id": "S6"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] AnAge 本页无 generation time 字段；Female sexual maturity 1278 days 不能改写成世代时间",
+          "source_id": "S6"
+        },
+        "reproduction": "胎生；AnAge Litter size = 1 (viviparous)；Gestation = 457 days。[S6]",
+        "migration_or_dormancy": "Gitau et al. 2024 记录含 movement 的活动时间分配并比较干湿季。[S7] 本次未读到迁徙或休眠的专门描述。",
+        "diet_or_nutrition": "大型浏览者。[S8] 取食 Vachellia、Grewia、Combretum、Commiphora 等。[S7] 升高的体型使其能取食含有毒生物碱的金合欢叶与种荚。[S2]",
+        "sources": [
+          "S2",
+          "S6",
+          "S7",
+          "S8"
+        ]
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "tallest_stature",
+          "name_zh": "陆地最高体型",
+          "name_en": "tallest terrestrial stature",
+          "description_zh": "开放论文把长颈鹿写成陆地最高的动物，并把循环系统要应付的垂直高度写成 6 m，把感官环境写成 5 m 高处。",
+          "value": "6 m blood-pressure height; 5-m sensory elevation",
+          "unit": "m",
+          "quant_status": "reported_range",
+          "source_id": "S2",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        },
+        {
+          "trait_id": "long_neck_legs",
+          "name_zh": "颈与四肢极度伸长",
+          "name_en": "extreme neck and limb elongation",
+          "description_zh": "长颈长腿是一眼能认出的外形。颈的加长来自 7 枚颈椎各自拉长，不是像长颈鸟那样增加颈椎数。",
+          "value": "seven cervical vertebrae elongated",
+          "unit": "count",
+          "quant_status": "qualitative",
+          "source_id": "S2",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        },
+        {
+          "trait_id": "systemic_hypertension",
+          "name_zh": "全身性高血压且少见相应器官损伤",
+          "name_en": "systemic hypertension without typical organ damage",
+          "description_zh": "为把血液送到脑，体循环血压显著高于多数哺乳动物；论文同时写这种高血压较少伴随其他动物常见的器官损伤。长颈鹿自身血压 mmHg 绝对值本次未读到，标 [待确认]。",
+          "value": "twofold vs most mammals; 2.5x vs man",
+          "unit": "fold",
+          "quant_status": "reported_range",
+          "source_id": "S1",
+          "problem_tags": [
+            "cardiovascular_extreme"
+          ]
+        },
+        {
+          "trait_id": "cardiac_vascular_remodeling",
+          "name_zh": "心脏与血管壁重塑",
+          "name_en": "cardiac and vascular wall remodeling",
+          "description_zh": "高静水压伴随心壁与细动脉壁肥厚、左心室扩大、四肢远端血管壁增厚。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "cardiovascular_extreme"
+          ]
+        },
+        {
+          "trait_id": "rapid_bone_growth",
+          "name_zh": "极快的骨骼生长",
+          "name_en": "highest skeletal growth rate among mammals",
+          "description_zh": "论文写长颈鹿具有哺乳动物中最高的骨骼生长速率，同时维持正常骨密度。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        },
+        {
+          "trait_id": "short_fragmented_sleep",
+          "name_zh": "短而碎片化的睡眠",
+          "name_en": "short and fragmented sleep",
+          "description_zh": "睡眠时长落在已记录的最短一档。具体小时数本次未读原始睡眠论文，标 [待确认]。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "sensory_tradeoff",
+          "name_zh": "高处警戒与嗅觉基因丢失",
+          "name_en": "sensory trade-off with olfactory gene loss",
+          "description_zh": "相对霍加狓至少丢失 53 个嗅觉相关基因；视觉相关基因有正向选择信号。",
+          "value": 53,
+          "unit": "genes",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "招牌结构是极长的颈和腿。颈由哺乳动物共有的 7 枚颈椎垂直延长而成，项韧带显著加粗加强，用来托住又长又重的颈。循环侧可见心壁与细动脉壁肥厚、左心室扩大、四肢远端血管壁增厚。头骨与感觉侧，作者报告长颈鹿相对霍加狓丢失大量嗅觉受体基因。",
+        "physiology_zh": "体循环血压约为多数哺乳动物的两倍，Agaba 等写成比人高 2.5 倍，以便把血液垂直泵向脑。低头或抬头时，循环系统要防止血压骤变。肾侧，Liu 等转述既有生理工作：长颈鹿肾在高动脉压下以较高的肾间质压和较低的肾小球滤过率维持。睡眠短而碎。具体长颈鹿血压 mmHg、心率、睡眠小时数，本次开放正文没有给出原测数字，标 [待确认]。",
+        "cost_zh": "长神经通路带来神经运动延迟。长腿使起身困难，休息和饮水时更暴露。睡眠时更难迅速站直，因而必须缩短睡眠。高血压要求心、血管和肾一起改写。快速长骨还必须同时保住骨强度。嗅觉基因丢失可能换来视觉警戒，作者把感觉权衡写成与高处生活相一致的解释。",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_017591445.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2441480433,
+          "unit": "bp",
+          "note": "NCBI total_sequence_length，组装长度；论文写 2.44 Gb。组装生物名为 Giraffa camelopardalis rothschildi。",
+          "source_id": "S3"
+        },
+        "chromosome_number": 15,
+        "ploidy": "diploid",
+        "sequencing_note": "NCBI sequencing_tech: Oxford Nanopore; Illumina HiSeq。论文另写 Hi-C 锚定。论文 annotated 21,580 protein-coding genes。BioProject PRJNA627604。另有 GCA_018282235.1 与 GCA_006408565.1 为 Scaffold。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "zoo_or_botanic",
+        "generation_time_note": "世代时间 [待确认]。AnAge 雌性性成熟 1,278 天，只说明繁殖启动晚，不能代替世代时间。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "本次读到的遗传操作发生在小鼠：CRISPR-Cas9 把长颈鹿型 FGFRL1 的 7 个替换引入小鼠。本次未读到在长颈鹿本体上做转基因、CRISPR 或连锁图的文献。比较基因组与染色体级组装已发表。",
+        "ethics_or_permit": "本地库 IUCN VU。CITES 附录本次页面被拦截，附录等级 [待确认]。Liu 文写明 Northwestern Polytechnical University 与 Fourth Military Medical University 伦理委员会审查。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Okapia johnstoni",
+          "common_zh": "霍加狓",
+          "oz_ott": 207426,
+          "oz_name": "Okapia johnstoni",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "长颈鹿科现存仅有的另一种，也是长颈鹿现存姐妹群。本地库两叶均在 Giraffidae 下；sqlite 无 parent 列，姐妹关系以 Liu 2021 与 Winter 2022 开放论文为准。",
+          "trait_absent_zh": "缺少 tallest_stature、long_neck_legs、systemic_hypertension、cardiac_vascular_remodeling 所概括的长颈鹿极端体态与循环特征。",
+          "difference_zh": "霍加狓是 forest giraffe，栖息 dense rainforest；保护等级本地库 EN。长颈鹿偏好稀树草原林地。二者同为长颈鹿科反刍动物，不能把全部遗传差异都归到颈长一个基因。",
+          "why_close_zh": "现存最近、且公开描述明确无长颈鹿那套极端体态与心血管特征的亲戚；2016 与 2021 比较基因组都用它当对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Struthio camelus",
+          "common_zh": "鸵鸟",
+          "oz_ott": 647692,
+          "oz_name": "Struthio camelus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "shared_trait_zh": "高大体型与抬高的头部观察位置。鸵鸟是现存最高最重的鸟；长颈鹿是陆地最高的哺乳动物。共享的是高大体型带来的垂直尺度。",
+          "independence_zh": "鸟纲与哺乳纲分开演化。本地库 Palaeognathae 72.8 Ma、Aves 113.25 Ma、Mammalia 180.0 Ma，共同有名祖先上溯到 Amniota 320.0 Ma。长颈鸟类靠增加颈椎，长颈鹿靠延长原有 7 枚颈椎。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "本次未读到把鸵鸟高血压耐受或 FGFRL1 长颈鹿型替换做成因果实验的一手论文。机制异同未知。",
+          "source_id": "S10",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "claim_zh": "长颈鹿 FGFRL1 是一个离群基因，具有其他反刍动物没有的 7 个独特氨基酸替换；携带长颈鹿型 FGFRL1 的基因编辑小鼠表现出高血压抵抗和更高的骨密度。",
+          "claim_en": "The giraffe FGFRL1 gene is an outlier with seven unique amino acid substitutions not found in other ruminants; gene-edited mice with giraffe-type FGFRL1 show hypertension resistance and higher bone mineral density.",
+          "evidence_level": "experimental_causal",
+          "source_id": "S1",
+          "doi_or_url": "https://doi.org/10.1126/sciadv.abe9459",
+          "verbatim_quote": "Among them, the giraffe FGFRL1 gene is an outlier with seven unique amino acid substitutions not found in any other ruminant. Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "FGFRL1"
+          ],
+          "applies_to_trait": "systemic_hypertension"
+        },
+        {
+          "claim_zh": "长颈鹿睡眠时长落在已记录的最短一档；PER1 快速演化，PER2 第一外显子出现终止密码子，HCRT 加速演化。作者据此写昼夜节律与睡眠觉醒系统的改变促成短而碎的睡眠。这是比较基因组证据。",
+          "claim_en": "Comparative genomics links short sleep to rapid evolution of circadian and arousal genes in giraffe.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7968835&retmode=xml",
+          "verbatim_quote": "giraffe sleep durations are among the lowest recorded ( 37 ). Concordantly, we found evidence of rapid evolution of PER1 in giraffe, a period family gene critical for the maintenance of circadian rhythm ( 38 ) and the emergence of a stop codon in the first exon of PER2 ( Fig. 4C and fig. S23), possibly altering the transcript of this important circadian rhythm gene. HCRT , which plays a role in the regulation of sleep and arousal ( 39 ), also shows accelerated evolution in giraffe.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "PER1",
+            "PER2",
+            "HCRT"
+          ],
+          "applies_to_trait": "short_fragmented_sleep"
+        },
+        {
+          "claim_zh": "第一份长颈鹿与霍加狓草稿基因组比较，把独特氨基酸改变集中到参与骨骼与心血管发育的 HOX、NOTCH、FGF 通路。这是比较基因组线索，不是已经闭合的发育因果。",
+          "claim_en": "Draft genomes implicated HOX, NOTCH and FGF pathways in giraffe stature and cardiovascular traits.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S2",
+          "doi_or_url": "https://doi.org/10.1038/ncomms11519",
+          "verbatim_quote": "Some of these genes are in the HOX, NOTCH and FGF signalling pathways, which regulate both skeletal and cardiovascular development, suggesting that giraffe's stature and cardiovascular adaptations evolved in parallel through changes in a small number of genes.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "HOX",
+            "NOTCH",
+            "FGF"
+          ],
+          "applies_to_trait": "long_neck_legs"
+        },
+        {
+          "claim_zh": "若干与高血压相关组织（血管、心脏、肾脏）的通路在长颈鹿与其他反刍动物之间显著分歧，包括血小板激活、心肌细胞肾上腺素信号、近端小管碳酸氢盐回收与内分泌及其他因子调控的钙重吸收。作者写道，这些通路的变化可能降低长颈鹿肾脏膜两侧的压力梯度，并保护其免受高血压损伤。",
+          "claim_en": "Pathways in blood vessels, heart and kidney diverge between giraffe and other ruminants, including platelet activation, cardiomyocyte adrenergic signaling, proximal tubule bicarbonate reclamation and calcium reabsorption.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://doi.org/10.1126/sciadv.abe9459",
+          "verbatim_quote": "Our results revealed that several pathways involving tissues influenced by high blood pressure, such as blood vessels, heart, and kidney, were significantly diverged between giraffe and other ruminants (table S16). The “platelet activation” pathway plays an important role in hypertension-associated thrombosis ( Fig. 3A ) ( 21 ). Three REGs ( COL1A2 , LYN , and PLCB1 ) and a number of genes with giraffe-specific amino acid variations are involved in the two major platelet activation, shape change, and platelet aggregation paths. A further set of PSGs and REGs that participate in phosphatidylinositol metabolism ( PIP4K2A , ISYNA1 , MTMR3 , CDS1 , and INPP1 ) may also be involved in the regulation of platelet activation ( 22 ). Another giraffe-divergent pathway is the “adrenergic signaling pathway in cardiomyocytes,” which is related to cardiac contraction and possibly the morphological remodeling of the giraffe heart ( Fig. 3B ) ( 23 ). Highly divergent genes in this pathway are mainly involved in ion transport ( SCN7A , SLC9A1 , ATP1A4 , and CACNA2D4 ), which is important for myocardial function ( 24 ). We also found strong signals of adaptation in two major adrenergic receptors ( ADRA1A and ADRA2B ), as previously reported ( 7 ). Although ADRA2B is mainly expressed in the nervous system, both of these receptors are strongly related to blood pressure regulation ( 25 , 26 ). Last, we detected strong giraffe-specific divergence in genes related to the “proximal tubule bicarbonate reclamation” and “endocrine and other factor-regulated calcium reabsorption” pathways. Changes in these pathways may reduce the pressure gradient across membranes in the giraffe kidney and protect it from hypertensive damage ( Fig. 3C ) ( 20 ).",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "COL1A2",
+            "LYN",
+            "PLCB1"
+          ],
+          "applies_to_trait": "cardiac_vascular_remodeling"
+        },
+        {
+          "claim_zh": "NCBI Datasets 将 GCA_017591445.1 标为 reference genome，组装级别 Chromosome，组装长度 2441480433 bp，染色体数 15。",
+          "claim_en": "NCBI Datasets lists a chromosome-level giraffe reference assembly.",
+          "evidence_level": "database_record",
+          "source_id": "S3",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report",
+          "verbatim_quote": "\"accession\":\"GCA_017591445.1\" ；\"refseq_category\":\"reference genome\" ；\"assembly_level\":\"Chromosome\" ；\"total_sequence_length\":\"2441480433\" ；\"total_number_of_chromosomes\":15",
+          "quote_location": "database_field",
+          "genes_or_pathways": [],
+          "applies_to_trait": "tallest_stature"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "neck_beyond_fgfrl1",
+          "question_zh": "[推测] 若要问「颈和腿的极度伸长到底由哪些发育遗传改变推动」，可优先考虑本种作为阳性、Okapia johnstoni / OTT 207426 作为阴性、Struthio camelus / OTT 647692 作为远缘体型对照。依据是已发表的事实：Liu 等写明长颈鹿型 FGFRL1 本身不足以造成颈伸长（S1），Agaba 等把候选指向 HOX、NOTCH、FGF 通路但证据停在比较基因组（S2）。",
+          "positive_species_id": "giraffa-camelopardalis",
+          "negative_ott": 207426,
+          "convergent_ott": 647692,
+          "recommended_strategy_zh": "[推测] 比较基因组加颈椎与四肢发育转录组，必要时在模式动物做氨基酸替换，而不是只重复 FGFRL1。",
+          "bottleneck_zh": "长颈鹿本体遗传操作本次未读到；世代时间 [待确认]；采样 hard。",
+          "depends_on_source_ids": [
+            "S1",
+            "S2"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "sleep_circadian_causality",
+          "question_zh": "[推测] 若要问「短而碎的睡眠是体型约束的行为结果，还是 PER1、PER2、HCRT 改变的直接结果」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是已发表的比较基因组与睡眠描述（S1）。",
+          "positive_species_id": "giraffa-camelopardalis",
+          "negative_ott": 207426,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 先做霍加狓与长颈鹿的睡眠生理对照，再在模式动物检验这些基因的替换。",
+          "bottleneck_zh": "野外或动物园连续睡眠记录方案本次未核；基因编辑只能先在模式动物做。",
+          "depends_on_source_ids": [
+            "S1"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "hypertension_beyond_one_gene",
+          "question_zh": "[推测] 若要问「高血压耐受是不是 FGFRL1 一家的答案，还是血管–心–肾轴多基因组装」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Liu 等同时报告 FGFRL1 小鼠表型和其他血压相关通路分歧（S1）。",
+          "positive_species_id": "giraffa-camelopardalis",
+          "negative_ott": 207426,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 比较基因组加密集生理测量，把单基因小鼠结果放回多器官背景。",
+          "bottleneck_zh": "长颈鹿自身血压 mmHg 本次未从开放正文读到原测值 [待确认]；伦理与采样 hard。",
+          "depends_on_source_ids": [
+            "S1"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "sensory_tradeoff",
+          "question_zh": "[推测] 若要问「嗅觉受体基因丢失是否与高处视觉警戒构成可检验的权衡」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Liu 等报告相对霍加狓丢失至少 53 个嗅觉相关基因，并在视觉相关基因看到选择信号（S1）。",
+          "positive_species_id": "giraffa-camelopardalis",
+          "negative_ott": 207426,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 比较基因组加感觉行为或神经解剖对照。",
+          "bottleneck_zh": "行为实验受动物园与野外条件限制。",
+          "depends_on_source_ids": [
+            "S1"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "toxic_browse_metabolism",
+          "question_zh": "[推测] 若要问「取食含有毒生物碱的金合欢类植物，是否留下可核对的代谢基因改变」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Agaba 等写食性包含有毒植物，且线粒体代谢与挥发性脂肪酸转运基因在长颈鹿支系分歧（S2）；野外食性记录见 Gitau 与 Deacon（S7、S8）。",
+          "positive_species_id": "giraffa-camelopardalis",
+          "negative_ott": 207426,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 比较基因组加食性与代谢组对照。",
+          "bottleneck_zh": "霍加狓是否同样暴露于同类有毒 browse，本次未读到定量比较 [待确认]。",
+          "depends_on_source_ids": [
+            "S2",
+            "S7",
+            "S8"
+          ],
+          "speculation": true
+        }
+      ],
+      "problem_tags": [
+        "cardiovascular_extreme",
+        "appendage_innovation",
+        "extreme_metabolism",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "tier": 1,
+          "citation": "Liu C, Gao J, Cui X, et al. 2021. A towering genome: Experimentally validated adaptations to high blood pressure and extreme stature in the giraffe. Science Advances 7:eabe9459. PMID 33731352. PMCID PMC7968835. Corresponding authors include Wen Wang and Rasmus Heller.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7968835&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature.",
+          "used_for": [
+            "documentary_story",
+            "extreme_traits",
+            "solved_mechanisms",
+            "genome_profile",
+            "experimental_tractability"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "tier": 1,
+          "citation": "Agaba M, Ishengoma E, Miller WC, et al. 2016. Giraffe genome sequence reveals clues to its unique morphology and physiology. Nature Communications 7:11519. PMID 27187213. PMCID PMC4873664.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4873664&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Okapi, which lacks these unique features, is giraffe's closest relative and provides a useful comparison, to identify genetic variation underlying giraffe's long neck and cardiovascular system.",
+          "used_for": [
+            "close_negative_controls",
+            "extreme_traits",
+            "solved_mechanisms",
+            "life_history"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets genome dataset_report for taxon Giraffa camelopardalis. Reference assembly GCA_017591445.1 Giraffa camelopardalis rothschildi.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"assembly_level\":\"Chromosome\"",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets taxonomy for Giraffa camelopardalis.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Giraffa%20camelopardalis",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"tax_id\":9894",
+          "used_for": [
+            "ncbi_taxid"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite, read-only immutable URI. Giraffa camelopardalis leaf 768674; Giraffidae node 768685 age 6.475714; IUCN VU.",
+          "doi_or_url": "https://www.onezoom.org/",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Giraffa camelopardalis",
+          "used_for": [
+            "oz_ott",
+            "oz_name",
+            "iucn_status",
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S6",
+          "tier": 2,
+          "citation": "AnAge entry for Giraffa camelopardalis. Build 15.",
+          "doi_or_url": "https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "39.5 years (captivity)",
+          "used_for": [
+            "life_history.lifespan",
+            "life_history.reproduction"
+          ]
+        },
+        {
+          "source_id": "S7",
+          "tier": 1,
+          "citation": "Gitau CG, Mbau JS, Ngugi RK, Ngumbi E, Muneza AB. 2024. Activity budget and foraging patterns of Nubian giraffe in Lake Nakuru National Park, Kenya. Ecology and Evolution 14:e11463.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11139672&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Giraffe prefer Vachellia ‐dominated savanna woodlands characterised by evenly spaced trees and open canopies that provide ample forage",
+          "used_for": [
+            "habitat_biome",
+            "life_history.diet_or_nutrition",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S8",
+          "tier": 1,
+          "citation": "Deacon F, Smit GN, Grobbelaar A. 2023. Resources and Habitat Requirements for Giraffes' Diet Selection in the Northwestern Kalahari, South Africa. Animals 13:2188.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10339880&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "diet selection of this large browser species.",
+          "used_for": [
+            "life_history.diet_or_nutrition"
+          ]
+        },
+        {
+          "source_id": "S9",
+          "tier": 1,
+          "citation": "Winter S, Coimbra RTF, Helsen P, Janke A. 2022. A Chromosome-Scale Genome Assembly of the Okapi (Okapia johnstoni). Journal of Heredity 113:568-576.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9584810&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The okapi ( Okapia johnstoni ), or forest giraffe, is the only species in its genus and the only extant sister group of the giraffe within the family Giraffidae.",
+          "used_for": [
+            "close_negative_controls",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S10",
+          "tier": 1,
+          "citation": "Zhang J, Li C, Zhou Q, Zhang G. 2015. Improving the ostrich genome assembly using optical mapping data. GigaScience 4:24. PMID 25969728.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25969728&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The ostrich (Struthio camelus) is the tallest and heaviest living bird.",
+          "used_for": [
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S11",
+          "tier": 2,
+          "citation": "GBIF vernacularNames for taxonKey 2441205, source Catalogue of Life.",
+          "doi_or_url": "https://api.gbif.org/v1/species/2441205/vernacularNames?limit=300",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"vernacularName\":\"长颈鹿\"",
+          "used_for": [
+            "common_zh"
+          ]
+        },
+        {
+          "source_id": "S12",
+          "tier": 1,
+          "citation": "NCBI Datasets genome dataset_report for Okapia johnstoni. Reference assembly GCA_024291935.2.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Okapia%20johnstoni/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"assembly_level\":\"Chromosome\"",
+          "used_for": [
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S13",
+          "tier": 1,
+          "citation": "NCBI Datasets taxonomy for Okapia johnstoni.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Okapia%20johnstoni",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"tax_id\":86973",
+          "used_for": [
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S14",
+          "tier": 2,
+          "citation": "Catalogue of Life COL Checklist taxon 3G3KN, Giraffa camelopardalis accepted.",
+          "doi_or_url": "https://api.checklistbank.org/dataset/3LR/taxon/3G3KN",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Giraffa camelopardalis (Linnaeus, 1758)",
+          "used_for": [
+            "sci_name"
+          ]
+        },
+        {
+          "source_id": "S15",
+          "tier": 1,
+          "citation": "PubMed XML PMID 33731352, Liu et al. 2021 abstract.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33731352&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The suite of adaptations associated with the extreme stature of the giraffe has long interested biologists and physiologists.",
+          "used_for": [
+            "solved_mechanisms"
+          ]
+        },
+        {
+          "source_id": "S16",
+          "tier": 2,
+          "citation": "Repository earth_state.json period neogene.",
+          "doi_or_url": "evo-novel/graph/web/data/earth_state.json",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "新近纪草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化（细节待确认）。",
+          "used_for": [
+            "earth_context",
+            "earth_periods"
+          ]
+        },
+        {
+          "source_id": "S17",
+          "tier": 2,
+          "citation": "ITIS scientific name search for Giraffa camelopardalis, TSN 625036.",
+          "doi_or_url": "https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName?srchKey=Giraffa%20camelopardalis",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"combinedName\":\"Giraffa camelopardalis\"",
+          "used_for": [
+            "sci_name"
+          ]
+        }
+      ],
+      "pending_notes": [
+        "origin_ma of the species leaf is unknown [待确认]",
+        "Agaba 11.5 mya giraffe-okapi split vs Giraffidae node 6.475714 Ma [待确认]",
+        "generation_time [待确认]",
+        "giraffe blood pressure mmHg, heart rate, sleep hours [待确认]",
+        "CITES appendix [待确认]",
+        "IUCN website 403; local iucn table VU used [待确认]",
+        "four-species giraffe taxonomy vs NCBI subspecies [待确认]",
+        "ostrich hypertension mechanism unread [待确认]",
+        "okapi toxic browse overlap unread [待确认]",
+        "GoaT species page unused [待确认]",
+        "Europe PMC fullTextXML incomplete; NCBI PMC XML used",
+        "霍加狓 vs GBIF/COL 㺢㹢狓 [待确认]"
+      ],
+      "source_file": "species/giraffe.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "welwitschia-mirabilis",
+      "sci_name": "Welwitschia mirabilis",
+      "display_species": "Welwitschia mirabilis",
+      "common_zh": "百岁兰",
+      "common_en": "Welwitschia",
+      "kingdom_or_clade": "Archaeplastida",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3377,
+      "oz_ott": 47947,
+      "oz_name": "Welwitschia mirabilis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "属 Welwitschia、科 Welwitschiaceae、目 Welwitschiales 本地库无有名 node；物种叶命中，无需降级挂靠。Gnetidae ott 5422413 age 为 null。",
+      "origin_ma": 112,
+      "origin_kind": "text",
+      "origin_source": "https://www.nature.com/articles/s41598-021-81150-6",
+      "origin_quote": "With a fossil record of 112 My and phylogenetically isolated within the order Gnetales, the monotypic genus Welwitschia has survived only in the northern Namib Desert in Angola and Namibia.",
+      "earth_periods": [
+        "cretaceous",
+        "paleogene",
+        "neogene",
+        "quaternary"
+      ],
+      "habitat_biome": "namib_desert",
+      "iucn_status": null,
+      "retrieved_on": "2026-12-19",
+      "authors": [
+        "R2b"
+      ],
+      "hook_title": "一生只守两片叶子，却能在纳米布活过千年",
+      "documentary_story": "纳米比亚北部到安哥拉南部的海岸荒漠上，年降水常常不到五十毫米，砾石与沙把地面晒得发白。[S1] 百岁兰并不长成树冠，而是把粗短的茎盘贴在地上，远远看去像一堆被风撕开的皮带。它一生几乎只保留两片叶子。[S1][S8] 幼苗长出真叶之后，茎顶端的生长点死去，继续生长的任务交给茎顶两侧沟槽里的基部分生组织；叶子从那里像传送带一样不断向外伸，末端被沙暴和烈日撕成枯条，基部仍在补新组织。[S1] 论文写道，这种生活可以持续数千年，这些叶子因此成为植物界寿命最长的叶子；对一些最大个体的碳-14测年显示，有的植株超过一千五百岁。[S1] 西半部分布区还能得到沿海雾带来的额外水分，雾越靠近海岸越多、越咸；但同一项生物地理研究也记下，Gobabeb的一项工作并未显示雾会改变叶的生长速率或萌发。[S5] 它付出的代价同样清楚：叶子伸长每年大约只有十到十三厘米，植株长得极慢；叶片即使大部被毁，只要基部分生组织还在，植株仍可存活，可一旦这圈组织受伤，个体很快死亡。[S1] 雌雄异株，球花分别长在不同的植株上。[S5][S8]",
+      "earth_context": "化石记录把百岁兰类植物推到早白垩世：Jürgens 等写该属化石记录为 112 My；Dilcher 等把巴西 Crato 组大化石的地层定为晚 Aptian，约 1.14–1.12 亿年前。[S5][S12] 本地生命树 Gnetidae 节点无年代。Wan 等估计百岁兰与买麻藤分歧可能超过 1.1 亿年，并把一次谱系特异的全基因组加倍放在约 8600 万年前，落在白垩纪。[S1] 现分布区干旱或半干旱已持续约 5500–8000 万年，近 1000 万年来因本格拉上升流而更加干旱。[S1] 主纪取白垩纪；现存种群延续进入第四纪纳米布荒漠。物种自身起源的分子年代本次未单列成一个数字，化石记录不当成生命树节点估计。",
+      "life_history": {
+        "lifespan": {
+          "status": "reported_range",
+          "value": "over 1500; several thousand; up to 2000",
+          "unit": "year",
+          "note": "Wan 2021 C14: some individuals are over 1,500 years old; same paper: several thousand years. Han 2022 abstract: up to 2,000 years. Figures not merged.",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] 本次打开的开放全文与摘要没有给出世代时间。",
+          "source_id": null
+        },
+        "reproduction": "雌雄异株。Wan 图注 Male (left) and female individuals (right) in cone. OpenStax: male and female gametes on separate plants. Friedman 2015: 单受精，缺少 Ephedra 与 Gnetum 的规则双受精。每株种子数量级 [待确认]。",
+        "migration_or_dormancy": "本次未读到迁徙或季节休眠描述。植株以极慢持续生长度过干旱期；叶伸长约每年 10–13 cm。",
+        "diet_or_nutrition": "光合自养。von Willert 2005 摘要主张 CAM，但夜间 CO2 吸收不超过 24 h 总吸收的 4%；von Willert 等 1982 年摘要写干旱条件下的 C3 气体交换，并写夜间未测到净 CO2 吸收。两说并列。",
+        "sources": [
+          "S1",
+          "S5",
+          "S8",
+          "S13",
+          "S14",
+          "S15",
+          "S24"
+        ]
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "two_evergrowing_leaves",
+          "name_zh": "仅两片不断伸长的叶",
+          "name_en": "two continuously growing leaves",
+          "description_zh": "成年植株只有两片叶，且终身伸长。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity"
+          ]
+        },
+        {
+          "trait_id": "millennial_lifespan",
+          "name_zh": "千年尺度寿命",
+          "name_en": "millennial lifespan",
+          "description_zh": "碳-14 测年显示一些最大个体超过 1,500 年；同文写生活可延续数千年；Han 2022 摘要写 up to 2,000 years。数字不合并。",
+          "value": "over 1500; several thousand; up to 2000",
+          "unit": "year",
+          "quant_status": "reported_range",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity"
+          ]
+        },
+        {
+          "trait_id": "basal_meristem_persistence",
+          "name_zh": "顶端分生组织早亡、基部分生组织终身活动",
+          "name_en": "basal meristem persistence after SAM death",
+          "description_zh": "真叶出现后不久茎端分生组织死亡，活动转到基部分生组织；该组织受伤则个体很快死亡。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity"
+          ]
+        },
+        {
+          "trait_id": "namib_aridity",
+          "name_zh": "纳米布极端干旱生境",
+          "name_en": "extreme Namib aridity",
+          "description_zh": "干旱海岸荒漠，年降水 <50 mm。",
+          "value": "<50",
+          "unit": "mm/year",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "fog_moisture_context",
+          "name_zh": "分布区西半部的沿海雾湿",
+          "name_en": "coastal fog moisture on the western range",
+          "description_zh": "西半部分布区得到雾作为额外水分；Gobabeb 研究未显示雾影响叶生长或萌发。叶片直接吸雾 [待确认]。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S5",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "slow_leaf_elongation",
+          "name_zh": "极慢的叶伸长",
+          "name_en": "slow leaf elongation",
+          "description_zh": "叶伸长约每年 10–13 cm。",
+          "value": "10-13",
+          "unit": "cm/year",
+          "quant_status": "reported_range",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "lineage_specific_wgd",
+          "name_zh": "谱系特异全基因组加倍",
+          "name_en": "lineage-specific whole-genome duplication",
+          "description_zh": "百岁兰有古代 WGD，小叶买麻藤无；时间估计约 86 mya，90% CI 78–96 mya。",
+          "value": 86,
+          "unit": "mya",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy"
+          ]
+        },
+        {
+          "trait_id": "high_chh_methylation",
+          "name_zh": "极高 CHH 胞嘧啶甲基化",
+          "name_en": "high CHH cytosine methylation",
+          "description_zh": "基部分生组织与叶中 CHH 平均甲基化 35.7%；叶 24%，野生基部分生组织 58.72%，温室 31.42%。",
+          "value": 35.7,
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "招牌结构是早亡的茎顶端、终身活动的基部分生组织，以及从茎顶两条沟槽伸出的两片高度纤维化、带状、不定生长的叶。真叶出现后不久茎端分生组织死亡。茎上另有产生球果的结构。植株雌雄异株。",
+        "physiology_zh": "生境年降水 <50 mm。叶伸长约每年 10–13 cm。基部分生组织 CHH 甲基化高于叶；野生 58.72%，温室 31.42%。基部分生组织油菜素甾醇相关基因上调，castasterone 高于叶。NCED4 上调，ABA 浓度相应。CAM 与 C3 文献冲突。叶片直接吸雾 [待确认]。",
+        "cost_zh": "生长极慢。叶末端持续被风沙损耗。甲基化沉默转座元件被作者写成高成本反应。GC 含量约 29.07%。生态位收窄到纳米布北部破碎分布区。分生组织一旦受伤，个体很快死亡。",
+        "sources": [
+          "S1",
+          "S5",
+          "S8",
+          "S14",
+          "S24"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_051453625.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 6274573688,
+          "unit": "bp",
+          "note": "NCBI total_sequence_length of GCA_051453625.1, assembly length. Wan 2021 paper assembly is a different 6.86 Gb chromosome-level assembly not found in this NCBI Assembly search.",
+          "source_id": "S2"
+        },
+        "chromosome_number": "Wan 2021: 21 pseudo-chromosomes; NCBI GCA_051453625.1 chromosome_count=0; cytological count [待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI current: Iridian Genomes, Illumina, SPAdes, Scaffold, 2025-07-21, PRJNA1255494. Wan 2021: Nanopore 108x + Illumina 134x, HiC, 21 pseudochromosomes, 26990 genes; BioProject PRJNA680422 and Dryad; not the NCBI assembly. Han 2022 abstract: another chromosome-level 6.30-Gb assembly, also absent from this NCBI search.",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Welwitschia%20mirabilis/dataset_report",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S6",
+          "S7",
+          "S15"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "zoo_or_botanic",
+        "generation_time_note": "世代时间 [待确认]。千年寿命与慢生长说明它不适合按一年生模式植物的世代来设计正向遗传筛选。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "本次读到的百岁兰本体操作是叶盘水平：Xu et al. 2025 VIGS 与 transient transformation leaf discs。本次未读到稳定遗传转化、全株再生或 CRISPR。比较基因组、130 个体重测序已发表。",
+        "ethics_or_permit": "CITES 附录 [待确认]（页面 403）。IUCN 等级 [待确认]（网页 403，本地库无记录）。野外采集需来源国许可；Bombi 2021 写明纳米比亚研究许可 RCIV00032018。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S16",
+          "S17",
+          "S21"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Gnetum montanum",
+          "common_zh": "小叶买麻藤",
+          "oz_ott": 673440,
+          "oz_name": "Gnetum montanum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "Wan 2021：Welwitschia 与 Gnetum 成姐妹群，再与 Ephedra 姐妹。Friedman 2015 称 Gnetum 为 sister taxon。",
+          "trait_absent_zh": "缺少 two_evergrowing_leaves、basal_meristem_persistence、millennial_lifespan。买麻藤为温暖湿润环境中的灌木与藤本，具 specialized leaf morphologies。",
+          "difference_zh": "买麻藤分布在温暖湿润环境；百岁兰是纳米布荒漠矮株。二者都是买麻藤目成员，不能把全部差异归到一个基因。",
+          "why_close_zh": "现存最近的姐妹枝，且 Wan 2021 已经做成比较基因组；WGD 信号在百岁兰有、买麻藤无。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Ephedra sinica",
+          "common_zh": "草麻黄",
+          "oz_ott": 332582,
+          "oz_name": "Ephedra sinica",
+          "oz_rank": "species",
+          "oz_note": "种级叶节点命中。属节点 Ephedra ott 673430 亦存在。",
+          "relationship_zh": "同属 Gnetidae。Wan 2021：Welwitschia–Gnetum 枝与 Ephedra 姐妹。不是最近姐妹种。",
+          "trait_absent_zh": "缺少 two_evergrowing_leaves。OpenStax 写 Ephedra 具 small, scale-like leaves，该句是属级描述。",
+          "difference_zh": "麻黄是灌木。Friedman 摘要写 Ephedra 与 Gnetum 有规则双受精，百岁兰没有。",
+          "why_close_zh": "买麻藤类现存第三属，是买麻藤之外最近的外群对照；最近姐妹对照仍用小叶买麻藤。",
+          "source_id": "S8",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Pinus longaeva",
+          "common_zh": "大盆地狐尾松",
+          "oz_ott": 568647,
+          "oz_name": "Pinus longaeva",
+          "oz_rank": "species",
+          "oz_note": null,
+          "shared_trait_zh": "共享极端个体寿命，不是两片终身叶。",
+          "independence_zh": "狐尾松属松科松柏类，百岁兰属买麻藤类；长寿在两条种子植物枝上分别出现。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "百岁兰长寿与分生组织持存、R2R3-MYB 等多为关联。狐尾松基因组论文未找到 NLR 或端粒的强证据，并写 Clearly further study is needed。本次没有读到两物种共用同一条因果通路的论文。",
+          "source_id": "S19",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "claim_zh": "同义替换分布提示百岁兰有一次古代全基因组加倍，小叶买麻藤没有。",
+          "claim_en": "KS distributions suggest an ancient whole-genome duplication in Welwitschia, but not Gnetum.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "verbatim_quote": "The distribution of synonymous substitutions per synonymous site (KS) for all paralogous genes in the genomes of Welwitschia and Gnetum, as well as for paralogous genes in collinear or syntenic regions, suggests an ancient whole-genome duplication (WGD) event for Welwitschia, but not Gnetum (Fig. 2a, b, Supplementary Fig. 3).",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "lineage_specific_wgd"
+        },
+        {
+          "claim_zh": "相邻同一逆转座子两端 LTR 的序列分歧时间估计提示，近 1–2 百万年内有一次 LTR-RT 活动爆发。",
+          "claim_en": "LTR divergence estimates suggest a burst of LTR-RT activity within the last 1-2 mya.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "verbatim_quote": "Estimates of sequence divergence times between adjacent 5′ and 3′ LTRs of the same retrotransposon suggest that there was a burst of LTR-RT activity within the last 1–2 mya (Fig. 2d), dominated by both autonomous and non-autonomous LTRs18 (Fig. 2e, Supplementary Table 5).",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "lineage_specific_wgd"
+        },
+        {
+          "claim_zh": "百岁兰 CHH 甲基化很高；个体间差异甲基化位点大多落在转座元件上。",
+          "claim_en": "Most inter-individual CHH differentially methylated sites fall in transposable elements.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "verbatim_quote": "Of the regions that were differentially, CHH methylated between individuals, over 97% of the sites occurred within intergenic regions and 89% of these were within transposable elements (TEs)",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "high_chh_methylation"
+        },
+        {
+          "claim_zh": "与叶相比，基部分生组织中多数 RdDM 通路基因转录本上调，包括 NRPD4、RDR2、DCL3。",
+          "claim_en": "RdDM biogenesis genes including NRPD4, RDR2 and DCL3 are upregulated in the basal meristem.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "verbatim_quote": "we found upregulation of transcripts encoding proteins needed for small RNA (smRNA) biogenesis (e.g., NRPD4 (a component of RNA Polymerase IV), RDR2, and DCL3)",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "NRPD4",
+            "RDR2",
+            "DCL3"
+          ],
+          "applies_to_trait": "high_chh_methylation"
+        },
+        {
+          "claim_zh": "百岁兰基部分生组织中 ARP3、ARP4 与 KNOX 1 重叠表达，对应不定生长叶。",
+          "claim_en": "ARP3, ARP4 and KNOX 1 overlap in the Welwitschia basal meristem.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "verbatim_quote": "In this study, we observed overlapping gene expression of ARP3, ARP4, and KNOX 1 in the “basal meristem”",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "ARP3",
+            "ARP4",
+            "KNOX 1"
+          ],
+          "applies_to_trait": "two_evergrowing_leaves"
+        },
+        {
+          "claim_zh": "百岁兰 R2R3-MYB 亚家族 VIII 有 11 个拷贝，作者将其与基部分生组织缓慢持续生长的调控联系起来。",
+          "claim_en": "R2R3-MYB subfamily VIII is expanded to 11 copies in Welwitschia.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "verbatim_quote": "R2R3-MYB transcription factors belonging to subfamily VIII (a subgroup containing AtMYB11 and its paralogs AtMYB12, AtMYB111), which are expanded in Welwitschia (11 copies) compared to other land plants",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "R2R3-MYB"
+          ],
+          "applies_to_trait": "basal_meristem_persistence"
+        },
+        {
+          "claim_zh": "在百岁兰叶盘上沉默 WmMYB111 后，叶片衰老表型推迟；这是叶盘水平的功能证据，不是全株稳定转化。",
+          "claim_en": "VIGS silencing of WmMYB111 delays leaf senescence in Welwitschia leaf discs.",
+          "evidence_level": "experimental_causal",
+          "source_id": "S16",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12665073&retmode=xml",
+          "verbatim_quote": "The phenotype indicated the silence of WmMYB111 could delay leaf senescence",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "WmMYB111"
+          ],
+          "applies_to_trait": "two_evergrowing_leaves"
+        },
+        {
+          "claim_zh": "NCBI Datasets 当前把 GCA_051453625.1 标为 reference genome，组装级别 Scaffold。",
+          "claim_en": "NCBI currently lists GCA_051453625.1 as a Scaffold-level reference genome.",
+          "evidence_level": "database_record",
+          "source_id": "S2",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Welwitschia%20mirabilis/dataset_report",
+          "verbatim_quote": "\"assembly_level\":\"Scaffold\"",
+          "quote_location": "database_field",
+          "genes_or_pathways": [],
+          "applies_to_trait": "lineage_specific_wgd"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "basal_meristem_immortality",
+          "question_zh": "[推测] 若要问「茎端分生组织早亡之后，基部分生组织为何能持续活动数千年」，可优先考虑本种作为阳性、Gnetum montanum / ott 673440 作为阴性、Pinus longaeva / ott 568647 作为长寿趋同重复。依据是已发表的顶端分生组织死亡与基部分生组织终身活动（S1），以及买麻藤不具两片终身叶（S1, S9）。建议策略：比较基因组 / 单细胞或分生组织空间转录组，择一或组合。前置瓶颈：稳定转化与全株再生本次未读到；世代时间 [待确认]。",
+          "positive_species_id": "welwitschia-mirabilis",
+          "negative_ott": 673440,
+          "convergent_ott": 568647,
+          "recommended_strategy_zh": "[推测] 比较基因组加分生组织空间转录组。",
+          "bottleneck_zh": "稳定转化未读到；世代时间 [待确认]；野生采样 hard。",
+          "depends_on_source_ids": [
+            "S1",
+            "S9"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "te_silencing_under_namib_stress",
+          "question_zh": "[推测] 若要问「荒漠胁迫下，百岁兰如何用 CHH 甲基化压住近期爆发的 LTR」，可优先考虑本种作为阳性、Gnetum montanum / ott 673440 作为阴性。依据是已发表的 1–2 mya LTR 爆发、CHH 高甲基化、野生与温室基部分生组织甲基化差异（S1）。建议策略：比较表观基因组 / 生理干预。前置瓶颈：野外与温室材料的配对甲基化已有先例，但因果扰动仍缺稳定转化。",
+          "positive_species_id": "welwitschia-mirabilis",
+          "negative_ott": 673440,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 比较表观基因组，并在可控水分与温度下做生理干预。",
+          "bottleneck_zh": "稳定转化未读到；GoaT 物种页本次未打开。",
+          "depends_on_source_ids": [
+            "S1"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "wgd_vs_two_leaf_body_plan",
+          "question_zh": "[推测] 若要问「谱系特异 WGD 是否为两片不定生长叶提供了基因剂量或调控冗余」，可优先考虑本种作为阳性、Gnetum montanum / ott 673440 作为阴性、Ephedra sinica / ott 332582 作为同纲外群。依据是已发表的百岁兰有、买麻藤无的 WGD，以及买麻藤类三属形态彼此不同（S1, S8, S9）。建议策略：比较基因组。前置瓶颈：Wan 2021 染色体级组装本次未在 NCBI Assembly 出现，公开染色体级坐标仍依赖 Dryad/CNGB [待确认] 可用性。",
+          "positive_species_id": "welwitschia-mirabilis",
+          "negative_ott": 673440,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 比较基因组，追踪 WGD 保留基因在叶基分生组织中的表达。",
+          "bottleneck_zh": "NCBI 当前只有 Iridian 支架组装；染色体级论文组装的公共 accession [待确认]。",
+          "depends_on_source_ids": [
+            "S1",
+            "S2",
+            "S9"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "sex_determination_xy",
+          "question_zh": "[推测] 若要问「雌雄异株的 XY 系统如何在千年个体中维持」，可优先考虑本种作为阳性、Gnetum montanum / ott 673440 作为阴性。依据是已发表的雌雄异株描述（S1, S8）以及 130 个体重测序摘要中的 XY 型性别决定与 6 号染色体 72.04–92.82 Mb 性别连锁区（S17）。建议策略：群体遗传。前置瓶颈：该 Cell Reports 全文此次未打开，连锁区细节只来自摘要；稳定转化未读到。",
+          "positive_species_id": "welwitschia-mirabilis",
+          "negative_ott": 673440,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 群体遗传，扩大性别连锁区两侧的重组与表达图。",
+          "bottleneck_zh": "S17 全文未开；世代时间 [待确认]。",
+          "depends_on_source_ids": [
+            "S1",
+            "S8",
+            "S17"
+          ],
+          "speculation": true
+        }
+      ],
+      "problem_tags": [
+        "longevity",
+        "polyploidy",
+        "desiccation_tolerance",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "tier": 1,
+          "citation": "Wan T, Liu Z, Leitch IJ, et al. 2021. The Welwitschia genome reveals a unique biology underpinning extreme longevity in deserts. Nat Commun 12:4247. DOI: 10.1038/s41467-021-24528-4.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "It is a unique desert plant with extreme longevity and two ever-elongating leaves.",
+          "used_for": [
+            "documentary_story",
+            "extreme_traits",
+            "solved_mechanisms",
+            "genome_profile",
+            "life_history"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "tier": 1,
+          "citation": "NCBI Datasets genome taxon report for Welwitschia mirabilis, assembly GCA_051453625.1.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Welwitschia%20mirabilis/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"assembly_level\":\"Scaffold\"",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets taxonomy taxon report for Welwitschia mirabilis, tax_id 3377.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Welwitschia%20mirabilis",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"tax_id\":3377",
+          "used_for": [
+            "ncbi_taxid"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite leaf row for Welwitschia mirabilis, ott 47947.",
+          "doi_or_url": "https://www.onezoom.org/",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Welwitschia mirabilis",
+          "used_for": [
+            "oz_ott",
+            "oz_name"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "tier": 1,
+          "citation": "Jürgens N, Oncken I, Oldeland J, Gunter F, Rudolph B. 2021. Welwitschia: Phylogeography of a living fossil, diversified within a desert refuge. Sci Rep 11:2385. DOI: 10.1038/s41598-021-81150-6.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7840819&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The western half of the range receives additional moisture in the form of fog, which increases in amount, frequency, and salinity toward the coast.",
+          "used_for": [
+            "documentary_story",
+            "origin_ma",
+            "extreme_traits",
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S6",
+          "tier": 1,
+          "citation": "NCBI BioProject PRJNA680422, Welwitschia genome project.",
+          "doi_or_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA680422",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Welwitschia genome project",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S7",
+          "tier": 1,
+          "citation": "Dryad dataset for the Welwitschia mirabilis genome, doi:10.5061/dryad.ht76hdrdr.",
+          "doi_or_url": "https://datadryad.org/dataset/doi:10.5061/dryad.ht76hdrdr",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Two leaves that cannot die: the genome sequence of Welwitschia mirabilis reveals its unique biology and evolutionary history",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S8",
+          "tier": 2,
+          "citation": "OpenStax Biology 2e, section 26.2 Gymnosperms.",
+          "doi_or_url": "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms",
+          "accessed_on": "2026-12-19",
+          "read_scope": "textbook_page",
+          "verbatim_quote": "It produces only two leaves, which grow continuously throughout the life of the plant (some plants are hundreds of years old).",
+          "used_for": [
+            "documentary_story",
+            "close_negative_controls",
+            "life_history"
+          ]
+        },
+        {
+          "source_id": "S9",
+          "tier": 1,
+          "citation": "Wan T et al. 2018. A genome for gnetophytes and early evolution of seed plants. Nat Plants 4:82-89. DOI: 10.1038/s41477-017-0097-2.",
+          "doi_or_url": "https://www.nature.com/articles/s41477-017-0097-2",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Gnetophytes differ from other extant gymnosperms in growth form, with the unusual and distinct form of Welwitschia, the shrub habit of Ephedra and the shrub and liana habit and specialized leaf morphologies of Gnetum",
+          "used_for": [
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S10",
+          "tier": 2,
+          "citation": "iPlant 植物智 species page for Welwitschia mirabilis.",
+          "doi_or_url": "http://www.iplant.cn/info/Welwitschia%20mirabilis",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "百岁兰 Welwitschia mirabilis",
+          "used_for": [
+            "common_zh"
+          ]
+        },
+        {
+          "source_id": "S11",
+          "tier": 2,
+          "citation": "Catalogue of Life ChecklistBank search, accepted name Welwitschia mirabilis Hook.f.; COL26.11 XR issued 2026-11-20.",
+          "doi_or_url": "https://api.checklistbank.org/dataset/3/nameusage/search?q=Welwitschia%20mirabilis",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Welwitschia mirabilis Hook.f.",
+          "used_for": [
+            "sci_name"
+          ]
+        },
+        {
+          "source_id": "S12",
+          "tier": 1,
+          "citation": "Dilcher DL, Bernardes-De-Oliveira ME, Pons D, Lott TA. 2005. Welwitschiaceae from the Lower Cretaceous of northeastern Brazil. Am J Bot 92:1294-1310. DOI: 10.3732/ajb.92.8.1294.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21646150&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "They were collected in the Crato Formation, which is dated by palynomorphs and ostracods as Late Aptian (114 to 112 million years ago).",
+          "used_for": [
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S13",
+          "tier": 1,
+          "citation": "Friedman WE. 2015. Development and evolution of the female gametophyte and fertilization process in Welwitschia mirabilis (Welwitschiaceae). Am J Bot 102:312-324. DOI: 10.3732/ajb.1400472.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25667083&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "Welwitschia lacks the gnetalean pattern of regular double fertilization, as found in Ephedra and Gnetum, involving sperm from a single pollen tube to yield two zygotes.",
+          "used_for": [
+            "life_history",
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S14",
+          "tier": 1,
+          "citation": "von Willert DJ, Armbrüster N, Drees T, Zaborowski M. 2005. Welwitschia mirabilis: CAM or not CAM – what is the answer? Funct Plant Biol 32:389-395. DOI: 10.1071/FP01241.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32689141&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "After more than 20 years of extensive study we found clear evidence that Welwitschia mirabilis Hook.f. is able to take up CO2 at night in both of its natural ecosystems, the Namib desert and the Mopane savannah, and hence should be classified a crassulacean acid metabolism (CAM) plant.",
+          "used_for": [
+            "life_history",
+            "anatomy_physiology"
+          ]
+        },
+        {
+          "source_id": "S15",
+          "tier": 1,
+          "citation": "Han Y et al. 2022. Chromosome-level genome assembly of Welwitschia mirabilis, a unique Namib Desert species. Mol Ecol Resour 22:391-403. DOI: 10.1111/1755-0998.13475.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34288504&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "This species has an extremely long lifespan of up to 2,000 years and bears a single pair of opposite leaves that persist whilst alive.",
+          "used_for": [
+            "life_history",
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S16",
+          "tier": 1,
+          "citation": "Xu H, Song Q, Wan J, Han J, Wang Q, Wan T. 2025. The Module WmABF1-1-WmMYB111 Manipulates the Leaf Senescence of Welwitschia. Plant Biotechnol J 23:5369-5386. DOI: 10.1111/pbi.70290.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12665073&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The phenotype indicated the silence of WmMYB111 could delay leaf senescence",
+          "used_for": [
+            "solved_mechanisms",
+            "experimental_tractability"
+          ]
+        },
+        {
+          "source_id": "S17",
+          "tier": 1,
+          "citation": "Sun JJ et al. 2026. Genomic divergence and sex-linked region of Welwitschia mirabilis revealed by whole-genome re-sequencing. Cell Rep 45:116836. DOI: 10.1016/j.celrep.2025.116836.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41533512&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "Further genome-wide association analyses indicate that Welwitschia has an XY-type sex-determination system, with the sex-linked region located at 72.04-92.82 Mb on chromosome 6.",
+          "used_for": [
+            "open_genetic_puzzles",
+            "experimental_tractability"
+          ]
+        },
+        {
+          "source_id": "S18",
+          "tier": 1,
+          "citation": "Flanary BE, Kletetschka G. 2006. Analysis of telomere length and telomerase activity in tree species of various lifespans, and with age in the bristlecone pine Pinus longaeva. Rejuvenation Res 9:61-63. DOI: 10.1089/rej.2006.9.61.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16608397&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The bristlecone pine, Pinus longaeva, is the oldest known living eukaryotic organism, with the oldest on record turning 4770 years old in 2005.",
+          "used_for": [
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S19",
+          "tier": 1,
+          "citation": "Neale DB et al. 2026. A reference genome sequence for the exceptionally long-lived Great Basin bristlecone pine, Pinus longaeva. G3 16:jkag064. DOI: 10.1093/g3journal/jkag064.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41843762&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The primary goal of this project was to generate a reference genome sequence for P. longaeva that, among its many possible applications, will serve as an important genetic resource to better understand the genetic mechanisms underlying its extreme longevity and its adaptation to the extreme environmental conditions where it is found.",
+          "used_for": [
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S20",
+          "tier": 2,
+          "citation": "Repository earth_state.json period cretaceous.",
+          "doi_or_url": "evo-novel/graph/web/data/earth_state.json",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"id\": \"cretaceous\"",
+          "used_for": [
+            "earth_periods",
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S21",
+          "tier": 1,
+          "citation": "Bombi P et al. 2021. Climate change effects on desert ecosystems: A case study on the keystone species of the Namib Desert Welwitschia mirabilis. PLoS One 16:e0259767. DOI: 10.1371/journal.pone.0259767.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8575257&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "This study was authorized by the National Commission on Research, Science and Technology of Namibia (Research Permit RCIV00032018)",
+          "used_for": [
+            "experimental_tractability"
+          ]
+        },
+        {
+          "source_id": "S22",
+          "tier": 1,
+          "citation": "NCBI Datasets genome taxon report for Gnetum montanum, assembly GCA_015680685.1.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Gnetum%20montanum/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"assembly_level\":\"Scaffold\"",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S23",
+          "tier": 1,
+          "citation": "NCBI Assembly esummary uid 29192681 for GCA_051453625.1.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=assembly&id=29192681&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Scaffold",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S24",
+          "tier": 1,
+          "citation": "von Willert DJ, Eller BM, Brinckmann E, Baasch R. 1982. CO2 gas exchange and transpiration of Welwitschia mirabilis Hook. fil. in the central Namib desert. Oecologia 55:21-29.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28309897&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The CO2 gas exchange of Welwitschia is that of a C3 plant under arid conditions.",
+          "used_for": [
+            "life_history",
+            "anatomy_physiology"
+          ]
+        }
+      ],
+      "pending_notes": [
+        "generation_time [待确认]",
+        "ploidy [待确认]",
+        "cytological chromosome count [待确认]",
+        "IUCN status [待确认]",
+        "CITES appendix [待确认]",
+        "fog foliar uptake [待确认]",
+        "seed number per plant [待确认]",
+        "CAM vs C3 unresolved",
+        "Wan 2021 and Han 2022 chromosome-level assemblies absent from NCBI Assembly search [待确认]",
+        "Cell Reports 2026 full text unread",
+        "Ephedra sinica species-level leaf morphology unread",
+        "POWO 403; UCMP 404; GoaT unused"
+      ],
+      "source_file": "species/welwitschia-mirabilis.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "turritopsis-dohrnii",
+      "sci_name": "Turritopsis dohrnii",
+      "display_species": "Turritopsis dohrnii",
+      "common_zh": "灯塔水母",
+      "common_en": "Immortal jellyfish",
+      "kingdom_or_clade": "Metazoa",
+      "intake_type": "emerging_model",
+      "synonyms": [
+        "Dendroclava dohrnii"
+      ],
+      "ncbi_taxid": 308579,
+      "oz_ott": 566397,
+      "oz_name": "Turritopsis dohrnii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "Oceaniidae 本地 sqlite 无 node；物种叶节点命中，无需降级。T. nutricula 与本种共用俗名 Immortal jellyfish。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": null,
+      "origin_quote": null,
+      "earth_periods": [
+        "quaternary",
+        "cambrian"
+      ],
+      "habitat_biome": "marine",
+      "iucn_status": null,
+      "retrieved_on": "2026-12-19",
+      "authors": [
+        "R2c"
+      ],
+      "hook_title": "受伤或衰老后，成熟水母体能缩回水螅体",
+      "documentary_story": "地中海水螅虫 Turritopsis dohrnii 的一生，本来也按水螅虫的老路走：底栖群体出芽，放出自由游泳的水母体，水母体排出配子。[S4] 和歌山成熟水母体只有几毫米大。[S1] 非常之处在于，受伤、挨饿、衰老或环境变差时，水母体会失去游泳能力，缩成一团沉到附着基上，变成看不出触手和胶质的囊状中间期，再长出匍匐茎，重新成为水螅体。[S4][S2] 实验室里，氯化铯、热激和针刺都能诱发这种生活史逆转；同一谱系还可以反复走回头路。[S1] 囊期里，原来的水母体结构几乎全部消失，细胞要改换成水螅体的类型。[S2][S3] 它并不会因此刀枪不入：逆转失败时，水母体仍会退化、死亡、分解；野外被捕食的定量记录本次没有读到。[S5] 水螅体要天天喂丰年虾，单只水母体小到提不出足够的基因组 DNA，克隆群体养起来也不轻松。[S1][S3] 同属近亲并不都具备成熟后反复逆转的公开记录，远缘的水螅则靠持续的干细胞更新维持身体，走的是另一条路。[S2][S16]",
+      "earth_context": "刺胞动物门冠群的生命树节点估计为 520.0 Ma，落在寒武纪；该纪浅海动物门类辐射，生命几乎全在海洋。[S10][S24] 本种自身起源百万年数本次没有合格文献，标 [待确认]。属节点 Turritopsis 无年代。现存记录见于地中海，并在部分大西洋与太平洋岸被记为外来。[S11] 物种叶节点无年代，不当化石首次出现。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] AnAge 本次未返回 Turritopsis 条目；论文讨论 biologically immortal，未给出最大寿命年数。",
+          "source_id": null
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] 本次未读到世代天数。囊期时程不是世代时间。",
+          "source_id": null
+        },
+        "reproduction": "典型水螅虫生活史：成体自由游泳水母体把配子释放到水柱中，体外受精，产生寿命短、扩散距离有限的浮游浮浪幼虫；幼虫沉底变态为群体水螅体，水螅体无性增殖并出芽放出新的水母体。[S4]",
+        "migration_or_dormancy": "本次未读到季节迁徙。胁迫下囊期是可逆中间态：水母体沉降附着，形成光滑黄橙色几丁质围鞘。[S3] GBE 写囊期约 24–72 h 后变态回幼水螅体；G3 写随后 24–36 hr 长出水螅体特征。[S3][S4] 实验室可用饥饿诱导成囊。[S3][S4]",
+        "diet_or_nutrition": "实验室水螅体每日喂孵化的丰年虾。[S1] 野外食谱本次未读到定量描述，[待确认]。浮浪幼虫被 G3 写成 planktotrophic。[S4]",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "life_cycle_reversion",
+          "name_zh": "生活史逆转",
+          "name_en": "life cycle reversion",
+          "description_zh": "成熟水母体在损伤、饥饿、温度或盐度变化、铯暴露等刺激下，经囊期退回水螅体，并可多次重复。PNAS 写繁殖后逆转潜力 up to 100%。",
+          "value": "up to 100%",
+          "unit": "%",
+          "quant_status": "reported_range",
+          "source_id": "S2",
+          "problem_tags": [
+            "regeneration",
+            "longevity"
+          ]
+        },
+        {
+          "trait_id": "cyst_transdifferentiation",
+          "name_zh": "囊期转分化",
+          "name_en": "cyst-stage transdifferentiation",
+          "description_zh": "囊期水母体结构消失，细胞转分化并改组为水螅体组织。时程报道约 24–72 h 或随后 24–36 hr。",
+          "value": "24-72 h",
+          "unit": "h",
+          "quant_status": "reported_range",
+          "source_id": "S3",
+          "problem_tags": [
+            "regeneration",
+            "dormancy"
+          ]
+        },
+        {
+          "trait_id": "repeatable_rejuvenation",
+          "name_zh": "可重复返幼",
+          "name_en": "repeatable rejuvenation",
+          "description_zh": "同一动物可多次从成熟水母体回到水螅体。RSTB 2026 写同一动物可多次返回、无明显次数上限，并注明判定标准仍不统一。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S15",
+          "problem_tags": [
+            "longevity",
+            "regeneration"
+          ]
+        },
+        {
+          "trait_id": "minute_medusa",
+          "name_zh": "微小水母体",
+          "name_en": "millimetre-scale medusa",
+          "description_zh": "和歌山成熟水母体体长 about several millimetres。该句给不出毫米上下限。",
+          "value": "several millimetres",
+          "unit": "mm",
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身体有两套可互相转换的体制。水螅体是底栖群体，个员分螅茎、螅头、匍匐茎。水母体自由游泳，具缘膜下横纹肌、神经环和单眼。逆转经过囊期：触手、中胶层等水母体结构消失，外表出现黄橙色几丁质围鞘，随后长出匍匐茎和水螅芽。模式标本产地在那不勒斯湾。",
+        "physiology_zh": "实验室人工海水盐度 28 ppt，水螅体在 25°C 循环水槽的塑料皿中维持。逆转可由氯化铯、热激、针刺、饥饿、温度或盐度变化诱发。和歌山个体与同域 T. sp2 形态上分不开，须靠 rDNA 序列区分。单只水母体提不出微克级 DNA。循环、呼吸、神经传导的极限数值本次未读到，[待确认]。",
+        "cost_zh": "逆转要先拆掉水母体：游泳能力丧失，身体缩成囊，原有结构消失，再重建水螅体。饲养依赖人工海水、控温水槽和每日丰年虾；野外采集和实验室操作都被写成困难。形态鉴定不可靠。逆转失败则组织退化，个体死亡分解。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S11",
+          "S15"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_027922465.2",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 435923997,
+          "unit": "bp",
+          "note": "NCBI total_sequence_length，组装长度。论文 435.9 Mb。k-mer 估计 401954898 bp。PNAS 估计 390 Mb。不合成 C 值。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "diploid",
+        "sequencing_note": "NCBI sequencing_tech: Sequel; NextSeq500; HiSeq2500。论文：PacBio 加 Illumina；同一克隆约 1,500 只幼水母体。另有 GCA_025167195.1 Scaffold。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Turritopsis%20dohrnii/dataset_report",
+        "sources": [
+          "S1",
+          "S2",
+          "S8",
+          "S9"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab_colony",
+        "generation_time_note": "世代时间 [待确认]。逆转实验时程以小时计，不能代替世代时间。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "本次未读到本种已发表的 CRISPR、稳定转基因或连锁图。开放文献有生活史逆转诱导、RNA-Seq、比较基因组。2026 Cell 摘要写 chemical genetics，全文未开放。",
+        "ethics_or_permit": "[待确认] 采集许可与保护名录本次未读到专门法规页。本地 IUCN 表无记录。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S3",
+          "S8",
+          "S20"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Turritopsis rubra",
+          "common_zh": null,
+          "oz_ott": 975495,
+          "oz_name": "Turritopsis rubra",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属 Turritopsis。PNAS 称为 closely related species。不是树上最近姐妹。",
+          "trait_absent_zh": "缺 life_cycle_reversion 的成熟后反复逆转。PNAS 写 incapable of rejuvenating at mature stages；回复报告 53 只机械损伤水母体无一逆转。阴性身份仍有文献争论。",
+          "difference_zh": "PNAS 估计基因组约 210 Mb，本种约 390 Mb。本次 NCBI 染色体级组装 15 条染色体。Miglietta 认为 T. rubra 繁殖前后都能逆转、只是比率较低。",
+          "why_close_zh": "同属、已做成对基因组、PNAS 直接拿它当 nonimmortal 对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Turritopsis nutricula",
+          "common_zh": null,
+          "oz_ott": 461175,
+          "oz_name": "Turritopsis nutricula",
+          "oz_rank": "species",
+          "oz_note": "与本种共用俗名 Immortal jellyfish，必须用学名。",
+          "relationship_zh": "同属 Turritopsis。不是树上最近姐妹。",
+          "trait_absent_zh": "2026 Zootaxa 摘要写该种 does not possess this capability，指水母体退回水螅体。全文未开放。",
+          "difference_zh": "摘要写分布限于西大西洋。逆转实验细节 [待确认]。",
+          "why_close_zh": "同属且有公开摘要支持缺少该性状，可作第二条文献阴性；仍须打开全文复核。",
+          "source_id": "S21",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Hydra vulgaris",
+          "common_zh": null,
+          "oz_ott": 111442,
+          "oz_name": "Hydra vulgaris",
+          "oz_rank": "species",
+          "oz_note": null,
+          "shared_trait_zh": "成体组织高度可塑性与持续自我更新，以及文献中的 immortal 称呼。水螅走持续干细胞与上皮更新，并可再生；本次未读到水螅做成熟水母体退回水螅体。",
+          "independence_zh": "同纲 Hydrozoa，不同科：本种 Oceaniidae，水螅 Hydridae。生活史策略不同。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "PNAS 把 H. vulgaris 放进比较基因组名单，没有证明水螅与本种逆转使用同一套分子答案。",
+          "source_id": "S16",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Mnemiopsis leidyi",
+          "common_zh": null,
+          "oz_ott": 161877,
+          "oz_name": "Mnemiopsis leidyi",
+          "oz_rank": "species",
+          "oz_note": null,
+          "shared_trait_zh": "成熟个体在胁迫后可退回较早生活史阶段。栉水母从 mature lobate 退回 early cydippid。",
+          "independence_zh": "栉水母动物门对刺胞动物门，跨门独立。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "2024 PNAS 证明栉水母可 reverse development，本次未读到与本种共用同一分子通路的证据。",
+          "source_id": "S22",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "claim_zh": "本种草稿基因组序列总长 435.9 Mb（N50 长度 747.2 kb）。",
+          "claim_en": "Draft genome of T. dohrnii is 435.9 Mb with N50 747.2 kb.",
+          "evidence_level": "comparative_genomics",
+          "source_id": "S1",
+          "doi_or_url": "https://doi.org/10.1093/dnares/dsac047",
+          "verbatim_quote": "The total length of the draft genome sequence of T. dohrnii was 435.9 Mb (N50 length 747.2 kb).",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "repeatable_rejuvenation"
+        },
+        {
+          "claim_zh": "本种基因组中鉴定到复制、DNA 修复、端粒维持、氧化还原环境、干细胞群和胞间通讯相关基因的变异与扩增。",
+          "claim_en": null,
+          "evidence_level": "comparative_genomics",
+          "source_id": "S2",
+          "doi_or_url": "https://doi.org/10.1073/pnas.2118763119",
+          "verbatim_quote": "We have identified variants and expansions of genes associated with replication, DNA repair, telomere maintenance, redox environment, stem cell population, and intercellular communication.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "life_cycle_reversion"
+        },
+        {
+          "claim_zh": "同一论文写 LCR 期间 PRC2 靶基因沉默、多能性相关靶基因激活，并提议这些因子是返幼关键。这是表达关联加作者提议。",
+          "claim_en": null,
+          "evidence_level": "comparative_genomics",
+          "source_id": "S2",
+          "doi_or_url": "https://doi.org/10.1073/pnas.2118763119",
+          "verbatim_quote": "Moreover, we have found silencing of polycomb repressive complex 2 targets and activation of pluripotency targets during LCR, which points to these transcription factors as pluripotency inducers in T. dohrnii.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "cyst_transdifferentiation"
+        },
+        {
+          "claim_zh": "本种 GLI3 加倍，T. rubra 为单拷贝；作者据此讨论干细胞相关分子机制可能加强。",
+          "claim_en": null,
+          "evidence_level": "comparative_genomics",
+          "source_id": "S2",
+          "doi_or_url": "https://doi.org/10.1073/pnas.2118763119",
+          "verbatim_quote": "In this context, we found in T. dohrnii a duplication of GLI3 (GLI family zinc finger 3), a gene encoding a transcription factor involved in Sonic hedgehog signaling. In contrast, T. rubra only exhibits a single GLI3 copy, and this gene was absent in H. vulgaris, C. hemisphaerica, and A. aurita. In addition, all copies of GLI3 were transcriptionally active during LCR of T. dohrnii (SI Appendix, Table S4 and Fig. S5). Altogether, these results suggest some improvement in the molecular mechanisms and pathways related to stem cell function in T. dohrnii compared to T. rubra.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [
+            "GLI3"
+          ],
+          "applies_to_trait": "life_cycle_reversion"
+        },
+        {
+          "claim_zh": "GBE 2021 报告囊期富集衰老或寿命、转座元件调控、DNA 修复与损伤应答、泛素相关过程的基因。",
+          "claim_en": null,
+          "evidence_level": "comparative_genomics",
+          "source_id": "S3",
+          "doi_or_url": "https://doi.org/10.1093/gbe/evab136",
+          "verbatim_quote": "Our DGE analyses of sequential stages of T. dohrnii’s life cycle stages show that novel and characterized genes associated with aging/lifespan, regulation of transposable elements, DNA repair, and damage response, and Ubiquitin-related processes, among others, were enriched in the cyst stage.",
+          "quote_location": "fulltext_oa",
+          "genes_or_pathways": [],
+          "applies_to_trait": "cyst_transdifferentiation"
+        },
+        {
+          "claim_zh": "Grigorenko 等 2026 摘要称抑制 RAS 通路尤其是 PI3K/AKT 轴可直接触发逆转过程。全文未开放，主张不超过摘要。",
+          "claim_en": null,
+          "evidence_level": "experimental_causal",
+          "source_id": "S20",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2026.10.048",
+          "verbatim_quote": "Using chemical genetics, we found that ROT is directly triggered by the inhibition of the RAS pathway, particularly the PI3K/AKT axis, which connects it to conserved signal transduction mechanisms.",
+          "quote_location": "abstract",
+          "genes_or_pathways": [
+            "RAS",
+            "PI3K/AKT"
+          ],
+          "applies_to_trait": "life_cycle_reversion"
+        },
+        {
+          "claim_zh": "NCBI Datasets 将 GCA_027922465.2 标为 reference genome，组装级别 Contig，组装长度 435923997 bp。",
+          "claim_en": null,
+          "evidence_level": "database_record",
+          "source_id": "S8",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Turritopsis%20dohrnii/dataset_report",
+          "verbatim_quote": "\"accession\":\"GCA_027922465.2\" ；\"assembly_level\":\"Contig\" ；\"refseq_category\":\"reference genome\" ；\"total_sequence_length\":\"435923997\"",
+          "quote_location": "database_field",
+          "genes_or_pathways": [],
+          "applies_to_trait": "repeatable_rejuvenation"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "p1_trigger_vs_death",
+          "question_zh": "[推测] 若要问「成熟水母体体细胞逆转的充分触发条件是什么，哪些刺激只会致死」，可优先考虑本种作为阳性、Turritopsis rubra / ott 975495 作为阴性、Hydra vulgaris / ott 111442 作为趋同重复。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": 111442,
+          "recommended_strategy_zh": "[推测] 建议策略：生理干预，把机械损伤、饥饿、温度、盐度、铯暴露分成可重复的剂量曲线，并记录逆转、停滞与死亡分解三种结局。",
+          "bottleneck_zh": "饲养与物种鉴定困难；遗传操作本次未读到。",
+          "depends_on_source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "p2_cyst_grn",
+          "question_zh": "[推测] 若要问「囊期转分化的基因调控网络哪一段是本种特有的」，可优先考虑本种作为阳性、Turritopsis rubra / ott 975495 作为阴性、Mnemiopsis leidyi / ott 161877 作为远缘返幼重复。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": 161877,
+          "recommended_strategy_zh": "[推测] 建议策略：比较基因组加阶段特异单细胞或单核转录组，先把囊期细胞类型图谱做出来。",
+          "bottleneck_zh": "组装仍为 Contig；T. rubra 阴性是否成立仍有争论 [待确认]。",
+          "depends_on_source_ids": [
+            "S2",
+            "S3",
+            "S4",
+            "S8"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "p3_quantitative_trait",
+          "question_zh": "[推测] 若要问「成熟后反复逆转是不是同属里的数量性状，而不是有或无」，可优先考虑本种作为高比率阳性、Turritopsis rubra / ott 975495 作为低比率或阴性对照。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 建议策略：同属多物种在同一实验室、同一刺激下做逆转比率的生理比较，再决定要不要做群体遗传。",
+          "bottleneck_zh": "隐存种鉴定困难。",
+          "depends_on_source_ids": [
+            "S1",
+            "S2",
+            "S6"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "p4_lata_phenotype",
+          "question_zh": "[推测] 若要问「树上最近姐妹 Turritopsis lata 到底会不会成熟后逆转」，可优先考虑本种作为阳性、Turritopsis rubra / ott 975495 作为文献阴性，先把 T. lata / ott 1085449 的表型测出来。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 建议策略：先做生活史与逆转诱导的生理观察，再决定是否值得测基因组。",
+          "bottleneck_zh": "T. lata 逆转能力 [待确认]；本次 NCBI 无该种基因组报告。",
+          "depends_on_source_ids": [
+            "S14"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "p5_hydra_vs_turritopsis",
+          "question_zh": "[推测] 若要问「水螅的持续干细胞更新与本种的成体生活史逆转是不是同一套分子答案」，可优先考虑本种作为阳性、Turritopsis rubra / ott 975495 作为近缘对照、Hydra vulgaris / ott 111442 作为远缘趋同。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": 111442,
+          "recommended_strategy_zh": "[推测] 建议策略：比较基因组，聚焦 DNA 修复、转座元件沉默与干细胞相关通路，不预先假定同源基因就是同源机制。",
+          "bottleneck_zh": "水螅已有 Complete Genome，本种仍是 Contig。",
+          "depends_on_source_ids": [
+            "S3",
+            "S4",
+            "S16",
+            "S17",
+            "S8",
+            "S18"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "p6_culture_before_crispr",
+          "question_zh": "[推测] 若要问「在正向遗传或 CRISPR 之前，实验室保种本身要先解决什么」，可优先考虑本种作为阳性、Turritopsis rubra / ott 975495 作为已有染色体级组装的同属对照。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 建议策略：先把可重复的人工海水培养、诱导逆转和个体识别做成标准流程，再谈杂交或基因编辑。",
+          "bottleneck_zh": "遗传工具本次未读到；2026 Cell 全文未开放 [待确认]。",
+          "depends_on_source_ids": [
+            "S1",
+            "S3",
+            "S19",
+            "S20"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "p7_failed_reversion_death",
+          "question_zh": "[推测] 若要问「逆转失败而死亡分解的个体，与成功成囊的个体在损伤阈值上差在哪里」，可优先考虑本种作为阳性、Turritopsis rubra / ott 975495 作为在回复实验中大量退化的对照。",
+          "positive_species_id": "turritopsis-dohrnii",
+          "negative_ott": 975495,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 建议策略：生理干预加个体追踪，把尚未逆转和已经死亡分开记录。",
+          "bottleneck_zh": "自然种群中的死亡与捕食 [待确认]。",
+          "depends_on_source_ids": [
+            "S5",
+            "S6"
+          ],
+          "speculation": true
+        }
+      ],
+      "problem_tags": [
+        "regeneration",
+        "longevity",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "tier": 1,
+          "citation": "Hasegawa Y, Watanabe T, Otsuka R, Toné S, Kubota S, Hirakawa H. 2023. Genome assembly and transcriptomic analyses of the repeatedly rejuvenating jellyfish Turritopsis dohrnii. DNA Research 30:dsac047. PMID 36519838. PMCID PMC9835754.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9835754&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Only two hydromedusan species, Turritopsis dohrnii and T. sp., have exhibited experimental multiple-repeat life cycle reversion in the laboratory, which can be artificially induced by various means such as incubation with CsCl, heat shock, and mechanical damage with needles.",
+          "used_for": [
+            "extreme_traits[3]",
+            "genome_profile",
+            "experimental_tractability",
+            "solved_mechanisms[0]",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "tier": 1,
+          "citation": "Pascual-Torner M, Carrero D, Pérez-Silva JG, et al. 2022. Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation. PNAS 119:e2118763119. PMID 36037356. PMCID PMC9459311.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9459311&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Here, we report the genome assembly of T. dohrnii and its congeneric species Turritopsis rubra, incapable of rejuvenating at mature stages.",
+          "used_for": [
+            "close_negative_controls[0]",
+            "solved_mechanisms[1]",
+            "solved_mechanisms[2]",
+            "solved_mechanisms[3]",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "tier": 1,
+          "citation": "Matsumoto Y, Miglietta MP. 2021. Cellular Reprogramming and Immortality: Expression Profiling Reveals Putative Genes Involved in Turritopsis dohrnii's Life Cycle Reversal. Genome Biology and Evolution 13:evab136. PMID 34132809. PMCID PMC8480191.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8480191&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "whose medusae respond to damage or senescence by metamorphosing into a juvenile stage (the polyp), briefly passing through an intermediate and uncharacterized stage (the cyst), where cellular transdifferentiation occurs.",
+          "used_for": [
+            "life_history.migration_or_dormancy",
+            "experimental_tractability",
+            "solved_mechanisms[4]",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "tier": 1,
+          "citation": "Matsumoto Y, Piraino S, Miglietta MP. 2019. Transcriptome Characterization of Reverse Development in Turritopsis dohrnii (Hydrozoa, Cnidaria). G3 9:4127-4138. PMID 31619459. PMCID PMC6893190.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6893190&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Medusae of Turritopsis dohrnii undergo reverse development in response to physical damage, adverse environmental conditions, or aging.",
+          "used_for": [
+            "life_history.reproduction",
+            "anatomy_physiology",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "tier": 1,
+          "citation": "Miglietta MP. 2023. On the perils of working on nonmodel organisms. PNAS 120:e2216683120. PMID 36893273. PMCID PMC10089194.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10089194&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The assertion that T. rubra is incapable of postreproductive regeneration is incorrect.",
+          "used_for": [
+            "close_negative_controls[0].difference_zh",
+            "documentary_story",
+            "anatomy_physiology.cost_zh"
+          ]
+        },
+        {
+          "source_id": "S6",
+          "tier": 1,
+          "citation": "Pascual-Torner M, Quesada V. 2023. Reply to Miglietta: Toward doing rigorous and innovative science with nonmodel organisms. PNAS 120:e2217389120. PMID 36893278. PMCID PMC10089189.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10089189&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Results of ontogeny reversal trial in 53 T. rubra medusae induced by mechanical damage: None of them reverted and 74% degenerated by day 50 of the experiment (Top).",
+          "used_for": [
+            "close_negative_controls[0].trait_absent_zh",
+            "open_genetic_puzzles.p7"
+          ]
+        },
+        {
+          "source_id": "S7",
+          "tier": 1,
+          "citation": "Correction for Pascual-Torner et al. 2023. PNAS 120:e2303228120. PMID 36972462. PMCID PMC10083558.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10083558&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The authors note that to further facilitate the comparison of molecular characteristics of both Turritopsis species, the authors have added information about species identification in a file called “Species ID” that was uploaded to the folder https://github.com/vqf/turritopsis.",
+          "used_for": [
+            "pending_notes"
+          ]
+        },
+        {
+          "source_id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets genome report for Turritopsis dohrnii.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Turritopsis%20dohrnii/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"accession\":\"GCA_027922465.2\" ；\"assembly_level\":\"Contig\" ；\"refseq_category\":\"reference genome\" ；\"total_sequence_length\":\"435923997\"",
+          "used_for": [
+            "genome_profile.assembly_accession",
+            "genome_profile.assembly_level",
+            "genome_profile.genome_size"
+          ]
+        },
+        {
+          "source_id": "S9",
+          "tier": 1,
+          "citation": "NCBI Datasets taxonomy for Turritopsis dohrnii.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Turritopsis%20dohrnii",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"tax_id\":308579,\"organism_name\":\"Turritopsis dohrnii\"",
+          "used_for": [
+            "ncbi_taxid"
+          ]
+        },
+        {
+          "source_id": "S10",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite read-only query, 2026-12-19.",
+          "doi_or_url": "https://local.evolution-novel/vendor/OZtree/localdb/oz.sqlite",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "Turritopsis dohrnii",
+          "used_for": [
+            "oz_ott",
+            "oz_name",
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S11",
+          "tier": 2,
+          "citation": "WoRMS AphiaID 151801 Turritopsis dohrnii, World Hydrozoa Database, accessed 2026-12-19.",
+          "doi_or_url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Turritopsis%20dohrnii?like=false&marine_only=true",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"family\":\"Oceaniidae\"",
+          "used_for": [
+            "habitat_biome",
+            "synonyms",
+            "earth_context",
+            "anatomy_physiology"
+          ]
+        },
+        {
+          "source_id": "S12",
+          "tier": 2,
+          "citation": "Catalogue of Life taxon 59R4M Turritopsis dohrnii (Weismann, 1883).",
+          "doi_or_url": "https://api.catalogueoflife.org/dataset/3LR/taxon/59R4M",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"scientificName\":\"Turritopsis dohrnii\"",
+          "used_for": [
+            "sci_name",
+            "habitat_biome"
+          ]
+        },
+        {
+          "source_id": "S13",
+          "tier": 2,
+          "citation": "GBIF vernacularNames for taxonKey 2266021.",
+          "doi_or_url": "https://api.gbif.org/v1/species/2266021/vernacularNames?limit=300",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"vernacularName\":\"Immortal Jellyfish\"",
+          "used_for": [
+            "common_en"
+          ]
+        },
+        {
+          "source_id": "S14",
+          "tier": 1,
+          "citation": "Seo Y, Chae J, Ki JS. 2021. The complete mitochondrial genome of the hydrozoan jellyfish Turritopsis lata. Mitochondrial DNA B Resour. PMID 34179492. PMCID PMC8205065.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8205065&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "our molecular phylogenetic analysis using 13 PCGs within hydrozoans showed that T. lata was the closest to Turritopsis dohrnii.",
+          "used_for": [
+            "open_genetic_puzzles.p4"
+          ]
+        },
+        {
+          "source_id": "S15",
+          "tier": 1,
+          "citation": "Rejuvenation in invertebrates and their relevance for ageing biology. 2026. Philosophical Transactions of the Royal Society B. PMCID PMC13755914.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13755914&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "whose sexually mature medusa can return to the polyp stage through an intermediate cyst stage multiple times in the same animal, without any noticeable limits",
+          "used_for": [
+            "extreme_traits[2]",
+            "anatomy_physiology.physiology_zh"
+          ]
+        },
+        {
+          "source_id": "S16",
+          "tier": 1,
+          "citation": "Skvortsov DA et al. 2026. Telomerase expression and activity in the immortal cnidarian Hydra. PMID 42682710. PMCID PMC13529943.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13529943&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "It is well established that Hydra polyps exhibit continuous tissue dynamics: cells proliferate intensively in the mid-body (Campbell, 1967), migrate toward the periphery (tentacles and foot), differentiate into various cell types, and are eventually shed at the extremities (Holstein and Hobmayer, 1991).",
+          "used_for": [
+            "distant_convergent_peers[0]",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S17",
+          "tier": 1,
+          "citation": "Chapman JA et al. 2010. The dynamic genome of Hydra. Nature 464:592-596. PMCID PMC4479502.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4479502&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Today, Hydra is an important model for studies of axial patterning3, stem cell biology4 and regeneration5.",
+          "used_for": [
+            "distant_convergent_peers[0].mechanism_note_zh"
+          ]
+        },
+        {
+          "source_id": "S18",
+          "tier": 1,
+          "citation": "NCBI Datasets genome report for Hydra vulgaris.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Hydra%20vulgaris/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"accession\":\"GCF_037890685.1\"",
+          "used_for": [
+            "genome_profile sequencing_note comparative"
+          ]
+        },
+        {
+          "source_id": "S19",
+          "tier": 1,
+          "citation": "NCBI Datasets genome report for Turritopsis rubra.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Turritopsis%20rubra/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"accession\":\"GCA_039566895.2\"",
+          "used_for": [
+            "close_negative_controls[0].difference_zh"
+          ]
+        },
+        {
+          "source_id": "S20",
+          "tier": 1,
+          "citation": "Grigorenko AP et al. 2026. Genome reprogramming drives life cycle reversal and organismal rejuvenation. Cell. PMID 43166466. DOI 10.1016/j.cell.2026.10.048. Full text not open.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43166466&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "Using chemical genetics, we found that ROT is directly triggered by the inhibition of the RAS pathway, particularly the PI3K/AKT axis, which connects it to conserved signal transduction mechanisms.",
+          "used_for": [
+            "solved_mechanisms[5]",
+            "experimental_tractability.genetic_tools"
+          ]
+        },
+        {
+          "source_id": "S21",
+          "tier": 1,
+          "citation": "The Identity of Turritopsis nutricula McCrady 1857 (Hydrozoa, Cnidaria). 2026. Zootaxa. PMID 42408946. DOI 10.11646/zootaxa.5750.1.5.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42408946&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "does not possess this capability, suggesting distinct life cycle characteristics.",
+          "used_for": [
+            "close_negative_controls[1]"
+          ]
+        },
+        {
+          "source_id": "S22",
+          "tier": 1,
+          "citation": "Reverse development in the ctenophore Mnemiopsis leidyi. 2024. PNAS. PMID 39471228. PMCID PMC11551415.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11551415&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Here, we demonstrate that the ctenophore Mnemiopsis leidyi is capable of reversal from mature lobate to early cydippid when fed following a period of stress.",
+          "used_for": [
+            "distant_convergent_peers[1]"
+          ]
+        },
+        {
+          "source_id": "S23",
+          "tier": 1,
+          "citation": "Schmich J et al. 2007. Induction of reverse development in two marine Hydrozoans. Int J Dev Biol. PMID 17183464.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17183464&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "For the first time, we show here that exposure to cesium chloride (CsCl), an inducer of larval metamorphosis, may also induce RD, highlighting similarities and differences between these two master ontogenetic processes in cnidarians.",
+          "used_for": [
+            "anatomy_physiology.physiology_zh"
+          ]
+        },
+        {
+          "source_id": "S24",
+          "tier": 2,
+          "citation": "earth_state.json Cambrian period record.",
+          "doi_or_url": "https://local.evolution-novel/evo-novel/graph/web/data/earth_state.json",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"id\": \"cambrian\"",
+          "used_for": [
+            "earth_periods",
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S25",
+          "tier": 1,
+          "citation": "Investigating the evolution and features of regeneration using cnidarians. 2025. Integr Comp Biol. PMCID PMC12464823.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12464823&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Turritopsis dohrnii, when stressed or damaged, reverts from a medusa to a polyp stage through cell transdifferentiation and changes in expression of genes associated with aging, development, tissue differentiation, transposable elements (TEs), and undescribed functions (Matsumoto et al. 2019).",
+          "used_for": [
+            "experimental_tractability.genetic_tools"
+          ]
+        },
+        {
+          "source_id": "S26",
+          "tier": 2,
+          "citation": "WoRMS AphiaID 290157 Hydra vulgaris.",
+          "doi_or_url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hydra%20vulgaris?like=false&marine_only=false",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"family\":\"Hydridae\"",
+          "used_for": [
+            "distant_convergent_peers[0].independence_zh"
+          ]
+        },
+        {
+          "source_id": "S27",
+          "tier": 1,
+          "citation": "PubMed XML PMID 36519838.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36519838&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The total length of the draft genome sequence of T. dohrnii was 435.9 Mb (N50 length 747.2 kb).",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S28",
+          "tier": 1,
+          "citation": "PubMed XML PMID 36037356.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36037356&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "is the only metazoan able to rejuvenate repeatedly after its medusae reproduce, hinting at biological immortality and challenging our understanding of aging.",
+          "used_for": [
+            "solved_mechanisms context"
+          ]
+        }
+      ],
+      "pending_notes": [
+        "中文俗名灯塔水母：GBIF/WoRMS 本次无中文记录 [待确认]",
+        "origin_ma 物种自身起源 [待确认]",
+        "寿命与世代时间 [待确认]",
+        "野外捕食与自然死亡率 [待确认]",
+        "本种染色体数 [待确认]",
+        "T. lata 逆转能力 [待确认]",
+        "T. rubra 阴性身份文献争论 [待确认]",
+        "2026 Cell 全文未开放 [待确认]",
+        "CRISPR 等遗传操作本次未读到 [待确认]"
+      ],
+      "source_file": "species/turritopsis-dohrnii.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "moloch-horridus",
+      "sci_name": "Moloch horridus",
+      "display_species": "Moloch horridus",
+      "common_zh": "澳洲棘蜥（魔蜥）",
+      "common_en": "Thorny Devil",
+      "kingdom_or_clade": "Metazoa",
+      "intake_type": "understudied_experiment",
+      "synonyms": [],
+      "ncbi_taxid": 52198,
+      "oz_ott": 116307,
+      "oz_name": "Moloch horridus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "属节点 Moloch 本地库 MISS；物种叶节点命中，无需降级。Agamidae 节点 ott 101200 存在但 age 为 null。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": null,
+      "origin_quote": null,
+      "earth_periods": [
+        "neogene",
+        "quaternary",
+        "paleogene"
+      ],
+      "habitat_biome": "australian_arid",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-19",
+      "authors": [
+        "Worker G"
+      ],
+      "hook_title": "不喝水洼，却能用皮肤把雨水送到嘴边",
+      "documentary_story": "澳洲内陆的沙地上，棘蜥几乎只吃蚂蚁，浑身长满尖刺，四肢短、身体宽，走得很慢。[S4][S12][S13] 口舌适合对付细小蚂蚁，作者写成不能直接饮水，于是鳞片之间的细沟把落到身上的水吸进去，再送到嘴边。[S1][S3] 活体实验中，滴上的水向四周铺开，没有德州角蜥那种定向流向吻部。[S1] 填满毛细系统约需体重百分之三点一九的水；站在近饱和湿沙上只能灌到百分之五十九，当时没有饮水。[S3] 实验室里喂的是当地采集的蚂蚁，每隔一两天一次；定量测量皮肤输水必须用活蜥蜴，馆藏标本的输水时程会明显变慢。[S1] 同科的中部须蜥成体既吃昆虫也吃植物，捕食后还要反复加工猎物，正好衬出专食蚂蚁有多极端。[S5][S10] 北美沙漠角蜥与阿拉伯沙蜥也各自用皮肤收集水分，说明这套办法在干旱蜥蜴里不止出现一次。[S2][S8] 代价同样清楚：食性和饲养要求特殊，很少被长期圈养；艾丽斯泉沙漠公园的圈养个体平均存活二点一六年。[S4] 野外寿命的原始论文本次没有打开，基因组组装在 NCBI 仍是空白，遗传机制还没有公开答案。[S6][S7]",
+      "earth_context": "飞蜥科冠群的系统发育中位年代为 90 Ma，落在白垩纪；澳洲所在的 Amphibolurinae 冠群中位年代为 43.0 Ma，落在古近纪。[S11] 另一篇摘要给出东南亚与澳洲飞蜥约 30 MYA 的分歧，置信区间 14–41 MYA，两套数字不合成一个物种起源。[S16] 新近纪开阔生境扩张，澳洲大陆干旱化也被写成从早中新世以来影响部分有鳞类多样化的背景。[S11][S17] 本种自身起源百万年数本次没有合格文献，标 [待确认]。现存记录见于西澳与南澳沙漠，并延续进入第四纪。[S9] 物种叶节点无年代，不当化石首次出现。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] AnAge 无条目。Adriaanse 2024 转述野外 6–20 years，并报告圈养平均存活 2.16 y、最长 9.7 years。Pianka 1970 原文未打开。",
+          "source_id": "S4"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] 本次未读到世代天数。",
+          "source_id": null
+        },
+        "reproduction": "卵生细节、窝卵数与孵化期本次未读到开放测量，[待确认]。Adriaanse 等写该园自 1996 年起维持圈养群，含野外捕获、救护与园内繁殖个体。[S4]",
+        "migration_or_dormancy": "本次未读到季节迁徙或休眠的专门描述。JEB 2016 摘要评估雨、水洼、露、皮肤凝结和湿沙等水源。[S3] Comanns 2017 写先前研究观察到铲沙行为。[S1]",
+        "diet_or_nutrition": "小型蚁食者，英文写作 myrmecophagous。[S4] Meyers & Herrel 2005 把它与 Phrynosoma platyrhinos 一起写成 highly specialized ant-eating lizards。[S5] 实验室个体喂当地采集蚂蚁，每 1–2 天一次。[S1]",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "cutaneous_capillary_water",
+          "name_zh": "皮肤毛细集水",
+          "name_en": "cutaneous capillary water harvesting",
+          "description_zh": "鳞间毛细通道收集并输送环境水到口部。背侧毛细容积 5.76 µl cm−2，腹侧 4.45 µl cm−2；灌满系统需体重 3.19%。",
+          "value": "3.19% body mass; 5.76 µl cm−2 dorsal",
+          "unit": "%; µl cm−2",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "radial_skin_transport",
+          "name_zh": "皮肤放射状输水",
+          "name_en": "radial cutaneous water transport",
+          "description_zh": "活体皮肤输水无方向性，7 µl 水滴放射状超过 9.2 mm。",
+          "value": "9.2",
+          "unit": "mm",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "myrmecophagy",
+          "name_zh": "专食蚂蚁",
+          "name_en": "myrmecophagy",
+          "description_zh": "小型蚁食者。Meyers 摘要称 highly specialized ant-eating。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S4",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "defensive_thorns",
+          "name_zh": "防御棘刺",
+          "name_en": "defensive thorns",
+          "description_zh": "全身防御性棘刺。系统发育论文写作 highly specialized defensive thorns。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S11",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "slow_wide_body",
+          "name_zh": "短肢宽体慢行",
+          "name_en": "short-limbed wide body",
+          "description_zh": "沙地上移动缓慢，四肢短、身体宽，在陆栖飞蜥中体形独特。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S13",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "ant_specialist_feeding_kinematics",
+          "name_zh": "蚁食取食运动学",
+          "name_en": "ant-specialist feeding kinematics",
+          "description_zh": "无身体前冲、舌伸出更快、猎物加工减少、可调节张口慢相；单次取食快于当时研究过的其他鬣蜥类。",
+          "value": null,
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S5",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "招牌结构是覆瓦状鳞片之间的半管状通道网。通道围绕带大棘刺的不规则六边形鳞片，形成近六边形网络；大通道再被突起分成更细的亚毛细管。背侧主通道宽约 186 µm，腹侧约 158 µm。头骨为短钝吻、眶后区粗壮、背腹向高。身体短肢、宽体，并具防御棘刺。",
+        "physiology_zh": "Comanns 2011 把体表写成覆盖身体、减少下层组织失水的系统；收集到的水要经鳞间毛细系统输送。活体背侧水滴完全吸入通道约 1.17 s，输送持续约 9.79 s。亚毛细结构被作者写成把输送距离延长约 39%。结构化表面被写成几乎完全可润湿，接触角低于 10°，并估计棘蜥蜂窝结构的粗糙比约 3；凝结比无结构表面提高约 100%。循环、呼吸、体温调节点本次未读到本种原测极限，[待确认]。",
+        "cost_zh": "口舌适应蚂蚁取食，同时被作者写成不能直接饮水，必须依赖皮肤集水。专食与特殊饲养使该种很少被长期圈养。圈养群平均存活 2.16 年，作者将其与转述的野外 6–20 年对照，但寄生虫是否导致缩短未能判定。定量皮肤输水需要活体，馆藏标本会延迟并改变时程。基因组空白使比较遗传学研究目前做不成。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6",
+          "S11",
+          "S12",
+          "S13"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": "none",
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": null,
+          "note": "[待确认] NCBI Datasets taxon 52198 dataset_report 返回 {}。",
+          "source_id": "S6"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "PubMed Moloch horridus AND genome 仅命中 Adriaanse 2024；该文 genomic DNA 来自粪便球虫，不是宿主基因组组装。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/52198/dataset_report",
+        "sources": [
+          "S4",
+          "S6",
+          "S7"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "zoo_or_botanic",
+        "generation_time_note": "世代时间 [待确认]。皮肤输水实验以秒计，不能代替世代时间。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "本次未读到本种已发表的 CRISPR、转基因、连锁图或宿主基因组组装。开放文献有皮肤输水高速摄像、µCT、SEM 与取食运动学。",
+        "ethics_or_permit": "本地库 IUCN LC。Comanns 2017 写明西澳大学动物伦理委员会批准 RA/3/100/1260，并持 Parks and Wildlife 许可 SF009451。CITES 附录 [待确认]。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S4",
+          "S5",
+          "S6",
+          "S14"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Pogona vitticeps",
+          "common_zh": "中部须蜥",
+          "oz_ott": 913382,
+          "oz_name": "Pogona vitticeps",
+          "oz_rank": "species",
+          "oz_note": "GBIF/COL 中文俗名记录为中部鬆獅蜥、鬃獅蜥。",
+          "relationship_zh": "同科 Agamidae，同属澳洲 Amphibolurinae。本地 sqlite 无 parent 列。不是本档从 sqlite 重算的最近姐妹。",
+          "trait_absent_zh": "缺 myrmecophagy 与 ant_specialist_feeding_kinematics。Meyers & Herrel 2005 把 Pogona vitticeps 写成 dietary generalist。皮肤毛细集水是否缺失 [待确认]。",
+          "difference_zh": "成体食谱含昆虫与其他无脊椎动物，并有大量植物性食物。容易适应圈养。已有染色体级参考基因组 GCA_051106095.1。",
+          "why_close_zh": "同科、同大陆辐射、已做成基因组，并且 2005 年取食运动学论文直接拿它当食性泛化对照。",
+          "source_id": "S5",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Phrynosoma cornutum",
+          "common_zh": "德州角蜥",
+          "oz_ott": 968168,
+          "oz_name": "Phrynosoma cornutum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "shared_trait_zh": "干旱环境中的皮肤毛细集水。Comanns 2011 把它与棘蜥、阿拉伯蟾头蜥一起写成独立演化出 moisture harvesting 的三个种。",
+          "independence_zh": "本种 Agamidae，对照种 Phrynosomatidae。三种在不同干旱区分别演化；皮肤结构与功能被写成显著趋同。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "形态上都有鳞间毛细通道与蜂窝状微饰；角蜥水流定向流向口部，棘蜥为放射状。分子通路未知。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Phrynosoma platyrhinos",
+          "common_zh": "沙漠角蜥",
+          "oz_ott": 671419,
+          "oz_name": "Phrynosoma platyrhinos",
+          "oz_rank": "species",
+          "oz_note": null,
+          "shared_trait_zh": "专食蚂蚁，并用皮肤微通道从雨滴和湿土毛细吸水。",
+          "independence_zh": "Phrynosomatidae 对 Agamidae。Meyers 2005 与 Lee 2026 分别支持蚁食与皮肤饮水。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "已有染色体级基因组，可作为趋同侧桥梁。分子机制异同未知。",
+          "source_id": "S8",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Phrynocephalus arabicus",
+          "common_zh": "阿拉伯沙蜥",
+          "oz_ott": 4124863,
+          "oz_name": "Phrynocephalus arabicus",
+          "oz_rank": "species",
+          "oz_note": "任务亦称阿拉伯蟾头蜥。本地俗名 Arabian Toadhead Agama。",
+          "shared_trait_zh": "独立演化出 moisture harvesting，具蜂窝状鳞面微饰与鳞间毛细系统。",
+          "independence_zh": "同科 Agamidae，但分布在近东与阿拉伯半岛干旱区，与澳洲棘蜥地理隔离。Comanns 2011 写三种 independently 演化。",
+          "mechanism_similarity": "unknown",
+          "mechanism_note_zh": "本次 NCBI 无基因组报告。分子机制未知。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "scale_capillary_morphogenesis",
+          "question_zh": "[推测] 若要问「鳞间毛细通道与蜂窝状微饰的形态发生由哪些表皮基因调控」，可优先考虑本种作为阳性、Pogona vitticeps / ott 913382 作为近缘对照、Phrynosoma cornutum / ott 968168 作为趋同重复。",
+          "positive_species_id": "moloch-horridus",
+          "negative_ott": 913382,
+          "convergent_ott": 968168,
+          "recommended_strategy_zh": "[推测] 先做本种参考基因组，再与 Pogona、Phrynosoma platyrhinos 做比较基因组和皮肤发育转录组。",
+          "bottleneck_zh": "本种基因组空白；Pogona 是否缺乏皮肤集水仍 [待确认]。",
+          "depends_on_source_ids": [
+            "S1",
+            "S2",
+            "S6"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "ant_feeding_genetics",
+          "question_zh": "[推测] 若要问「专食蚂蚁是否伴随可核对的舌、颌与消化基因改变」，可优先考虑本种作为阳性、Pogona vitticeps / ott 913382 作为食性泛化阴性、Phrynosoma platyrhinos / ott 671419 作为远缘蚁食重复。",
+          "positive_species_id": "moloch-horridus",
+          "negative_ott": 913382,
+          "convergent_ott": 671419,
+          "recommended_strategy_zh": "[推测] 比较基因组加舌与颌肌发育表达，不预先假定蚁食就是同一套分子答案。",
+          "bottleneck_zh": "本种基因组空白；世代时间 [待确认]。",
+          "depends_on_source_ids": [
+            "S5",
+            "S10",
+            "S6"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "defensive_thorn_development",
+          "question_zh": "[推测] 若要问「防御棘刺是鳞片附属结构的局部夸张，还是另一套皮肤附属器程序」，可优先考虑本种作为阳性、Pogona vitticeps / ott 913382 作为近缘对照。",
+          "positive_species_id": "moloch-horridus",
+          "negative_ott": 913382,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 比较基因组加鳞片与棘刺发育切片或空间转录组。",
+          "bottleneck_zh": "本种遗传操作本次未读到；采样需伦理与野外许可。",
+          "depends_on_source_ids": [
+            "S11",
+            "S1"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "ant_chemical_tolerance",
+          "question_zh": "[推测] 若要问「蚁酸或蚂蚁化学防御是否留下可检验的解毒或耐受改变」，可优先考虑本种作为阳性、Pogona vitticeps / ott 913382 作为阴性。",
+          "positive_species_id": "moloch-horridus",
+          "negative_ott": 913382,
+          "convergent_ott": 671419,
+          "recommended_strategy_zh": "[推测] 先做食谱化学与生理耐受测量，再决定是否扫描代谢基因。",
+          "bottleneck_zh": "本次未读到本种蚁毒耐受的原测论文，表型本身仍 [待确认]。",
+          "depends_on_source_ids": [
+            "S4",
+            "S5"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "directional_vs_radial_transport",
+          "question_zh": "[推测] 若要问「棘蜥放射状输水与角蜥定向输水是不是同一套通道几何的不同参数」，可优先考虑本种作为阳性、Pogona vitticeps / ott 913382 作为近缘对照、Phrynosoma platyrhinos / ott 671419 作为已有基因组的趋同种。",
+          "positive_species_id": "moloch-horridus",
+          "negative_ott": 913382,
+          "convergent_ott": 671419,
+          "recommended_strategy_zh": "[推测] 比较皮肤通道几何与颌运动，再做跨科比较基因组。",
+          "bottleneck_zh": "Phrynosoma cornutum 本次 NCBI 无基因组。",
+          "depends_on_source_ids": [
+            "S1",
+            "S19"
+          ],
+          "speculation": true
+        },
+        {
+          "puzzle_id": "sampling_before_genomics",
+          "question_zh": "[推测] 若要问「在比较基因组之前，宿主 DNA 与饲养本身要先解决什么」，可优先考虑本种作为阳性、Pogona vitticeps / ott 913382 作为已有参考基因组的同科对照。",
+          "positive_species_id": "moloch-horridus",
+          "negative_ott": 913382,
+          "convergent_ott": null,
+          "recommended_strategy_zh": "[推测] 先建立可重复的非损伤采样与短期饲养流程，再谈群体重测序。",
+          "bottleneck_zh": "基因组空白；CITES 附录 [待确认]。",
+          "depends_on_source_ids": [
+            "S4",
+            "S1",
+            "S6"
+          ],
+          "speculation": true
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "tier": 1,
+          "citation": "Comanns P, Esser FJ, Kappel PH, Baumgartner W, Shaw J, Withers PC. 2017. Adsorption and movement of water by skin of the Australian thorny devil (Agamidae: Moloch horridus). Royal Society Open Science.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5627102&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Moisture-harvesting lizards, such as the Australian thorny devil Moloch horridus, have remarkable adaptations for inhabiting arid regions.",
+          "used_for": [
+            "documentary_story",
+            "extreme_traits",
+            "anatomy_physiology"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "tier": 1,
+          "citation": "Comanns P, Effertz C, Hischen F, Staudt K, Böhme W, Baumgartner W. 2011. Moisture harvesting and water transport through specialized micro-structures on the integument of lizards. Beilstein Journal of Nanotechnology.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3148043&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "We have investigated three different lizard species which have developed the ability for moisture harvesting independently, viz. the Australian thorny devil (Moloch horridus), the Arabian toadhead agama (Phrynocephalus arabicus) and the Texas horned lizard (Phrynosoma cornutum).",
+          "used_for": [
+            "distant_convergent_peers",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "tier": 1,
+          "citation": "Comanns P, Withers PC, Esser FJ, Baumgartner W. 2016. Cutaneous water collection by a moisture-harvesting lizard, the thorny devil (Moloch horridus). Journal of Experimental Biology. PubMed abstract only.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27807218&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "The water volume required to fill the skin capillary system is 3.19% of body mass.",
+          "used_for": [
+            "extreme_traits",
+            "documentary_story",
+            "life_history"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "tier": 1,
+          "citation": "Adriaanse K, Morgan T, Gasser RB, Koehler AV. 2024. First record of Isospora amphiboluri in the thorny devil, Moloch horridus. International Journal for Parasitology: Parasites and Wildlife.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11414535&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The thorny devil, Moloch horridus, is a small myrmecophagous lizard, endemic to arid Australia.",
+          "used_for": [
+            "life_history",
+            "experimental_tractability",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "tier": 1,
+          "citation": "Meyers JJ, Herrel A. 2005. Prey capture kinematics of ant-eating lizards. Journal of Experimental Biology. PubMed abstract only.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15601883&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "By comparing the prey capture kinematics and overall feeding behavior in two highly specialized ant-eating lizards (Moloch horridus and Phrynosoma platyrhinos) with those of two closely related dietary generalists (Pogona vitticeps and Uma notata), we investigate whether dietary specialization has been accompanied by changes in the function and use of the feeding system.",
+          "used_for": [
+            "close_negative_controls",
+            "life_history",
+            "extreme_traits"
+          ]
+        },
+        {
+          "source_id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome dataset_report for taxon 52198 Moloch horridus. Empty object.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/52198/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "{}",
+          "used_for": [
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S7",
+          "tier": 1,
+          "citation": "NCBI Datasets taxonomy taxon 52198.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/52198",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"tax_id\":52198,\"organism_name\":\"Moloch horridus\"",
+          "used_for": [
+            "ncbi_taxid",
+            "sci_name"
+          ]
+        },
+        {
+          "source_id": "S8",
+          "tier": 1,
+          "citation": "Lee S, Choi J, Kim W, Jung S, Kim SJ, Kim W, Kim HY. 2026. Soil water harvest inspired by desert horned lizards, Phrynosoma platyrhinos. PNAS.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13320694&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Notably, many species of desert horned lizards utilize a dermal drinking method, employing integumental microchannels to draw water from raindrops and moist soils via capillary action.",
+          "used_for": [
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S9",
+          "tier": 1,
+          "citation": "He G, Zhang C, Dong Z. 2023. Survival in desert: Extreme water adaptations and bioinspired structural designs. iScience.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9830228&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "While M. horridus lives in the desert regions of Western and South Australia, P. cornutum occupies a variety of open desert and grassland habitats in North America.",
+          "used_for": [
+            "earth_context",
+            "life_history"
+          ]
+        },
+        {
+          "source_id": "S10",
+          "tier": 1,
+          "citation": "Patel HR et al. 2025. A near telomere-to-telomere phased genome assembly and annotation for the Australian central bearded dragon Pogona vitticeps. GigaScience.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12360841&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The bearded dragon feeds on insects and other invertebrates, but a substantial component of the diet of adults is vegetable matter.",
+          "used_for": [
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S11",
+          "tier": 1,
+          "citation": "Scarpetta SG, Karin BR, Corl A, McGuire JA. 2026. The Evolutionary History of Dragon Lizards (Squamata: Agamidae) Revealed by Phylogenomics. Systematic Biology. DOI 10.1093/sysbio/syaf088.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13445634&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Phylogenomic timetrees indicate that crown Agamidae evolved during the Late Cretaceous (median age 90 Ma), and the crown clades of Agaminae, Amphibolurinae, and Draconinae are Cenozoic radiations, appearing in the late Eocene (median age 43.0 Ma), early Oligocene (median age 29.7 Ma), and early Eocene (median age 52.4 Ma), respectively (Supplementary Fig. S13).",
+          "used_for": [
+            "earth_context",
+            "extreme_traits"
+          ]
+        },
+        {
+          "source_id": "S12",
+          "tier": 1,
+          "citation": "Gray JA, Sherratt E, Hutchinson MN, Jones MEH. 2019. Changes in ontogenetic patterns facilitate diversification in skull shape of Australian agamid lizards. BMC Evolutionary Biology. DOI 10.1186/s12862-018-1335-6.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6325775&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "The third extreme form of shape variation has a short and blunt snout, robust post-orbit elements, and a dorsoventrally deep overall skull profile, e.g. Ctenophorus nuchalis, Ct. reticulatus and Moloch horridus.",
+          "used_for": [
+            "anatomy_physiology"
+          ]
+        },
+        {
+          "source_id": "S13",
+          "tier": 1,
+          "citation": "Collar DC, Schulte JA II, O'Meara BC, Losos JB. 2010. Habitat use affects morphological diversification in dragon lizards. Journal of Evolutionary Biology. DOI 10.1111/j.1420-9101.2010.01971.x.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=2878605&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "an extreme example of this is the thorny devil, Moloch horridus, which moves slowly over sandy deserts (Pianka & Vitt, 2003) and possesses short limbs and a wide body that is unique among terrestrial agamid species",
+          "used_for": [
+            "extreme_traits",
+            "documentary_story"
+          ]
+        },
+        {
+          "source_id": "S14",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite read-only URI with immutable=1.",
+          "doi_or_url": "file:vendor/OZtree/localdb/oz.sqlite?mode=ro&immutable=1",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "leaf ott 116307 name Moloch horridus；iucn LC；vern Thorny Devil",
+          "used_for": [
+            "oz_ott",
+            "iucn_status",
+            "common_en"
+          ]
+        },
+        {
+          "source_id": "S15",
+          "tier": 2,
+          "citation": "GBIF vernacular names for Moloch horridus, usageKey 2466435.",
+          "doi_or_url": "https://api.gbif.org/v1/species/2466435/vernacularNames?limit=300",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"vernacularName\":\"澳洲魔蜥\",\"language\":\"zho\"",
+          "used_for": [
+            "common_zh"
+          ]
+        },
+        {
+          "source_id": "S16",
+          "tier": 1,
+          "citation": "Hugall AF, Lee MSY. 2004. Molecular claims of Gondwanan age for Australian agamid lizards are untenable. Molecular Biology and Evolution. PubMed abstract.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15297599&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "Analyses of the mtDNA data using more appropriate methods and new information from nuclear (c-mos) sequences suggest a much more recent divergence between SE Asian and Australian agamids (around 30 MYA).",
+          "used_for": [
+            "earth_context"
+          ]
+        },
+        {
+          "source_id": "S17",
+          "tier": 2,
+          "citation": "Repository earth_state.json period neogene.",
+          "doi_or_url": "evo-novel/graph/web/data/earth_state.json",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "新近纪草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化（细节待确认）。",
+          "used_for": [
+            "earth_context",
+            "earth_periods"
+          ]
+        },
+        {
+          "source_id": "S18",
+          "tier": 1,
+          "citation": "NCBI Datasets genome dataset_report for Pogona vitticeps.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Pogona%20vitticeps/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"accession\":\"GCA_051106095.1\"",
+          "used_for": [
+            "genome_profile",
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S19",
+          "tier": 1,
+          "citation": "NCBI Datasets genome dataset_report for Phrynosoma platyrhinos.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Phrynosoma%20platyrhinos/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"accession\":\"GCA_020142125.1\"",
+          "used_for": [
+            "genome_profile",
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S20",
+          "tier": 1,
+          "citation": "Comanns et al. 2015. Directional, passive liquid transport: the Texas horned lizard as a model for a biomimetic liquid diode. Journal of the Royal Society Interface. PMC XML abstract only.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4535411&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "Moisture-harvesting lizards such as the Texas horned lizard (Iguanidae: Phrynosoma cornutum) live in arid regions.",
+          "used_for": [
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S21",
+          "tier": 1,
+          "citation": "Joel AC, Linde JRN, Comanns P, Emonts C, Weissbach M, Flecks M, Rödder D. 2021. Phylogenetic and morphological influence on habitat choice in moisture-harvesting horned lizards (Phrynosoma spp.). Ecology and Evolution.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8525137&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "M. horridus is often used as a comparison species for Phrynosoma, as it inhabits a similar habitat in Australia, but developed moisture‐harvesting independently of Phrynosoma",
+          "used_for": [
+            "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S22",
+          "tier": 1,
+          "citation": "Koochekian et al. 2022. A chromosome-level genome assembly and annotation of the desert horned lizard, Phrynosoma platyrhinos. Gigascience.",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8848323&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "fulltext_oa",
+          "verbatim_quote": "Here, we introduce the genome of the desert horned lizard, Phrynosoma platyrhinos, an iguanid lizard occupying extreme desert conditions of the American southwest.",
+          "used_for": [
+            "distant_convergent_peers",
+            "genome_profile"
+          ]
+        },
+        {
+          "source_id": "S23",
+          "tier": 2,
+          "citation": "ITIS scientific name search for Moloch horridus, TSN 1055593.",
+          "doi_or_url": "https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName?srchKey=Moloch%20horridus",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"combinedName\":\"Moloch horridus\"",
+          "used_for": [
+            "sci_name"
+          ]
+        },
+        {
+          "source_id": "S24",
+          "tier": 2,
+          "citation": "Catalogue of Life COL Checklist taxon 43WS4, Moloch horridus accepted.",
+          "doi_or_url": "https://api.checklistbank.org/dataset/3LR/taxon/43WS4",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"scientificName\":\"Moloch horridus\"",
+          "used_for": [
+            "sci_name"
+          ]
+        },
+        {
+          "source_id": "S25",
+          "tier": 1,
+          "citation": "Zghikh LN et al. 2014. Morphology and fibre-type distribution in the tongue of the Pogona vitticeps lizard (Iguania, Agamidae). Journal of Anatomy. NCBI PMC XML 仅含 front matter 与 abstract。",
+          "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4174021&retmode=xml",
+          "accessed_on": "2026-12-19",
+          "read_scope": "abstract",
+          "verbatim_quote": "omnivorous agamids (Pogona sp., this study)",
+          "used_for": [
+            "close_negative_controls"
+          ]
+        },
+        {
+          "source_id": "S26",
+          "tier": 2,
+          "citation": "AnAge species page for Moloch horridus.",
+          "doi_or_url": "https://genomics.senescence.info/species/entry.php?species=Moloch_horridus",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "AnAge entry not found",
+          "used_for": [
+            "life_history.lifespan"
+          ]
+        },
+        {
+          "source_id": "S27",
+          "tier": 2,
+          "citation": "Repository earth_state.json periods quaternary, paleogene, cretaceous.",
+          "doi_or_url": "evo-novel/graph/web/data/earth_state.json",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "\"id\": \"quaternary\"",
+          "used_for": [
+            "earth_periods"
+          ]
+        },
+        {
+          "source_id": "S28",
+          "tier": 1,
+          "citation": "NCBI Datasets genome dataset_report for Phrynosoma cornutum and Phrynocephalus arabicus. Empty objects.",
+          "doi_or_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Phrynosoma%20cornutum/dataset_report",
+          "accessed_on": "2026-12-19",
+          "read_scope": "database_field",
+          "verbatim_quote": "{}",
+          "used_for": [
+            "genome_profile",
+            "distant_convergent_peers"
+          ]
+        }
+      ],
+      "pending_notes": [
+        "common_zh 任务名与 GBIF/COL 澳洲魔蜥并存 [待确认]",
+        "species origin_ma unknown [待确认]",
+        "Agamidae 90 Ma / Amphibolurinae 43.0 Ma vs Hugall ~30 MYA [待确认]",
+        "maximum longevity; AnAge missing; Pianka 1970 unread [待确认]",
+        "generation time, clutch size, incubation [待确认]",
+        "host genome size, chromosome number, ploidy [待确认]",
+        "Pogona vitticeps absence of cutaneous water harvesting [待确认]",
+        "Pogona chromosome counts 18 vs 16 [待确认]",
+        "Chlamydosaurus kingii BioSample geo_loc_name Puerto Rico [待确认]",
+        "JEB 2016 and Meyers 2005 full text closed [待确认]",
+        "CITES appendix [待确认]",
+        "GoaT unused [待确认]",
+        "ant chemical tolerance [待确认]",
+        "Bentley Blumer 1962 unread [待确认]",
+        "PMID 37099636 PubMed hit is unrelated to Moloch horridus [待确认]"
+      ],
+      "source_file": "species/moloch-horridus.md"
+    }
+  ],
+  "by_ott": {
+    "768674": "giraffa-camelopardalis",
+    "47947": "welwitschia-mirabilis",
+    "566397": "turritopsis-dohrnii",
+    "116307": "moloch-horridus"
+  },
+  "by_slug": {
+    "giraffe": "giraffa-camelopardalis",
+    "giraffa-camelopardalis": "giraffa-camelopardalis",
+    "welwitschia-mirabilis": "welwitschia-mirabilis",
+    "turritopsis-dohrnii": "turritopsis-dohrnii",
+    "moloch-horridus": "moloch-horridus"
+  },
+  "by_period": {
+    "hadean": [],
+    "eoarchean": [],
+    "paleoarchean": [],
+    "mesoarchean": [],
+    "neoarchean": [],
+    "siderian": [],
+    "rhyacian": [],
+    "orosirian": [],
+    "statherian": [],
+    "calymmian": [],
+    "ectasian": [],
+    "stenian": [],
+    "tonian": [],
+    "cryogenian": [],
+    "ediacaran": [],
+    "cambrian": [
+      "turritopsis-dohrnii"
+    ],
+    "ordovician": [],
+    "silurian": [],
+    "devonian": [],
+    "carboniferous": [],
+    "permian": [],
+    "triassic": [],
+    "jurassic": [],
+    "cretaceous": [
+      "welwitschia-mirabilis"
+    ],
+    "paleogene": [
+      "welwitschia-mirabilis",
+      "moloch-horridus"
+    ],
+    "neogene": [
+      "giraffa-camelopardalis",
+      "welwitschia-mirabilis",
+      "moloch-horridus"
+    ],
+    "quaternary": [
+      "giraffa-camelopardalis",
+      "welwitschia-mirabilis",
+      "turritopsis-dohrnii",
+      "moloch-horridus"
+    ]
+  },
+  "generator": "build_species_atlas.py"
+}

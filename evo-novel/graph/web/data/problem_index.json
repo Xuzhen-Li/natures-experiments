@@ -1,0 +1,218 @@
+{
+  "schema_version": "02-2026-12-19",
+  "generated_at": "2026-12-19T11:55:13Z",
+  "brand": "天然实验 · Nature's Experiments",
+  "problem_count": 18,
+  "problems": [
+    {
+      "id": "regeneration",
+      "label_zh": "再生",
+      "label_en": "regeneration",
+      "description_zh": "损伤后器官或附肢如何重建，哪些近缘失去了这种能力",
+      "species_slugs": [
+        "turritopsis-dohrnii"
+      ],
+      "species_otts": [
+        566397
+      ],
+      "count": 1
+    },
+    {
+      "id": "cancer_resistance",
+      "label_zh": "抗癌 / 肿瘤抑制",
+      "label_en": "cancer resistance",
+      "description_zh": "大体型、长寿或高再生背景下如何压低肿瘤发生",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "cardiovascular_extreme",
+      "label_zh": "极端心血管",
+      "label_en": "cardiovascular extreme",
+      "description_zh": "高血压、长颈供血、潜水心率等循环极限",
+      "species_slugs": [
+        "giraffe"
+      ],
+      "species_otts": [
+        768674
+      ],
+      "count": 1
+    },
+    {
+      "id": "desiccation_tolerance",
+      "label_zh": "耐脱水 / 复苏",
+      "label_en": "desiccation tolerance",
+      "description_zh": "失水后仍能存活或复苏的细胞与个体机制",
+      "species_slugs": [
+        "welwitschia-mirabilis",
+        "moloch-horridus"
+      ],
+      "species_otts": [
+        47947,
+        116307
+      ],
+      "count": 2
+    },
+    {
+      "id": "longevity",
+      "label_zh": "长寿",
+      "label_en": "longevity",
+      "description_zh": "寿命显著超出近缘的遗传与生理基础",
+      "species_slugs": [
+        "welwitschia-mirabilis",
+        "turritopsis-dohrnii"
+      ],
+      "species_otts": [
+        47947,
+        566397
+      ],
+      "count": 2
+    },
+    {
+      "id": "dormancy",
+      "label_zh": "休眠 / 滞育",
+      "label_en": "dormancy",
+      "description_zh": "代谢压低、季节或胁迫休眠、复苏时序",
+      "species_slugs": [
+        "turritopsis-dohrnii"
+      ],
+      "species_otts": [
+        566397
+      ],
+      "count": 1
+    },
+    {
+      "id": "polyploidy",
+      "label_zh": "多倍性",
+      "label_en": "polyploidy",
+      "description_zh": "全基因组加倍及其对表型、减数分裂、基因表达的影响",
+      "species_slugs": [
+        "welwitschia-mirabilis"
+      ],
+      "species_otts": [
+        47947
+      ],
+      "count": 1
+    },
+    {
+      "id": "genome_expansion",
+      "label_zh": "基因组巨型化",
+      "label_en": "genome expansion",
+      "description_zh": "C 值或组装长度极端增大，重复序列与调控后果",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "genome_reduction",
+      "label_zh": "基因组缩小 / 丢失",
+      "label_en": "genome reduction",
+      "description_zh": "寄生、共生或极端精简导致的基因与内含子丢失",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "extreme_metabolism",
+      "label_zh": "极端代谢",
+      "label_en": "extreme metabolism",
+      "description_zh": "高血糖、低代谢、特殊能量底物、季节性代谢重编程",
+      "species_slugs": [
+        "giraffe",
+        "welwitschia-mirabilis"
+      ],
+      "species_otts": [
+        768674,
+        47947
+      ],
+      "count": 2
+    },
+    {
+      "id": "hypoxia_tolerance",
+      "label_zh": "缺氧耐受",
+      "label_en": "hypoxia tolerance",
+      "description_zh": "潜水、高原、淤泥、潮间带低氧下的存活",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "cold_tolerance",
+      "label_zh": "极寒耐受",
+      "label_en": "cold tolerance",
+      "description_zh": "冰点下膜稳定性、抗冻、过冷却",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "symbiosis",
+      "label_zh": "特殊共生",
+      "label_en": "symbiosis",
+      "description_zh": "固氮、光合共生、专性菌群等跨物种整合",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "terrestrialization",
+      "label_zh": "登陆 / 陆生适应",
+      "label_en": "terrestrialization",
+      "description_zh": "从水生到陆生或二次回到极端陆地环境的结构与基因变化",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "secondary_metabolism",
+      "label_zh": "特殊次生代谢",
+      "label_en": "secondary metabolism",
+      "description_zh": "毒素、防御化合物、药用分子的合成与调控",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    },
+    {
+      "id": "sensory_extreme",
+      "label_zh": "极端感官或生物电",
+      "label_en": "sensory extreme",
+      "description_zh": "电感受、回声定位、红外、极端视觉等",
+      "species_slugs": [
+        "giraffe"
+      ],
+      "species_otts": [
+        768674
+      ],
+      "count": 1
+    },
+    {
+      "id": "appendage_innovation",
+      "label_zh": "附肢或角的创新",
+      "label_en": "appendage innovation",
+      "description_zh": "角、鳍改肢、特殊附肢的发育与再生（鹿角等）",
+      "species_slugs": [
+        "giraffe"
+      ],
+      "species_otts": [
+        768674
+      ],
+      "count": 1
+    },
+    {
+      "id": "salinity_tolerance",
+      "label_zh": "极端盐度耐受",
+      "label_en": "salinity tolerance",
+      "description_zh": "高盐或快速盐度变化下的渗透调节",
+      "species_slugs": [],
+      "species_otts": [],
+      "count": 0
+    }
+  ],
+  "by_intake_type": {
+    "classic_solved": 2,
+    "emerging_model": 1,
+    "understudied_experiment": 1
+  },
+  "generator": "build_species_atlas.py"
+}

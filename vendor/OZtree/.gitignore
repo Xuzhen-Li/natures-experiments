@@ -12,6 +12,8 @@ OZprivate/data/YanTree/generate_tree.lock
 OZprivate/data/YanTree/generate_tree.out
 static/FinalOutputs/pics/*
 OZprivate/rawJS/OZTreeModule/dist/*
+!OZprivate/rawJS/OZTreeModule/dist/OZentry.d7d007551f914f3e46f6.js
+!OZprivate/rawJS/OZTreeModule/dist/OZui.36473f52bf88faff097f.js
 OZprivate/rawJS/OZTreeModule/docs/_compiled.markdown
 node_modules
 OZprivate/ServerScripts/Tests/BlatSearch.code_cache
