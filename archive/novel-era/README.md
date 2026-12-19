@@ -26,3 +26,28 @@
   或仓库根 [`index.html`](../../index.html)
 
 地球史正典仍留在 `evo-novel/canon/`，生命树脊柱与 27 纪数据仍留在 `evo-novel/graph/web/data/`，不在本封存目录内。
+
+## 第二批：旧小说工具与写作辅助目录（2026-12-19）
+
+同日将仓库根目录仍属小说连载时代的工具与写作辅助材料，继续以 `mv` 迁入本目录，**零删除**，相对路径形状保持不变。
+
+- **角色 prompt**：`agents/`（`composer.md`、`planner.md`、`polisher.md`、`reviewer.md`、`router.md`、`science-qa.md`、`settler.md`、`writer.md`）
+- **共享门禁与文风片段**：`prompts/`（`contracts.md`、`craft-gate.md`、`de-ai-checklist.md`、`science-gate.md`、`style-card.md`）
+- **写作模板**：`templates/`（`chapter-outline.md`、`character-card.md`、`world-building.md`）
+- **技法笔记**：`notes/`（`01`–`10`）
+- **拆书与写作法则**：`analysis/`
+- **过时策略稿**：`00-open-world-strategy.md`、`00-strategy.md`
+- **旧小说流程 6 份**：`workflows/next-chapter.md`、`workflows/new-book.md`、`workflows/science-fix.md`、`workflows/oa-aside-fill.md`、`workflows/takeover.md`、`workflows/audit-only.md`
+
+仓库根目录 `workflows/` 仍保留现用流程：`explore-audit.md`、`earth-globe.md`、`taxon-intro-fill.md`、`art-pipeline.md`。
+
+## 第三批：过渡期扁平物种档案（2026-12-20）
+
+4 份 M0 扁平副本已升级为七级分类学目录树（`species/<界>/<门>/<纲>/<目>/<科>/<属>/<种>/README.md`），41 键 JSON 与原文逐键对齐。旧扁平文件以 `mv` 迁入 [`flat-species-m0/`](flat-species-m0/)，**零删除**：
+
+- `flat-species-m0/giraffe.md`
+- `flat-species-m0/welwitschia-mirabilis.md`
+- `flat-species-m0/turritopsis-dohrnii.md`
+- `flat-species-m0/moloch-horridus.md`
+
+现行阅读入口是七级目录树与自动生成的 [`species/README.md`](../../species/README.md)。

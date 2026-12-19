@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-19T11:55:13Z",
+  "generated_at": "2026-12-19T16:01:49Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 4,
   "species": [
@@ -618,7 +618,17 @@
         "Europe PMC fullTextXML incomplete; NCBI PMC XML used",
         "霍加狓 vs GBIF/COL 㺢㹢狓 [待确认]"
       ],
-      "source_file": "species/giraffe.md"
+      "source_file": "species/Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Artiodactyla",
+        "Giraffidae",
+        "Giraffa",
+        "Giraffa_camelopardalis"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -1376,7 +1386,17 @@
         "Ephedra sinica species-level leaf morphology unread",
         "POWO 403; UCMP 404; GoaT unused"
       ],
-      "source_file": "species/welwitschia-mirabilis.md"
+      "source_file": "species/Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Gnetopsida",
+        "Welwitschiales",
+        "Welwitschiaceae",
+        "Welwitschia",
+        "Welwitschia_mirabilis"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -2186,7 +2206,17 @@
         "2026 Cell 全文未开放 [待确认]",
         "CRISPR 等遗传操作本次未读到 [待确认]"
       ],
-      "source_file": "species/turritopsis-dohrnii.md"
+      "source_file": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Hydrozoa",
+        "Anthoathecata",
+        "Oceaniidae",
+        "Turritopsis",
+        "Turritopsis_dohrnii"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -2909,7 +2939,17 @@
         "Bentley Blumer 1962 unread [待确认]",
         "PMID 37099636 PubMed hit is unrelated to Moloch horridus [待确认]"
       ],
-      "source_file": "species/moloch-horridus.md"
+      "source_file": "species/Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Reptilia",
+        "Squamata",
+        "Agamidae",
+        "Moloch",
+        "Moloch_horridus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md"
     }
   ],
   "by_ott": {
@@ -2919,11 +2959,23 @@
     "116307": "moloch-horridus"
   },
   "by_slug": {
-    "giraffe": "giraffa-camelopardalis",
     "giraffa-camelopardalis": "giraffa-camelopardalis",
+    "giraffe": "giraffa-camelopardalis",
+    "Giraffa_camelopardalis": "giraffa-camelopardalis",
+    "Giraffa-camelopardalis": "giraffa-camelopardalis",
+    "giraffa_camelopardalis": "giraffa-camelopardalis",
     "welwitschia-mirabilis": "welwitschia-mirabilis",
+    "Welwitschia_mirabilis": "welwitschia-mirabilis",
+    "Welwitschia-mirabilis": "welwitschia-mirabilis",
+    "welwitschia_mirabilis": "welwitschia-mirabilis",
     "turritopsis-dohrnii": "turritopsis-dohrnii",
-    "moloch-horridus": "moloch-horridus"
+    "Turritopsis_dohrnii": "turritopsis-dohrnii",
+    "Turritopsis-dohrnii": "turritopsis-dohrnii",
+    "turritopsis_dohrnii": "turritopsis-dohrnii",
+    "moloch-horridus": "moloch-horridus",
+    "Moloch_horridus": "moloch-horridus",
+    "Moloch-horridus": "moloch-horridus",
+    "moloch_horridus": "moloch-horridus"
   },
   "by_period": {
     "hadean": [],

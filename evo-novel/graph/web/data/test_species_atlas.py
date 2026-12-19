@@ -27,6 +27,20 @@ FOCAL = (
     ("turritopsis-dohrnii", "turritopsis-dohrnii.md", "turritopsis-dohrnii", 566397, "Turritopsis dohrnii", "emerging_model"),
     ("moloch-horridus", "moloch-horridus.md", "moloch-horridus", 116307, "Moloch horridus", "understudied_experiment"),
 )
+RANKED_TAXA = {
+    "giraffa-camelopardalis": [
+        "Animalia", "Chordata", "Mammalia", "Artiodactyla", "Giraffidae", "Giraffa", "Giraffa_camelopardalis",
+    ],
+    "welwitschia-mirabilis": [
+        "Plantae", "Tracheophyta", "Gnetopsida", "Welwitschiales", "Welwitschiaceae", "Welwitschia", "Welwitschia_mirabilis",
+    ],
+    "turritopsis-dohrnii": [
+        "Animalia", "Cnidaria", "Hydrozoa", "Anthoathecata", "Oceaniidae", "Turritopsis", "Turritopsis_dohrnii",
+    ],
+    "moloch-horridus": [
+        "Animalia", "Chordata", "Reptilia", "Squamata", "Agamidae", "Moloch", "Moloch_horridus",
+    ],
+}
 
 
 def check(cond, msg):
@@ -41,6 +55,19 @@ def load(path: Path):
 
 def connect():
     return sqlite3.connect(atlas.sqlite_uri(SQLITE_PATH), uri=True)
+
+
+def discovered():
+    paths, ranked = atlas.discover_dossier_paths()
+    check(paths, "no species dossiers discovered")
+    by_id = {}
+    for path in paths:
+        rec = atlas.parse_dossier_json(path)
+        sid = rec.get("species_id")
+        check(sid, f"{path} missing species_id")
+        check(sid not in by_id, f"duplicate species_id {sid}")
+        by_id[sid] = (path, rec)
+    return paths, ranked, by_id
 
 
 def lookup(con, ott: int):
@@ -59,13 +86,21 @@ def lookup(con, ott: int):
 def test_dossiers():
     period_ids = {p["id"] for p in load(EARTH_PATH)["periods"]}
     check(len(period_ids) == 27, period_ids)
+    paths, ranked, by_id = discovered()
+    check(len(paths) == 4, f"expected 4 dossiers, got {len(paths)}")
+    if ranked:
+        check(all(p.name == "README.md" for p in paths), "ranked discovery must read README.md only")
+        check(not any(p.parent == SPECIES_DIR for p in paths), "ranked mode must ignore flat species/*.md")
+    else:
+        check(all(p.parent == SPECIES_DIR and p.name != "README.md" for p in paths), "flat fallback")
     con = connect()
     try:
         for slug, filename, species_id, ott, sci, intake in FOCAL:
-            path = SPECIES_DIR / filename
-            rec = atlas.parse_dossier_json(path)
-            check(set(rec) == set(atlas.DOSSIER_KEYS), f"{filename} keys {sorted(set(rec) ^ set(atlas.DOSSIER_KEYS))}")
-            check(len(rec) == 41, f"{filename} key count {len(rec)}")
+            check(species_id in by_id, f"missing dossier for {species_id}")
+            path, rec = by_id[species_id]
+            label = atlas.dossier_label(path)
+            check(set(rec) == set(atlas.DOSSIER_KEYS), f"{label} keys {sorted(set(rec) ^ set(atlas.DOSSIER_KEYS))}")
+            check(len(rec) == 41, f"{label} key count {len(rec)}")
             check(rec["species_id"] == species_id, rec["species_id"])
             check(rec["oz_ott"] == ott, rec["oz_ott"])
             check(rec["sci_name"] == sci, rec["sci_name"])
@@ -74,20 +109,29 @@ def test_dossiers():
             tags = rec["problem_tags"]
             check(1 <= len(tags) <= 5, tags)
             for tag in tags:
-                check(tag in atlas.PROBLEM_TAG_IDS, f"{filename} bad tag {tag}")
+                check(tag in atlas.PROBLEM_TAG_IDS, f"{label} bad tag {tag}")
             for pid in rec["earth_periods"]:
-                check(pid in period_ids, f"{filename} bad period {pid}")
+                check(pid in period_ids, f"{label} bad period {pid}")
             table, _id, _row, name, _ozid = lookup(con, ott)
-            check(table == rec["oz_table"], f"{filename} table")
-            check(name == rec["oz_name"], f"{filename} oz_name {name!r}")
+            check(table == rec["oz_table"], f"{label} table")
+            check(name == rec["oz_name"], f"{label} oz_name {name!r}")
             if rec["oz_table"] == "leaf":
-                check(rec["oz_age_ma"] is None, f"{filename} leaf age")
-            check(rec["close_negative_controls"], f"{filename} missing close controls")
+                check(rec["oz_age_ma"] is None, f"{label} leaf age")
+            check(rec["close_negative_controls"], f"{label} missing close controls")
             for ctrl in rec["close_negative_controls"] + rec["distant_convergent_peers"]:
                 ctable, _cid, _crow, cname, _cozid = lookup(con, int(ctrl["oz_ott"]))
-                check(cname == ctrl["oz_name"], f"{filename} control {ctrl['oz_ott']} {cname!r} != {ctrl['oz_name']!r}")
+                check(cname == ctrl["oz_name"], f"{label} control {ctrl['oz_ott']} {cname!r} != {ctrl['oz_name']!r}")
                 check(ctable in ("leaf", "node"), ctable)
-            check(slug == Path(filename).stem, slug)
+            if ranked:
+                ranks = atlas.taxonomy_path_for(path)
+                check(ranks == RANKED_TAXA[species_id], ranks)
+                issues = atlas.ranked_markdown_issues(path)
+                check(not issues, issues)
+                text = path.read_text(encoding="utf-8")
+                check("<details>" in text and "```json" in text, f"{label} JSON details wrap")
+            else:
+                check(path == SPECIES_DIR / filename, path)
+                check(slug == Path(filename).stem, slug)
     finally:
         con.close()
 
@@ -108,17 +152,31 @@ def test_atlas_files():
     check(set(atlas_obj["by_period"]) == set(period_ids), atlas_obj["by_period"].keys())
 
     by_id = {row["species_id"]: row for row in atlas_obj["species"]}
+    _paths, ranked, dossiers = discovered()
     con = connect()
     try:
         for slug, filename, species_id, ott, sci, intake in FOCAL:
-            rec = atlas.parse_dossier_json(SPECIES_DIR / filename)
+            path, rec = dossiers[species_id]
             pub = by_id[species_id]
-            check(pub["source_file"] == f"species/{filename}", pub["source_file"])
+            source_file = atlas.repo_relative(path)
+            check(pub["source_file"] == source_file, pub["source_file"])
+            extra = set(pub) - set(atlas.DOSSIER_KEYS) - {"source_file"}
+            if ranked:
+                check(extra == {"taxonomy_path", "github_doc_path"}, extra)
+                check(pub["taxonomy_path"] == RANKED_TAXA[species_id], pub.get("taxonomy_path"))
+                check(pub["github_doc_path"] == source_file, pub.get("github_doc_path"))
+            else:
+                check(extra == set(), extra)
+                check(pub["source_file"] == f"species/{filename}", pub["source_file"])
             for key in atlas.DOSSIER_KEYS:
                 check(pub[key] == rec[key], f"{species_id} field {key} drifted from Markdown JSON")
             check(atlas_obj["by_ott"][str(ott)] == species_id, atlas_obj["by_ott"])
             check(atlas_obj["by_slug"][slug] == species_id, atlas_obj["by_slug"])
             check(atlas_obj["by_slug"][species_id] == species_id, atlas_obj["by_slug"])
+            if ranked:
+                folder = RANKED_TAXA[species_id][-1]
+                check(atlas_obj["by_slug"][folder] == species_id, atlas_obj["by_slug"])
+                check(atlas_obj["by_slug"][folder.replace("_", "-")] == species_id, atlas_obj["by_slug"])
             for pid in rec["earth_periods"]:
                 check(species_id in atlas_obj["by_period"][pid], f"{species_id} missing from by_period[{pid}]")
             check(pub["intake_type"] == intake, pub["intake_type"])
@@ -220,13 +278,22 @@ def test_rebuild_matches_disk():
     check(atlas.strip_generated_at(disk_atlas) == atlas.strip_generated_at(fresh_atlas), "species_atlas.json stale")
     check(atlas.strip_generated_at(disk_problems) == atlas.strip_generated_at(fresh_problems), "problem_index.json stale")
     check(atlas.strip_generated_at(disk_cache) == atlas.strip_generated_at(fresh_cache), "oz_static_cache.json stale")
+    if atlas.ranked_mode():
+        index_path = atlas.SPECIES_INDEX_PATH
+        check(index_path.is_file(), "missing species/README.md")
+        fresh_index = atlas.render_species_index(atlas.current_records())
+        disk_index = index_path.read_text(encoding="utf-8")
+        check(disk_index == fresh_index, "species/README.md stale")
+        issues = atlas.species_index_issues(disk_index, atlas.current_records())
+        check(not issues, issues)
 
 
 def main():
     test_dossiers()
     test_atlas_files()
     test_rebuild_matches_disk()
-    print("ok 4 species dossiers + species_atlas.json + problem_index.json + oz_static_cache.json")
+    extra = " + species/README.md" if atlas.ranked_mode() else ""
+    print("ok 4 species dossiers + species_atlas.json + problem_index.json + oz_static_cache.json" + extra)
 
 
 if __name__ == "__main__":

@@ -12,6 +12,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import build_species_atlas as atlas_build
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 WEB = HERE.parent
@@ -31,7 +33,7 @@ PAGE_SRC = re.compile(
     r"stratigraphy\.org/(chart|news)"
 )
 HAN = re.compile(r"[\u4e00-\u9fff]")
-JSON_FENCE = re.compile(r"```json\n(.*?)```", re.S)
+JSON_FENCE = re.compile(r"```json\r?\n(.*?)```", re.S)
 RETIRED_JSON = (
     ("index.json", re.compile(r"(?<!problem_)index\.json")),
     ("outline_v2.json", re.compile(r"outline_v2\.json")),
@@ -72,11 +74,11 @@ def load_json(p: Path):
 
 def parse_dossier(path: Path) -> dict | None:
     text = read(path)
-    m = JSON_FENCE.search(text)
-    if not m:
+    blocks = JSON_FENCE.findall(text)
+    if not blocks:
         return None
     try:
-        rec = json.loads(m.group(1))
+        rec = json.loads(blocks[-1])
     except json.JSONDecodeError:
         return None
     return rec if isinstance(rec, dict) else None
@@ -198,22 +200,60 @@ def check_species_stack() -> None:
     if not SPECIES_DIR.is_dir():
         FAIL.append("missing species/")
         return
-    for path in sorted(SPECIES_DIR.glob("*.md")):
-        rec = parse_dossier(path)
-        if rec is None:
-            FAIL.append(f"species/{path.name} is not a valid JSON dossier")
-            continue
-        sid = rec.get("species_id")
-        if not sid:
-            FAIL.append(f"species/{path.name} missing species_id")
-            continue
-        dossiers[str(sid)] = path
+    paths, ranked = atlas_build.discover_dossier_paths()
+    if ranked:
+        for path in paths:
+            rec = parse_dossier(path)
+            rel = path.relative_to(ROOT).as_posix()
+            if rec is None:
+                FAIL.append(f"{rel} is not a valid JSON dossier")
+                continue
+            keys = set(rec)
+            if keys != set(atlas_build.DOSSIER_KEYS):
+                FAIL.append(f"{rel} 41-key JSON mismatch")
+            sid = rec.get("species_id")
+            if not sid:
+                FAIL.append(f"{rel} missing species_id")
+                continue
+            dossiers[str(sid)] = path
+            for issue in atlas_build.ranked_markdown_issues(path):
+                FAIL.append(issue)
+        index_path = SPECIES_DIR / "README.md"
+        if not index_path.is_file():
+            FAIL.append("missing species/README.md taxonomy index")
+        else:
+            try:
+                records = atlas_build.current_records()
+            except Exception as exc:
+                FAIL.append("species index rebuild failed: " + str(exc))
+                records = []
+            if records:
+                for issue in atlas_build.species_index_issues(read(index_path), records):
+                    FAIL.append(issue)
+                fresh = atlas_build.render_species_index(records)
+                if read(index_path) != fresh:
+                    FAIL.append("species/README.md differs from builder output")
+    else:
+        for path in sorted(SPECIES_DIR.glob("*.md")):
+            if path.name == "README.md":
+                continue
+            rec = parse_dossier(path)
+            if rec is None:
+                FAIL.append(f"species/{path.name} is not a valid JSON dossier")
+                continue
+            sid = rec.get("species_id")
+            if not sid:
+                FAIL.append(f"species/{path.name} missing species_id")
+                continue
+            dossiers[str(sid)] = path
 
     matched = 0
     for row in species:
         sid = row.get("species_id")
         src = row.get("source_file") or ""
-        path = ROOT / src if src else dossiers.get(str(sid))
+        path = dossiers.get(str(sid)) if ranked else (ROOT / src if src else dossiers.get(str(sid)))
+        if path is None and src:
+            path = ROOT / src
         if path is None or not path.is_file():
             FAIL.append(f"no species dossier for atlas {sid}")
             continue
@@ -227,6 +267,15 @@ def check_species_stack() -> None:
         if rec.get("sci_name") != row.get("sci_name"):
             FAIL.append(f"{sid} sci_name mismatch between dossier and atlas")
             continue
+        if ranked:
+            expected_src = path.relative_to(ROOT).as_posix()
+            if src and src != expected_src:
+                FAIL.append(f"{sid} source_file {src!r} != {expected_src!r}")
+            tax = row.get("taxonomy_path")
+            if tax != atlas_build.taxonomy_path_for(path):
+                FAIL.append(f"{sid} taxonomy_path mismatch")
+            if row.get("github_doc_path") != expected_src:
+                FAIL.append(f"{sid} github_doc_path mismatch")
         matched += 1
     if matched < 4:
         FAIL.append(f"species/ has {matched} valid dossiers matching species_atlas.json, want >= 4")

@@ -484,6 +484,106 @@
     return html + "</div>";
   }
 
+  var SAFE_SPECIES_SLUG = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
+  var GITHUB_BLOB = "https://github.com/Xuzhen-Li/natures-experiments/blob/main/";
+  var SAFE_SOURCE_FILE = /^species\/[A-Za-z0-9_./-]+\.md$/;
+
+  function isSafeSpeciesSlug(raw) {
+    var s = String(raw == null ? "" : raw);
+    if (!s || s.length > 80) return false;
+    if (/[<>"'`\\/\s]/.test(s)) return false;
+    if (/javascript:/i.test(s) || /script/i.test(s)) return false;
+    return SAFE_SPECIES_SLUG.test(s);
+  }
+
+  function parseSpeciesQuery(hash, search) {
+    var fromHash = null;
+    var h = String(hash || "");
+    var m = h.match(/(?:^#|[&#?])species=([^&#]*)/);
+    if (m) {
+      try { fromHash = decodeURIComponent(m[1]); } catch (eHash) { fromHash = m[1]; }
+    }
+    var fromSearch = null;
+    try {
+      fromSearch = new URLSearchParams(search || "").get("species");
+    } catch (eSearch) { fromSearch = null; }
+    var raw = fromHash || fromSearch;
+    if (raw == null || raw === "") return null;
+    if (!isSafeSpeciesSlug(raw)) return null;
+    return raw;
+  }
+
+  function periodOverrideId(hash, search) {
+    var period = null;
+    try {
+      period = new URLSearchParams(search || "").get("period");
+    } catch (ePeriod) { period = null; }
+    var h = String(hash || "").replace(/^#/, "");
+    if (!period && h.indexOf("period=") === 0) {
+      try { period = decodeURIComponent(h.slice(7).split("&")[0]); } catch (eHashPeriod) {
+        period = h.slice(7).split("&")[0];
+      }
+    }
+    if (!period) {
+      var hm = String(hash || "").match(/(?:^#|[&#])period=([^&#]*)/);
+      if (hm) {
+        try { period = decodeURIComponent(hm[1]); } catch (eAmp) { period = hm[1]; }
+      }
+    }
+    return period || null;
+  }
+
+  function lookupSpeciesSlug(slug, atlas) {
+    if (!isSafeSpeciesSlug(slug) || !atlas) return null;
+    var bySlug = atlas.by_slug || {};
+    var species = atlas.species || [];
+    var byId = {};
+    species.forEach(function (sp) {
+      if (sp && sp.species_id) byId[sp.species_id] = sp;
+    });
+    function hit(id) {
+      if (!id) return null;
+      var mapped = bySlug[id] || id;
+      return byId[mapped] || byId[id] || null;
+    }
+    var found = hit(slug);
+    if (found) return found;
+    var lower = String(slug).toLowerCase();
+    var keys = Object.keys(bySlug);
+    var i;
+    for (i = 0; i < keys.length; i++) {
+      if (String(keys[i]).toLowerCase() === lower) return hit(keys[i]);
+    }
+    for (i = 0; i < species.length; i++) {
+      if (String(species[i].species_id || "").toLowerCase() === lower) return species[i];
+    }
+    var norm = lower.replace(/_/g, "-");
+    found = hit(norm);
+    if (found) return found;
+    for (i = 0; i < keys.length; i++) {
+      if (String(keys[i]).toLowerCase().replace(/_/g, "-") === norm) return hit(keys[i]);
+    }
+    if (/^\d+$/.test(String(slug))) {
+      var sid = (atlas.by_ott || {})[String(slug)];
+      if (sid) return hit(sid);
+    }
+    return null;
+  }
+
+  function githubDocHref(sourceFile) {
+    var src = String(sourceFile || "").replace(/\\/g, "/");
+    if (!src || src.indexOf("..") >= 0) return "";
+    if (!SAFE_SOURCE_FILE.test(src)) return "";
+    return GITHUB_BLOB + src;
+  }
+
+  function githubDocLinkHtml(sp) {
+    var href = githubDocHref(sp && sp.source_file);
+    if (!href) return "";
+    return '<p class="src github-doc"><a href="' + esc(href) +
+      '" target="_blank" rel="noopener noreferrer">在 GitHub 查看图文版 ↗</a></p>';
+  }
+
   function speciesDossierHtml(sp, ctx) {
     ctx = ctx || {};
     var resolve = ctx.resolve || {};
@@ -593,6 +693,7 @@
       "<h3>" + esc(sp.common_zh || "") + " <i>" + esc(sp.sci_name || "") + "</i></h3>" +
       '<p class="src">OTT ' + esc(sp.oz_ott || "—") +
       (lineage ? " · " + esc(lineage) : "") + "</p>" +
+      githubDocLinkHtml(sp) +
       '<div class="badges">' + intakeBadgeHtml(sp.intake_type, resolve) +
       (sp.iucn_status ? '<span class="badge">IUCN ' + esc(sp.iucn_status) + "</span>" : "") +
       "</div>" +
@@ -901,7 +1002,13 @@
     apiChromeState: apiChromeState,
     defaultStartIndex: defaultStartIndex,
     needsPresentJump: needsPresentJump,
-    treeTapPayloadFromMessage: treeTapPayloadFromMessage
+    treeTapPayloadFromMessage: treeTapPayloadFromMessage,
+    isSafeSpeciesSlug: isSafeSpeciesSlug,
+    parseSpeciesQuery: parseSpeciesQuery,
+    periodOverrideId: periodOverrideId,
+    lookupSpeciesSlug: lookupSpeciesSlug,
+    githubDocHref: githubDocHref,
+    githubDocLinkHtml: githubDocLinkHtml
   };
   if (typeof module !== "undefined" && module.exports) module.exports = shellApi;
   if (root) root.EvoExploreShell = shellApi;
@@ -939,6 +1046,9 @@
   var treeMode = null;
   var apiWaitTimer = null;
   var apiWaitDone = false;
+  var atlasData = { species: [], by_ott: {}, by_slug: {}, by_period: {} };
+  var pendingSpeciesFly = null;
+  var atlasReady = false;
 
   function frameApi(frame, name) {
     try { return frame && frame.contentWindow && frame.contentWindow[name]; }
@@ -1080,8 +1190,18 @@
     clock.applyIndex(periods.length - 1);
   }
 
+  function flySpeciesWhenReady(sp) {
+    if (!sp || sp.oz_ott == null) return false;
+    if (flyNode(sp.oz_ott, "@=" + sp.oz_ott, sp.sci_name)) {
+      pendingSpeciesFly = null;
+      return true;
+    }
+    pendingSpeciesFly = sp;
+    return false;
+  }
+
   function openSpecies(id, fly) {
-    var sp = R.speciesById(id);
+    var sp = lookupSpeciesSlug(id, atlasData) || R.speciesById(id);
     if (!sp) return;
     lastSpeciesId = sp.species_id;
     lastFlyOtt = sp.oz_ott;
@@ -1089,10 +1209,41 @@
     if (fly !== false) {
       if (viewMode === "time") setView("spiral");
       ensurePresentForLivingFly(sp.oz_ott);
-      flyNode(sp.oz_ott, "@=" + sp.oz_ott, sp.sci_name);
+      flySpeciesWhenReady(sp);
     }
     renderSpeciesPane();
     openSheet("species");
+  }
+
+  function openSpeciesDeepLink(slug, periodOverride) {
+    var sp = lookupSpeciesSlug(slug, atlasData);
+    if (!sp) return false;
+    lastSpeciesId = sp.species_id;
+    lastFlyOtt = sp.oz_ott;
+    hideNodeToast();
+    if (viewMode === "time") setView("spiral");
+    if (!periodOverride) {
+      var periods = clock.getPeriods();
+      if (needsPresentJump(clock.getIndex(), periods.length)) {
+        clock.stopPlay();
+        syncPlayBtn();
+        clock.applyIndex(periods.length - 1);
+      }
+    }
+    flySpeciesWhenReady(sp);
+    renderSpeciesPane();
+    openSheet("species");
+    if (!document.body.classList.contains("sheet-wide")) toggleSheetWide();
+    return true;
+  }
+
+  function applySpeciesDeepLinkFromLocation() {
+    if (!atlasReady) return false;
+    var slug = parseSpeciesQuery(location.hash, location.search);
+    if (!slug) return false;
+    var periodOverride = periodOverrideId(location.hash, location.search) ||
+      entry.periodId || T.periodQueryId(location.search, location.hash);
+    return openSpeciesDeepLink(slug, periodOverride);
   }
 
   function goDest(t) {
@@ -1394,6 +1545,7 @@
       });
     }
     clock.applyHosts();
+    if (pendingSpeciesFly) flySpeciesWhenReady(pendingSpeciesFly);
   }
 
   function wireEarth() {
@@ -1616,7 +1768,9 @@
     fetch("../../../vendor/OZtree/taxon_intros.json").then(function (r) { return r.json(); }).catch(function () { return { by_name: {} }; })
   ]).then(function (pack) {
     var data = pack[0];
-    R.loadSpeciesAtlas(pack[1] || { species: [] });
+    atlasData = pack[1] || { species: [], by_ott: {}, by_slug: {}, by_period: {} };
+    R.loadSpeciesAtlas(atlasData);
+    atlasReady = true;
     R.loadProblemIndex(pack[2] || { problems: [] });
     if (pack[3]) R.loadCladeSpine(pack[3]);
     intros = pack[4] || { by_name: {} };
@@ -1634,15 +1788,18 @@
     try {
       var q = new URLSearchParams(location.search || "");
       if (q.get("view") === "time") setView("time");
-      if (q.get("species")) openSpecies(q.get("species"), true);
       if (q.get("problem")) {
         problemFilter.tag = q.get("problem");
         renderProblemSheet();
         openSheet("problem");
       }
     } catch (eView) { /* ignore */ }
+    applySpeciesDeepLinkFromLocation();
     if (entry.openAside) openSheet("species");
   }).catch(function () {
     label.innerHTML = '<b style="color:#e08">无法加载地球史或物种档案</b>';
+  });
+  window.addEventListener("hashchange", function () {
+    applySpeciesDeepLinkFromLocation();
   });
 })(typeof window !== "undefined" ? window : global);

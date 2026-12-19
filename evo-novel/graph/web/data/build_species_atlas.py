@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Build species_atlas.json, problem_index.json, and oz_static_cache.json.
 
-Reads the four formal dossiers in species/*.md, validates the 02 schema against
-local oz.sqlite (?mode=ro&immutable=1) and earth_state.json, then writes the
-three page artifacts. Does not modify species Markdown or oz.sqlite.
+Discovers the four formal dossiers from the 7-rank Linnaean tree
+species/*/*/*/*/*/*/*/README.md when those files exist; otherwise falls back
+to flat species/*.md (excluding species/README.md). Validates the 02 schema
+against local oz.sqlite (?mode=ro&immutable=1) and earth_state.json, then
+writes the three page artifacts. When 7-rank files are present, also writes
+the auto-generated species/README.md taxonomy index. Does not modify dossier
+Markdown bodies or oz.sqlite.
 
 Run from anywhere:
   python3 evo-novel/graph/web/data/build_species_atlas.py
@@ -29,11 +33,20 @@ SPINE_PATH = HERE / "clade_spine.json"
 ATLAS_PATH = HERE / "species_atlas.json"
 PROBLEM_PATH = HERE / "problem_index.json"
 CACHE_PATH = HERE / "oz_static_cache.json"
+SPECIES_INDEX_PATH = SPECIES_DIR / "README.md"
 
 SCHEMA_VERSION = "02-2026-12-19"
 BRAND = "天然实验 · Nature's Experiments"
 GENERATOR = "build_species_atlas.py"
-JSON_FENCE = re.compile(r"```json\n(.*?)```", re.S)
+JSON_FENCE = re.compile(r"```json\r?\n(.*?)```", re.S)
+RANKED_README_GLOB = "*/*/*/*/*/*/*/README.md"
+LIVE_EXPLORE = "https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html"
+LIVE_SITE = "https://xuzhen-li.github.io/natures-experiments/"
+MERMAID_FENCE = re.compile(r"```mermaid\r?\n(.*?)```", re.S)
+WIKI_960 = re.compile(r"https://upload\.wikimedia\.org/wikipedia/commons/[^\s)\"']*960px-[^\s)\"']+")
+WIKI_1024 = re.compile(r"/1024px-")
+COMMONS_FILE = re.compile(r"https://commons\.wikimedia\.org/wiki/File:")
+SAFE_SOURCE_FILE = re.compile(r"^species/[A-Za-z0-9_./-]+\.md$")
 
 SPECIES_FILES = (
     ("giraffe", "giraffe.md"),
@@ -41,6 +54,20 @@ SPECIES_FILES = (
     ("turritopsis-dohrnii", "turritopsis-dohrnii.md"),
     ("moloch-horridus", "moloch-horridus.md"),
 )
+SPECIES_ORDER = (
+    "giraffa-camelopardalis",
+    "welwitschia-mirabilis",
+    "turritopsis-dohrnii",
+    "moloch-horridus",
+)
+SHORT_ALIAS = {
+    "giraffa-camelopardalis": "giraffe",
+}
+INTAKE_LABEL_ZH = {
+    "classic_solved": "已解经典",
+    "emerging_model": "新兴模型",
+    "understudied_experiment": "待解天然实验",
+}
 
 # 02 §3.9: 34 required + 7 optional-valued keys. Every dossier JSON writes all 41.
 DOSSIER_KEYS = (
@@ -282,18 +309,248 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def repo_relative(path: Path) -> str:
+    return path.resolve().relative_to(ROOT.resolve()).as_posix()
+
+
+def dossier_label(md_path: Path) -> str:
+    try:
+        return repo_relative(md_path)
+    except ValueError:
+        return md_path.name
+
+
 def parse_dossier_json(md_path: Path) -> dict:
     text = md_path.read_text(encoding="utf-8")
     blocks = JSON_FENCE.findall(text)
+    label = dossier_label(md_path)
     if not blocks:
-        fail(f"{md_path.name}: no ```json block")
+        fail(f"{label}: no ```json block")
     try:
         obj = json.loads(blocks[-1])
     except json.JSONDecodeError as exc:
-        fail(f"{md_path.name}: JSON parse error: {exc}")
+        fail(f"{label}: JSON parse error: {exc}")
     if not isinstance(obj, dict):
-        fail(f"{md_path.name}: JSON root must be an object")
+        fail(f"{label}: JSON root must be an object")
     return obj
+
+
+def ranked_dossier_paths() -> list[Path]:
+    if not SPECIES_DIR.is_dir():
+        return []
+    return sorted(SPECIES_DIR.glob(RANKED_README_GLOB), key=lambda p: p.as_posix())
+
+
+def flat_dossier_paths() -> list[Path]:
+    if not SPECIES_DIR.is_dir():
+        return []
+    by_name = {p.name: p for p in SPECIES_DIR.glob("*.md") if p.name != "README.md"}
+    ordered = []
+    for _slug, filename in SPECIES_FILES:
+        if filename in by_name:
+            ordered.append(by_name.pop(filename))
+    ordered.extend(sorted(by_name.values(), key=lambda p: p.name))
+    return ordered
+
+
+def discover_dossier_paths() -> tuple[list[Path], bool]:
+    """Return (paths, ranked). Ranked files win exclusively when any exist."""
+    ranked = ranked_dossier_paths()
+    if ranked:
+        return ranked, True
+    return flat_dossier_paths(), False
+
+
+def taxonomy_path_for(path: Path) -> list[str]:
+    try:
+        rel = path.resolve().relative_to(SPECIES_DIR.resolve())
+    except ValueError:
+        fail(f"{dossier_label(path)}: not under species/")
+        raise AssertionError("unreachable")
+    parts = rel.parts
+    if len(parts) != 8 or parts[-1] != "README.md":
+        fail(f"{dossier_label(path)}: expected 7-rank species/.../README.md")
+    ranks = list(parts[:-1])
+    if any((not part) or part in (".", "..") for part in ranks):
+        fail(f"{dossier_label(path)}: invalid taxonomy folder name")
+    return ranks
+
+
+def unique_aliases(values: list[str]) -> list[str]:
+    out = []
+    seen = set()
+    for raw in values:
+        alias = str(raw or "").strip()
+        if not alias or alias in seen:
+            continue
+        seen.add(alias)
+        out.append(alias)
+    return out
+
+
+def aliases_for(rec: dict, path: Path, ranked: bool) -> list[str]:
+    sid = str(rec["species_id"])
+    aliases = [sid]
+    short = SHORT_ALIAS.get(sid)
+    if short:
+        aliases.append(short)
+    if ranked:
+        folder = path.parent.name
+        aliases.extend(
+            [
+                folder,
+                folder.replace("_", "-"),
+                folder.lower(),
+                folder.replace("_", "-").lower(),
+            ]
+        )
+    else:
+        aliases.append(path.stem)
+    return unique_aliases(aliases)
+
+
+def public_slug(rec: dict) -> str:
+    sid = str(rec["species_id"])
+    return SHORT_ALIAS.get(sid, sid)
+
+
+def ranked_markdown_issues(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8")
+    label = dossier_label(path)
+    issues = []
+    try:
+        rec = parse_dossier_json(path)
+    except BuildError as exc:
+        return [str(exc)]
+    keys = set(rec)
+    expected = set(DOSSIER_KEYS)
+    if keys != expected:
+        issues.append(f"{label}: 41-key JSON mismatch")
+    if not WIKI_960.search(text):
+        issues.append(f"{label}: missing Wikimedia 960px image URL")
+    if WIKI_1024.search(text):
+        issues.append(f"{label}: Wikimedia 1024px thumbnail is not allowed")
+    if not COMMONS_FILE.search(text):
+        issues.append(f"{label}: missing Wikimedia Commons File: page link")
+    if "摄影" not in text and "作者" not in text:
+        issues.append(f"{label}: missing image author credit")
+    if "许可" not in text and "CC" not in text:
+        issues.append(f"{label}: missing image license credit")
+    if not MERMAID_FENCE.search(text):
+        issues.append(f"{label}: missing Mermaid block")
+    if "<details>" not in text or "</details>" not in text:
+        issues.append(f"{label}: 41-key JSON must sit inside <details>")
+    return issues
+
+
+def species_index_issues(index_text: str, records: list[dict]) -> list[str]:
+    issues = []
+    if "七级分类学物种档案总索引（界 / 门 / 纲 / 目 / 科 / 属 / 种）" not in index_text:
+        issues.append("species/README.md missing taxonomy index header")
+    if "../README.md" not in index_text:
+        issues.append("species/README.md missing link back to ../README.md")
+    if LIVE_SITE not in index_text:
+        issues.append("species/README.md missing live site link")
+    if "Reptilia" not in index_text or "Squamata" not in index_text or "GBIF" not in index_text:
+        issues.append("species/README.md missing GBIF squamate taxonomy note")
+    for rec in records:
+        sid = rec["species_id"]
+        src = rec["_source_file"]
+        slug = rec["_slug"]
+        if rec["sci_name"] not in index_text:
+            issues.append(f"species/README.md missing sci_name {rec['sci_name']}")
+        if rec["common_zh"] not in index_text:
+            issues.append(f"species/README.md missing common_zh {rec['common_zh']}")
+        if str(rec["oz_ott"]) not in index_text:
+            issues.append(f"species/README.md missing OTT {rec['oz_ott']}")
+        rel = src[len("species/") :] if src.startswith("species/") else src
+        if rel not in index_text and src not in index_text:
+            issues.append(f"species/README.md missing GitHub doc path for {sid}")
+        deep = f"{LIVE_EXPLORE}#species={slug}"
+        if deep not in index_text:
+            issues.append(f"species/README.md missing live deep-link for {slug}")
+        for tag in rec.get("problem_tags") or []:
+            if tag not in index_text:
+                issues.append(f"species/README.md missing problem_tag {tag} for {sid}")
+    return issues
+
+
+def _tree_insert(node: dict, ranks: list[str], rec: dict) -> None:
+    cur = node
+    for rank in ranks:
+        kids = cur.setdefault("children", {})
+        cur = kids.setdefault(rank, {"children": {}, "rec": None})
+    cur["rec"] = rec
+
+
+def _tree_lines(node: dict, prefix_parts: list[str], indent: int) -> list[str]:
+    lines = []
+    children = node.get("children") or {}
+    for name in sorted(children):
+        child = children[name]
+        rec = child.get("rec")
+        pad = "  " * indent
+        href_parts = prefix_parts + [name]
+        if rec is not None:
+            rel = rec["_source_file"]
+            if rel.startswith("species/"):
+                rel = rel[len("species/") :]
+            label = rec.get("sci_name") or name.replace("_", " ")
+            lines.append(f"{pad}- [{label}]({rel})")
+        else:
+            lines.append(f"{pad}- [{name}]({'/'.join(href_parts)}/)")
+            lines.extend(_tree_lines(child, href_parts, indent + 1))
+    return lines
+
+
+def render_species_index(records: list[dict]) -> str:
+    tree: dict = {"children": {}, "rec": None}
+    for rec in records:
+        ranks = rec.get("_taxonomy_path") or []
+        if len(ranks) == 7:
+            _tree_insert(tree, ranks, rec)
+    tree_md = "\n".join(_tree_lines(tree, [], 0))
+    rows = []
+    for rec in records:
+        src = rec["_source_file"]
+        rel = src[len("species/") :] if src.startswith("species/") else src
+        tags = ", ".join(f"`{t}`" for t in (rec.get("problem_tags") or []))
+        intake = rec.get("intake_type") or ""
+        intake_zh = INTAKE_LABEL_ZH.get(intake, intake)
+        slug = rec["_slug"]
+        rows.append(
+            "| {zh} | *{sci}* | {ott} | {tier} | {tags} | [{doc}]({rel}) | [打开]({live}#species={slug}) |".format(
+                zh=rec.get("common_zh") or "",
+                sci=rec.get("sci_name") or "",
+                ott=rec.get("oz_ott"),
+                tier=f"{intake_zh} (`{intake}`)",
+                tags=tags,
+                doc=rel,
+                rel=rel,
+                live=LIVE_EXPLORE,
+                slug=slug,
+            )
+        )
+    table = "\n".join(rows)
+    return (
+        "# 七级分类学物种档案总索引（界 / 门 / 纲 / 目 / 科 / 属 / 种）\n"
+        "\n"
+        f"返回 [仓库首页](../README.md) · 打开 [互动生命树]({LIVE_SITE})\n"
+        "\n"
+        "本仓库按统一的林奈七级目录存放物种档案：`species/<界>/<门>/<纲>/<目>/<科>/<属>/<种>/README.md`。\n"
+        "有鳞类目录保留教学与博物学常用的 `Reptilia`（纲）/ `Squamata`（目）；"
+        "GBIF Backbone 将 `Squamata` 升为纲级，并把 `Reptilia` 视为并系传统纲阶。\n"
+        "\n"
+        "## 分类树\n"
+        "\n"
+        f"{tree_md}\n"
+        "\n"
+        "## 已入库物种速览\n"
+        "\n"
+        "| 中文名 | 学名 | OTT | 成熟度 | problem_tags | GitHub 图文文档 | 互动深链 |\n"
+        "|--------|------|-----|--------|--------------|-----------------|----------|\n"
+        f"{table}\n"
+    )
 
 
 def period_ids() -> list[str]:
@@ -436,69 +693,123 @@ def collect_control_otts(rec: dict) -> list[tuple[int, str, str]]:
     return out
 
 
-def validate_dossier(slug: str, filename: str, rec: dict, con: sqlite3.Connection, periods: set[str]) -> None:
+def validate_dossier(
+    slug: str,
+    path: Path,
+    rec: dict,
+    con: sqlite3.Connection,
+    periods: set[str],
+    ranked: bool,
+) -> None:
+    label = dossier_label(path)
     keys = set(rec)
     expected = set(DOSSIER_KEYS)
     if keys != expected:
         missing = sorted(expected - keys)
         extra = sorted(keys - expected)
-        fail(f"{filename}: top-level keys mismatch missing={missing} extra={extra}")
+        fail(f"{label}: top-level keys mismatch missing={missing} extra={extra}")
     if rec["schema_version"] != SCHEMA_VERSION:
-        fail(f"{filename}: schema_version {rec['schema_version']!r}")
+        fail(f"{label}: schema_version {rec['schema_version']!r}")
     if rec["intake_type"] not in INTAKE_TYPES:
-        fail(f"{filename}: intake_type {rec['intake_type']!r}")
+        fail(f"{label}: intake_type {rec['intake_type']!r}")
     tags = rec["problem_tags"]
     if not isinstance(tags, list) or not (1 <= len(tags) <= 5):
-        fail(f"{filename}: problem_tags must have 1–5 items")
+        fail(f"{label}: problem_tags must have 1–5 items")
     if len(tags) != len(set(tags)):
-        fail(f"{filename}: duplicate problem_tags")
+        fail(f"{label}: duplicate problem_tags")
     bad_tags = [t for t in tags if t not in PROBLEM_TAG_IDS]
     if bad_tags:
-        fail(f"{filename}: problem_tags not in 18-tag vocabulary: {bad_tags}")
+        fail(f"{label}: problem_tags not in 18-tag vocabulary: {bad_tags}")
     earth = rec["earth_periods"]
     if not isinstance(earth, list) or not earth:
-        fail(f"{filename}: earth_periods empty")
+        fail(f"{label}: earth_periods empty")
     bad_periods = [p for p in earth if p not in periods]
     if bad_periods:
-        fail(f"{filename}: earth_periods not in earth_state.json: {bad_periods}")
+        fail(f"{label}: earth_periods not in earth_state.json: {bad_periods}")
     hit = lookup_ott(con, int(rec["oz_ott"]))
     if hit["table"] != rec["oz_table"]:
-        fail(f"{filename}: oz_table {rec['oz_table']!r} != sqlite {hit['table']!r}")
+        fail(f"{label}: oz_table {rec['oz_table']!r} != sqlite {hit['table']!r}")
     if hit["name"] != rec["oz_name"]:
-        fail(f"{filename}: oz_name {rec['oz_name']!r} != sqlite {hit['name']!r}")
+        fail(f"{label}: oz_name {rec['oz_name']!r} != sqlite {hit['name']!r}")
     if rec["oz_table"] == "leaf" and rec["oz_age_ma"] is not None:
-        fail(f"{filename}: leaf oz_age_ma must be null")
+        fail(f"{label}: leaf oz_age_ma must be null")
     if not rec.get("close_negative_controls"):
-        fail(f"{filename}: close_negative_controls empty")
+        fail(f"{label}: close_negative_controls empty")
     for ott, oz_name, field in collect_control_otts(rec):
         chit = lookup_ott(con, ott)
         if oz_name and chit["name"] != oz_name:
-            fail(f"{filename}: {field} ott {ott} oz_name {oz_name!r} != sqlite {chit['name']!r}")
-    source_file = f"species/{filename}"
-    if slug != Path(filename).stem:
-        fail(f"slug {slug} != filename stem {filename}")
+            fail(f"{label}: {field} ott {ott} oz_name {oz_name!r} != sqlite {chit['name']!r}")
+    source_file = repo_relative(path)
+    if not SAFE_SOURCE_FILE.match(source_file):
+        fail(f"{label}: unsafe source_file {source_file!r}")
+    if ranked:
+        ranks = taxonomy_path_for(path)
+        expected_folder = str(rec["sci_name"]).replace(" ", "_")
+        if ranks[-1] != expected_folder:
+            fail(f"{label}: species folder {ranks[-1]!r} != {expected_folder!r}")
+        issues = ranked_markdown_issues(path)
+        if issues:
+            fail(issues[0])
+        rec["_taxonomy_path"] = ranks
+        rec["_github_doc_path"] = source_file
+    else:
+        if slug != path.stem:
+            fail(f"slug {slug} != filename stem {path.name}")
+        rec["_taxonomy_path"] = None
+        rec["_github_doc_path"] = None
     rec["_source_file"] = source_file
-    rec["_slug"] = slug
+    rec["_slug"] = public_slug(rec)
+    rec["_aliases"] = aliases_for(rec, path, ranked)
+    rec["_ranked"] = ranked
+    rec["_path"] = path
 
 
 def load_species(con: sqlite3.Connection) -> list[dict]:
     periods = set(period_ids())
+    paths, ranked = discover_dossier_paths()
+    if not paths:
+        fail("no species dossiers found")
     records = []
-    for slug, filename in SPECIES_FILES:
-        path = SPECIES_DIR / filename
+    seen_ids = set()
+    for path in paths:
         if not path.is_file():
             fail(f"missing {path}")
         rec = parse_dossier_json(path)
-        validate_dossier(slug, filename, rec, con, periods)
+        sid = rec.get("species_id")
+        if not sid:
+            fail(f"{dossier_label(path)}: missing species_id")
+        if sid in seen_ids:
+            fail(f"duplicate species_id {sid}")
+        seen_ids.add(sid)
+        slug = public_slug(rec) if ranked else path.stem
+        if not ranked:
+            expected = {filename: file_slug for file_slug, filename in SPECIES_FILES}
+            if path.name in expected and expected[path.name] != path.stem:
+                fail(f"slug {expected[path.name]} != filename stem {path.name}")
+            slug = path.stem
+        validate_dossier(slug, path, rec, con, periods, ranked)
         records.append(rec)
+    if ranked:
+        order = {sid: i for i, sid in enumerate(SPECIES_ORDER)}
+        records.sort(key=lambda r: (order.get(r["species_id"], 99), r["_source_file"]))
     if len(records) != 4:
         fail(f"expected 4 species, got {len(records)}")
+    alias_owner = {}
+    for rec in records:
+        for alias in rec["_aliases"]:
+            prev = alias_owner.get(alias)
+            if prev and prev != rec["species_id"]:
+                fail(f"by_slug alias {alias!r} maps to both {prev} and {rec['species_id']}")
+            alias_owner[alias] = rec["species_id"]
     return records
 
 
 def public_record(rec: dict) -> dict:
     out = {k: rec[k] for k in DOSSIER_KEYS}
     out["source_file"] = rec["_source_file"]
+    if rec.get("_taxonomy_path"):
+        out["taxonomy_path"] = list(rec["_taxonomy_path"])
+        out["github_doc_path"] = rec["_github_doc_path"]
     return out
 
 
@@ -509,10 +820,9 @@ def build_atlas(records: list[dict], generated_at: str) -> dict:
     by_period = {pid: [] for pid in period_ids()}
     for rec, pub in zip(records, species):
         sid = pub["species_id"]
-        slug = rec["_slug"]
         by_ott[str(pub["oz_ott"])] = sid
-        by_slug[slug] = sid
-        by_slug[sid] = sid
+        for alias in rec.get("_aliases") or [rec["_slug"], sid]:
+            by_slug[alias] = sid
         for pid in pub["earth_periods"]:
             by_period[pid].append(sid)
     return {
@@ -743,15 +1053,33 @@ def build_all(generated_at: str | None = None) -> tuple[dict, dict, dict]:
         atlas = build_atlas(records, generated_at)
         problems = build_problem_index(records, generated_at)
         cache = build_cache(records, con, generated_at)
+        build_all.records = records  # type: ignore[attr-defined]
     finally:
         con.close()
     return atlas, problems, cache
+
+
+def current_records() -> list[dict]:
+    records = getattr(build_all, "records", None)
+    if records is None:
+        build_all(generated_at="RECORDS")
+        records = getattr(build_all, "records", None)
+    if not records:
+        fail("species records unavailable")
+    return records
+
+
+def ranked_mode() -> bool:
+    _paths, ranked = discover_dossier_paths()
+    return ranked
 
 
 def write_outputs(atlas: dict, problems: dict, cache: dict) -> None:
     ATLAS_PATH.write_text(dump_json(atlas), encoding="utf-8")
     PROBLEM_PATH.write_text(dump_json(problems), encoding="utf-8")
     CACHE_PATH.write_text(dump_json(cache), encoding="utf-8")
+    if ranked_mode():
+        SPECIES_INDEX_PATH.write_text(render_species_index(current_records()), encoding="utf-8")
 
 
 def check_outputs() -> None:
@@ -766,6 +1094,13 @@ def check_outputs() -> None:
         disk = load_json(path)
         if strip_generated_at(disk) != strip_generated_at(fresh):
             fail(f"--check {path.name} differs from rebuild")
+    if ranked_mode():
+        if not SPECIES_INDEX_PATH.is_file():
+            fail("--check missing species/README.md")
+        fresh_index = render_species_index(current_records())
+        disk_index = SPECIES_INDEX_PATH.read_text(encoding="utf-8")
+        if disk_index != fresh_index:
+            fail("--check species/README.md differs from rebuild")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -775,13 +1110,15 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.check:
             check_outputs()
-            print("check PASS species_atlas.json problem_index.json oz_static_cache.json")
+            extra = " species/README.md" if ranked_mode() else ""
+            print("check PASS species_atlas.json problem_index.json oz_static_cache.json" + extra)
             return 0
         atlas, problems, cache = build_all()
         write_outputs(atlas, problems, cache)
         cache_bytes = CACHE_PATH.stat().st_size
+        extra = "  species/README.md" if ranked_mode() else ""
         print(
-            "wrote %s species=%d  %s problems=%d  %s pinpoints=%d leaves=%d nodes=%d bytes=%d"
+            "wrote %s species=%d  %s problems=%d  %s pinpoints=%d leaves=%d nodes=%d bytes=%d%s"
             % (
                 ATLAS_PATH.name,
                 atlas["species_count"],
@@ -792,6 +1129,7 @@ def main(argv: list[str] | None = None) -> int:
                 len(cache["leaves"]),
                 len(cache["nodes"]),
                 cache_bytes,
+                extra,
             )
         )
         if cache_bytes >= 1_000_000:

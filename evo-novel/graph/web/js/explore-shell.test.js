@@ -571,4 +571,28 @@ var flatToast = Shell.nodeToastHtml(flatTap, { resolve: R, spineLabel: "哺乳" 
 assert.ok(flatToast.indexOf("(未命名)") < 0, "flat tap is named");
 assert.ok(flatToast.indexOf("哺乳") >= 0, "flat tap spine label");
 
+assert.strictEqual(Shell.parseSpeciesQuery("#species=moloch-horridus", ""), "moloch-horridus");
+assert.strictEqual(Shell.parseSpeciesQuery("", "?species=giraffe"), "giraffe");
+assert.strictEqual(Shell.parseSpeciesQuery("#species=Giraffa_camelopardalis", ""), "Giraffa_camelopardalis");
+assert.strictEqual(Shell.parseSpeciesQuery("#species=<script>", ""), null, "xss hash rejected");
+assert.strictEqual(Shell.parseSpeciesQuery("", "?species=<script>"), null, "xss query rejected");
+assert.strictEqual(Shell.isSafeSpeciesSlug("<script>"), false);
+assert.strictEqual(Shell.lookupSpeciesSlug("moloch-horridus", atlas).species_id, "moloch-horridus");
+assert.strictEqual(Shell.lookupSpeciesSlug("giraffe", atlas).species_id, "giraffa-camelopardalis");
+assert.strictEqual(Shell.lookupSpeciesSlug("Giraffa_camelopardalis", atlas).species_id, "giraffa-camelopardalis");
+assert.strictEqual(Shell.lookupSpeciesSlug("GIRAFFE", atlas).species_id, "giraffa-camelopardalis");
+assert.strictEqual(Shell.lookupSpeciesSlug("116307", atlas).species_id, "moloch-horridus");
+assert.strictEqual(Shell.lookupSpeciesSlug("<script>", atlas), null);
+assert.strictEqual(Shell.periodOverrideId("#period=hadean", ""), "hadean");
+assert.strictEqual(Shell.periodOverrideId("#species=moloch-horridus", ""), null);
+assert.ok(dossier.indexOf("在 GitHub 查看图文版 ↗") >= 0, "github illustrated doc link");
+assert.ok(dossier.indexOf("https://github.com/Xuzhen-Li/natures-experiments/blob/main/" + giraffe.source_file) >= 0, "github blob uses source_file");
+assert.ok(Shell.githubDocHref("species/../etc/passwd.md") === "", "github href rejects parent path");
+assert.ok(Shell.githubDocHref("javascript:alert(1)") === "", "github href rejects javascript");
+assert.ok(shellSrc.indexOf("hashchange") >= 0, "listen for hashchange");
+assert.ok(shellSrc.indexOf("parseSpeciesQuery") >= 0, "parse species deep link");
+assert.ok(shellSrc.indexOf("applySpeciesDeepLinkFromLocation") >= 0, "apply species deep link on boot");
+assert.ok(shellSrc.indexOf("flySpeciesWhenReady") >= 0, "fly once the tree is ready");
+assert.ok(shellSrc.indexOf('openSheet("species")') >= 0, "deep link opens species drawer");
+
 console.log("ok — explore-shell resolve + text nav");
