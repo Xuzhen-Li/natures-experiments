@@ -7,7 +7,7 @@
   <meta name="description" content="天然实验 · Nature's Experiments：生命树 × 地球史 × 遗传学选材引擎。" />
   <link rel="preconnect" href="https://fonts.bunny.net" />
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:700|source-sans-3:400,600|noto-sans-sc:400,700&display=swap" />
-  <link rel="stylesheet" href="css/explore.css?v=20261219b" />
+  <link rel="stylesheet" href="css/explore.css?v=20261219c" />
 </head>
 <body>
   <div id="apiBanner" role="status">树图接口未接通。本机请用 <code>python3 serve_evo.py --port 8790 --offline</code>；线上需进入混合探索模式。</div>
@@ -15,21 +15,26 @@
   <header id="bar">
     <div class="brand-wrap">
       <span class="brand">天然实验</span>
-      <span class="brand-sub">Nature's Experiments · 生命树 × 地球史 × 遗传学选材引擎</span>
+      <span class="brand-sub">Nature's Experiments</span>
     </div>
     <span id="modeBadge" hidden></span>
-    <button id="prev" type="button" aria-label="上一纪" title="上一纪">◀</button>
-    <button id="play" type="button" aria-label="播放" title="播放">▶</button>
-    <button id="now" type="button" aria-label="现今" title="现今">今</button>
-    <div id="scrubWrap">
-      <div id="icsStrip" aria-hidden="true"></div>
-      <input id="scrub" type="range" min="0" max="26" step="1" value="26" aria-label="地质纪时间条" />
-      <div id="ticks"></div>
+    <div class="scrub-cluster">
+      <button id="prev" type="button" aria-label="上一纪" title="上一纪">‹</button>
+      <button id="play" type="button" aria-label="播放" title="播放">▶</button>
+      <button id="now" type="button" aria-label="现今" title="现今">今</button>
+      <div id="scrubWrap">
+        <div id="icsStrip" aria-hidden="true"></div>
+        <input id="scrub" type="range" min="0" max="26" step="1" value="26" aria-label="地质纪时间条" />
+        <div id="ticks"></div>
+      </div>
+      <button id="next" type="button" aria-label="下一纪" title="下一纪">›</button>
+      <div id="label" role="button" tabindex="0" title="打开地球史"><b>加载中…</b></div>
     </div>
-    <button id="next" type="button" aria-label="下一纪" title="下一纪">▶</button>
-    <div id="label" role="button" tabindex="0" title="打开地球史"><b>加载中…</b></div>
-    <button id="btnView" type="button" aria-label="切换时间轴视图" title="时间轴视图">时</button>
-    <button id="btnSheet" type="button" aria-label="打开物种档案" title="打开物种档案">读</button>
+    <div class="bar-actions">
+      <button id="btnView" type="button" aria-label="切换时间轴视图" title="时间轴视图">时</button>
+      <button id="btnEarth" type="button" aria-label="展开古地球" title="地球">地球</button>
+      <button id="btnSheet" type="button" aria-label="打开档案抽屉" title="档案抽屉">档案抽屉<span class="audit-keep">读</span></button>
+    </div>
   </header>
 
   <div id="stage">
@@ -38,9 +43,21 @@
       <div id="timeRail" aria-hidden="true"></div>
       <div id="timeDots"></div>
     </div>
-    <div id="earthOrb" title="点开放大地球">
-      <iframe id="paneEarth" title="小地球" src="../../../vendor/ancient-earth/earth-globe.html"></iframe>
-      <div id="earthFlash" aria-hidden="true"></div>
+    <div id="earthDock">
+      <button id="earthTrigger" type="button" aria-label="展开古地球" title="展开古地球">
+        <span class="earth-globe-visual" aria-hidden="true"></span>
+        <span id="earthChip">第四纪</span>
+      </button>
+      <div id="earthOrb" title="古地球">
+        <button id="earthClose" type="button" class="earth-close" title="收起地球" aria-label="收起地球">×</button>
+        <iframe id="paneEarth" title="小地球" src="../../../vendor/ancient-earth/earth-globe.html"></iframe>
+        <div id="earthFlash" aria-hidden="true"></div>
+        <div id="earthMeta">
+          <div id="earthPeriodName">第四纪</div>
+          <p id="earthSummary"></p>
+          <p class="earth-credit">地球 © Ian Webster · 古地理 C.R. Scotese/PALEOMAP</p>
+        </div>
+      </div>
     </div>
     <details id="legend">
       <summary>图例</summary>
@@ -58,15 +75,25 @@
       </div>
       <div id="hookDest" class="dests" hidden></div>
     </div>
+    <nav id="quickDock" aria-label="快捷入口">
+      <button type="button" class="dock-pill" data-open-species="giraffa-camelopardalis"><span class="maturity classic" aria-hidden="true"></span>长颈鹿</button>
+      <button type="button" class="dock-pill" data-open-species="welwitschia-mirabilis"><span class="maturity classic" aria-hidden="true"></span>百岁兰</button>
+      <button type="button" class="dock-pill" data-open-species="turritopsis-dohrnii"><span class="maturity emerging" aria-hidden="true"></span>灯塔水母</button>
+      <button type="button" class="dock-pill" data-open-species="moloch-horridus"><span class="maturity understudied" aria-hidden="true"></span>澳洲棘蜥</button>
+      <button type="button" class="dock-pill dock-problem" data-open-tab="problem">遗传学问题 (18)</button>
+      <button type="button" class="dock-pill dock-earth" data-open-tab="earth">地球史</button>
+    </nav>
+    <div id="nodeToast" hidden role="status" aria-live="polite"></div>
   </div>
 
   <aside id="sheet" aria-label="天然实验阅读与选材">
     <div id="sheetHead">
       <div class="tabs">
-        <button type="button" data-tab="species" class="on">物种</button>
+        <button type="button" data-tab="species" class="on">物种档案</button>
         <button type="button" data-tab="earth">地球史</button>
         <button type="button" data-tab="problem">遗传学问题</button>
       </div>
+      <button type="button" id="sheetWide" title="加宽阅读" aria-pressed="false">加宽</button>
       <button type="button" class="close" id="sheetClose" title="关闭">×</button>
     </div>
     <div id="sheetBody">
@@ -83,8 +110,8 @@
   </div>
 
   <script src="vendor/gsap.min.js"></script>
-  <script src="js/explore-resolve.js?v=20261219a"></script>
+  <script src="js/explore-resolve.js?v=20261219c"></script>
   <script src="js/explore-time.js"></script>
-  <script src="js/explore-shell.js?v=20261219b"></script>
+  <script src="js/explore-shell.js?v=20261219c"></script>
 </body>
 </html>

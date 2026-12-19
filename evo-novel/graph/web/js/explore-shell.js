@@ -1,6 +1,6 @@
 /**
  * Nature's Experiments explorer shell.
- * Tree is the stage; Earth is an orb; dossiers live in an on-demand sheet.
+ * Full-bleed tree stage; dossiers live in an on-demand reading drawer.
  */
 (function (root) {
   "use strict";
@@ -18,7 +18,7 @@
     life: "生物"
   };
 
-  var INTAKE_ORDER = ["classic_solved", "emerging_model", "understudied_experiment"];
+  var CITE_RE = /\[S\d+(?:\s*[,，]\s*S?\d+)*\]/g;
 
   function layerSourceHtml(item) {
     if (!item || !item.source) return "";
@@ -220,6 +220,105 @@
       .replace(/\[推测\]/g, '<span class="badge spec">[推测]</span>');
   }
 
+  function decoratePending(escaped) {
+    return String(escaped || "")
+      .replace(/\[待确认\]/g, '<span class="badge warn">[待确认]</span>')
+      .replace(/\[推测\]/g, '<span class="badge spec">[推测]</span>');
+  }
+
+  function nzhCount(s) {
+    return (String(s || "").match(/[\u4e00-\u9fff]/g) || []).length;
+  }
+
+  function citeIdsFromMarker(marker) {
+    var ids = [];
+    String(marker || "").replace(/S?(\d+)/g, function (_, n) {
+      ids.push("S" + n);
+      return _;
+    });
+    return ids;
+  }
+
+  function citeButtonsHtml(marker) {
+    return citeIdsFromMarker(marker).map(function (id) {
+      return '<button type="button" class="cite-ref" data-source-id="' + esc(id) + '">' +
+        esc(id) + "</button>";
+    }).join("");
+  }
+
+  function splitStorySentences(text) {
+    var raw = String(text || "");
+    var out = [];
+    var re = /[^。]*。(?:\s*\[S\d+(?:\s*[,，]\s*S?\d+)*\])*|[^。]+$/g;
+    var m;
+    while ((m = re.exec(raw))) {
+      var s = String(m[0] || "").trim();
+      if (s) out.push(s);
+    }
+    return out.length ? out : (raw.trim() ? [raw.trim()] : []);
+  }
+
+  function splitLongStory(text) {
+    var raw = String(text || "").trim();
+    if (!raw) return [];
+    if (raw.indexOf("\n") >= 0) {
+      return raw.split(/\n+/).map(function (p) { return p.trim(); }).filter(Boolean);
+    }
+    var cjk = nzhCount(raw);
+    if (cjk <= 180) return [raw];
+    var sentences = splitStorySentences(raw);
+    if (sentences.length <= 1) return [raw];
+    var target = cjk > 280 ? 3 : 2;
+    if (sentences.length < target) target = sentences.length;
+    var buckets = [];
+    var i;
+    for (i = 0; i < target; i++) buckets.push([]);
+    var total = 0;
+    sentences.forEach(function (s) { total += Math.max(1, nzhCount(s)); });
+    var goal = total / target;
+    var bi = 0;
+    var acc = 0;
+    sentences.forEach(function (s, idx) {
+      buckets[bi].push(s);
+      acc += Math.max(1, nzhCount(s));
+      var remainSent = sentences.length - idx - 1;
+      var remainBuck = target - bi - 1;
+      if (bi < target - 1 && acc >= goal && remainSent >= remainBuck) {
+        bi += 1;
+        acc = 0;
+      }
+    });
+    return buckets.map(function (rows) { return rows.join(""); }).filter(Boolean);
+  }
+
+  function formatInlineProse(text, showCitations) {
+    var escaped = esc(text);
+    if (!showCitations) {
+      escaped = escaped.replace(CITE_RE, "");
+      escaped = escaped.replace(/[ \t]{2,}/g, " ").replace(/ +\n/g, "\n");
+      escaped = escaped.replace(/([。！？；，、])\s+/g, "$1").trim();
+    } else {
+      escaped = escaped.replace(CITE_RE, function (marker) {
+        return citeButtonsHtml(marker);
+      });
+    }
+    return decoratePending(escaped);
+  }
+
+  /**
+   * Magazine prose: hide [S#] by default, keep [待确认], split long blocks.
+   * showCitations turns markers into safe data-source-id chips.
+   */
+  function formatProse(text, opts) {
+    opts = opts || {};
+    var show = !!opts.showCitations;
+    var paras = splitLongStory(text);
+    if (!paras.length) return "";
+    return paras.map(function (p) {
+      return "<p>" + formatInlineProse(p, show) + "</p>";
+    }).join("");
+  }
+
   function linkOrText(url, label) {
     var raw = String(url || "");
     var shown = label != null && String(label) !== "" ? String(label) : raw;
@@ -257,6 +356,14 @@
     return '<div class="cell"><h4>' + esc(label) + "</h4><p>" + bits.join(" · ") + "</p></div>";
   }
 
+  function genomeText(sp) {
+    var gp = (sp && sp.genome_profile) || {};
+    if (gp.has_reference_genome) {
+      return "参考基因组 " + (gp.assembly_accession || gp.assembly_level || "已收录");
+    }
+    return "尚无参考基因组";
+  }
+
   function controlCardHtml(ctrl, role, resolve) {
     if (!ctrl) return "";
     var name = ctrl.common_zh || ctrl.sci_name || ("OTT " + ctrl.oz_ott);
@@ -274,10 +381,28 @@
     }
     return '<article class="control-card">' +
       "<b>" + esc(name) + "</b>" +
-      (ctrl.sci_name ? ' · <i>' + esc(ctrl.sci_name) + "</i>" : "") +
+      (ctrl.sci_name ? " · <i>" + esc(ctrl.sci_name) + "</i>" : "") +
       '<p class="src">OTT ' + esc(ctrl.oz_ott || "—") + " · " + esc(genome) + "</p>" +
       (why ? "<p>" + markPendingHtml(why) + "</p>" : "") +
       flyBtn(ctrl.oz_ott, ctrl.sci_name, "飞去生命树") +
+      "</article>";
+  }
+
+  function compareCardHtml(title, rec, extra) {
+    rec = rec || {};
+    extra = extra || {};
+    var name = rec.common_zh || rec.sci_name || extra.name || "—";
+    var sci = rec.sci_name || extra.sci || "";
+    var ott = rec.oz_ott != null ? rec.oz_ott : extra.ott;
+    var rel = extra.relationship || rec.relationship_zh || rec.why_close_zh || rec.shared_trait_zh || "";
+    var genome = extra.genome || "";
+    return '<article class="compare-card' + (extra.focal ? " focal" : "") + '">' +
+      "<h5>" + esc(title) + "</h5>" +
+      "<p><b>" + esc(name) + "</b>" + (sci ? " · <i>" + esc(sci) + "</i>" : "") + "</p>" +
+      '<p class="src">OTT ' + esc(ott != null && ott !== "" ? ott : "—") +
+      (genome ? " · " + esc(genome) : "") + "</p>" +
+      (rel ? "<p>" + markPendingHtml(rel) + "</p>" : "") +
+      flyBtn(ott, sci, extra.focal ? "定位生命树" : "飞去生命树") +
       "</article>";
   }
 
@@ -296,14 +421,15 @@
       "</p></article>";
   }
 
-  function puzzleHtml(row) {
+  function puzzleHtml(row, index) {
     if (!row) return "";
     var jumps = [];
     if (row.negative_ott != null) jumps.push(flyBtn(row.negative_ott, "", "阴性对照 @" + row.negative_ott));
     if (row.convergent_ott != null) jumps.push(flyBtn(row.convergent_ott, "", "趋同对照 @" + row.convergent_ott));
+    var n = index != null ? (index + 1) + ". " : "";
     return '<article class="puzzle-card">' +
       '<span class="badge spec">[推测]</span>' +
-      "<p>" + markPendingHtml(row.question_zh || "") + "</p>" +
+      "<p>" + n + markPendingHtml(row.question_zh || "") + "</p>" +
       (row.recommended_strategy_zh ? "<p>" + markPendingHtml(row.recommended_strategy_zh) + "</p>" : "") +
       (row.bottleneck_zh ? '<p class="src">' + markPendingHtml(row.bottleneck_zh) + "</p>" : "") +
       (jumps.length ? '<div class="dests">' + jumps.join("") + "</div>" : "") +
@@ -314,7 +440,9 @@
     if (!src) return "";
     var cite = src.citation || src.source_id || "";
     var link = src.doi_or_url ? linkOrText(src.doi_or_url, src.doi_or_url) : "";
-    return "<li><b>" + esc(src.source_id || "") + "</b> " + markPendingHtml(cite) +
+    var sid = src.source_id || "";
+    return '<li id="source-' + esc(sid) + '" data-source-id="' + esc(sid) + '"><b>' +
+      esc(sid) + "</b> " + markPendingHtml(cite) +
       (link ? '<div class="src">' + link + "</div>" : "") + "</li>";
   }
 
@@ -328,10 +456,40 @@
       }).join("") + "</div>";
   }
 
+  function flightBarHtml(sp, activeOtt) {
+    if (!sp) return "";
+    var focalOtt = sp.oz_ott;
+    var html = '<div class="flight-bar" aria-label="焦点种与对照种快捷飞树">' +
+      '<span class="flight-kicker">焦点种 ↔ 对照种</span>' +
+      '<button type="button" class="flight-pill' + (String(activeOtt) === String(focalOtt) ? " on" : "") +
+      '" data-fly-ott="' + esc(focalOtt) + '" data-fly-pp="@=' + esc(focalOtt) +
+      '" data-fly-name="' + esc(sp.sci_name || "") + '">焦点: ' +
+      esc(sp.common_zh || sp.sci_name) + "</button>";
+    (sp.close_negative_controls || []).forEach(function (c) {
+      if (!c || c.oz_ott == null) return;
+      html += '<span class="flight-sep">↔</span>' +
+        '<button type="button" class="flight-pill' + (String(activeOtt) === String(c.oz_ott) ? " on" : "") +
+        '" data-fly-ott="' + esc(c.oz_ott) + '" data-fly-pp="@=' + esc(c.oz_ott) +
+        '" data-fly-name="' + esc(c.sci_name || "") + '">近缘 · ' +
+        esc(c.common_zh || c.sci_name || ("OTT " + c.oz_ott)) + "</button>";
+    });
+    (sp.distant_convergent_peers || []).forEach(function (c) {
+      if (!c || c.oz_ott == null) return;
+      html += '<span class="flight-sep">↔</span>' +
+        '<button type="button" class="flight-pill' + (String(activeOtt) === String(c.oz_ott) ? " on" : "") +
+        '" data-fly-ott="' + esc(c.oz_ott) + '" data-fly-pp="@=' + esc(c.oz_ott) +
+        '" data-fly-name="' + esc(c.sci_name || "") + '">远缘 · ' +
+        esc(c.common_zh || c.sci_name || ("OTT " + c.oz_ott)) + "</button>";
+    });
+    return html + "</div>";
+  }
+
   function speciesDossierHtml(sp, ctx) {
     ctx = ctx || {};
     var resolve = ctx.resolve || {};
     if (!sp) return "<p>尚未选中已入库物种。点上方物种，或点生命树上的节点。</p>";
+    var showCitations = !!ctx.showCitations;
+    var deepTab = ctx.deepTab || "ledger";
     var periods = ctx.periods || [];
     var periodBtns = (sp.earth_periods || []).map(function (pid) {
       var hit = null;
@@ -354,7 +512,8 @@
     var traits = (sp.extreme_traits || []).map(function (t) {
       return '<div class="cell"><h4>' + esc(t.name_zh || t.trait_id) + "</h4><p>" +
         markPendingHtml(t.description_zh || "") +
-        (t.value ? '<span class="src"> ' + esc(t.value) + (t.unit ? " " + esc(t.unit) : "") + "</span>" : "") +
+        (t.value != null && t.value !== "" ? '<span class="src"> ' + esc(t.value) +
+          (t.unit ? " " + esc(t.unit) : "") + "</span>" : "") +
         "</p></div>";
     }).join("");
     var closeHtml = (sp.close_negative_controls || []).map(function (c) {
@@ -363,33 +522,46 @@
     var farHtml = (sp.distant_convergent_peers || []).map(function (c) {
       return controlCardHtml(c, "distant", resolve);
     }).join("");
+    var compareHtml = '<div class="compare-grid">' +
+      compareCardHtml("焦点种", sp, {
+        focal: true,
+        relationship: "当前档案焦点种",
+        genome: genomeText(sp)
+      });
+    (sp.close_negative_controls || []).forEach(function (c) {
+      compareHtml += compareCardHtml("近缘阴性对照", c, {
+        relationship: c.relationship_zh || c.why_close_zh || "",
+        genome: c.has_full_dossier ? "对照已有完整档案" : "对照未单独收录基因组字段"
+      });
+    });
+    (sp.distant_convergent_peers || []).forEach(function (c) {
+      compareHtml += compareCardHtml("远缘趋同对照", c, {
+        relationship: c.shared_trait_zh || c.independence_zh || "",
+        genome: c.has_full_dossier ? "对照已有完整档案" : "对照未单独收录基因组字段"
+      });
+    });
+    compareHtml += "</div>";
     var mechs = sp.solved_mechanisms || [];
     var mechHtml = mechs.length
       ? mechs.map(mechanismHtml).join("")
-      : '<div class="callout empty-mech">尚无已闭合的分子遗传机制——待解天然实验空位（见下方对照与开放设想）</div>';
-    var puzzles = (sp.open_genetic_puzzles || []).map(puzzleHtml).join("");
+      : '<div class="callout empty-mech"><p>尚无已闭合的分子遗传机制——待解天然实验空位</p>' +
+        '<button type="button" class="dest" data-deep-tab="puzzles">打开开放设想 [推测]</button></div>';
+    var puzzles = (sp.open_genetic_puzzles || []).map(function (row, i) {
+      return puzzleHtml(row, i);
+    }).join("");
     var sources = (sp.sources || []).map(sourceItemHtml).join("");
     var pending = (sp.pending_notes || []).map(function (n) {
       return "<li>" + markPendingHtml(n) + "</li>";
     }).join("");
-    return '<article class="dossier" data-species-id="' + esc(sp.species_id) + '">' +
-      "<h3>" + esc(sp.common_zh || "") + ' <i>' + esc(sp.sci_name || "") + "</i></h3>" +
-      '<p class="src">OTT ' + esc(sp.oz_ott || "—") +
-      (lineage ? " · " + esc(lineage) : "") + "</p>" +
-      '<div class="badges">' + intakeBadgeHtml(sp.intake_type, resolve) +
-      (sp.iucn_status ? '<span class="badge">IUCN ' + esc(sp.iucn_status) + "</span>" : "") +
-      "</div>" +
-      (tags ? '<div class="chips">' + tags + "</div>" : "") +
-      '<div class="dests">' + flyBtn(sp.oz_ott, sp.sci_name, "在生命树中定位") + "</div>" +
-      '<section class="layer-doc">' +
-      "<h4>表层纪录片读本</h4>" +
-      (sp.hook_title ? '<p class="hook-title">' + markPendingHtml(sp.hook_title) + "</p>" : "") +
-      "<p>" + markPendingHtml(sp.documentary_story || "") + "</p>" +
-      '<div class="earth-card"><h4>地球史坐标</h4><p>' + markPendingHtml(sp.earth_context || "") +
-      "</p>" + (periodBtns ? '<div class="dests">' + periodBtns + "</div>" : "") + "</div>" +
-      "</section>" +
-      '<details class="layer-deep"><summary>展开专业层：底账、对照、机制与开放设想</summary>' +
-      "<h4>物种底账与基因组就绪度</h4>" +
+    function pane(id, body) {
+      return '<div class="deep-pane' + (deepTab === id ? "" : " hidden") +
+        '" data-deep-pane="' + id + '">' + body + "</div>";
+    }
+    function tabBtn(id, label) {
+      return '<button type="button" class="' + (deepTab === id ? "on" : "") +
+        '" data-deep-tab="' + id + '">' + label + "</button>";
+    }
+    var ledgerHtml =
       (traits ? '<div class="grid4">' + traits + "</div>" : "") +
       '<div class="grid4">' +
       metricHtml("寿命", lh.lifespan) +
@@ -401,26 +573,60 @@
       metricHtml("生理", ap.physiology_zh) +
       metricHtml("代价", ap.cost_zh) +
       metricHtml("参考基因组", gp.has_reference_genome ? "有" : "无") +
-      metricHtml("组装", gp.assembly_accession || gp.assembly_level) +
+      metricHtml("组装", gp.assembly_accession || gp.assembly_level || "[待确认]") +
+      metricHtml("组装层级", gp.assembly_level) +
       metricHtml("基因组大小", gp.genome_size) +
-      metricHtml("染色体", gp.chromosome_number) +
-      metricHtml("倍性", gp.ploidy) +
+      metricHtml("染色体", gp.chromosome_number != null ? gp.chromosome_number : "[待确认]") +
+      metricHtml("倍性", gp.ploidy || "[待确认]") +
       metricHtml("测序说明", gp.sequencing_note) +
       metricHtml("实验场景", et.lab_or_field) +
       metricHtml("采样难度", et.sampling_difficulty) +
       metricHtml("遗传工具", et.genetic_tools) +
       metricHtml("伦理与许可", et.ethics_or_permit) +
+      metricHtml("世代时间说明", et.generation_time_note) +
+      metricHtml("就绪评分", et.overall_score) +
       "</div>" +
-      (pending ? '<ul class="pending-list">' + pending + "</ul>" : "") +
-      "<h4>生命树对照组（选材核心）</h4>" +
-      "<h5>近缘阴性对照</h5>" + (closeHtml || "<p>本次档案未列近缘阴性对照。</p>") +
-      "<h5>远缘趋同对照</h5>" + (farHtml || "<p>本次档案未列远缘趋同对照。</p>") +
-      (sp.convergent_search_note ? "<p>" + markPendingHtml(sp.convergent_search_note) + "</p>" : "") +
-      "<h4>已解分子与比较基因组机制</h4>" + mechHtml +
-      "<h4>未来可解遗传学问题</h4>" + (puzzles || "<p>本次档案未列开放设想。</p>") +
-      "<h4>一手来源清单</h4>" +
-      (sources ? '<ol class="source-list">' + sources + "</ol>" : "<p>本次档案未列来源。</p>") +
-      "</details></article>";
+      (gp.ncbi_datasets_url ? '<p class="src">' + linkOrText(gp.ncbi_datasets_url, "NCBI Datasets") + "</p>" : "") +
+      (pending ? '<ul class="pending-list">' + pending + "</ul>" : "");
+    return '<article class="dossier" data-species-id="' + esc(sp.species_id) + '">' +
+      flightBarHtml(sp, ctx.activeOtt != null ? ctx.activeOtt : sp.oz_ott) +
+      "<h3>" + esc(sp.common_zh || "") + " <i>" + esc(sp.sci_name || "") + "</i></h3>" +
+      '<p class="src">OTT ' + esc(sp.oz_ott || "—") +
+      (lineage ? " · " + esc(lineage) : "") + "</p>" +
+      '<div class="badges">' + intakeBadgeHtml(sp.intake_type, resolve) +
+      (sp.iucn_status ? '<span class="badge">IUCN ' + esc(sp.iucn_status) + "</span>" : "") +
+      "</div>" +
+      (tags ? '<div class="chips">' + tags + "</div>" : "") +
+      '<div class="dests">' + flyBtn(sp.oz_ott, sp.sci_name, "在生命树中定位") + "</div>" +
+      '<section class="layer-doc">' +
+      '<div class="doc-head"><h4>表层纪录片读本</h4>' +
+      '<button type="button" class="cite-toggle' + (showCitations ? " on" : "") +
+      '" data-cite-toggle="1" aria-pressed="' + (showCitations ? "true" : "false") +
+      '">显示出处 [S]</button></div>' +
+      (sp.hook_title ? '<p class="hook-title">' + markPendingHtml(sp.hook_title) + "</p>" : "") +
+      formatProse(sp.documentary_story || "", { showCitations: showCitations }) +
+      '<div class="earth-card"><h4>地球史坐标</h4>' +
+      formatProse(sp.earth_context || "", { showCitations: showCitations }) +
+      (periodBtns ? '<div class="dests">' + periodBtns + "</div>" : "") + "</div>" +
+      "</section>" +
+      '<section class="layer-deep">' +
+      '<div class="deep-tabs" role="tablist" aria-label="专业层">' +
+      tabBtn("ledger", "底账与基因组") +
+      tabBtn("compare", "对照对比") +
+      tabBtn("mech", "已解机制") +
+      tabBtn("puzzles", "开放设想 [推测]") +
+      tabBtn("sources", "一手来源") +
+      "</div>" +
+      pane("ledger", "<h4>物种底账与基因组就绪度</h4>" + ledgerHtml) +
+      pane("compare", "<h4>生命树对照组（选材核心）</h4>" + compareHtml +
+        "<h5>近缘阴性对照</h5>" + (closeHtml || "<p>本次档案未列近缘阴性对照。</p>") +
+        "<h5>远缘趋同对照</h5>" + (farHtml || "<p>本次档案未列远缘趋同对照。</p>") +
+        (sp.convergent_search_note ? "<p>" + markPendingHtml(sp.convergent_search_note) + "</p>" : "")) +
+      pane("mech", "<h4>已解分子与比较基因组机制</h4>" + mechHtml) +
+      pane("puzzles", "<h4>未来可解遗传学问题</h4>" + (puzzles || "<p>本次档案未列开放设想。</p>")) +
+      pane("sources", "<h4>一手来源清单</h4>" +
+        (sources ? '<ol class="source-list">' + sources + "</ol>" : "<p>本次档案未列来源。</p>")) +
+      "</section></article>";
   }
 
   function controlHitsHtml(hits, payload) {
@@ -458,6 +664,79 @@
       (en ? '<p class="en">' + linkify(en, catalog) + "</p>" : "") +
       '<p class="src">OTT ' + esc((payload && payload.ott) || "—") + " · " + esc(ma) +
       (payload && payload.isLeaf ? " · 叶节点" : " · 支系") + "</p>";
+  }
+
+  function researcherLinkHtml(sci, resolve) {
+    var R = resolve || {};
+    var ncbi = R.ncbiGenomeUrl ? R.ncbiGenomeUrl(sci) : "";
+    var wiki = R.wikipediaUrl ? R.wikipediaUrl(sci) : "";
+    var html = "";
+    if (ncbi && /^https?:\/\//i.test(ncbi)) {
+      html += '<a class="dest" href="' + esc(ncbi) +
+        '" target="_blank" rel="noopener noreferrer">查 NCBI 基因组</a>';
+    }
+    if (wiki && /^https?:\/\//i.test(wiki)) {
+      html += '<a class="dest" href="' + esc(wiki) +
+        '" target="_blank" rel="noopener noreferrer">Wikipedia</a>';
+    }
+    return html;
+  }
+
+  function nodeToastHtml(payload, ctx) {
+    ctx = ctx || {};
+    payload = payload || {};
+    var resolve = ctx.resolve || {};
+    var intro = ctx.intro || null;
+    var sci = payload.sci || "";
+    var zh = "";
+    if (intro && intro.label_zh) zh = intro.label_zh;
+    else if (resolve.introLabel) zh = resolve.introLabel(intro, "");
+    if (!zh && resolve.speciesByOtt) {
+      var focal = resolve.speciesByOtt(payload.ott);
+      if (focal) zh = focal.common_zh || "";
+    }
+    if (!zh && resolve.controlsForOtt) {
+      var hits0 = resolve.controlsForOtt(payload.ott) || [];
+      if (hits0[0] && hits0[0].control) {
+        zh = hits0[0].control.common_zh || "";
+      }
+    }
+    if (!zh && ctx.spineLabel) zh = ctx.spineLabel;
+    var ma = payload.ma > 0
+      ? ((payload.ma >= 10 ? Math.round(payload.ma) : Number(payload.ma).toFixed(1)) + " Ma")
+      : "";
+    var iucn = payload.iucn || payload.iucn_status || "";
+    if (!iucn && resolve.speciesByOtt) {
+      var spHit = resolve.speciesByOtt(payload.ott);
+      if (spHit && spHit.iucn_status) iucn = spHit.iucn_status;
+    }
+    var hits = resolve.controlsForOtt ? resolve.controlsForOtt(payload.ott) : [];
+    var rel = "";
+    var openBtn = "";
+    if (hits && hits.length) {
+      var hit = hits[0];
+      var role = hit.role === "close" ? "近缘阴性对照" : "远缘趋同对照";
+      rel = '<div class="rel-pill">' + esc(hit.focal_zh || hit.focal_sci) + "的" + role + "</div>";
+      openBtn = '<button type="button" class="dest" data-open-species="' + esc(hit.focal_id) +
+        '">打开所属档案</button>';
+    }
+    var introLine = "";
+    if (intro && intro.zh) {
+      var ready = resolve.introReady ? resolve.introReady(intro) : String(intro.zh).length > 20;
+      if (ready || intro.label_zh) {
+        var snippet = String(intro.zh).replace(/\s+/g, " ").trim();
+        if (snippet.length > 72) snippet = snippet.slice(0, 72) + "…";
+        introLine = '<p class="toast-intro">' + esc(snippet) + "</p>";
+      }
+    }
+    return '<button type="button" class="toast-close" data-toast-close="1" title="关闭">×</button>' +
+      "<h3>" + (zh ? esc(zh) + " " : "") + "<i>" + esc(sci || "(未命名)") + "</i></h3>" +
+      '<p class="src">OTT ' + esc(payload.ott != null ? payload.ott : "—") +
+      (ma ? " · " + esc(ma) : "") +
+      (payload.isLeaf ? " · 叶节点" : " · 支系") + "</p>" +
+      (iucn ? '<div class="badges"><span class="badge">IUCN ' + esc(iucn) + "</span></div>" : "") +
+      rel + introLine +
+      '<div class="dests">' + openBtn + researcherLinkHtml(sci, resolve) + "</div>";
   }
 
   function periodSpeciesHtml(periodId, resolve, periods) {
@@ -584,6 +863,17 @@
     return index !== periodCount - 1;
   }
 
+  /** Nested postMessage payload, or a flat tap object. */
+  function treeTapPayloadFromMessage(data) {
+    if (!data || typeof data !== "object") return null;
+    var nested = data.payload;
+    if (nested && typeof nested === "object" && (nested.sci != null || nested.ott != null || nested.ma != null || nested.isLeaf != null)) {
+      return nested;
+    }
+    if (data.sci != null || data.ott != null || data.ma != null || data.isLeaf != null) return data;
+    return nested || data;
+  }
+
   var shellApi = {
     esc: esc,
     layerCluesHtml: layerCluesHtml,
@@ -599,15 +889,19 @@
     dropDuplicateLead: dropDuplicateLead,
     periodProseHtml: periodProseHtml,
     markPendingHtml: markPendingHtml,
+    formatProse: formatProse,
     speciesSwitcherHtml: speciesSwitcherHtml,
+    flightBarHtml: flightBarHtml,
     speciesDossierHtml: speciesDossierHtml,
     controlHitsHtml: controlHitsHtml,
     signpostHtml: signpostHtml,
+    nodeToastHtml: nodeToastHtml,
     periodSpeciesHtml: periodSpeciesHtml,
     problemTabHtml: problemTabHtml,
     apiChromeState: apiChromeState,
     defaultStartIndex: defaultStartIndex,
-    needsPresentJump: needsPresentJump
+    needsPresentJump: needsPresentJump,
+    treeTapPayloadFromMessage: treeTapPayloadFromMessage
   };
   if (typeof module !== "undefined" && module.exports) module.exports = shellApi;
   if (root) root.EvoExploreShell = shellApi;
@@ -632,7 +926,10 @@
   var navCatalog = [];
   var lastTap = null;
   var lastSpeciesId = null;
+  var lastFlyOtt = null;
   var sheetTab = "species";
+  var deepTab = "ledger";
+  var showCitations = false;
   var extToast = { periodId: null, open: false };
   var entry = R.resolveExploreEntry(location.hash, location.search);
   var viewMode = "spiral";
@@ -688,6 +985,30 @@
     }, 2500);
   }
 
+  function climateSummary(p) {
+    if (!p) return "";
+    var L = T.LABELS || {};
+    var climate = (L.climate && L.climate[p.climate]) || p.climate || "";
+    var bits = [];
+    if (climate) bits.push(climate);
+    if (p.blurb_zh) bits.push(p.blurb_zh);
+    else if (p.ecology && p.ecology.summary_zh) bits.push(p.ecology.summary_zh);
+    return bits.join(" · ");
+  }
+
+  function syncEarthDock(p) {
+    if (!p) return;
+    var chip = document.getElementById("earthChip");
+    var name = document.getElementById("earthPeriodName");
+    var summary = document.getElementById("earthSummary");
+    if (chip) chip.textContent = p.name_zh || p.id || "";
+    if (name) {
+      name.textContent = (p.name_zh || "") +
+        (p.from_ma != null ? " · " + p.from_ma + "–" + p.to_ma + " Ma" : "");
+    }
+    if (summary) summary.textContent = climateSummary(p);
+  }
+
   function onPeriodApply(p, idx, prev) {
     if (!p) return;
     var nextToast = nextExtinctionToast(extToast, p.id);
@@ -701,6 +1022,7 @@
       '<span class="sw" style="background:' + esc(p.band_color || "#888") + '"></span>' +
       "<b>" + esc(p.name_zh) + "</b> <span class=\"en\">" + esc(p.name_en) + "</span>" +
       '<span class="ma">' + esc(p.from_ma) + "–" + esc(p.to_ma) + " Ma</span>";
+    syncEarthDock(p);
     if (prev !== idx) {
       flashHook(p);
       flashEarth(p);
@@ -762,6 +1084,8 @@
     var sp = R.speciesById(id);
     if (!sp) return;
     lastSpeciesId = sp.species_id;
+    lastFlyOtt = sp.oz_ott;
+    hideNodeToast();
     if (fly !== false) {
       if (viewMode === "time") setView("spiral");
       ensurePresentForLivingFly(sp.oz_ott);
@@ -778,6 +1102,10 @@
     if (viewMode === "time") setView("spiral");
     ensurePresentForLivingFly(ott);
     if (!flyNode(ott, t.getAttribute("data-fly-pp"), name)) return;
+    lastFlyOtt = ott;
+    if (document.body.classList.contains("sheet-open") && lastSpeciesId) {
+      renderSpeciesPane();
+    }
     handleTreePayload({
       sci: name ? String(name).replace(/_/g, " ") : "",
       ott: ott,
@@ -842,10 +1170,23 @@
   function openSheet(tab) {
     if (tab) setTab(tab);
     document.body.classList.add("sheet-open");
+    var btn = document.getElementById("btnSheet");
+    if (btn) btn.classList.add("active");
   }
 
   function closeSheet() {
     document.body.classList.remove("sheet-open");
+    var btn = document.getElementById("btnSheet");
+    if (btn) btn.classList.remove("active");
+  }
+
+  function toggleSheetWide() {
+    var wide = document.body.classList.toggle("sheet-wide");
+    var btn = document.getElementById("sheetWide");
+    if (btn) {
+      btn.setAttribute("aria-pressed", wide ? "true" : "false");
+      btn.textContent = wide ? "标准" : "加宽";
+    }
   }
 
   function setTab(name) {
@@ -858,6 +1199,37 @@
       if (pane) pane.classList.toggle("hidden", t !== name);
       if (btn) btn.classList.toggle("on", t === name);
     });
+  }
+
+  function setEarthExpanded(on) {
+    document.body.classList.toggle("earth-expanded", !!on);
+    var btn = document.getElementById("btnEarth");
+    if (btn) btn.classList.toggle("active", !!on);
+    if (on) clock.applyHosts();
+  }
+
+  function toggleEarth() {
+    setEarthExpanded(!document.body.classList.contains("earth-expanded"));
+  }
+
+  function hideNodeToast() {
+    var box = document.getElementById("nodeToast");
+    if (!box) return;
+    box.hidden = true;
+    box.innerHTML = "";
+  }
+
+  function showNodeToast(payload) {
+    var box = document.getElementById("nodeToast");
+    if (!box) return;
+    var intro = lookupIntro(payload && payload.sci);
+    var spine = R.spineLabelByOtt ? R.spineLabelByOtt(payload && payload.ott) : "";
+    box.innerHTML = nodeToastHtml(payload, {
+      resolve: R,
+      intro: intro,
+      spineLabel: spine
+    });
+    box.hidden = false;
   }
 
   function guideCtx() {
@@ -886,36 +1258,52 @@
     var html = speciesSwitcherHtml(list, lastSpeciesId, R);
     if (extraHtml) html += extraHtml;
     var sp = lastSpeciesId ? R.speciesById(lastSpeciesId) : null;
-    if (sp) html += speciesDossierHtml(sp, { resolve: R, periods: clock.getPeriods() });
-    else if (!extraHtml) html += "<p>点树上的节点，或用上方四个物种进入双层档案。</p>";
+    if (sp) {
+      html += speciesDossierHtml(sp, {
+        resolve: R,
+        periods: clock.getPeriods(),
+        showCitations: showCitations,
+        deepTab: deepTab,
+        activeOtt: lastFlyOtt
+      });
+    } else if (!extraHtml) html += "<p>点树上的节点，或用下方四个物种进入双层档案。</p>";
     el.innerHTML = html;
   }
 
+  var lastTapOtt = null;
+  var lastTapAt = 0;
+
+  function isDuplicateTreeTap(payload) {
+    var ott = payload && payload.ott;
+    var key = ott == null || ott === "" ? "" : String(ott);
+    var now = Date.now();
+    if (key && key === lastTapOtt && (now - lastTapAt) < 120) return true;
+    lastTapOtt = key;
+    lastTapAt = now;
+    return false;
+  }
+
   function handleTreePayload(payload) {
+    if (isDuplicateTreeTap(payload)) return;
     lastTap = payload;
+    lastFlyOtt = payload && payload.ott;
     var resolved = R.resolveTreeOtt(payload && payload.ott);
     if (resolved.kind === "focal") {
       lastSpeciesId = resolved.species.species_id;
+      hideNodeToast();
       renderSpeciesPane();
-      openSheet("species");
-      return;
-    }
-    if (resolved.kind === "control") {
-      renderSpeciesPane(controlHitsHtml(resolved.hits, payload) +
-        signpostHtml(payload, lookupIntro(payload && payload.sci), R, navCatalog));
       openSheet("species");
       return;
     }
     var byName = R.speciesByName(payload && payload.sci);
     if (byName) {
       lastSpeciesId = byName.species_id;
+      hideNodeToast();
       renderSpeciesPane();
       openSheet("species");
       return;
     }
-    var intro = lookupIntro(payload && payload.sci);
-    renderSpeciesPane(signpostHtml(payload, intro, R, navCatalog));
-    openSheet("species");
+    showNodeToast(payload);
   }
 
   function renderPeriodSheet(p) {
@@ -979,14 +1367,17 @@
     return true;
   }
 
-  function bindEarthOrb() {
-    var orb = document.getElementById("earthOrb");
-    if (!orb) return;
-    orb.addEventListener("click", function (e) {
-      if (e.target && e.target.closest && e.target.closest("iframe") &&
-          document.body.classList.contains("earth-expanded")) return;
-      document.body.classList.toggle("earth-expanded");
-    });
+  function jumpToSource(sourceId) {
+    deepTab = "sources";
+    renderSpeciesPane();
+    openSheet("species");
+    setTimeout(function () {
+      var el = document.getElementById("source-" + sourceId);
+      if (!el) return;
+      el.classList.add("hl");
+      if (el.scrollIntoView) el.scrollIntoView({ block: "center" });
+      setTimeout(function () { el.classList.remove("hl"); }, 1600);
+    }, 30);
   }
 
   function wireTree() {
@@ -1009,6 +1400,11 @@
     var api = frameApi(earthFrame, "EvoEarth") || frameApi(earthFrame, "EarthGlobe");
     if (!api) return;
     if (api.setChrome) api.setChrome({ timebar: false, panel: false });
+    try {
+      var doc = earthFrame.contentDocument;
+      var credit = doc && doc.querySelector(".credit");
+      if (credit) credit.style.display = "none";
+    } catch (eCredit) { /* iframe not ready */ }
     if (api.onReady) api.onReady(function () { clock.applyHosts(); });
     else clock.applyHosts();
   }
@@ -1083,8 +1479,33 @@
   }
 
   function onNavClick(t) {
-    var b = t && t.closest ? t.closest("[data-open-species], [data-problem], [data-problem-filter], [data-intake-filter], [data-period], [data-fly-ott], [data-fly-name], .navlink, .dest") : null;
+    var b = t && t.closest ? t.closest("[data-open-species], [data-open-tab], [data-problem], [data-problem-filter], [data-intake-filter], [data-period], [data-fly-ott], [data-fly-name], [data-deep-tab], [data-cite-toggle], [data-source-id], [data-toast-close], .navlink, .dest") : null;
     if (!b) return false;
+    if (b.getAttribute("data-toast-close")) {
+      hideNodeToast();
+      return true;
+    }
+    if (b.getAttribute("data-cite-toggle")) {
+      showCitations = !showCitations;
+      renderSpeciesPane();
+      return true;
+    }
+    var deep = b.getAttribute("data-deep-tab");
+    if (deep) {
+      deepTab = deep;
+      renderSpeciesPane();
+      return true;
+    }
+    var sourceId = b.getAttribute("data-source-id");
+    if (sourceId && b.classList && b.classList.contains("cite-ref")) {
+      jumpToSource(sourceId);
+      return true;
+    }
+    var openTab = b.getAttribute("data-open-tab");
+    if (openTab) {
+      openSheet(openTab);
+      return true;
+    }
     var openId = b.getAttribute("data-open-species");
     var pid = b.getAttribute("data-period");
     if (pid) jumpPeriod(pid);
@@ -1128,8 +1549,18 @@
   document.getElementById("timeDots").addEventListener("click", function (e) {
     onNavClick(e.target);
   });
-  document.getElementById("btnSheet").onclick = function () { openSheet("species"); };
+  document.getElementById("btnSheet").onclick = function () {
+    if (document.body.classList.contains("sheet-open")) closeSheet();
+    else openSheet(sheetTab || "species");
+  };
+  document.getElementById("btnEarth").onclick = toggleEarth;
+  document.getElementById("earthTrigger").onclick = function () { setEarthExpanded(true); };
+  document.getElementById("earthClose").onclick = function (e) {
+    e.stopPropagation();
+    setEarthExpanded(false);
+  };
   document.getElementById("sheetClose").onclick = closeSheet;
+  document.getElementById("sheetWide").onclick = toggleSheetWide;
   document.querySelectorAll("#sheetHead [data-tab]").forEach(function (btn) {
     btn.onclick = function () { setTab(btn.getAttribute("data-tab")); };
   });
@@ -1143,6 +1574,25 @@
     if (!t || !t.closest) return;
     onNavClick(t);
   });
+  document.getElementById("quickDock").addEventListener("click", function (e) {
+    onNavClick(e.target);
+  });
+  document.getElementById("nodeToast").addEventListener("click", function (e) {
+    onNavClick(e.target);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var toast = document.getElementById("nodeToast");
+    if (toast && !toast.hidden) {
+      hideNodeToast();
+      return;
+    }
+    if (document.body.classList.contains("earth-expanded")) {
+      setEarthExpanded(false);
+      return;
+    }
+    if (document.body.classList.contains("sheet-open")) closeSheet();
+  });
   window.addEventListener("message", function (ev) {
     if (!ev.data) return;
     if (ev.data.type === "evo-tree-mode" && (ev.data.mode === "local" || ev.data.mode === "hybrid")) {
@@ -1150,13 +1600,12 @@
       applyApiChrome();
     }
     if (ev.data.type === "evo-tree-tap") {
-      handleTreePayload(ev.data.payload);
+      handleTreePayload(treeTapPayloadFromMessage(ev.data) || ev.data.payload || ev.data);
     }
   });
 
   treeFrame.addEventListener("load", wireTree);
   earthFrame.addEventListener("load", wireEarth);
-  bindEarthOrb();
   checkApi();
 
   Promise.all([
@@ -1193,7 +1642,6 @@
       }
     } catch (eView) { /* ignore */ }
     if (entry.openAside) openSheet("species");
-    else openSheet("species");
   }).catch(function () {
     label.innerHTML = '<b style="color:#e08">无法加载地球史或物种档案</b>';
   });

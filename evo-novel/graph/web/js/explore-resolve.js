@@ -96,6 +96,8 @@
 
   /** null until loadCladeSpine; then key → spine row. */
   var spineByKey = null;
+  /** null until loadCladeSpine; then ott → spine row. */
+  var spineByOtt = null;
 
   /** null until loadSpeciesAtlas. */
   var atlasState = null;
@@ -114,8 +116,13 @@
 
   function loadCladeSpine(rows) {
     spineByKey = {};
+    spineByOtt = {};
     (rows || []).forEach(function (r) {
       if (r && r.key) spineByKey[normQuery(r.key)] = r;
+      if (!r || r.ott == null || r.ott === "") return;
+      var ottKey = String(r.ott);
+      var prev = spineByOtt[ottKey];
+      if (!prev || (!prev.label_zh && r.label_zh)) spineByOtt[ottKey] = r;
     });
     return spineByKey;
   }
@@ -123,6 +130,17 @@
   function spineRowFor(name) {
     if (!spineByKey || !name) return null;
     return spineByKey[normQuery(name)] || null;
+  }
+
+  function spineRowByOtt(ott) {
+    if (ott == null || ott === "" || !spineByOtt) return null;
+    return spineByOtt[String(ott)] || null;
+  }
+
+  function spineLabelByOtt(ott) {
+    var row = spineRowByOtt(ott);
+    if (!row) return "";
+    return row.label_zh || "";
   }
 
   function introSpineKey(intro) {
@@ -243,7 +261,8 @@
 
   function escapeHtml(s) {
     return String(s == null ? "" : s)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
   function buildNavCatalog(periods, intros, nodes) {
@@ -334,6 +353,22 @@
     var hits = controlsForOtt(ott);
     if (hits.length) return { kind: "control", species: null, hits: hits };
     return { kind: "other", species: null, hits: [] };
+  }
+
+  function ncbiGenomeUrl(sciName) {
+    var sci = String(sciName || "").trim();
+    if (!sci) return "";
+    return "https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=" + encodeURIComponent(sci);
+  }
+
+  function wikipediaUrl(sciName) {
+    var sci = String(sciName || "").trim();
+    if (!sci) return "";
+    return "https://en.wikipedia.org/wiki/" + encodeURIComponent(sci.replace(/\s+/g, "_"));
+  }
+
+  function isSafeHttpUrl(url) {
+    return /^https?:\/\//i.test(String(url || ""));
   }
 
   function intakeLabelZh(kind) {
@@ -692,6 +727,8 @@
     zhHead: zhHead,
     introLabel: introLabel,
     loadCladeSpine: loadCladeSpine,
+    spineRowByOtt: spineRowByOtt,
+    spineLabelByOtt: spineLabelByOtt,
     loadSpeciesAtlas: loadSpeciesAtlas,
     loadProblemIndex: loadProblemIndex,
     atlasSpeciesList: atlasSpeciesList,
@@ -700,6 +737,9 @@
     speciesByName: speciesByName,
     controlsForOtt: controlsForOtt,
     resolveTreeOtt: resolveTreeOtt,
+    ncbiGenomeUrl: ncbiGenomeUrl,
+    wikipediaUrl: wikipediaUrl,
+    isSafeHttpUrl: isSafeHttpUrl,
     intakeLabelZh: intakeLabelZh,
     speciesForPeriod: speciesForPeriod,
     atlasDestinationsForPeriod: atlasDestinationsForPeriod,

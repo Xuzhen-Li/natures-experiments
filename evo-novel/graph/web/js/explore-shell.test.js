@@ -359,6 +359,9 @@ assert.ok(dossier.indexOf("长颈鹿") >= 0, "dossier chinese name");
 assert.ok(dossier.indexOf("<i>Giraffa camelopardalis</i>") >= 0, "scientific name italic");
 assert.ok(dossier.indexOf(giraffe.documentary_story.slice(0, 20)) >= 0, "documentary story");
 assert.ok(dossier.indexOf("在生命树中定位") >= 0, "locate button");
+var headerHtml = dossier.split('<section class="layer-doc">')[0];
+assert.ok(headerHtml.indexOf("在生命树中定位") >= 0, "header keeps one locate button");
+assert.ok(headerHtml.indexOf(">定位生命树<") < 0, "header has no duplicate locate button");
 assert.ok(dossier.indexOf('data-fly-pp="@=768674"') >= 0, "pinpoint @=OTT");
 assert.ok(dossier.indexOf("近缘阴性对照") >= 0 && dossier.indexOf("霍加狓") >= 0, "close control");
 assert.ok(dossier.indexOf("远缘趋同对照") >= 0 && dossier.indexOf("鸵鸟") >= 0, "distant control");
@@ -373,8 +376,16 @@ assert.ok(dossier.indexOf('data-period="neogene"') >= 0, "period jump");
 
 var moloch = R.speciesById("moloch-horridus");
 var molochHtml = Shell.speciesDossierHtml(moloch, { resolve: R, periods: earth.periods });
-assert.ok(molochHtml.indexOf("尚无已闭合的分子遗传机制——待解天然实验空位（见下方对照与开放设想）") >= 0, "empty mechanism callout");
+assert.ok(molochHtml.indexOf("尚无已闭合的分子遗传机制——待解天然实验空位") >= 0, "empty mechanism callout");
+assert.ok(molochHtml.indexOf('data-deep-tab="puzzles"') >= 0, "empty mechanism jumps to open puzzles");
 assert.ok(molochHtml.indexOf("中部须蜥") >= 0 && molochHtml.indexOf("沙漠角蜥") >= 0, "moloch controls");
+assert.ok(dossier.indexOf("底账与基因组") >= 0 && dossier.indexOf("对照对比") >= 0, "deep sub-tabs");
+assert.ok(dossier.indexOf("已解机制") >= 0 && dossier.indexOf("一手来源") >= 0, "mechanism and source tabs");
+assert.ok(dossier.indexOf("焦点种 ↔ 对照种") >= 0, "flight bar");
+assert.ok(dossier.indexOf("显示出处 [S]") >= 0, "citation toggle");
+assert.ok(Shell.formatProse(giraffe.documentary_story, { showCitations: false }).indexOf("[S1]") < 0, "default dossier hides inline citations");
+assert.ok(dossier.indexOf("undefined") < 0, "dossier has no undefined dumps");
+assert.ok(molochHtml.indexOf("undefined") < 0, "moloch dossier has no undefined dumps");
 
 var switcher = Shell.speciesSwitcherHtml(R.atlasSpeciesList(), "giraffa-camelopardalis", R);
 assert.ok(switcher.indexOf("长颈鹿") >= 0 && switcher.indexOf("百岁兰") >= 0, "switcher names");
@@ -413,7 +424,11 @@ assert.strictEqual(down.error, true, "error only when neither local nor hybrid")
 
 var html = fs.readFileSync(path.join(__dirname, "../explore.html"), "utf8");
 assert.ok(html.indexOf("天然实验 · Nature's Experiments") >= 0, "brand title");
-assert.ok(html.indexOf(">物种<") >= 0 && html.indexOf(">地球史<") >= 0 && html.indexOf(">遗传学问题<") >= 0, "three tabs");
+assert.ok(html.indexOf("物种档案") >= 0 && html.indexOf(">地球史<") >= 0 && html.indexOf(">遗传学问题<") >= 0, "three tabs");
+assert.ok(html.indexOf('id="nodeToast"') >= 0, "node toast container");
+assert.ok(html.indexOf('id="quickDock"') >= 0 && html.indexOf("遗传学问题 (18)") >= 0, "quick dock");
+assert.ok(html.indexOf('id="btnEarth"') >= 0 && html.indexOf('id="earthTrigger"') >= 0, "earth dock controls");
+assert.ok(html.indexOf("地球 © Ian Webster · 古地理 C.R. Scotese/PALEOMAP") >= 0, "earth attribution");
 assert.ok(html.indexOf('id="paneTree"') >= 0 && html.indexOf('id="paneEarth"') >= 0, "tree and earth panes stay");
 assert.ok(html.indexOf('id="scrub"') >= 0, "period scrubber stays");
 assert.ok(html.indexOf('id="scrub" type="range" min="0" max="26" step="1" value="26"') >= 0, "scrub defaults to Present");
@@ -441,5 +456,119 @@ assert.ok(shellSrc.indexOf('fetch("data/species_atlas.json")') >= 0, "load atlas
 assert.ok(shellSrc.indexOf('fetch("data/problem_index.json")') >= 0, "load problem index");
 assert.ok(shellSrc.indexOf("defaultStartIndex(clock.getPeriods(), want)") >= 0, "boot uses Present default");
 assert.ok(shellSrc.indexOf("ensurePresentForLivingFly") >= 0, "species fly jumps to Present when needed");
+assert.ok(shellSrc.indexOf("if (entry.openAside) openSheet(\"species\");") >= 0, "drawer stays closed unless hash asks");
+assert.ok(shellSrc.indexOf("else openSheet(\"species\");") < 0, "boot no longer forces the drawer open");
+
+function visibleText(html) {
+  return String(html || "").replace(/<[^>]+>/g, "");
+}
+function strayBrackets(html) {
+  var text = visibleText(html)
+    .replace(/\[待确认\]/g, "")
+    .replace(/\[推测\]/g, "");
+  return /[\[\]]/.test(text);
+}
+
+R.atlasSpeciesList().forEach(function (sp) {
+  var cleanStory = Shell.formatProse(sp.documentary_story, { showCitations: false });
+  var cleanCtx = Shell.formatProse(sp.earth_context, { showCitations: false });
+  assert.ok(cleanStory.indexOf("[S") < 0, sp.species_id + " story hides citations");
+  assert.ok(cleanCtx.indexOf("[S") < 0, sp.species_id + " earth context hides citations");
+  assert.ok(!strayBrackets(cleanStory), sp.species_id + " story has no stray brackets");
+  assert.ok(!strayBrackets(cleanCtx), sp.species_id + " earth context has no stray brackets");
+  if (String(sp.earth_context || "").indexOf("[待确认]") >= 0) {
+    assert.ok(cleanCtx.indexOf("[待确认]") >= 0, sp.species_id + " keeps [待确认]");
+  }
+  assert.ok(visibleText(cleanStory).indexOf("。 ") < 0, sp.species_id + " story has no space after 。");
+  assert.ok(visibleText(cleanCtx).indexOf("。 ") < 0, sp.species_id + " earth context has no space after 。");
+  var cited = Shell.formatProse(sp.documentary_story, { showCitations: true });
+  assert.ok(cited.indexOf('class="cite-ref"') >= 0, sp.species_id + " citation chips");
+  assert.ok(/data-source-id="S\d+"/.test(cited), sp.species_id + " safe data-source-id");
+  assert.ok(cited.indexOf("[S") < 0, sp.species_id + " citation mode does not leave raw markers");
+});
+
+var citeCombo = Shell.formatProse("对照写成姐妹群。[S1][S4] 仍标 [待确认]。", { showCitations: false });
+assert.ok(citeCombo.indexOf("[S1]") < 0 && citeCombo.indexOf("[S4]") < 0, "hides [S1][S4]");
+assert.ok(citeCombo.indexOf("[待确认]") >= 0, "keeps [待确认] beside stripped cites");
+assert.ok(!strayBrackets(citeCombo), "combo strip leaves no stray brackets");
+var citeOn = Shell.formatProse("对照写成姐妹群。[S1][S4]", { showCitations: true });
+assert.ok(citeOn.indexOf('data-source-id="S1"') >= 0 && citeOn.indexOf('data-source-id="S4"') >= 0, "citation chips for S1 and S4");
+var citeComma = Shell.formatProse("买麻藤不具两片终身叶。[S1, S2]", { showCitations: true });
+assert.ok(citeComma.indexOf('data-source-id="S1"') >= 0 && citeComma.indexOf('data-source-id="S2"') >= 0, "comma citation expands");
+
+var ordinary = Shell.nodeToastHtml(
+  { sci: "Cyanobacteria", ott: 877769, ma: 2400, isLeaf: false },
+  { resolve: R, intro: { label_zh: "蓝细菌", zh: introsFix.by_name.cyanobacteria.zh, en: GATE_EN, sources: GATE_SRC } }
+);
+assert.ok(ordinary.indexOf("蓝细菌") >= 0, "toast uses intro Chinese name");
+assert.ok(ordinary.indexOf("<i>Cyanobacteria</i>") >= 0, "toast italic scientific name");
+assert.ok(ordinary.indexOf("OTT 877769") >= 0, "toast ott");
+assert.ok(ordinary.indexOf("查 NCBI 基因组") >= 0 && ordinary.indexOf("Wikipedia") >= 0, "toast researcher links");
+assert.ok(ordinary.indexOf("https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=Cyanobacteria") >= 0, "ncbi genome url");
+assert.ok(ordinary.indexOf("https://en.wikipedia.org/wiki/Cyanobacteria") >= 0, "wikipedia url");
+assert.ok(ordinary.indexOf('rel="noopener noreferrer"') >= 0, "toast links noopener");
+assert.ok(ordinary.indexOf("打开所属档案") < 0, "ordinary node has no dossier button");
+
+var okapiToast = Shell.nodeToastHtml(
+  { sci: "Okapia johnstoni", ott: 207426, ma: 0, isLeaf: true, iucn: "EN" },
+  { resolve: R }
+);
+assert.ok(okapiToast.indexOf("长颈鹿的近缘阴性对照") >= 0, "control reverse lookup pill");
+assert.ok(okapiToast.indexOf("打开所属档案") >= 0, "control toast opens focal dossier");
+assert.ok(okapiToast.indexOf('data-open-species="giraffa-camelopardalis"') >= 0, "control toast focal id");
+assert.ok(okapiToast.indexOf("IUCN EN") >= 0, "toast iucn pill");
+assert.ok(okapiToast.indexOf(encodeURIComponent("Okapia johnstoni")) >= 0, "ncbi encodes spaces");
+assert.ok(R.ncbiGenomeUrl("Okapia johnstoni").indexOf("Okapia%20johnstoni") >= 0, "ncbiGenomeUrl encodes");
+assert.ok(R.wikipediaUrl("Okapia johnstoni").indexOf("Okapia_johnstoni") >= 0, "wikipediaUrl underscores spaces");
+
+var xssToast = Shell.nodeToastHtml(
+  { sci: '"><script>alert(1)</script>', ott: 1, ma: 0, isLeaf: true },
+  { resolve: R }
+);
+assert.ok(xssToast.indexOf("<script>") < 0, "toast escapes script in names");
+assert.ok(Shell.formatProse('<img src=x onerror=alert(1)>[S1]', { showCitations: true }).indexOf("<img") < 0, "formatProse escapes html");
+assert.ok(Shell.esc("<b>x</b>").indexOf("<b>") < 0, "esc blocks tags");
+assert.ok(R.isSafeHttpUrl("javascript:alert(1)") === false, "javascript url rejected");
+assert.ok(Shell.formatLinkedSources(
+  ["cite"],
+  { cite: { label: "nope", url: "javascript:alert(1)" } },
+  R.formatSourceHtml
+).indexOf("href") < 0, "javascript source url stays unlinked");
+assert.ok(R.ncbiGenomeUrl("javascript:alert(1)").indexOf("https://www.ncbi.nlm.nih.gov/") === 0, "ncbi helper stays on https");
+assert.ok(R.wikipediaUrl("javascript:alert(1)").indexOf("https://en.wikipedia.org/") === 0, "wiki helper stays on https");
+
+var spine = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/clade_spine.json"), "utf8"));
+R.loadCladeSpine(spine);
+assert.strictEqual(R.spineLabelByOtt(244265), "哺乳", "mammalia spine label");
+var spineToast = Shell.nodeToastHtml(
+  { sci: "Mammalia", ott: 244265, ma: 180, isLeaf: false },
+  { resolve: R, spineLabel: R.spineLabelByOtt(244265) }
+);
+assert.ok(spineToast.indexOf("哺乳") >= 0, "toast shows spine Chinese label");
+assert.ok(css.indexOf("#sheetBody .deep-tabs") >= 0 && /#sheetBody \.deep-tabs\s*\{[^}]*position:\s*static/.test(css), "deep tabs stay in normal flow");
+assert.ok(/\.flight-bar\s*\{[^}]*position:\s*sticky/.test(css), "flight bar remains sticky");
+assert.ok(/html,\s*body\s*\{[^}]*overflow:\s*hidden/.test(css) || (/html\s*\{[^}]*overflow:\s*hidden/.test(css) && /body\s*\{[^}]*overflow:\s*hidden/.test(css)), "html and body hide overflow");
+assert.ok(/#sheet\s*\{[^}]*visibility:\s*hidden/.test(css), "closed sheet is visibility hidden");
+assert.ok(/body\.sheet-open #sheet\s*\{[^}]*visibility:\s*visible/.test(css), "open sheet is visible");
+assert.ok(/body\.sheet-open #quickDock\s*\{[^}]*visibility:\s*hidden/.test(css), "open drawer hides quick dock");
+assert.ok(/body\.sheet-open #nodeToast\s*\{[^}]*bottom:\s*24px/.test(css), "toast sits lower when dock hidden");
+
+var nestedTap = Shell.treeTapPayloadFromMessage({
+  type: "evo-tree-tap",
+  payload: { sci: "Fungi", ott: 352914, ma: 950, isLeaf: false }
+});
+assert.strictEqual(nestedTap.sci, "Fungi");
+assert.strictEqual(nestedTap.ott, 352914);
+var flatTap = Shell.treeTapPayloadFromMessage({
+  type: "evo-tree-tap", sci: "Mammalia", ott: 244265, ma: 180, isLeaf: false
+});
+assert.strictEqual(flatTap.sci, "Mammalia");
+assert.strictEqual(flatTap.ott, 244265);
+var nestedToast = Shell.nodeToastHtml(nestedTap, { resolve: R, spineLabel: "真菌" });
+assert.ok(nestedToast.indexOf("(未命名)") < 0, "nested tap is named");
+assert.ok(nestedToast.indexOf("<i>Fungi</i>") >= 0, "nested tap scientific name");
+var flatToast = Shell.nodeToastHtml(flatTap, { resolve: R, spineLabel: "哺乳" });
+assert.ok(flatToast.indexOf("(未命名)") < 0, "flat tap is named");
+assert.ok(flatToast.indexOf("哺乳") >= 0, "flat tap spine label");
 
 console.log("ok — explore-shell resolve + text nav");

@@ -166,4 +166,19 @@ var catalog = R.buildNavCatalog(periods, intros, []);
 var linked = R.linkifyNav("新近纪的长颈鹿值得一看。", catalog);
 assert.ok(linked.indexOf("data-fly-ott=\"768674\"") >= 0, "atlas common name flies");
 
+assert.strictEqual(R.resolveTreeOtt(877769).kind, "other", "ordinary ott is not curated");
+assert.strictEqual(R.ncbiGenomeUrl("Giraffa camelopardalis"),
+  "https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=Giraffa%20camelopardalis");
+assert.strictEqual(R.wikipediaUrl("Giraffa camelopardalis"),
+  "https://en.wikipedia.org/wiki/Giraffa_camelopardalis");
+assert.strictEqual(R.isSafeHttpUrl("https://doi.org/10.1126/sciadv.abe9459"), true);
+assert.strictEqual(R.isSafeHttpUrl("javascript:alert(1)"), false);
+assert.strictEqual(R.ncbiGenomeUrl(""), "");
+assert.ok(R.ncbiGenomeUrl('"><script>').indexOf("%3Cscript%3E") >= 0, "ncbi encodes markup");
+
+assert.strictEqual(R.escapeHtml('a"b\'c<d>'), "a&quot;b&#39;c&lt;d&gt;", "escapeHtml quotes");
+assert.strictEqual(R.spineLabelByOtt(244265), "哺乳", "spine label by ott");
+assert.strictEqual(R.spineLabelByOtt(844192), "细菌", "shared ott prefers labeled spine row");
+assert.strictEqual(R.spineRowByOtt(352914).key, "fungi");
+
 console.log("ok — explore-resolve spine origins");
