@@ -35,6 +35,11 @@ FOCAL = (
     ("avicennia-marina", "avicennia-marina.md", "avicennia-marina", 77591, "Avicennia marina", "classic_solved"),
     ("phyllobates-terribilis", "phyllobates-terribilis.md", "phyllobates-terribilis", 451900, "Phyllobates terribilis", "emerging_model"),
     ("elysia-chlorotica", "elysia-chlorotica.md", "elysia-chlorotica", 388568, "Elysia chlorotica", "emerging_model"),
+    ("calypte-anna", "calypte-anna.md", "calypte-anna", 810756, "Calypte anna", "classic_solved"),
+    ("apis-mellifera", "apis-mellifera.md", "apis-mellifera", 461645, "Apis mellifera", "classic_solved"),
+    ("ramazzottius-varieornatus", "ramazzottius-varieornatus.md", "ramazzottius-varieornatus", 320817, "Ramazzottius varieornatus", "classic_solved"),
+    ("octopus-bimaculoides", "octopus-bimaculoides.md", "octopus-bimaculoides", 609510, "Octopus bimaculoides", "classic_solved"),
+    ("dionaea-muscipula", "dionaea-muscipula.md", "dionaea-muscipula", 14971, "Dionaea muscipula", "classic_solved"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -75,6 +80,21 @@ RANKED_TAXA = {
     ],
     "elysia-chlorotica": [
         "Animalia", "Mollusca", "Gastropoda", "Sacoglossa", "Plakobranchidae", "Elysia", "Elysia_chlorotica",
+    ],
+    "calypte-anna": [
+        "Animalia", "Chordata", "Aves", "Apodiformes", "Trochilidae", "Calypte", "Calypte_anna",
+    ],
+    "apis-mellifera": [
+        "Animalia", "Arthropoda", "Insecta", "Hymenoptera", "Apidae", "Apis", "Apis_mellifera",
+    ],
+    "ramazzottius-varieornatus": [
+        "Animalia", "Tardigrada", "Eutardigrada", "Parachela", "Ramazzottiidae", "Ramazzottius", "Ramazzottius_varieornatus",
+    ],
+    "octopus-bimaculoides": [
+        "Animalia", "Mollusca", "Cephalopoda", "Octopoda", "Octopodidae", "Octopus", "Octopus_bimaculoides",
+    ],
+    "dionaea-muscipula": [
+        "Plantae", "Tracheophyta", "Magnoliopsida", "Caryophyllales", "Droseraceae", "Dionaea", "Dionaea_muscipula",
     ],
 }
 

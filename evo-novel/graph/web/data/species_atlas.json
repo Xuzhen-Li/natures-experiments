@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-21T13:01:27Z",
+  "generated_at": "2026-12-21T14:39:57Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 13,
+  "species_count": 18,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -5613,6 +5613,1572 @@
         "Elysia_chlorotica"
       ],
       "github_doc_path": "species/Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "calypte-anna",
+      "sci_name": "Calypte anna",
+      "display_species": "Calypte anna",
+      "common_zh": "安氏蜂鸟",
+      "common_en": "Anna's hummingbird",
+      "kingdom_or_clade": "Animalia / Chordata / Aves / Apodiformes / Trochilidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9244,
+      "oz_ott": 810756,
+      "oz_name": "Calypte anna",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 810756（leaf 891559，IUCN LC）；蜂鸟科 Trochilidae 节点 OTT 810751 标定约 25.99 Ma，鸟纲 Aves 节点 OTT 81461 标定约 113.25 Ma。",
+      "origin_ma": 25.99,
+      "origin_kind": "clade_oz",
+      "origin_source": "S6",
+      "origin_quote": "Trochilidae node 810751 age 25.986173 Ma and Aves node 81461 age 113.25 Ma in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "北美太平洋沿岸灌丛、疏林花丛及高海拔过渡带",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "鸟类祖先早已丢失甜味受体亚基 T1R2，蜂鸟却把鲜味受体改造成了糖分雷达，又删掉 FBP2 助推悬停飞行",
+      "documentary_story": "在北美太平洋沿岸的花丛前，安氏蜂鸟常常定在半空纹丝不动，翅膀扇成一团绿影，为真正意义上的持续悬停支付着脊椎动物里近乎极限的能量账单。[S1] 白天它靠高糖花蜜高速运转，一到低温黑夜或高海拔寒风中，又会主动进入深度蛰眠，拉低体温和代谢率以熬过断蜜空窗。[S3] 演化为了打造这台微型糖水引擎，在基因组里做了两场关键改造：鸟类祖先普遍丢失了经典的甜味受体亚基 T1R2，蜂鸟却在同食虫雨燕分家后，把原本感知氨基酸鲜味的 T1R1–T1R3 异源二聚体改造成糖分受体，由此推开了专食花蜜的大门；[S2] 几乎在同一演化窗口期，蜂鸟祖先又彻底丢失了肌肉糖异生酶基因 FBP2——在鸟类肌细胞中敲低 FBP2 会直接拉高糖酵解通量、增多线粒体数目并增强线粒体呼吸，以「拆掉刹车」的方式换来了悬停飞行所需的爆发力。[S1]",
+      "earth_context": "本地 OneZoom 生命树标定鸟纲（Aves，OTT 81461）约为 113.25 Ma，蜂鸟科（Trochilidae，OTT 810751）冠群节点约为 25.99 Ma（晚渐新世）。FBP2 丢失与 T1R1–T1R3 甜味重编程发生在蜂鸟与雨燕分化后、悬停食蜜生态位确立的早期阶段，安氏蜂鸟精确种级起源年代仍 [待确认]。[S1][S2][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 安氏蜂鸟野生最大寿命定量统计未在本轮分子演化与高海拔生理文献中查得。",
+          "source_id": "S3"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 精确平均世代时间未在本轮文献中直接给出。",
+          "source_id": "S3"
+        },
+        "reproduction": "卵生；雄鸟以高速俯冲炫耀求偶，雌鸟独力筑巢育雏。[S3]",
+        "migration_or_dormancy": "北美西海岸多为留鸟或区域海拔迁移，面临低温与夜间断蜜时主动进入深度蛰眠（torpor），并随气候变暖沿海拔向上扩张。[S3]",
+        "diet_or_nutrition": "专性高糖花蜜食性，辅以小型节肢动物补充蛋白质与氨基酸。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "fbp2_loss_hovering_muscle",
+          "name_zh": "肌肉糖异生酶 FBP2 丢失与悬停肌线粒体火力升级",
+          "name_en": "FBP2 loss driving hovering flight muscle metabolism",
+          "description_zh": "蜂鸟祖先在悬停飞行起源期特异性失活 FBP2；鸟类肌细胞敲低 FBP2 直接提升糖酵解、线粒体呼吸速率与线粒体数量。",
+          "value": "FBP2 inactivated across hummingbirds",
+          "unit": "gene_loss",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "t1r1_t1r3_sweet_repurposing",
+          "name_zh": "鲜味受体 T1R1–T1R3 重编程感知糖分",
+          "name_en": "T1R1-T1R3 umami receptor repurposed for sugar sensing",
+          "description_zh": "在鸟类普遍缺失 T1R2 亚基的背景下，蜂鸟改造祖先鲜味受体 T1R1–T1R3 识别碳水化合物并指导野外觅蜜行为。",
+          "value": "T1R1-T1R3 repurposed",
+          "unit": "receptor_shift",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        },
+        {
+          "trait_id": "high_elevation_torpor_heart",
+          "name_zh": "高海拔低氧与低温下的蛰眠及心肌可塑性",
+          "name_en": "facultative torpor and enlarged heart under high-elevation stress",
+          "description_zh": "移至当前分布上限以上 1,200 m 时，急性低氧降低悬停代谢率，低温诱发更频繁更持久的蛰眠；高海拔原产个体心脏更大。",
+          "value": "+1200 m transplant; torpor plasticity",
+          "unit": "m",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "dormancy",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "体羽具金属结构色，细长喙部与管状舌适于吸食花蜜；胸肌高度发达且富含线粒体，肩关节旋转结构支持悬停；高海拔种群具有相对更大的心脏。",
+        "physiology_zh": "通过失活肌肉糖异生酶 FBP2 强化糖酵解与线粒体氧化磷酸化以支撑高能耗悬停；借助改造后的 T1R1–T1R3 受体识别花蜜糖分；在冷应激或高海拔低氧条件下以深度蛰眠显著压缩夜间能耗。",
+        "cost_zh": "持续悬停的极高代谢率使其高度依赖高糖花蜜补给，且在急性高海拔低氧环境下悬停代谢率受限，面临严峻的冷热与供氧边界压力。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_003957555.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1059687259,
+          "unit": "bp",
+          "note": "Vertebrate Genomes Project 2019-05-17 发布的染色体级参考组装 bCalAnn1_v1.p，总长约 1.06 Gb，锚定至 33 条染色体。",
+          "source_id": "S5"
+        },
+        "chromosome_number": 33,
+        "ploidy": "diploid",
+        "sequencing_note": "BioProject PRJNA489139，Scaffold N50 74.08 Mb，Contig N50 14.52 Mb；NCBI Datasets 收录 6 份该物种组装。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9244/dataset_report",
+        "sources": [
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_heterologous",
+        "generation_time_note": "圈养闭环繁育难度较高，适合比较基因组、野外生理生态与禽类肌细胞/异源受体模型联用。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "具备 VGP 顶级染色体级参考基因组、成熟的野外/呼吸室代谢与蛰眠测定方案；本体基因编辑受限，机制验证主要借助鸟类成肌细胞系与异源受体表达系统。",
+        "ethics_or_permit": "IUCN 为无危（LC）；北美野生鸟类采样与移地实验须遵循候鸟保护法规及动物伦理许可。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Chaetura pelagica",
+          "common_zh": "烟囱雨燕",
+          "oz_ott": 609785,
+          "oz_name": "Chaetura pelagica",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同属雨燕目的食虫姊妹群，高速掠飞却不具备真悬停与食蜜特化。",
+          "trait_absent_zh": "保留功能性 FBP2 且未发生 T1R1–T1R3 甜味受体改造。",
+          "difference_zh": "从食虫雨燕到食蜜蜂鸟是定位悬停肌肉代谢与味觉重编程的最近演化分水岭。",
+          "why_close_zh": "同目最近阴性对照，可最大程度剔除鸟纲高速飞行共性背景。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Gallus gallus",
+          "common_zh": "原鸡",
+          "oz_ott": 153563,
+          "oz_name": "Gallus gallus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "鸟纲实验体系最完备的经典模式物种。",
+          "trait_absent_zh": "保留完整 FBP2 且缺失甜味感知能力。",
+          "difference_zh": "既可作鸟纲基线对照，也可直接提供成肌细胞等实验平台检验蜂鸟候选基因功能。",
+          "why_close_zh": "同纲分子工具最成熟的基线对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Taeniopygia guttata",
+          "common_zh": "斑胸草雀",
+          "oz_ott": 708327,
+          "oz_name": "Taeniopygia guttata",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "鸟纲雀形目鸣禽辐射代表，与蜂鸟分属不同大目。",
+          "shared_trait_zh": "在同样缺失 T1R2 亚基的背景下，独立改造祖先鲜味受体 T1R1–T1R3 获得碳水化合物甜味感知。",
+          "independence_zh": "鸟类内部独立起源的感官分子趋同对照，适合比较同一受体上的趋同位点与演化偶然性。",
+          "source_id": "S4",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "hummingbird-fbp2-loss",
+          "title_zh": "肌肉糖异生酶 FBP2 演化性失活助推悬停飞行肌代谢",
+          "genes_or_pathways": [
+            "FBP2",
+            "glycolysis",
+            "mitochondrial respiration"
+          ],
+          "summary_zh": "蜂鸟祖先在悬停飞行起源窗口期特异性丢失 FBP2；在鸟类肌细胞系中敲低 FBP2 会上调糖酵解、增强线粒体呼吸并增加线粒体数量，与蜂鸟飞行肌高表达线粒体呼吸基因相符。",
+          "evidence_type": "comparative_genomics_and_cell_knockdown",
+          "doi_or_url": "https://doi.org/10.1126/science.abn7050",
+          "source_id": "S1",
+          "verbatim_quote": "We discovered that FBP2 (fructose-bisphosphatase 2), which encodes a gluconeogenic muscle enzyme, was lost during a time period when hovering flight evolved. We show that FBP2 knockdown in an avian muscle cell line up-regulates glycolysis and enhances mitochondrial respiration, coincident with an increased mitochondria number."
+        },
+        {
+          "mechanism_id": "hummingbird-t1r1-t1r3-sweet",
+          "title_zh": "鲜味受体 T1R1–T1R3 改造为碳水化合物甜味受体",
+          "genes_or_pathways": [
+            "T1R1",
+            "T1R3",
+            "T1R2 loss"
+          ],
+          "summary_zh": "在鸟类普遍丢失经典甜味受体亚基 T1R2 的前提下，蜂鸟在同食虫雨燕分化后将祖先鲜味异源二聚体 T1R1–T1R3 重编程为糖类受体，并指导野生与圈养蜂鸟的觅蜜行为。",
+          "evidence_type": "receptor_expression_and_behavior",
+          "doi_or_url": "https://doi.org/10.1126/science.1255097",
+          "source_id": "S2",
+          "verbatim_quote": "Receptor expression studies revealed that the ancestral umami receptor (the T1R1-T1R3 heterodimer) was repurposed in hummingbirds to function as a carbohydrate receptor. Furthermore, the molecular recognition properties of T1R1-T1R3 guided taste behavior in captive and wild hummingbirds."
+        },
+        {
+          "mechanism_id": "anna-elevation-torpor-heart",
+          "title_zh": "高海拔低氧与低温下的蛰眠及心脏代偿可塑性",
+          "genes_or_pathways": [
+            "torpor",
+            "cardiac hypertrophy",
+            "hovering metabolic rate"
+          ],
+          "summary_zh": "将安氏蜂鸟移至原海拔上限以上 1,200 m 后，急性低氧压低悬停代谢率，低温诱发更频繁更长时间的蛰眠；高海拔原产个体具有更大的心脏。",
+          "evidence_type": "elevation_transplant_physiology",
+          "doi_or_url": "https://doi.org/10.1242/jeb.243294",
+          "source_id": "S3",
+          "verbatim_quote": "Hummingbirds exhibited lower hovering metabolic rates above their current elevational range limit, suggesting lower oxygen availability may reduce performance after an acute exposure. Alternatively, hummingbirds showed a facultative response to thermal conditions by using torpor more frequently and for longer. Finally, post-experimental dissection found that hummingbirds originating from higher elevations within their range had larger hearts, a potential plastic response to hypoxic environments."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "hummingbird-hyperglycemia-protection",
+          "question_zh": "[推测] 安氏蜂鸟在每日高浓度蔗糖花蜜摄入与剧烈血糖波动下，如何避免哺乳动物式的糖基化与微血管损伤？",
+          "why_tractable_zh": "基于 VGP 1.06 Gb 染色体基因组（GCA_003957555.2）对照食虫近亲烟囱雨燕（OTT 609785），结合餐前/餐后肝肾与胸肌转录组可系统筛选糖转运蛋白与抗糖化保护通路。",
+          "negative_ott": 609785,
+          "convergent_ott": 708327,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "puzzle_id": "hummingbird-daily-torpor-switch",
+          "question_zh": "[推测] 蜂鸟每日深度蛰眠（torpor）的中枢体温开关以及黎明快速复温时的抗氧化防线由哪些基因模块控制？",
+          "why_tractable_zh": "采集清醒、深度蛰眠与复温起飞三个状态下的下丘脑和心肌转录组，并与高海拔心脏增大种群对照即可锁定可逆低代谢调控因子。",
+          "negative_ott": 609785,
+          "convergent_ott": null,
+          "problem_tags": [
+            "dormancy",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism",
+        "sensory_extreme",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Osipova E, Barsacchi R, Brown T et al. (2023). Loss of a gluconeogenic muscle enzyme contributed to adaptive metabolic traits in hummingbirds. Science. PMID: 36634192.",
+          "url": "https://doi.org/10.1126/science.abn7050"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Baldwin MW, Toda Y, Nakagita T et al. (2014). Evolution of sweet taste perception in hummingbirds by transformation of the ancestral umami receptor. Science. PMID: 25146290.",
+          "url": "https://doi.org/10.1126/science.1255097"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Spence AR, LeWinter H, Tingley MW (2022). Anna's hummingbird (Calypte anna) physiological response to novel thermal and hypoxic conditions at high elevations. Journal of Experimental Biology. PMID: 35617822.",
+          "url": "https://doi.org/10.1242/jeb.243294"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Toda Y, Ko MC, Liang Q et al. (2021). Early origin of sweet perception in the songbird radiation. Science. PMID: 34244416.",
+          "url": "https://doi.org/10.1126/science.abf6505"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Calypte anna (TaxID 9244): GCA_003957555.2 (bCalAnn1_v1.p, 1,059,687,259 bp, 33 chromosomes, Scaffold N50 74,081,004 bp, PRJNA489139, Vertebrate Genomes Project).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9244/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 891559, OTT 810756, IUCN LC; Trochilidae node 810751 age 25.99 Ma; Aves node 81461 age 113.25 Ma) & GBIF Backbone usageKey 2476674.",
+          "url": "https://www.gbif.org/species/2476674"
+        }
+      ],
+      "pending_notes": [
+        "安氏蜂鸟野生最大寿命与平均世代时间定量值 [待确认]",
+        "安氏蜂鸟精确种级起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Aves",
+        "Apodiformes",
+        "Trochilidae",
+        "Calypte",
+        "Calypte_anna"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "apis-mellifera",
+      "sci_name": "Apis mellifera",
+      "display_species": "Apis mellifera",
+      "common_zh": "西方蜜蜂",
+      "common_en": "Western honey bee",
+      "kingdom_or_clade": "Animalia / Arthropoda / Insecta / Hymenoptera / Apidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7460,
+      "oz_ott": 461645,
+      "oz_name": "Apis mellifera",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 461645（leaf 1509707）；节肢动物门（632179）、昆虫纲（1062253）与膜翅目（753726）节点均无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "Hymenoptera node 753726 and Insecta node 1062253 have no age annotation in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "温带至热带开花植物群落（全球广泛分布及驯养）",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "同一套基因组，靠蜂王浆与表观甲基化分化出高产长寿蜂王和不育工蜂，连性别也由单基因超多等位杂合决定",
+      "documentary_story": "在西方蜜蜂的蜂巢里，高产长寿的蜂王与数万只不育工蜂共用完全相同的二倍体基因组，决定命运的并不是遗传突变，而是幼虫头几天吃下的食谱：持续摄取大量蜂王浆的个体发育出硕大体型与发达卵巢，改吃普通花粉蜂蜜的姐妹则成为无生殖力的工蜂。[S1] 2008 年的 RNA 干扰实验发现，在新孵化幼虫中沉默 DNA 甲基转移酶 Dnmt3，竟能直接模拟蜂王浆效果，使大多数幼虫发育为卵巢成熟的蜂王。[S1] 与此同时，学界也围绕蜂王浆 57 kDa 蛋白 Royalactin 是否经 Egfr 独立扮演「造王开关」展开了持续检验与争鸣。[S2] 更令人意外的是，不育的巢内哺育工蜂把古老的卵黄原蛋白（vitellogenin）挪用为生产蜂王浆的原料，还把保幼激素与卵黄蛋白的调控关系彻底倒置；[S3] 而整个物种的性别决定不靠性染色体，只靠单个 csd 基因座的超多等位杂合——杂合为雌、单倍体为雄、纯合二倍体则走向遗传性死亡。[S4]",
+      "earth_context": "本地 OneZoom 生命树包含节肢动物门（OTT 632179）、昆虫纲（OTT 1062253）与膜翅目（OTT 753726），但均无年代标注。西方蜜蜂及高度真社会性蜜蜂属精确起源年代仍 [待确认]，现生群落伴随被子植物传粉生态系延续至第四纪。[S4][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 蜂王与夏季/冬季工蜂精确寿命分布定量数据未在本轮分子机制摘要中直接给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 蜂群繁殖世代周期定量统计未在本轮文献中直接给出。",
+          "source_id": "S4"
+        },
+        "reproduction": "真社会性群落繁殖；单只受精蜂王产卵（二倍体受精卵经 csd 杂合发育为雌蜂，未受精单倍体卵发育为雄蜂），雌蜂幼虫按营养分化为蜂王或不育工蜂。[S1][S4]",
+        "migration_or_dormancy": "分蜂扩散建群，温带蜂群冬季在巢内结团保温越冬（定量越冬能耗参数 [待确认]）。",
+        "diet_or_nutrition": "采集花蜜与花粉，哺育工蜂利用体内卵黄原蛋白等合成蜂王浆饲喂幼虫与蜂王。[S3]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "dnmt3_epigenetic_caste_switch",
+          "name_zh": "Dnmt3 营养表观重编程驱动蜂王/工蜂品级分化",
+          "name_en": "Dnmt3 DNA methylation caste reprogramming",
+          "description_zh": "基因型相同的雌性幼虫因蜂王浆饲喂走向截然不同的生殖与寿命轨道；沉默 Dnmt3 可直接诱发类蜂王发育。",
+          "value": "Dnmt3 siRNA -> queen phenotype",
+          "unit": "epigenetic_switch",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "csd_complementary_sex_locus",
+          "name_zh": "单基因超多等位互补性别决定（csd）",
+          "name_en": "complementary sex determiner (csd) multi-allelic locus",
+          "description_zh": "csd 杂合发育为雌蜂，半合子发育为雄蜂，二倍体纯合导致遗传性死亡，靠群体内大量等位变异维持。",
+          "value": "heterozygous female / homozygous lethal",
+          "unit": "sex_locus",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        },
+        {
+          "trait_id": "vitellogenin_social_exploitation",
+          "name_zh": "不育工蜂对卵黄原蛋白的社会化挪用",
+          "name_en": "social exploitation of vitellogenin with inverted JH axis",
+          "description_zh": "巢内哺育工蜂大量合成卵黄原蛋白用于制造蜂王浆，且与保幼激素呈反比关系，与昆虫常规模式相反。",
+          "value": "Vitellogenin-JH inverted axis",
+          "unit": "endocrine_shift",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "extreme_metabolism",
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "真社会性膜翅目昆虫，具花粉篮、咽下腺（分泌蜂王浆）与高度分工的复眼、触角嗅觉器；蜂王与工蜂在体型、卵巢发育及毒刺结构上呈显著品级二态性。",
+        "physiology_zh": "营养信号与 Dnmt3 嵌合式基因体甲基化共同调控蜂王/工蜂发育轨迹；哺育蜂高表达卵黄原蛋白支持蜂王浆分泌，转岗采蜜蜂后保幼激素上升并关闭卵黄原蛋白合成。",
+        "cost_zh": "单基因 csd 互补性别决定机制对近交极度敏感，二倍体纯合子死亡会迅速削弱小种群或近交蜂群的群势与生存力。",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_003254395.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 225234541,
+          "unit": "bp",
+          "note": "乌普萨拉大学 2018-09-10 发布的染色体级参考组装 Amel_HAv3.1，总长约 225.23 Mb，锚定至 16 条染色体。",
+          "source_id": "S6"
+        },
+        "chromosome_number": 16,
+        "ploidy": "haplodiploid",
+        "sequencing_note": "BioProject PRJNA471592，Scaffold N50 13.62 Mb，Contig N50 5.38 Mb；NCBI Datasets 共收录 14 份该物种组装。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7460/dataset_report",
+        "sources": [
+          "S6"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab_and_apiary",
+        "generation_time_note": "蜂群管理与人工授精体系高度成熟，但雌雄单双倍体及群体级社会表型实验周期仍显著长于果蝇。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "具备 225 Mb 染色体级基因组、成熟的人工幼虫饲喂、siRNA 敲降（如 Dnmt3）及蜜蜂 CRISPR 基因编辑技术，全球养蜂场易于获取标准化样本。",
+        "ethics_or_permit": "IUCN 等级在本地库中 [待确认]；作为重要农业传粉昆虫，田间释放转基因蜂群须遵循生物安全与隔离规范。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S2",
+          "S6"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Bombus terrestris",
+          "common_zh": "地熊蜂",
+          "oz_ott": 161197,
+          "oz_name": "Bombus terrestris",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属蜜蜂科但为一年生原始真社会性群落。",
+          "trait_absent_zh": "品级形态与寿命落差远弱于高度真社会性的西方蜜蜂。",
+          "difference_zh": "提供同科社会性由简到繁的梯度对照，易于解剖高度真社会性升级模块。",
+          "why_close_zh": "同科最近社会性梯度对照，能最大程度剥离传粉膜翅目共性背景。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "独居双翅目经典模式昆虫。",
+          "trait_absent_zh": "无真社会性品级分工且丢失经典 Dnmt3/Dnmt1 甲基化工具箱。",
+          "difference_zh": "既可作独居昆虫阴性基线，也曾被直接用于验证 Royalactin/Egfr 异源通路。",
+          "why_close_zh": "遗传工具最成熟的昆虫对照基线。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "脊索动物门哺乳纲滨鼠科，与节肢动物门分歧极远。",
+          "shared_trait_zh": "哺乳动物中罕见的真社会性物种，同样呈现少数繁殖女皇、不育工役分工与打破常规的长寿表型。",
+          "independence_zh": "跨动物门的真社会性独立趋同对照，已收录完整档案，适合检验社会性长寿的底层代谢共性。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "honeybee-dnmt3-caste",
+          "title_zh": "Dnmt3 DNA 甲基化营养重编程调控蜂王分化",
+          "genes_or_pathways": [
+            "Dnmt3",
+            "CpG gene-body methylation",
+            "royal jelly"
+          ],
+          "summary_zh": "在新孵化蜜蜂幼虫中用 siRNA 沉默 DNA 甲基转移酶 Dnmt3，可模拟蜂王浆饲喂效果，使大多数处理个体发育为卵巢完全成熟的蜂王。",
+          "evidence_type": "rnai_perturbation",
+          "doi_or_url": "https://doi.org/10.1126/science.1153069",
+          "source_id": "S1",
+          "verbatim_quote": "We show that silencing the expression of DNA methyltransferase Dnmt3, a key driver of epigenetic global reprogramming, in newly hatched larvae led to a royal jelly-like effect on the larval developmental trajectory; the majority of Dnmt3 small interfering RNA-treated individuals emerged as queens with fully developed ovaries."
+        },
+        {
+          "mechanism_id": "honeybee-royalactin-egfr-debate",
+          "title_zh": "Royalactin–Egfr 信号假说与重复检验争鸣",
+          "genes_or_pathways": [
+            "Royalactin",
+            "Egfr",
+            "p70 S6K",
+            "MAPK",
+            "juvenile hormone"
+          ],
+          "summary_zh": "2011 年报道蜂王浆 57 kDa 蛋白 Royalactin 经脂肪体 Egfr 诱导蜂王分化（且 2018 年报道其在小鼠 ESC 中激活多能性网络）；但 2016 年 Nature 重复检验对单一 Royalactin 足以造王提出质疑。",
+          "evidence_type": "functional_perturbation_and_replication_debate",
+          "doi_or_url": "https://doi.org/10.1038/nature10093",
+          "source_id": "S2",
+          "verbatim_quote": "Knockdown of epidermal growth factor receptor (Egfr) expression in the fat body of honeybees and fruitflies resulted in a defect of all phenotypes induced by royalactin, showing that Egfr mediates these actions."
+        },
+        {
+          "mechanism_id": "honeybee-vitellogenin-jh-inversion",
+          "title_zh": "卵黄原蛋白（vitellogenin）社会化挪用与保幼激素倒置",
+          "genes_or_pathways": [
+            "vitellogenin",
+            "juvenile hormone"
+          ],
+          "summary_zh": "不育巢内哺育工蜂大量合成卵黄原蛋白作为蜂王浆蛋白来源；转为采蜜蜂时保幼激素升高并终止卵黄原蛋白合成，与昆虫常规模式相反。",
+          "evidence_type": "endocrine_biochemistry",
+          "doi_or_url": "https://doi.org/10.1073/pnas.0333979100",
+          "source_id": "S3",
+          "verbatim_quote": "When hive bees develop into foragers, their juvenile hormone titers increase, and this causes cessation of their vitellogenin production. This inverse relationship between vitellogenin synthesis and juvenile hormone is opposite to the norm in insects"
+        },
+        {
+          "mechanism_id": "honeybee-csd-sex-determination",
+          "title_zh": "csd 单基因超多等位互补性别决定机制",
+          "genes_or_pathways": [
+            "csd",
+            "fem",
+            "dsx"
+          ],
+          "summary_zh": "通过单一 csd 基因座众多天然等位基因的杂合与纯合/半合状态分别决定雌性与雄性发育，其中二倍体纯合子发生遗传性死亡。",
+          "evidence_type": "genetic_mapping_and_review",
+          "doi_or_url": "https://doi.org/10.1016/j.tig.2024.08.001",
+          "source_id": "S4",
+          "verbatim_quote": "Complementary sex determination regulates female and male development in honeybees (Apis mellifera) via heterozygous versus homo-/hemizygous genotypes of the csd (complementary sex determiner) gene involving numerous naturally occurring alleles."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "honeybee-queen-longevity-epigenome",
+          "question_zh": "[推测] 同一套基因组下，蜂王如何同时实现高产卵与远超工蜂数倍的长寿而不受「高繁殖换短命」常规权衡拖累？",
+          "why_tractable_zh": "同巢同日龄蜂王、哺育蜂与采蜜蜂单细胞转录组/甲基化组对照，再结合原始真社会性近亲地熊蜂（OTT 161197）及哺乳动物真社会性趋同种裸鼹鼠（OTT 1048195）即可定位保守长寿模块。",
+          "negative_ott": 161197,
+          "convergent_ott": 1048195,
+          "problem_tags": [
+            "longevity",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "puzzle_id": "honeybee-csd-heterodimer-recognition",
+          "question_zh": "[推测] 单个 csd 基因座如何在上百种天然等位变体间精确区分「异源互补激活雌性」与「同源纯合失效」？",
+          "why_tractable_zh": "依托 225 Mb 染色体参考基因组（GCA_003254395.2）、天然等位测序与结构生物学可解析自非自蛋白识别界面。",
+          "negative_ott": 505714,
+          "convergent_ott": null,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "longevity",
+        "extreme_metabolism",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Kucharski R, Maleszka J, Foret S, Maleszka R (2008). Nutritional control of reproductive status in honeybees via DNA methylation. Science. PMID: 18339900.",
+          "url": "https://doi.org/10.1126/science.1153069"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Kamakura M (2011). Royalactin induces queen differentiation in honeybees. Nature. PMID: 21516106 (with replication debate: Buttstedt et al., 2016, Nature, doi:10.1038/nature19349, PMID: 27652566).",
+          "url": "https://doi.org/10.1038/nature10093"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Amdam GV, Norberg K, Hagen A, Omholt SW (2003). Social exploitation of vitellogenin. PNAS. PMID: 12566563.",
+          "url": "https://doi.org/10.1073/pnas.0333979100"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Seiler J, Beye M (2024). Honeybees' novel complementary sex-determining system: function and origin. Trends in Genetics. PMID: 39232877.",
+          "url": "https://doi.org/10.1016/j.tig.2024.08.001"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wan DC, Morgan SL, Spencley AL et al. (2018). Honey bee Royalactin unlocks conserved pluripotency pathway in mammals. Nature Communications. PMID: 30510260.",
+          "url": "https://doi.org/10.1038/s41467-018-06256-4"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Apis mellifera (TaxID 7460): GCA_003254395.2 (Amel_HAv3.1, 225,234,541 bp, 16 chromosomes, Scaffold N50 13,619,445 bp, PRJNA471592), OneZoom local oz.sqlite (leaf 1509707, OTT 461645), & GBIF usageKey 1341976.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7460/dataset_report"
+        }
+      ],
+      "pending_notes": [
+        "西方蜜蜂 IUCN 红色名录正式评估状态 [待确认]",
+        "蜂王与夏季/冬季工蜂精确平均寿命对比实测值及世代周期 [待确认]",
+        "蜜蜂科与 csd 系统精确起源地质年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Hymenoptera",
+        "Apidae",
+        "Apis",
+        "Apis_mellifera"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "ramazzottius-varieornatus",
+      "sci_name": "Ramazzottius varieornatus",
+      "display_species": "Ramazzottius varieornatus",
+      "common_zh": "横纲水熊虫",
+      "common_en": "Extremotolerant tardigrade",
+      "kingdom_or_clade": "Animalia / Tardigrada / Eutardigrada / Parachela / Ramazzottiidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 947166,
+      "oz_ott": 320817,
+      "oz_name": "Ramazzottius varieornatus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 320817（leaf 1077874）；缓步动物门（111438）、真缓步纲（111445）与 Ramazzottiidae（7485642）节点均无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "Tardigrada node 111438 and Ramazzottiidae node 7485642 have no age annotation in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "cretaceous",
+        "cambrian"
+      ],
+      "habitat_biome": "干湿剧烈交替的陆生苔藓与地衣微水膜",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "脱水缩成隐生小桶扛过辐射与极干，基因组靠独创染色质护盾蛋白 Dsup 护体，而非大量窃取细菌基因",
+      "documentary_story": "栖息在干湿剧烈交替苔藓水膜中的横纲水熊虫，是地球上抗逆实力登顶的微型动物。水膜一干，它便收足脱水缩成几乎停摆代谢的「小桶」进入隐生状态，熬过近乎彻底的干涸与高能辐射，遇水后又能重启爬行。[S1] 2016 年的高质量基因组澄清了早年「水熊虫大量窃取细菌基因」的误解——它体内的疑似外源基因比例仅 1.2% 或更低，真正撑起铁甲抗逆的，是常年保持高表达备战的保护基因、促损伤通路丢失，以及缓步动物独创的染色质结合蛋白 Dsup。[S1] 把 Dsup 表达在人源培养细胞中，可将 X 射线诱导的 DNA 损伤压低约 40%；[S1] 2025 年机制研究进一步证明，Dsup 凭借类 HMGN 基序与 C 端序列多价包裹核小体组蛋白与 DNA，像贴身防弹衣护住整套基因组，并能在慢性氧化应激下延长酵母寿命。[S2]",
+      "earth_context": "本地 OneZoom 生命树收有缓步动物门（OTT 111438）、真缓步纲（OTT 111445）与 Ramazzottiidae（OTT 7485642），均无年代标注。缓步动物干群可溯至早古生代，但横纲水熊虫与 Dsup 家族精确起源年代仍 [待确认]。[S1][S5]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 活跃态寿命与隐生累计存活时间上限未在本轮分子基因组文献中直接给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 精确室内世代周期天数未在本轮文献摘要中给出。",
+          "source_id": "S1"
+        },
+        "reproduction": "真缓步纲微型动物，实验室品系（YOKOZUNA-1 等）可经孤雌生殖稳定传代。[S1]",
+        "migration_or_dormancy": "面对水膜蒸干能快速进入无水隐生（anhydrobiosis）休眠状态，遇水复苏。[S1]",
+        "diet_or_nutrition": "水膜微生境中的藻类与微生物细胞内容物（口针刺吸）。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "tardigrade_dsup_chromatin_shield",
+          "name_zh": "缓步动物独有染色质护盾蛋白 Dsup",
+          "name_en": "tardigrade-unique DNA damage suppressor Dsup",
+          "description_zh": "多价结合核小体 H2A/H2B 酸性斑块、H3/H4 组蛋白尾与 DNA；在人类培养细胞中将 X 射线诱导 DNA 损伤降低约 40%，并在酵母中延长氧化应激寿命。",
+          "value": "~40% X-ray DNA damage reduction",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance",
+            "longevity"
+          ]
+        },
+        {
+          "trait_id": "constitutive_low_hgt_genome",
+          "name_zh": "极低外源基因占比与组成型快干备战",
+          "name_en": "low HGT fraction and constitutive stress gene expression",
+          "description_zh": "高质量 55.83 Mb 基因组仅含 <=1.2% 疑似外源基因，且脱水与复水前后基因表达谱变化极小，说明抗逆蛋白呈组成型高水平备战。",
+          "value": "<=1.2% putative foreign genes",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance",
+            "dormancy"
+          ]
+        },
+        {
+          "trait_id": "ferritin_like_metabolite_phosphatase",
+          "name_zh": "清理辐射受损核苷酸的铁蛋白样代谢物磷酸酶",
+          "name_en": "desiccation/UV-upregulated metabolite phosphatase",
+          "description_zh": "脱水或紫外照射上调，1.05 Å 晶体结构证实具双核金属位点，可水解氧化/辐射产生的异常核苷酸磷酸。",
+          "value": "1.05 Å crystal structure",
+          "unit": "Å",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "亚毫米级微体多细胞动物，具四对带爪步足与几丁质口针；脱水时纵向收缩折叠呈桶状隐生体（tun）。",
+        "physiology_zh": "抗逆基因呈组成型表达，脱水与复水阶段转录组变动极小；借助 Dsup 物理屏蔽染色质并配合铁蛋白样代谢物磷酸酶清理氧化与辐射产生的畸形核苷酸磷酸。",
+        "cost_zh": "进入隐生状态期间代谢与生命活动近乎完全暂停，无法生长或繁殖，且常年维持组成型高水平抗逆蛋白表达存在持续基础能耗。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_001949185.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 55828384,
+          "unit": "bp",
+          "note": "东京大学 2016-11-09 发布的参考组装 Rvar_4.0，总长约 55.83 Mb，Scaffold N50 达 4.74 Mb，注释 23,164 个基因。",
+          "source_id": "S4"
+        },
+        "chromosome_number": null,
+        "ploidy": "diploid",
+        "sequencing_note": "BioProject PRJDB4588，Contig N50 130.11 kb；尚缺染色体级组装。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/947166/dataset_report",
+        "sources": [
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab_and_heterologous",
+        "generation_time_note": "微体且室内可孤雌生殖稳定传代，极适合高通量脱水/辐射筛选与异源合成生物学改造。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "55.83 Mb 紧凑基因组与标准无性实验品系易于培养；核心保护基因（Dsup、代谢物磷酸酶）已在人源细胞、酿酒酵母、水稻等异源平台成功验证；本体定向基因编辑尚在兴起阶段。",
+        "ethics_or_permit": "无脊椎微体动物，IUCN 等级 [待确认]，基础科研伦理与采样门槛极低。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Hypsibius exemplaris",
+          "common_zh": "杜氏高生熊虫",
+          "oz_ott": 7485612,
+          "oz_name": "Hypsibius exemplaris",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属并爪目的淡水近亲水熊虫。",
+          "trait_absent_zh": "抗快速干燥能力明显弱于横纲水熊虫，需缓慢预干燥诱导才能进入隐生。",
+          "difference_zh": "适合直接对比「组成型快干备战」与「缓慢诱导抗逆」以及 Dsup 序列演化差异。",
+          "why_close_zh": "同目抗逆梯度对照，能精准剥离缓步动物门共性特征。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Caenorhabditis elegans",
+          "common_zh": "秀丽隐杆线虫",
+          "oz_ott": 395048,
+          "oz_name": "Caenorhabditis elegans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属蜕皮动物总门的经典模式线虫。",
+          "trait_absent_zh": "无 Dsup 同源基因且成虫不能耐受彻底无水隐生。",
+          "difference_zh": "作为遗传工具最成熟的蜕皮动物阴性对照基线。",
+          "why_close_zh": "同总门发育与抗逆阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Polypedilum vanderplanki",
+          "common_zh": "沉睡摇蚊",
+          "oz_ott": 129872,
+          "oz_name": "Polypedilum vanderplanki",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "节肢动物门昆虫纲摇蚊科，与缓步动物门独立分化。",
+          "shared_trait_zh": "昆虫纲已知体型最大的无水隐生动物，独立演化出幼虫干涸复苏与极端耐辐射能力。",
+          "independence_zh": "跨动物门的无水隐生独立趋同对照，适合检验 DNA 保护与细胞玻璃化策略的异同。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "tardigrade-dsup-radiotolerance",
+          "title_zh": "Dsup 染色质结合蛋白与低 HGT 组成型抗逆基因组",
+          "genes_or_pathways": [
+            "Dsup",
+            "constitutive stress repertoire"
+          ],
+          "summary_zh": "高质量基因组显示外源基因占比仅 <=1.2%，抗逆基因呈组成型表达；缓步动物独有 DNA 结合蛋白 Dsup 在人源培养细胞中可将 X 射线诱导 DNA 损伤降低约 40% 并提升抗辐射能力。",
+          "evidence_type": "comparative_genomics_and_heterologous_assay",
+          "doi_or_url": "https://doi.org/10.1038/ncomms12808",
+          "source_id": "S1",
+          "verbatim_quote": "Precise gene repertoire analyses reveal the presence of a small proportion (1.2% or less) of putative foreign genes, loss of gene pathways that promote stress damage, expansion of gene families related to ameliorating damage, and evolution and high expression of novel tardigrade-unique proteins. Using human cultured cells, we demonstrate that a tardigrade-unique DNA-associating protein suppresses X-ray-induced DNA damage by ∼40% and improves radiotolerance."
+        },
+        {
+          "mechanism_id": "tardigrade-dsup-multivalent-chromatin",
+          "title_zh": "Dsup 多价结合核小体（HMGN 样基序 + C 端）延长酵母氧化应激寿命",
+          "genes_or_pathways": [
+            "Dsup",
+            "H2A/H2B acidic patch",
+            "H3/H4 tails",
+            "HMGN-like motif"
+          ],
+          "summary_zh": "Dsup 通过多模式结合核小体 H2A/H2B 酸性斑块、H3/H4 组蛋白尾与 DNA，无偏覆盖染色质；在酿酒酵母中减轻慢性氧化基因毒性并延长寿命。",
+          "evidence_type": "chromatin_biochemistry_and_lifespan_assay",
+          "doi_or_url": "https://doi.org/10.1038/s41467-025-63652-3",
+          "source_id": "S2",
+          "verbatim_quote": "Dsup uses multiple modes of engagement with the nucleosomal H2A/H2B acidic patch, H3/H4 histone tails and DNA to bind across the yeast genome without bias. Effective chromatin binding and genome protection requires the Dsup HMGN-like motif and C-terminal sequences."
+        },
+        {
+          "mechanism_id": "tardigrade-metabolite-phosphatase",
+          "title_zh": "脱水/紫外上调的铁蛋白样代谢物磷酸酶清理受损核苷酸",
+          "genes_or_pathways": [
+            "Ferritin-like metabolite phosphatase",
+            "nucleotide sanitation"
+          ],
+          "summary_zh": "1.05 Å 原子分辨率晶体结构揭示其双核金属催化位点，可水解氧化与辐射产生的异常核苷酸磷酸，并与极端抗辐射细菌耐辐射奇球菌同源。",
+          "evidence_type": "structural_biology_and_enzymology",
+          "doi_or_url": "https://doi.org/10.1111/febs.17296",
+          "source_id": "S3",
+          "verbatim_quote": "We determined an atomic (1.05 Å) resolution crystal structure of a Ferritin-like protein from R. varieornatus. The structure revealed a dinuclear metal binding site, and we showed that this Ferritin-like protein has phosphatase activity toward several metabolite compounds including unusual nucleotide phosphates produced by oxidative or radiation damage."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "tardigrade-dsup-dynamic-switch",
+          "question_zh": "[推测] 横纲水熊虫如何在活跃繁殖与隐生休眠之间动态调节 Dsup 染色质覆盖度，避免影响正常转录与发育？",
+          "why_tractable_zh": "比较活跃态、脱水态与复水态的 Dsup 翻译后修饰谱与 ChIP-seq 分布，可为工程细胞设计「仅在应激时上锁」的可诱导基因护盾。",
+          "negative_ott": 7485612,
+          "convergent_ott": 129872,
+          "problem_tags": [
+            "desiccation_tolerance",
+            "longevity"
+          ]
+        },
+        {
+          "puzzle_id": "tardigrade-in-vivo-knockout-weights",
+          "question_zh": "[推测] 在本体敲除实验中，Dsup、铁蛋白样代谢物磷酸酶与细胞质玻璃化蛋白各自对极端脱水和辐射存活的真实贡献权重是多少？",
+          "why_tractable_zh": "在横纲水熊虫及其淡水近亲杜氏高生熊虫（OTT 7485612）中建立定向基因敲除与等位互换，可直接把异源有效升级为本体因果必需。",
+          "negative_ott": 7485612,
+          "convergent_ott": 129872,
+          "problem_tags": [
+            "desiccation_tolerance",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance",
+        "dormancy",
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Hashimoto T, Horikawa DD, Saito Y et al. (2016). Extremotolerant tardigrade genome and improved radiotolerance of human cultured cells by tardigrade-unique protein. Nature Communications. PMID: 27649274.",
+          "url": "https://doi.org/10.1038/ncomms12808"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Aguilar R, Khan A, Cummins T et al. (2025). Multivalent binding of the tardigrade Dsup protein to chromatin promotes yeast survival and longevity upon exposure to oxidative damage. Nature Communications. PMID: 41022789.",
+          "url": "https://doi.org/10.1038/s41467-025-63652-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Kato K, Deguchi H, Obana N et al. (2024). Metabolite phosphatase from anhydrobiotic tardigrades. The FEBS Journal. PMID: 39417615.",
+          "url": "https://doi.org/10.1111/febs.17296"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Ramazzottius varieornatus (TaxID 947166): GCA_001949185.1 (Rvar_4.0, 55,828,384 bp, Scaffold N50 4,740,345 bp, 23,164 genes, PRJDB4588).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/947166/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 1077874, OTT 320817; Ramazzottiidae node 7485642; Tardigrada node 111438) & GBIF Backbone usageKey 2253920.",
+          "url": "https://www.gbif.org/species/2253920"
+        }
+      ],
+      "pending_notes": [
+        "横纲水熊虫 IUCN 评估状态、活跃态寿命与室内世代周期精确值 [待确认]",
+        "染色体级参考组装与单倍染色体数目 [待确认]",
+        "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Tardigrada",
+        "Eutardigrada",
+        "Parachela",
+        "Ramazzottiidae",
+        "Ramazzottius",
+        "Ramazzottius_varieornatus"
+      ],
+      "github_doc_path": "species/Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "octopus-bimaculoides",
+      "sci_name": "Octopus bimaculoides",
+      "display_species": "Octopus bimaculoides",
+      "common_zh": "加州双斑蛸",
+      "common_en": "California two-spot octopus",
+      "kingdom_or_clade": "Animalia / Mollusca / Cephalopoda / Octopoda / Octopodidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 37653,
+      "oz_ott": 609510,
+      "oz_name": "Octopus bimaculoides",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 609510（leaf 974260，IUCN LC）；头足纲 Cephalopoda 节点 OTT 7368 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "Cephalopoda node 7368 has no age annotation in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "cretaceous",
+        "jurassic"
+      ],
+      "habitat_biome": "东太平洋加州至下加利福尼亚浅海岩礁与潮间带",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "没有全基因组加倍却靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码，在软体动物里独立演化出庞大大脑与瞬间变色皮肤",
+      "documentary_story": "在加州浅海岩缝间，眼下方嵌着两枚蓝环假眼的加州双斑蛸能在瞬息间变换全身斑纹，用八条灵巧吸盘腕足拆解岩隙猎物。[S1] 它与脊椎动物早在五亿多年前分家，却在软体动物支系里独立点亮了无脊椎动物最庞大的神经系统、照相机式复眼与自适应色素胞皮肤。[S1] 2015 年基因组测序打破了「复杂大脑必靠全基因组加倍」的猜想：章鱼并未经历全基因组加倍，而是伴随转座子驱动的大规模基因组重排，独立扩增了原钙黏蛋白和 C2H2 锌指转录因子这两个曾被以为只在脊椎动物里暴涨的基因家族。[S1] 更奇特的是，鞘亚纲头足类在神经系统里大面积启用 mRNA 重编码，保留数以万计演化保守编辑位点——它们甚至能随海水温度变化动态重编码微管马达蛋白以适应低温，但为维系编辑所需的 RNA 结构，侧翼 DNA 被迫高度保守，换来了编码区 DNA 演化显著减速的独特权衡。[S2][S3]",
+      "earth_context": "本地 OneZoom 生命树收有头足纲（OTT 7368），但头足纲与蛸科均无节点年代标注。鞘亚纲海量神经 RNA 编辑在同带壳鹦鹉螺分化后确立，加州双斑蛸精确种级起源年代仍 [待确认]。[S2][S5]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 加州双斑蛸野生最大寿命精确统计未在本轮分子基因组与 RNA 编辑摘要中给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 实验室闭环世代周期精确数值未在本轮文献摘要中给出。",
+          "source_id": "S1"
+        },
+        "reproduction": "雌雄异体底栖产卵，直接发育产出大型底栖幼体（无漫长浮游期），较同类浮游幼体章鱼更适于室内海水饲养。[S1]",
+        "migration_or_dormancy": "定居性浅海岩礁与潮间带底栖捕食者，无长距离迁徙或休眠记录。[S1]",
+        "diet_or_nutrition": "活跃海洋捕食者，以甲壳类、双壳贝与鱼类为食。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "octopus_protocadherin_c2h2_expansion",
+          "name_zh": "无全基因组加倍下的原钙黏蛋白与 C2H2 锌指家族独立扩张",
+          "name_en": "independent protocadherin and C2H2 zinc-finger expansion without WGD",
+          "description_zh": "未发生全基因组加倍，但调控神经发育的原钙黏蛋白与 C2H2 锌指转录因子大幅扩张，并伴数百个皮肤/吸盘/神经特有基因。",
+          "value": "No WGD; protocadherin & C2H2 expansion",
+          "unit": "gene_family",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        },
+        {
+          "trait_id": "coleoid_neural_rna_editing_tradeoff",
+          "name_zh": "数以万计保守位点的神经 mRNA 编辑与基因组演化权衡",
+          "name_en": "massive neural A-to-I RNA recoding constraining genome evolution",
+          "description_zh": "鞘亚纲头足类神经系统富含数以万计演化保守 RNA 编辑位点，侧翼序列高度保守从而大幅降低编码区 DNA 突变与多态性。",
+          "value": "tens of thousands of conserved sites",
+          "unit": "editing_sites",
+          "quant_status": "reported_range",
+          "source_id": "S2",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        },
+        {
+          "trait_id": "cold_adaptive_motor_recoding",
+          "name_zh": "温敏动态 RNA 重编码调控微管马达蛋白",
+          "name_en": "temperature-responsive RNA recoding of kinesin and dynein",
+          "description_zh": "响应海水温度动态重编码驱动蛋白（kinesin）与动力蛋白（dynein），冷水变体在低温单分子实验中展现更强运动性能。",
+          "value": "cold-enhanced kinesin recoding",
+          "unit": "motility_shift",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "cold_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "具八条布满吸盘的高自由度腕足、无脊椎动物中最大的神经系统、照相机式复眼与高度特化的自适应变色色素胞皮肤；眼下具一对标志性蓝环假眼斑。",
+        "physiology_zh": "依托原钙黏蛋白组合与海量神经 A-to-I RNA 重编码实现高度可塑的神经兴奋性与行为调控；可随水温变化动态重编码微管马达蛋白维持低温轴突运输。",
+        "cost_zh": "为保住数以万计 RNA 编辑位点所需的双链 RNA 折叠结构，编辑位点两侧基因组 DNA 受到强烈纯化选择约束，显著压低了编码区 DNA 常规演化速度。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_046866305.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2345820508,
+          "unit": "bp",
+          "note": "俄勒冈大学 2025-01-22 发布的染色体级参考组装 ASM4686630v1，总长约 2.35 Gb，锚定至 30 条染色体。",
+          "source_id": "S4"
+        },
+        "chromosome_number": 30,
+        "ploidy": "diploid",
+        "sequencing_note": "BioProject PRJNA1076263，Scaffold N50 101.05 Mb，Contig N50 854.97 kb；NCBI Datasets 收录 5 份该物种组装。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37653/dataset_report",
+        "sources": [
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "marine_lab",
+        "generation_time_note": "无需浮游幼体阶段，室内海水循环系统可饲养，但整体世代周期与空间成本仍高于常规无脊椎模式动物。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "拥有 2025 年 30 条染色体参考基因组、海量神经/发育转录组与行为神经药理模型；直接发育大型底栖幼体使其成为最易实验室饲养的章鱼之一，稳定基因编辑仍在发展中。",
+        "ethics_or_permit": "IUCN 为无危（LC）；头足类具有高度发达的神经系统与痛觉感知能力，欧美多地已将其纳入高标准动物实验伦理监管。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Nautilus pompilius",
+          "common_zh": "鹦鹉螺",
+          "oz_ott": 616359,
+          "oz_name": "Nautilus pompilius",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属头足纲的古老带壳基部活化石类群。",
+          "trait_absent_zh": "无照相机式晶状体眼、脑容量小且缺乏鞘亚纲级海量神经 RNA 编辑。",
+          "difference_zh": "是定位鞘亚纲章鱼/鱿鱼神经大爆发与 RNA 编辑起源的黄金阴性对照。",
+          "why_close_zh": "同纲基部阴性对照，可精准剥离头足纲古老共有特征。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Elysia chlorotica",
+          "common_zh": "绿叶海天牛",
+          "oz_ott": 388568,
+          "oz_name": "Elysia chlorotica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属软体动物门的腹足纲代表（本库已收录完整档案）。",
+          "trait_absent_zh": "保留软体动物常规神经节架构，无照相机眼、腕足与庞大中央脑。",
+          "difference_zh": "适合作为同门跨纲的软体动物神经架构基线对照。",
+          "why_close_zh": "同门已有完整档案的阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Lottia gigantea",
+          "common_zh": "巨笠贝",
+          "oz_ott": 840650,
+          "oz_name": "Lottia gigantea",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属软体动物门的经典腹足纲基因组对照种。",
+          "trait_absent_zh": "保守保留软体动物祖先染色体同线性，无大规模神经基因家族暴涨。",
+          "difference_zh": "用于量化章鱼转座子驱动的大规模基因组重排幅度。",
+          "why_close_zh": "同门经典染色体同线性基线对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [],
+      "convergent_search_note": "复杂大脑、照相机眼与原钙黏蛋白扩张在脊索动物门脊椎动物亚门（如本库已收录的长颈鹿 OTT 768674、裸鼹鼠 OTT 1048195）独立趋同演化；头足类走无 WGD 路线而脊椎动物经历 2R WGD。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "octopus-protocadherin-c2h2",
+          "title_zh": "无 WGD 下的原钙黏蛋白与 C2H2 锌指基因家族暴涨",
+          "genes_or_pathways": [
+            "protocadherins",
+            "C2H2 zinc-finger TFs",
+            "transposable elements"
+          ],
+          "summary_zh": "加州双斑蛸未经历全基因组加倍，但其原钙黏蛋白（调控神经发育）和 C2H2 锌指转录因子发生大规模独立扩张，伴随数百个皮肤/吸盘/神经特异基因与转座子驱动的重排。",
+          "evidence_type": "comparative_genomics_and_transcriptomics",
+          "doi_or_url": "https://doi.org/10.1038/nature14668",
+          "source_id": "S1",
+          "verbatim_quote": "We found no evidence for hypothesized whole-genome duplications in the octopus lineage. The core developmental and neuronal gene repertoire of the octopus is broadly similar to that found across invertebrate bilaterians, except for massive expansions in two gene families previously thought to be uniquely enlarged in vertebrates: the protocadherins, which regulate neuronal development, and the C2H2 superfamily of zinc-finger transcription factors."
+        },
+        {
+          "mechanism_id": "coleoid-rna-editing-tradeoff",
+          "title_zh": "神经海量 A-to-I RNA 重编码与 DNA 演化减速权衡",
+          "genes_or_pathways": [
+            "ADAR",
+            "A-to-I RNA recoding",
+            "neural excitability"
+          ],
+          "summary_zh": "鞘亚纲头足类在神经兴奋性与神经元形态基因中保有数以万计演化保守的 RNA 编辑位点，侧翼序列的高保守需求大幅压低了蛋白编码区的 DNA 突变与多态性。",
+          "evidence_type": "comparative_transcriptome_editome",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2017.03.025",
+          "source_id": "S2",
+          "verbatim_quote": "We here show that RNA editing is particularly common in behaviorally sophisticated coleoid cephalopods, with tens of thousands of evolutionarily conserved sites. Editing is enriched in the nervous system, affecting molecules pertinent for excitability and neuronal morphology. Due to the large number of sites, the surrounding conservation greatly reduces the number of mutations and genomic polymorphisms in protein-coding regions."
+        },
+        {
+          "mechanism_id": "cephalopod-cold-motor-recoding",
+          "title_zh": "温敏动态 RNA 重编码定制微管马达蛋白功能",
+          "genes_or_pathways": [
+            "kinesin",
+            "dynein",
+            "temperature-responsive RNA recoding"
+          ],
+          "summary_zh": "头足类响应海水温度变化动态重编码微管马达蛋白驱动蛋白与动力蛋白，冷海水中生成的驱动蛋白变体在低温单分子实验中展现更强运动活性。",
+          "evidence_type": "temperature_shift_and_single_molecule_biophysics",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2023.04.032",
+          "source_id": "S3",
+          "verbatim_quote": "We found that squid rapidly employ RNA recoding in response to changes in ocean temperature, and kinesin variants generated in cold seawater displayed enhanced motile properties in single-molecule experiments conducted in the cold."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "octopus-arm-distributed-protocadherin",
+          "question_zh": "[推测] 八条腕足的分布式神经索如何利用扩增的原钙黏蛋白组合，实现脱离中央脑也能自主抓握感知的局部计算？",
+          "why_tractable_zh": "依托 2025 年 30 条染色体组装（GCA_046866305.1），绘制中央脑与腕足轴向神经节的单细胞原钙黏蛋白组合表达图谱，并与带壳基部对照鹦鹉螺（OTT 616359）比对即可解码。",
+          "negative_ott": 616359,
+          "convergent_ott": null,
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "octopus-temperature-adar-gating",
+          "question_zh": "[推测] 头足类 ADAR RNA 编辑酶如何感应环境温度与神经状态，在不引发全转录组脱靶灾难的前提下动态重编码关键神经蛋白？",
+          "why_tractable_zh": "对比冷暖水温驯化下加州双斑蛸与低编辑近亲鹦鹉螺（OTT 616359）的 ADAR 结合结构、双链 RNA 二级结构折叠能与全转录组编辑动力学即可拆解。",
+          "negative_ott": 616359,
+          "convergent_ott": null,
+          "problem_tags": [
+            "cold_tolerance",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation",
+        "cold_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Albertin CB, Simakov O, Mitros T et al. (2015). The octopus genome and the evolution of cephalopod neural and morphological novelties. Nature. PMID: 26268193.",
+          "url": "https://doi.org/10.1038/nature14668"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Liscovitch-Brauer N, Alon S, Porath HT et al. (2017). Trade-off between Transcriptome Plasticity and Genome Evolution in Cephalopods. Cell. PMID: 28388405.",
+          "url": "https://doi.org/10.1016/j.cell.2017.03.025"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Rangan KJ, Reck-Peterson SL (2023). RNA recoding in cephalopods tailors microtubule motor protein function. Cell. PMID: 37295401.",
+          "url": "https://doi.org/10.1016/j.cell.2023.04.032"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Octopus bimaculoides (TaxID 37653): GCA_046866305.1 (ASM4686630v1, 2,345,820,508 bp, 30 chromosomes, Scaffold N50 101,048,500 bp, PRJNA1076263, University of Oregon).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37653/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 974260, OTT 609510, IUCN LC; Cephalopoda node 7368) & GBIF Backbone usageKey 2289644.",
+          "url": "https://www.gbif.org/species/2289644"
+        }
+      ],
+      "pending_notes": [
+        "加州双斑蛸野生最大寿命与室内闭环世代周期精确数值 [待确认]",
+        "头足纲与蛸科在本地生命树中的精确地质节点年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Cephalopoda",
+        "Octopoda",
+        "Octopodidae",
+        "Octopus",
+        "Octopus_bimaculoides"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "dionaea-muscipula",
+      "sci_name": "Dionaea muscipula",
+      "display_species": "Dionaea muscipula",
+      "common_zh": "捕蝇草",
+      "common_en": "Venus flytrap",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Caryophyllales / Droseraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4362,
+      "oz_ott": 14971,
+      "oz_name": "Dionaea muscipula",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 14971（leaf 390209，IUCN VU）；茅膏菜科（14966）与石竹目（216628）节点均无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "Droseraceae node 14966 and Caryophyllales node 216628 have no age annotation in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "北美东南沿海酸性贫瘠潮湿沼泽沙地",
+      "iucn_status": "VU",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "没有神经元却靠触发毛离子通道 DmMSL10/FLYC1 发出动作电位与钙波、连数两次才迅猛合夹，并借早期 WGD 把根部基因征召进了捕虫叶",
+      "documentary_story": "在北美贫瘠湿酸的沼泽沙地里，捕蝇草把叶片改造成了带刺的贝壳状捕虫夹，反过来靠猎杀昆虫补氮补磷。[S1] 它既没有大脑也没有神经元，却演化出了植物界最迅猛的触觉电生理回路：碰一次触发毛夹子纹丝不动，只有活体猎物连续触发两次动作电位与长程钙离子波传遍叶片，两片叶瓣才会瞬间弹扣合拢。[S4] 2020 年的比较基因组学发现，茅膏菜科祖先曾经历一次全基因组加倍为食虫性状提供基因素材，随后把原本在根部工作的养分吸收与防御基因大举征召到捕虫叶中，同时精简成已测序陆生植物中基因最贫瘠的类群之一。[S1] 2021 至 2025 年，科学家先在触发毛感觉细胞里锁定了拉伸激活离子通道 DmMSL10/FLYC1，又在捕蝇草本体里跑通 CRISPR-Cas9 基因敲除与同步胞内钙—电记录，最终坐实了它把机械弯曲转化为感受器电位并触发全叶动作电位与钙波的因果机制。[S2][S3][S4]",
+      "earth_context": "本地 OneZoom 生命树收有石竹目（OTT 216628）与茅膏菜科（OTT 14966），但均无节点年代标注。茅膏菜科早期全基因组加倍及捕蝇草单种属精确起源年代仍 [待确认]，现生种群局限于北美东南沿海贫瘠湿地（第四纪）。[S1][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 野生多年生个体自然最大寿命定量统计未在本轮分子与电生理文献中给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 从实生苗到首次开花结实的精确自然世代时间未在本轮文献摘要中给出。",
+          "source_id": "S1"
+        },
+        "reproduction": "多年生被子植物，既可经虫媒有性开花结实（高花茎将花朵与地面捕虫夹隔离），亦可经地下鳞茎分株无性繁殖。[S1]",
+        "migration_or_dormancy": "温带多年生湿地草本，冬季低温期进入休眠越冬（定量休眠参数 [待确认]）。",
+        "diet_or_nutrition": "光合自养结合主动食虫异养：通过特化捕虫夹捕捉并消化昆虫等小型节肢动物，弥补贫瘠酸性湿地土壤中极度稀缺的氮磷养分。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "dionaea_dmmsl10_two_step_capture",
+          "name_zh": "高灵敏机械感受通道 DmMSL10/FLYC1 驱动两步式无神经电捕",
+          "name_en": "DmMSL10/FLYC1 mechanosensor driving two-step AP/Ca2+ trap closure",
+          "description_zh": "触发毛感觉细胞经 DmMSL10/FLYC1 产生局部感受器电位并跨阈值激发动作电位与长程钙波，两次连续钙信号驱动瞬时闭夹；敲除后活体捕虫受损。",
+          "value": "2 successive Ca2+ signals; DmMSL10/FLYC1",
+          "unit": "action_potentials",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        },
+        {
+          "trait_id": "droseraceae_wgd_root_recruitment",
+          "name_zh": "茅膏菜科早期全基因组加倍与根系基因向捕虫夹征召",
+          "name_en": "early family WGD and root-to-trap gene recruitment",
+          "description_zh": "早期 WGD 为食虫演化提供副本原料，大量根部基因被征召进捕虫叶，同时该科成为已测序陆生植物中基因最贫瘠类群之一。",
+          "value": "Early family WGD + root-to-trap recruitment",
+          "unit": "genome_evolution",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "莲座状叶片末端特化为具边缘刺齿的双瓣贝壳状捕虫夹，内表面具鲜红消化腺与数根高灵敏度机械感觉触发毛。",
+        "physiology_zh": "触发毛弯曲激活机械门控通道 DmMSL10/FLYC1 产生局部感受器电位，达阈值后发放沿叶面扩布的动作电位与长程钙离子波；两次相继钙信号触发叶瓣瞬间闭合，继而分泌消化酶吸收猎物养分。",
+        "cost_zh": "高度特化的捕虫夹建造与开闭耗能大、光合效率受限，且依赖狭域酸性贫瘠湿地微生境，导致其自然种群范围极窄并被 IUCN 评定为易危（VU）。",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_054771495.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 2551530139,
+          "unit": "bp",
+          "note": "维尔茨堡大学 2025-07-17 发布的参考组装 Diomu_v2.1，总长约 2.55 Gb，Scaffold N50 高达 144.51 Mb，注释 38,887 个基因。",
+          "source_id": "S5"
+        },
+        "chromosome_number": null,
+        "ploidy": "diploid_paleopolyploid",
+        "sequencing_note": "BioProject PRJDB15741，Contig N50 432.93 kb；在茅膏菜科早期经历过一次古全基因组加倍（WGD）。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4362/dataset_report",
+        "sources": [
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "greenhouse_and_lab",
+        "generation_time_note": "组培无性快繁与 CRISPR 转化周期可控，可直接对捕虫运动与电信号表型做活体基因因果验证。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "具备 2025 年 2.55 Gb 高连续性参考基因组、成熟组培快繁、活体胞内电生理/钙成像，以及 2023–2025 年已打通的本体 CRISPR-Cas9 敲除体系。",
+        "ethics_or_permit": "IUCN 为易危（VU），野生种群严禁盗采；科研材料应全部来源于合法商业组织培养无性系或植物园保育种质。",
+        "overall_score": "high",
+        "sources": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Aldrovanda vesiculosa",
+          "common_zh": "貉藻",
+          "oz_ott": 857648,
+          "oz_name": "Aldrovanda vesiculosa",
+          "oz_rank": "species",
+          "oz_note": "IUCN EN",
+          "relationship_zh": "同属茅膏菜科的水生高速夹捕姊妹种。",
+          "trait_absent_zh": "适应水下浮游生境，缺乏捕蝇草的陆生大型叶片与陆生触发毛构造。",
+          "difference_zh": "与捕蝇草共享早期 WGD 与主动夹捕起源，适合区分水陆高速夹捕的物理与分子特化。",
+          "why_close_zh": "同科最近姊妹支系对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Drosera capensis",
+          "common_zh": "好望角茅膏菜",
+          "oz_ott": 14963,
+          "oz_name": "Drosera capensis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属茅膏菜科的黏液慢卷捕虫近亲。",
+          "trait_absent_zh": "无毫秒级高速双瓣捕虫夹，但触觉腺毛同样表达 FLYC1 同源基因。",
+          "difference_zh": "构成从「慢速黏捕」升级为「毫秒级电捕夹」的清晰演化阶梯。",
+          "why_close_zh": "同科表型梯度对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Beta vulgaris",
+          "common_zh": "甜菜",
+          "oz_ott": 273185,
+          "oz_name": "Beta vulgaris",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属石竹目的非食虫作物模式种。",
+          "trait_absent_zh": "完全不具备食虫捕虫叶与高速触觉电信号。",
+          "difference_zh": "可作为根部基因征召与非食虫基因精简的清晰同目阴性对照。",
+          "why_close_zh": "同目非食虫基因组成熟基线。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Nepenthes gracilis",
+          "common_zh": "小猪笼草",
+          "oz_ott": 984027,
+          "oz_name": "Nepenthes gracilis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "石竹目猪笼草科，独立演化出食虫习性。",
+          "shared_trait_zh": "同样在贫瘠生境中将叶片改造成消化昆虫的食虫器官，但采用被动瓶状陷阱策略。",
+          "independence_zh": "独立起源的食虫陷阱趋同对照，适合对比主动电生理高速捕猎与被动滑落消化的分子分工。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "droseraceae-wgd-root-recruitment",
+          "title_zh": "茅膏菜科早期全基因组加倍与根部基因向捕虫夹征召",
+          "genes_or_pathways": [
+            "early family WGD",
+            "root-to-trap gene recruitment",
+            "gene repertoire contraction"
+          ],
+          "summary_zh": "比较捕蝇草、水生姊妹种貉藻与匙叶茅膏菜基因组，证实茅膏菜科早期全基因组加倍提供了食虫基因原料，根系基因被大规模征召进捕虫叶，同时该科成为已测序陆生植物中基因最贫瘠的类群之一。",
+          "evidence_type": "comparative_genomics",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2020.04.051",
+          "source_id": "S1",
+          "verbatim_quote": "We identified an early whole-genome duplication in the family as source for carnivory-associated genes. Recruitment of genes to the trap from the root especially was a major mechanism in the evolution of carnivory, supported by family-specific duplications. Still, these genomes belong to the gene poorest land plants sequenced thus far"
+        },
+        {
+          "mechanism_id": "dionaea-flyc1-flyc2-crispr",
+          "title_zh": "触发毛拉伸激活离子通道 FLYC1/FLYC2 的识别与本体 CRISPR 敲除",
+          "genes_or_pathways": [
+            "FLYC1 (DmMSL10)",
+            "FLYC2",
+            "MscS-like mechanosensitive channel"
+          ],
+          "summary_zh": "MscS 样通道 FLYC1 特异性富集表达于触发毛机械感觉细胞并介导拉伸激活氯离子流；CRISPR-Cas9 敲除 FLYC1/FLYC2 双突变体对机械超声波刺激的闭夹反应显著减弱。",
+          "evidence_type": "electrophysiology_and_crispr_knockout",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2023.06.048",
+          "source_id": "S3",
+          "verbatim_quote": "Here, we generate mutations in trigger-hair-expressed MscS-like (MSL)-family mechanosensitive ion channel genes FLYCATCHER1 (FLYC1) and FLYCATCHER2 (FLYC2)5 and find that double-mutant plants have a reduced leaf-closing response to mechanical ultrasound stimulation."
+        },
+        {
+          "mechanism_id": "dionaea-dmmsl10-two-step-ca-ap",
+          "title_zh": "DmMSL10/FLYC1 介导两步式触觉感知与两次钙波闭夹",
+          "genes_or_pathways": [
+            "DmMSL10",
+            "receptor potential",
+            "action potential",
+            "Ca2+ wave"
+          ],
+          "summary_zh": "同步胞内钙与电生理记录叠加 dmmsl10 敲除证实，触发毛先在受激细胞内由 DmMSL10 产生感受器电位，达阈值后激发动作电位与长程钙波扩布至叶瓣，连续两次钙信号触发闭夹；敲除体活体捕虫显著受损。",
+          "evidence_type": "simultaneous_ca_electrophysiology_and_knockout",
+          "doi_or_url": "https://doi.org/10.1038/s41467-025-63419-w",
+          "source_id": "S4",
+          "verbatim_quote": "Using simultaneous intracellular recordings of calcium and electrical signals, we identify a two-step mechanical reception system in the sensory hairs: mechanosensing, limited to the stimulated cell, followed by threshold-dependent AP firing and subsequent calcium signal propagation. In dmmsl10 knockout mutants, long-range calcium and electrical signal propagation are impaired, leading to defective prey detection in planta."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "dionaea-two-touch-memory-clock",
+          "question_zh": "[推测] 两次触碰之间的短期「计数记忆」时间窗（数十秒后清零）是由哪些钙解码器与下游磷酸化开关精确计时的？",
+          "why_tractable_zh": "在 Diomu_v2.1 基因组框架下，利用单细胞钙成像联合已打通的本体 CRISPR 敲除捕虫叶特异表达的 CDPK 与钙通道候选基因，即可定量测定计数窗口漂移。",
+          "negative_ott": 273185,
+          "convergent_ott": 984027,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        },
+        {
+          "puzzle_id": "dionaea-snap-buckling-mechanics",
+          "question_zh": "[推测] 捕虫夹在收到第二次动作电位后实现毫秒级高速弹性屈曲翻转，其叶瓣内外层细胞壁力学不对称性由哪些发育基因塑造？",
+          "why_tractable_zh": "对捕蝇草、水生姊妹夹捕种貉藻（OTT 857648）及慢卷亲戚好望角茅膏菜（OTT 14963）的幼叶分化期做空间转录组与细胞壁组学比对即可锁定力学开关。",
+          "negative_ott": 14963,
+          "convergent_ott": 984027,
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation",
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Palfalvi G, Hackl T, Terhoeven N et al. (2020). Genomes of the Venus Flytrap and Close Relatives Unveil the Roots of Plant Carnivory. Current Biology. PMID: 32413308.",
+          "url": "https://doi.org/10.1016/j.cub.2020.04.051"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Procko C, Murthy S, Keenan WT et al. (2021). Stretch-activated ion channels identified in the touch-sensitive structures of carnivorous Droseraceae plants. eLife. PMID: 33724187.",
+          "url": "https://doi.org/10.7554/eLife.64250"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Procko C, Wong WM, Patel J et al. (2023). Mutational analysis of mechanosensitive ion channels in the carnivorous Venus flytrap plant. Current Biology. PMID: 37437572.",
+          "url": "https://doi.org/10.1016/j.cub.2023.06.048"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Suda H, Asakawa H, Hagihara T et al. (2025). MSL10 is a high-sensitivity mechanosensor in the tactile sense of the Venus flytrap. Nature Communications. PMID: 41028735.",
+          "url": "https://doi.org/10.1038/s41467-025-63419-w"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Dionaea muscipula (TaxID 4362): GCA_054771495.1 (Diomu_v2.1, 2,551,530,139 bp, Scaffold N50 144,508,999 bp, 38,887 genes, PRJDB15741, University of Würzburg).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4362/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 390209, OTT 14971, IUCN VU; Droseraceae node 14966; Caryophyllales node 216628) & GBIF Backbone usageKey 5421410.",
+          "url": "https://www.gbif.org/species/5421410"
+        }
+      ],
+      "pending_notes": [
+        "捕蝇草野生植株最大寿命与实生苗首次开花精确世代时间 [待确认]",
+        "染色体级锚定与单倍体染色体计数说明 [待确认]",
+        "茅膏菜科早期 WGD 与捕蝇草属精确起源地质年代 [待确认]"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Caryophyllales",
+        "Droseraceae",
+        "Dionaea",
+        "Dionaea_muscipula"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md"
     }
   ],
   "by_ott": {
@@ -5628,7 +7194,12 @@
     "545199": "amanita-phalloides",
     "77591": "avicennia-marina",
     "451900": "phyllobates-terribilis",
-    "388568": "elysia-chlorotica"
+    "388568": "elysia-chlorotica",
+    "810756": "calypte-anna",
+    "461645": "apis-mellifera",
+    "320817": "ramazzottius-varieornatus",
+    "609510": "octopus-bimaculoides",
+    "14971": "dionaea-muscipula"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -5683,7 +7254,27 @@
     "elysia-chlorotica": "elysia-chlorotica",
     "Elysia_chlorotica": "elysia-chlorotica",
     "Elysia-chlorotica": "elysia-chlorotica",
-    "elysia_chlorotica": "elysia-chlorotica"
+    "elysia_chlorotica": "elysia-chlorotica",
+    "calypte-anna": "calypte-anna",
+    "Calypte_anna": "calypte-anna",
+    "Calypte-anna": "calypte-anna",
+    "calypte_anna": "calypte-anna",
+    "apis-mellifera": "apis-mellifera",
+    "Apis_mellifera": "apis-mellifera",
+    "Apis-mellifera": "apis-mellifera",
+    "apis_mellifera": "apis-mellifera",
+    "ramazzottius-varieornatus": "ramazzottius-varieornatus",
+    "Ramazzottius_varieornatus": "ramazzottius-varieornatus",
+    "Ramazzottius-varieornatus": "ramazzottius-varieornatus",
+    "ramazzottius_varieornatus": "ramazzottius-varieornatus",
+    "octopus-bimaculoides": "octopus-bimaculoides",
+    "Octopus_bimaculoides": "octopus-bimaculoides",
+    "Octopus-bimaculoides": "octopus-bimaculoides",
+    "octopus_bimaculoides": "octopus-bimaculoides",
+    "dionaea-muscipula": "dionaea-muscipula",
+    "Dionaea_muscipula": "dionaea-muscipula",
+    "Dionaea-muscipula": "dionaea-muscipula",
+    "dionaea_muscipula": "dionaea-muscipula"
   },
   "by_period": {
     "hadean": [],
@@ -5702,7 +7293,8 @@
     "cryogenian": [],
     "ediacaran": [],
     "cambrian": [
-      "turritopsis-dohrnii"
+      "turritopsis-dohrnii",
+      "ramazzottius-varieornatus"
     ],
     "ordovician": [],
     "silurian": [],
@@ -5714,13 +7306,17 @@
       "neoceratodus-forsteri"
     ],
     "triassic": [],
-    "jurassic": [],
+    "jurassic": [
+      "octopus-bimaculoides"
+    ],
     "cretaceous": [
       "welwitschia-mirabilis",
       "neoceratodus-forsteri",
       "chaenocephalus-aceratus",
       "riftia-pachyptila",
-      "sapria-himalayana"
+      "sapria-himalayana",
+      "ramazzottius-varieornatus",
+      "octopus-bimaculoides"
     ],
     "paleogene": [
       "welwitschia-mirabilis",
@@ -5732,7 +7328,10 @@
       "amanita-phalloides",
       "avicennia-marina",
       "phyllobates-terribilis",
-      "elysia-chlorotica"
+      "elysia-chlorotica",
+      "calypte-anna",
+      "apis-mellifera",
+      "dionaea-muscipula"
     ],
     "neogene": [
       "giraffa-camelopardalis",
@@ -5745,7 +7344,10 @@
       "amanita-phalloides",
       "avicennia-marina",
       "phyllobates-terribilis",
-      "elysia-chlorotica"
+      "elysia-chlorotica",
+      "calypte-anna",
+      "apis-mellifera",
+      "dionaea-muscipula"
     ],
     "quaternary": [
       "giraffa-camelopardalis",
@@ -5760,7 +7362,12 @@
       "amanita-phalloides",
       "avicennia-marina",
       "phyllobates-terribilis",
-      "elysia-chlorotica"
+      "elysia-chlorotica",
+      "calypte-anna",
+      "apis-mellifera",
+      "ramazzottius-varieornatus",
+      "octopus-bimaculoides",
+      "dionaea-muscipula"
     ]
   },
   "generator": "build_species_atlas.py"

@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-21T13:01:27Z",
+  "generated_at": "2026-12-21T14:39:57Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 18,
   "problems": [
@@ -52,13 +52,15 @@
       "description_zh": "失水后仍能存活或复苏的细胞与个体机制",
       "species_slugs": [
         "welwitschia-mirabilis",
-        "moloch-horridus"
+        "moloch-horridus",
+        "ramazzottius-varieornatus"
       ],
       "species_otts": [
         47947,
-        116307
+        116307,
+        320817
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "longevity",
@@ -69,15 +71,19 @@
         "welwitschia-mirabilis",
         "turritopsis-dohrnii",
         "heterocephalus-glaber",
-        "neoceratodus-forsteri"
+        "neoceratodus-forsteri",
+        "apis-mellifera",
+        "ramazzottius-varieornatus"
       ],
       "species_otts": [
         47947,
         566397,
         1048195,
-        773500
+        773500,
+        461645,
+        320817
       ],
-      "count": 4
+      "count": 6
     },
     {
       "id": "dormancy",
@@ -85,12 +91,16 @@
       "label_en": "dormancy",
       "description_zh": "代谢压低、季节或胁迫休眠、复苏时序",
       "species_slugs": [
-        "turritopsis-dohrnii"
+        "turritopsis-dohrnii",
+        "calypte-anna",
+        "ramazzottius-varieornatus"
       ],
       "species_otts": [
-        566397
+        566397,
+        810756,
+        320817
       ],
-      "count": 1
+      "count": 3
     },
     {
       "id": "polyploidy",
@@ -98,12 +108,14 @@
       "label_en": "polyploidy",
       "description_zh": "全基因组加倍及其对表型、减数分裂、基因表达的影响",
       "species_slugs": [
-        "welwitschia-mirabilis"
+        "welwitschia-mirabilis",
+        "dionaea-muscipula"
       ],
       "species_otts": [
-        47947
+        47947,
+        14971
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "genome_expansion",
@@ -144,7 +156,9 @@
         "heterocephalus-glaber",
         "riftia-pachyptila",
         "avicennia-marina",
-        "elysia-chlorotica"
+        "elysia-chlorotica",
+        "calypte-anna",
+        "apis-mellifera"
       ],
       "species_otts": [
         768674,
@@ -152,9 +166,11 @@
         1048195,
         954033,
         77591,
-        388568
+        388568,
+        810756,
+        461645
       ],
-      "count": 6
+      "count": 8
     },
     {
       "id": "hypoxia_tolerance",
@@ -179,12 +195,14 @@
       "label_en": "cold tolerance",
       "description_zh": "冰点下膜稳定性、抗冻、过冷却",
       "species_slugs": [
-        "chaenocephalus-aceratus"
+        "chaenocephalus-aceratus",
+        "octopus-bimaculoides"
       ],
       "species_otts": [
-        708977
+        708977,
+        609510
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "symbiosis",
@@ -239,12 +257,20 @@
       "label_en": "sensory extreme",
       "description_zh": "电感受、回声定位、红外、极端视觉等",
       "species_slugs": [
-        "giraffe"
+        "giraffe",
+        "calypte-anna",
+        "apis-mellifera",
+        "octopus-bimaculoides",
+        "dionaea-muscipula"
       ],
       "species_otts": [
-        768674
+        768674,
+        810756,
+        461645,
+        609510,
+        14971
       ],
-      "count": 1
+      "count": 5
     },
     {
       "id": "appendage_innovation",
@@ -252,12 +278,16 @@
       "label_en": "appendage innovation",
       "description_zh": "角、鳍改肢、特殊附肢的发育与再生（鹿角等）",
       "species_slugs": [
-        "giraffe"
+        "giraffe",
+        "octopus-bimaculoides",
+        "dionaea-muscipula"
       ],
       "species_otts": [
-        768674
+        768674,
+        609510,
+        14971
       ],
-      "count": 1
+      "count": 3
     },
     {
       "id": "salinity_tolerance",
@@ -274,7 +304,7 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 9,
+    "classic_solved": 14,
     "emerging_model": 3,
     "understudied_experiment": 1
   },

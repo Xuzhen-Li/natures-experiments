@@ -68,6 +68,11 @@ SPECIES_ORDER = (
     "avicennia-marina",
     "phyllobates-terribilis",
     "elysia-chlorotica",
+    "calypte-anna",
+    "apis-mellifera",
+    "ramazzottius-varieornatus",
+    "octopus-bimaculoides",
+    "dionaea-muscipula",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",

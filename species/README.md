@@ -14,6 +14,12 @@
         - [Siboglinidae](Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/)
           - [Riftia](Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/)
             - [Riftia pachyptila](Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md)
+  - [Arthropoda](Animalia/Arthropoda/)
+    - [Insecta](Animalia/Arthropoda/Insecta/)
+      - [Hymenoptera](Animalia/Arthropoda/Insecta/Hymenoptera/)
+        - [Apidae](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/)
+          - [Apis](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/)
+            - [Apis mellifera](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md)
   - [Chordata](Animalia/Chordata/)
     - [Actinopterygii](Animalia/Chordata/Actinopterygii/)
       - [Perciformes](Animalia/Chordata/Actinopterygii/Perciformes/)
@@ -25,6 +31,11 @@
         - [Dendrobatidae](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/)
           - [Phyllobates](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/)
             - [Phyllobates terribilis](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md)
+    - [Aves](Animalia/Chordata/Aves/)
+      - [Apodiformes](Animalia/Chordata/Aves/Apodiformes/)
+        - [Trochilidae](Animalia/Chordata/Aves/Apodiformes/Trochilidae/)
+          - [Calypte](Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/)
+            - [Calypte anna](Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md)
     - [Dipneusti](Animalia/Chordata/Dipneusti/)
       - [Ceratodontiformes](Animalia/Chordata/Dipneusti/Ceratodontiformes/)
         - [Neoceratodontidae](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/)
@@ -51,11 +62,22 @@
           - [Turritopsis](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/)
             - [Turritopsis dohrnii](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md)
   - [Mollusca](Animalia/Mollusca/)
+    - [Cephalopoda](Animalia/Mollusca/Cephalopoda/)
+      - [Octopoda](Animalia/Mollusca/Cephalopoda/Octopoda/)
+        - [Octopodidae](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/)
+          - [Octopus](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/)
+            - [Octopus bimaculoides](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md)
     - [Gastropoda](Animalia/Mollusca/Gastropoda/)
       - [Sacoglossa](Animalia/Mollusca/Gastropoda/Sacoglossa/)
         - [Plakobranchidae](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/)
           - [Elysia](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/)
             - [Elysia chlorotica](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md)
+  - [Tardigrada](Animalia/Tardigrada/)
+    - [Eutardigrada](Animalia/Tardigrada/Eutardigrada/)
+      - [Parachela](Animalia/Tardigrada/Eutardigrada/Parachela/)
+        - [Ramazzottiidae](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/)
+          - [Ramazzottius](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/)
+            - [Ramazzottius varieornatus](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md)
 - [Fungi](Fungi/)
   - [Basidiomycota](Fungi/Basidiomycota/)
     - [Agaricomycetes](Fungi/Basidiomycota/Agaricomycetes/)
@@ -71,6 +93,10 @@
           - [Welwitschia](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/)
             - [Welwitschia mirabilis](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md)
     - [Magnoliopsida](Plantae/Tracheophyta/Magnoliopsida/)
+      - [Caryophyllales](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/)
+        - [Droseraceae](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/)
+          - [Dionaea](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/)
+            - [Dionaea muscipula](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md)
       - [Lamiales](Plantae/Tracheophyta/Magnoliopsida/Lamiales/)
         - [Acanthaceae](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/)
           - [Avicennia](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/)
@@ -97,3 +123,8 @@
 | 白骨壤 | *Avicennia marina* | 77591 | 已解经典 (`classic_solved`) | `salinity_tolerance`, `terrestrialization`, `extreme_metabolism` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=avicennia-marina) |
 | 金色箭毒蛙 | *Phyllobates terribilis* | 451900 | 新兴模型 (`emerging_model`) | `secondary_metabolism`, `genome_expansion` | [阅读档案](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phyllobates-terribilis) |
 | 绿叶海天牛 | *Elysia chlorotica* | 388568 | 新兴模型 (`emerging_model`) | `symbiosis`, `extreme_metabolism` | [阅读档案](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=elysia-chlorotica) |
+| 安氏蜂鸟 | *Calypte anna* | 810756 | 已解经典 (`classic_solved`) | `extreme_metabolism`, `sensory_extreme`, `dormancy` | [阅读档案](Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=calypte-anna) |
+| 西方蜜蜂 | *Apis mellifera* | 461645 | 已解经典 (`classic_solved`) | `longevity`, `extreme_metabolism`, `sensory_extreme` | [阅读档案](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=apis-mellifera) |
+| 横纲水熊虫 | *Ramazzottius varieornatus* | 320817 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `dormancy`, `longevity` | [阅读档案](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ramazzottius-varieornatus) |
+| 加州双斑蛸 | *Octopus bimaculoides* | 609510 | 已解经典 (`classic_solved`) | `sensory_extreme`, `appendage_innovation`, `cold_tolerance` | [阅读档案](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=octopus-bimaculoides) |
+| 捕蝇草 | *Dionaea muscipula* | 14971 | 已解经典 (`classic_solved`) | `sensory_extreme`, `appendage_innovation`, `polyploidy` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dionaea-muscipula) |

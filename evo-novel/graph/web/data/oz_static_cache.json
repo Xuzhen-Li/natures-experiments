@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T13:01:27Z",
+  "generated_at": "2026-12-21T14:39:57Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -1281,6 +1281,196 @@
           "ott": 51009
         }
       ]
+    },
+    "810756": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=810756",
+          "ozid": -891559,
+          "ott": 810756
+        }
+      ]
+    },
+    "609785": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=609785",
+          "ozid": -891295,
+          "ott": 609785
+        }
+      ]
+    },
+    "153563": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=153563",
+          "ozid": -891061,
+          "ott": 153563
+        }
+      ]
+    },
+    "708327": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=708327",
+          "ozid": -899446,
+          "ott": 708327
+        }
+      ]
+    },
+    "461645": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=461645",
+          "ozid": -1509707,
+          "ott": 461645
+        }
+      ]
+    },
+    "161197": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=161197",
+          "ozid": -1510021,
+          "ott": 161197
+        }
+      ]
+    },
+    "505714": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=505714",
+          "ozid": -2009834,
+          "ott": 505714
+        }
+      ]
+    },
+    "320817": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=320817",
+          "ozid": -1077874,
+          "ott": 320817
+        }
+      ]
+    },
+    "7485612": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=7485612",
+          "ozid": -1078004,
+          "ott": 7485612
+        }
+      ]
+    },
+    "395048": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=395048",
+          "ozid": -1072309,
+          "ott": 395048
+        }
+      ]
+    },
+    "129872": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=129872",
+          "ozid": -1914423,
+          "ott": 129872
+        }
+      ]
+    },
+    "609510": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=609510",
+          "ozid": -974260,
+          "ott": 609510
+        }
+      ]
+    },
+    "616359": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=616359",
+          "ozid": -974139,
+          "ott": 616359
+        }
+      ]
+    },
+    "840650": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=840650",
+          "ozid": -1001031,
+          "ott": 840650
+        }
+      ]
+    },
+    "14971": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=14971",
+          "ozid": -390209,
+          "ott": 14971
+        }
+      ]
+    },
+    "857648": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=857648",
+          "ozid": -390210,
+          "ott": 857648
+        }
+      ]
+    },
+    "14963": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=14963",
+          "ozid": -390404,
+          "ott": 14963
+        }
+      ]
+    },
+    "273185": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=273185",
+          "ozid": -399004,
+          "ott": 273185
+        }
+      ]
+    },
+    "984027": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=984027",
+          "ozid": -390188,
+          "ott": 984027
+        }
+      ]
     }
   },
   "leaves": {
@@ -1684,6 +1874,158 @@
       null,
       2000
     ],
+    "891559": [
+      891559,
+      810756,
+      206849.88,
+      "Calypte anna",
+      null,
+      15000
+    ],
+    "891295": [
+      891295,
+      609785,
+      187559.22,
+      "Chaetura pelagica",
+      null,
+      7500
+    ],
+    "891061": [
+      891061,
+      153563,
+      204462.35,
+      "Gallus gallus",
+      null,
+      15000
+    ],
+    "899446": [
+      899446,
+      708327,
+      185311.8,
+      "Taeniopygia guttata",
+      null,
+      7500
+    ],
+    "1509707": [
+      1509707,
+      461645,
+      134775.38,
+      "Apis mellifera",
+      null,
+      4000
+    ],
+    "1510021": [
+      1510021,
+      161197,
+      123536.41,
+      "Bombus terrestris",
+      null,
+      4000
+    ],
+    "2009834": [
+      2009834,
+      505714,
+      142742.44,
+      "Drosophila melanogaster",
+      null,
+      4000
+    ],
+    "1077874": [
+      1077874,
+      320817,
+      105168.8,
+      "Ramazzottius varieornatus",
+      null,
+      2000
+    ],
+    "1078004": [
+      1078004,
+      7485612,
+      104377.41,
+      "Hypsibius exemplaris",
+      null,
+      2000
+    ],
+    "1072309": [
+      1072309,
+      395048,
+      95513.41,
+      "Caenorhabditis elegans",
+      null,
+      2000
+    ],
+    "1914423": [
+      1914423,
+      129872,
+      143519.82,
+      "Polypedilum vanderplanki",
+      null,
+      4000
+    ],
+    "974260": [
+      974260,
+      609510,
+      132102.66,
+      "Octopus bimaculoides",
+      null,
+      4000
+    ],
+    "974139": [
+      974139,
+      616359,
+      136717.11,
+      "Nautilus pompilius",
+      null,
+      4000
+    ],
+    "1001031": [
+      1001031,
+      840650,
+      102307.81,
+      "Lottia gigantea",
+      null,
+      2000
+    ],
+    "390209": [
+      390209,
+      14971,
+      77006.92,
+      "Dionaea muscipula",
+      null,
+      2000
+    ],
+    "390210": [
+      390210,
+      857648,
+      67415.12,
+      "Aldrovanda vesiculosa",
+      null,
+      2000
+    ],
+    "390404": [
+      390404,
+      14963,
+      69196.45,
+      "Drosera capensis",
+      null,
+      2000
+    ],
+    "399004": [
+      399004,
+      273185,
+      69187.23,
+      "Beta vulgaris",
+      null,
+      2000
+    ],
+    "390188": [
+      390188,
+      984027,
+      65622.2,
+      "Nepenthes gracilis",
+      null,
+      1000
+    ],
     "36954": [
       36954,
       4767491,
@@ -1929,14 +2271,6 @@
       176783,
       70941.43,
       "Pocillopora damicornis",
-      null,
-      2000
-    ],
-    "1072309": [
-      1072309,
-      395048,
-      95513.41,
-      "Caenorhabditis elegans",
       null,
       2000
     ],
@@ -7645,6 +7979,120 @@
       "id": 1020317,
       "ozid": -1020317,
       "name": "Aplysia californica"
+    },
+    "810756": {
+      "table": "leaf",
+      "id": 891559,
+      "ozid": -891559,
+      "name": "Calypte anna"
+    },
+    "609785": {
+      "table": "leaf",
+      "id": 891295,
+      "ozid": -891295,
+      "name": "Chaetura pelagica"
+    },
+    "153563": {
+      "table": "leaf",
+      "id": 891061,
+      "ozid": -891061,
+      "name": "Gallus gallus"
+    },
+    "708327": {
+      "table": "leaf",
+      "id": 899446,
+      "ozid": -899446,
+      "name": "Taeniopygia guttata"
+    },
+    "461645": {
+      "table": "leaf",
+      "id": 1509707,
+      "ozid": -1509707,
+      "name": "Apis mellifera"
+    },
+    "161197": {
+      "table": "leaf",
+      "id": 1510021,
+      "ozid": -1510021,
+      "name": "Bombus terrestris"
+    },
+    "505714": {
+      "table": "leaf",
+      "id": 2009834,
+      "ozid": -2009834,
+      "name": "Drosophila melanogaster"
+    },
+    "320817": {
+      "table": "leaf",
+      "id": 1077874,
+      "ozid": -1077874,
+      "name": "Ramazzottius varieornatus"
+    },
+    "7485612": {
+      "table": "leaf",
+      "id": 1078004,
+      "ozid": -1078004,
+      "name": "Hypsibius exemplaris"
+    },
+    "395048": {
+      "table": "leaf",
+      "id": 1072309,
+      "ozid": -1072309,
+      "name": "Caenorhabditis elegans"
+    },
+    "129872": {
+      "table": "leaf",
+      "id": 1914423,
+      "ozid": -1914423,
+      "name": "Polypedilum vanderplanki"
+    },
+    "609510": {
+      "table": "leaf",
+      "id": 974260,
+      "ozid": -974260,
+      "name": "Octopus bimaculoides"
+    },
+    "616359": {
+      "table": "leaf",
+      "id": 974139,
+      "ozid": -974139,
+      "name": "Nautilus pompilius"
+    },
+    "840650": {
+      "table": "leaf",
+      "id": 1001031,
+      "ozid": -1001031,
+      "name": "Lottia gigantea"
+    },
+    "14971": {
+      "table": "leaf",
+      "id": 390209,
+      "ozid": -390209,
+      "name": "Dionaea muscipula"
+    },
+    "857648": {
+      "table": "leaf",
+      "id": 390210,
+      "ozid": -390210,
+      "name": "Aldrovanda vesiculosa"
+    },
+    "14963": {
+      "table": "leaf",
+      "id": 390404,
+      "ozid": -390404,
+      "name": "Drosera capensis"
+    },
+    "273185": {
+      "table": "leaf",
+      "id": 399004,
+      "ozid": -399004,
+      "name": "Beta vulgaris"
+    },
+    "984027": {
+      "table": "leaf",
+      "id": 390188,
+      "ozid": -390188,
+      "name": "Nepenthes gracilis"
     }
   },
   "vernacular_by_ott": [
@@ -7673,6 +8121,10 @@
       "ma huang"
     ],
     [
+      129872,
+      "sleeping chironomid"
+    ],
+    [
       566397,
       "Immortal jellyfish"
     ],
@@ -7695,6 +8147,10 @@
     [
       472962,
       "Epidemic cholera"
+    ],
+    [
+      840650,
+      "owl limpet"
     ],
     [
       304358,
@@ -8037,6 +8493,26 @@
       "Oregon white oak"
     ],
     [
+      14971,
+      "Venus flytrap"
+    ],
+    [
+      857648,
+      "Waterwheel"
+    ],
+    [
+      14963,
+      "Cape sundew"
+    ],
+    [
+      273185,
+      "common beet"
+    ],
+    [
+      273185,
+      "चुकंदर"
+    ],
+    [
       117198,
       "quinoa"
     ],
@@ -8331,6 +8807,14 @@
     [
       401066,
       "Three-spined stickleback"
+    ],
+    [
+      505714,
+      "Common Fruit Fly"
+    ],
+    [
+      505714,
+      "Common fruit fly"
     ],
     [
       544595,
@@ -9117,8 +9601,16 @@
       "West African dwarf crocodile"
     ],
     [
+      153563,
+      "Red Junglefowl"
+    ],
+    [
       728073,
       "Greater Prairie-chicken"
+    ],
+    [
+      153563,
+      "red junglefowl"
     ],
     [
       728073,
@@ -9129,8 +9621,20 @@
       "white mangrove"
     ],
     [
+      609785,
+      "Chimney Swift"
+    ],
+    [
+      810756,
+      "Anna’s Hummingbird"
+    ],
+    [
       5481,
       "Golden-tailed Sapphire"
+    ],
+    [
+      810756,
+      "anna's hummingbird"
     ],
     [
       87904,
@@ -9275,6 +9779,14 @@
     [
       754977,
       "Ring Ouzel"
+    ],
+    [
+      708327,
+      "Zebra Finch"
+    ],
+    [
+      708327,
+      "Spotted-sided Finch"
     ],
     [
       35888,
@@ -9461,6 +9973,14 @@
       "pork tapeworm"
     ],
     [
+      461645,
+      "Western Honeybee"
+    ],
+    [
+      161197,
+      "Buff-tailed bumblebee"
+    ],
+    [
       826261,
       "lamp shells"
     ],
@@ -9535,6 +10055,22 @@
     [
       110468,
       "common octopus"
+    ],
+    [
+      609510,
+      "Lesser twospotted octopus"
+    ],
+    [
+      609510,
+      "california two-spot octopus"
+    ],
+    [
+      616359,
+      "Chambered nautilus"
+    ],
+    [
+      616359,
+      "chambered nautilius"
     ],
     [
       666804,
@@ -9704,6 +10240,10 @@
       "LC"
     ],
     [
+      14971,
+      "VU"
+    ],
+    [
       16038,
       "LC"
     ],
@@ -9798,6 +10338,10 @@
     [
       148500,
       "VU"
+    ],
+    [
+      153563,
+      "LC"
     ],
     [
       158484,
@@ -10088,6 +10632,14 @@
       "VU"
     ],
     [
+      609510,
+      "LC"
+    ],
+    [
+      609785,
+      "VU"
+    ],
+    [
       610867,
       "LC"
     ],
@@ -10133,6 +10685,10 @@
     ],
     [
       698438,
+      "LC"
+    ],
+    [
+      708327,
       "LC"
     ],
     [
@@ -10200,6 +10756,10 @@
       "EN"
     ],
     [
+      810756,
+      "LC"
+    ],
+    [
       813025,
       "VU"
     ],
@@ -10214,6 +10774,10 @@
     [
       854968,
       "LC"
+    ],
+    [
+      857648,
+      "EN"
     ],
     [
       872567,
@@ -10306,6 +10870,10 @@
     [
       979430,
       "CR"
+    ],
+    [
+      984027,
+      "LC"
     ],
     [
       984726,
@@ -10446,6 +11014,18 @@
       26918754,
       99,
       25000
+    ],
+    [
+      14963,
+      33195795,
+      99,
+      25000
+    ],
+    [
+      14971,
+      -26836264,
+      3,
+      40000
     ],
     [
       15653,
@@ -10754,6 +11334,12 @@
       50000
     ],
     [
+      153563,
+      24875919,
+      99,
+      30000
+    ],
+    [
       154960,
       3603063,
       99,
@@ -10782,6 +11368,12 @@
       29672738,
       99,
       50000
+    ],
+    [
+      161197,
+      1999736,
+      99,
+      40000
     ],
     [
       161877,
@@ -11034,6 +11626,12 @@
       28679158,
       99,
       37500
+    ],
+    [
+      273185,
+      14002515,
+      3,
+      35000
     ],
     [
       274378,
@@ -11486,6 +12084,12 @@
       25000
     ],
     [
+      461645,
+      31920917,
+      99,
+      43077
+    ],
+    [
       462245,
       33457019,
       99,
@@ -11580,6 +12184,12 @@
       27947888,
       99,
       25000
+    ],
+    [
+      505714,
+      27690784,
+      99,
+      50000
     ],
     [
       507954,
@@ -11786,6 +12396,18 @@
       43750
     ],
     [
+      609510,
+      26913547,
+      99,
+      25000
+    ],
+    [
+      609785,
+      26790159,
+      99,
+      30000
+    ],
+    [
       610867,
       2006197,
       99,
@@ -11796,6 +12418,12 @@
       2443303,
       99,
       41667
+    ],
+    [
+      616359,
+      27779671,
+      99,
+      25000
     ],
     [
       616952,
@@ -11964,6 +12592,12 @@
       31956415,
       99,
       50000
+    ],
+    [
+      708327,
+      27736346,
+      99,
+      40000
     ],
     [
       708977,
@@ -12182,6 +12816,12 @@
       50000
     ],
     [
+      810756,
+      32356044,
+      99,
+      25000
+    ],
+    [
       811889,
       25,
       2,
@@ -12218,6 +12858,12 @@
       30000
     ],
     [
+      840650,
+      19677956,
+      99,
+      20000
+    ],
+    [
       845486,
       2004281,
       99,
@@ -12240,6 +12886,12 @@
       26848727,
       99,
       50000
+    ],
+    [
+      857648,
+      25607062,
+      99,
+      25000
     ],
     [
       866218,
@@ -12564,6 +13216,12 @@
       26843117,
       99,
       43750
+    ],
+    [
+      984027,
+      26892304,
+      99,
+      25000
     ],
     [
       984726,
@@ -13169,10 +13827,24 @@
       null
     ],
     [
+      153563,
+      "for",
+      "Marian Stamp Dawkins",
+      "by Richard Dawkins",
+      null
+    ],
+    [
       154960,
       "by",
       "Chiara Perrone",
       "For D, H and L.",
+      null
+    ],
+    [
+      161197,
+      "by",
+      "Ricardo Henriques",
+      "Santa Maria da Feira, Portugal",
       null
     ],
     [
@@ -13201,6 +13873,13 @@
       "for",
       "Leeroy Lapinskas",
       "London, UK",
+      null
+    ],
+    [
+      273185,
+      "for",
+      "Janet Wood",
+      "Yum yum",
       null
     ],
     [
@@ -13351,6 +14030,13 @@
       null
     ],
     [
+      461645,
+      "by",
+      "Ed Brims",
+      "Beekeeper-Magician",
+      null
+    ],
+    [
       468613,
       "by",
       "Kenneth Domke",
@@ -13498,6 +14184,13 @@
       null
     ],
     [
+      810756,
+      "for",
+      "Anna Kay Jahn",
+      "USA",
+      null
+    ],
+    [
       811889,
       "for",
       "Yan Wong",
@@ -13607,6 +14300,13 @@
       "for",
       "Shao Exist",
       "Amongus",
+      null
+    ],
+    [
+      7485612,
+      "for",
+      "Gina Bennett",
+      "Hope, BC > Merry Christmas",
       null
     ]
   ],
