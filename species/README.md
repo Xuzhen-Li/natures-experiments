@@ -20,6 +20,11 @@
         - [Channichthyidae](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/)
           - [Chaenocephalus](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/)
             - [Chaenocephalus aceratus](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md)
+    - [Amphibia](Animalia/Chordata/Amphibia/)
+      - [Anura](Animalia/Chordata/Amphibia/Anura/)
+        - [Dendrobatidae](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/)
+          - [Phyllobates](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/)
+            - [Phyllobates terribilis](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md)
     - [Dipneusti](Animalia/Chordata/Dipneusti/)
       - [Ceratodontiformes](Animalia/Chordata/Dipneusti/Ceratodontiformes/)
         - [Neoceratodontidae](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/)
@@ -45,6 +50,19 @@
         - [Oceaniidae](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/)
           - [Turritopsis](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/)
             - [Turritopsis dohrnii](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md)
+  - [Mollusca](Animalia/Mollusca/)
+    - [Gastropoda](Animalia/Mollusca/Gastropoda/)
+      - [Sacoglossa](Animalia/Mollusca/Gastropoda/Sacoglossa/)
+        - [Plakobranchidae](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/)
+          - [Elysia](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/)
+            - [Elysia chlorotica](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md)
+- [Fungi](Fungi/)
+  - [Basidiomycota](Fungi/Basidiomycota/)
+    - [Agaricomycetes](Fungi/Basidiomycota/Agaricomycetes/)
+      - [Agaricales](Fungi/Basidiomycota/Agaricomycetes/Agaricales/)
+        - [Amanitaceae](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/)
+          - [Amanita](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/)
+            - [Amanita phalloides](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md)
 - [Plantae](Plantae/)
   - [Tracheophyta](Plantae/Tracheophyta/)
     - [Gnetopsida](Plantae/Tracheophyta/Gnetopsida/)
@@ -53,6 +71,10 @@
           - [Welwitschia](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/)
             - [Welwitschia mirabilis](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md)
     - [Magnoliopsida](Plantae/Tracheophyta/Magnoliopsida/)
+      - [Lamiales](Plantae/Tracheophyta/Magnoliopsida/Lamiales/)
+        - [Acanthaceae](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/)
+          - [Avicennia](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/)
+            - [Avicennia marina](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md)
       - [Malpighiales](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/)
         - [Rafflesiaceae](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/)
           - [Sapria](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/)
@@ -71,3 +93,7 @@
 | 南极鳄冰鱼 | *Chaenocephalus aceratus* | 708977 | 已解经典 (`classic_solved`) | `cold_tolerance`, `cardiovascular_extreme`, `hypoxia_tolerance` | [阅读档案](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chaenocephalus-aceratus) |
 | 巨型管虫 | *Riftia pachyptila* | 954033 | 已解经典 (`classic_solved`) | `symbiosis`, `extreme_metabolism`, `hypoxia_tolerance` | [阅读档案](Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=riftia-pachyptila) |
 | 喜马拉雅寄生花 | *Sapria himalayana* | 1053599 | 已解经典 (`classic_solved`) | `genome_reduction`, `symbiosis` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sapria-himalayana) |
+| 毒鹅膏 | *Amanita phalloides* | 545199 | 已解经典 (`classic_solved`) | `secondary_metabolism` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=amanita-phalloides) |
+| 白骨壤 | *Avicennia marina* | 77591 | 已解经典 (`classic_solved`) | `salinity_tolerance`, `terrestrialization`, `extreme_metabolism` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=avicennia-marina) |
+| 金色箭毒蛙 | *Phyllobates terribilis* | 451900 | 新兴模型 (`emerging_model`) | `secondary_metabolism`, `genome_expansion` | [阅读档案](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phyllobates-terribilis) |
+| 绿叶海天牛 | *Elysia chlorotica* | 388568 | 新兴模型 (`emerging_model`) | `symbiosis`, `extreme_metabolism` | [阅读档案](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=elysia-chlorotica) |

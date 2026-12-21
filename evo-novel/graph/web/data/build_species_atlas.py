@@ -64,6 +64,10 @@ SPECIES_ORDER = (
     "chaenocephalus-aceratus",
     "riftia-pachyptila",
     "sapria-himalayana",
+    "amanita-phalloides",
+    "avicennia-marina",
+    "phyllobates-terribilis",
+    "elysia-chlorotica",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",

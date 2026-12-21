@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-21T11:57:39Z",
+  "generated_at": "2026-12-21T13:01:27Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 9,
+  "species_count": 13,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -4047,7 +4047,7 @@
           "shared_trait_zh": "两者均独立演化出在动物细胞内长期维持自养伙伴（化能细菌 vs 盗取叶绿体）供能的极端共生体制。",
           "independence_zh": "跨动物门且跨越化能自养与光合自养的趋同对照，适合检验动物免疫耐受与胞内溶酶体调控的共性规律。",
           "source_id": "S1",
-          "has_full_dossier": false
+          "has_full_dossier": true
         }
       ],
       "convergent_search_note": null,
@@ -4498,6 +4498,1121 @@
         "Sapria_himalayana"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "amanita-phalloides",
+      "sci_name": "Amanita phalloides",
+      "display_species": "Amanita phalloides",
+      "common_zh": "毒鹅膏",
+      "common_en": "Death cap",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Agaricomycetes / Agaricales / Amanitaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 67723,
+      "oz_ott": 545199,
+      "oz_name": "Amanita phalloides",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 545199（leaf 612825，俗名 The Death Cap）；鹅膏科 Amanitaceae 节点 OTT 445863 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "Fungi node 352914 age 950.0 Ma in local oz.sqlite; Amanitaceae and species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "温带阔叶林与混交林下腐殖土（外生菌根真菌）",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "靠核糖体直接编织双环八肽 α-鹅膏蕈碱，独自造成全球约九成蘑菇致死案",
+      "documentary_story": "在温带阔叶林的落叶层间，毒鹅膏撑着淡橄榄绿色的伞盖和白色菌褶，外表朴素得像普通野菇，却独自背负着全球约 90% 的蘑菇中毒致死事件。[S2] 它体内最致命的武器是双环八肽 α-鹅膏蕈碱，能精准锁死真核生物细胞核里的 RNA 聚合酶 II、切断蛋白质合成并引发急性肝肾衰竭。[S3] 令人意外的是，这类强效环肽并不是靠庞大笨重的非核糖体合成酶装配，而是由核糖体直接翻译 AMA1、PHA1 等基因编码的 34 至 35 氨基酸前体，再经脯氨酰寡肽酶切割成环；这套基因家族带有 7 至 10 氨基酸超可变毒素核心区，像一座天然的核糖体环肽组合工厂。[S1] 2023 年全基因组 CRISPR 筛选还发现，人体 N-糖基化关键酶 STT3B 是 α-鹅膏蕈碱致毒的必需帮手，临床染料吲哚菁绿（ICG）可通过抑制 STT3B 在肝类器官与小鼠体内有效解毒。[S2]",
+      "earth_context": "真菌界在本地 OneZoom 生命树中标定于约 950 Ma，但担子菌门伞菌目及鹅膏科（Amanitaceae）在本地库中缺乏精细节点年代。毒鹅膏所属剧毒鹅膏组（section Phalloidae）伴随新生代温带阔叶林外生菌根生态系繁盛至今（第四纪），其精确种级起源年代仍 [待确认]。[S1][S5]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 地下多年生菌丝体自然寿命与单次子实体存续定量统计未在本轮毒素与基因组文献中查得。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 野外孢子定殖至成熟出菇的世代周期未在本轮文献中直接测定。",
+          "source_id": "S1"
+        },
+        "reproduction": "担子菌有性繁殖，经地下菌丝体与森林乔木形成外生菌根共生并于适宜季节产生伞状子实体散播担孢子。[S1]",
+        "migration_or_dormancy": "以地下菌丝体跨季存续，借风媒担孢子及随寄主树木跨洲引种扩散（定量休眠参数 [待确认]）。[S2]",
+        "diet_or_nutrition": "外生菌根营养型，与阔叶林木根系交换碳源与矿质养分。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ribosomal_bicyclic_amanitin_family",
+          "name_zh": "核糖体编码的双环肽毒素超可变基因家族",
+          "name_en": "ribosomally synthesized bicyclic amatoxin/phallotoxin family",
+          "description_zh": "AMA1 与 PHA1 直接由核糖体翻译为 35/34 氨基酸前体并经脯氨酰寡肽酶加工成双环八肽/七肽，家族内含 7–10 氨基酸超可变毒素核心区。",
+          "value": "35/34 aa proproteins; 7-10 aa hypervariable core",
+          "unit": "aa",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        },
+        {
+          "trait_id": "rnapii_lethal_potency",
+          "name_zh": "靶向真核 RNA 聚合酶 II 的极致致死毒性",
+          "name_en": "extreme RNA polymerase II inhibition toxicity",
+          "description_zh": "含鹅膏毒肽、鬼笔毒肽与毒伞肽三类毒素，主效组分 α-鹅膏蕈碱抑制 RNA 聚合酶 II，导致全球约 90% 的蘑菇中毒死亡。",
+          "value": "~90% of mushroom-related fatalities",
+          "unit": "%",
+          "quant_status": "reported_range",
+          "source_id": "S2",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "典型伞菌子实体形态，具淡橄榄绿至黄绿色菌盖、白色离生菌褶、膜质菌环与基部杯状菌托；营养主体为与林木共生的地下菌丝网络。",
+        "physiology_zh": "在核糖体上批量合成双环肽前体并经脯氨酰寡肽酶加工成熟，积累高稳定性鹅膏毒肽与鬼笔毒肽；其 α-鹅膏蕈碱在哺乳动物肝肾细胞中依赖 STT3B 介导毒性并强力阻断 RNA 聚合酶 II。",
+        "cost_zh": "专性外生菌根生态位使其难以脱离宿主林木在纯实验室介质中稳定完成出菇生活史，制约了本体遗传育种操作。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_986918535.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 39133027,
+          "unit": "bp",
+          "note": "Wellcome Sanger 研究所 2026-07-17 发布的染色体级单倍型参考组装 gfAmaPhal2.hap1.1，总长约 39.13 Mb，锚定至 12 条染色体。",
+          "source_id": "S4"
+        },
+        "chromosome_number": 12,
+        "ploidy": "dikaryotic_haploid_resolved",
+        "sequencing_note": "Wellcome Sanger 研究所提供双单倍型组装（主参考染色体级 GCA_986918535.1，Scaffold N50 3.40 Mb，BioProject PRJEB121076；第二单倍型 GCA_986918555.1，39.71 Mb）。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/67723/dataset_report",
+        "sources": [
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_heterologous",
+        "generation_time_note": "外生菌根蘑菇难以在室内纯培养条件下闭环出菇，但 39 Mb 小基因组与 RiPP 基因模块极适合异源酵母/真菌表达与酶学体外重构。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "具备 2026 年双单倍型染色体级基因组、成熟的核糖体环肽基因识别体系及哺乳动物 CRISPR 毒理筛选框架；本体遗传转化受外生菌根培养限制。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。子实体与纯化 α-鹅膏蕈碱具极高剧毒风险，实验须遵守剧毒生物毒素安全规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Amanita muscaria",
+          "common_zh": "毒蝇鹅膏",
+          "oz_ott": 75257,
+          "oz_name": "Amanita muscaria",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属鹅膏属（Amanita）但分属不同组（section）的近缘外生菌根真菌。",
+          "trait_absent_zh": "缺乏剧毒鹅膏组（section Phalloidae）特有的 AMA1/PHA1 核糖体双环八肽毒素基因家族。",
+          "difference_zh": "同为鹅膏属外生菌根蘑菇，却走上完全不同的次生代谢路线，可直接对照定位 AMA1/PHA1 环肽基因簇的获得与扩张。",
+          "why_close_zh": "文献明确指出 AMA1/PHA1 仅存于剧毒组而缺失于属内其他组，是最精准的同属阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Agaricus bisporus",
+          "common_zh": "双孢蘑菇",
+          "oz_ott": 564405,
+          "oz_name": "Agaricus bisporus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属伞菌目（Agaricales）的经典无毒食用模式担子菌。",
+          "trait_absent_zh": "完全不合成鹅膏毒肽或鬼笔毒肽。",
+          "difference_zh": "基因组与栽培体系成熟，可作伞菌目常规次生代谢与 RNA 聚合酶 II 序列对比基线。",
+          "why_close_zh": "同目无毒对照，便于比较真菌自身 RNA 聚合酶 II 对 α-鹅膏蕈碱的敏感度差异。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Phyllobates terribilis",
+          "common_zh": "金色箭毒蛙",
+          "oz_ott": 451900,
+          "oz_name": "Phyllobates terribilis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "动物界两栖纲箭毒蛙科，与真菌界分歧极远。",
+          "shared_trait_zh": "两者均独立演化出针对核心生命靶点（RNA 聚合酶 II vs 电压门控钠通道）的极致小分子化学防御与自身免毒需求。",
+          "independence_zh": "跨真菌界与动物界的次生代谢化学防御趋同对照，适合比较「自身合成环肽」与「食源富集生物碱」两套策略。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "amanita-ribosomal-ama1-pha1",
+          "title_zh": "AMA1 / PHA1 核糖体合成双环肽与超可变毒素核心家族",
+          "genes_or_pathways": [
+            "AMA1",
+            "PHA1",
+            "prolyl oligopeptidase",
+            "MSDIN family"
+          ],
+          "summary_zh": "剧毒鹅膏属物种并非依靠非核糖体肽合成酶，而是由核糖体直接翻译 AMA1（35 aa）与 PHA1（34 aa）前体蛋白并经脯氨酰寡肽酶切割形成双环八肽/七肽；毒鹅膏基因组保有多个具 7–10 aa 超可变核心区的同源基因。",
+          "evidence_type": "comparative_genomics_and_biochemistry",
+          "doi_or_url": "https://doi.org/10.1073/pnas.0707340104",
+          "source_id": "S1",
+          "verbatim_quote": "Two genes in A. bisporigera, AMA1 and PHA1, directly encode alpha-amanitin, an amatoxin, and the related bicyclic heptapeptide phallacidin, a phallotoxin, indicating that these compounds are synthesized on ribosomes and not by nonribosomal peptide synthetases. The genomes of A. bisporigera and A. phalloides contain multiple sequences related to AMA1 and PHA1. The predicted protein products of this family of genes are characterized by a hypervariable \"toxin\" region capable of encoding a wide variety of peptides of 7-10 amino acids flanked by conserved sequences."
+        },
+        {
+          "mechanism_id": "amanita-stt3b-icg-antidote",
+          "title_zh": "STT3B 介导 α-鹅膏蕈碱细胞毒性及 ICG 靶向解毒",
+          "genes_or_pathways": [
+            "RNA polymerase II",
+            "STT3B",
+            "N-glycan biosynthesis",
+            "indocyanine green"
+          ],
+          "summary_zh": "全基因组 CRISPR 筛选结合肝类器官与小鼠活体验证表明，N-糖基化通路关键组分 STT3B 是 α-鹅膏蕈碱致毒所必需，而临床分子吲哚菁绿（ICG）作为 STT3B 抑制剂可显著阻断毒杀并提高存活率。",
+          "evidence_type": "functional_screen_and_in_vivo",
+          "doi_or_url": "https://doi.org/10.1038/s41467-023-37714-3",
+          "source_id": "S2",
+          "verbatim_quote": "By combining a genome-wide CRISPR screen with an in silico drug screening and in vivo functional validation, we discover that N-glycan biosynthesis pathway and its key component, STT3B, play a crucial role in α-amanitin toxicity and that ICG is a STT3B inhibitor. Furthermore, we demonstrate that ICG is effective in blocking the toxic effect of α-amanitin in cells, liver organoids, and male mice, resulting in an overall increase in animal survival."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "amanita-ripp-combinatorial-catalog",
+          "question_zh": "[推测] 2026 年毒鹅膏 12 条染色体参考基因组中，全部 AMA1/PHA1 超可变同源基因编码了多少种尚未表征的天然环肽，其中哪些能作为低脱靶毒性的新型环肽药用骨架？",
+          "why_tractable_zh": "39 Mb 染色体级双单倍型基因组（GCA_986918535.1）已公开，对照同属阴性毒蝇鹅膏（OTT 75257）可批量提取全部超可变核心序列并在酵母中异源重构筛选。",
+          "negative_ott": 75257,
+          "convergent_ott": 451900,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        },
+        {
+          "puzzle_id": "amanita-self-resistance-rnapii",
+          "question_zh": "[推测] 毒鹅膏在高产 α-鹅膏蕈碱期间，避免自身 RNA 聚合酶 II 遭毒杀的主导机制是聚合酶结合口袋突变，还是液泡区隔化外排？",
+          "why_tractable_zh": "将毒鹅膏 12 条染色体基因组中的 RNA 聚合酶 II 催化亚基序列与双孢蘑菇（OTT 564405）及毒蝇鹅膏（OTT 75257）逐位比对并做体外转录抑制实验即可直接拆解。",
+          "negative_ott": 564405,
+          "convergent_ott": 451900,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Hallen HE, Luo H, Scott-Craig JS, Walton JD (2007). Gene family encoding the major toxins of lethal Amanita mushrooms. PNAS. PMID: 18025465.",
+          "url": "https://doi.org/10.1073/pnas.0707340104"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wang B, Wan AH, Xu Y et al. (2023). Identification of indocyanine green as a STT3B inhibitor against mushroom α-amanitin cytotoxicity. Nature Communications. PMID: 37193694.",
+          "url": "https://doi.org/10.1038/s41467-023-37714-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Garcia J, Costa VM, Carvalho A et al. (2015). Amanita phalloides poisoning: Mechanisms of toxicity and treatment. Food and Chemical Toxicology. PMID: 26375431.",
+          "url": "https://doi.org/10.1016/j.fct.2015.09.008"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Amanita phalloides (TaxID 67723): GCA_986918535.1 (gfAmaPhal2.hap1.1, 39,133,027 bp, 12 chromosomes, Scaffold N50 3,401,653 bp, BioProject PRJEB121076, Wellcome Sanger Institute).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/67723/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 612825, OTT 545199, Amanitaceae node 445863, Fungi node 352914 age 950.0 Ma) & GBIF Backbone usageKey 5240325.",
+          "url": "https://www.gbif.org/species/5240325"
+        }
+      ],
+      "pending_notes": [
+        "地下菌丝体自然最大寿命与世代周期实测值 [待确认]",
+        "IUCN 红色名录等级与 CITES 附录状态 [待确认]",
+        "剧毒鹅膏组（section Phalloidae）精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Agaricomycetes",
+        "Agaricales",
+        "Amanitaceae",
+        "Amanita",
+        "Amanita_phalloides"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "avicennia-marina",
+      "sci_name": "Avicennia marina",
+      "display_species": "Avicennia marina",
+      "common_zh": "白骨壤",
+      "common_en": "Gray mangrove",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Lamiales / Acanthaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 82927,
+      "oz_ott": 77591,
+      "oz_name": "Avicennia marina",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 77591（leaf 526213，俗名 white mangrove，IUCN LC）；爵床科 Acanthaceae 节点 OTT 504642 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S3",
+      "origin_quote": "The gray mangrove [Avicennia marina (Forsk.) Vierh.] is the most widely distributed mangrove species, ranging throughout the Indo-West Pacific.",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "印度洋—西太平洋热带至温带潮间带高盐滨海滩涂与红树林湿地",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "扎根在海水天天淹没的潮间带滩涂，靠叶面数以万计的盐腺把钠离子泵出体外结晶",
+      "documentary_story": "对绝大多数陆生开花植物来说，海水浇灌几乎等同于立刻枯死，但纵贯印度洋至西太平洋海岸的白骨壤，却把天天受潮水浸泡的高盐滩涂变成了自己的家园。[S1][S3] 盐度梯度实验显示了一个反直觉的现象：在 200 mM 氯化钠的中度盐水中，白骨壤幼苗的干重与光合能力反而高于淡水组；即便盐度升至 400 mM，根部钠离子不断累积，叶片里的钠含量却仍被稳稳压在恒定水平，叶面则析出一层晶莹盐粒。[S1] 秘密藏在叶上表皮密布的多细胞盐腺里：富含线粒体的分泌细胞同步上调 SOS1、NHX1 钠氢逆向转运蛋白、质子泵和钾通道，并关闭钠内流通道 HKT1，日夜不停地向外泵盐——且夜间泌盐效率显著高于白昼。直到长期超盐胁迫使盐腺密度下降 47%、白昼泌盐下跌 33%，这套精密的植物脱盐泵才显露出它的生理边界。[S1][S2]",
+      "earth_context": "白骨壤属于被子植物唇形目爵床科，是从陆生祖先独立二次适应海陆交界潮间带的代表性红树林谱系，现今分布横跨整个印度洋—西太平洋海岸直至阿拉伯湾极端高热高盐边缘（第四纪）。本地 OneZoom 生命树中爵床科节点未标注年代，其精确种级起源年代仍 [待确认]。[S3][S5]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 成年红树乔木在自然滩涂的最大寿限实测值未在本轮文献中查得。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 从胎生繁殖体定殖到首次开花结实的世代周期未在本轮文献中直接核验。",
+          "source_id": "S2"
+        },
+        "reproduction": "滨海潮间带木本红树植物，具适应海流传播的繁殖体与跨地理种群局域分化（定量结实率 [待确认]）。[S3]",
+        "migration_or_dormancy": "固着生长于潮汐湿地，借海流传播繁殖体跨印度洋—西太平洋扩散；夜间泌盐节律显著高于白昼。[S2][S3]",
+        "diet_or_nutrition": "光合自养红树乔木，在 200 mM NaCl 下光合指标反而高于无盐对照，至 600 mM NaCl 时光系统 II 效率明显受损。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "salt_gland_400mm_homeostasis",
+          "name_zh": "叶面盐腺维持 400 mM NaCl 钠稳态",
+          "name_en": "leaf salt-gland sodium homeostasis up to 400 mM NaCl",
+          "description_zh": "200 mM NaCl 促进生长，400 mM NaCl 下盐腺钠外排达峰值并维持叶片钠含量恒定，叶表皮结晶排盐。",
+          "value": "optimal <=200 mM; stable leaf Na+ up to 400 mM NaCl",
+          "unit": "mM NaCl",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "salinity_tolerance"
+          ]
+        },
+        {
+          "trait_id": "hypersalinity_gland_plasticity",
+          "name_zh": "长期超盐下的盐腺密度下调与夜间泌盐高峰",
+          "name_en": "hypersalinity gland plasticity and nocturnal salt secretion peak",
+          "description_zh": "野外超盐生境成树盐腺密度较海水点位下降 47%、白昼泌盐下降 33%，且两类生境均表现为夜间泌盐高于白昼。",
+          "value": "-47% gland frequency; -33% daytime secretion",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "salinity_tolerance",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "潮间带木本乔木/灌木，叶片上表皮密布由分泌细胞与柄细胞构成的多细胞盐腺，胞内原生质致密、富含线粒体与胞间连丝；长期超盐下叶片变小变厚、角质层增厚且盐腺下陷。",
+        "physiology_zh": "在 400 mM NaCl 下通过协同上调 SOS1、NHX1、AHA1、VHA-c1、AKT1、HAK5、GORK 并下调 HKT1 主动向叶面泌盐，且夜间泌盐高于白昼；至 600 mM NaCl 时出现叶绿体类囊体肿胀与 Fv/Fm 下降。",
+        "cost_zh": "高耗能主动排盐需投入密集线粒体供能，长期超盐导致盐腺退化、气孔导度与 CO2 同化率全面下降。",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_019155195.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 456608395,
+          "unit": "bp",
+          "note": "NCBI 染色体级参考组装 amgenome_v1.0 总长约 456.61 Mb（31 条染色体，Scaffold N50 14.58 Mb）；同期 NYU Abu Dhabi Hi-C 组装 GCA_013168755.1 为 456.52 Mb（32 条骨架，45,032 基因，BUSCO 96.7%）。",
+          "source_id": "S4"
+        },
+        "chromosome_number": 31,
+        "ploidy": "[待确认]",
+        "sequencing_note": "已公开两套独立染色体级参考基因组（GCA_019155195.1 / PRJNA392013 与 GCA_013168755.1 / PRJNA629068），注释 45,032 个蛋白编码基因，并配套阿拉伯湾重测序局域适应数据；31 vs 32 条染色体骨架核型差异 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/82927/dataset_report",
+        "sources": [
+          "S3",
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "greenhouse_and_field",
+        "generation_time_note": "木本乔木跨代育种周期较长，但幼苗极易在温室盐度梯度下开展生理、电镜、非损伤离子流微测（NMT）与表皮转录组实验。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "拥有两套染色体级参考基因组、45,032 基因高质量注释、多盐度表皮 qPCR/转录组与群体 FST 扫描体系；稳定遗传转化尚待完善。",
+        "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。滨海红树林湿地采样须遵守当地海岸带湿地保护规定。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Sesamum indicum",
+          "common_zh": "芝麻",
+          "oz_ott": 504628,
+          "oz_name": "Sesamum indicum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属唇形目（Lamiales）的经典陆生甜土作物。",
+          "trait_absent_zh": "缺乏叶面多细胞泌盐腺，无法在 200–400 mM NaCl 海水盐度下维持正常生长与叶片钠稳态。",
+          "difference_zh": "同目陆生对照拥有成熟基因组，适合剥离唇形目共祖基因背景、精准定位白骨壤盐腺发育与排盐基因扩张。",
+          "why_close_zh": "同属唇形目且基因组资源最成熟的甜土阴性对照。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Rhizophora mangle",
+          "common_zh": "红海榄",
+          "oz_ott": 81500,
+          "oz_name": "Rhizophora mangle",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "金虎尾目红树科（Rhizophoraceae）真红树植物，与唇形目白骨壤独立演化出潮间带耐盐能力。",
+          "shared_trait_zh": "同样在每日被海水淹没的高盐缺氧潮间带滩涂成林。",
+          "independence_zh": "跨被子植物大目独立入侵潮间带的经典红树趋同对照，适合比较「叶面盐腺排盐」与「根系拒盐」两条演化路线。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Dunaliella salina",
+          "common_zh": "杜氏盐藻",
+          "oz_ott": 347103,
+          "oz_name": "Dunaliella salina",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "绿藻门单细胞极端嗜盐藻类，与被子植物白骨壤分歧久远。",
+          "shared_trait_zh": "均能在高盐渗透胁迫下维持光合机构正常运转。",
+          "independence_zh": "跨单细胞绿藻与多细胞木本植物对照「胞内渗透调节」与「多细胞盐腺主动外排」的边界。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "avicennia-salt-gland-transporters",
+          "title_zh": "盐腺表皮协同上调 SOS1/NHX1/质子泵并下调 HKT1 主动泌盐",
+          "genes_or_pathways": [
+            "SOS1",
+            "NHX1",
+            "AHA1",
+            "VHA-c1",
+            "AKT1",
+            "HAK5",
+            "GORK",
+            "HKT1"
+          ],
+          "summary_zh": "在 400 mM NaCl 处理下，白骨壤富含盐腺的叶上表皮上调 Na+/H+ 逆向转运体（SOS1、NHX1）、H+-ATP 酶（AHA1、VHA-c1）与 K+ 通道（AKT1、HAK5、GORK），同时下调 Na+ 内流转运体 HKT1，维持叶片钠离子稳态。",
+          "evidence_type": "physiological_and_expression",
+          "doi_or_url": "https://doi.org/10.1093/treephys/tpad002",
+          "source_id": "S1",
+          "verbatim_quote": "Further real-time quantitative PCR analysis indicated that the expression of Na+/H+ antiporter (SOS1 and NHX1), H+-ATPase (AHA1 and VHA-c1) and K+ channel (AKT1, HAK5 and GORK) were up-regulated, and only the only Na+ inward transporter (HKT1) was down-regulated in the salt glands enriched adaxial epidermis of the leaves under 400 mM NaCl treatment."
+        },
+        {
+          "mechanism_id": "avicennia-hypersalinity-ceiling",
+          "title_zh": "长期超盐导致的盐腺密度缩减与昼夜泌盐节律",
+          "genes_or_pathways": [
+            "salt gland ultrastructure",
+            "nocturnal salt secretion"
+          ],
+          "summary_zh": "野外对比显示长期超盐生境成树盐腺频率较常规海水点位降低 47%、白昼泌盐降低 33%，且胞内线粒体与核糖体减少；但在两类生境下夜间泌盐均高于白昼。",
+          "evidence_type": "field_ecophysiology",
+          "doi_or_url": "https://doi.org/10.1111/ppl.70105",
+          "source_id": "S2",
+          "verbatim_quote": "In the hypersalinity site, salt gland frequency was 47% lower than that at seawater conditions. In the hypersalinity site, salt secretion during the day was lower than that in the seawater site by 33% (p < 0.05), while there were no differences in night secretion. In both sites, salt secretion was higher at night and lower during the day."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "avicennia-salt-gland-cell-fate",
+          "question_zh": "[推测] 白骨壤叶表皮发育出多细胞泌盐腺的细胞命运开关，是否改写了陆生唇形目祖先（如芝麻）的表皮毛分化转录网络？",
+          "why_tractable_zh": "白骨壤已有两套高质量染色体级基因组与 45,032 基因注释，温室幼苗取材方便，与芝麻（OTT 504628）做叶原基单细胞转录组对照即可直接锁定盐腺特异发育调控因子。",
+          "negative_ott": 504628,
+          "convergent_ott": 81500,
+          "problem_tags": [
+            "salinity_tolerance",
+            "terrestrialization"
+          ]
+        },
+        {
+          "puzzle_id": "avicennia-nocturnal-secretion-clock",
+          "question_zh": "[推测] 白骨壤夜间泌盐显著高于白昼的节律，是由内源生物钟主动驱动 SOS1/AHA1 表达，还是对昼夜蒸腾水势差的被动响应？",
+          "why_tractable_zh": "可在人工光暗翻转气候室下对 200–400 mM NaCl 幼苗进行昼夜连续离子流微测与表皮时序转录组采样，直接拆解生物钟与水势贡献。",
+          "negative_ott": 504628,
+          "convergent_ott": 347103,
+          "problem_tags": [
+            "salinity_tolerance",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "salinity_tolerance",
+        "terrestrialization",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Guo Z, Wei MY, Zhong YH et al. (2023). Leaf sodium homeostasis controlled by salt gland is associated with salt tolerance in mangrove plant Avicennia marina. Tree Physiology. PMID: 36611000.",
+          "url": "https://doi.org/10.1093/treephys/tpad002"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Naidoo G (2025). Salt secretion in the mangrove Avicennia marina: effects of hypersalinity. Physiologia Plantarum. PMID: 39916489.",
+          "url": "https://doi.org/10.1111/ppl.70105"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Friis G, Vizueta J, Smith EG et al. (2021). A high-quality genome assembly and annotation of the gray mangrove, Avicennia marina. G3 (Bethesda). PMID: 33561229.",
+          "url": "https://doi.org/10.1093/g3journal/jkaa025"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Avicennia marina (TaxID 82927): GCA_019155195.1 (amgenome_v1.0, 456,608,395 bp, 31 chromosomes, PRJNA392013) and GCA_013168755.1 (456,519,704 bp, 32 chromosomes, PRJNA629068).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/82927/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 526213, OTT 77591, IUCN LC, Acanthaceae node 504642) & GBIF Backbone usageKey 2925403.",
+          "url": "https://www.gbif.org/species/2925403"
+        }
+      ],
+      "pending_notes": [
+        "自然野生群体最大寿命与平均世代时间实测值 [待确认]",
+        "两套染色体级组装 31 vs 32 条骨架对应的精确二倍体核型与古多倍化史 [待确认]",
+        "种级精确起源年代与 CITES 附录等级 [待确认]"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Lamiales",
+        "Acanthaceae",
+        "Avicennia",
+        "Avicennia_marina"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "phyllobates-terribilis",
+      "sci_name": "Phyllobates terribilis",
+      "display_species": "Phyllobates terribilis",
+      "common_zh": "金色箭毒蛙",
+      "common_en": "Golden poison frog",
+      "kingdom_or_clade": "Animalia / Chordata / Amphibia / Anura / Dendrobatidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 111132,
+      "oz_ott": 451900,
+      "oz_name": "Phyllobates terribilis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 451900（leaf 884579，IUCN EN）；两栖纲 Amphibia 节点 544595 估计年代 310.0 Ma，箭毒蛙科 Dendrobatidae 节点 581837 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "Amphibia node 544595 age 310.0 Ma in local oz.sqlite; Dendrobatidae and species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "哥伦比亚太平洋沿岸低地湿热热带雨林林下地面",
+      "iucn_status": "EN",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "皮肤蓄满致命箭毒蛙毒素，圈养无毒子代却天生免毒——钠通道突变还是「毒素海绵」悬而未决",
+      "documentary_story": "在哥伦比亚潮湿的热带雨林地面，通体亮如纯金的金色箭毒蛙毫不避讳掠食者的目光。野生个体皮肤里蓄积着自然界最凶险的甾体生物碱之一——箭毒蛙毒素（BTX），即便离开雨林圈养长达 6 年，它的毒性依然至少是同属其他吹箭用毒蛙的 5 倍；而人工繁殖的 F1 子代皮肤里却完全测不出 BTX，说明毒素来自雨林食谱富集。[S1] 耐人寻味的是，这些天生无毒的圈养子蛙同样对 BTX 百毒不侵。[S1] BTX 会强行撬开神经与肌肉的电压门控钠通道；2017 年研究在大鼠钠通道引入 N1584T 突变复现了完全抗性，但 2021 年研究却发现该变异并不存在于真实箭毒蛙通道中，且带有敏感通道的圈养蛙依然耐毒，指出真正护身的可能是类似 saxiphilin 的「毒素海绵」蛋白。[S2][S3] 随着 2024 年底 10.57 Gb 参考基因组发布，这场动物自抗性悬案正迎来正面破局。[S5]",
+      "earth_context": "两栖纲在本地 OneZoom 生命树中标定于约 310 Ma，箭毒蛙科（Dendrobatidae）则伴随新生代南美热带雨林生态系辐射演化出高度多样的警戒色与食源生物碱化学防御，现生金色箭毒蛙狭域分布于哥伦比亚雨林（第四纪，IUCN EN）。其种级精确分歧年代仍 [待确认]。[S4][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 野生个体在人工圈养下已记录存活至少 6 年以上，但自然最大寿命实测上限未在本轮文献中查得。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 野生种群平均世代时间未在本轮文献中直接核验。",
+          "source_id": "S1"
+        },
+        "reproduction": "雨林陆栖有尾/无尾繁殖习性，人工环境下可稳定产出 F1 代无毒子蛙（野外窝卵数与护卵细节 [待确认]）。[S1]",
+        "migration_or_dormancy": "定居热带雨林湿润林下地面，无长距离季节迁徙。[S1]",
+        "diet_or_nutrition": "捕食雨林小型节肢动物并从中选择性富集甾体生物碱 BTX 储存于皮肤腺体；人工常规食谱饲喂的子代不产生 BTX。[S1][S4]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "dietary_btx_sequestration",
+          "name_zh": "高浓度食源箭毒蛙毒素（BTX）皮肤富集",
+          "name_en": "extreme dietary batrachotoxin skin sequestration",
+          "description_zh": "野生个体皮肤储存极高水平 BTX，即使圈养 6 年后毒性仍至少为其他吹箭用 Phyllobates 物种的 5 倍，但圈养 F1 子代检测不到 BTX。",
+          "value": ">=5x more toxic than other Phyllobates even after 6 yr captivity",
+          "unit": "fold",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        },
+        {
+          "trait_id": "innate_btx_autoresistance",
+          "name_zh": "先天遗传的箭毒蛙毒素自抗性（机制争议中）",
+          "name_en": "innate batrachotoxin autoresistance (mechanism under active debate)",
+          "description_zh": "野生带毒个体与无毒圈养 F1 个体的神经肌肉均天生耐受 BTX；学界对主导机制究竟是 NaV 通道突变还是「毒素海绵」隔离蛋白仍存在直接争议。",
+          "value": "resistant to BTX even in toxin-free F1",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S3",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        },
+        {
+          "trait_id": "large_10gb_amphibian_genome",
+          "name_zh": "10.57 Gb 大尺度两栖类基因组",
+          "name_en": "10.57 Gb large amphibian genome",
+          "description_zh": "2024 年底发布的 RefSeq 参考组装长达 10.57 Gb、Scaffold N50 达 657.08 Mb，远大于经典模式种热带爪蟾。",
+          "value": "10.57 Gb (Scaffold N50 657.08 Mb)",
+          "unit": "Gb",
+          "quant_status": "measured",
+          "source_id": "S5",
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "通体明黄色警戒色的小型陆栖无尾两栖动物，皮肤颗粒腺高度特化以长期富集并分泌甾体生物碱。",
+        "physiology_zh": "神经与肌肉对极高致死率钠通道激活剂 BTX 具先天耐受，却对自然不接触的藜芦碱等激活剂保持敏感；2021 年证据显示其耐毒能力不能单纯由 DIVS6 N→T 突变解释，可能依托高亲和力毒素结合「海绵」蛋白隔离游离毒素。",
+        "cost_zh": "防御毒素完全依赖雨林特定节肢动物食源，离开原生地即丧失新毒补给；狭域分布使其极易受热带雨林砍伐威胁（IUCN EN）。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_046119375.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 10565289555,
+          "unit": "bp",
+          "note": "密歇根大学于 2024-12-17 发布的 RefSeq 参考组装 ASM4611937v1，总长约 10.57 Gb，Scaffold N50 高达 657.08 Mb。",
+          "source_id": "S5"
+        },
+        "chromosome_number": null,
+        "ploidy": "diploid",
+        "sequencing_note": "高质量长读长 RefSeq 组装 GCF_046119375.1（Contig N50 12.57 Mb，Scaffold N50 657.08 Mb，BioProject PRJNA1073876）；染色体精确锚定数目 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/111132/dataset_report",
+        "sources": [
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "zoo_or_botanic",
+        "generation_time_note": "人工圈养群可稳定产出无毒 F1 代供安全取材，但野生居群濒危（IUCN EN），尚无成熟本体基因编辑品系。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已拥有 2024 年 10.57 Gb 高连续度 RefSeq 参考基因组及成熟的异源钠通道/毒素结合蛋白电生理验证平台（HEK293t / 爪蟾卵母细胞）。",
+        "ethics_or_permit": "IUCN 濒危（EN）；CITES 附录级别 [待确认]。实验取材须使用合法人工繁育群并遵守两栖类伦理与濒危物种许可。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Xenopus tropicalis",
+          "common_zh": "热带爪蟾",
+          "oz_ott": 940184,
+          "oz_name": "Xenopus tropicalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属两栖纲无尾目的核心发育与遗传学模式种。",
+          "trait_absent_zh": "不富集食源生物碱毒素、缺乏 BTX 先天自抗性，且基因组紧凑（约 1.7 Gb）。",
+          "difference_zh": "基因注释、CRISPR 工具与卵母细胞电生理体系最完善，是筛选箭毒蛙毒素海绵蛋白与对比 10.57 Gb 基因组扩张的理想近缘阴性对照。",
+          "why_close_zh": "两栖纲无尾目中功能验证与基因组比对最便利的基线阴性对照。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Rana temporaria",
+          "common_zh": "林蛙",
+          "oz_ott": 14718,
+          "oz_name": "Rana temporaria",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属无尾目新蛙亚目的常规陆栖无毒蛙类。",
+          "trait_absent_zh": "缺乏 BTX 富集与钠通道毒素自抗性。",
+          "difference_zh": "亲缘更近于箭毒蛙的新蛙亚目对照，可进一步收窄候选自抗性基因范围。",
+          "why_close_zh": "新蛙亚目内高质量参考基因组对照，用于排除早期无尾目分歧背景。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Takifugu rubripes",
+          "common_zh": "红鳍东方鲀",
+          "oz_ott": 65341,
+          "oz_name": "Takifugu rubripes",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "辐鳍鱼纲鲀形目海鱼，与两栖纲箭毒蛙分歧久远。",
+          "shared_trait_zh": "均在皮肤/体内蓄积强效电压门控钠通道神经毒素（TTX vs BTX）并演化出自身抗毒机制。",
+          "independence_zh": "跨鱼类与两栖类对照「钠通道直接突变自抗性（河豚 TTX）」与「潜在毒素海绵隔离机制（箭毒蛙 BTX）」两条不同演化路线。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Amanita phalloides",
+          "common_zh": "毒鹅膏",
+          "oz_ott": 545199,
+          "oz_name": "Amanita phalloides",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "真菌界担子菌门剧毒蘑菇，跨界对照。",
+          "shared_trait_zh": "同样依赖极致致死率小分子毒素作为核心生态化学防御。",
+          "independence_zh": "对比真菌核糖体从头合成环肽毒素与动物食源富集生物碱毒素的演化与自保差异。",
+          "source_id": "S4",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "terribilis-nav14-vs-toxin-sponge-debate",
+          "title_zh": "BTX 自抗性的两大竞争假说：Nav1.4 N1584T 突变 vs 「毒素海绵」隔离蛋白",
+          "genes_or_pathways": [
+            "Nav1.4 (N1584T)",
+            "NaV DIVS6",
+            "saxiphilin-like toxin sponge"
+          ],
+          "summary_zh": "2017 年 PNAS 证明在大鼠 Nav1.4 引入 N1584T 单点突变可抵抗 5 µM BTX；但 2021 年 JGP 复核发现真实箭毒蛙与毒鸟通道并不携带该变异，而具备敏感通道的圈养蛙仍耐受 BTX/STX，提示类似 saxiphilin 的毒素隔离蛋白可能是真正核心（因果机制尚未闭合）。",
+          "evidence_type": "electrophysiology_and_comparative_debate",
+          "doi_or_url": "https://doi.org/10.1085/jgp.202112872",
+          "source_id": "S3",
+          "verbatim_quote": "Here, we show that this variant is absent from Pitohui and poison frog NaVs, incurs a strong cost compromising channel function, and fails to produce BTX-resistant channels in poison frog NaVs. Taken together, our data contradict the hypothesis that BTX autoresistance is rooted in the DIVS6 N→T mutation, challenge the idea that ion channel mutations are a primary driver of toxin resistance, and suggest the possibility that toxin sequestration mechanisms may be key for protecting poisonous species from the action of small-molecule toxins."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "terribilis-identify-btx-sponge-protein",
+          "question_zh": "[推测] 在 2024 年 10.57 Gb RefSeq 参考基因组（GCF_046119375.1）中，究竟哪一个循环或皮肤腺体表达的高亲和力结合蛋白承担了 BTX「毒素海绵」与安全转运角色？",
+          "why_tractable_zh": "可结合无毒 F1 圈养个体的肝脏/血浆/皮肤转录组与蛋白组，对照热带爪蟾（OTT 940184）筛选特异扩张的转铁蛋白样/saxiphilin 同源家族并做体外 BTX 结合与电生理拯救测定。",
+          "negative_ott": 940184,
+          "convergent_ott": 65341,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        },
+        {
+          "puzzle_id": "terribilis-10gb-genome-expansion",
+          "question_zh": "[推测] 金色箭毒蛙 10.57 Gb 基因组相比热带爪蟾（约 1.7 Gb）膨胀逾 6 倍，哪些转座元件主导了这次扩张，又是否顺带扩增了生物碱解毒与警戒色基因家族？",
+          "why_tractable_zh": "借助高连续度（Scaffold N50 657 Mb）参考基因组 GCF_046119375.1 与热带爪蟾、林蛙做重复序列与基因家族拷贝数直比即可直接评估。",
+          "negative_ott": 940184,
+          "convergent_ott": 65341,
+          "problem_tags": [
+            "genome_expansion",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "genome_expansion"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Daly JW, Myers CW, Warnick JE, Albuquerque EX (1980). Levels of batrachotoxin and lack of sensitivity to its action in poison-dart frogs (Phyllobates). Science. PMID: 6246586.",
+          "url": "https://doi.org/10.1126/science.6246586"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wang SY, Wang GK (2017). Single rat muscle Na+ channel mutation confers batrachotoxin autoresistance found in poison-dart frog Phyllobates terribilis. PNAS. PMID: 28874544.",
+          "url": "https://doi.org/10.1073/pnas.1707873114"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Abderemane-Ali F, Rossen ND, Kobiela ME et al. (2021). Evidence that toxin resistance in poison birds and frogs is not rooted in sodium channel mutations and may rely on \"toxin sponge\" proteins. Journal of General Physiology. PMID: 34351379.",
+          "url": "https://doi.org/10.1085/jgp.202112872"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Dos Santos Arraes DR, Rodrigues ABL, Sanches PR et al. (2024). Bioactive alkaloids from the venom of Dendrobatoidea Cope, 1865: a scoping review. J Toxicol Environ Health B Crit Rev. PMID: 37889647.",
+          "url": "https://doi.org/10.1080/10937404.2023.2270408"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Phyllobates terribilis (TaxID 111132): GCF_046119375.1 (ASM4611937v1, 10,565,289,555 bp, Scaffold N50 657,084,709 bp, BioProject PRJNA1073876, University of Michigan).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/111132/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 884579, OTT 451900, IUCN EN, Amphibia node 544595 age 310.0 Ma) & GBIF Backbone usageKey 5218020.",
+          "url": "https://www.gbif.org/species/5218020"
+        }
+      ],
+      "pending_notes": [
+        "2024 年 RefSeq 参考组装 GCF_046119375.1 对应的染色体精确锚定数 [待确认]",
+        "野外最大自然寿命、平均世代时间与 BTX 确切野外节肢动物食源 [待确认]",
+        "CITES 附录等级与种级精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Amphibia",
+        "Anura",
+        "Dendrobatidae",
+        "Phyllobates",
+        "Phyllobates_terribilis"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "elysia-chlorotica",
+      "sci_name": "Elysia chlorotica",
+      "display_species": "Elysia chlorotica",
+      "common_zh": "绿叶海天牛",
+      "common_en": "Eastern emerald elysia",
+      "kingdom_or_clade": "Animalia / Mollusca / Gastropoda / Sacoglossa / Plakobranchidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 188477,
+      "oz_ott": 388568,
+      "oz_name": "Elysia chlorotica",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 388568（leaf 1020048，俗名 eastern emerald elysia）；扁海天牛科 Plakobranchidae 节点 322152 与囊舌目 Sacoglossa 节点 322155 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "Plakobranchidae node 322152 and Sacoglossa node 322155 have no node age in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene"
+      ],
+      "habitat_biome": "北美大西洋沿岸浅海潮间带盐沼（与黄藻 Vaucheria litorea 共存）",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "吞下藻类却专挑叶绿体偷藏进细胞里晒太阳，不靠生殖系水平基因转移也能光合存活一整年",
+      "documentary_story": "在美国大西洋沿岸的盐沼浅水里，绿叶海天牛展开两侧宽阔的翠绿疣足，宛如一片漂在水中的嫩叶。幼体刚孵化时并不绿，必须先吸食黄藻 Vaucheria litorea 的细胞汁液，消化掉藻类细胞核，唯独把完好的叶绿体（盗质体）完整收进自己消化盲囊的上皮细胞里。[S2][S3] 一旦完成进货，它就能彻底停食，只靠阳光和空气里的二氧化碳进行光合作用，一路撑过长达 10 至 12 个月——几乎覆盖它约 10 个月的整个生命。[S1][S3] 棘手的是，叶绿体自身基因组远不够用，正常运转需要 90% 以上由细胞核供应的蛋白，而海天牛体内没有藻类细胞核。[S4] 早期研究曾怀疑海天牛把藻类核基因 psbO 整合进了基因组，但 2013 年对虫卵生殖系 DNA 的全基因组测序否决了生殖系水平基因转移假说；2019 年 557 Mb 参考基因组公布后，如何让孤儿叶绿体在动物细胞里工作一整年仍是激动人心的未解前沿。[S1][S2]",
+      "earth_context": "绿叶海天牛隶属软体动物门腹足纲囊舌目扁海天牛科（Plakobranchidae），在新生代海洋吸食藻类腹足类中演化出最极端的长效盗质体体制，现生种群分布于北美大西洋沿岸盐沼至今（第四纪）。本地 OneZoom 生命树中该科及软体动物门节点未提供年代，种级精确起源年代仍 [待确认]。[S1][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "measured",
+          "value": "~10-12",
+          "unit": "months",
+          "note": "报道完整自然寿命约 10 个月，实验室无食仅光照条件下靠光合作用可存活长达 12 个月。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "reported_range",
+          "value": "~1",
+          "unit": "years",
+          "note": "一年生生活史，每代约 10 个月完成发育、盗质体光合维持与繁殖。",
+          "source_id": "S3"
+        },
+        "reproduction": "产卵繁殖，盗质体不经虫卵垂直遗传，每代幼体必须重新取食黄藻 Vaucheria litorea 获取叶绿体方能完成发育。[S2][S3]",
+        "migration_or_dormancy": "栖息于潮间带浅海盐沼，无长距离迁徙；获得叶绿体后可进入长达数月至一年的免进食光合维持态。[S1]",
+        "diet_or_nutrition": "幼体专性吸食黄藻 Vaucheria litorea 获取叶绿体，成体可仅靠光能与 CO2 固定完成几乎全部碳能补给。[S3]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "year_long_kleptoplasty",
+          "name_zh": "长达 10–12 个月的无核叶绿体功能维持",
+          "name_en": "10-12 month nucleus-free kleptoplast photosynthesis",
+          "description_zh": "从黄藻 Vaucheria litorea 窃取不含细胞核的叶绿体并胞内保存于消化盲囊，在无额外进食下仅凭光照存活长达 12 个月。",
+          "value": "up to 12 months without food",
+          "unit": "months",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "germline_hgt_free_plastid_persistence",
+          "name_zh": "无生殖系水平基因转移的跨界细胞器庇护",
+          "name_en": "germline-HGT-independent foreign organelle maintenance",
+          "description_zh": "卵 DNA 全基因组测序证实海天牛生殖系中不含藻类核基因 HGT，却仍能维持缺乏 >90% 核编码蛋白供应的外来叶绿体长期运转。",
+          "value": "no germline algal HGT detected",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S2",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身体两侧延展为宽大翠绿的叶状疣足，内部遍布高度分枝的消化盲囊，盲囊上皮细胞直接包裹并密集陈列窃取而来的藻类叶绿体。",
+        "physiology_zh": "盗质体在无藻类细胞核、不分裂且不遗传给虫卵的前提下，于动物胞内持续开展放氧光合作用并固定碳源长达 10–12 个月；期间仍有新蛋白合成，但宿主卵 DNA 基因组不含藻类核基因水平转移。",
+        "cost_zh": "幼体发育严格绑定单一黄藻猎物 Vaucheria litorea，无法将叶绿体垂直传给后代，且整代成体寿命受限于盗质体功能上限（约 10–12 个月）。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_003991915.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 557480303,
+          "unit": "bp",
+          "note": "BGI 发布的 Illumina + PacBio 混合参考组装 ElyChl2.0，总长约 557.5 Mb，9,989 条骨架，Scaffold N50 442 kb，注释 24,980 个蛋白编码基因，BUSCO 93.3%。",
+          "source_id": "S1"
+        },
+        "chromosome_number": null,
+        "ploidy": "diploid",
+        "sequencing_note": "参考组装 GCA_003991915.1（ElyChl2.0，BioProject PRJNA484060）含 176 Mb（32.6%）重复序列与 24,980 个蛋白编码基因；核染色体精确数目 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/188477/dataset_report",
+        "sources": [
+          "S1",
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab_and_field",
+        "generation_time_note": "一年生短寿命海洋软体动物（约 10 个月），可在实验室海水箱配藻培养追踪盗质体建立全过程。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "具备 557 Mb 高完整度基因组草图（BUSCO 93.3%）、24,980 基因注释与成熟卵/成体 DNA/RNA 比较方案；尚缺常规本体基因编辑品系。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。作为无脊椎软体动物，潮间带盐沼采样按常规海洋科研采集规范执行。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S2",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Aplysia californica",
+          "common_zh": "加州海兔",
+          "oz_ott": 51009,
+          "oz_name": "Aplysia californica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属海洋异鳃类腹足纲（海蛞蝓）的经典模式软体动物。",
+          "trait_absent_zh": "虽同样以藻类为食，但将叶绿体常规消化分解，不具备数月级盗质体光合维持能力。",
+          "difference_zh": "基因组与神经/细胞工具高度成熟，适合直接对照消化道上皮自噬抑制、吞噬体改造与活性氧清除基因。",
+          "why_close_zh": "同纲海洋植食海蛞蝓中基因组资源最完备的阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Riftia pachyptila",
+          "common_zh": "巨型管虫",
+          "oz_ott": 954033,
+          "oz_name": "Riftia pachyptila",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "环节动物门深海热液管虫，与软体动物门绿叶海天牛同属冠轮动物但分属不同门。",
+          "shared_trait_zh": "均在动物消化相关上皮细胞内长期庇护外来水平获取的自养单元（叶绿体 vs 化能硫氧化菌）以供应几乎全部碳能。",
+          "independence_zh": "跨门且跨光合/化能两条路线的趋同对照，适合检验动物细胞抑制溶酶体消化并维持胞内自养伙伴的共用免疫与代谢调控。",
+          "source_id": "S3",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "elysia-no-germline-hgt",
+          "title_zh": "虫卵生殖系全基因组测序排除藻类核基因生殖系 HGT 主导假说",
+          "genes_or_pathways": [
+            "psbO",
+            "germline egg DNA",
+            "extrachromosomal DNA",
+            "kleptoplast"
+          ],
+          "summary_zh": "尽管早期靶向研究报道藻类核基因 psbO 发生 HGT，但对绿叶海天牛虫卵生殖系 DNA 与猎物藻 V. litorea 的全基因组联合分析未检出任何藻类核基因生殖系整合证据，表明长效光合维持另有尚未阐明的细胞机制。",
+          "evidence_type": "comparative_genomics",
+          "doi_or_url": "https://doi.org/10.1093/molbev/mst084",
+          "source_id": "S2",
+          "verbatim_quote": "Here, we generated significant genome data from the E. chlorotica germ line (egg DNA) and from V. litorea to test the HGT hypothesis. Our comprehensive analyses fail to provide evidence for alga-derived HGT into the germ line of the sea slug. These data resolve a long-standing issue and suggest that HGT is not the primary reason underlying long-term maintenance of photosynthesis in E. chlorotica."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "elysia-autophagy-suppression-switch",
+          "question_zh": "[推测] 绿叶海天牛消化盲囊上皮细胞通过哪组内源基因开关阻止溶酶体融合与自噬降解，让外来藻类叶绿体在动物胞质内稳定存活长达一年？",
+          "why_tractable_zh": "可基于 557 Mb 基因组（GCA_003991915.1）在幼体首次取食 V. litorea 前后做消化盲囊单细胞转录组时序追踪，并以常规消化藻类的加州海兔（OTT 51009）作阴性基线。",
+          "negative_ott": 51009,
+          "convergent_ott": 954033,
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "puzzle_id": "elysia-extrachromosomal-or-plastid-autonomy",
+          "question_zh": "[推测] 在无生殖系 HGT 前提下，成体海天牛体内的叶绿体蛋白更新主要依赖 V. litorea 质体自身的超常稳定性与残留转录，还是成体暂留的染色体外藻类核酸？",
+          "why_tractable_zh": "对禁食 1、3、6、9 个月的成体做无藻污染的单细胞核/质体多组学与新生蛋白质谱（BONCAT），可直接区分新合成蛋白的基因组来源。",
+          "negative_ott": 51009,
+          "convergent_ott": 954033,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Cai H, Li Q, Fang X et al. (2019). A draft genome assembly of the solar-powered sea slug Elysia chlorotica. Scientific Data. PMID: 30778257.",
+          "url": "https://doi.org/10.1038/sdata.2019.22"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Bhattacharya D, Pelletreau KN, Price DC et al. (2013). Genome analysis of Elysia chlorotica Egg DNA provides no evidence for horizontal gene transfer into the germ line of this Kleptoplastic Mollusc. Molecular Biology and Evolution. PMID: 23645554.",
+          "url": "https://doi.org/10.1093/molbev/mst084"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Rumpho ME, Pelletreau KN, Moustafa A, Bhattacharya D (2011). The making of a photosynthetic animal. Journal of Experimental Biology. PMID: 21177950.",
+          "url": "https://doi.org/10.1242/jeb.046540"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Rumpho ME, Worful JM, Lee J et al. (2008). Horizontal gene transfer of the algal nuclear gene psbO to the photosynthetic sea slug Elysia chlorotica. PNAS. PMID: 19004808.",
+          "url": "https://doi.org/10.1073/pnas.0804968105"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Elysia chlorotica (TaxID 188477): GCA_003991915.1 (ElyChl2.0, 557,480,303 bp, Scaffold N50 441,954 bp, BioProject PRJNA484060, BGI).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/188477/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 1020048, OTT 388568, Plakobranchidae node 322152, Sacoglossa node 322155) & GBIF Backbone usageKey 5192082.",
+          "url": "https://www.gbif.org/species/5192082"
+        }
+      ],
+      "pending_notes": [
+        "核基因组染色体数目与倍性 [待确认]",
+        "IUCN 红色名录状态、CITES 附录级别与种级精确起源年代 [待确认]",
+        "成体样本中偶见藻类核基因片段是否源自染色体外暂留 DNA [待确认]"
+      ],
+      "source_file": "species/Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Sacoglossa",
+        "Plakobranchidae",
+        "Elysia",
+        "Elysia_chlorotica"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md"
     }
   ],
   "by_ott": {
@@ -4509,7 +5624,11 @@
     "773500": "neoceratodus-forsteri",
     "708977": "chaenocephalus-aceratus",
     "954033": "riftia-pachyptila",
-    "1053599": "sapria-himalayana"
+    "1053599": "sapria-himalayana",
+    "545199": "amanita-phalloides",
+    "77591": "avicennia-marina",
+    "451900": "phyllobates-terribilis",
+    "388568": "elysia-chlorotica"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -4548,7 +5667,23 @@
     "sapria-himalayana": "sapria-himalayana",
     "Sapria_himalayana": "sapria-himalayana",
     "Sapria-himalayana": "sapria-himalayana",
-    "sapria_himalayana": "sapria-himalayana"
+    "sapria_himalayana": "sapria-himalayana",
+    "amanita-phalloides": "amanita-phalloides",
+    "Amanita_phalloides": "amanita-phalloides",
+    "Amanita-phalloides": "amanita-phalloides",
+    "amanita_phalloides": "amanita-phalloides",
+    "avicennia-marina": "avicennia-marina",
+    "Avicennia_marina": "avicennia-marina",
+    "Avicennia-marina": "avicennia-marina",
+    "avicennia_marina": "avicennia-marina",
+    "phyllobates-terribilis": "phyllobates-terribilis",
+    "Phyllobates_terribilis": "phyllobates-terribilis",
+    "Phyllobates-terribilis": "phyllobates-terribilis",
+    "phyllobates_terribilis": "phyllobates-terribilis",
+    "elysia-chlorotica": "elysia-chlorotica",
+    "Elysia_chlorotica": "elysia-chlorotica",
+    "Elysia-chlorotica": "elysia-chlorotica",
+    "elysia_chlorotica": "elysia-chlorotica"
   },
   "by_period": {
     "hadean": [],
@@ -4593,7 +5728,11 @@
       "heterocephalus-glaber",
       "chaenocephalus-aceratus",
       "riftia-pachyptila",
-      "sapria-himalayana"
+      "sapria-himalayana",
+      "amanita-phalloides",
+      "avicennia-marina",
+      "phyllobates-terribilis",
+      "elysia-chlorotica"
     ],
     "neogene": [
       "giraffa-camelopardalis",
@@ -4602,7 +5741,11 @@
       "heterocephalus-glaber",
       "chaenocephalus-aceratus",
       "riftia-pachyptila",
-      "sapria-himalayana"
+      "sapria-himalayana",
+      "amanita-phalloides",
+      "avicennia-marina",
+      "phyllobates-terribilis",
+      "elysia-chlorotica"
     ],
     "quaternary": [
       "giraffa-camelopardalis",
@@ -4613,7 +5756,11 @@
       "neoceratodus-forsteri",
       "chaenocephalus-aceratus",
       "riftia-pachyptila",
-      "sapria-himalayana"
+      "sapria-himalayana",
+      "amanita-phalloides",
+      "avicennia-marina",
+      "phyllobates-terribilis",
+      "elysia-chlorotica"
     ]
   },
   "generator": "build_species_atlas.py"

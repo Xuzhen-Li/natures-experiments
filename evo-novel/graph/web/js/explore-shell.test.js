@@ -409,8 +409,7 @@ assert.ok(neoList.indexOf("长颈鹿") >= 0 && neoList.indexOf("读档案") >= 0
 var problemHtml = Shell.problemTabHtml(R, { intake: "all", tag: "" });
 assert.strictEqual((problemHtml.match(/data-problem-filter="/g) || []).length, 18, "all 18 tags rendered");
 assert.ok(problemHtml.indexOf("全部 (" + R.atlasSpeciesList().length + ")") >= 0, "maturity all pill");
-assert.ok(problemHtml.indexOf("待填补空位") >= 0, "empty tags muted section");
-assert.ok(problemHtml.indexOf("secondary_metabolism") >= 0, "zero-count tag still listed");
+assert.ok(problemHtml.indexOf("secondary_metabolism") >= 0 && problemHtml.indexOf("salinity_tolerance") >= 0, "all 18 tags rendered");
 var filtered = Shell.problemTabHtml(R, { intake: "classic_solved", tag: "cardiovascular_extreme" });
 assert.ok(filtered.indexOf("长颈鹿") >= 0, "filter keeps giraffe");
 assert.ok(filtered.indexOf("灯塔水母") < 0, "filter drops unmatched species");

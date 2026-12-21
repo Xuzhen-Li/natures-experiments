@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-21T11:57:39Z",
+  "generated_at": "2026-12-21T13:01:27Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 18,
   "problems": [
@@ -111,12 +111,14 @@
       "label_en": "genome expansion",
       "description_zh": "C 值或组装长度极端增大，重复序列与调控后果",
       "species_slugs": [
-        "neoceratodus-forsteri"
+        "neoceratodus-forsteri",
+        "phyllobates-terribilis"
       ],
       "species_otts": [
-        773500
+        773500,
+        451900
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "genome_reduction",
@@ -140,15 +142,19 @@
         "giraffe",
         "welwitschia-mirabilis",
         "heterocephalus-glaber",
-        "riftia-pachyptila"
+        "riftia-pachyptila",
+        "avicennia-marina",
+        "elysia-chlorotica"
       ],
       "species_otts": [
         768674,
         47947,
         1048195,
-        954033
+        954033,
+        77591,
+        388568
       ],
-      "count": 4
+      "count": 6
     },
     {
       "id": "hypoxia_tolerance",
@@ -187,13 +193,15 @@
       "description_zh": "固氮、光合共生、专性菌群等跨物种整合",
       "species_slugs": [
         "riftia-pachyptila",
-        "sapria-himalayana"
+        "sapria-himalayana",
+        "elysia-chlorotica"
       ],
       "species_otts": [
         954033,
-        1053599
+        1053599,
+        388568
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "terrestrialization",
@@ -201,21 +209,29 @@
       "label_en": "terrestrialization",
       "description_zh": "从水生到陆生或二次回到极端陆地环境的结构与基因变化",
       "species_slugs": [
-        "neoceratodus-forsteri"
+        "neoceratodus-forsteri",
+        "avicennia-marina"
       ],
       "species_otts": [
-        773500
+        773500,
+        77591
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "secondary_metabolism",
       "label_zh": "特殊次生代谢",
       "label_en": "secondary metabolism",
       "description_zh": "毒素、防御化合物、药用分子的合成与调控",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "amanita-phalloides",
+        "phyllobates-terribilis"
+      ],
+      "species_otts": [
+        545199,
+        451900
+      ],
+      "count": 2
     },
     {
       "id": "sensory_extreme",
@@ -248,14 +264,18 @@
       "label_zh": "极端盐度耐受",
       "label_en": "salinity tolerance",
       "description_zh": "高盐或快速盐度变化下的渗透调节",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "avicennia-marina"
+      ],
+      "species_otts": [
+        77591
+      ],
+      "count": 1
     }
   ],
   "by_intake_type": {
-    "classic_solved": 7,
-    "emerging_model": 1,
+    "classic_solved": 9,
+    "emerging_model": 3,
     "understudied_experiment": 1
   },
   "generator": "build_species_atlas.py"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T11:57:39Z",
+  "generated_at": "2026-12-21T13:01:27Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -1161,6 +1161,126 @@
           "ott": 537032
         }
       ]
+    },
+    "545199": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=545199",
+          "ozid": -612825,
+          "ott": 545199
+        }
+      ]
+    },
+    "75257": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=75257",
+          "ozid": -612892,
+          "ott": 75257
+        }
+      ]
+    },
+    "564405": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=564405",
+          "ozid": -616448,
+          "ott": 564405
+        }
+      ]
+    },
+    "451900": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=451900",
+          "ozid": -884579,
+          "ott": 451900
+        }
+      ]
+    },
+    "77591": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=77591",
+          "ozid": -526213,
+          "ott": 77591
+        }
+      ]
+    },
+    "504628": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=504628",
+          "ozid": -523587,
+          "ott": 504628
+        }
+      ]
+    },
+    "81500": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=81500",
+          "ozid": -337030,
+          "ott": 81500
+        }
+      ]
+    },
+    "347103": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=347103",
+          "ozid": -125406,
+          "ott": 347103
+        }
+      ]
+    },
+    "940184": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=940184",
+          "ozid": -877685,
+          "ott": 940184
+        }
+      ]
+    },
+    "14718": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=14718",
+          "ozid": -880338,
+          "ott": 14718
+        }
+      ]
+    },
+    "65341": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=65341",
+          "ozid": -872637,
+          "ott": 65341
+        }
+      ]
+    },
+    "51009": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=51009",
+          "ozid": -1020317,
+          "ott": 51009
+        }
+      ]
     }
   },
   "leaves": {
@@ -1465,6 +1585,102 @@
       537032,
       68772.71,
       "Encephalitozoon cuniculi",
+      null,
+      2000
+    ],
+    "612825": [
+      612825,
+      545199,
+      78053.32,
+      "Amanita phalloides",
+      null,
+      2000
+    ],
+    "612892": [
+      612892,
+      75257,
+      87043.66,
+      "Amanita muscaria",
+      null,
+      2000
+    ],
+    "616448": [
+      616448,
+      564405,
+      66306.99,
+      "Agaricus bisporus",
+      null,
+      2000
+    ],
+    "884579": [
+      884579,
+      451900,
+      179226.82,
+      "Phyllobates terribilis",
+      null,
+      7500
+    ],
+    "526213": [
+      526213,
+      77591,
+      62463.56,
+      "Avicennia marina",
+      null,
+      1000
+    ],
+    "523587": [
+      523587,
+      504628,
+      70112.95,
+      "Sesamum indicum",
+      null,
+      2000
+    ],
+    "337030": [
+      337030,
+      81500,
+      59794.6,
+      "Rhizophora mangle",
+      null,
+      1000
+    ],
+    "125406": [
+      125406,
+      347103,
+      64687.03,
+      "Dunaliella salina",
+      null,
+      1000
+    ],
+    "877685": [
+      877685,
+      940184,
+      179088.29,
+      "Xenopus tropicalis",
+      null,
+      7500
+    ],
+    "880338": [
+      880338,
+      14718,
+      159523.07,
+      "Rana temporaria",
+      null,
+      7500
+    ],
+    "872637": [
+      872637,
+      65341,
+      126010.48,
+      "Takifugu rubripes",
+      null,
+      4000
+    ],
+    "1020317": [
+      1020317,
+      51009,
+      103701.85,
+      "Aplysia californica",
       null,
       2000
     ],
@@ -7357,6 +7573,78 @@
       "id": 545822,
       "ozid": -545822,
       "name": "Encephalitozoon cuniculi"
+    },
+    "545199": {
+      "table": "leaf",
+      "id": 612825,
+      "ozid": -612825,
+      "name": "Amanita phalloides"
+    },
+    "75257": {
+      "table": "leaf",
+      "id": 612892,
+      "ozid": -612892,
+      "name": "Amanita muscaria"
+    },
+    "564405": {
+      "table": "leaf",
+      "id": 616448,
+      "ozid": -616448,
+      "name": "Agaricus bisporus"
+    },
+    "451900": {
+      "table": "leaf",
+      "id": 884579,
+      "ozid": -884579,
+      "name": "Phyllobates terribilis"
+    },
+    "77591": {
+      "table": "leaf",
+      "id": 526213,
+      "ozid": -526213,
+      "name": "Avicennia marina"
+    },
+    "504628": {
+      "table": "leaf",
+      "id": 523587,
+      "ozid": -523587,
+      "name": "Sesamum indicum"
+    },
+    "81500": {
+      "table": "leaf",
+      "id": 337030,
+      "ozid": -337030,
+      "name": "Rhizophora mangle"
+    },
+    "347103": {
+      "table": "leaf",
+      "id": 125406,
+      "ozid": -125406,
+      "name": "Dunaliella salina"
+    },
+    "940184": {
+      "table": "leaf",
+      "id": 877685,
+      "ozid": -877685,
+      "name": "Xenopus tropicalis"
+    },
+    "14718": {
+      "table": "leaf",
+      "id": 880338,
+      "ozid": -880338,
+      "name": "Rana temporaria"
+    },
+    "65341": {
+      "table": "leaf",
+      "id": 872637,
+      "ozid": -872637,
+      "name": "Takifugu rubripes"
+    },
+    "51009": {
+      "table": "leaf",
+      "id": 1020317,
+      "ozid": -1020317,
+      "name": "Aplysia californica"
     }
   },
   "vernacular_by_ott": [
@@ -7673,8 +7961,24 @@
       "Pill millipede"
     ],
     [
+      75257,
+      "fly agaric"
+    ],
+    [
+      75257,
+      "Fly Agaric"
+    ],
+    [
+      545199,
+      "The Death Cap"
+    ],
+    [
       3512271,
       "yellow-banded millipede"
+    ],
+    [
+      564405,
+      "cultivated mushroom"
     ],
     [
       578767,
@@ -7719,6 +8023,10 @@
     [
       845486,
       "bristletail"
+    ],
+    [
+      81500,
+      "red mangrove"
     ],
     [
       339369,
@@ -8009,6 +8317,10 @@
       "Sabre squirrelfish"
     ],
     [
+      65341,
+      "Torafugu"
+    ],
+    [
       258643,
       "black rockcod (German: Antarktisfisch)"
     ],
@@ -8061,12 +8373,24 @@
       "Monterey Ensatina"
     ],
     [
+      940184,
+      "Tropical Clawed Frog"
+    ],
+    [
+      940184,
+      "western clawed frog"
+    ],
+    [
       854968,
       "Java Spadefoot Toad"
     ],
     [
       854968,
       "Hasselt's litter frog"
+    ],
+    [
+      14718,
+      "European Common Frog"
     ],
     [
       714952,
@@ -8083,6 +8407,14 @@
     [
       677266,
       "European Treefrog"
+    ],
+    [
+      451900,
+      "Golden Poison Frog"
+    ],
+    [
+      451900,
+      "Golden poison frog"
     ],
     [
       332086,
@@ -8541,6 +8873,10 @@
       "Naked Mole-rat"
     ],
     [
+      504628,
+      "sesame"
+    ],
+    [
       5281,
       "Springhaas"
     ],
@@ -8787,6 +9123,10 @@
     [
       728073,
       "Greater prairie chicken"
+    ],
+    [
+      77591,
+      "white mangrove"
     ],
     [
       5481,
@@ -9217,6 +9557,10 @@
       "eastern emerald elysia"
     ],
     [
+      51009,
+      "California seahare"
+    ],
+    [
       685203,
       "Twin Goniobranchus"
     ],
@@ -9356,6 +9700,10 @@
       "LC"
     ],
     [
+      14718,
+      "LC"
+    ],
+    [
       16038,
       "LC"
     ],
@@ -9372,8 +9720,20 @@
       "LC"
     ],
     [
+      65341,
+      "NT"
+    ],
+    [
       73672,
       "EN"
+    ],
+    [
+      77591,
+      "LC"
+    ],
+    [
+      81500,
+      "LC"
     ],
     [
       81620,
@@ -9630,6 +9990,10 @@
     [
       435829,
       "LC"
+    ],
+    [
+      451900,
+      "EN"
     ],
     [
       458957,
@@ -9900,6 +10264,10 @@
       "LC"
     ],
     [
+      940184,
+      "LC"
+    ],
+    [
       942152,
       "LC"
     ],
@@ -10074,6 +10442,12 @@
       38889
     ],
     [
+      14718,
+      26918754,
+      99,
+      25000
+    ],
+    [
       15653,
       27276795,
       99,
@@ -10134,6 +10508,12 @@
       40000
     ],
     [
+      51009,
+      25631282,
+      99,
+      50000
+    ],
+    [
       58281,
       29256986,
       99,
@@ -10144,6 +10524,12 @@
       31325772,
       99,
       44000
+    ],
+    [
+      65341,
+      21045875,
+      99,
+      25000
     ],
     [
       66012,
@@ -10170,6 +10556,18 @@
       50000
     ],
     [
+      75257,
+      31948477,
+      99,
+      40000
+    ],
+    [
+      77591,
+      26784170,
+      99,
+      25000
+    ],
+    [
       79310,
       31329236,
       99,
@@ -10180,6 +10578,12 @@
       27282254,
       99,
       30000
+    ],
+    [
+      81500,
+      26240054,
+      99,
+      25000
     ],
     [
       81620,
@@ -10836,6 +11240,12 @@
       50000
     ],
     [
+      347103,
+      32443026,
+      99,
+      30000
+    ],
+    [
       349693,
       25636064,
       99,
@@ -11046,6 +11456,12 @@
       25000
     ],
     [
+      451900,
+      27695806,
+      99,
+      38889
+    ],
+    [
       456885,
       26836416,
       99,
@@ -11154,6 +11570,12 @@
       42500
     ],
     [
+      504628,
+      26784008,
+      99,
+      25000
+    ],
+    [
       505676,
       27947888,
       99,
@@ -11238,6 +11660,12 @@
       35000
     ],
     [
+      545199,
+      475377,
+      99,
+      40000
+    ],
+    [
       548145,
       25645215,
       99,
@@ -11260,6 +11688,12 @@
       27119680,
       99,
       25000
+    ],
+    [
+      564405,
+      27740214,
+      99,
+      40000
     ],
     [
       566865,
@@ -11988,6 +12422,12 @@
       45000
     ],
     [
+      940184,
+      27780685,
+      99,
+      25000
+    ],
+    [
       941349,
       27246824,
       99,
@@ -12680,6 +13120,20 @@
   ],
   "reservations": [
     [
+      51009,
+      "by",
+      "Yuyu Hung",
+      "in OC, California",
+      null
+    ],
+    [
+      75257,
+      "by",
+      "Owen Rosindell",
+      "Essex, UK",
+      null
+    ],
+    [
       81620,
       "for",
       "Maia Wintle",
@@ -12820,6 +13274,13 @@
       null
     ],
     [
+      347103,
+      "by",
+      "Ron Teeguarden",
+      "Ronsblogworld",
+      null
+    ],
+    [
       349693,
       "for",
       "Annick Dardel",
@@ -12866,6 +13327,13 @@
       "for",
       "Tusky, V-back and Bobtail",
       "",
+      null
+    ],
+    [
+      451900,
+      "for",
+      "Toni Stoessl",
+      "\"No Touching\"",
       null
     ],
     [
@@ -12936,6 +13404,13 @@
       "by",
       "The Turner-Kirk Trust",
       "",
+      null
+    ],
+    [
+      564405,
+      "by",
+      "Mike Graham",
+      "For Debbie",
       null
     ],
     [

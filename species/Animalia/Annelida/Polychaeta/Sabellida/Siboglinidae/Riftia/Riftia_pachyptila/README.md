@@ -268,7 +268,7 @@ flowchart LR
       "shared_trait_zh": "两者均独立演化出在动物细胞内长期维持自养伙伴（化能细菌 vs 盗取叶绿体）供能的极端共生体制。",
       "independence_zh": "跨动物门且跨越化能自养与光合自养的趋同对照，适合检验动物免疫耐受与胞内溶酶体调控的共性规律。",
       "source_id": "S1",
-      "has_full_dossier": false
+      "has_full_dossier": true
     }
   ],
   "convergent_search_note": null,

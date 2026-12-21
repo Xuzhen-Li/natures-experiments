@@ -31,6 +31,10 @@ FOCAL = (
     ("chaenocephalus-aceratus", "chaenocephalus-aceratus.md", "chaenocephalus-aceratus", 708977, "Chaenocephalus aceratus", "classic_solved"),
     ("riftia-pachyptila", "riftia-pachyptila.md", "riftia-pachyptila", 954033, "Riftia pachyptila", "classic_solved"),
     ("sapria-himalayana", "sapria-himalayana.md", "sapria-himalayana", 1053599, "Sapria himalayana", "classic_solved"),
+    ("amanita-phalloides", "amanita-phalloides.md", "amanita-phalloides", 545199, "Amanita phalloides", "classic_solved"),
+    ("avicennia-marina", "avicennia-marina.md", "avicennia-marina", 77591, "Avicennia marina", "classic_solved"),
+    ("phyllobates-terribilis", "phyllobates-terribilis.md", "phyllobates-terribilis", 451900, "Phyllobates terribilis", "emerging_model"),
+    ("elysia-chlorotica", "elysia-chlorotica.md", "elysia-chlorotica", 388568, "Elysia chlorotica", "emerging_model"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -59,6 +63,18 @@ RANKED_TAXA = {
     ],
     "sapria-himalayana": [
         "Plantae", "Tracheophyta", "Magnoliopsida", "Malpighiales", "Rafflesiaceae", "Sapria", "Sapria_himalayana",
+    ],
+    "amanita-phalloides": [
+        "Fungi", "Basidiomycota", "Agaricomycetes", "Agaricales", "Amanitaceae", "Amanita", "Amanita_phalloides",
+    ],
+    "avicennia-marina": [
+        "Plantae", "Tracheophyta", "Magnoliopsida", "Lamiales", "Acanthaceae", "Avicennia", "Avicennia_marina",
+    ],
+    "phyllobates-terribilis": [
+        "Animalia", "Chordata", "Amphibia", "Anura", "Dendrobatidae", "Phyllobates", "Phyllobates_terribilis",
+    ],
+    "elysia-chlorotica": [
+        "Animalia", "Mollusca", "Gastropoda", "Sacoglossa", "Plakobranchidae", "Elysia", "Elysia_chlorotica",
     ],
 }
 
@@ -239,7 +255,7 @@ def test_atlas_files():
         check(row["count"] == len(row["species_slugs"]) == len(row["species_otts"]), row)
         check(row["count"] >= 0, row)
     empty = [p["id"] for p in problems if p["count"] == 0]
-    check(empty, "expected some empty tags so the UI can show the full 18-problem landscape")
+    check(not empty, f"expected all 18 problem tags covered, still empty: {empty}")
     intake = problem_obj["by_intake_type"]
     check(set(intake) == set(atlas.INTAKE_TYPES), intake)
     expected_intake = {t: sum(1 for row in FOCAL if row[5] == t) for t in atlas.INTAKE_TYPES}
