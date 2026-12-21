@@ -372,7 +372,7 @@
       : (ctrl.shared_trait_zh || ctrl.independence_zh || "");
     var genome = ctrl.has_full_dossier
       ? "对照已有完整档案"
-      : "对照未单独收录基因组字段";
+      : "未单独收录基因组信息";
     var focalHit = resolve && resolve.speciesByOtt ? resolve.speciesByOtt(ctrl.oz_ott) : null;
     if (focalHit && focalHit.genome_profile) {
       genome = focalHit.genome_profile.has_reference_genome
@@ -631,20 +631,20 @@
     (sp.close_negative_controls || []).forEach(function (c) {
       compareHtml += compareCardHtml("近缘阴性对照", c, {
         relationship: c.relationship_zh || c.why_close_zh || "",
-        genome: c.has_full_dossier ? "对照已有完整档案" : "对照未单独收录基因组字段"
+        genome: c.has_full_dossier ? "对照已有完整档案" : "未单独收录基因组信息"
       });
     });
     (sp.distant_convergent_peers || []).forEach(function (c) {
       compareHtml += compareCardHtml("远缘趋同对照", c, {
         relationship: c.shared_trait_zh || c.independence_zh || "",
-        genome: c.has_full_dossier ? "对照已有完整档案" : "对照未单独收录基因组字段"
+        genome: c.has_full_dossier ? "对照已有完整档案" : "未单独收录基因组信息"
       });
     });
     compareHtml += "</div>";
     var mechs = sp.solved_mechanisms || [];
     var mechHtml = mechs.length
       ? mechs.map(mechanismHtml).join("")
-      : '<div class="callout empty-mech"><p>尚无已闭合的分子遗传机制——待解天然实验空位</p>' +
+      : '<div class="callout empty-mech"><p>目前尚无已阐明的分子遗传机制，属于待解天然实验</p>' +
         '<button type="button" class="dest" data-deep-tab="puzzles">打开开放设想 [推测]</button></div>';
     var puzzles = (sp.open_genetic_puzzles || []).map(function (row, i) {
       return puzzleHtml(row, i);
@@ -700,7 +700,7 @@
       (tags ? '<div class="chips">' + tags + "</div>" : "") +
       '<div class="dests">' + flyBtn(sp.oz_ott, sp.sci_name, "在生命树中定位") + "</div>" +
       '<section class="layer-doc">' +
-      '<div class="doc-head"><h4>表层纪录片读本</h4>' +
+      '<div class="doc-head"><h4>自然志导读</h4>' +
       '<button type="button" class="cite-toggle' + (showCitations ? " on" : "") +
       '" data-cite-toggle="1" aria-pressed="' + (showCitations ? "true" : "false") +
       '">显示出处 [S]</button></div>' +
@@ -712,21 +712,21 @@
       "</section>" +
       '<section class="layer-deep">' +
       '<div class="deep-tabs" role="tablist" aria-label="专业层">' +
-      tabBtn("ledger", "底账与基因组") +
+      tabBtn("ledger", "基础与基因组") +
       tabBtn("compare", "对照对比") +
       tabBtn("mech", "已解机制") +
       tabBtn("puzzles", "开放设想 [推测]") +
       tabBtn("sources", "一手来源") +
       "</div>" +
-      pane("ledger", "<h4>物种底账与基因组就绪度</h4>" + ledgerHtml) +
+      pane("ledger", "<h4>物种基础档案与基因组概况</h4>" + ledgerHtml) +
       pane("compare", "<h4>生命树对照组（选材核心）</h4>" + compareHtml +
-        "<h5>近缘阴性对照</h5>" + (closeHtml || "<p>本次档案未列近缘阴性对照。</p>") +
-        "<h5>远缘趋同对照</h5>" + (farHtml || "<p>本次档案未列远缘趋同对照。</p>") +
+        "<h5>近缘阴性对照</h5>" + (closeHtml || "<p>暂未收录近缘阴性对照。</p>") +
+        "<h5>远缘趋同对照</h5>" + (farHtml || "<p>暂未收录远缘趋同对照。</p>") +
         (sp.convergent_search_note ? "<p>" + markPendingHtml(sp.convergent_search_note) + "</p>" : "")) +
       pane("mech", "<h4>已解分子与比较基因组机制</h4>" + mechHtml) +
-      pane("puzzles", "<h4>未来可解遗传学问题</h4>" + (puzzles || "<p>本次档案未列开放设想。</p>")) +
+      pane("puzzles", "<h4>未来可解遗传学问题</h4>" + (puzzles || "<p>暂未收录开放设想。</p>")) +
       pane("sources", "<h4>一手来源清单</h4>" +
-        (sources ? '<ol class="source-list">' + sources + "</ol>" : "<p>本次档案未列来源。</p>")) +
+        (sources ? '<ol class="source-list">' + sources + "</ol>" : "<p>暂未收录来源。</p>")) +
       "</section></article>";
   }
 
@@ -862,8 +862,8 @@
         '" data-open-species="' + esc(sp.species_id) + '">' +
         esc(sp.common_zh) + " · " + esc(hit ? hit.name_zh : pid) + "</button>";
     }).join("");
-    return '<section class="period-species empty"><h4>本纪尚未入库奇特物种</h4>' +
-      "<p>可以先跳到这 4 个已入库物种所锚定的地质纪。</p>" +
+    return '<section class="period-species empty"><h4>本纪暂未收录物种档案</h4>' +
+      "<p>可以先查看目前已收录的 4 个物种所对应的地质时代。</p>" +
       '<div class="dests">' + jumps + "</div></section>";
   }
 

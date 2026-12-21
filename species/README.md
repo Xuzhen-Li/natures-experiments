@@ -1,11 +1,11 @@
 # 七级分类学物种档案总索引（界 / 门 / 纲 / 目 / 科 / 属 / 种）
 
-返回 [仓库首页](../README.md) · 打开 [互动生命树](https://xuzhen-li.github.io/natures-experiments/)
+[返回仓库首页](../README.md) · [打开互动生命树 ↗](https://xuzhen-li.github.io/natures-experiments/)
 
-本仓库按统一的林奈七级目录存放物种档案：`species/<界>/<门>/<纲>/<目>/<科>/<属>/<种>/README.md`。
-有鳞类目录保留教学与博物学常用的 `Reptilia`（纲）/ `Squamata`（目）；GBIF Backbone 将 `Squamata` 升为纲级，并把 `Reptilia` 视为并系传统纲阶。
+本目录按林奈七级分类阶元存放全部物种图文档案：`species/<界>/<门>/<纲>/<目>/<科>/<属>/<种>/README.md`。
+为便于博物学与教学统一浏览，有鳞类目录保留传统的 `Reptilia`（纲）/ `Squamata`（目）；由于爬行纲在系统发育上属于并系群，GBIF Backbone 将 `Squamata` 升为纲级，相关差异已在对应物种档案中注明。
 
-## 分类树
+## 分类目录树
 
 - [Animalia](Animalia/)
   - [Chordata](Animalia/Chordata/)
@@ -33,11 +33,11 @@
           - [Welwitschia](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/)
             - [Welwitschia mirabilis](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md)
 
-## 已入库物种速览
+## 已收录物种速览
 
-| 中文名 | 学名 | OTT | 成熟度 | problem_tags | GitHub 图文文档 | 互动深链 |
-|--------|------|-----|--------|--------------|-----------------|----------|
-| 长颈鹿 | *Giraffa camelopardalis* | 768674 | 已解经典 (`classic_solved`) | `cardiovascular_extreme`, `appendage_innovation`, `extreme_metabolism`, `sensory_extreme` | [Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md) | [打开](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=giraffe) |
-| 百岁兰 | *Welwitschia mirabilis* | 47947 | 已解经典 (`classic_solved`) | `longevity`, `polyploidy`, `desiccation_tolerance`, `extreme_metabolism` | [Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | [打开](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=welwitschia-mirabilis) |
-| 灯塔水母 | *Turritopsis dohrnii* | 566397 | 新兴模型 (`emerging_model`) | `regeneration`, `longevity`, `dormancy` | [Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md) | [打开](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=turritopsis-dohrnii) |
-| 澳洲棘蜥（魔蜥） | *Moloch horridus* | 116307 | 待解天然实验 (`understudied_experiment`) | `desiccation_tolerance` | [Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md](Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md) | [打开](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=moloch-horridus) |
+| 中文名 | 学名 | OTT | 研究成熟度 | 遗传学问题标签 | GitHub 图文档案 | 互动生命树 |
+|--------|------|-----|------------|----------------|-----------------|------------|
+| 长颈鹿 | *Giraffa camelopardalis* | 768674 | 已解经典 (`classic_solved`) | `cardiovascular_extreme`, `appendage_innovation`, `extreme_metabolism`, `sensory_extreme` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=giraffe) |
+| 百岁兰 | *Welwitschia mirabilis* | 47947 | 已解经典 (`classic_solved`) | `longevity`, `polyploidy`, `desiccation_tolerance`, `extreme_metabolism` | [阅读档案](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=welwitschia-mirabilis) |
+| 灯塔水母 | *Turritopsis dohrnii* | 566397 | 新兴模型 (`emerging_model`) | `regeneration`, `longevity`, `dormancy` | [阅读档案](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=turritopsis-dohrnii) |
+| 澳洲棘蜥（魔蜥） | *Moloch horridus* | 116307 | 待解天然实验 (`understudied_experiment`) | `desiccation_tolerance` | [阅读档案](Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=moloch-horridus) |

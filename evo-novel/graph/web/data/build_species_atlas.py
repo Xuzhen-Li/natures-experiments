@@ -519,13 +519,12 @@ def render_species_index(records: list[dict]) -> str:
         intake_zh = INTAKE_LABEL_ZH.get(intake, intake)
         slug = rec["_slug"]
         rows.append(
-            "| {zh} | *{sci}* | {ott} | {tier} | {tags} | [{doc}]({rel}) | [打开]({live}#species={slug}) |".format(
+            "| {zh} | *{sci}* | {ott} | {tier} | {tags} | [阅读档案]({rel}) | [在生命树中打开 ↗]({live}#species={slug}) |".format(
                 zh=rec.get("common_zh") or "",
                 sci=rec.get("sci_name") or "",
                 ott=rec.get("oz_ott"),
                 tier=f"{intake_zh} (`{intake}`)",
                 tags=tags,
-                doc=rel,
                 rel=rel,
                 live=LIVE_EXPLORE,
                 slug=slug,
@@ -535,20 +534,20 @@ def render_species_index(records: list[dict]) -> str:
     return (
         "# 七级分类学物种档案总索引（界 / 门 / 纲 / 目 / 科 / 属 / 种）\n"
         "\n"
-        f"返回 [仓库首页](../README.md) · 打开 [互动生命树]({LIVE_SITE})\n"
+        f"[返回仓库首页](../README.md) · [打开互动生命树 ↗]({LIVE_SITE})\n"
         "\n"
-        "本仓库按统一的林奈七级目录存放物种档案：`species/<界>/<门>/<纲>/<目>/<科>/<属>/<种>/README.md`。\n"
-        "有鳞类目录保留教学与博物学常用的 `Reptilia`（纲）/ `Squamata`（目）；"
-        "GBIF Backbone 将 `Squamata` 升为纲级，并把 `Reptilia` 视为并系传统纲阶。\n"
+        "本目录按林奈七级分类阶元存放全部物种图文档案：`species/<界>/<门>/<纲>/<目>/<科>/<属>/<种>/README.md`。\n"
+        "为便于博物学与教学统一浏览，有鳞类目录保留传统的 `Reptilia`（纲）/ `Squamata`（目）；"
+        "由于爬行纲在系统发育上属于并系群，GBIF Backbone 将 `Squamata` 升为纲级，相关差异已在对应物种档案中注明。\n"
         "\n"
-        "## 分类树\n"
+        "## 分类目录树\n"
         "\n"
         f"{tree_md}\n"
         "\n"
-        "## 已入库物种速览\n"
+        "## 已收录物种速览\n"
         "\n"
-        "| 中文名 | 学名 | OTT | 成熟度 | problem_tags | GitHub 图文文档 | 互动深链 |\n"
-        "|--------|------|-----|--------|--------------|-----------------|----------|\n"
+        "| 中文名 | 学名 | OTT | 研究成熟度 | 遗传学问题标签 | GitHub 图文档案 | 互动生命树 |\n"
+        "|--------|------|-----|------------|----------------|-----------------|------------|\n"
         f"{table}\n"
     )
 

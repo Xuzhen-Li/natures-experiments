@@ -376,10 +376,10 @@ assert.ok(dossier.indexOf('data-period="neogene"') >= 0, "period jump");
 
 var moloch = R.speciesById("moloch-horridus");
 var molochHtml = Shell.speciesDossierHtml(moloch, { resolve: R, periods: earth.periods });
-assert.ok(molochHtml.indexOf("尚无已闭合的分子遗传机制——待解天然实验空位") >= 0, "empty mechanism callout");
+assert.ok(molochHtml.indexOf("目前尚无已阐明的分子遗传机制，属于待解天然实验") >= 0, "empty mechanism callout");
 assert.ok(molochHtml.indexOf('data-deep-tab="puzzles"') >= 0, "empty mechanism jumps to open puzzles");
 assert.ok(molochHtml.indexOf("中部须蜥") >= 0 && molochHtml.indexOf("沙漠角蜥") >= 0, "moloch controls");
-assert.ok(dossier.indexOf("底账与基因组") >= 0 && dossier.indexOf("对照对比") >= 0, "deep sub-tabs");
+assert.ok(dossier.indexOf("基础与基因组") >= 0 && dossier.indexOf("对照对比") >= 0, "deep sub-tabs");
 assert.ok(dossier.indexOf("已解机制") >= 0 && dossier.indexOf("一手来源") >= 0, "mechanism and source tabs");
 assert.ok(dossier.indexOf("焦点种 ↔ 对照种") >= 0, "flight bar");
 assert.ok(dossier.indexOf("显示出处 [S]") >= 0, "citation toggle");
@@ -397,7 +397,7 @@ assert.ok(hitHtml.indexOf("这是【长颈鹿】的近缘阴性对照") >= 0, "c
 assert.ok(hitHtml.indexOf('data-open-species="giraffa-camelopardalis"') >= 0, "open focal dossier");
 
 var hadeanList = Shell.periodSpeciesHtml("hadean", R, earth.periods);
-assert.ok(hadeanList.indexOf("本纪尚未入库奇特物种") >= 0, "empty period fallback");
+assert.ok(hadeanList.indexOf("本纪暂未收录物种档案") >= 0, "empty period fallback");
 assert.ok(hadeanList.indexOf("长颈鹿") >= 0, "empty period still lists curated anchors");
 var neoList = Shell.periodSpeciesHtml("neogene", R, earth.periods);
 assert.ok(neoList.indexOf("长颈鹿") >= 0 && neoList.indexOf("读档案") >= 0, "period species cards");

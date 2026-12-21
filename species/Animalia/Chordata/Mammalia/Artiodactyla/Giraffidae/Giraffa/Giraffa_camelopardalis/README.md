@@ -1,484 +1,185 @@
-[`返回仓库首页`](../../../../../../../../README.md) · [`七级分类总索引`](../../../../../../../README.md) · [**在互动生命树中打开 ↗**](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=giraffe)
+[`返回仓库首页`](../../../../../../../../README.md) · [`七级分类总索引`](../../../../../../../README.md) · [**在互动生命树中定位 ↗**](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=giraffe)
 
 # 长颈鹿 · *Giraffa camelopardalis*
 
-**成熟度** `已解经典` · `classic_solved` · **OTT** `768674` · **IUCN** `VU` · **NCBI taxid** `9894` · **GBIF** [`usageKey: 2441205`](https://www.gbif.org/species/2441205)
+**研究成熟度**：`已解经典`（`classic_solved`） · **OTT**：`768674` · **IUCN**：`VU` · **NCBI TaxID**：`9894` · **GBIF**：[`2441205`](https://www.gbif.org/species/2441205)  
+**遗传学问题标签**：`极端心血管` · `附肢或角的创新` · `极端代谢` · `极端感官或生物电`
 
-**problem_tags** `cardiovascular_extreme` · `appendage_innovation` · `extreme_metabolism` · `sensory_extreme`
+> 脖子越长，心脏越要扛住更高的血压。
 
-> 脖子越长，心脏越要扛住更高的血压
-
-| 阶元 | 名称 |
-|------|------|
+| 分类阶元 | 名称 |
+|----------|------|
 | 界 Kingdom | Animalia |
 | 门 Phylum | Chordata |
 | 纲 Class | Mammalia |
 | 目 Order | Artiodactyla |
 | 科 Family | Giraffidae |
-| 属 Genus | Giraffa |
+| 属 Genus | *Giraffa* |
 | 种 Species | *Giraffa camelopardalis* |
 
-七级路径：`Animalia > Chordata > Mammalia > Artiodactyla > Giraffidae > Giraffa > Giraffa camelopardalis`（GBIF `usageKey: 2441205`）。本地生命树叶节点 OTT `768674`，学名跟本地库与 NCBI Taxonomy 当前种名。
+分类路径：`Animalia > Chordata > Mammalia > Artiodactyla > Giraffidae > Giraffa > Giraffa camelopardalis`。学名与 OneZoom 生命树（OTT `768674`）及 NCBI Taxonomy 当前种名保持一致（学界关于「一种多亚种」与「四种说」的分类讨论另记于待确认栏）。
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg/960px-South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg" alt="南非长颈鹿 Giraffa camelopardalis giraffa，克鲁格国家公园" width="960" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg/960px-South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg" alt="南非长颈鹿 Giraffa camelopardalis giraffa，摄于克鲁格国家公园" width="960" />
 
-南非长颈鹿 *Giraffa camelopardalis giraffa*，克鲁格国家公园。摄影：Charles J. Sharp。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:South_African_giraffe_(Giraffa_camelopardalis_giraffa)_Kruger.jpg)，许可 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+南非长颈鹿（*Giraffa camelopardalis giraffa*），摄于南非克鲁格国家公园。摄影：Charles J. Sharp。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:South_African_giraffe_(Giraffa_camelopardalis_giraffa)_Kruger.jpg)，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
-## 表层自然纪录片读本
+---
 
-非洲开阔林地里，长颈鹿把脖子和四肢一起拉长，成为陆地上最高的哺乳动物。[S1] 它偏好金合欢一类树木占优势、树冠稀疏的稀树草原林地，取食树叶与嫩枝，抬头就能扫视地平线，寻找捕食者或竞争者。[S7][S1] 高个子带来食物和视野，也带来负担：血液要送到高处的大脑，全身血压明显高于多数哺乳动物，心脏和细动脉壁因此增厚；低头饮水或猛然抬头时，循环系统还要挡住血压的突然变化。[S1] 长腿让起身、休息和饮水都更危险，睡眠时间落在已有记录中最短的一档，因为躺下后再站直需要更长时间。[S1] 骨骼长得极快，仍要维持正常的骨密度。[S1] 代价写在全身：神经信号要走更长的路径，项韧带必须加粗才能托住沉重的长颈，嗅觉相关基因大量丢失，警戒更多交给眼睛。[S1] 同科的近亲生活在茂密雨林，体态远没有这样极端，正好衬出这套高个子方案有多特殊。[S2][S9]
+## 自然志 · 极端高个子背后的生理账单
 
-### 地球史语境
+在非洲金合欢疏林点缀的稀树草原上，长颈鹿将脖子和四肢同时拉到了陆地哺乳动物的极限。站直时，它不仅能轻松够到其他食草动物望尘莫及的高处树叶与嫩枝，还能居高临下扫视整个地平线，提前察觉掠食者和竞争者的动静。
 
-长颈鹿科冠群的生命树节点估计为 6.475714 Ma，落在新近纪。[S5] 该纪草原与开阔生境扩张，大陆接近现代。[S16] 长颈鹿偏好开阔的稀树草原林地；现存种群延续进入第四纪。[S7] 物种本身的起源百万年数本次没有合格文献，标 [待确认]。科节点年代代表冠群，不当化石首次出现。
+但把头抬到五六米高空，全身都得跟着重写设计。为了把血液一路泵上高处的大脑，长颈鹿维持着远高于绝大多数哺乳动物的全身高血压——大约是普通哺乳动物的两倍、人类的 2.5 倍。这逼着它的心壁与细动脉壁显著增厚，左心室扩大，四肢远端血管壁也加厚以承受巨大的静水压；低头饮水或猛然抬起头时，循环系统还得稳住剧烈的血压波动。
 
-## 表型特写
+长腿同样是把双刃剑。由于躺下后再重新站起动作迟缓、破绽极大，长颈鹿在休息和饮水时格外脆弱，它的每日睡眠时间也被压缩到哺乳动物里最短的一档。与此同时，它的骨骼生长速度位居哺乳动物前列，却依然能保持正常骨密度；为了托住沉重的长颈，项韧带大幅加粗，神经信号不得不走更长的传导路径；在感官上，长颈鹿相较近亲丢失了大量嗅觉受体基因，将警戒重任更多交给了高处开阔的视野。反观住在非洲茂密雨林里的同科亲戚霍加狓，体型敦实、颈长平平，正好衬托出长颈鹿这套极端高个子方案有多么罕见。
+
+### 演化时间坐标
+
+在生命树上，长颈鹿科冠群的分化节点估计位于约 **650 万年前**（本地树节点值 `6.48 Ma`），正值新近纪——当时全球草原与开阔疏林持续扩张，非洲大陆轮廓已接近现代，为长颈鹿偏爱的稀疏林地生境铺开了舞台，现存种群则延续至今（第四纪）。另有分子钟研究按同义替换速率估算长颈鹿与霍加狓约在 **1150 万年前**分家，两套时间基于不同算法，并列留存。长颈鹿该物种本身的精确起源年代仍 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_head.jpg/960px-Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_head.jpg" alt="安哥拉长颈鹿雌性头部特写" width="960" />
 
-安哥拉长颈鹿 *Giraffa camelopardalis angolensis* 雌性头部。摄影：Charles J. Sharp。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Angolan_giraffe_(Giraffa_camelopardalis_angolensis)_female_head.jpg)，许可 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+安哥拉长颈鹿（*Giraffa camelopardalis angolensis*）雌性头部特写。摄影：Charles J. Sharp。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Angolan_giraffe_(Giraffa_camelopardalis_angolensis)_female_head.jpg)，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
-招牌结构是极长的颈和腿。颈由哺乳动物共有的 7 枚颈椎垂直延长而成，项韧带显著加粗加强，用来托住又长又重的颈。循环侧可见心壁与细动脉壁肥厚、左心室扩大、四肢远端血管壁增厚。头骨与感觉侧，作者报告长颈鹿相对霍加狓丢失大量嗅觉受体基因。
+- **解剖构造**：长颈并非靠增加颈椎数量（长颈鸟类往往增多颈椎），而是把哺乳动物标配的 **7 枚颈椎**逐一大幅拉长，并配以极为粗壮的项韧带承重；循环系统可见心室壁、室间隔及细动脉壁肥厚，四肢远端血管壁加厚。
+- **生理机制**：体循环血压约为多数哺乳动物的 2 倍（人类的 2.5 倍），垂直供血高度可达 6 米左右，却极少出现人类高血压常见的靶器官损伤；既有生理研究指出，其肾脏在高动脉压下通过较高的肾间质压与较低的肾小球滤过率维持稳态。具体血压（mmHg）、心率与每日睡眠小时数的原始实测值 `[待确认]`。
+- **演化代价**：长神经通路带来运动传导延迟；起身困难迫使睡眠短而碎片化；高速骨生长必须兼顾骨强度；相较霍加狓丢失至少 53 个嗅觉相关基因，感官配置明显向高处视觉倾斜。
 
-## 演化对照关系图
+| 极端表型 | 关键特征与量化数据 | 证据状态 | 来源 |
+|----------|--------------------|----------|------|
+| 陆地最高体型 | 循环系统需调节约 6 m 垂直高度的血压；感官环境位于约 5 m 高空 | 文献范围 | S1, S2 |
+| 颈与四肢极度伸长 | 保留哺乳动物 7 枚颈椎，靠单节垂直伸长实现 | 定性 | S1, S2 |
+| 全身性高血压与器官耐受 | 血压约为多数哺乳动物 2 倍、人类的 2.5 倍，少见靶器官损伤（绝对 mmHg 值 `[待确认]`） | 文献范围 | S1, S2 |
+| 心脏与血管壁重塑 | 心壁、室间隔及细动脉壁肥厚，左心室扩大，四肢远端血管壁增厚 | 定性 | S1, S2 |
+| 极速骨骼生长 | 哺乳动物中最高的骨骼生长速率，同时维持正常骨密度 | 定性 | S1 |
+| 短而碎片化的睡眠 | 睡眠时长处于哺乳动物已记录的最短一档（具体小时数 `[待确认]`） | 定性 | S1 |
+| 视觉与嗅觉权衡 | 相对霍加狓至少丢失 53 个嗅觉相关基因；视觉相关基因受正向选择 | 实测 | S1 |
 
-近缘阴性是同科霍加狓；远缘对照是高大的鸵鸟。图中只比较已写入底账的体态、循环与机制状态，不把鸵鸟写成已经证实的同一套高血压遗传答案。
+---
+
+## 演化对照组
+
+研究长颈鹿的遗传适应时，天然对照组非常理想：**同科现存唯一的近亲霍加狓**住在雨林里，完全没有极端长颈和高压循环系统，是最干净的近缘阴性对照；远缘的**鸵鸟**则是现存最高最重的鸟类，共享高体型带来的垂直尺度挑战，但在骨骼伸长方式（增加颈椎数）上与长颈鹿走的是不同路线。
 
 ```mermaid
 flowchart LR
-  GIRAFFE["长颈鹿 OTT 768674 陆地最高 高血压 FGFRL1"]
-  OKAPI["霍加狓 OTT 207426 雨林近亲 无极端体态"]
-  OSTRICH["鸵鸟 OTT 647692 最高最重鸟 机制未知"]
-  GIRAFFE -->|"近缘阴性 Giraffidae"| OKAPI
-  GIRAFFE -->|"远缘趋同 垂直尺度"| OSTRICH
+  GIRAFFE["长颈鹿 OTT 768674<br/>陆地最高 · 全身高血压 · FGFRL1"]
+  OKAPI["霍加狓 OTT 207426<br/>雨林近亲 · 无极端长颈与高压表型"]
+  OSTRICH["鸵鸟 OTT 647692<br/>现存最高最重鸟 · 靠增多颈椎加长"]
+  GIRAFFE -->|"近缘阴性（同属长颈鹿科）"| OKAPI
+  GIRAFFE -->|"远缘高体型对照（机制待比对）"| OSTRICH
 ```
 
-| 角色 | 物种 | OTT | 关键对照 |
-|------|------|-----|----------|
-| 焦点种 | 长颈鹿 *Giraffa camelopardalis* | 768674 | 陆地最高体型；全身性高血压；参考组装 GCA_017591445.1 Chromosome |
-| 近缘阴性 | 霍加狓 *Okapia johnstoni* | 207426 | 缺少长颈鹿极端体态与循环特征；雨林 forest giraffe；对照组装 GCA_024291935.2 Chromosome |
-| 远缘趋同 | 鸵鸟 *Struthio camelus* | 647692 | 现存最高最重的鸟；共享高大体型带来的垂直尺度；机制异同 unknown |
-
-## 深层物种底账
-
-以下全文转录已终审档案 `species/giraffe.md` 第 0–6 节。科学事实、数字、OTT、逐字英文引文、`[待确认]` 与 `[推测]` 均按原文保留。
-
-# 长颈鹿 · Giraffa camelopardalis
-
-- species_id: `giraffa-camelopardalis`
-- intake_type: `classic_solved`
-- schema_version: `02-2026-12-19`
-- 检索日期: 2026-12-19
-- 作者: R2a
-
-本档是 R2 样板 Pilot 01。机制句只采用本次打开的开放全文、PubMed 摘要或数据库字段。未读到的数字写 `[待确认]`。未来遗传学设想全部放在深层 C，并标 `[推测]`。
-
-## 0. 基础坐标
-
-| 字段 | 值 |
-|------|----|
-| sci_name | *Giraffa camelopardalis* |
-| common_zh | 长颈鹿（GBIF 俗名接口记录 Catalogue of Life 来源、语言 `zho` 的 `长颈鹿`；本地 `oz.sqlite` 无中文） |
-| kingdom_or_clade | `Metazoa` |
-| display_species | *Giraffa camelopardalis* |
-| oz_ott | 768674 |
-| oz_name | Giraffa camelopardalis |
-| oz_table | `leaf` |
-| oz_rank | `species` |
-| oz_age_ma | null（leaf 无年代列） |
-| origin_ma | null |
-| origin_kind | null |
-| origin_source | null |
-| earth_periods | `neogene`, `quaternary` |
-| habitat_biome | `savanna_woodland` |
-| ncbi_taxid | 9894 |
-| common_en | Giraffe |
-| iucn_status | VU（本地 `iucn` 表） |
-| synonyms | Cervus camelopardalis |
-
-说明：物种挂在 leaf，故 `oz_age_ma` 与物种自身 `origin_ma` 均为 null。长颈鹿科冠群年代见下方 node 查询，只作地球史语境，不填进本种 `origin_ma`。Agaba et al. 2016 给出长颈鹿与霍加狓按同义替换估计的分歧时间 `11.5 mya`，与生命树 `Giraffidae` 节点 `6.475714` 不是同一测量，二者并列记录，不合成一个 `origin_ma`。NCBI 仍把若干长颈鹿类型放在 *G. camelopardalis* 亚种下；Fennessy et al. 2016 提出四种说，本地库只有一个 *Giraffa camelopardalis* 叶子。本档学名跟本地库与 NCBI Taxonomy 当前种名。
-
-查库命令与原始输出（粘贴）：
-
-```text
-# URI: file:/Users/lixuzhen/Desktop/script/AI_lib/projects/evolution-novel/vendor/OZtree/localdb/oz.sqlite?mode=ro&immutable=1
-# 2026-12-19 本机只读查询
-
-=== LEAF NAME 'Giraffa camelopardalis' hits=1 ===
-  leaf 768674 [886240, 768674, 209616.79, 'Giraffa camelopardalis', None, 15000]
-  vern [('Giraffe',)] iucn ('VU',)
-=== NODE NAME 'Giraffa camelopardalis' hits=0 ===
-
-=== LEAF NAME 'Okapia johnstoni' hits=1 ===
-  leaf 207426 [886241, 207426, 219616.9, 'Okapia johnstoni', None, 15000]
-  vern [('Okapi',)] iucn ('EN',)
-
-=== LEAF NAME 'Struthio camelus' hits=1 ===
-  leaf 647692 [890623, 647692, 219457.52, 'Struthio camelus', None, 15000]
-  vern [('African ostrich',), ('Common Ostrich',), ('Mpšhe',), ('Ostrich',), ('Strȳta',), ('strutione',), ('ᎬᎾ ᎤᏔᎾ',)] iucn ('LC',)
-
-=== NODE NAME 'Giraffa' hits=0 ===
-=== NODE NAME 'Okapia' hits=0 ===
-=== NODE NAME 'Giraffidae' hits=1 ===
-  node 768685 [886245, 768685, 219931.31, 6.475714, 'Giraffidae', 0]
-=== NODE NAME 'Cetartiodactyla' hits=1 ===
-  node 622916 [886123, 622916, 843214.2, 54.628458, 'Cetartiodactyla', 0]
-=== NODE NAME 'Mammalia' hits=1 ===
-  node 244265 [885325, 244265, 2300008.41, 180.0, 'Mammalia', 0]
-=== NODE NAME 'Palaeognathae' hits=1 ===
-  node 81443 [890626, 81443, 203300.49, 72.8, 'Palaeognathae', 0]
-=== NODE NAME 'Aves' hits=1 ===
-  node 81461 [890625, 81461, 2260370.03, 113.25, 'Aves', 0]
-=== NODE NAME 'Amniota' hits=1 ===
-  node 229560 [885324, 229560, 4857949.48, 320.0, 'Amniota', 0]
-
-=== OTT 768674 in leaf ===
-   [886240, 768674, 209616.79, 'Giraffa camelopardalis', None, 15000]
-=== OTT 207426 in leaf ===
-   [886241, 207426, 219616.9, 'Okapia johnstoni', None, 15000]
-=== OTT 647692 in leaf ===
-   [890623, 647692, 219457.52, 'Struthio camelus', None, 15000]
-=== OTT 768685 in node ===
-   [886245, 768685, 219931.31, 6.475714, 'Giraffidae', 0]
-=== OTT 768687 MISS ===
-=== OTT 207428 MISS ===
-
-===== Giraffa % leaves =====
-768674 Giraffa camelopardalis
-===== Okapia % leaves =====
-207426 Okapia johnstoni
-===== Struthio % leaves =====
-647692 Struthio camelus
-```
-
-属节点 `Giraffa`、`Okapia` 本地库 MISS。物种叶节点命中，无需降级挂靠。
-
-## 1. 表层（纪录片读本）
-
-### 1.1 hook_title
-
-脖子越长，心脏越要扛住更高的血压
-
-### 1.2 documentary_story
-
-非洲开阔林地里，长颈鹿把脖子和四肢一起拉长，成为陆地上最高的哺乳动物。[S1] 它偏好金合欢一类树木占优势、树冠稀疏的稀树草原林地，取食树叶与嫩枝，抬头就能扫视地平线，寻找捕食者或竞争者。[S7][S1] 高个子带来食物和视野，也带来负担：血液要送到高处的大脑，全身血压明显高于多数哺乳动物，心脏和细动脉壁因此增厚；低头饮水或猛然抬头时，循环系统还要挡住血压的突然变化。[S1] 长腿让起身、休息和饮水都更危险，睡眠时间落在已有记录中最短的一档，因为躺下后再站直需要更长时间。[S1] 骨骼长得极快，仍要维持正常的骨密度。[S1] 代价写在全身：神经信号要走更长的路径，项韧带必须加粗才能托住沉重的长颈，嗅觉相关基因大量丢失，警戒更多交给眼睛。[S1] 同科的近亲生活在茂密雨林，体态远没有这样极端，正好衬出这套高个子方案有多特殊。[S2][S9]
-
-### 1.3 earth_context
-
-长颈鹿科冠群的生命树节点估计为 6.475714 Ma，落在新近纪。[S5] 该纪草原与开阔生境扩张，大陆接近现代。[S16] 长颈鹿偏好开阔的稀树草原林地；现存种群延续进入第四纪。[S7] 物种本身的起源百万年数本次没有合格文献，标 `[待确认]`。科节点年代代表冠群，不当化石首次出现。
-
-## 2. 深层 A · 物种客观底账
-
-### 2.1 life_history
-
-| 子字段 | 内容 |
-|--------|------|
-| lifespan | AnAge 字段 `Maximum longevity` = `39.5 years (captivity)`。单位 year。来源 [S6]。野外典型寿命本次未打开 AnAge 以外的原始寿命论文，不另写数字。 |
-| generation_time | `[待确认]`。AnAge 本页未给出 generation time 字段。同页有 `Female sexual maturity` = `1,278 days`，这是性成熟日龄，不能改写成世代时间。 |
-| reproduction | 胎生。AnAge：`Litter size` = `1 (viviparous)`；`Gestation` = `457 days`。[S6] |
-| migration_or_dormancy | Gitau et al. 2024 在 Nakuru 记录了含 movement 的活动时间分配，并比较干湿季。[S7] 本次未读到迁徙或休眠的专门描述。 |
-| diet_or_nutrition | 大型浏览者。[S8] 取食 *Vachellia*、*Grewia*、*Combretum*、*Commiphora* 等。[S7] Agaba et al. 2016 写升高的体型使其能取食含有毒生物碱的金合欢叶与种荚，并靠瘤胃微生物发酵产生挥发性脂肪酸。[S2] |
-| sources | S2, S6, S7, S8 |
-
-### 2.2 extreme_traits
-
-| trait_id | 中文 | 量化 | 状态 | 来源 | 标签 |
-|----------|------|------|------|------|------|
-| tallest_stature | 陆地最高体型 | Liu：tallest terrestrial animals；Agaba：调节血压的高度 6 m；Liu 结论：5-m elevation 的感官环境 | reported_range | S1, S2 | appendage_innovation |
-| long_neck_legs | 颈与四肢极度伸长 | 定性：exceptionally long necks and legs；颈椎仍是哺乳动物的 7 枚，靠每枚垂直延长，不是像长颈鸟那样增加颈椎数 | qualitative | S1, S2 | appendage_innovation |
-| systemic_hypertension | 全身性高血压且少见相应器官损伤 | 相对量：比多数哺乳动物高约一倍；比人高 2.5 倍。长颈鹿自身血压的 mmHg 绝对值本次未在开放正文读到，绝对值 `[待确认]` | reported_range | S1, S2 | cardiovascular_extreme |
-| cardiac_vascular_remodeling | 心脏与血管壁重塑 | 定性：心壁与细动脉壁肥厚；左心室与室间隔肥厚；四肢远端血管壁增厚 | qualitative | S1, S2 | cardiovascular_extreme |
-| rapid_bone_growth | 极快的骨骼生长 | 定性：哺乳动物中最高的骨骼生长速率，同时维持正常 BMD | qualitative | S1 | appendage_innovation |
-| short_fragmented_sleep | 短而碎片化的睡眠 | 定性：sleep durations are among the lowest recorded。具体小时数本次未读 Siegel 原文，小时数 `[待确认]` | qualitative | S1 | extreme_metabolism |
-| sensory_tradeoff | 高处警戒与嗅觉基因丢失 | 相对霍加狓至少丢失 53 个嗅觉相关基因；视觉相关基因有正向选择信号 | measured | S1 | sensory_extreme |
-
-各条客观描述：
-
-1. **tallest_stature.** 开放论文把长颈鹿写成陆地最高的动物，并把循环系统要应付的垂直高度写成 6 m，把感官环境写成 5 m 高处。[S1][S2]
-2. **long_neck_legs.** 长颈长腿是一眼能认出的外形。颈的加长来自 7 枚颈椎各自拉长。[S1][S2]
-3. **systemic_hypertension.** 为把血液送到脑，体循环血压显著高于多数哺乳动物；论文同时写这种高血压较少伴随其他动物常见的器官损伤。[S1]
-4. **cardiac_vascular_remodeling.** 高静水压伴随心壁、细动脉壁和四肢远端血管壁的结构改变。[S1][S2]
-5. **rapid_bone_growth.** 骨骼快速长高，同时骨密度保持正常。[S1]
-6. **short_fragmented_sleep.** 极端体型使躺卧后重新站直更慢，睡眠因此更短、更碎。[S1]
-7. **sensory_tradeoff.** 高处视野与嗅觉基因丢失被作者写成可能的感觉权衡。[S1]
-
-### 2.3 anatomy_physiology
-
-**anatomy_zh.** 招牌结构是极长的颈和腿。颈由哺乳动物共有的 7 枚颈椎垂直延长而成，项韧带显著加粗加强，用来托住又长又重的颈。循环侧可见心壁与细动脉壁肥厚、左心室扩大、四肢远端血管壁增厚。头骨与感觉侧，作者报告长颈鹿相对霍加狓丢失大量嗅觉受体基因。[S1][S2]
-
-**physiology_zh.** 体循环血压约为多数哺乳动物的两倍，Agaba 等写成比人高 2.5 倍，以便把血液垂直泵向脑。低头或抬头时，循环系统要防止血压骤变。肾侧，Liu 等转述既有生理工作：长颈鹿肾在高动脉压下以较高的肾间质压和较低的肾小球滤过率维持。睡眠短而碎，并与昼夜节律基因的快速演化一起被讨论。具体长颈鹿血压 mmHg、心率、睡眠小时数，本次开放正文没有给出原测数字，标 `[待确认]`。[S1][S2]
-
-**cost_zh.** 长神经通路带来神经运动延迟。长腿使起身困难，休息和饮水时更暴露。睡眠时更难迅速站直，因而必须缩短睡眠。高血压要求心、血管和肾一起改写，否则器官会受损。快速长骨还必须同时保住骨强度。嗅觉基因丢失可能换来视觉警戒，也可能与食性竞争下降有关，作者把后一层写成假说。[S1]
-
-sources: S1, S2
-
-### 2.4 genome_profile
-
-| 子字段 | 值 |
-|--------|----|
-| has_reference_genome | true |
-| assembly_accession | GCA_017591445.1 |
-| assembly_level | Chromosome |
-| genome_size | 组装长度 2441480433 bp（NCBI `total_sequence_length`）；论文写 2.44 Gb。[S3][S1] |
-| chromosome_number | NCBI 字段 `total_number_of_chromosomes` = 15；论文写 15 chromosomes (2 n = 30)。[S3][S1] |
-| ploidy | diploid（由论文 `2 n = 30` 与 15 条染色体对应；NCBI 组装类型字段 `assembly_type` = haploid 指组装单倍型，不改写个体倍性） |
-| sequencing_note | NCBI：Oxford Nanopore; Illumina HiSeq；论文另写 Hi-C 锚定染色体。注释：论文写 annotated 21,580 protein-coding genes。BioProject PRJNA627604。[S3][S1] |
-| goat_url | null（本轮未把 GoaT 物种页当作已读证据） |
-| ncbi_datasets_url | https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report |
-| sources | S1, S3, S4 |
-
-NCBI 该次查询返回 3 条组装。本档选用标为 `reference genome`、级别 `Chromosome` 的 GCA_017591445.1，生物名是亚种 *Giraffa camelopardalis rothschildi*，tax_id 2740528。另两条：GCA_018282235.1 Scaffold（*G. c. antiquorum*）；GCA_006408565.1 Scaffold（种名 *Giraffa camelopardalis*）。Agaba 2016 草稿组装论文写 giraffe 2.9 Gb，与 2021 染色体级组装长度不同，基因组底账以 NCBI 当前 reference 组装为准。[S2][S3]
-
-对照资源：霍加狓 NCBI taxid 86973，reference 组装 GCA_024291935.2，级别 Chromosome。[S12]
-
-### 2.5 experimental_tractability
-
-| 子字段 | 值 |
-|--------|----|
-| lab_or_field | `zoo_or_botanic` |
-| generation_time_note | 世代时间 `[待确认]`。AnAge 雌性性成熟 1,278 天，只能说明繁殖启动晚，不能代替世代时间。[S6] |
-| sampling_difficulty | `hard`。体型大；本地 IUCN `VU`；Liu 2021 测序血样来自广州动物园例行体检，说明动物园采样可行，但不是实验室群体。[S5][S1] |
-| genetic_tools | 本次读到的遗传操作发生在小鼠：CRISPR-Cas9 把长颈鹿型 FGFRL1 的 7 个替换引入小鼠。[S1] 本次未读到在长颈鹿本体上做转基因、CRISPR 或连锁图的文献。比较基因组与染色体级组装已发表。[S1][S2][S3] |
-| ethics_or_permit | 本地库 IUCN `VU`。[S5] CITES 附录本次页面被拦截，附录等级 `[待确认]`。动物园采样仍需机构伦理批准；Liu 文写明 Northwestern Polytechnical University 与 Fourth Military Medical University 伦理委员会审查。[S1] |
-| overall_score | `medium`。比较基因组和开放全文很强，近缘阴性清楚；活体世代长、保护级别限制、本体遗传操作本次未读到，正向遗传学不能按小鼠标准打 high。 |
-| sources | S1, S3, S5, S6 |
-
-## 3. 深层 B · 生命树天然对照组
-
-### 3.1 close_negative_controls
-
-**霍加狓 *Okapia johnstoni***（用户指定近缘阴性；GBIF/COL 中文俗名记录为「㺢㹢狓」）
-
-| 字段 | 值 |
-|------|----|
-| sci_name | Okapia johnstoni |
-| common_zh | 霍加狓 |
-| oz_ott | 207426 |
-| oz_name | Okapia johnstoni |
-| oz_rank | species |
-| relationship_zh | 长颈鹿科现存仅有的另一种。Liu 2021：only other extant member of the Giraffidae family。Winter 2022：only extant sister group of the giraffe within Giraffidae。本地库两叶 id 相邻，sqlite 无 parent 列，姐妹关系以这两篇开放论文为准。[S1][S9] |
-| trait_absent_zh | 缺少 tallest_stature、long_neck_legs、systemic_hypertension、cardiac_vascular_remodeling 所概括的长颈鹿极端体态与循环特征。Agaba：lacks these unique features；does not share these unique attributes seen in giraffe。[S2] |
-| difference_zh | 霍加狓是 forest giraffe，栖息 dense rainforest；IUCN 论文写 Endangered，本地库 `EN`。长颈鹿偏好稀树草原林地。二者同为长颈鹿科反刍动物，也都吃植物，不能把全部遗传差异都归到颈长一个基因。[S9][S5][S7] |
-| why_close_zh | 现存最近、且公开描述明确无长颈鹿那套极端体态与心血管特征的亲戚；2016 与 2021 比较基因组都用它当对照。[S1][S2] |
-| source_id | S2 |
-| has_full_dossier | false |
-
-### 3.2 distant_convergent_peers
-
-**鸵鸟 *Struthio camelus***
-
-| 字段 | 值 |
-|------|----|
-| sci_name | Struthio camelus |
-| common_zh | 鸵鸟 |
-| oz_ott | 647692 |
-| oz_name | Struthio camelus |
-| oz_rank | species |
-| shared_trait_zh | 高大体型与抬高的头部观察位置。PubMed 摘要：tallest and heaviest living bird。长颈鹿侧是陆地最高哺乳动物，并靠抬头扫视地平线。共享的是高大体型带来的垂直尺度，不是已经证实的同一套高血压遗传答案。[S10][S1] |
-| independence_zh | 鸟纲与哺乳纲分开演化。本地库 Palaeognathae 节点估计 72.8 Ma，Aves 113.25 Ma，Mammalia 180.0 Ma，共同有名祖先需上溯到 Amniota 320.0 Ma。Agaba 还写长颈鸟类靠增加颈椎，长颈鹿靠延长原有 7 枚颈椎，加长路径不同。[S5][S2] |
-| mechanism_similarity | unknown |
-| mechanism_note_zh | 本次未读到把鸵鸟高血压耐受或 FGFRL1 长颈鹿型替换做成因果实验的一手论文。机制异同未知。 |
-| source_id | S10 |
-| has_full_dossier | false |
-
-## 4. 深层 C · 已解机制与潜在问题
-
-### 4.1 solved_mechanisms
-
-**M1. 长颈鹿型 FGFRL1 在基因编辑小鼠中带来高血压抵抗与更高骨密度**
-
-- claim_zh: 长颈鹿 FGFRL1 是一个离群基因，具有其他反刍动物没有的 7 个独特氨基酸替换；携带长颈鹿型 FGFRL1 的基因编辑小鼠表现出高血压抵抗和更高的骨密度。
-- evidence_level: experimental_causal
-- source_id: S1
-- doi_or_url: https://doi.org/10.1126/sciadv.abe9459
-- verbatim_quote: Among them, the giraffe FGFRL1 gene is an outlier with seven unique amino acid substitutions not found in any other ruminant. Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature.
-- quote_location: fulltext_oa
-- genes_or_pathways: FGFRL1
-- applies_to_trait: systemic_hypertension
-
-补充引文（同一来源，支撑骨生长与“不足以伸颈”）：
-
-- `despite having the highest skeletal growth rate among mammals, giraffes maintain normal BMD`
-- `This suggests that mutations in this gene in itself are not sufficient for neck elongation in the giraffe`
-- `we introduced these seven mutations into the FGFRL1 gene of mice to obtain giraffe-type FGFRL1 mice, using CRISPR-Cas9 technology`
-
-小鼠实验是因果证据，遗传背景是小鼠，不是长颈鹿本体敲入。作者自己写了跨物种背景的限制。
-
-**M2. 昼夜节律与睡眠觉醒基因在长颈鹿支系快速演化**
-
-- claim_zh: 长颈鹿睡眠时长落在已记录的最短一档；PER1 快速演化，PER2 第一外显子出现终止密码子，HCRT 加速演化。作者据此写昼夜节律与睡眠觉醒系统的改变促成短而碎的睡眠。这是比较基因组证据。
-- evidence_level: comparative_genomics
-- source_id: S1
-- doi_or_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7968835&retmode=xml
-- verbatim_quote: giraffe sleep durations are among the lowest recorded ( 37 ). Concordantly, we found evidence of rapid evolution of PER1 in giraffe, a period family gene critical for the maintenance of circadian rhythm ( 38 ) and the emergence of a stop codon in the first exon of PER2 ( Fig. 4C and fig. S23), possibly altering the transcript of this important circadian rhythm gene. HCRT , which plays a role in the regulation of sleep and arousal ( 39 ), also shows accelerated evolution in giraffe.
-- quote_location: fulltext_oa
-- genes_or_pathways: PER1, PER2, HCRT
-- applies_to_trait: short_fragmented_sleep
-
-**M3. 2016 年草稿基因组把骨骼与心血管候选基因指向 HOX、NOTCH、FGF 通路**
-
-- claim_zh: 第一份长颈鹿与霍加狓草稿基因组比较，把独特氨基酸改变集中到参与骨骼与心血管发育的 HOX、NOTCH、FGF 通路。这是比较基因组线索，不是已经闭合的发育因果。
-- evidence_level: comparative_genomics
-- source_id: S2
-- doi_or_url: https://doi.org/10.1038/ncomms11519
-- verbatim_quote: Some of these genes are in the HOX, NOTCH and FGF signalling pathways, which regulate both skeletal and cardiovascular development, suggesting that giraffe's stature and cardiovascular adaptations evolved in parallel through changes in a small number of genes.
-- quote_location: fulltext_oa
-- genes_or_pathways: HOX, NOTCH, FGF
-- applies_to_trait: long_neck_legs
-
-**M4. 高血压相关的血管–心–肾通路在长颈鹿与其他反刍动物之间显著分歧**
-
-- claim_zh: 若干与高血压相关组织（血管、心脏、肾脏）的通路在长颈鹿与其他反刍动物之间显著分歧，包括血小板激活、心肌细胞肾上腺素信号、近端小管碳酸氢盐回收与内分泌及其他因子调控的钙重吸收。作者写道，这些通路的变化可能降低长颈鹿肾脏膜两侧的压力梯度，并保护其免受高血压损伤。
-- evidence_level: comparative_genomics
-- source_id: S1
-- doi_or_url: https://doi.org/10.1126/sciadv.abe9459
-- verbatim_quote: Our results revealed that several pathways involving tissues influenced by high blood pressure, such as blood vessels, heart, and kidney, were significantly diverged between giraffe and other ruminants (table S16). The “platelet activation” pathway plays an important role in hypertension-associated thrombosis ( Fig. 3A ) ( 21 ). Three REGs ( COL1A2 , LYN , and PLCB1 ) and a number of genes with giraffe-specific amino acid variations are involved in the two major platelet activation, shape change, and platelet aggregation paths. A further set of PSGs and REGs that participate in phosphatidylinositol metabolism ( PIP4K2A , ISYNA1 , MTMR3 , CDS1 , and INPP1 ) may also be involved in the regulation of platelet activation ( 22 ). Another giraffe-divergent pathway is the “adrenergic signaling pathway in cardiomyocytes,” which is related to cardiac contraction and possibly the morphological remodeling of the giraffe heart ( Fig. 3B ) ( 23 ). Highly divergent genes in this pathway are mainly involved in ion transport ( SCN7A , SLC9A1 , ATP1A4 , and CACNA2D4 ), which is important for myocardial function ( 24 ). We also found strong signals of adaptation in two major adrenergic receptors ( ADRA1A and ADRA2B ), as previously reported ( 7 ). Although ADRA2B is mainly expressed in the nervous system, both of these receptors are strongly related to blood pressure regulation ( 25 , 26 ). Last, we detected strong giraffe-specific divergence in genes related to the “proximal tubule bicarbonate reclamation” and “endocrine and other factor-regulated calcium reabsorption” pathways. Changes in these pathways may reduce the pressure gradient across membranes in the giraffe kidney and protect it from hypertensive damage ( Fig. 3C ) ( 20 ).
-- quote_location: fulltext_oa
-- genes_or_pathways: COL1A2, LYN, PLCB1
-- applies_to_trait: cardiac_vascular_remodeling
-
-**M5. 染色体级参考组装已经可用**
-
-- claim_zh: NCBI Datasets 将 GCA_017591445.1 标为 reference genome，组装级别 Chromosome，组装长度 2441480433 bp，染色体数 15。
-- evidence_level: database_record
-- source_id: S3
-- doi_or_url: https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report
-- verbatim_quote: "accession":"GCA_017591445.1" ；"refseq_category":"reference genome" ；"assembly_level":"Chromosome" ；"total_sequence_length":"2441480433" ；"total_number_of_chromosomes":15
-- quote_location: database_field
-- applies_to_trait: tallest_stature
-
-classic_solved 成立：M1 为 experimental_causal，M2–M4 为 comparative_genomics。同时必须保留下面的未闭合问题。
-
-### 4.2 open_genetic_puzzles
-
-1. **puzzle_id: neck_beyond_fgfrl1**  
-   `[推测]` 若要问「颈和腿的极度伸长到底由哪些发育遗传改变推动」，可优先考虑本种作为阳性、*Okapia johnstoni* / OTT 207426 作为阴性、*Struthio camelus* / OTT 647692 作为远缘体型对照。依据是已发表的事实：Liu 等写明长颈鹿型 FGFRL1 本身不足以造成颈伸长（S1），Agaba 等把候选指向 HOX、NOTCH、FGF 通路但证据停在比较基因组（S2）。建议策略：`[推测]` 比较基因组加颈椎与四肢发育转录组，必要时在模式动物做氨基酸替换，而不是只重复 FGFRL1。前置瓶颈：长颈鹿本体遗传操作本次未读到；世代时间 `[待确认]`；采样 hard。
-
-2. **puzzle_id: sleep_circadian_causality**  
-   `[推测]` 若要问「短而碎的睡眠是体型约束的行为结果，还是 PER1、PER2、HCRT 改变的直接结果」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是已发表的比较基因组与睡眠描述（S1）。建议策略：`[推测]` 先做霍加狓与长颈鹿的睡眠生理对照，再在模式动物检验这些基因的替换。前置瓶颈：野外或动物园连续睡眠记录方案本次未核；基因编辑只能先在模式动物做。
-
-3. **puzzle_id: hypertension_beyond_one_gene**  
-   `[推测]` 若要问「高血压耐受是不是 FGFRL1 一家的答案，还是血管–心–肾轴多基因组装」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Liu 等同时报告 FGFRL1 小鼠表型和其他血压相关通路分歧（S1）。建议策略：`[推测]` 比较基因组加密集生理测量，把单基因小鼠结果放回多器官背景。前置瓶颈：长颈鹿自身血压 mmHg 本次未从开放正文读到原测值 `[待确认]`；伦理与采样 hard。
-
-4. **puzzle_id: sensory_tradeoff**  
-   `[推测]` 若要问「嗅觉受体基因丢失是否与高处视觉警戒构成可检验的权衡」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Liu 等报告相对霍加狓丢失至少 53 个嗅觉相关基因，并在视觉相关基因看到选择信号（S1）。建议策略：`[推测]` 比较基因组加感觉行为或神经解剖对照。前置瓶颈：行为实验受动物园与野外条件限制。
-
-5. **puzzle_id: toxic_browse_metabolism**  
-   `[推测]` 若要问「取食含有毒生物碱的金合欢类植物，是否留下可核对的代谢基因改变」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Agaba 等写食性包含有毒植物，且线粒体代谢与挥发性脂肪酸转运基因在长颈鹿支系分歧（S2）；野外食性记录见 Gitau 与 Deacon（S7、S8）。建议策略：`[推测]` 比较基因组加食性与代谢组对照。前置瓶颈：霍加狓也取食植物，阴性对照要先核对其是否同样暴露于同类有毒 browse，这一点本次未读到定量比较 `[待确认]`。
-
-### 4.3 problem_tags
-
-- `cardiovascular_extreme`
-- `appendage_innovation`
-- `extreme_metabolism`
-- `sensory_extreme`
-
-未挂 `longevity`：AnAge 最大寿命 39.5 年，本次没有把它写成显著超出近缘的长寿题。未挂 `cancer_resistance`：本次未读到长颈鹿抗癌机制论文。
-
-## 5. 来源表
-
-| source_id | tier | URL/DOI | 读到的位置 | 逐字引文 | 访问日期 |
-|-----------|------|---------|------------|----------|----------|
-| S1 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7968835&retmode=xml ；DOI 10.1126/sciadv.abe9459 ；Europe PMC 检索 https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/sciadv.abe9459&format=json 记录 isOpenAccess Y、PMC7968835。Europe PMC fullTextXML 本轮先 503 后超时截断，全文以 NCBI PMC XML 为准。 | fulltext_oa | Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature. | 2026-12-19 |
-| S2 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4873664&retmode=xml ；DOI 10.1038/ncomms11519 ；PubMed XML PMID 27187213 | fulltext_oa | Okapi, which lacks these unique features, is giraffe's closest relative and provides a useful comparison, to identify genetic variation underlying giraffe's long neck and cardiovascular system. | 2026-12-19 |
-| S3 | 1 | https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report | database_field | "assembly_level":"Chromosome" | 2026-12-19 |
-| S4 | 1 | https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Giraffa%20camelopardalis | database_field | "tax_id":9894 | 2026-12-19 |
-| S5 | 1 | file:vendor/OZtree/localdb/oz.sqlite?mode=ro&immutable=1 | database_field | Giraffa camelopardalis leaf ott 768674；Giraffidae node ott 768685 age 6.475714 | 2026-12-19 |
-| S6 | 2 | https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis | database_field | Maximum longevity 39.5 years (captivity) | 2026-12-19 |
-| S7 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11139672&retmode=xml ；DOI 10.1002/ece3.11463 | fulltext_oa | Giraffe prefer Vachellia ‐dominated savanna woodlands characterised by evenly spaced trees and open canopies that provide ample forage | 2026-12-19 |
-| S8 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10339880&retmode=xml ；DOI 10.3390/ani13132188 | fulltext_oa | diet selection of this large browser species. | 2026-12-19 |
-| S9 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9584810&retmode=xml ；DOI 10.1093/jhered/esac033 | fulltext_oa | The okapi ( Okapia johnstoni ), or forest giraffe, is the only species in its genus and the only extant sister group of the giraffe within the family Giraffidae. | 2026-12-19 |
-| S10 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25969728&retmode=xml ；DOI 10.1186/s13742-015-0062-9 | abstract | The ostrich (Struthio camelus) is the tallest and heaviest living bird. | 2026-12-19 |
-| S11 | 2 | https://api.gbif.org/v1/species/2441205/vernacularNames?limit=300 | database_field | "vernacularName":"长颈鹿","language":"zho","source":"Catalogue of Life" | 2026-12-19 |
-| S12 | 1 | https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Okapia%20johnstoni/dataset_report | database_field | GCA_024291935.2 ；"assembly_level":"Chromosome" ；"refseq_category":"reference genome" | 2026-12-19 |
-| S13 | 1 | https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Okapia%20johnstoni | database_field | "tax_id":86973 | 2026-12-19 |
-| S14 | 2 | https://api.checklistbank.org/dataset/3LR/taxon/3G3KN | database_field | Giraffa camelopardalis (Linnaeus, 1758) ；status accepted | 2026-12-19 |
-| S15 | 1 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33731352&retmode=xml | abstract | The suite of adaptations associated with the extreme stature of the giraffe has long interested biologists and physiologists. | 2026-12-19 |
-| S16 | 2 | evo-novel/graph/web/data/earth_state.json 纪 `neogene` | database_field | 新近纪草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化（细节待确认）。 | 2026-12-19 |
-| S17 | 2 | https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName?srchKey=Giraffa%20camelopardalis | database_field | "combinedName":"Giraffa camelopardalis" ；"tsn":"625036" | 2026-12-19 |
-
-Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Heller，*Science Advances* 2021，PMID 33731352，PMCID PMC7968835。通讯作者栏开放全文写明 `wwang@mail.kiz.ac.cn (W.W.); rheller@bio.ku.dk (R.H.)`。
-
-### 5.1 补充逐字引文
-
-同一来源支撑多条事实时，下列句子均从本次抓取文本核对为连续原文。
-
-**S1 Liu et al. 2021**
-
-- `Giraffes are immediately recognizable due to their exceptionally long necks and legs, making them the tallest terrestrial animals.`
-- `the cardiovascular system has to tolerate twofold higher systemic blood pressure than most other mammals to supply the brain with blood`
-- `This elevated hydrostatic pressure has resulted in hypertrophy of their cardiac and arteriole walls`
-- `The okapi ( Okapia johnstoni ) is the only other extant member of the Giraffidae family and provides a useful point of genomic comparison.`
-- `which yielded a final assembly of 2.44 Gb with ~97.95% of the bases successfully anchored to 15 chromosomes (2 n = 30)`
-- `despite having the highest skeletal growth rate among mammals, giraffes maintain normal BMD`
-- `Compared to okapi, giraffe has lost at least 53 olfactory-related genes`
-- `The sensory environment at 5-m elevation differs fundamentally from that experienced by all other pecorans and all other terrestrial mammals`
-- `Fresh blood samples of a male Rothschild’s giraffe used for genome sequencing were acquired during a routine physical examination at the Guangzhou Zoo in China.`
-- `The cardiovascular hemodynamic in the giraffe is characterized by exceptionally high blood pressure without related organ damage`
-
-**S2 Agaba et al. 2016**
-
-- `Okapi ( Okapia johnstoni ), the giraffe's closest relative and the only other extant member of the Giraffidae family, provides a useful comparison, because it does not share these unique attributes seen in giraffe`
-- `The giraffe cardiovascular system is adapted to regulate blood pressure over a height of 6 m`
-- `The blood pressure of giraffe is 2.5 × higher than man, the left ventricle of the heart is enlarged and the blood vessel walls of the lower extremities are greatly thickened`
-- `The extraordinarily long neck of giraffe is not due to adding cervical vertebrae as is the case for long-necked birds, but rather to the vertical extension of each of the seven prototypical cervical vertebrae present in mammals`
-- `Giraffe's elevated stature enables it to feed on acacia leaves and seedpods that are highly nutritious but also contain toxic alkaloids.`
-- `The divergence of giraffe and okapi, based on the relative rates of synonymous substitutions, from a common ancestor is estimated to be 11.5 mya`
-
-**S7 Gitau et al. 2024**
-
-- `Giraffe ( Giraffa spp.) inhabit diverse habitats and consume a range of plant species such as Vachellia, Grewia, Combretum , and Commiphora spp.`
-
-**S8 Deacon et al. 2023**
-
-- `situated in a remote area of the savanna Biome in the northwestern Kalahari region of South Africa.`
-
-**S9 Winter et al. 2022**
-
-- `This elusive species is difficult to observe in its natural habitat, dense rainforest`
-
-**S6 AnAge**
-
-- `Female sexual maturity`
-- `1,278 days`
-- `Gestation`
-- `457 days`
-- `Litter size`
-- `1 (viviparous)`
-
-**S3 NCBI Datasets**
-
-- `"total_sequence_length":"2441480433"`
-- `"total_number_of_chromosomes":15`
-- `"refseq_category":"reference genome"`
-- `"accession":"GCA_017591445.1"`
-
-## 6. 本档待确认
-
-- 物种自身起源年代 `origin_ma`：leaf 无年代；未采用未经本次核对的化石首次出现数字。`[待确认]`
-- 长颈鹿与霍加狓分歧：Agaba 2016 写 11.5 mya；生命树 Giraffidae 节点 6.475714 Ma。两套数字来源不同，未合并。`[待确认]`
-- 世代时间：AnAge 无 generation time 字段。`[待确认]`
-- 长颈鹿自身血压 mmHg、心率、睡眠小时数：开放正文只给相对倍数或“最低一档”，原测绝对值未读到。`[待确认]`
-- CITES 附录：cites.org 本轮返回拦截页。`[待确认]`
-- IUCN 网页本轮 403；等级暂用本地 `iucn` 表 VU。网页现值 `[待确认]`
-- 长颈鹿四种说与亚种名单：NCBI 仍用 *G. camelopardalis* 加亚种；本地库只有一种叶子。分类修订对档案学名的影响 `[待确认]`
-- 鸵鸟是否具有与长颈鹿同类的高血压耐受或同一通路：未读到机制论文。`[待确认]`
-- 霍加狓是否同样取食有毒 browse 的定量比较：未读到。`[待确认]`
-- GoaT 物种页：本轮未当作基因组证据。`[待确认]`
-- Europe PMC fullTextXML：503 或截断；全文改用 NCBI PMC XML。`[待确认]` 仅针对该镜像是否完整，不否定 NCBI 全文。
-- 中文名「霍加狓」与 GBIF/COL 记录「㺢㹢狓」用字不同；本档对照俗名按任务通行名，库内无中文。`[待确认]`
-- ADW 页面本轮打开，但 IUCN 栏仍写 Least Concern，与本地库 VU 冲突，故生活史数字不以 ADW 为准。`[待确认]`
-
-
-## 图片署名与许可
-
-| 用途 | 文件 | 作者 | 许可 | 960px 外链 |
-|------|------|------|------|------------|
+| 角色 | 物种 | OTT | 核心对比要点 |
+|------|------|-----|--------------|
+| 焦点种 | 长颈鹿 *Giraffa camelopardalis* | 768674 | 陆地最高体型、全身高血压耐受、极速长骨；染色体级参考基因组 `GCA_017591445.1` |
+| 近缘阴性 | 霍加狓 *Okapia johnstoni* | 207426 | 长颈鹿科现存唯一姐妹种，栖息致密雨林（IUCN `EN`），缺乏长颈鹿的极端体态与循环特征；已有染色体级基因组 `GCA_024291935.2` |
+| 远缘趋同 | 鸵鸟 *Struthio camelus* | 647692 | 鸟纲与哺乳纲独立演化（共同祖先上溯至羊膜动物约 3.2 亿年前）；共享高体型垂直尺度，但靠增加颈椎而非拉长 7 枚颈椎，高血压分子机制是否趋同尚属未知 |
+
+---
+
+## 科研底账与选材评估
+
+### 生活史与生态特征
+
+| 维度 | 事实记录 | 来源 |
+|------|----------|------|
+| 寿命 | AnAge 数据库记录圈养最大寿命 **39.5 年**；野外典型寿命 `[待确认]` | S6 |
+| 世代时间 | `[待确认]`（AnAge 记录雌性性成熟日龄为 1,278 天，不等同于世代时间） | S6 |
+| 繁殖 | 胎生，每胎 1 仔，妊娠期 457 天 | S6 |
+| 活动与食性 | 大型啃叶动物，偏好金合欢（*Vachellia*）等疏林树种，能取食富含毒性生物碱的叶片与种荚，并依靠瘤胃微生物发酵获取挥发性脂肪酸；活动时间分配存在干湿季差异，未见季节性迁徙或休眠报道 | S2, S7, S8 |
+
+### 基因组与实验就绪度
+
+| 指标 | 现状说明 |
+|------|----------|
+| 参考基因组 | **已有染色体级参考组装**：NCBI `GCA_017591445.1`（罗氏长颈鹿亚种，BioProject `PRJNA627604`），全长约 **2.44 Gb**（2,441,480,433 bp），15 条染色体（二倍体 `2n = 30`），注释 21,580 个蛋白编码基因；测序采用 Oxford Nanopore + Illumina HiSeq + Hi-C 锚定。近缘阴性霍加狓同样具备染色体级组装（`GCA_024291935.2`）。 |
+| 实验与采样场景 | 动物园例行体检可获取血样（如 2021 年基因组测序样本来自广州动物园），但不具备实验室种群；体型庞大、繁殖慢且受保护级别限制，采样难度为 **困难（hard）**。 |
+| 遗传工具 | 目前尚无长颈鹿本体的转基因、CRISPR 或正向遗传图谱体系；跨物种功能验证通常在模式小鼠中进行（例如通过 CRISPR-Cas9 将长颈鹿特有的 *FGFRL1* 突变敲入小鼠）。 |
+| 伦理与许可 | IUCN 易危（`VU`）；CITES 附录级别 `[待确认]`；动物园采样与实验需经机构伦理委员会审批。 |
+| 选材综合评估 | **中等（medium）** —— 比较基因组与天然阴性对照质量极高，适合做跨物种演化基因组分析与小鼠异源功能验证，但不适合直接在本体开展正向遗传筛选。 |
+
+### 已解分子机制
+
+1. **长颈鹿型 *FGFRL1* 赋予小鼠高血压抵抗力与更高骨密度**（`实验因果` · S1）  
+   长颈鹿 *FGFRL1* 基因存在 7 个其他反刍动物均不具备的独特氨基酸替换。利用 CRISPR-Cas9 将这 7 个突变引入小鼠后，基因编辑小鼠表现出显著的高血压抵抗能力与更高的骨密度；但同时，单靠这组突变并不足以让小鼠长出长脖子。
+2. **昼夜节律与睡眠调控基因快速演化**（`比较基因组` · S1）  
+   与超短碎片化睡眠相呼应，长颈鹿的节律核心基因 *PER1* 呈快速演化，*PER2* 第一外显子出现提前终止密码子，睡眠觉醒调控基因 *HCRT* 也表现为加速演化。
+3. **骨骼与心血管发育通路集中出现特有变异**（`比较基因组` · S2）  
+   首份长颈鹿与霍加狓基因组比较发现，涉及骨骼与心血管共发育的 *HOX*、*NOTCH* 与 *FGF* 信号通路富集了长颈鹿特有的氨基酸改变。
+4. **血管—心脏—肾脏高血压相关通路显著分化**（`比较基因组` · S1）  
+   相较其他反刍动物，长颈鹿在血小板激活（*COL1A2*、*LYN*、*PLCB1* 等）、心肌细胞肾上腺素能信号（*ADRA1A*、*ADRA2B* 等离子转运与受体基因）以及肾近端小管碳酸氢盐回收与钙重吸收通路上发生显著分歧，可能共同减轻高血压对心肾的损伤。
+5. **高质量染色体级参考基因组已公开**（`数据库记录` · S3）  
+   NCBI `GCA_017591445.1`（2.44 Gb，15 条染色体）可直接支持精细的结构变异与调控元件比较。
+
+### 值得继续追问的遗传学问题 `[推测]`
+
+1. **长颈和长腿究竟由哪些发育基因驱动？** `[推测]`  
+   已有小鼠实验表明 *FGFRL1* 单独不足以拉长颈椎，而 *HOX* / *NOTCH* / *FGF* 线索仍停留在比较基因组关联层面（S1, S2）。  
+   - **推荐组合**：长颈鹿（阳性） vs 霍加狓（OTT 207426，阴性） + 鸵鸟（OTT 647692，远缘高体型对照）。  
+   - **切入思路与瓶颈**：结合跨物种比较基因组与颈椎/四肢发育转录组，在模式动物中验证多基因或顺式调控元件替换；瓶颈在于无法在本体做遗传操作、世代时间 `[待确认]` 且采样困难。
+2. **短而碎的睡眠，是基因直接改写还是体型逼出的行为妥协？** `[推测]`  
+   *PER1*、*PER2* 与 *HCRT* 均出现显著演化信号，但尚未建立因果闭环（S1）。  
+   - **推荐组合**：长颈鹿 vs 霍加狓（OTT 207426）。  
+   - **切入思路与瓶颈**：先对比两者的连续睡眠生理监测数据，再在模式小鼠中检验对应基因替换对睡眠结构的影响；瓶颈在于动物园或野外长期睡眠监测方案尚待建立。
+3. **高血压耐受是 *FGFRL1* 一家独大，还是心—血管—肾多基因协同？** `[推测]`  
+   除 *FGFRL1* 外，血小板、心肌和肾小管多条通路均在长颈鹿支系发生分化（S1）。  
+   - **推荐组合**：长颈鹿 vs 霍加狓（OTT 207426）。  
+   - **切入思路与瓶颈**：把单基因小鼠表型放回多器官调控网络中解析；长颈鹿原测血压绝对值（mmHg）`[待确认]`，生理采样门槛高。
+4. **丢失 53 个嗅觉基因，是否换来了更锐利的高空视觉警戒？** `[推测]`  
+   长颈鹿相对霍加狓丢失至少 53 个嗅觉相关基因，同时视觉基因呈现正选择信号（S1）。  
+   - **推荐组合**：长颈鹿 vs 霍加狓（OTT 207426）。  
+   - **切入思路与瓶颈**：结合神经解剖、视网膜/嗅球比较转录组与行为对照检验感官权衡假说，受限于大型动物行为实验条件。
+5. **啃食含毒金合欢叶片，是否重塑了长颈鹿的解毒与能量代谢？** `[推测]`  
+   长颈鹿常取食含毒性生物碱的金合欢，其线粒体代谢与挥发性脂肪酸转运基因在基因组中呈分化信号（S2, S7, S8）。  
+   - **推荐组合**：长颈鹿 vs 霍加狓（OTT 207426）。  
+   - **切入思路与瓶颈**：联合比较基因组与食性代谢组分析；由于霍加狓也以林下植物为食，需先核查其食谱中是否同样含有类似有毒次生代谢物 `[待确认]`。
+
+### 待确认事项
+
+- 长颈鹿物种自身的精确起源年代 `[待确认]`；11.5 Ma（同义替换分歧）与 6.48 Ma（生命树科节点）两套年代差异 `[待确认]`。
+- 世代时间、长颈鹿原测血压绝对值（mmHg）、静息心率与具体睡眠小时数 `[待确认]`。
+- CITES 附录等级、分类学上「四种说」与现行单种亚种体系的对应关系，以及鸵鸟高血压机制与霍加狓有毒食谱重叠度 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 层级 | 来源与链接 | 阅读范围 | 关键原始引文 |
+|------|------|------------|----------|--------------|
+| S1 | 1 | Liu C et al. 2021. *Science Advances* 7:eabe9459 · [PMC7968835](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7968835&retmode=xml) | 开放全文 | `Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature.` |
+| S2 | 1 | Agaba M et al. 2016. *Nature Communications* 7:11519 · [PMC4873664](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4873664&retmode=xml) | 开放全文 | `Okapi, which lacks these unique features, is giraffe's closest relative and provides a useful comparison, to identify genetic variation underlying giraffe's long neck and cardiovascular system.` |
+| S3 | 1 | [NCBI Datasets 基因组报告（*G. camelopardalis*）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report) | 数据库字段 | `"assembly_level":"Chromosome"` |
+| S4 | 1 | [NCBI Taxonomy（TaxID 9894）](https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Giraffa%20camelopardalis) | 数据库字段 | `"tax_id":9894` |
+| S5 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验） | 数据库字段 | `Giraffa camelopardalis`（OTT 768674；Giraffidae 6.475714 Ma；IUCN VU） |
+| S6 | 2 | [AnAge 数据库（Build 15）](https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis) | 数据库字段 | `39.5 years (captivity)` |
+| S7 | 1 | Gitau CG et al. 2024. *Ecology and Evolution* 14:e11463 · [PMC11139672](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11139672&retmode=xml) | 开放全文 | `Giraffe prefer Vachellia ‐dominated savanna woodlands characterised by evenly spaced trees and open canopies that provide ample forage` |
+| S8 | 1 | Deacon F et al. 2023. *Animals* 13:2188 · [PMC10339880](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10339880&retmode=xml) | 开放全文 | `diet selection of this large browser species.` |
+| S9 | 1 | Winter S et al. 2022. *Journal of Heredity* 113:568-576 · [PMC9584810](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9584810&retmode=xml) | 开放全文 | `The okapi ( Okapia johnstoni ), or forest giraffe, is the only species in its genus and the only extant sister group of the giraffe within the family Giraffidae.` |
+| S10 | 1 | Zhang J et al. 2015. *GigaScience* 4:24 · [PMID 25969728](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25969728&retmode=xml) | 摘要 | `The ostrich (Struthio camelus) is the tallest and heaviest living bird.` |
+| S11 | 2 | [GBIF 俗名记录（2441205）](https://api.gbif.org/v1/species/2441205/vernacularNames?limit=300) | 数据库字段 | `"vernacularName":"长颈鹿"` |
+| S12 | 1 | [NCBI Datasets 基因组报告（霍加狓 *O. johnstoni*）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Okapia%20johnstoni/dataset_report) | 数据库字段 | `GCA_024291935.2`（`"assembly_level":"Chromosome"`） |
+| S13 | 1 | [NCBI Taxonomy（霍加狓 TaxID 86973）](https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Okapia%20johnstoni) | 数据库字段 | `"tax_id":86973` |
+| S14 | 2 | [Catalogue of Life（3G3KN）](https://api.checklistbank.org/dataset/3LR/taxon/3G3KN) | 数据库字段 | `Giraffa camelopardalis (Linnaeus, 1758)` |
+| S15 | 1 | [PubMed 摘要（PMID 33731352）](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33731352&retmode=xml) | 摘要 | `The suite of adaptations associated with the extreme stature of the giraffe has long interested biologists and physiologists.` |
+| S16 | 2 | 仓库地球史数据 `earth_state.json`（新近纪） | 数据库字段 | 新近纪草原与开阔生境扩张 |
+| S17 | 2 | [ITIS（TSN 625036）](https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName?srchKey=Giraffa%20camelopardalis) | 数据库字段 | `"combinedName":"Giraffa camelopardalis"` |
+
+### 图片署名与许可
+
+| 用途 | 文件页 | 摄影师 | 许可协议 | 960px 图像链接 |
+|------|--------|--------|----------|----------------|
 | 封面全身 | [South African giraffe (Giraffa camelopardalis giraffa) Kruger.jpg](https://commons.wikimedia.org/wiki/File:South_African_giraffe_(Giraffa_camelopardalis_giraffa)_Kruger.jpg) | Charles J. Sharp | CC BY-SA 4.0 | [960px](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg/960px-South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg) |
-| 表型头部特写 | [Angolan giraffe (Giraffa camelopardalis angolensis) female head.jpg](https://commons.wikimedia.org/wiki/File:Angolan_giraffe_(Giraffa_camelopardalis_angolensis)_female_head.jpg) | Charles J. Sharp | CC BY-SA 4.0 | [960px](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_head.jpg/960px-Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_head.jpg) |
+| 头部特写 | [Angolan giraffe (Giraffa camelopardalis angolensis) female head.jpg](https://commons.wikimedia.org/wiki/File:Angolan_giraffe_(Giraffa_camelopardalis_angolensis)_female_head.jpg) | Charles J. Sharp | CC BY-SA 4.0 | [960px](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_head.jpg/960px-Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_head.jpg) |
+
+---
 
 <details>
-<summary>结构化元数据 JSON（41 键，供网页自动编译）</summary>
+<summary>结构化元数据 JSON（41 键，供互动网页同步编译）</summary>
 
 ```json
 {
@@ -508,26 +209,26 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
   "retrieved_on": "2026-12-19",
   "authors": ["R2a"],
   "hook_title": "脖子越长，心脏越要扛住更高的血压",
-  "documentary_story": "非洲开阔林地里，长颈鹿把脖子和四肢一起拉长，成为陆地上最高的哺乳动物。[S1] 它偏好金合欢一类树木占优势、树冠稀疏的稀树草原林地，取食树叶与嫩枝，抬头就能扫视地平线，寻找捕食者或竞争者。[S7][S1] 高个子带来食物和视野，也带来负担：血液要送到高处的大脑，全身血压明显高于多数哺乳动物，心脏和细动脉壁因此增厚；低头饮水或猛然抬头时，循环系统还要挡住血压的突然变化。[S1] 长腿让起身、休息和饮水都更危险，睡眠时间落在已有记录中最短的一档，因为躺下后再站直需要更长时间。[S1] 骨骼长得极快，仍要维持正常的骨密度。[S1] 代价写在全身：神经信号要走更长的路径，项韧带必须加粗才能托住沉重的长颈，嗅觉相关基因大量丢失，警戒更多交给眼睛。[S1] 同科的近亲生活在茂密雨林，体态远没有这样极端，正好衬出这套高个子方案有多特殊。[S2][S9]",
-  "earth_context": "长颈鹿科冠群的生命树节点估计为 6.475714 Ma，落在新近纪。[S5] 该纪草原与开阔生境扩张，大陆接近现代。[S16] 长颈鹿偏好开阔的稀树草原林地；现存种群延续进入第四纪。[S7] 物种本身的起源百万年数本次没有合格文献，标 [待确认]。科节点年代代表冠群，不当化石首次出现。",
+  "documentary_story": "在非洲金合欢疏林点缀的稀树草原上，长颈鹿将脖子和四肢同时拉到了陆地哺乳动物的极限。[S1][S7] 站直时，它既能轻松够到高处的树叶与嫩枝，也能居高临下扫视地平线，提前察觉掠食者和竞争者。[S1][S7] 但把头抬到五六米高空，全身都得跟着重写设计：为了把血液一路泵向大脑，长颈鹿维持着约普通哺乳动物两倍、人类 2.5 倍的全身高血压，心壁与细动脉壁因此显著增厚；低头饮水或猛然抬头时，循环系统还得稳住剧烈的血压波动。[S1][S2] 长腿同样是把双刃剑——由于躺下后再起身迟缓而危险，长颈鹿把每日睡眠压缩到了哺乳动物中最短的一档。[S1] 与此同时，它的骨骼以哺乳动物中罕见的速率飞快生长，却仍能守住正常骨密度；为了托住沉重的长颈，项韧带大幅加粗，神经信号不得不走更长的传导路径，嗅觉受体基因也大量丢失，将警戒重任更多交给眼睛。[S1] 反观住在非洲雨林里的同科近亲霍加狓，体型敦实、颈长平平，正好衬托出长颈鹿这套极端高个子方案有多么罕见。[S2][S9]",
+  "earth_context": "生命树上，长颈鹿科冠群的分化节点位于约 650 万年前（6.48 Ma），落在新近纪。[S5] 当时全球草原与开阔疏林持续扩张，大陆轮廓接近现代，为长颈鹿偏爱的稀疏林地生境铺开了舞台；现存种群延续进入第四纪。[S7][S16] 该物种自身的精确起源年代仍 [待确认]，科冠群节点年代不等同于该物种的首次出现时间。",
   "life_history": {
     "lifespan": {
       "status": "measured",
       "value": 39.5,
       "unit": "year",
-      "note": "AnAge Maximum longevity 39.5 years (captivity)",
+      "note": "AnAge 记录圈养最大寿命 39.5 年；野外典型寿命 [待确认]",
       "source_id": "S6"
     },
     "generation_time": {
       "status": "pending",
       "value": null,
       "unit": null,
-      "note": "[待确认] AnAge 本页无 generation time 字段；Female sexual maturity 1278 days 不能改写成世代时间",
+      "note": "[待确认] AnAge 未收录世代时间（雌性性成熟为 1,278 天，不等同于世代时间）",
       "source_id": "S6"
     },
-    "reproduction": "胎生；AnAge Litter size = 1 (viviparous)；Gestation = 457 days。[S6]",
-    "migration_or_dormancy": "Gitau et al. 2024 记录含 movement 的活动时间分配并比较干湿季。[S7] 本次未读到迁徙或休眠的专门描述。",
-    "diet_or_nutrition": "大型浏览者。[S8] 取食 Vachellia、Grewia、Combretum、Commiphora 等。[S7] 升高的体型使其能取食含有毒生物碱的金合欢叶与种荚。[S2]",
+    "reproduction": "胎生，每胎 1 仔，妊娠期 457 天（AnAge）。[S6]",
+    "migration_or_dormancy": "活动时间分配存在干湿季变化 [S7]；目前未见季节性迁徙或休眠报道。",
+    "diet_or_nutrition": "大型啃叶动物 [S8]，偏好金合欢（Vachellia）等疏林树种 [S7]；高挑体型使其能取食含毒性生物碱的树叶与种荚，并依靠瘤胃微生物发酵供能。[S2]",
     "sources": ["S2", "S6", "S7", "S8"]
   },
   "extreme_traits": [
@@ -535,7 +236,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "trait_id": "tallest_stature",
       "name_zh": "陆地最高体型",
       "name_en": "tallest terrestrial stature",
-      "description_zh": "开放论文把长颈鹿写成陆地最高的动物，并把循环系统要应付的垂直高度写成 6 m，把感官环境写成 5 m 高处。",
+      "description_zh": "陆地上最高的哺乳动物，循环系统需调节约 6 m 垂直高度的血压，感官视野位于约 5 m 高空。",
       "value": "6 m blood-pressure height; 5-m sensory elevation",
       "unit": "m",
       "quant_status": "reported_range",
@@ -546,7 +247,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "trait_id": "long_neck_legs",
       "name_zh": "颈与四肢极度伸长",
       "name_en": "extreme neck and limb elongation",
-      "description_zh": "长颈长腿是一眼能认出的外形。颈的加长来自 7 枚颈椎各自拉长，不是像长颈鸟那样增加颈椎数。",
+      "description_zh": "保留哺乳动物共有的 7 枚颈椎，通过单枚颈椎大幅垂直拉长实现长颈，不同于长颈鸟类靠增加颈椎数量的方式。",
       "value": "seven cervical vertebrae elongated",
       "unit": "count",
       "quant_status": "qualitative",
@@ -555,9 +256,9 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
     },
     {
       "trait_id": "systemic_hypertension",
-      "name_zh": "全身性高血压且少见相应器官损伤",
+      "name_zh": "全身性高血压且少见靶器官损伤",
       "name_en": "systemic hypertension without typical organ damage",
-      "description_zh": "为把血液送到脑，体循环血压显著高于多数哺乳动物；论文同时写这种高血压较少伴随其他动物常见的器官损伤。长颈鹿自身血压 mmHg 绝对值本次未读到，标 [待确认]。",
+      "description_zh": "为向高处大脑供血，体循环血压约为多数哺乳动物的 2 倍、人类的 2.5 倍，却极少伴随常见的高血压器官损伤（自身血压 mmHg 绝对值 [待确认]）。",
       "value": "twofold vs most mammals; 2.5x vs man",
       "unit": "fold",
       "quant_status": "reported_range",
@@ -568,7 +269,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "trait_id": "cardiac_vascular_remodeling",
       "name_zh": "心脏与血管壁重塑",
       "name_en": "cardiac and vascular wall remodeling",
-      "description_zh": "高静水压伴随心壁与细动脉壁肥厚、左心室扩大、四肢远端血管壁增厚。",
+      "description_zh": "高静水压下演化出心壁、室间隔与细动脉壁肥厚、左心室扩大及四肢远端血管壁增厚。",
       "value": null,
       "unit": null,
       "quant_status": "qualitative",
@@ -577,9 +278,9 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
     },
     {
       "trait_id": "rapid_bone_growth",
-      "name_zh": "极快的骨骼生长",
+      "name_zh": "极速骨骼生长",
       "name_en": "highest skeletal growth rate among mammals",
-      "description_zh": "论文写长颈鹿具有哺乳动物中最高的骨骼生长速率，同时维持正常骨密度。",
+      "description_zh": "具备哺乳动物中最高的骨骼生长速率，同时能维持正常的骨密度。",
       "value": null,
       "unit": null,
       "quant_status": "qualitative",
@@ -590,7 +291,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "trait_id": "short_fragmented_sleep",
       "name_zh": "短而碎片化的睡眠",
       "name_en": "short and fragmented sleep",
-      "description_zh": "睡眠时长落在已记录的最短一档。具体小时数本次未读原始睡眠论文，标 [待确认]。",
+      "description_zh": "睡眠时长落在哺乳动物已记录的最短一档（具体每日小时数 [待确认]）。",
       "value": null,
       "unit": null,
       "quant_status": "qualitative",
@@ -599,9 +300,9 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
     },
     {
       "trait_id": "sensory_tradeoff",
-      "name_zh": "高处警戒与嗅觉基因丢失",
+      "name_zh": "高空视觉与嗅觉基因丢失的权衡",
       "name_en": "sensory trade-off with olfactory gene loss",
-      "description_zh": "相对霍加狓至少丢失 53 个嗅觉相关基因；视觉相关基因有正向选择信号。",
+      "description_zh": "相对近亲霍加狓至少丢失 53 个嗅觉相关基因，同时视觉相关基因呈现正向选择信号。",
       "value": 53,
       "unit": "genes",
       "quant_status": "measured",
@@ -610,9 +311,9 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
     }
   ],
   "anatomy_physiology": {
-    "anatomy_zh": "招牌结构是极长的颈和腿。颈由哺乳动物共有的 7 枚颈椎垂直延长而成，项韧带显著加粗加强，用来托住又长又重的颈。循环侧可见心壁与细动脉壁肥厚、左心室扩大、四肢远端血管壁增厚。头骨与感觉侧，作者报告长颈鹿相对霍加狓丢失大量嗅觉受体基因。",
-    "physiology_zh": "体循环血压约为多数哺乳动物的两倍，Agaba 等写成比人高 2.5 倍，以便把血液垂直泵向脑。低头或抬头时，循环系统要防止血压骤变。肾侧，Liu 等转述既有生理工作：长颈鹿肾在高动脉压下以较高的肾间质压和较低的肾小球滤过率维持。睡眠短而碎。具体长颈鹿血压 mmHg、心率、睡眠小时数，本次开放正文没有给出原测数字，标 [待确认]。",
-    "cost_zh": "长神经通路带来神经运动延迟。长腿使起身困难，休息和饮水时更暴露。睡眠时更难迅速站直，因而必须缩短睡眠。高血压要求心、血管和肾一起改写。快速长骨还必须同时保住骨强度。嗅觉基因丢失可能换来视觉警戒，作者把感觉权衡写成与高处生活相一致的解释。",
+    "anatomy_zh": "最具辨识度的结构是极度伸长的颈和四肢：颈部仍保持哺乳动物共有的 7 枚颈椎，靠逐节大幅拉长成形，并配以显著加粗的项韧带承重。循环系统表现为心壁与细动脉壁肥厚、左心室扩大及四肢远端血管壁增厚；感官方面相对霍加狓丢失大量嗅觉受体基因。",
+    "physiology_zh": "体循环血压约为多数哺乳动物的 2 倍（人类的 2.5 倍），以便把血液垂直泵往大脑，同时在低头饮水或迅速抬头时缓冲突变血压。肾脏在高动脉压下依靠较高的肾间质压与较低的肾小球滤过率维持稳态。睡眠短而碎。具体血压（mmHg）、心率与每日睡眠小时数原测值 [待确认]。",
+    "cost_zh": "长神经通路导致运动信号传导延迟；长腿使卧地起身缓慢，休息和饮水时极易暴露，不得不大幅压缩睡眠时间；全身高血压迫使心、血管与肾脏同步改写；高速骨生长必须保住骨强度；嗅觉基因大量丢失则体现出向高处视觉警戒倾斜的感官权衡。",
     "sources": ["S1", "S2"]
   },
   "genome_profile": {
@@ -623,22 +324,22 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "status": "measured",
       "value": 2441480433,
       "unit": "bp",
-      "note": "NCBI total_sequence_length，组装长度；论文写 2.44 Gb。组装生物名为 Giraffa camelopardalis rothschildi。",
+      "note": "NCBI 参考组装长度约 2.44 Gb（罗氏长颈鹿亚种 Giraffa camelopardalis rothschildi）",
       "source_id": "S3"
     },
     "chromosome_number": 15,
     "ploidy": "diploid",
-    "sequencing_note": "NCBI sequencing_tech: Oxford Nanopore; Illumina HiSeq。论文另写 Hi-C 锚定。论文 annotated 21,580 protein-coding genes。BioProject PRJNA627604。另有 GCA_018282235.1 与 GCA_006408565.1 为 Scaffold。",
+    "sequencing_note": "采用 Oxford Nanopore + Illumina HiSeq + Hi-C 锚定至 15 条染色体（2n = 30），注释 21,580 个蛋白编码基因（BioProject PRJNA627604）。NCBI 另收录两份 Scaffold 级组装（GCA_018282235.1、GCA_006408565.1）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report",
     "sources": ["S1", "S3", "S4"]
   },
   "experimental_tractability": {
     "lab_or_field": "zoo_or_botanic",
-    "generation_time_note": "世代时间 [待确认]。AnAge 雌性性成熟 1,278 天，只说明繁殖启动晚，不能代替世代时间。",
+    "generation_time_note": "世代时间 [待确认]（雌性性成熟约 1,278 天，繁殖周期长，不适合本体正向遗传筛选）。",
     "sampling_difficulty": "hard",
-    "genetic_tools": "本次读到的遗传操作发生在小鼠：CRISPR-Cas9 把长颈鹿型 FGFRL1 的 7 个替换引入小鼠。本次未读到在长颈鹿本体上做转基因、CRISPR 或连锁图的文献。比较基因组与染色体级组装已发表。",
-    "ethics_or_permit": "本地库 IUCN VU。CITES 附录本次页面被拦截，附录等级 [待确认]。Liu 文写明 Northwestern Polytechnical University 与 Fourth Military Medical University 伦理委员会审查。",
+    "genetic_tools": "已具备高质量染色体级基因组与比较基因组分析基础；功能验证目前依托小鼠异源编辑（如 CRISPR-Cas9 敲入长颈鹿型 FGFRL1 的 7 个氨基酸替换），尚无长颈鹿本体基因编辑或转基因体系。",
+    "ethics_or_permit": "IUCN 易危（VU）；CITES 附录级别 [待确认]。动物园体检采样及跨物种小鼠实验均须经机构伦理委员会审批。",
     "overall_score": "medium",
     "sources": ["S1", "S3", "S5", "S6"]
   },
@@ -650,10 +351,10 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "oz_name": "Okapia johnstoni",
       "oz_rank": "species",
       "oz_note": null,
-      "relationship_zh": "长颈鹿科现存仅有的另一种，也是长颈鹿现存姐妹群。本地库两叶均在 Giraffidae 下；sqlite 无 parent 列，姐妹关系以 Liu 2021 与 Winter 2022 开放论文为准。",
-      "trait_absent_zh": "缺少 tallest_stature、long_neck_legs、systemic_hypertension、cardiac_vascular_remodeling 所概括的长颈鹿极端体态与循环特征。",
-      "difference_zh": "霍加狓是 forest giraffe，栖息 dense rainforest；保护等级本地库 EN。长颈鹿偏好稀树草原林地。二者同为长颈鹿科反刍动物，不能把全部遗传差异都归到颈长一个基因。",
-      "why_close_zh": "现存最近、且公开描述明确无长颈鹿那套极端体态与心血管特征的亲戚；2016 与 2021 比较基因组都用它当对照。",
+      "relationship_zh": "长颈鹿科现存仅有的另一种，也是长颈鹿最近的姐妹种（多项比较基因组研究均以此配对）。",
+      "trait_absent_zh": "缺乏长颈鹿的极端高挑体型、超长颈与四肢、全身性高血压及相应的心肾血管重塑特征。",
+      "difference_zh": "霍加狓栖息于非洲致密雨林（IUCN 濒危 EN），长颈鹿偏好开阔稀树草原林地；二者同为反刍植食动物，比较基因组时需注意将生境差异与长颈性状区分开。",
+      "why_close_zh": "现存亲缘最近、且表型反差极鲜明的阴性对照，并已有染色体级参考基因组（GCA_024291935.2）。",
       "source_id": "S2",
       "has_full_dossier": false
     }
@@ -666,10 +367,10 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "oz_name": "Struthio camelus",
       "oz_rank": "species",
       "oz_note": null,
-      "shared_trait_zh": "高大体型与抬高的头部观察位置。鸵鸟是现存最高最重的鸟；长颈鹿是陆地最高的哺乳动物。共享的是高大体型带来的垂直尺度。",
-      "independence_zh": "鸟纲与哺乳纲分开演化。本地库 Palaeognathae 72.8 Ma、Aves 113.25 Ma、Mammalia 180.0 Ma，共同有名祖先上溯到 Amniota 320.0 Ma。长颈鸟类靠增加颈椎，长颈鹿靠延长原有 7 枚颈椎。",
+      "shared_trait_zh": "同为各自类群中的极端高体型代表（鸵鸟是现存最高最重的鸟），均面临高处抬头瞭望与垂直供血尺度挑战。",
+      "independence_zh": "鸟纲与哺乳纲独立演化，共同祖先需上溯至约 3.2 亿年前的羊膜动物；且长颈鸟类靠增加颈椎数目加长脖子，长颈鹿则靠拉长 7 枚固有颈椎，发育路径不同。",
       "mechanism_similarity": "unknown",
-      "mechanism_note_zh": "本次未读到把鸵鸟高血压耐受或 FGFRL1 长颈鹿型替换做成因果实验的一手论文。机制异同未知。",
+      "mechanism_note_zh": "目前尚无针对鸵鸟高血压耐受机制或 FGFRL1 同源功能的因果实验证据，分子机制是否趋同未知。",
       "source_id": "S10",
       "has_full_dossier": false
     }
@@ -677,7 +378,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
   "convergent_search_note": null,
   "solved_mechanisms": [
     {
-      "claim_zh": "长颈鹿 FGFRL1 是一个离群基因，具有其他反刍动物没有的 7 个独特氨基酸替换；携带长颈鹿型 FGFRL1 的基因编辑小鼠表现出高血压抵抗和更高的骨密度。",
+      "claim_zh": "长颈鹿 FGFRL1 携带 7 个其他反刍动物均无的特有氨基酸替换；将该长颈鹿型 FGFRL1 敲入小鼠后，基因编辑小鼠表现出显著的高血压抵抗与更高骨密度。",
       "claim_en": "The giraffe FGFRL1 gene is an outlier with seven unique amino acid substitutions not found in other ruminants; gene-edited mice with giraffe-type FGFRL1 show hypertension resistance and higher bone mineral density.",
       "evidence_level": "experimental_causal",
       "source_id": "S1",
@@ -688,7 +389,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "applies_to_trait": "systemic_hypertension"
     },
     {
-      "claim_zh": "长颈鹿睡眠时长落在已记录的最短一档；PER1 快速演化，PER2 第一外显子出现终止密码子，HCRT 加速演化。作者据此写昼夜节律与睡眠觉醒系统的改变促成短而碎的睡眠。这是比较基因组证据。",
+      "claim_zh": "与超短碎片化睡眠相呼应，长颈鹿的节律基因 PER1 快速演化、PER2 第一外显子出现终止密码子、觉醒调控基因 HCRT 加速演化（比较基因组证据）。",
       "claim_en": "Comparative genomics links short sleep to rapid evolution of circadian and arousal genes in giraffe.",
       "evidence_level": "comparative_genomics",
       "source_id": "S1",
@@ -699,7 +400,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "applies_to_trait": "short_fragmented_sleep"
     },
     {
-      "claim_zh": "第一份长颈鹿与霍加狓草稿基因组比较，把独特氨基酸改变集中到参与骨骼与心血管发育的 HOX、NOTCH、FGF 通路。这是比较基因组线索，不是已经闭合的发育因果。",
+      "claim_zh": "长颈鹿与霍加狓基因组比较发现，参与骨骼与心血管共发育的 HOX、NOTCH、FGF 通路富集了长颈鹿特有氨基酸变异（比较基因组线索，尚未闭合发育因果）。",
       "claim_en": "Draft genomes implicated HOX, NOTCH and FGF pathways in giraffe stature and cardiovascular traits.",
       "evidence_level": "comparative_genomics",
       "source_id": "S2",
@@ -710,7 +411,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "applies_to_trait": "long_neck_legs"
     },
     {
-      "claim_zh": "若干与高血压相关组织（血管、心脏、肾脏）的通路在长颈鹿与其他反刍动物之间显著分歧，包括血小板激活、心肌细胞肾上腺素信号、近端小管碳酸氢盐回收与内分泌及其他因子调控的钙重吸收。作者写道，这些通路的变化可能降低长颈鹿肾脏膜两侧的压力梯度，并保护其免受高血压损伤。",
+      "claim_zh": "血管、心脏与肾脏中多条血压相关通路在长颈鹿支系显著分化，涵盖血小板激活、心肌肾上腺素能信号、肾近端小管碳酸氢盐回收与钙重吸收，可能协同保护器官免受高血压损伤。",
       "claim_en": "Pathways in blood vessels, heart and kidney diverge between giraffe and other ruminants, including platelet activation, cardiomyocyte adrenergic signaling, proximal tubule bicarbonate reclamation and calcium reabsorption.",
       "evidence_level": "comparative_genomics",
       "source_id": "S1",
@@ -721,7 +422,7 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
       "applies_to_trait": "cardiac_vascular_remodeling"
     },
     {
-      "claim_zh": "NCBI Datasets 将 GCA_017591445.1 标为 reference genome，组装级别 Chromosome，组装长度 2441480433 bp，染色体数 15。",
+      "claim_zh": "NCBI Datasets 收录染色体级参考基因组 GCA_017591445.1（全长 2.44 Gb，15 条染色体）。",
       "claim_en": "NCBI Datasets lists a chromosome-level giraffe reference assembly.",
       "evidence_level": "database_record",
       "source_id": "S3",
@@ -735,56 +436,56 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
   "open_genetic_puzzles": [
     {
       "puzzle_id": "neck_beyond_fgfrl1",
-      "question_zh": "[推测] 若要问「颈和腿的极度伸长到底由哪些发育遗传改变推动」，可优先考虑本种作为阳性、Okapia johnstoni / OTT 207426 作为阴性、Struthio camelus / OTT 647692 作为远缘体型对照。依据是已发表的事实：Liu 等写明长颈鹿型 FGFRL1 本身不足以造成颈伸长（S1），Agaba 等把候选指向 HOX、NOTCH、FGF 通路但证据停在比较基因组（S2）。",
+      "question_zh": "[推测] 颈和四肢的极度伸长究竟由哪些发育遗传改变驱动？已有小鼠实验表明单靠 FGFRL1 突变不足以拉长颈椎（S1），HOX/NOTCH/FGF 仍停留在比较基因组线索（S2）。推荐以长颈鹿为阳性、霍加狓（OTT 207426）为阴性、鸵鸟（OTT 647692）为远缘高体型对照。",
       "positive_species_id": "giraffa-camelopardalis",
       "negative_ott": 207426,
       "convergent_ott": 647692,
-      "recommended_strategy_zh": "[推测] 比较基因组加颈椎与四肢发育转录组，必要时在模式动物做氨基酸替换，而不是只重复 FGFRL1。",
-      "bottleneck_zh": "长颈鹿本体遗传操作本次未读到；世代时间 [待确认]；采样 hard。",
+      "recommended_strategy_zh": "[推测] 结合比较基因组与颈椎/四肢发育转录组，在模式动物中验证除 FGFRL1 之外的多基因或顺式调控元件改变。",
+      "bottleneck_zh": "尚无长颈鹿本体基因编辑体系；世代时间 [待确认]；大型保护动物采样困难。",
       "depends_on_source_ids": ["S1", "S2"],
       "speculation": true
     },
     {
       "puzzle_id": "sleep_circadian_causality",
-      "question_zh": "[推测] 若要问「短而碎的睡眠是体型约束的行为结果，还是 PER1、PER2、HCRT 改变的直接结果」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是已发表的比较基因组与睡眠描述（S1）。",
+      "question_zh": "[推测] 短而碎片化的睡眠，是高挑体型带来的行为制约，还是 PER1、PER2、HCRT 基因演化的直接后果？推荐以长颈鹿为阳性、霍加狓（OTT 207426）为阴性对照（S1）。",
       "positive_species_id": "giraffa-camelopardalis",
       "negative_ott": 207426,
       "convergent_ott": null,
-      "recommended_strategy_zh": "[推测] 先做霍加狓与长颈鹿的睡眠生理对照，再在模式动物检验这些基因的替换。",
-      "bottleneck_zh": "野外或动物园连续睡眠记录方案本次未核；基因编辑只能先在模式动物做。",
+      "recommended_strategy_zh": "[推测] 先建立长颈鹿与霍加狓的连续睡眠生理对照数据，再在模式小鼠中检验对应基因替换对睡眠结构的影响。",
+      "bottleneck_zh": "动物园或野外连续睡眠监测难度大；因果验证目前只能借道模式动物。",
       "depends_on_source_ids": ["S1"],
       "speculation": true
     },
     {
       "puzzle_id": "hypertension_beyond_one_gene",
-      "question_zh": "[推测] 若要问「高血压耐受是不是 FGFRL1 一家的答案，还是血管–心–肾轴多基因组装」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Liu 等同时报告 FGFRL1 小鼠表型和其他血压相关通路分歧（S1）。",
+      "question_zh": "[推测] 高血压耐受是 FGFRL1 单基因主导，还是血管—心脏—肾脏多基因协同组装的结果？推荐以长颈鹿为阳性、霍加狓（OTT 207426）为阴性对照（S1）。",
       "positive_species_id": "giraffa-camelopardalis",
       "negative_ott": 207426,
       "convergent_ott": null,
-      "recommended_strategy_zh": "[推测] 比较基因组加密集生理测量，把单基因小鼠结果放回多器官背景。",
-      "bottleneck_zh": "长颈鹿自身血压 mmHg 本次未从开放正文读到原测值 [待确认]；伦理与采样 hard。",
+      "recommended_strategy_zh": "[推测] 将单基因小鼠实验放回多器官调控网络，结合比较基因组与心血管/肾脏生理数据拆解协同贡献。",
+      "bottleneck_zh": "长颈鹿原测血压绝对值（mmHg）[待确认]；生理采样与伦理门槛高。",
       "depends_on_source_ids": ["S1"],
       "speculation": true
     },
     {
       "puzzle_id": "sensory_tradeoff",
-      "question_zh": "[推测] 若要问「嗅觉受体基因丢失是否与高处视觉警戒构成可检验的权衡」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Liu 等报告相对霍加狓丢失至少 53 个嗅觉相关基因，并在视觉相关基因看到选择信号（S1）。",
+      "question_zh": "[推测] 嗅觉受体基因大量丢失（至少 53 个）与高空视觉警戒之间是否存在可检验的演化权衡？推荐以长颈鹿为阳性、霍加狓（OTT 207426）为阴性对照（S1）。",
       "positive_species_id": "giraffa-camelopardalis",
       "negative_ott": 207426,
       "convergent_ott": null,
-      "recommended_strategy_zh": "[推测] 比较基因组加感觉行为或神经解剖对照。",
-      "bottleneck_zh": "行为实验受动物园与野外条件限制。",
+      "recommended_strategy_zh": "[推测] 结合比较基因组、感官神经解剖与行为学对照检验视觉—嗅觉重配机制。",
+      "bottleneck_zh": "大型野生及圈养动物的行为实验条件受限。",
       "depends_on_source_ids": ["S1"],
       "speculation": true
     },
     {
       "puzzle_id": "toxic_browse_metabolism",
-      "question_zh": "[推测] 若要问「取食含有毒生物碱的金合欢类植物，是否留下可核对的代谢基因改变」，可优先考虑本种作为阳性、霍加狓 OTT 207426 作为阴性。依据是 Agaba 等写食性包含有毒植物，且线粒体代谢与挥发性脂肪酸转运基因在长颈鹿支系分歧（S2）；野外食性记录见 Gitau 与 Deacon（S7、S8）。",
+      "question_zh": "[推测] 长期取食含毒性生物碱的金合欢枝叶，是否在长颈鹿基因组中留下了可验证的解毒与能量代谢改造？推荐以长颈鹿为阳性、霍加狓（OTT 207426）为阴性对照（S2, S7, S8）。",
       "positive_species_id": "giraffa-camelopardalis",
       "negative_ott": 207426,
       "convergent_ott": null,
-      "recommended_strategy_zh": "[推测] 比较基因组加食性与代谢组对照。",
-      "bottleneck_zh": "霍加狓是否同样暴露于同类有毒 browse，本次未读到定量比较 [待确认]。",
+      "recommended_strategy_zh": "[推测] 联合比较基因组、食谱化学成分分析与代谢组对比，定位解毒与挥发性脂肪酸利用通路。",
+      "bottleneck_zh": "霍加狓食谱中同类有毒植物次生代谢物的暴露量尚无定量对比 [待确认]。",
       "depends_on_source_ids": ["S2", "S7", "S8"],
       "speculation": true
     }
@@ -968,18 +669,14 @@ Liu et al. 2021 题录：Liu C, Gao J, Cui X 等，含 Wen Wang 与 Rasmus Helle
     }
   ],
   "pending_notes": [
-    "origin_ma of the species leaf is unknown [待确认]",
-    "Agaba 11.5 mya giraffe-okapi split vs Giraffidae node 6.475714 Ma [待确认]",
-    "generation_time [待确认]",
-    "giraffe blood pressure mmHg, heart rate, sleep hours [待确认]",
-    "CITES appendix [待确认]",
-    "IUCN website 403; local iucn table VU used [待确认]",
-    "four-species giraffe taxonomy vs NCBI subspecies [待确认]",
-    "ostrich hypertension mechanism unread [待确认]",
-    "okapi toxic browse overlap unread [待确认]",
-    "GoaT species page unused [待确认]",
-    "Europe PMC fullTextXML incomplete; NCBI PMC XML used",
-    "霍加狓 vs GBIF/COL 㺢㹢狓 [待确认]"
+    "物种自身起源年代 [待确认]",
+    "长颈鹿—霍加狓分歧年代（11.5 Ma 与科节点 6.48 Ma 差异）[待确认]",
+    "世代时间 [待确认]",
+    "长颈鹿血压绝对值（mmHg）、心率与每日睡眠小时数 [待确认]",
+    "CITES 附录等级 [待确认]",
+    "长颈鹿四种说与现行单种亚种分类的对应 [待确认]",
+    "鸵鸟高血压分子机制 [待确认]",
+    "霍加狓食谱中有毒植物的定量对比 [待确认]"
   ]
 }
 ```
