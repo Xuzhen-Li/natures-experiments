@@ -26,6 +26,11 @@ FOCAL = (
     ("welwitschia-mirabilis", "welwitschia-mirabilis.md", "welwitschia-mirabilis", 47947, "Welwitschia mirabilis", "classic_solved"),
     ("turritopsis-dohrnii", "turritopsis-dohrnii.md", "turritopsis-dohrnii", 566397, "Turritopsis dohrnii", "emerging_model"),
     ("moloch-horridus", "moloch-horridus.md", "moloch-horridus", 116307, "Moloch horridus", "understudied_experiment"),
+    ("heterocephalus-glaber", "heterocephalus-glaber.md", "heterocephalus-glaber", 1048195, "Heterocephalus glaber", "classic_solved"),
+    ("neoceratodus-forsteri", "neoceratodus-forsteri.md", "neoceratodus-forsteri", 773500, "Neoceratodus forsteri", "classic_solved"),
+    ("chaenocephalus-aceratus", "chaenocephalus-aceratus.md", "chaenocephalus-aceratus", 708977, "Chaenocephalus aceratus", "classic_solved"),
+    ("riftia-pachyptila", "riftia-pachyptila.md", "riftia-pachyptila", 954033, "Riftia pachyptila", "classic_solved"),
+    ("sapria-himalayana", "sapria-himalayana.md", "sapria-himalayana", 1053599, "Sapria himalayana", "classic_solved"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -39,6 +44,21 @@ RANKED_TAXA = {
     ],
     "moloch-horridus": [
         "Animalia", "Chordata", "Reptilia", "Squamata", "Agamidae", "Moloch", "Moloch_horridus",
+    ],
+    "heterocephalus-glaber": [
+        "Animalia", "Chordata", "Mammalia", "Rodentia", "Bathyergidae", "Heterocephalus", "Heterocephalus_glaber",
+    ],
+    "neoceratodus-forsteri": [
+        "Animalia", "Chordata", "Dipneusti", "Ceratodontiformes", "Neoceratodontidae", "Neoceratodus", "Neoceratodus_forsteri",
+    ],
+    "chaenocephalus-aceratus": [
+        "Animalia", "Chordata", "Actinopterygii", "Perciformes", "Channichthyidae", "Chaenocephalus", "Chaenocephalus_aceratus",
+    ],
+    "riftia-pachyptila": [
+        "Animalia", "Annelida", "Polychaeta", "Sabellida", "Siboglinidae", "Riftia", "Riftia_pachyptila",
+    ],
+    "sapria-himalayana": [
+        "Plantae", "Tracheophyta", "Magnoliopsida", "Malpighiales", "Rafflesiaceae", "Sapria", "Sapria_himalayana",
     ],
 }
 
@@ -87,7 +107,7 @@ def test_dossiers():
     period_ids = {p["id"] for p in load(EARTH_PATH)["periods"]}
     check(len(period_ids) == 27, period_ids)
     paths, ranked, by_id = discovered()
-    check(len(paths) == 4, f"expected 4 dossiers, got {len(paths)}")
+    check(len(paths) == len(FOCAL), f"expected {len(FOCAL)} dossiers, got {len(paths)}")
     if ranked:
         check(all(p.name == "README.md" for p in paths), "ranked discovery must read README.md only")
         check(not any(p.parent == SPECIES_DIR for p in paths), "ranked mode must ignore flat species/*.md")
@@ -142,9 +162,9 @@ def test_atlas_files():
     cache = load(CACHE_PATH)
     check(atlas_obj["schema_version"] == atlas.SCHEMA_VERSION, atlas_obj["schema_version"])
     check(atlas_obj["brand"] == atlas.BRAND, atlas_obj["brand"])
-    check(atlas_obj["species_count"] == 4, atlas_obj["species_count"])
+    check(atlas_obj["species_count"] == len(FOCAL), atlas_obj["species_count"])
     check(isinstance(atlas_obj["generated_at"], str) and atlas_obj["generated_at"], "generated_at")
-    check(len(atlas_obj["species"]) == 4, len(atlas_obj["species"]))
+    check(len(atlas_obj["species"]) == len(FOCAL), len(atlas_obj["species"]))
     for key in ("by_ott", "by_slug", "by_period"):
         check(isinstance(atlas_obj[key], dict) and atlas_obj[key], key)
 
@@ -222,9 +242,9 @@ def test_atlas_files():
     check(empty, "expected some empty tags so the UI can show the full 18-problem landscape")
     intake = problem_obj["by_intake_type"]
     check(set(intake) == set(atlas.INTAKE_TYPES), intake)
-    check(intake["classic_solved"] == 2, intake)
-    check(intake["emerging_model"] == 1, intake)
-    check(intake["understudied_experiment"] == 1, intake)
+    expected_intake = {t: sum(1 for row in FOCAL if row[5] == t) for t in atlas.INTAKE_TYPES}
+    for t, cnt in expected_intake.items():
+        check(intake[t] == cnt, f"intake {t}: {intake[t]} != {cnt}")
 
     check(cache["version"] == 1, cache["version"])
     check(isinstance(cache["generated_at"], str) and cache["generated_at"], "cache generated_at")
@@ -293,7 +313,7 @@ def main():
     test_atlas_files()
     test_rebuild_matches_disk()
     extra = " + species/README.md" if atlas.ranked_mode() else ""
-    print("ok 4 species dossiers + species_atlas.json + problem_index.json + oz_static_cache.json" + extra)
+    print(f"ok {len(FOCAL)} species dossiers + species_atlas.json + problem_index.json + oz_static_cache.json" + extra)
 
 
 if __name__ == "__main__":

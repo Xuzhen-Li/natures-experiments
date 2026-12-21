@@ -59,6 +59,11 @@ SPECIES_ORDER = (
     "welwitschia-mirabilis",
     "turritopsis-dohrnii",
     "moloch-horridus",
+    "heterocephalus-glaber",
+    "neoceratodus-forsteri",
+    "chaenocephalus-aceratus",
+    "riftia-pachyptila",
+    "sapria-himalayana",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",
@@ -791,8 +796,8 @@ def load_species(con: sqlite3.Connection) -> list[dict]:
     if ranked:
         order = {sid: i for i, sid in enumerate(SPECIES_ORDER)}
         records.sort(key=lambda r: (order.get(r["species_id"], 99), r["_source_file"]))
-    if len(records) != 4:
-        fail(f"expected 4 species, got {len(records)}")
+    if len(records) < 4:
+        fail(f"expected at least 4 species, got {len(records)}")
     alias_owner = {}
     for rec in records:
         for alias in rec["_aliases"]:

@@ -1,0 +1,379 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chaenocephalus-aceratus)
+
+# 南极鳄冰鱼 · *Chaenocephalus aceratus*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`708977` · **IUCN**：`[待确认]` · **NCBI TaxID**：`36190` · **GBIF**：[5210343](https://www.gbif.org/species/5210343)  
+**遗传学问题标签**：`极寒耐受` · `极端心血管` · `缺氧耐受`
+
+> 唯一彻底丢掉血红蛋白与红细胞的脊椎动物家族，流着近乎透明的血液，在零下南极冰海里靠抗冻糖蛋白活了下来。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | Animalia |
+| 门 Phylum | Chordata |
+| 纲 Class | Actinopterygii |
+| 目 Order | Perciformes |
+| 科 Family | Channichthyidae |
+| 属 Genus | *Chaenocephalus* |
+| 种 Species | *Chaenocephalus aceratus* |
+
+分类路径：`Animalia > Chordata > Actinopterygii > Perciformes > Channichthyidae > Chaenocephalus > Chaenocephalus aceratus`（本地生命树叶节点 OTT `708977`）。
+
+> 分类阶元说明：GBIF Backbone（`usageKey: 5210343`）在辐鳍鱼分支中将纲级 `class` 留空，直接挂接 `Chordata > Perciformes > Channichthyidae`。为保持林奈七级目录结构完整，本库沿用鱼类学通行的 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，节点估计年代 `382.6 Ma`），并在此注明 GBIF 处理差异。
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/C._aceratus.jpg/960px-C._aceratus.jpg" alt="南极鳄冰鱼 Chaenocephalus aceratus 实拍，可见半透明苍白色体表与修长吻部" width="960" />
+
+<sub>南极鳄冰鱼（*Chaenocephalus aceratus*）。摄影：Ambiederman，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:C._aceratus.jpg)，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。</sub>
+
+---
+
+## 自然志 · 流着透明血液的南极幽灵
+
+在南大洋冰点以下的深寒海水中，南极鳄冰鱼像一抹半透明的幽灵伏在海底。它长着鳄鱼般扁长的吻部和醒目的深色胸鳍，但真正让鱼类学家第一次剖开它时目瞪口呆的，是它体内根本没有红色的血液——连鳃丝都是惨白的。鳄冰鱼科（`Channichthyidae`）是地球上**唯一彻底丧失功能性血红蛋白基因和成熟红细胞的脊椎动物类群**。如果把同样失去红细胞的突变放到几乎任何其他脊椎动物身上，几分钟内就会因组织缺氧而致命。
+
+南极鳄冰鱼之所以能在「贫血到零」的状态下照常捕食、游动，靠的是极端低温赐予的一场物理红利与一整套基因组大改写。冰点以下的海水溶解氧浓度远高于温带海域，使它可以直接依靠血浆物理溶解运输氧气，而省去红细胞也顺带降低了极寒下黏稠血液的流动阻力。代价是它必须把循环系统推到极限：心脏肥大、心肌线粒体体积显著增大且高度密集，同时在基因组层面大幅扩张了**抗冻糖蛋白（AFGP）**和透明带蛋白（ZP）基因来阻止体液结冰，并扩增了 `sod3`、`nqo1` 等抗氧化还原酶家族，以抵御高溶氧冷水带来的氧化压力。在漫长极昼与极夜交替的极地光环境下，它甚至干脆丢掉了部分核心昼夜节律调控基因（`cry` 与 `per`）。
+
+## 演化时间坐标
+
+- **锚定地质时代**：`白垩纪（Cretaceous）`、`古近纪（Paleogene）`、`新近纪（Neogene）`、`第四纪（Quaternary）`
+- **系统发育分歧**：系统发育基因组学分析显示，包括鳄冰鱼在内的南极鱼亚目（Notothenioidei）约在 `77 Ma`（晚白垩世）与三刺鱼支系分歧，随后在古近纪至新近纪南大洋逐步降温至零下环境的过程中，辐射演化出一系列耐寒与极寒表型，现存种群栖息于南极水域并延续至今（第四纪）。
+- **物种级年代**：南极鳄冰鱼自身的精确种级起源年代仍 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+- **彻底丧失功能性血红蛋白与红细胞**：脊椎动物中独一无二的「白血」表型，循环完全依赖血浆溶解氧，靠心血管重塑与高溶氧冷水代偿。
+- **抗冻糖蛋白（AFGP）与抗冰损伤基因扩张**：染色体级基因组注释出 38,024 个基因，其中抗冻糖蛋白（`AFGP`）和透明带蛋白（`ZP`）基因家族高度扩张，可在零下海水中抑制冰晶生长。
+- **高溶氧冷水的抗氧化武装**：编码细胞氧化还原调控酶的 `sod3` 和 `nqo1` 基因家族在基因组中明显扩张，应对极寒高溶氧环境诱发的活性氧压力。
+- **高密度巨型心肌线粒体**：鳄冰鱼心脏呈现极高线粒体密度，且主要通过增大单个线粒体体积实现（近缘有红细胞的黑头南极鱼心肌线粒体表面积/体积比是南极鳄冰鱼的 **1.9 倍**）。
+- **极地昼夜节律基因缺失**：基因组中丢失了部分关键昼夜节律稳态基因（`cry` 和 `per` 家族成员），提示极地极端光照节律削弱了对生物钟的维持选择。
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Chaenocephalus_aceratus.jpg/960px-Chaenocephalus_aceratus.jpg" alt="南极鳄冰鱼 Chaenocephalus aceratus 经典科学绘图" width="960" />
+
+<sub>南极鳄冰鱼（*Chaenocephalus aceratus*）经典博物学科学绘图。作者：Arthur Hodson Searle，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Chaenocephalus_aceratus.jpg)，许可协议：Public domain（公有领域）。</sub>
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+flowchart LR
+  subgraph Close["近缘阴性对照（保留红细胞与血红蛋白）"]
+    NC["黑头南极鱼<br/>Notothenia coriiceps<br/>OTT 258643"]
+    GA["三刺鱼<br/>Gasterosteus aculeatus<br/>OTT 401066"]
+  end
+  FOCAL["焦点种<br/>南极鳄冰鱼<br/>Chaenocephalus aceratus<br/>OTT 708977"]
+  subgraph Far["远缘趋同对照（北极冰海独立演化抗冻糖蛋白）"]
+    BS["北极鳕<br/>Boreogadus saida<br/>OTT 877055"]
+  end
+  NC -. "同属南极鱼亚目且同耐零下冷水<br/>但保留正常红细胞与血红蛋白" .-> FOCAL
+  GA -. "约 77 Ma 分歧的温带近亲<br/>无 AFGP 且有正常红细胞" .-> FOCAL
+  FOCAL ==>|"跨南北极独立演化 AFGP 抗冻机制"| BS
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| **焦点种** | 南极鳄冰鱼 *Chaenocephalus aceratus* | `708977` | 零血红蛋白白血 + `AFGP`/`ZP` 高度扩张 + 巨型心肌线粒体 + `cry`/`per` 丢失 |
+| **近缘阴性对照** | 黑头南极鱼 *Notothenia coriiceps* | `258643` | 同属南极鱼亚目、同样生活在南极零下海水，但保留功能性血红蛋白与红细胞，是剥离「耐寒」与「无血红蛋白代偿」的黄金对照 |
+| **近缘阴性对照** | 三刺鱼 *Gasterosteus aculeatus* | `401066` | 基因组论文直接采用的系统发育外群对照（分歧约 77 Ma），温带栖息、具备完整红细胞与常规昼夜节律 |
+| **远缘趋同对照** | 北极鳕 *Boreogadus saida* | `877055` | 鳕形目北极冰海鱼类，与南极鱼跨半球、跨目独立演化出高度相似的抗冻糖蛋白（AFGP） |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+- **参考基因组**：有（NCBI 染色体级参考组装 `GCA_023974075.1` / `KU_Ca_2.0`，韩国极地研究所提交，BioProject `PRJNA420419`）。
+- **组装规模**：Chromosome 级，Hi-C 纠错后总长 **1,065,596,499 bp（约 1.07 Gb）**，Scaffold N50 达 **33.46 Mb**，88.88%（820.24 Mb）锚定至 **24 条染色体**，注释 **38,024 个基因**（含 `AFGP` 基因簇），BUSCO 完整度 **92.7%**。
+- **实验可及性（`low`）**：基因组数据高度完善，但活体采集依赖南极科考船与极寒恒温循环海水设施，离岸运输与长期室内饲养难度极大，缺乏本体转基因或遗传杂交品系。
+
+### 2. 已阐明的核心分子机制
+
+1. **抗冻糖蛋白（`AFGP`）与透明带蛋白（`ZP`）基因家族大规模扩张**：南极鳄冰鱼染色体级基因组在应对南大洋降温至零下的过程中，大幅扩增了 `AFGP` 与透明带蛋白编码基因，抵御冰晶造成的细胞与卵膜冻伤（Kim et al., 2019, *Nature Ecology & Evolution*; Lee et al., 2023, *Scientific Data*）。
+2. **抗氧化还原酶扩张与极地生物钟基因丢失**：为适应高溶氧冰水，细胞氧化还原稳态相关基因 `sod3` 和 `nqo1` 家族明显扩张；与此同时，核心昼夜节律调节因子 `cry` 与 `per` 的部分关键成员在基因组中缺失（Kim et al., 2019, *Nature Ecology & Evolution*）。
+3. **无血红蛋白心脏的线粒体巨型化代偿**：与保留红细胞的黑头南极鱼（*Notothenia coriiceps*）相比，南极鳄冰鱼心肌通过增大线粒体细胞器尺寸来维持极高线粒体密度，其线粒体表面积/体积比显著低于黑头南极鱼（1.9 倍差异），辅助氧气在胞内脂膜网络中扩散（Urschel & O'Brien, 2008, *J Exp Biol*）。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+- **红细胞缺失后的造血微环境与血管代偿调控网络 `[推测]`**：在保留红细胞的黑头南极鱼（OTT `258643`）与无红细胞的南极鳄冰鱼之间，除珠蛋白基因座物理缺失外，上游红系造血转录因子与促血管生成通路是否发生了协同沉默或重编程？
+- **海水变暖下白血表型的热耐受临界阈值 `[推测]`**：全球变暖导致南极海域水温上升与溶氧下降时，失去血红蛋白缓冲能力的鳄冰鱼相比近缘红血南极鱼（OTT `258643`），其心肌线粒体与抗氧化基因（`sod3`/`nqo1`）是否会率先触发崩溃？
+
+### 4. 待核实事项
+
+- IUCN 红色名录受威胁等级 `[待确认]`（本地 `oz.sqlite` 未收录）。
+- 自然最大寿命、性成熟年龄与平均世代时间实测值 `[待确认]`。
+- 南极鳄冰鱼种级精确起源年代与 CITES 附录状态 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| S1 | 1 | Kim et al. (2019), *Nature Ecology & Evolution*, [doi:10.1038/s41559-019-0812-7](https://doi.org/10.1038/s41559-019-0812-7)（PMID `30804520`） | 同行评议论文 | 无血红蛋白与红细胞、77 Ma 与三刺鱼分歧、`AFGP`/`ZP` 与 `sod3`/`nqo1` 扩张、`cry`/`per` 缺失 |
+| S2 | 1 | Lee et al. (2023), *Scientific Data*, [doi:10.1038/s41597-023-02561-w](https://doi.org/10.1038/s41597-023-02561-w)（PMID `37752129`） | 同行评议论文 | Hi-C 染色体级基因组 1,065.72 Mb、N50 33.46 Mb、24 条染色体、38,024 基因、BUSCO 92.7% |
+| S3 | 1 | Urschel & O'Brien (2008), *Journal of Experimental Biology*, [doi:10.1242/jeb.018598](https://doi.org/10.1242/jeb.018598)（PMID `18689417`） | 同行评议论文 | 心肌高线粒体密度来自细胞器增大；黑头南极鱼线粒体表面积/体积比为其 1.9 倍 |
+| S4 | 1 | [NCBI Datasets v2 Genome API（TaxID 36190）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report) | 基因组数据库 | `GCA_023974075.1`（`KU_Ca_2.0`，1.07 Gb，24 条染色体，`PRJNA420419`） |
+| S5 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 5210343](https://www.gbif.org/species/5210343) | 分类与系统树数据库 | OTT `708977`（leaf `874380`）；`Channichthyidae` 节点 `668238`；`Actinopterygii` `773483` |
+
+### 图片版权与署名
+
+- 主图：[File:C._aceratus.jpg](https://commons.wikimedia.org/wiki/File:C._aceratus.jpg) — 摄影：Ambiederman，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。
+- 博物学绘图：[File:Chaenocephalus_aceratus.jpg](https://commons.wikimedia.org/wiki/File:Chaenocephalus_aceratus.jpg) — 作者：Arthur Hodson Searle，许可协议：Public domain（公有领域）。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "species_id": "chaenocephalus-aceratus",
+  "sci_name": "Chaenocephalus aceratus",
+  "display_species": "Chaenocephalus aceratus",
+  "common_zh": "南极鳄冰鱼",
+  "common_en": "Blackfin icefish",
+  "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Perciformes / Channichthyidae",
+  "intake_type": "classic_solved",
+  "synonyms": [],
+  "ncbi_taxid": 36190,
+  "oz_ott": 708977,
+  "oz_name": "Chaenocephalus aceratus",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "oz_note": "本地 OneZoom 生命树叶节点 OTT 708977（leaf 874380，俗名 Scotian icefish）；鳄冰鱼科 Channichthyidae 节点 OTT 668238 无年代标注。",
+  "origin_ma": 77.0,
+  "origin_kind": "text",
+  "origin_source": "S1",
+  "origin_quote": "Phylogenomic analysis revealed that Antarctic fish of the teleost suborder Notothenioidei, including icefishes, diverged from the stickleback lineage about 77 million years ago",
+  "earth_periods": ["neogene", "paleogene", "cretaceous", "quaternary"],
+  "habitat_biome": "南极南大洋零下低温、高溶解氧深寒海水",
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2026-12-21",
+  "authors": ["main-assistant"],
+  "hook_title": "唯一丢掉血红蛋白与红细胞的脊椎动物家族，靠透明血液与抗冻糖蛋白称霸南极冰海",
+  "documentary_story": "在南大洋冰点以下的深寒海水中，南极鳄冰鱼像一抹半透明的幽灵伏在海底。它长着扁长的吻部和深色胸鳍，体内却流淌着近乎透明的血液——鳄冰鱼科是地球上唯一彻底丧失功能性血红蛋白基因和成熟红细胞的脊椎动物类群，连鳃丝都呈现惨白色。[S1] 它之所以能在零红细胞状态下照常存活，仰赖冰点下海水极高的溶解氧浓度，靠血浆直接物理溶氧并顺带降低极寒血液黏度。为此，它的身体和基因组经历了剧烈改写：心脏通过增大单个线粒体体积堆积出超高线粒体密度，染色体级基因组中抗冻糖蛋白（AFGP）与透明带蛋白基因大幅扩张以阻止冰晶形成，抗氧化酶 sod3 和 nqo1 家族同步扩张以抵御高溶氧冷水压力；在漫长极昼与极夜交替的极地光环境下，它甚至丢失了部分核心生物钟基因 cry 与 per。[S1][S2][S3]",
+  "earth_context": "系统发育基因组学估算，包括鳄冰鱼在内的南极鱼亚目约在 77 Ma（晚白垩世）与三刺鱼支系分歧；随后伴随古近纪至新近纪南大洋逐步降温至冰点以下，该支系辐射演化出抗冻糖蛋白与极寒生理适应，现生种群分布于南极水域并延续至今（第四纪）。该物种自身的精确种级起源年代仍 [待确认]。[S1]",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "years",
+      "note": "[待确认] 本轮已读基因组与心脏生理文献未给出最大自然寿命实测值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "years",
+      "note": "[待确认] 野外自然世代时间与首次性成熟年龄未在本轮文献中直接核验。",
+      "source_id": "S1"
+    },
+    "reproduction": "南极底栖海洋鱼类，卵膜保护相关透明带蛋白（ZP）基因高度扩张（具体产卵季与孵卵周期 [待确认]）。[S1]",
+    "migration_or_dormancy": "终年栖息于南极冰冷水域，无长距离温带洄游（季节性水层移动细节 [待确认]）。[S1]",
+    "diet_or_nutrition": "南极海底伏击型掠食鱼类（定量食谱组成 [待确认]）。[S1]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "hemoglobin_and_rbc_loss",
+      "name_zh": "彻底丧失功能性血红蛋白与红细胞",
+      "name_en": "complete loss of functional hemoglobin and red blood cells",
+      "description_zh": "鳄冰鱼科是唯一缺乏功能性血红蛋白基因和红细胞的脊椎动物类群，循环依赖高溶氧冷水下的血浆物理溶解氧。",
+      "value": "0 functional hemoglobin / RBCs",
+      "unit": null,
+      "quant_status": "qualitative",
+      "source_id": "S1",
+      "problem_tags": ["cardiovascular_extreme", "hypoxia_tolerance"]
+    },
+    {
+      "trait_id": "afgp_zp_cold_expansion",
+      "name_zh": "抗冻糖蛋白（AFGP）与抗冰基因高度扩张",
+      "name_en": "expansion of antifreeze glycoprotein and zona pellucida genes",
+      "description_zh": "基因组中抗冻糖蛋白（AFGP）与透明带蛋白（ZP）基因显著扩张，帮助个体在零下南极海水中抵御冰晶损伤。",
+      "value": "expanded AFGP & ZP gene families",
+      "unit": null,
+      "quant_status": "qualitative",
+      "source_id": "S1",
+      "problem_tags": ["cold_tolerance"]
+    },
+    {
+      "trait_id": "enlarged_cardiac_mitochondria",
+      "name_zh": "心肌高密度巨型线粒体与抗氧化酶扩张",
+      "name_en": "enlarged cardiac mitochondria and redox gene expansion",
+      "description_zh": "心脏依靠增大线粒体尺寸维持极高线粒体密度（黑头南极鱼心肌线粒体表面积/体积比为其 1.9 倍），同时基因组扩张 sod3 与 nqo1 应对高溶氧氧化压力。",
+      "value": "1.9-fold lower surface-to-volume ratio vs N. coriiceps",
+      "unit": "fold",
+      "quant_status": "measured",
+      "source_id": "S3",
+      "problem_tags": ["cardiovascular_extreme", "cold_tolerance"]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "吻部扁长如鳄、体色浅淡半透明、胸鳍呈深色，因缺乏红细胞而血液无色透明、鳃丝发白；心脏富含体积显著增大的密集线粒体。",
+    "physiology_zh": "在零下高溶氧南极海水中依靠抗冻糖蛋白防结冰、靠血浆溶解氧供氧，并通过扩张 sod3 与 nqo1 维持细胞氧化还原稳态；基因组丢失部分 cry 和 per 昼夜节律调控基因。",
+    "cost_zh": "丧失红细胞使氧携带能力极度依赖低温高溶氧环境，迫使心脏线粒体与循环代偿负荷大幅上升，并可能使其面对极地海洋变暖尤为脆弱。",
+    "sources": ["S1", "S2", "S3"]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCA_023974075.1",
+    "assembly_level": "Chromosome",
+    "genome_size": {
+      "status": "measured",
+      "value": 1065596499,
+      "unit": "bp",
+      "note": "NCBI Hi-C 染色体级参考组装 KU_Ca_2.0 总长约 1.07 Gb，Scaffold N50 33.46 Mb，88.88% 锚定至 24 条染色体。",
+      "source_id": "S4"
+    },
+    "chromosome_number": 24,
+    "ploidy": "diploid",
+    "sequencing_note": "韩国极地研究所通过 Hi-C 纠错发布染色体级参考组装 GCA_023974075.1（BioProject PRJNA420419），共注释 38,024 个基因（含 AFGP），BUSCO 完整度 92.7%。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report",
+    "sources": ["S2", "S4"]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "field_only",
+    "generation_time_note": "世代时间 [待确认]；极寒海洋生活史与采集限制使其无法在常规实验室建立多代繁育品系。",
+    "sampling_difficulty": "hard",
+    "genetic_tools": "具备高质量 Hi-C 染色体级参考基因组、完整基因注释与多组织生理比较数据，尚无本体基因编辑或转基因工具。",
+    "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
+    "overall_score": "low",
+    "sources": ["S1", "S2", "S4"]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Notothenia coriiceps",
+      "common_zh": "黑头南极鱼",
+      "oz_ott": 258643,
+      "oz_name": "Notothenia coriiceps",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同属南极鱼亚目（Notothenioidei）、同样适应南极零下海水的近缘种。",
+      "trait_absent_zh": "保留功能性血红蛋白与正常红细胞，心肌线粒体表面积/体积比是南极鳄冰鱼的 1.9 倍。",
+      "difference_zh": "两者同处零下南极冷水环境，直接对照即可将「极寒耐受」与「无血红蛋白白血代偿」两层遗传信号干净拆开。",
+      "why_close_zh": "心肌生理与基因组研究中配对最紧密的同亚目有红细胞阴性对照。",
+      "source_id": "S3",
+      "has_full_dossier": false
+    },
+    {
+      "sci_name": "Gasterosteus aculeatus",
+      "common_zh": "三刺鱼",
+      "oz_ott": 401066,
+      "oz_name": "Gasterosteus aculeatus",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "约 77 Ma 分歧的温带硬骨鱼近亲，也是 2019 年鳄冰鱼基因组论文的核心比较外群。",
+      "trait_absent_zh": "缺乏抗冻糖蛋白扩张，拥有正常红细胞、血红蛋白及完整昼夜节律基因套件。",
+      "difference_zh": "温带模式鱼类，遗传工具成熟，可作为极寒辐射适应前的基线参照。",
+      "why_close_zh": "基因组论文实证采用的系统发育基线阴性对照。",
+      "source_id": "S1",
+      "has_full_dossier": false
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Boreogadus saida",
+      "common_zh": "北极鳕",
+      "oz_ott": 877055,
+      "oz_name": "Boreogadus saida",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "鳕形目北极冰海鱼类，与鲈形目南极鳄冰鱼分属不同目、栖息于相反极地。",
+      "shared_trait_zh": "独立演化出高度相似的抗冻糖蛋白（AFGP）以在零下冰海中防结冰存活。",
+      "independence_zh": "跨南北两极与不同硬骨鱼目的经典分子趋同对照，适合比较 AFGP 独立起源的基因组路径。",
+      "source_id": "S1",
+      "has_full_dossier": false
+    }
+  ],
+  "convergent_search_note": null,
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "icefish-afgp-redox-circadian",
+      "title_zh": "AFGP / 透明带蛋白与抗氧化酶扩张及极地生物钟基因丢失",
+      "genes_or_pathways": ["AFGP", "zona pellucida", "sod3", "nqo1", "cry", "per"],
+      "summary_zh": "南极鳄冰鱼基因组高度扩张了防冰损伤的抗冻糖蛋白（AFGP）和透明带蛋白基因，并扩增 sod3、nqo1 等抗氧化酶以适应高溶氧冷水，同时丢失了部分核心昼夜节律基因 cry 与 per。",
+      "evidence_type": "comparative_genomics",
+      "doi_or_url": "https://doi.org/10.1038/s41559-019-0812-7",
+      "source_id": "S1",
+      "verbatim_quote": "Our results show that genes involved in protection from ice damage, including genes encoding antifreeze glycoprotein and zona pellucida proteins, are highly expanded in the icefish genome. Furthermore, genes that encode enzymes that help to control cellular redox state, including members of the sod3 and nqo1 gene families, are expanded, probably as evolutionary adaptations to the relatively high concentration of oxygen dissolved in cold Antarctic waters. In contrast, some crucial regulators of circadian homeostasis (cry and per genes) are absent from the icefish genome"
+    },
+    {
+      "mechanism_id": "icefish-cardiac-mitochondria-size",
+      "title_zh": "心肌线粒体体积增大代偿无血红蛋白供氧",
+      "genes_or_pathways": ["PGC-1alpha", "cardiac mitochondria"],
+      "summary_zh": "相较有红细胞的近缘黑头南极鱼，南极鳄冰鱼心脏通过增大线粒体细胞器尺寸而非单纯增加小颗粒数量来建立高线粒体密度，其线粒体表面积/体积比显著低于黑头南极鱼（1.9 倍差异）。",
+      "evidence_type": "comparative_physiology",
+      "doi_or_url": "https://doi.org/10.1242/jeb.018598",
+      "source_id": "S3",
+      "verbatim_quote": "indicate that the high mitochondrial densities in hearts of C. aceratus may result from an increase in organelle size. The surface-to-volume ratio of mitochondria from N. coriiceps is 1.9-fold greater than that of mitochondria from C. aceratus."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "icefish-erythropoiesis-rewiring",
+      "question_zh": "[推测] 在功能性血红蛋白基因彻底丧失后，鳄冰鱼造血干细胞的红系分化上游调控网络（转录因子与顺式元件）经历了沉默退化，还是被重布线去支持白细胞或血管发育？",
+      "why_tractable_zh": "已有 24 条染色体级完整组装（GCA_023974075.1），可与同栖南极但保留红细胞的黑头南极鱼（OTT 258643）做头肾造血单细胞转录组与染色质开放性直比。",
+      "negative_ott": 258643,
+      "convergent_ott": 877055,
+      "problem_tags": ["cardiovascular_extreme", "hypoxia_tolerance"]
+    },
+    {
+      "puzzle_id": "icefish-warming-oxygen-ceiling",
+      "question_zh": "[推测] 面对南大洋持续变暖与溶氧下降，失去血红蛋白缓冲能力的南极鳄冰鱼，其心肌巨型线粒体与扩张的 sod3/nqo1 抗氧化系统能否代偿热胁迫？",
+      "why_tractable_zh": "可在极地温控海水循环系统下，将南极鳄冰鱼与黑头南极鱼并列置于梯度升温低氧测试，结合心脏转录组定位最先失守的代谢瓶颈。",
+      "negative_ott": 258643,
+      "convergent_ott": 877055,
+      "problem_tags": ["cold_tolerance", "cardiovascular_extreme"]
+    }
+  ],
+  "problem_tags": [
+    "cold_tolerance",
+    "cardiovascular_extreme",
+    "hypoxia_tolerance"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Kim BM, Amores A, Kang S et al. (2019). Antarctic blackfin icefish genome reveals adaptations to extreme environments. Nature Ecology & Evolution. PMID: 30804520.",
+      "url": "https://doi.org/10.1038/s41559-019-0812-7"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Lee SJ, Kim J, Choi EK et al. (2023). A chromosome-level reference genome of the Antarctic blackfin icefish Chaenocephalus aceratus. Scientific Data. PMID: 37752129.",
+      "url": "https://doi.org/10.1038/s41597-023-02561-w"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "Urschel MR, O'Brien KM (2008). High mitochondrial densities in the hearts of Antarctic icefishes are maintained by an increase in organelle size. Journal of Experimental Biology. PMID: 18689417.",
+      "url": "https://doi.org/10.1242/jeb.018598"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 Genome report for Chaenocephalus aceratus (TaxID 36190): GCA_023974075.1 (KU_Ca_2.0, 1,065,596,499 bp, 24 chromosomes, Scaffold N50 33,456,537 bp, BioProject PRJNA420419).",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Local OneZoom oz.sqlite (leaf 874380, OTT 708977, Channichthyidae node 668238, Actinopterygii node 773483 age 382.6 Ma) & GBIF Backbone usageKey 5210343.",
+      "url": "https://www.gbif.org/species/5210343"
+    }
+  ],
+  "pending_notes": [
+    "IUCN 红色名录受威胁等级 [待确认]",
+    "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
+    "南极鳄冰鱼种级精确起源年代与 CITES 附录等级 [待确认]"
+  ]
+}
+```
+
+</details>

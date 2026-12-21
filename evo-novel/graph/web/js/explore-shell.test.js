@@ -331,7 +331,8 @@ var problems = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/problem_
 R.loadSpeciesAtlas(atlas);
 R.loadProblemIndex(problems);
 
-assert.strictEqual(R.atlasSpeciesList().length, 4, "four curated species");
+assert.strictEqual(R.atlasSpeciesList().length, atlas.species_count, "curated species count matches atlas");
+assert.ok(R.atlasSpeciesList().length >= 9, "expanded multi-family species loaded");
 assert.strictEqual(R.speciesByOtt(768674).common_zh, "长颈鹿");
 assert.strictEqual(R.speciesById("giraffe").species_id, "giraffa-camelopardalis");
 assert.strictEqual(R.intakeLabelZh("classic_solved"), "已解经典");
@@ -346,7 +347,10 @@ var desert = R.resolveTreeOtt(671419);
 assert.strictEqual(desert.kind, "control");
 assert.ok(desert.hits.some(function (h) { return h.focal_zh.indexOf("澳洲棘蜥") >= 0; }), "desert horned lizard maps to moloch");
 assert.strictEqual(R.problemList().length, 18, "18 controlled problems");
-assert.strictEqual(problems.by_intake_type.classic_solved, 2);
+assert.strictEqual(
+  problems.by_intake_type.classic_solved,
+  atlas.species.filter(function (s) { return s.intake_type === "classic_solved"; }).length
+);
 assert.strictEqual(R.speciesForPeriod("neogene").length >= 1, true);
 assert.strictEqual(R.speciesForPeriod("hadean").length, 0);
 assert.strictEqual(R.atlasDestinationsForPeriod("quaternary", 3).length, 3);
@@ -404,9 +408,9 @@ assert.ok(neoList.indexOf("长颈鹿") >= 0 && neoList.indexOf("读档案") >= 0
 
 var problemHtml = Shell.problemTabHtml(R, { intake: "all", tag: "" });
 assert.strictEqual((problemHtml.match(/data-problem-filter="/g) || []).length, 18, "all 18 tags rendered");
-assert.ok(problemHtml.indexOf("全部 (4)") >= 0, "maturity all pill");
+assert.ok(problemHtml.indexOf("全部 (" + R.atlasSpeciesList().length + ")") >= 0, "maturity all pill");
 assert.ok(problemHtml.indexOf("待填补空位") >= 0, "empty tags muted section");
-assert.ok(problemHtml.indexOf("cancer_resistance") >= 0, "zero-count tag still listed");
+assert.ok(problemHtml.indexOf("secondary_metabolism") >= 0, "zero-count tag still listed");
 var filtered = Shell.problemTabHtml(R, { intake: "classic_solved", tag: "cardiovascular_extreme" });
 assert.ok(filtered.indexOf("长颈鹿") >= 0, "filter keeps giraffe");
 assert.ok(filtered.indexOf("灯塔水母") < 0, "filter drops unmatched species");

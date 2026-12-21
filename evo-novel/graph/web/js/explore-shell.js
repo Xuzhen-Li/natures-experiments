@@ -863,7 +863,7 @@
         esc(sp.common_zh) + " · " + esc(hit ? hit.name_zh : pid) + "</button>";
     }).join("");
     return '<section class="period-species empty"><h4>本纪暂未收录物种档案</h4>' +
-      "<p>可以先查看目前已收录的 4 个物种所对应的地质时代。</p>" +
+      "<p>可以先查看目前已收录的 " + all.length + " 个物种所对应的地质时代。</p>" +
       '<div class="dests">' + jumps + "</div></section>";
   }
 

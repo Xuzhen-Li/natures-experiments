@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-21T09:57:35Z",
+  "generated_at": "2026-12-21T11:57:39Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 4,
+  "species_count": 9,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -2935,13 +2935,1581 @@
         "Moloch_horridus"
       ],
       "github_doc_path": "species/Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "heterocephalus-glaber",
+      "sci_name": "Heterocephalus glaber",
+      "display_species": "Heterocephalus glaber",
+      "common_zh": "裸鼹鼠",
+      "common_en": "Naked mole-rat",
+      "kingdom_or_clade": "Animalia / Chordata / Mammalia / Rodentia / Bathyergidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 10181,
+      "oz_ott": 1048195,
+      "oz_name": "Heterocephalus glaber",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 1048195（leaf 888716）；滨鼠科 Bathyergidae 节点 OTT 692682 估计年代 26.855142 Ma。",
+      "origin_ma": 26.86,
+      "origin_kind": "oz_node",
+      "origin_source": "S7",
+      "origin_quote": "Bathyergidae node 692682 age 26.855142 Ma in local oz.sqlite; species-level origin [待确认].",
+      "earth_periods": [
+        "neogene",
+        "paleogene",
+        "quaternary"
+      ],
+      "habitat_biome": "东非干旱草原地下密闭隧洞（低氧、高二氧化碳、终年黑暗）",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "小鼠体型活过三十年却几乎不生肿瘤，断氧十八分钟还能靠果糖护脑",
+      "documentary_story": "在东非干旱草原的地表之下，终年不见阳光、空气闷热的迷宫隧洞里，生活着哺乳动物中极罕见的真社会化居民——裸鼹鼠。它们体型与小鼠相仿，全身几乎无毛、皮肤松弛起皱，一对醒目的大门齿长在嘴唇外侧，专门啃掘坚硬泥土；整个地下群体只由一只女王繁殖，其余成员专职挖洞、觅食和守卫。[S5] 挤在密闭地洞里的生活把氧气压到极低，却锻造出两套震动生物医学界的生理绝技。第一套是极致抗癌与不老：同样体型的家鼠最多活 4 年，裸鼹鼠最高寿限却超过 30 年，超过 3,000 条寿命记录表明其成年死亡风险不随年龄攀升，而且大群体长期观察几乎不见自发肿瘤，背后依托超高分子量透明质酸与特有的 INK4 融合抑癌蛋白。[S1][S3][S4] 第二套是无氧切换：面对完全断氧，它能撑过 18 分钟而不留明显脑损伤，把大脑代谢切入果糖驱动的无氧糖酵解，绕开常规限速锁死，为人类抗癌、抗衰老与缺血保护提供了活体样本。[S2]",
+      "earth_context": "本地 OneZoom 生命树中，滨鼠科（Bathyergidae）冠群节点估计约为 26.86 Ma，落在古近纪渐新世晚期；随着新近纪东非气候趋于干旱与草原扩张，地下掘洞群居生态位进一步固化并延续至第四纪。裸鼹鼠自身的种级精确分歧年代仍 [待确认]。[S7]",
+      "life_history": {
+        "lifespan": {
+          "status": "measured",
+          "value": ">30",
+          "unit": "years",
+          "note": "报道最高寿命超过 30 年，是已知最长寿的啮齿动物；Kaplan-Meier 分析显示相当比例个体可活至 30 岁，且死亡风险不随年龄呈指数上升。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 真社会化群体中仅女王繁殖，野外自然平均世代时间未在本轮文献中取得直接实测值。",
+          "source_id": "S3"
+        },
+        "reproduction": "高度真社会化群居哺乳动物，由单一繁殖雌性（女王）主导生育并抑制下属个体性成熟，繁殖力可长期维持至生命晚期。[S5]",
+        "migration_or_dormancy": "终身地下穴居，无长距离迁徙；在极度缺氧时可显著压低代谢并切换为果糖无氧糖酵解维持存活。[S2][S5]",
+        "diet_or_nutrition": "地下草食性，取食植物地下块茎与根茎（具体食谱季节比例 [待确认]）。[S5]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "hmm_hyaluronan_cancer_resistance",
+          "name_zh": "超高分子量透明质酸抗癌",
+          "name_en": "high-molecular-mass hyaluronan cancer resistance",
+          "description_zh": "成纤维细胞分泌的透明质酸分子量超过人类与小鼠的 5 倍，在大群体多年观察中几乎未见自发肿瘤，并显著抵抗实验诱导的恶性转化。",
+          "value": ">5x human or mouse HA",
+          "unit": "fold",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "cancer_resistance"
+          ]
+        },
+        {
+          "trait_id": "anoxia_fructose_glycolysis",
+          "name_zh": "18 分钟完全无氧耐受与果糖糖酵解",
+          "name_en": "18-minute anoxia survival via fructose-driven glycolysis",
+          "description_zh": "可耐受数小时极端低氧并在 18 分钟完全无氧后无明显损伤恢复，期间大脑切换为果糖驱动的无氧糖酵解。",
+          "value": 18,
+          "unit": "minutes",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "non_gompertzian_longevity",
+          "name_zh": "打破龚珀兹定律的超长寿",
+          "name_en": "non-Gompertzian negligible senescence",
+          "description_zh": "小鼠体型却拥有超过 30 年的最高寿命，即便超过性成熟年龄 25 倍后，年龄特异性死亡风险仍不上升。",
+          "value": ">30",
+          "unit": "years",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小鼠体型、全身几乎无毛、皮肤松弛富有弹性，外露大型门齿适应硬土掘洞，视觉器官退化以适应黑暗地下环境。",
+        "physiology_zh": "组织富含超高分子量透明质酸；高氧化应激下蛋白质组仍不出现随年龄加剧的氧化损伤积累；断氧时依靠 GLUT5 与酮己糖激酶启动果糖无氧糖酵解；呈近似变温特征，难以独立维持恒定高体温，且对特定痛觉刺激不敏感。",
+        "cost_zh": "高度适应地下恒温低氧巢穴换来了产热能力丧失、视觉退化及极端依赖群居巢穴微环境；单女王生殖抑制也让群体扩繁与遗传育种节奏远慢于小鼠。",
+        "sources": [
+          "S1",
+          "S2",
+          "S5"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_053883595.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 2561259134,
+          "unit": "bp",
+          "note": "NCBI 2025 年新版 RefSeq 参考组装（H.glaber_assembly_v1.0），总长约 2.56 Gb，Scaffold N50 达 35.06 Mb。",
+          "source_id": "S6"
+        },
+        "chromosome_number": null,
+        "ploidy": "diploid",
+        "sequencing_note": "熊本大学老龄与长寿研究团队于 2025-07-18 发布 RefSeq 参考基因组 GCF_053883595.1（382 条序列，Contig N50 32.55 Mb，BioProject PRJDB14267）；染色体锚定数 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10181/dataset_report",
+        "sources": [
+          "S5",
+          "S6"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab_colony",
+        "generation_time_note": "真社会性群落仅由女王生育，本体跨代繁殖周期长于小鼠，但室内实验群落与原代细胞系已在多国实验室常态化运行。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "高质量参考基因组、转录组、原代成纤维细胞 RNAi/过表达与小鼠异源功能验证体系均已成熟；本体品系化基因编辑仍受真社会繁殖体制限制。",
+        "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。实验群落与动物实验按常规哺乳动物实验伦理审批。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S2",
+          "S6",
+          "S7"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Cavia porcellus",
+          "common_zh": "豚鼠",
+          "oz_ott": 744000,
+          "oz_name": "Cavia porcellus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属啮齿目豪猪亚目的近缘地面啮齿动物。",
+          "trait_absent_zh": "不具备 >30 年不老死亡率曲线、18 分钟完全无氧果糖脑代谢及真社会性地下穴居体制。",
+          "difference_zh": "豚鼠为地表活动、恒温且正常衰老的常规啮齿类，可与裸鼹鼠对照剥离豪猪亚目共祖背景。",
+          "why_close_zh": "亲缘更近于小鼠的同亚目阴性对照，且实验与基因组资源成熟。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Mus musculus",
+          "common_zh": "小鼠",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属啮齿目、体型相仿的经典哺乳动物模式种。",
+          "trait_absent_zh": "最高寿命仅约 4 年，透明质酸分子量远小于裸鼹鼠，缺乏 pALT(INK4a/b) 剪接产物，且无法耐受长时间完全无氧。",
+          "difference_zh": "小鼠细胞在经典致癌信号扰动下极易恶性转化，并可直接作为裸鼹鼠基因异源功能验证的受体对照。",
+          "why_close_zh": "抗癌、长寿与无氧实验中发表最多、功能验证最直接的同目阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Spalax ehrenbergi",
+          "common_zh": "盲鼹鼠",
+          "oz_ott": 936616,
+          "oz_name": "Spalax ehrenbergi",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为啮齿目但分属不同超科的远缘地下掘洞啮齿动物。",
+          "shared_trait_zh": "同样栖息于低氧黑暗的地下隧洞，并独立演化出显著的抗肿瘤与耐低氧能力。",
+          "independence_zh": "盲鼹鼠与裸鼹鼠独立进入地下穴居生态位，是检验「低氧地下生活是否反复催生抗癌机制」的经典趋同对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Balaena mysticetus",
+          "common_zh": "弓头鲸",
+          "oz_ott": 397231,
+          "oz_name": "Balaena mysticetus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "远缘海生哺乳动物（鲸偶蹄目），与啮齿目分歧久远。",
+          "shared_trait_zh": "在极长寿命背景下均演化出极强的肿瘤抑制与衰老延缓能力。",
+          "independence_zh": "一个以小鼠体型活过 30 年，一个以百吨体型活过百年，适合跨体型比较哺乳动物抗癌与长寿的共性与分道机制。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "nmr-hmm-ha-has2",
+          "title_zh": "超高分子量透明质酸（HMM-HA）介导肿瘤抑制",
+          "genes_or_pathways": [
+            "HAS2",
+            "HYAL2",
+            "hyaluronan"
+          ],
+          "summary_zh": "裸鼹鼠因独特的 HAS2 序列与较低的降解酶活性，在组织中富集分子量超人/鼠 5 倍以上的透明质酸；敲低 HAS2 或过表达 HYAL2 去除 HMM-HA 后，其细胞转为易恶性转化并在小鼠体内成瘤。",
+          "evidence_type": "functional_perturbation",
+          "doi_or_url": "https://doi.org/10.1038/nature12234",
+          "source_id": "S1",
+          "verbatim_quote": "We found that naked mole-rat fibroblasts secrete extremely high-molecular-mass hyaluronan (HA), which is over five times larger than human or mouse HA. However, once high-molecular-mass HA is removed by either knocking down HAS2 or overexpressing the HA-degrading enzyme, HYAL2, naked mole-rat cells become susceptible to malignant transformation and readily form tumours in mice."
+        },
+        {
+          "mechanism_id": "nmr-palt-ink4ab",
+          "title_zh": "INK4a/b 基因座特异融合剪接产物 pALT(INK4a/b)",
+          "genes_or_pathways": [
+            "INK4a/b",
+            "p15(INK4b)",
+            "p16(INK4a)",
+            "pALT(INK4a/b)"
+          ],
+          "summary_zh": "裸鼹鼠 INK4a/b 基因座额外表达由 p15 外显子 1 与 p16 外显子 2、3 拼接而成的第四种产物 pALT(INK4a/b)，在早期接触抑制及多种致癌/辐射应激下被诱导，并产生强于 p15 或 p16 的细胞周期阻滞。",
+          "evidence_type": "functional_perturbation",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1418203112",
+          "source_id": "S4",
+          "verbatim_quote": "Here, we show that, in the naked mole rat, the INK4a/b locus encodes an additional product that consists of p15(INK4b) exon 1 joined to p16(INK4a) exons 2 and 3. When overexpressed in naked mole rat or human cells, pALT(INK4a/b) has stronger ability to induce cell-cycle arrest than either p15(INK4b) or p16(INK4a)."
+        },
+        {
+          "mechanism_id": "nmr-fructose-anoxia",
+          "title_zh": "GLUT5 与酮己糖激酶驱动的无氧果糖糖酵解",
+          "genes_or_pathways": [
+            "GLUT5",
+            "ketohexokinase",
+            "phosphofructokinase"
+          ],
+          "summary_zh": "完全无氧 18 分钟内，裸鼹鼠大脑依靠广泛表达的 GLUT5 转运果糖并经高水平酮己糖激酶代谢为乳酸，绕过磷酸果糖激酶的负反馈抑制从而维持细胞活力。",
+          "evidence_type": "physiological_and_molecular",
+          "doi_or_url": "https://doi.org/10.1126/science.aab3896",
+          "source_id": "S2",
+          "verbatim_quote": "Under experimental conditions, naked mole-rats tolerate hours of extreme hypoxia and survive 18 minutes of total oxygen deprivation (anoxia) without apparent injury. Global expression of the GLUT5 fructose transporter and high levels of ketohexokinase were identified as molecular signatures of fructose metabolism."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "nmr-cancer-vs-gompertz-coupling",
+          "question_zh": "[推测] 透明质酸抗癌通路与 pALT(INK4a/b) 如何与系统性「死亡率不随年龄上升」的长寿表型耦合，能否在近缘阴性对照小鼠中通过多基因组合重现平坦死亡率曲线？",
+          "why_tractable_zh": "具备 2025 年高连续度参考基因组（GCF_053883595.1）、成熟室内群落及小鼠异源敲入平台，可在小鼠体内组合测试 HAS2 调控元件与 pALT 表达。",
+          "negative_ott": 542509,
+          "convergent_ott": 397231,
+          "problem_tags": [
+            "cancer_resistance",
+            "longevity"
+          ]
+        },
+        {
+          "puzzle_id": "nmr-fructose-switch-reoxygenation",
+          "question_zh": "[推测] 裸鼹鼠大脑在无氧切入果糖糖酵解及复氧恢复的数分钟内，靠哪组表观或代谢开关避免乳酸堆积与复氧再灌注损伤？",
+          "why_tractable_zh": "可在可控低氧/复氧舱内对裸鼹鼠与小鼠、豚鼠进行同步脑组织单细胞转录组与代谢组时序对比，直接定位可药化的缺血保护靶点。",
+          "negative_ott": 744000,
+          "convergent_ott": 936616,
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "cancer_resistance",
+        "hypoxia_tolerance",
+        "longevity",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Tian X, Azpurua J, Hine C et al. (2013). High-molecular-mass hyaluronan mediates the cancer resistance of the naked mole rat. Nature. PMID: 23783513.",
+          "url": "https://doi.org/10.1038/nature12234"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Park TJ, Reznick J, Peterson BL et al. (2017). Fructose-driven glycolysis supports anoxia resistance in the naked mole-rat. Science. PMID: 28428423.",
+          "url": "https://doi.org/10.1126/science.aab3896"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Ruby JG, Smith M, Buffenstein R (2018). Naked Mole-Rat mortality rates defy gompertzian laws by not increasing with age. eLife. PMID: 29364116.",
+          "url": "https://doi.org/10.7554/eLife.31157"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Tian X, Azpurua J, Ke Z et al. (2015). INK4 locus of the tumor-resistant rodent, the naked mole rat, expresses a functional p15/p16 hybrid isoform. PNAS. PMID: 25550505.",
+          "url": "https://doi.org/10.1073/pnas.1418203112"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Kim EB, Fang X, Fushan AA et al. (2011). Genome sequencing reveals insights into physiology and longevity of the naked mole rat. Nature. PMID: 21993625.",
+          "url": "https://doi.org/10.1038/nature10533"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Heterocephalus glaber (TaxID 10181): GCF_053883595.1 (H.glaber_assembly_v1.0, 2,561,259,134 bp, Scaffold N50 35,055,060 bp, BioProject PRJDB14267).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10181/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 888716, OTT 1048195, Bathyergidae node 692682 age 26.855142 Ma, IUCN LC) & GBIF Backbone usageKey 5219654.",
+          "url": "https://www.gbif.org/species/5219654"
+        }
+      ],
+      "pending_notes": [
+        "裸鼹鼠种级精确起源年代 [待确认]",
+        "野外自然种群最大寿命与平均世代时间实测值 [待确认]",
+        "2025 年 RefSeq 参考组装 GCF_053883595.1 对应的染色体锚定数 [待确认]",
+        "CITES 附录等级 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Rodentia",
+        "Bathyergidae",
+        "Heterocephalus",
+        "Heterocephalus_glaber"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "neoceratodus-forsteri",
+      "sci_name": "Neoceratodus forsteri",
+      "display_species": "Neoceratodus forsteri",
+      "common_zh": "澳洲肺鱼",
+      "common_en": "Australian lungfish",
+      "kingdom_or_clade": "Animalia / Chordata / Dipneusti / Ceratodontiformes / Neoceratodontidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7892,
+      "oz_ott": 773500,
+      "oz_name": "Neoceratodus forsteri",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 773500（leaf 876630）；肺鱼冠群 Dipnoi 节点 29500 估计年代 277.0 Ma，肉鳍鱼 Sarcopterygii 节点 458402 估计年代 420.0 Ma。",
+      "origin_ma": 277.0,
+      "origin_kind": "oz_node",
+      "origin_source": "S6",
+      "origin_quote": "Dipnoi node 29500 age 277.0 Ma; Sarcopterygii node 458402 age 420.0 Ma in local oz.sqlite; Neoceratodus limb-like fins static ~100 Myr.",
+      "earth_periods": [
+        "devonian",
+        "permian",
+        "cretaceous",
+        "quaternary"
+      ],
+      "habitat_biome": "澳大利亚昆士兰东南部缓流淡水河流（布里斯班河、伯内特河、玛丽河等）",
+      "iucn_status": "EN",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "四足动物现存最近的鱼类亲戚，携带着比人类大 14 倍的巨型基因组",
+      "documentary_story": "在澳大利亚昆士兰东南部流速缓慢的淡水水域里，澳洲肺鱼披着厚重的圆鳞，用两对宽阔带骨的肉质偶鳍慢慢贴着河底划动，并不时浮上水面吞咽空气。系统发育基因组学一再确认，肺鱼是包括人类在内的所有陆生四足动物现存最近的鱼类亲戚；与把偶鳍退化成细丝的非洲和南美肺鱼不同，澳洲肺鱼的肉质鳍形态在近一亿年里几乎保持静止，留存着泥盆纪肉鳍鱼准备迈向陆地时的模样。[S1][S2] 更惊人的是它细胞核里的遗传卷宗：染色体级组装显示，它的基因组体积约是人类的 14 倍，其中约 90% 是至今仍在活跃扩增的重复序列，却依然完整保住了远古脊椎动物的染色体共线性骨架。[S1][S2] 它同样是一位长寿老者，对昆士兰三河野生个体鳞片的碳-14 测年已记录到 77 岁高龄，而基于斑马鱼位点迁移建立的 DNA 甲基化时钟甚至能以不到 1 年的误差为它无创测龄。[S3][S4]",
+      "earth_context": "肉鳍鱼（Sarcopterygii）在志留纪—泥盆纪之交（约 420 Ma）分化，并于泥盆纪推动了脊椎动物由水登陆的关键转折；本地 OneZoom 生命树将现生肺鱼冠群（Dipnoi）标定在二叠纪早期约 277.0 Ma。澳洲肺鱼自身的类肢偶鳍形态已稳定延续约 100 Ma（白垩纪至今），现今作为濒危孓遗种退守昆士兰淡水河流（第四纪）。[S1][S2][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "measured",
+          "value": "2.5-77",
+          "unit": "years",
+          "note": "基于昆士兰布里斯班河、伯内特河与玛丽河野生个体鳞片碳-14 测年，实测年龄范围 2.5–77 年。",
+          "source_id": "S3"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 野生种群平均世代时间未在本轮已读文献中取得直接测定值。",
+          "source_id": "S3"
+        },
+        "reproduction": "不同河流种群的补充幼鱼年龄结构差异显著，说明繁殖成功高度受水文与生境条件影响（详细产卵生态与孵化参数 [待确认]）。[S3]",
+        "migration_or_dormancy": "定居淡水河流，不进行远距离洄游；与非洲肺鱼不同，无干季泥茧夏眠习性（详细低氧耐受行为 [待确认]）。[S1]",
+        "diet_or_nutrition": "淡水底栖杂食/肉食习性（具体定量食谱 [待确认]）。[S3]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "gigantic_te_genome",
+          "name_zh": "14 倍人类的巨型重复序列基因组",
+          "name_en": "gigantic transposable-element-rich genome (~14x human)",
+          "description_zh": "基因组体积约为人类的 14 倍（NCBI 染色体级组装 34.56 Gb），约 90% 为以 LINEs 为主的重复序列，且转座元件至今保持活跃扩张。",
+          "value": "34.56 Gb assembled (~14x human; ~90% repeats)",
+          "unit": "Gb",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        },
+        {
+          "trait_id": "terrestrialization_preadaptations",
+          "name_zh": "四足动物登陆前适应套件",
+          "name_en": "vertebrate terrestrialization preadaptations",
+          "description_zh": "肉质偶鳍中获得类肢发育基因 hoxc13 和 sall1 表达，同时肺表面活性物质基因加速演化并复制、空气嗅觉受体基因家族扩张。",
+          "value": "hoxc13 / sall1 + lung surfactants + airborne ORs",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        },
+        {
+          "trait_id": "long_lived_freshwater_relic",
+          "name_zh": "七十余年高龄与跨鱼类保守表观时钟",
+          "name_en": "multi-decade longevity and conserved epigenetic clock",
+          "description_zh": "野生鳞片碳-14 测年最高达 77 岁，且可由斑马鱼甲基化位点构建高准确度表观遗传时钟（cor = 0.98，中位误差 0.86 年）。",
+          "value": 77,
+          "unit": "years",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "具有厚重的圆鳞、单肺构造以及两对富含内部骨骼支撑的桨叶状肉质偶鳍，其肢样鳍形态与泥盆纪化石亲戚相似并已停滞演化约 1 亿年。",
+        "physiology_zh": "可兼行鳃呼吸与肺呼吸，基因组中肺表面活性物质与空气嗅觉受体高度扩张；野生个体可活至 77 岁以上且寿命增长伴随可预测的 DNA 甲基化变化。",
+        "cost_zh": "约 14 倍于人类的巨型基因组带来沉重的细胞复制负荷；狭窄的昆士兰淡水分布区与缓慢补充速率使其对水坝和栖息地扰动高度敏感（IUCN 濒危 EN）。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_016271365.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 34557648077,
+          "unit": "bp",
+          "note": "NCBI 染色体级参考组装 neoFor_v3.1 总长 34.56 Gb，Scaffold N50 高达 1.49 Gb（文章估计全基因组约 14 倍人类大小）。",
+          "source_id": "S5"
+        },
+        "chromosome_number": 21,
+        "ploidy": "diploid",
+        "sequencing_note": "康斯坦茨大学提交的染色体级组装 GCA_016271365.2（neoFor_v3.1，46 条序列，锚定 21 条染色体，Contig N50 1.40 Gb，BioProject PRJNA644903）；2024 年同期已补齐非洲肺鱼与 91 Gb 南美肺鱼基因组形成全肺鱼比较框架。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7892/dataset_report",
+        "sources": [
+          "S1",
+          "S2",
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "zoo_or_botanic",
+        "generation_time_note": "野生个体寿限可达 77 年以上，世代周期漫长，不适合多代正向遗传杂交。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "已具备顶级染色体级参考基因组、全肺鱼比较基因组及非致死 DNA 甲基化表观时钟；发育功能研究主要依赖胚胎原位表达分析及斑马鱼/小鼠异源增强子验证。",
+        "ethics_or_permit": "IUCN 濒危（EN），受澳大利亚联邦及州级野生动物法严格保护，禁止致死性耳石采样，须采用非致死鳞片/鳍条取样并持科研许可；CITES 附录级别 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S6"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Latimeria chalumnae",
+          "common_zh": "腔棘鱼",
+          "oz_ott": 773491,
+          "oz_name": "Latimeria chalumnae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属肉鳍鱼（Sarcopterygii）的另一支现生鱼类基部姐妹群。",
+          "trait_absent_zh": "未发生数十 Gb 级巨型基因组扩张，终身深海生活且缺乏功能性空气呼吸肺。",
+          "difference_zh": "同具肉质偶鳍却走上深海水生而非淡水登陆前适应路线，适合剥离肉鳍鱼共祖背景与肺鱼/四足动物共有登陆创新。",
+          "why_close_zh": "检验肺鱼巨型基因组扩张与空气呼吸基因扩张的最近肉鳍鱼阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Danio rerio",
+          "common_zh": "斑马鱼",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "硬骨鱼姐妹大支（辐鳍鱼纲 Actinopterygii）的核心遗传学模式种。",
+          "trait_absent_zh": "基因组紧凑精简、重复序列组成迥异于四足动物，无肉质偶鳍与肺呼吸。",
+          "difference_zh": "发育遗传与基因编辑工具极其成熟，既作阴性对照也可作为肺鱼增强子与发育基因的异源功能测试宿主。",
+          "why_close_zh": "对比鱼鳍—四肢过渡与基因组重复序列扩张最易操作的硬骨鱼参照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ambystoma mexicanum",
+          "common_zh": "墨西哥钝口螈",
+          "oz_ott": 984726,
+          "oz_name": "Ambystoma mexicanum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "两栖纲有尾目四足动物，独立演化出数十 Gb 级超巨型基因组。",
+          "shared_trait_zh": "同样因基因间区与内含子重复序列大规模扩增而拥有数十 Gb 巨型基因组。",
+          "independence_zh": "文献明确指出肺鱼与蝾螈独立演化出巨型基因组且转座子机制不同，是拆解脊椎动物基因组巨型化共性与特性的绝佳趋同对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "lungfish-te-piRNA-expansion",
+          "title_zh": "活跃 LINEs 转座子扩张与 piRNA / KRAB 抑制因子缩减",
+          "genes_or_pathways": [
+            "LINEs",
+            "piRNA",
+            "C2H2 zinc-finger",
+            "KRAB"
+          ],
+          "summary_zh": "澳洲肺鱼基因组约 14 倍于人类，90% 为活跃的基因间区与内含子重复序列（主要为类似四足动物的 LINEs）；全肺鱼比较表明这与抑制转座子的 piRNA 及 C2H2 锌指/KRAB 基因缩减相关，却仍维持了远古脊椎动物染色体共线性。",
+          "evidence_type": "comparative_genomics",
+          "doi_or_url": "https://doi.org/10.1038/s41586-024-07830-1",
+          "source_id": "S2",
+          "verbatim_quote": "This massive genome expansion seems to be related to a reduction of PIWI-interacting RNAs and C2H2 zinc-finger and Krüppel-associated box (KRAB)-domain protein genes that suppress TE expansions. Although TE abundance facilitates chromosomal rearrangements, lungfish chromosomes still conservatively reflect the ur-tetrapod karyotype."
+        },
+        {
+          "mechanism_id": "lungfish-terrestrialization-toolkit",
+          "title_zh": "偶鳍类肢发育基因表达与空气呼吸/嗅觉基因扩张",
+          "genes_or_pathways": [
+            "hoxc13",
+            "sall1",
+            "lung surfactants",
+            "odorant receptors"
+          ],
+          "summary_zh": "澳洲肺鱼肉质偶鳍已获得类似四足动物肢体的 hoxc13 与 sall1 表达模式，同时肺表面活性物质基因加速演化并复制、空气嗅觉受体基因家族扩张，构成脊椎动物登陆的关键遗传前适应。",
+          "evidence_type": "comparative_genomics_and_evo_devo",
+          "doi_or_url": "https://doi.org/10.1038/s41586-021-03198-8",
+          "source_id": "S1",
+          "verbatim_quote": "Lungfish preadaptations to living on land include the gain of limb-like expression in developmental genes such as hoxc13 and sall1 in their lobed fins. Increased rates of evolution and the duplication of genes associated with obligate air-breathing, such as lung surfactants and the expansion of odorant receptor gene families (which encode proteins involved in detecting airborne odours), contribute to the tetrapod-like biology of lungfishes."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "lungfish-giant-intron-splicing",
+          "question_zh": "[推测] 在 90% 重复序列与超长内含子背景下，澳洲肺鱼胚胎靠何种转录延伸与剪接缓冲机制，保障 hoxc13、sall1 等发育关键基因准时精准表达？",
+          "why_tractable_zh": "澳洲肺鱼已有染色体级完整组装（GCA_016271365.2），与紧凑基因组的斑马鱼和独立巨型基因组的墨西哥钝口螈并列做长读长全长转录组测序，即可定量比较超长内含子的共转录剪接策略。",
+          "negative_ott": 1005914,
+          "convergent_ott": 984726,
+          "problem_tags": [
+            "genome_expansion",
+            "terrestrialization"
+          ]
+        },
+        {
+          "puzzle_id": "lungfish-epigenetic-clock-longevity",
+          "question_zh": "[推测] 可跨 4 亿年从斑马鱼直接迁移到澳洲肺鱼的 DNA 甲基化时钟位点，是否直接关联其 77 年级超长寿与极慢细胞增殖节律？",
+          "why_tractable_zh": "已有高相关度非致死表观时钟（cor = 0.98）及多河龄段样本框架，可在不伤害濒危个体的前提下开展跨年龄段表观组与发育基因调控分析。",
+          "negative_ott": 1005914,
+          "convergent_ott": 984726,
+          "problem_tags": [
+            "longevity",
+            "genome_expansion"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_expansion",
+        "terrestrialization",
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Meyer A, Schloissnig S, Franchini P et al. (2021). Giant lungfish genome elucidates the conquest of land by vertebrates. Nature. PMID: 33461212.",
+          "url": "https://doi.org/10.1038/s41586-021-03198-8"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Schartl M, Woltering JM, Irisarri I et al. (2024). The genomes of all lungfish inform on genome expansion and tetrapod evolution. Nature. PMID: 39143221.",
+          "url": "https://doi.org/10.1038/s41586-024-07830-1"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Fallon SJ, McDougall AJ, Espinoza T et al. (2019). Age structure of the Australian lungfish (Neoceratodus forsteri). PLoS ONE. PMID: 30673738.",
+          "url": "https://doi.org/10.1371/journal.pone.0210168"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Mayne B, Espinoza T, Roberts D et al. (2021). Nonlethal age estimation of three threatened fish species using DNA methylation: Australian lungfish, Murray cod and Mary River cod. Molecular Ecology Resources. PMID: 34161658.",
+          "url": "https://doi.org/10.1111/1755-0998.13440"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Neoceratodus forsteri (TaxID 7892): GCA_016271365.2 (neoFor_v3.1, 34,557,648,077 bp, 21 chromosomes, Scaffold N50 1,485,207,024 bp, BioProject PRJNA644903).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7892/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 876630, OTT 773500, Dipnoi node 29500 age 277.0 Ma, Sarcopterygii node 458402 age 420.0 Ma, IUCN EN) & GBIF Backbone usageKey 2441266.",
+          "url": "https://www.gbif.org/species/2441266"
+        }
+      ],
+      "pending_notes": [
+        "野生种群最大寿限上限与平均世代时间实测值 [待确认]",
+        "详细野外食谱构成与产卵孵化定量参数 [待确认]",
+        "CITES 附录等级 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Dipneusti",
+        "Ceratodontiformes",
+        "Neoceratodontidae",
+        "Neoceratodus",
+        "Neoceratodus_forsteri"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "chaenocephalus-aceratus",
+      "sci_name": "Chaenocephalus aceratus",
+      "display_species": "Chaenocephalus aceratus",
+      "common_zh": "南极鳄冰鱼",
+      "common_en": "Blackfin icefish",
+      "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Perciformes / Channichthyidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 36190,
+      "oz_ott": 708977,
+      "oz_name": "Chaenocephalus aceratus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 708977（leaf 874380，俗名 Scotian icefish）；鳄冰鱼科 Channichthyidae 节点 OTT 668238 无年代标注。",
+      "origin_ma": 77.0,
+      "origin_kind": "text",
+      "origin_source": "S1",
+      "origin_quote": "Phylogenomic analysis revealed that Antarctic fish of the teleost suborder Notothenioidei, including icefishes, diverged from the stickleback lineage about 77 million years ago",
+      "earth_periods": [
+        "neogene",
+        "paleogene",
+        "cretaceous",
+        "quaternary"
+      ],
+      "habitat_biome": "南极南大洋零下低温、高溶解氧深寒海水",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "唯一丢掉血红蛋白与红细胞的脊椎动物家族，靠透明血液与抗冻糖蛋白称霸南极冰海",
+      "documentary_story": "在南大洋冰点以下的深寒海水中，南极鳄冰鱼像一抹半透明的幽灵伏在海底。它长着扁长的吻部和深色胸鳍，体内却流淌着近乎透明的血液——鳄冰鱼科是地球上唯一彻底丧失功能性血红蛋白基因和成熟红细胞的脊椎动物类群，连鳃丝都呈现惨白色。[S1] 它之所以能在零红细胞状态下照常存活，仰赖冰点下海水极高的溶解氧浓度，靠血浆直接物理溶氧并顺带降低极寒血液黏度。为此，它的身体和基因组经历了剧烈改写：心脏通过增大单个线粒体体积堆积出超高线粒体密度，染色体级基因组中抗冻糖蛋白（AFGP）与透明带蛋白基因大幅扩张以阻止冰晶形成，抗氧化酶 sod3 和 nqo1 家族同步扩张以抵御高溶氧冷水压力；在漫长极昼与极夜交替的极地光环境下，它甚至丢失了部分核心生物钟基因 cry 与 per。[S1][S2][S3]",
+      "earth_context": "系统发育基因组学估算，包括鳄冰鱼在内的南极鱼亚目约在 77 Ma（晚白垩世）与三刺鱼支系分歧；随后伴随古近纪至新近纪南大洋逐步降温至冰点以下，该支系辐射演化出抗冻糖蛋白与极寒生理适应，现生种群分布于南极水域并延续至今（第四纪）。该物种自身的精确种级起源年代仍 [待确认]。[S1]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮已读基因组与心脏生理文献未给出最大自然寿命实测值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 野外自然世代时间与首次性成熟年龄未在本轮文献中直接核验。",
+          "source_id": "S1"
+        },
+        "reproduction": "南极底栖海洋鱼类，卵膜保护相关透明带蛋白（ZP）基因高度扩张（具体产卵季与孵卵周期 [待确认]）。[S1]",
+        "migration_or_dormancy": "终年栖息于南极冰冷水域，无长距离温带洄游（季节性水层移动细节 [待确认]）。[S1]",
+        "diet_or_nutrition": "南极海底伏击型掠食鱼类（定量食谱组成 [待确认]）。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "hemoglobin_and_rbc_loss",
+          "name_zh": "彻底丧失功能性血红蛋白与红细胞",
+          "name_en": "complete loss of functional hemoglobin and red blood cells",
+          "description_zh": "鳄冰鱼科是唯一缺乏功能性血红蛋白基因和红细胞的脊椎动物类群，循环依赖高溶氧冷水下的血浆物理溶解氧。",
+          "value": "0 functional hemoglobin / RBCs",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "cardiovascular_extreme",
+            "hypoxia_tolerance"
+          ]
+        },
+        {
+          "trait_id": "afgp_zp_cold_expansion",
+          "name_zh": "抗冻糖蛋白（AFGP）与抗冰基因高度扩张",
+          "name_en": "expansion of antifreeze glycoprotein and zona pellucida genes",
+          "description_zh": "基因组中抗冻糖蛋白（AFGP）与透明带蛋白（ZP）基因显著扩张，帮助个体在零下南极海水中抵御冰晶损伤。",
+          "value": "expanded AFGP & ZP gene families",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "cold_tolerance"
+          ]
+        },
+        {
+          "trait_id": "enlarged_cardiac_mitochondria",
+          "name_zh": "心肌高密度巨型线粒体与抗氧化酶扩张",
+          "name_en": "enlarged cardiac mitochondria and redox gene expansion",
+          "description_zh": "心脏依靠增大线粒体尺寸维持极高线粒体密度（黑头南极鱼心肌线粒体表面积/体积比为其 1.9 倍），同时基因组扩张 sod3 与 nqo1 应对高溶氧氧化压力。",
+          "value": "1.9-fold lower surface-to-volume ratio vs N. coriiceps",
+          "unit": "fold",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "cardiovascular_extreme",
+            "cold_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "吻部扁长如鳄、体色浅淡半透明、胸鳍呈深色，因缺乏红细胞而血液无色透明、鳃丝发白；心脏富含体积显著增大的密集线粒体。",
+        "physiology_zh": "在零下高溶氧南极海水中依靠抗冻糖蛋白防结冰、靠血浆溶解氧供氧，并通过扩张 sod3 与 nqo1 维持细胞氧化还原稳态；基因组丢失部分 cry 和 per 昼夜节律调控基因。",
+        "cost_zh": "丧失红细胞使氧携带能力极度依赖低温高溶氧环境，迫使心脏线粒体与循环代偿负荷大幅上升，并可能使其面对极地海洋变暖尤为脆弱。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_023974075.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1065596499,
+          "unit": "bp",
+          "note": "NCBI Hi-C 染色体级参考组装 KU_Ca_2.0 总长约 1.07 Gb，Scaffold N50 33.46 Mb，88.88% 锚定至 24 条染色体。",
+          "source_id": "S4"
+        },
+        "chromosome_number": 24,
+        "ploidy": "diploid",
+        "sequencing_note": "韩国极地研究所通过 Hi-C 纠错发布染色体级参考组装 GCA_023974075.1（BioProject PRJNA420419），共注释 38,024 个基因（含 AFGP），BUSCO 完整度 92.7%。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_only",
+        "generation_time_note": "世代时间 [待确认]；极寒海洋生活史与采集限制使其无法在常规实验室建立多代繁育品系。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "具备高质量 Hi-C 染色体级参考基因组、完整基因注释与多组织生理比较数据，尚无本体基因编辑或转基因工具。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Notothenia coriiceps",
+          "common_zh": "黑头南极鱼",
+          "oz_ott": 258643,
+          "oz_name": "Notothenia coriiceps",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属南极鱼亚目（Notothenioidei）、同样适应南极零下海水的近缘种。",
+          "trait_absent_zh": "保留功能性血红蛋白与正常红细胞，心肌线粒体表面积/体积比是南极鳄冰鱼的 1.9 倍。",
+          "difference_zh": "两者同处零下南极冷水环境，直接对照即可将「极寒耐受」与「无血红蛋白白血代偿」两层遗传信号干净拆开。",
+          "why_close_zh": "心肌生理与基因组研究中配对最紧密的同亚目有红细胞阴性对照。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Gasterosteus aculeatus",
+          "common_zh": "三刺鱼",
+          "oz_ott": 401066,
+          "oz_name": "Gasterosteus aculeatus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "约 77 Ma 分歧的温带硬骨鱼近亲，也是 2019 年鳄冰鱼基因组论文的核心比较外群。",
+          "trait_absent_zh": "缺乏抗冻糖蛋白扩张，拥有正常红细胞、血红蛋白及完整昼夜节律基因套件。",
+          "difference_zh": "温带模式鱼类，遗传工具成熟，可作为极寒辐射适应前的基线参照。",
+          "why_close_zh": "基因组论文实证采用的系统发育基线阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Boreogadus saida",
+          "common_zh": "北极鳕",
+          "oz_ott": 877055,
+          "oz_name": "Boreogadus saida",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "鳕形目北极冰海鱼类，与鲈形目南极鳄冰鱼分属不同目、栖息于相反极地。",
+          "shared_trait_zh": "独立演化出高度相似的抗冻糖蛋白（AFGP）以在零下冰海中防结冰存活。",
+          "independence_zh": "跨南北两极与不同硬骨鱼目的经典分子趋同对照，适合比较 AFGP 独立起源的基因组路径。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "icefish-afgp-redox-circadian",
+          "title_zh": "AFGP / 透明带蛋白与抗氧化酶扩张及极地生物钟基因丢失",
+          "genes_or_pathways": [
+            "AFGP",
+            "zona pellucida",
+            "sod3",
+            "nqo1",
+            "cry",
+            "per"
+          ],
+          "summary_zh": "南极鳄冰鱼基因组高度扩张了防冰损伤的抗冻糖蛋白（AFGP）和透明带蛋白基因，并扩增 sod3、nqo1 等抗氧化酶以适应高溶氧冷水，同时丢失了部分核心昼夜节律基因 cry 与 per。",
+          "evidence_type": "comparative_genomics",
+          "doi_or_url": "https://doi.org/10.1038/s41559-019-0812-7",
+          "source_id": "S1",
+          "verbatim_quote": "Our results show that genes involved in protection from ice damage, including genes encoding antifreeze glycoprotein and zona pellucida proteins, are highly expanded in the icefish genome. Furthermore, genes that encode enzymes that help to control cellular redox state, including members of the sod3 and nqo1 gene families, are expanded, probably as evolutionary adaptations to the relatively high concentration of oxygen dissolved in cold Antarctic waters. In contrast, some crucial regulators of circadian homeostasis (cry and per genes) are absent from the icefish genome"
+        },
+        {
+          "mechanism_id": "icefish-cardiac-mitochondria-size",
+          "title_zh": "心肌线粒体体积增大代偿无血红蛋白供氧",
+          "genes_or_pathways": [
+            "PGC-1alpha",
+            "cardiac mitochondria"
+          ],
+          "summary_zh": "相较有红细胞的近缘黑头南极鱼，南极鳄冰鱼心脏通过增大线粒体细胞器尺寸而非单纯增加小颗粒数量来建立高线粒体密度，其线粒体表面积/体积比显著低于黑头南极鱼（1.9 倍差异）。",
+          "evidence_type": "comparative_physiology",
+          "doi_or_url": "https://doi.org/10.1242/jeb.018598",
+          "source_id": "S3",
+          "verbatim_quote": "indicate that the high mitochondrial densities in hearts of C. aceratus may result from an increase in organelle size. The surface-to-volume ratio of mitochondria from N. coriiceps is 1.9-fold greater than that of mitochondria from C. aceratus."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "icefish-erythropoiesis-rewiring",
+          "question_zh": "[推测] 在功能性血红蛋白基因彻底丧失后，鳄冰鱼造血干细胞的红系分化上游调控网络（转录因子与顺式元件）经历了沉默退化，还是被重布线去支持白细胞或血管发育？",
+          "why_tractable_zh": "已有 24 条染色体级完整组装（GCA_023974075.1），可与同栖南极但保留红细胞的黑头南极鱼（OTT 258643）做头肾造血单细胞转录组与染色质开放性直比。",
+          "negative_ott": 258643,
+          "convergent_ott": 877055,
+          "problem_tags": [
+            "cardiovascular_extreme",
+            "hypoxia_tolerance"
+          ]
+        },
+        {
+          "puzzle_id": "icefish-warming-oxygen-ceiling",
+          "question_zh": "[推测] 面对南大洋持续变暖与溶氧下降，失去血红蛋白缓冲能力的南极鳄冰鱼，其心肌巨型线粒体与扩张的 sod3/nqo1 抗氧化系统能否代偿热胁迫？",
+          "why_tractable_zh": "可在极地温控海水循环系统下，将南极鳄冰鱼与黑头南极鱼并列置于梯度升温低氧测试，结合心脏转录组定位最先失守的代谢瓶颈。",
+          "negative_ott": 258643,
+          "convergent_ott": 877055,
+          "problem_tags": [
+            "cold_tolerance",
+            "cardiovascular_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "cold_tolerance",
+        "cardiovascular_extreme",
+        "hypoxia_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Kim BM, Amores A, Kang S et al. (2019). Antarctic blackfin icefish genome reveals adaptations to extreme environments. Nature Ecology & Evolution. PMID: 30804520.",
+          "url": "https://doi.org/10.1038/s41559-019-0812-7"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lee SJ, Kim J, Choi EK et al. (2023). A chromosome-level reference genome of the Antarctic blackfin icefish Chaenocephalus aceratus. Scientific Data. PMID: 37752129.",
+          "url": "https://doi.org/10.1038/s41597-023-02561-w"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Urschel MR, O'Brien KM (2008). High mitochondrial densities in the hearts of Antarctic icefishes are maintained by an increase in organelle size. Journal of Experimental Biology. PMID: 18689417.",
+          "url": "https://doi.org/10.1242/jeb.018598"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Chaenocephalus aceratus (TaxID 36190): GCA_023974075.1 (KU_Ca_2.0, 1,065,596,499 bp, 24 chromosomes, Scaffold N50 33,456,537 bp, BioProject PRJNA420419).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 874380, OTT 708977, Channichthyidae node 668238, Actinopterygii node 773483 age 382.6 Ma) & GBIF Backbone usageKey 5210343.",
+          "url": "https://www.gbif.org/species/5210343"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 红色名录受威胁等级 [待确认]",
+        "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
+        "南极鳄冰鱼种级精确起源年代与 CITES 附录等级 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Perciformes",
+        "Channichthyidae",
+        "Chaenocephalus",
+        "Chaenocephalus_aceratus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "riftia-pachyptila",
+      "sci_name": "Riftia pachyptila",
+      "display_species": "Riftia pachyptila",
+      "common_zh": "巨型管虫",
+      "common_en": "Giant hydrothermal vent tubeworm",
+      "kingdom_or_clade": "Animalia / Annelida / Polychaeta / Sabellida / Siboglinidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6426,
+      "oz_ott": 954033,
+      "oz_name": "Riftia pachyptila",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 954033（leaf 958592，俗名 Hydrothermal Vent Worm）；西伯加虫科 Siboglinidae 节点 OTT 1057367 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "Phylogenetic analyses combining fifteen mitochondrial genes and the nuclear 18S rRNA gene recovered Lamellibrachia as sister to the remaining Vestimentifera and Riftia pachyptila as separate from the other vent-endemic taxa.",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene",
+        "cretaceous"
+      ],
+      "habitat_biome": "深海热液喷口高压、无光、富硫化氢极端化能生态系",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "成体无口无肠，在深海黑烟囱旁靠体内硫氧化细菌把剧毒硫化氢炼成全部食粮",
+      "documentary_story": "在数千米深、终年不见阳光的太平洋热液喷口旁，成簇洁白硬管顶端探出鲜红的羽毛状鳃羽，这就是巨型管虫。成体巨型管虫彻底丢掉了嘴、消化道和肛门，躯干大半被特化的「营养体」占据，里面寄居着专性化能自养硫氧化细菌 Candidatus Endoriftia persephone。[S1] 宿主通过鲜红鳃羽同步吸收氧气、二氧化碳与对多数动物剧毒的硫化氢，输送给体内细菌；共生菌则在高压深海里同时运转还原性三羧酸循环和卡尔文循环两条固碳通路，把硫化氢氧化的化学能转化为养分，而宿主不仅吸收产物，还靠胞内溶酶体消化菌体并把营养体兼作造血与排泄储存器官。[S1][S2] 尽管体构高度特化，它的基因组却保留着近乎完整的 Hox 基因簇，每一代幼体还必须从周围海水中水平筛选并招募自由生活的共生菌，构成动物界最极端的化能共生实验。[S1][S3]",
+      "earth_context": "西伯加虫科（Siboglinidae）深海管虫依托洋中脊热液与冷泉化能生态系演化辐射，线粒体基因组系统发育显示 Riftia pachyptila 独立于其他热液特有管虫支系。本地 OneZoom 生命树中该科及环节动物门节点未提供年代标注，其种级精确起源年代仍 [待确认]；现生群落繁荣于东太平洋深海热液喷口并延续至今（第四纪）。[S5][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮已读基因组与共生生理文献未提供自然最大寿命实测值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 深海热液种群世代周期未在本轮文献中直接核验。",
+          "source_id": "S1"
+        },
+        "reproduction": "雌雄异体产卵受精，产生自由游泳幼体；每一代幼体不含母源共生菌，必须在定殖期经水平传播从环境中感染获取自由生活的 Endoriftia 细菌。[S1][S3]",
+        "migration_or_dormancy": "成体固着生活于深海热液喷口几丁质管内，靠浮游幼体扩散寻找新喷口（幼体扩散距离上限 [待确认]）。[S3]",
+        "diet_or_nutrition": "成体完全无口无肠道，营养 100% 依赖营养体内化能自养硫氧化共生菌固碳及宿主胞内溶酶体消化共生菌。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "gutless_trophosome_chemosymbiosis",
+          "name_zh": "无口无肠与多功能营养体专性化能共生",
+          "name_en": "gutless body plan with multifunctional chemosynthetic trophosome",
+          "description_zh": "成体完全缺乏消化道，依靠营养体内专性硫氧化共生菌供能，营养体同时承担共生菌胞内消化、排泄物储存与造血职能。",
+          "value": "gutless adult; multifunctional trophosome",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "dual_carbon_fixation_symbiont",
+          "name_zh": "共生菌 rCAC 与 CBB 双固碳通路共存",
+          "name_en": "cooccurring rCAC and CBB autotrophic carbon fixation",
+          "description_zh": "高压舱原位实验显示共生菌同时维持 ACL（rCAC）与 RubisCO（CBB）活性，低硫化氢供给（28–40 µmol/h）时 ACL 转录升高 4–5 倍。",
+          "value": "4-5x ACL transcript increase at low sulfide",
+          "unit": "fold",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "sulfide_detox_oxygen_transport",
+          "name_zh": "剧毒硫化氢解毒与缺氧热液氧运输扩张",
+          "name_en": "sulfide detoxification and oxygen transport family expansion",
+          "description_zh": "在整体还原演化的基因组中，硫代谢、解毒、抗氧化应激与氧运输基因家族逆势扩张以支撑深海低氧高硫环境存活。",
+          "value": "expanded sulfur / detox / oxygen-transport families",
+          "unit": null,
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身居坚硬白色几丁质管内，顶端具高细胞周转的鲜红羽状鳃羽；成体无口、无肠、无肛门，躯干内部被富含细菌的营养体占据，但仍保有近乎完整的 Hox 发育基因簇。",
+        "physiology_zh": "鳃羽同步摄取氧、二氧化碳与硫化氢输送至营养体；共生菌双轨运转 rCAC 与 CBB 固碳；宿主靠溶酶体胞内消化控制菌群稳态，营养体含抗菌脂肪酸与溶血磷脂抑制外来革兰氏阳性菌。",
+        "cost_zh": "对深海高压、持续硫化氢喷流与特定环境共生菌库形成绝对依赖，热液喷口熄灭即导致整片群落死亡，且离开高压原位环境极难存活。",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": "draft_published_outside_ncbi_datasets",
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "[待确认] de Oliveira et al. (2022) MBE 发布了高质量宿主基因组草图、完整线粒体基因组与转录组（BioProject PRJNA754493），但 NCBI Datasets v2 Genome 接口在 TaxID 6426 下当前返回空集，精确 bp 长度待核对原刊附表。",
+          "source_id": "S1"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "2022 年 MBE 论文（PMID 34893862，BioProject PRJNA754493）已公开宿主基因组草图与多组织转录组数据，同时有多套共生菌宏基因组；NCBI Datasets v2 尚未挂接正式 RefSeq/GenBank 组装号。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6426/dataset_report",
+        "sources": [
+          "S1",
+          "S6"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_only",
+        "generation_time_note": "世代时间 [待确认]；依赖深海热液航次采样与高压循环水族舱原位维持，无多代实验室繁育体系。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "已具备宿主基因组草图、多组织转录组、共生菌宏基因组与高压舱生理酶活测定手段，尚无遗传转化或基因编辑工具。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。深海热液区采样须遵守国际海域科研规范及相应专属经济区采样许可。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S2",
+          "S6"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Capitella teleta",
+          "common_zh": "小头虫",
+          "oz_ott": 707082,
+          "oz_name": "Capitella teleta",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属环节动物门多毛纲、具备成熟参考基因组的浅海自由生活多毛类。",
+          "trait_absent_zh": "保留完整的口、消化道与肛门，不具备营养体器官和专性硫氧化化能内共生。",
+          "difference_zh": "适合作为多毛纲基线阴性对照，区分环节动物保守发育基因（如 Hox 簇）与管虫特有的消化道消失及硫代谢扩张。",
+          "why_close_zh": "环节动物门基因组资源最成熟的常规自由生活多毛类对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Elysia chlorotica",
+          "common_zh": "绿叶海天牛",
+          "oz_ott": 388568,
+          "oz_name": "Elysia chlorotica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "软体动物门腹足纲海蛞蝓，与环节动物门巨型管虫分属不同冠轮动物门类。",
+          "shared_trait_zh": "两者均独立演化出在动物细胞内长期维持自养伙伴（化能细菌 vs 盗取叶绿体）供能的极端共生体制。",
+          "independence_zh": "跨动物门且跨越化能自养与光合自养的趋同对照，适合检验动物免疫耐受与胞内溶酶体调控的共性规律。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "riftia-host-genome-symbiostasis",
+          "title_zh": "宿主基因组精简与硫解毒/溶酶体/免疫模块扩张",
+          "genes_or_pathways": [
+            "Hox cluster",
+            "sulfur metabolism",
+            "detoxification",
+            "oxygen transport",
+            "lysosomal digestion",
+            "innate immunity"
+          ],
+          "summary_zh": "巨型管虫宿主基因组呈现还原演化，但精准扩张了硫代谢、解毒、抗氧化、氧运输、免疫与溶酶体消化基因家族，同时保有近乎完整的 Hox 簇；先天免疫主要作用于幼体感染建群期，成体稳态靠营养体胞内消化维持。",
+          "evidence_type": "comparative_genomics_and_transcriptomics",
+          "doi_or_url": "https://doi.org/10.1093/molbev/msab347",
+          "source_id": "S1",
+          "verbatim_quote": "Expanded gene families are related to sulfur metabolism, detoxification, antioxidative stress, oxygen transport, immune system, and lysosomal digestion, reflecting evolutionary adaptations to the vent environment and endosymbiosis. Despite the derived body plan, the developmental gene repertoire in the gutless tubeworm is extremely conserved with the presence of a near intact and complete Hox cluster."
+        },
+        {
+          "mechanism_id": "riftia-dual-autotrophic-fixation",
+          "title_zh": "共生菌同时运行 rCAC 与 CBB 双固碳通路",
+          "genes_or_pathways": [
+            "ACL (ATP-dependent citrate lyase)",
+            "RubisCO",
+            "rCAC",
+            "CBB"
+          ],
+          "summary_zh": "高压舱原位培养证实，营养体内共生菌同时保持 rCAC（ACL）与 CBB（RubisCO）两条自养固碳通路活性，并在低硫化氢供给时将 ACL 转录水平提升 4–5 倍。",
+          "evidence_type": "physiological_and_molecular",
+          "doi_or_url": "https://doi.org/10.1128/AEM.00794-21",
+          "source_id": "S2",
+          "verbatim_quote": "Activities of the rCAC enzyme ATP-dependent citrate lyase (ACL) and the CBB enzyme 1,3-bisphosphate carboxylase/oxygenase (RubisCO) did not differ between the two conditions, although transcript abundances for ATP-dependent citrate lyase were 4- to 5-fold higher under low-sulfide conditions."
+        },
+        {
+          "mechanism_id": "riftia-polyclonal-partner-choice",
+          "title_zh": "水平传播与选择性多克隆共生菌招募",
+          "genes_or_pathways": [
+            "gyrB",
+            "atpA",
+            "uvrD",
+            "recA",
+            "partner choice"
+          ],
+          "summary_zh": "高覆盖宏基因组揭示成体管虫携带以单一优势型为主、含低频变体的多克隆共生菌群，且其遗传多样性显著窄于环境自由生活种群，表明宿主伴侣选择既具筛选力又保留一定弹性。",
+          "evidence_type": "metagenomics",
+          "doi_or_url": "https://doi.org/10.1098/rspb.2018.1281",
+          "source_id": "S3",
+          "verbatim_quote": "Here, we show with high-coverage metagenomics that adult R. pachyptila house a polyclonal symbiont population consisting of one dominant and several low-frequency variants. We suggest that although generally permissive, partner choice is selective enough to restrict uptake of some genotypes present in the environment."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "riftia-hox-gut-loss-switch",
+          "question_zh": "[推测] 在 Hox 基因簇几乎完整保留的前提下，巨型管虫幼体变态时靠哪组下游发育开关关闭肠道程序、并将躯干重塑为营养体？",
+          "why_tractable_zh": "已有宿主基因组与成体多组织转录组，若在深海采集或高压育苗中获得幼体变态时序样本，对照完整消化道的小头虫（OTT 707082）即可锁定消化道退化的关键调控模块。",
+          "negative_ott": 707082,
+          "convergent_ott": 388568,
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "puzzle_id": "riftia-larval-immune-gatekeeper",
+          "question_zh": "[推测] 幼体先天免疫受体如何在热液口复杂的微生物海洋中，精准放行 Endoriftia 优势基因型入驻、并在成体阶段切入溶酶体稳态消化而不引发排异？",
+          "why_tractable_zh": "结合宿主免疫扩张基因清单、环境与成体菌群宏基因组以及跨门趋同对照绿叶海天牛（OTT 388568），可筛选动物建立胞内自养共生的保守免疫耐受因子。",
+          "negative_ott": 707082,
+          "convergent_ott": 388568,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism",
+        "hypoxia_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "de Oliveira AL, Mitchell J, Girguis P et al. (2022). Novel Insights on Obligate Symbiont Lifestyle and Adaptation to Chemosynthetic Environment as Revealed by the Giant Tubeworm Genome. Molecular Biology and Evolution. PMID: 34893862.",
+          "url": "https://doi.org/10.1093/molbev/msab347"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Leonard JM, Mitchell J, Beinart RA et al. (2021). Cooccurring Activities of Two Autotrophic Pathways in Symbionts of the Hydrothermal Vent Tubeworm Riftia pachyptila. Applied and Environmental Microbiology. PMID: 34190607.",
+          "url": "https://doi.org/10.1128/AEM.00794-21"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Polzin J, Arevalo P, Nussbaumer T et al. (2019). Polyclonal symbiont populations in hydrothermal vent tubeworms and the environment. Proceedings of the Royal Society B. PMID: 30887877.",
+          "url": "https://doi.org/10.1098/rspb.2018.1281"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Klose J, Aistleitner K, Horn M et al. (2016). Trophosome of the Deep-Sea Tubeworm Riftia pachyptila Inhibits Bacterial Growth. PLoS ONE. PMID: 26730960.",
+          "url": "https://doi.org/10.1371/journal.pone.0146446"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "McCowin MF, Collins PC, Rouse GW (2023). Updated phylogeny of Vestimentifera (Siboglinidae, Polychaeta, Annelida) based on mitochondrial genomes, with a new species. Molecular Phylogenetics and Evolution. PMID: 37451325.",
+          "url": "https://doi.org/10.1016/j.ympev.2023.107872"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 958592, OTT 954033, Siboglinidae node 1057367), GBIF Backbone usageKey 2329590, and NCBI BioProject PRJNA754493.",
+          "url": "https://www.gbif.org/species/2329590"
+        }
+      ],
+      "pending_notes": [
+        "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
+        "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
+        "IUCN 红色名录等级、CITES 附录状态与种级精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Annelida",
+        "Polychaeta",
+        "Sabellida",
+        "Siboglinidae",
+        "Riftia",
+        "Riftia_pachyptila"
+      ],
+      "github_doc_path": "species/Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "sapria-himalayana",
+      "sci_name": "Sapria himalayana",
+      "display_species": "Sapria himalayana",
+      "common_zh": "喜马拉雅寄生花",
+      "common_en": "Himalayan sapria",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Malpighiales / Rafflesiaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 289637,
+      "oz_ott": 1053599,
+      "oz_name": "Sapria himalayana",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 1053599（leaf 337922）；大花草科 Rafflesiaceae 节点 OTT 684051 无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S3",
+      "origin_quote": "We present results of phylogenetic analyses of mitochondrial, nuclear, and plastid data showing that Rafflesiaceae are derived from within Euphorbiaceae, the spurge family.",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene",
+        "cretaceous"
+      ],
+      "habitat_biome": "南亚至东南亚热带与亚热带山地森林（专性内寄生于葡萄科崖爬藤属藤本）",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-21",
+      "authors": [
+        "main-assistant"
+      ],
+      "hook_title": "扔掉根茎叶与全部叶绿体基因组，却潜伏寄主体内窃取基因并开出硕大红花",
+      "documentary_story": "在东南亚与喜马拉雅东段潮湿的林下，若不是花期突然冒出一朵鲜红带黄斑的硕大花朵，你根本察觉不到喜马拉雅寄生花的存在。它与大王花同属大花草科，是一株彻底抛弃常规植物躯体的全内寄生开花植物——没有根、没有茎、也没有绿叶，平时化作细微细胞索潜伏在葡萄科藤本寄主的组织里吸取养分。[S1][S2] 拆开它的基因组，能看到被子植物世界最剧烈的基因大拆除：叶绿体基因组彻底消失，核心保守基因丢失高达 44% 至 54%，全基因组仅保留 13,670 个蛋白编码基因，但保留基因的内含子却两极分化，最长接近 100 kb。[S1][S2] 与此同时，它从葡萄科寄主处大规模窃取了水平转移基因：核基因组至少 1.2% 来自寄主并记录着早已更换的古代寄主史，824 kb 裂分为 40 条环状染色体的线粒体中更有高达 60% 源自寄主 DNA，成为研究植物基因组缩减与跨物种基因交流的极端样本。[S1][S4]",
+      "earth_context": "分子系统发育证实大花草科源自开着细微小花的大戟科内部，并在干群谱系上实现了约 79 倍的花径暴涨。本地 OneZoom 生命树中大花草科节点未标注年代，喜马拉雅寄生花自身的种级精确起源年代仍 [待确认]；现生种群伴随亚洲热带与亚热带山地森林中的葡萄科寄主延续至今（第四纪）。[S3][S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 全内寄生个体在寄主体内的潜伏与总寿命未在本轮基因组文献中取得实测值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 从种子定殖寄主至首次开花的完整世代周期未在本轮文献中直接核验。",
+          "source_id": "S2"
+        },
+        "reproduction": "全内寄生有花植物，营养体极度退化，繁殖期冲破寄主表皮开出大型花朵完成有性繁殖（传粉媒介与结实率定量数据 [待确认]）。[S2][S3]",
+        "migration_or_dormancy": "终身潜伏于葡萄科崖爬藤属寄主植物内部组织中，无独立地上休眠结构（种子休眠时长 [待确认]）。[S1][S4]",
+        "diet_or_nutrition": "完全丧失光合自养能力，全部水分与碳氮营养依赖从葡萄科寄主维管组织中直接夺取。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "massive_gene_and_plastome_loss",
+          "name_zh": "44%–54% 保守基因丢失与叶绿体基因组彻底消失",
+          "name_en": "44-54% gene loss and complete plastid genome loss",
+          "description_zh": "丢失真蔷薇类约 44%（2023 年组装评估约 54%）保守基因且仅存 13,670 个蛋白编码基因，并彻底失去叶绿体基因组，创维管植物基因丢失纪录。",
+          "value": "44-54% gene loss; 13,670 protein-coding genes",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        },
+        {
+          "trait_id": "extreme_intron_disparity",
+          "name_zh": "近 100 kb 超长内含子与无内含子双峰并存",
+          "name_en": "extreme intron length disparity up to ~100 kb",
+          "description_zh": "保留基因呈现剧烈内含子长度分化：一类基因拥有接近 100 kb 的被子植物极限长内含子，另一类则极短或完全缺失内含子。",
+          "value": "~100 kb max introns",
+          "unit": "kb",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        },
+        {
+          "trait_id": "host_to_parasite_hgt_nuclear_and_mito",
+          "name_zh": "核 1.2% 与线粒体 60% 外来寄主水平基因转移",
+          "name_en": "massive host-to-parasite horizontal gene transfer",
+          "description_zh": "核基因组至少 1.2% 序列源自葡萄科寄主（界面表达且受纯化选择），824 kb 拆分为 40 条环状染色体的线粒体中更有 60% 源自寄主 DNA。",
+          "value": ">=1.2% nuclear; 60% mitogenome HGT",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "营养体彻底退化为寄生在寄主藤本内部的丝状内生组织，无根、茎、叶，仅在繁殖期于寄主表面形成鲜红带淡黄斑纹的大型花朵；所属大花草科曾经历约 79 倍花径暴涨。",
+        "physiology_zh": "彻底失去光合作用与叶绿体基因组，但残留质体很可能仍合成必需脂肪酸及芳香族氨基酸/赖氨酸；趋同水平转移基因集中表达于寄生—寄主界面协助掠夺养分。",
+        "cost_zh": "彻底丧失自养生存能力，完全受限于特定葡萄科崖爬藤属寄主的分布与健康，难以人工独立离体栽培。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_029783825.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 2060974854,
+          "unit": "bp",
+          "note": "NCBI 参考组装 ASM2978382v1 总长约 2.06 Gb（2023 BMC Biology 论文报告约 1.92 Gb、13,670 个蛋白编码基因）；另收录 2021 年哈佛组装 GCA_016808135.1（1.28 Gb）。",
+          "source_id": "S5"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "已公开两套独立核基因组 Scaffold 级组装（GCA_029783825.1 / PRJNA797720 与 GCA_016808135.1 / PRJNA686196）以及 824 kb / 40 条环状染色体的完整线粒体基因组；核染色体数目与倍性 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/289637/dataset_report",
+        "sources": [
+          "S1",
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_only",
+        "generation_time_note": "世代时间 [待确认]；专性热带内寄生植物，目前无法脱离木质藤本寄主进行常规实验室培养或遗传杂交。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "拥有两套公开核基因组组装、40 环线粒体基因组与寄生界面转录组，比较基因组资源丰富，但尚无本体转化或基因编辑体系。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。热带山地野生居群采样须遵循所在国野生植物保护法规与林区采研许可。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S2",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Manihot esculenta",
+          "common_zh": "木薯",
+          "oz_ott": 339369,
+          "oz_name": "Manihot esculenta",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属金虎尾目大戟科（大花草科系统发育上嵌套于大戟科内部）的常规光合自养植物。",
+          "trait_absent_zh": "拥有完整的根茎叶躯体、正常叶绿体基因组、典型小花形态且未发生半数保守基因丢失。",
+          "difference_zh": "基因组工具与栽培体系成熟，可作为大戟科—大花草科节点上评估 44%–54% 基因丢失与 79 倍巨花演化的最直接近缘基线。",
+          "why_close_zh": "大花草科明确起源自大戟科内部，木薯是该科基因组最完善的自养阴性对照。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Cuscuta campestris",
+          "common_zh": "南美菟丝子",
+          "oz_ott": 839684,
+          "oz_name": "Cuscuta campestris",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "茄目旋花科全寄生缠绕植物，与金虎尾目大花草科独立走向全寄生演化。",
+          "shared_trait_zh": "在寄生演化中独立出现高度趋同的基因丢失清单，并在寄生—寄主界面富集表达水平转移基因。",
+          "independence_zh": "2023 年基因组论文直接对比的独立寄生植物趋同对照，适合拆解被子植物走向寄生共用的遗传路线图。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Encephalitozoon cuniculi",
+          "common_zh": "兔脑炎微孢子虫",
+          "oz_ott": 537032,
+          "oz_name": "Encephalitozoon cuniculi",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "真菌界微孢子虫门专性胞内寄生真核生物，与植物界分歧极远。",
+          "shared_trait_zh": "跨界独立演化出极端的基因丢失与宿主代谢依赖。",
+          "independence_zh": "从跨界维度对照「精简紧凑型基因丢失（微孢子虫）」与「基因大幅丢失但基因组仍达 2 Gb 膨胀型（喜马拉雅寄生花）」两种截然不同的退化架构。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "sapria-extreme-gene-loss-and-introns",
+          "title_zh": "44%–54% 保守基因丢失与极端双峰内含子架构",
+          "genes_or_pathways": [
+            "photosynthesis genes",
+            "body-plan genes",
+            "100-kb introns",
+            "HGT"
+          ],
+          "summary_zh": "喜马拉雅寄生花丢失了 44%–54% 核心真蔷薇类基因（集中于光合、营养体、营养吸收与防御），仅留 13,670 个编码基因，同时保留基因呈现近 100 kb 超长内含子与极短/无内含子的剧烈分化。",
+          "evidence_type": "comparative_genomics",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2020.12.045",
+          "source_id": "S1",
+          "verbatim_quote": "First, 44% of the genes conserved in eurosids are lost in Sapria, dwarfing previously reported levels of gene loss in vascular plants. Second, we identified extreme disparity in intron size among retained genes. This includes a category of genes with introns longer than any so far observed in angiosperms, nearing 100 kb in some cases, and a second category of genes with exceptionally short or absent introns."
+        },
+        {
+          "mechanism_id": "sapria-plastome-loss-and-interface-hgt",
+          "title_zh": "叶绿体基因组彻底丢失与寄生界面纯化选择 HGT",
+          "genes_or_pathways": [
+            "plastid fatty acid biosynthesis",
+            "aromatic amino acid biosynthesis",
+            "interface HGT"
+          ],
+          "summary_zh": "尽管叶绿体基因组完全丢失，残留质体仍可能合成必需脂肪酸与芳香族氨基酸/赖氨酸；来自寄主的水平转移基因处于纯化选择下，与菟丝子、列当科的趋同 HGT 一样主要在寄生—寄主界面表达，搭建掠夺养分的分子桥梁。",
+          "evidence_type": "comparative_genomics_and_transcriptomics",
+          "doi_or_url": "https://doi.org/10.1186/s12915-023-01620-3",
+          "source_id": "S2",
+          "verbatim_quote": "Although the plastid genome had been lost, plastids likely biosynthesize essential fatty acids and amino acids (aromatic amino acids and lysine). Convergent HGTs in Cuscuta, Orobanchaceae, and S. himalayana were mainly expressed at the parasite-host interface. Together, these results suggest that HGTs act as a bridge between the parasite and host, assisting the parasite in acquiring nutrients from the host."
+        },
+        {
+          "mechanism_id": "sapria-mitogenome-circular-hgt",
+          "title_zh": "RECX / ODB1 丢失与 40 条环状线粒体染色体中的 60% 外来 DNA",
+          "genes_or_pathways": [
+            "RECX",
+            "ODB1",
+            "circular mitogenome chromosomes"
+          ],
+          "summary_zh": "大花草科祖先丢失重组监控基因 RECX 与 ODB1，伴随染色体共线性完全丧失；喜马拉雅寄生花将 824 kb 线粒体裂分为 40 条环状染色体，把高达 60% 的寄主来源外来 DNA 隔离储存在 21 条以非编码区为主的自主环状染色体中。",
+          "evidence_type": "comparative_genomics",
+          "doi_or_url": "https://doi.org/10.1093/gbe/evag300",
+          "source_id": "S4",
+          "verbatim_quote": "we discovered extraordinary mitogenome size divergence, ranging from the expanded 824-kb genome of Sapria himalayana (40 circular chromosomes) to the streamlined 282-kb genome of Rhizanthes lowii (35 circular chromosomes). Strikingly, these closely related genera display a total lack of chromosomal collinearity, which we link to the ancestral loss of key recombination surveillance genes (RECX, ODB1). Furthermore, while all three genera strictly conserve an identical core of 30 protein-coding genes, host-derived HGT is highly asymmetric, ranging from 60% in Sapria himalayana"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "sapria-minimal-dna-free-plastid",
+          "question_zh": "[推测] 在完全失去叶绿体基因组后，喜马拉雅寄生花的无 DNA 残留质体究竟依赖哪套最小核编码蛋白组来维持膜分裂、蛋白转运与必需脂肪酸/氨基酸合成？",
+          "why_tractable_zh": "两套核基因组组装（GCA_029783825.1 与 GCA_016808135.1）已公开，对照同目自养木薯（OTT 339369）与独立全寄生南美菟丝子（OTT 839684）做质体靶向信号肽比较，即可锁定被子植物「最低限度质体」必需基因集。",
+          "negative_ott": 339369,
+          "convergent_ott": 839684,
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        },
+        {
+          "puzzle_id": "sapria-hgt-floral-gigantism-coupling",
+          "question_zh": "[推测] 寄生—寄主界面表达的寄主来源 HGT 基因，是仅仅辅助基础碳氮窃取，还是也直接参与打破大戟科小花约束、驱动约 79 倍花径暴涨的发育信号？",
+          "why_tractable_zh": "可整合喜马拉雅寄生花与大王花属花芽发育时空转录组，并以木薯（OTT 339369）微小花发育网络作阴性参照，定位巨花器官大小调控中的特有顺式变化与 HGT 贡献。",
+          "negative_ott": 339369,
+          "convergent_ott": 839684,
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction",
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Cai L, Arnold BJ, Xi Z et al. (2021). Deeply Altered Genome Architecture in the Endoparasitic Flowering Plant Sapria himalayana Griff. (Rafflesiaceae). Current Biology. PMID: 33485466.",
+          "url": "https://doi.org/10.1016/j.cub.2020.12.045"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Guo X, Hu X, Li J et al. (2023). The Sapria himalayana genome provides new insights into the lifestyle of endoparasitic plants. BMC Biology. PMID: 37280593.",
+          "url": "https://doi.org/10.1186/s12915-023-01620-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Davis CC, Latvis M, Nickrent DL et al. (2007). Floral gigantism in Rafflesiaceae. Science. PMID: 17218493.",
+          "url": "https://doi.org/10.1126/science.1135260"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Ceriotti LF, Gatica-Soria LM, Tulle W et al. (2026). Extensive mitogenome divergence across the Rafflesiaceae in size and impact of horizontal gene transfer. Genome Biology and Evolution. PMID: 43156222.",
+          "url": "https://doi.org/10.1093/gbe/evag300"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Sapria himalayana (TaxID 289637): GCA_029783825.1 (2,060,974,854 bp, PRJNA797720) and GCA_016808135.1 (1,276,270,856 bp, PRJNA686196).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/289637/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 337922, OTT 1053599, Rafflesiaceae node 684051) & GBIF Backbone usageKey 7279689.",
+          "url": "https://www.gbif.org/species/7279689"
+        }
+      ],
+      "pending_notes": [
+        "核基因组染色体数目与倍性 [待确认]",
+        "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
+        "传粉生态定量参数、IUCN 受威胁等级、CITES 附录级别与种级精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Malpighiales",
+        "Rafflesiaceae",
+        "Sapria",
+        "Sapria_himalayana"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md"
     }
   ],
   "by_ott": {
     "768674": "giraffa-camelopardalis",
     "47947": "welwitschia-mirabilis",
     "566397": "turritopsis-dohrnii",
-    "116307": "moloch-horridus"
+    "116307": "moloch-horridus",
+    "1048195": "heterocephalus-glaber",
+    "773500": "neoceratodus-forsteri",
+    "708977": "chaenocephalus-aceratus",
+    "954033": "riftia-pachyptila",
+    "1053599": "sapria-himalayana"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -2960,7 +4528,27 @@
     "moloch-horridus": "moloch-horridus",
     "Moloch_horridus": "moloch-horridus",
     "Moloch-horridus": "moloch-horridus",
-    "moloch_horridus": "moloch-horridus"
+    "moloch_horridus": "moloch-horridus",
+    "heterocephalus-glaber": "heterocephalus-glaber",
+    "Heterocephalus_glaber": "heterocephalus-glaber",
+    "Heterocephalus-glaber": "heterocephalus-glaber",
+    "heterocephalus_glaber": "heterocephalus-glaber",
+    "neoceratodus-forsteri": "neoceratodus-forsteri",
+    "Neoceratodus_forsteri": "neoceratodus-forsteri",
+    "Neoceratodus-forsteri": "neoceratodus-forsteri",
+    "neoceratodus_forsteri": "neoceratodus-forsteri",
+    "chaenocephalus-aceratus": "chaenocephalus-aceratus",
+    "Chaenocephalus_aceratus": "chaenocephalus-aceratus",
+    "Chaenocephalus-aceratus": "chaenocephalus-aceratus",
+    "chaenocephalus_aceratus": "chaenocephalus-aceratus",
+    "riftia-pachyptila": "riftia-pachyptila",
+    "Riftia_pachyptila": "riftia-pachyptila",
+    "Riftia-pachyptila": "riftia-pachyptila",
+    "riftia_pachyptila": "riftia-pachyptila",
+    "sapria-himalayana": "sapria-himalayana",
+    "Sapria_himalayana": "sapria-himalayana",
+    "Sapria-himalayana": "sapria-himalayana",
+    "sapria_himalayana": "sapria-himalayana"
   },
   "by_period": {
     "hadean": [],
@@ -2983,28 +4571,49 @@
     ],
     "ordovician": [],
     "silurian": [],
-    "devonian": [],
+    "devonian": [
+      "neoceratodus-forsteri"
+    ],
     "carboniferous": [],
-    "permian": [],
+    "permian": [
+      "neoceratodus-forsteri"
+    ],
     "triassic": [],
     "jurassic": [],
     "cretaceous": [
-      "welwitschia-mirabilis"
+      "welwitschia-mirabilis",
+      "neoceratodus-forsteri",
+      "chaenocephalus-aceratus",
+      "riftia-pachyptila",
+      "sapria-himalayana"
     ],
     "paleogene": [
       "welwitschia-mirabilis",
-      "moloch-horridus"
+      "moloch-horridus",
+      "heterocephalus-glaber",
+      "chaenocephalus-aceratus",
+      "riftia-pachyptila",
+      "sapria-himalayana"
     ],
     "neogene": [
       "giraffa-camelopardalis",
       "welwitschia-mirabilis",
-      "moloch-horridus"
+      "moloch-horridus",
+      "heterocephalus-glaber",
+      "chaenocephalus-aceratus",
+      "riftia-pachyptila",
+      "sapria-himalayana"
     ],
     "quaternary": [
       "giraffa-camelopardalis",
       "welwitschia-mirabilis",
       "turritopsis-dohrnii",
-      "moloch-horridus"
+      "moloch-horridus",
+      "heterocephalus-glaber",
+      "neoceratodus-forsteri",
+      "chaenocephalus-aceratus",
+      "riftia-pachyptila",
+      "sapria-himalayana"
     ]
   },
   "generator": "build_species_atlas.py"

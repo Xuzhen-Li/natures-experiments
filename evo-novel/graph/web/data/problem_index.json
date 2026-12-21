@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-21T09:57:35Z",
+  "generated_at": "2026-12-21T11:57:39Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 18,
   "problems": [
@@ -22,9 +22,13 @@
       "label_zh": "抗癌 / 肿瘤抑制",
       "label_en": "cancer resistance",
       "description_zh": "大体型、长寿或高再生背景下如何压低肿瘤发生",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "heterocephalus-glaber"
+      ],
+      "species_otts": [
+        1048195
+      ],
+      "count": 1
     },
     {
       "id": "cardiovascular_extreme",
@@ -32,12 +36,14 @@
       "label_en": "cardiovascular extreme",
       "description_zh": "高血压、长颈供血、潜水心率等循环极限",
       "species_slugs": [
-        "giraffe"
+        "giraffe",
+        "chaenocephalus-aceratus"
       ],
       "species_otts": [
-        768674
+        768674,
+        708977
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "desiccation_tolerance",
@@ -61,13 +67,17 @@
       "description_zh": "寿命显著超出近缘的遗传与生理基础",
       "species_slugs": [
         "welwitschia-mirabilis",
-        "turritopsis-dohrnii"
+        "turritopsis-dohrnii",
+        "heterocephalus-glaber",
+        "neoceratodus-forsteri"
       ],
       "species_otts": [
         47947,
-        566397
+        566397,
+        1048195,
+        773500
       ],
-      "count": 2
+      "count": 4
     },
     {
       "id": "dormancy",
@@ -100,18 +110,26 @@
       "label_zh": "基因组巨型化",
       "label_en": "genome expansion",
       "description_zh": "C 值或组装长度极端增大，重复序列与调控后果",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "neoceratodus-forsteri"
+      ],
+      "species_otts": [
+        773500
+      ],
+      "count": 1
     },
     {
       "id": "genome_reduction",
       "label_zh": "基因组缩小 / 丢失",
       "label_en": "genome reduction",
       "description_zh": "寄生、共生或极端精简导致的基因与内含子丢失",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "sapria-himalayana"
+      ],
+      "species_otts": [
+        1053599
+      ],
+      "count": 1
     },
     {
       "id": "extreme_metabolism",
@@ -120,49 +138,75 @@
       "description_zh": "高血糖、低代谢、特殊能量底物、季节性代谢重编程",
       "species_slugs": [
         "giraffe",
-        "welwitschia-mirabilis"
+        "welwitschia-mirabilis",
+        "heterocephalus-glaber",
+        "riftia-pachyptila"
       ],
       "species_otts": [
         768674,
-        47947
+        47947,
+        1048195,
+        954033
       ],
-      "count": 2
+      "count": 4
     },
     {
       "id": "hypoxia_tolerance",
       "label_zh": "缺氧耐受",
       "label_en": "hypoxia tolerance",
       "description_zh": "潜水、高原、淤泥、潮间带低氧下的存活",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "heterocephalus-glaber",
+        "chaenocephalus-aceratus",
+        "riftia-pachyptila"
+      ],
+      "species_otts": [
+        1048195,
+        708977,
+        954033
+      ],
+      "count": 3
     },
     {
       "id": "cold_tolerance",
       "label_zh": "极寒耐受",
       "label_en": "cold tolerance",
       "description_zh": "冰点下膜稳定性、抗冻、过冷却",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "chaenocephalus-aceratus"
+      ],
+      "species_otts": [
+        708977
+      ],
+      "count": 1
     },
     {
       "id": "symbiosis",
       "label_zh": "特殊共生",
       "label_en": "symbiosis",
       "description_zh": "固氮、光合共生、专性菌群等跨物种整合",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "riftia-pachyptila",
+        "sapria-himalayana"
+      ],
+      "species_otts": [
+        954033,
+        1053599
+      ],
+      "count": 2
     },
     {
       "id": "terrestrialization",
       "label_zh": "登陆 / 陆生适应",
       "label_en": "terrestrialization",
       "description_zh": "从水生到陆生或二次回到极端陆地环境的结构与基因变化",
-      "species_slugs": [],
-      "species_otts": [],
-      "count": 0
+      "species_slugs": [
+        "neoceratodus-forsteri"
+      ],
+      "species_otts": [
+        773500
+      ],
+      "count": 1
     },
     {
       "id": "secondary_metabolism",
@@ -210,7 +254,7 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 2,
+    "classic_solved": 7,
     "emerging_model": 1,
     "understudied_experiment": 1
   },

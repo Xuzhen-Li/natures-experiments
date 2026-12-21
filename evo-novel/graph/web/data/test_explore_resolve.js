@@ -135,7 +135,13 @@ assert.ok(atlasHtml.indexOf('data-fly-name="dinosauria"') < 0, "spine ott null i
 assert.ok(atlasHtml.indexOf('data-fly-name="fungi"') >= 0, "spine ott name is a fly link");
 assert.ok(atlasHtml.indexOf('data-period="triassic"') >= 0, "period name still links");
 
-assert.strictEqual(atlas.species.length, 4);
+assert.strictEqual(atlas.species.length, atlas.species_count);
+assert.ok(atlas.species.length >= 9, "expected expanded multi-family atlas");
+assert.strictEqual(R.speciesByOtt(1048195).common_zh, "裸鼹鼠");
+assert.strictEqual(R.speciesByOtt(773500).common_zh, "澳洲肺鱼");
+assert.strictEqual(R.speciesByOtt(708977).common_zh, "南极鳄冰鱼");
+assert.strictEqual(R.speciesByOtt(954033).common_zh, "巨型管虫");
+assert.strictEqual(R.speciesByOtt(1053599).common_zh, "喜马拉雅寄生花");
 assert.strictEqual(R.speciesByOtt(768674).sci_name, "Giraffa camelopardalis");
 assert.strictEqual(R.speciesByOtt(47947).common_zh, "百岁兰");
 assert.strictEqual(R.speciesByOtt(566397).intake_type, "emerging_model");
