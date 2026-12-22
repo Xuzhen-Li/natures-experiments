@@ -73,6 +73,8 @@ SPECIES_ORDER = (
     "ramazzottius-varieornatus",
     "octopus-bimaculoides",
     "dionaea-muscipula",
+    "rosa-canina",
+    "ophioglossum-reticulatum",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",

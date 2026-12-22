@@ -105,6 +105,15 @@
         - [Rafflesiaceae](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/)
           - [Sapria](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/)
             - [Sapria himalayana](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md)
+      - [Rosales](Plantae/Tracheophyta/Magnoliopsida/Rosales/)
+        - [Rosaceae](Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/)
+          - [Rosa](Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/)
+            - [Rosa canina](Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md)
+    - [Polypodiopsida](Plantae/Tracheophyta/Polypodiopsida/)
+      - [Ophioglossales](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/)
+        - [Ophioglossaceae](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/)
+          - [Ophioglossum](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/)
+            - [Ophioglossum reticulatum](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md)
 
 ## 已收录物种速览
 
@@ -128,3 +137,5 @@
 | 横纲水熊虫 | *Ramazzottius varieornatus* | 320817 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `dormancy`, `longevity` | [阅读档案](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ramazzottius-varieornatus) |
 | 加州双斑蛸 | *Octopus bimaculoides* | 609510 | 已解经典 (`classic_solved`) | `sensory_extreme`, `appendage_innovation`, `cold_tolerance` | [阅读档案](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=octopus-bimaculoides) |
 | 捕蝇草 | *Dionaea muscipula* | 14971 | 已解经典 (`classic_solved`) | `sensory_extreme`, `appendage_innovation`, `polyploidy` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dionaea-muscipula) |
+| 狗蔷薇 | *Rosa canina* | 333885 | 已解经典 (`classic_solved`) | `polyploidy` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rosa-canina) |
+| 网脉瓶尔小草 | *Ophioglossum reticulatum* | 901720 | 待解天然实验 (`understudied_experiment`) | `polyploidy`, `genome_expansion` | [阅读档案](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ophioglossum-reticulatum) |

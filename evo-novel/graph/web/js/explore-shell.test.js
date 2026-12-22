@@ -354,7 +354,10 @@ assert.strictEqual(
 assert.strictEqual(R.speciesForPeriod("neogene").length >= 1, true);
 assert.strictEqual(R.speciesForPeriod("hadean").length, 0);
 assert.strictEqual(R.atlasDestinationsForPeriod("quaternary", 3).length, 3);
-assert.strictEqual(R.speciesMatchingFilter("understudied_experiment", null).length, 1);
+assert.strictEqual(
+  R.speciesMatchingFilter("understudied_experiment", null).length,
+  atlas.species.filter(function (s) { return s.intake_type === "understudied_experiment"; }).length
+);
 assert.strictEqual(R.speciesMatchingFilter("all", "cardiovascular_extreme")[0].common_zh, "长颈鹿");
 
 var giraffe = R.speciesByOtt(768674);

@@ -40,6 +40,8 @@ FOCAL = (
     ("ramazzottius-varieornatus", "ramazzottius-varieornatus.md", "ramazzottius-varieornatus", 320817, "Ramazzottius varieornatus", "classic_solved"),
     ("octopus-bimaculoides", "octopus-bimaculoides.md", "octopus-bimaculoides", 609510, "Octopus bimaculoides", "classic_solved"),
     ("dionaea-muscipula", "dionaea-muscipula.md", "dionaea-muscipula", 14971, "Dionaea muscipula", "classic_solved"),
+    ("rosa-canina", "rosa-canina.md", "rosa-canina", 333885, "Rosa canina", "classic_solved"),
+    ("ophioglossum-reticulatum", "ophioglossum-reticulatum.md", "ophioglossum-reticulatum", 901720, "Ophioglossum reticulatum", "understudied_experiment"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -95,6 +97,12 @@ RANKED_TAXA = {
     ],
     "dionaea-muscipula": [
         "Plantae", "Tracheophyta", "Magnoliopsida", "Caryophyllales", "Droseraceae", "Dionaea", "Dionaea_muscipula",
+    ],
+    "rosa-canina": [
+        "Plantae", "Tracheophyta", "Magnoliopsida", "Rosales", "Rosaceae", "Rosa", "Rosa_canina",
+    ],
+    "ophioglossum-reticulatum": [
+        "Plantae", "Tracheophyta", "Polypodiopsida", "Ophioglossales", "Ophioglossaceae", "Ophioglossum", "Ophioglossum_reticulatum",
     ],
 }
 

@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-18%20科%2018%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-20%20科%2020%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-18%2F18%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,9 +13,9 @@
 
 </div>
 
-自然界在过去数亿年里，已经替我们做完了无数场极端演化实验：长颈鹿顶着两倍于常人的血压抬头觅食，裸鼹鼠活过三十年几乎不生肿瘤且断氧十八分钟还能靠果糖护脑，安氏蜂鸟把鲜味受体改造成糖分雷达又删掉 `FBP2` 点燃悬停肌，横纲水熊虫给染色质披上独创防弹蛋白 `Dsup` 扛过辐射与干涸，加州双斑蛸靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码点亮无脊椎动物最庞大大脑，捕蝇草没有一颗神经元却能靠 `DmMSL10/FLYC1` 连数两次触发毛迅猛合夹，白骨壤扎根海水滩涂泵盐结晶，毒鹅膏用核糖体直接编织致命双环八肽。
+自然界在过去数亿年里，已经替我们做完了无数场极端演化实验：长颈鹿顶着两倍于常人的血压抬头觅食，裸鼹鼠活过三十年几乎不生肿瘤且断氧十八分钟还能靠果糖护脑，安氏蜂鸟把鲜味受体改造成糖分雷达又删掉 `FBP2` 点燃悬停肌，横纲水熊虫给染色质披上独创防弹蛋白 `Dsup` 扛过辐射与干涸，加州双斑蛸靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码点亮无脊椎动物最庞大大脑，捕蝇草没有一颗神经元却能靠 `DmMSL10/FLYC1` 连数两次触发毛迅猛合夹，狗蔷薇以双峰着丝粒打破五倍体奇数多倍体不育铁律，网脉瓶尔小草把超过一千二百条染色体塞进一枚巴掌大的心形蕨叶里，白骨壤扎根海水滩涂泵盐结晶，毒鹅膏用核糖体直接编织致命双环八肽。
 
-**「天然实验」**把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 6 大门类 / 植物界 4 科 / 真菌界担子菌门**共 **18 个代表科**，并将 **18 个遗传学核心问题全部点亮**）：
+**「天然实验」**把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 6 大门类 / 植物界 3 大纲 6 科 / 真菌界担子菌门**共 **20 个代表科**，并将 **18 个遗传学核心问题全部点亮**）：
 
 - **面向自然爱好者**：点开任意物种，先读一篇流畅好懂的自然志，看清它凭什么演化出极端绝技，又为此付出了什么代价。
 - **面向生命科学研究者**：展开同一份档案的科研层，直接查看生活史底账、基因组现状、近缘阴性与远缘趋同对照、已发表分子机制，以及按成熟度筛选的开放遗传学问题。
@@ -37,11 +37,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 18 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 20 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（18 个代表科 · 动物 / 植物 / 真菌三界 · 18/18 遗传学问题全亮）
+## 已收录物种（20 个代表科 · 动物 / 植物 / 真菌三界 · 18/18 遗传学问题全亮）
 
 <table>
   <tr>
@@ -188,6 +188,22 @@
       <p><a href="species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=amanita-phalloides">在生命树中定位 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bloem_van_een_Rosa_canina_01-06-2026._%28actm.%29.jpg/960px-Bloem_van_een_Rosa_canina_01-06-2026._%28actm.%29.jpg" alt="狗蔷薇 Rosa canina" width="100%" />
+      <p><strong>狗蔷薇 <em>Rosa canina</em></strong> · <code>被子植物 · 蔷薇科</code> · <code>已解经典</code></p>
+      <p>永久五倍体（2n=5x=35）把五套染色体劈成「7 对双亲二价体 + 21 条母系单价体」，靠双峰着丝粒打破奇数倍不育铁律。</p>
+      <p>对照：近缘 <strong>月季花 / 玫瑰 / 森林草莓</strong>（OTT 1054817 / 1054790 / 852873）；跨纲 <strong>网脉瓶尔小草</strong>（OTT 901720）。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rosa-canina">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Ophioglossum_reticulatum_1.jpg/960px-Ophioglossum_reticulatum_1.jpg" alt="网脉瓶尔小草 Ophioglossum reticulatum" width="100%" />
+      <p><strong>网脉瓶尔小草 <em>Ophioglossum reticulatum</em></strong> · <code>真蕨纲 · 瓶尔小草科</code> · <code>待解天然实验 · 零核基因组</code></p>
+      <p>巴掌大的单叶小蕨却塞着地球真核生物最多的染色体（多倍体细胞型高达 2n ≈ 1,260–1,520），整科至今仍无公开核基因组。</p>
+      <p>对照：近缘 <strong>瓶尔小草 / 月蕨 / 满江红</strong>（OTT 499332 / 658631 / 58528）；趋同 <strong>新喀里多尼亚松叶蕨 / 狗蔷薇</strong>（OTT 78175 / 333885）。</p>
+      <p><a href="species/Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ophioglossum-reticulatum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -221,12 +237,14 @@ species/
 ├── Fungi（真菌界 · 1 科）
 │   └── Basidiomycota（担子菌门）
 │       └── Agaricomycetes / Agaricales / Amanitaceae / Amanita / Amanita_phalloides（毒鹅膏）
-└── Plantae（植物界 · 4 科）
+└── Plantae（植物界 · 6 科）
     └── Tracheophyta（维管植物门）
         ├── Gnetopsida / Welwitschiales / Welwitschiaceae / Welwitschia / Welwitschia_mirabilis（百岁兰）
         ├── Magnoliopsida / Caryophyllales / Droseraceae / Dionaea / Dionaea_muscipula（捕蝇草）
         ├── Magnoliopsida / Lamiales / Acanthaceae / Avicennia / Avicennia_marina（白骨壤）
-        └── Magnoliopsida / Malpighiales / Rafflesiaceae / Sapria / Sapria_himalayana（喜马拉雅寄生花）
+        ├── Magnoliopsida / Malpighiales / Rafflesiaceae / Sapria / Sapria_himalayana（喜马拉雅寄生花）
+        ├── Magnoliopsida / Rosales / Rosaceae / Rosa / Rosa_canina（狗蔷薇）
+        └── Polypodiopsida / Ophioglossales / Ophioglossaceae / Ophioglossum / Ophioglossum_reticulatum（网脉瓶尔小草）
 ```
 
 每份图文档案末尾都折叠了一份 41 键结构化元数据，与互动网页保持同步：在 GitHub 上直接阅读图文版，在网页里按生命树、地球史和遗传学问题交互浏览，两处内容出自同一份档案。
@@ -289,7 +307,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 18 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
+本页展示的 20 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -311,3 +329,5 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 喜马拉雅寄生花 *Sapria himalayana* | Djkitiwat | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Sapria_himalaya.jpg](https://commons.wikimedia.org/wiki/File:Sapria_himalaya.jpg) |
 | 白骨壤 *Avicennia marina* | Colin Trainor | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Mature_mangrove_tree_(Avicennia_marina)_at_edge_of_Lake_Be_Malae.jpg](<https://commons.wikimedia.org/wiki/File:Mature_mangrove_tree_(Avicennia_marina)_at_edge_of_Lake_Be_Malae.jpg>) |
 | 毒鹅膏 *Amanita phalloides* | Krzysztof Ślusarczyk | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:01_Amanita_phalloides_in_Zalas,_Poland.jpg](https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg) |
+| 狗蔷薇 *Rosa canina* | Agnes Monkelbaan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Bloem_van_een_Rosa_canina_01-06-2026._(actm.).jpg](<https://commons.wikimedia.org/wiki/File:Bloem_van_een_Rosa_canina_01-06-2026._(actm.).jpg>) |
+| 网脉瓶尔小草 *Ophioglossum reticulatum* | Andrés González | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Ophioglossum_reticulatum_1.jpg](https://commons.wikimedia.org/wiki/File:Ophioglossum_reticulatum_1.jpg) |
