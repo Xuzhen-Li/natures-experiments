@@ -51,6 +51,12 @@ FOCAL = (
     ("gadus-morhua", "gadus-morhua.md", "gadus-morhua", 114170, "Gadus morhua", "classic_solved"),
     ("photocorynus-spiniceps", "photocorynus-spiniceps.md", "photocorynus-spiniceps", 3630306, "Photocorynus spiniceps", "emerging_model"),
     ("leptonychotes-weddellii", "leptonychotes-weddellii.md", "leptonychotes-weddellii", 175259, "Leptonychotes weddellii", "classic_solved"),
+    ("strongylocentrotus-purpuratus", "strongylocentrotus-purpuratus.md", "strongylocentrotus-purpuratus", 564702, "Strongylocentrotus purpuratus", "classic_solved"),
+    ("eptatretus-burgeri", "eptatretus-burgeri.md", "eptatretus-burgeri", 852668, "Eptatretus burgeri", "classic_solved"),
+    ("danio-rerio", "danio-rerio.md", "danio-rerio", 1005914, "Danio rerio", "classic_solved"),
+    ("gallus-gallus", "gallus-gallus.md", "gallus-gallus", 153563, "Gallus gallus", "classic_solved"),
+    ("rousettus-aegyptiacus", "rousettus-aegyptiacus.md", "rousettus-aegyptiacus", 813034, "Rousettus aegyptiacus", "classic_solved"),
+    ("vicugna-pacos", "vicugna-pacos.md", "vicugna-pacos", 906301, "Vicugna pacos", "classic_solved"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -139,6 +145,24 @@ RANKED_TAXA = {
     ],
     "leptonychotes-weddellii": [
         "Animalia", "Chordata", "Mammalia", "Carnivora", "Phocidae", "Leptonychotes", "Leptonychotes_weddellii",
+    ],
+    "strongylocentrotus-purpuratus": [
+        "Animalia", "Echinodermata", "Echinoidea", "Camarodonta", "Strongylocentrotidae", "Strongylocentrotus", "Strongylocentrotus_purpuratus",
+    ],
+    "eptatretus-burgeri": [
+        "Animalia", "Chordata", "Myxini", "Myxiniformes", "Myxinidae", "Eptatretus", "Eptatretus_burgeri",
+    ],
+    "danio-rerio": [
+        "Animalia", "Chordata", "Actinopterygii", "Cypriniformes", "Danionidae", "Danio", "Danio_rerio",
+    ],
+    "gallus-gallus": [
+        "Animalia", "Chordata", "Aves", "Galliformes", "Phasianidae", "Gallus", "Gallus_gallus",
+    ],
+    "rousettus-aegyptiacus": [
+        "Animalia", "Chordata", "Mammalia", "Chiroptera", "Pteropodidae", "Rousettus", "Rousettus_aegyptiacus",
+    ],
+    "vicugna-pacos": [
+        "Animalia", "Chordata", "Mammalia", "Artiodactyla", "Camelidae", "Vicugna", "Vicugna_pacos",
     ],
 }
 

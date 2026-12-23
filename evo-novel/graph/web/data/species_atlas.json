@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-23T06:26:53Z",
+  "generated_at": "2026-12-23T07:45:07Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 29,
+  "species_count": 35,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -11167,6 +11167,2332 @@
         "Leptonychotes_weddellii"
       ],
       "github_doc_path": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "strongylocentrotus-purpuratus",
+      "sci_name": "Strongylocentrotus purpuratus",
+      "display_species": "Strongylocentrotus purpuratus",
+      "common_zh": "紫海胆",
+      "common_en": "Purple sea urchin",
+      "kingdom_or_clade": "Animalia / Echinodermata / Echinoidea / Camarodonta / Strongylocentrotidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7668,
+      "oz_ott": 564702,
+      "oz_name": "Strongylocentrotus purpuratus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 564702（leaf 834226，本地库无 IUCN 记录）；属 Strongylocentrotus（564714）、科 Strongylocentrotidae（312575）、纲 Echinoidea（669472）age 均为 None。本地无 Camarodonta 节点。Echinodermata（451020）age 509.0；Eleutherozoa（317277）age 480.0；Deuterostomia（147604）age 550.0。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Echinodermata node 451020 age 509.0 Ma, Eleutherozoa node 317277 age 480.0 Ma, and Deuterostomia node 147604 age 550.0 Ma in local oz.sqlite; family, genus, and class ages are None; species-level origin of Strongylocentrotus purpuratus [待确认].",
+      "earth_periods": [
+        "ediacaran",
+        "cambrian",
+        "ordovician",
+        "quaternary"
+      ],
+      "habitat_biome": "加州近海水下；本轮配图拍摄于 Ventura 与 Monterey。精确分布定量 [待确认]。",
+      "iucn_status": null,
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "后口动物无脊椎对照：只靠先天免疫，却把 Toll 样受体扩到 222 个，并保留连锁的 SpRag1L/SpRag2L；棘皮动物未见 V(D)J 重组",
+      "documentary_story": "紫海胆是加州沿岸的紫色海胆，也是发育生物学的经典模式种。2006 年基因组论文把它写成脊索动物的演化外群。[S1] 它只靠先天免疫系统应付海洋病原。[S7] 同年另一篇 Science 论文写明，海胆先天免疫识别受体的复杂度前所未见：222 个 Toll 样受体、超过 200 个 NACHT 结构域–亮氨酸丰富重复蛋白，以及庞大的清道夫受体半胱氨酸丰富蛋白家族。[S2] 精确计数 203 NLR 与 218 SRCR 未出现在该文摘要中，目前待确认。紫海胆还有紧密连锁的 SpRag1L 与 SpRag2L，序列和基因组组织都与脊椎动物 Rag1、Rag2 相似；棘皮动物中未见 V(D)J 重组。[S3] 2016 年实验证明，紫海胆 RAG1-like 蛋白在与 RAG2 共表达时具有启动 V(D)J 重组的潜在能力。[S4] 免疫挑战后上调的 SpTransformer 家族，在测序基因组里有 4 个基因簇、共 17 个基因。[S5] 重组 SpTrf 蛋白能改变三种吞噬细胞亚型的表面结合与吞噬。[S7] 2024 与 2026 年若干先天免疫论文的实验种是同属中间球海胆，2025 年幼体免疫主材料是同纲彩绘海胆，这些结果不能写成紫海胆本种事实。",
+      "earth_context": "本地 OneZoom 叶节点 Strongylocentrotus purpuratus（OTT 564702）无年代。属、科、纲 age 为 None。门 Echinodermata（OTT 451020）age 509.0 Ma，Eleutherozoa（OTT 317277）age 480.0 Ma，Deuterostomia（OTT 147604）age 550.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出紫海胆自然寿命定量值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出紫海胆繁殖方式的定量描述。参考基因组样本为雄性精子。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "strongylocentrotus_purpuratus_innate_receptor_expansion",
+          "name_zh": "先天免疫识别受体大爆发",
+          "name_en": "expanded innate immune recognition receptors",
+          "description_zh": "相对当时已刻画的其他动物，海胆先天免疫识别受体复杂度前所未见：222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白，以及庞大的 SRCR 家族。",
+          "value": "222 Toll-like receptors; more than 200 NACHT-LRR proteins",
+          "unit": "gene_family_count",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "strongylocentrotus_purpuratus_sprag_linked_no_vdj",
+          "name_zh": "连锁 SpRag1L/SpRag2L 且未见 V(D)J 重组",
+          "name_en": "linked SpRag1L/SpRag2L without echinoderm V(D)J recombination",
+          "description_zh": "紫海胆紧密连锁的 SpRag1L 与 SpRag2L 在序列和基因组组织上与脊椎动物 Rag1/Rag2 相似；棘皮动物中未见 V(D)J 重组。",
+          "value": "linked SpRag1L and SpRag2L; apparent absence of V(D)J recombination in echinoderms",
+          "unit": "immune_gene_organization",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "strongylocentrotus_purpuratus_sptransformer_phagocytosis",
+          "name_zh": "SpTransformer 免疫效应家族与吞噬细胞结合",
+          "name_en": "SpTransformer effector family and phagocyte binding",
+          "description_zh": "测序基因组有 4 个 SpTrf 基因簇、共 17 个基因；重组 SpTrf 蛋白在三种吞噬细胞亚型上表现不同的表面结合与吞噬增强。",
+          "value": "4 SpTrf gene clusters, 17 genes",
+          "unit": "gene_count",
+          "quant_status": "measured",
+          "source_id": "S5",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "棘皮动物海胆纲，具钙质壳与棘刺。本轮真源未给出经典树突状细胞或脾脏同源器官的本种组织学证据 [待确认]。",
+        "physiology_zh": "只靠先天免疫。识别受体包括 222 个 TLR、超过 200 个 NACHT-LRR 与 SRCR 大家族。SpTransformer 蛋白在免疫挑战后上调并与病原相互作用；重组 SpTrf 可改变吞噬细胞结合与吞噬。5 个 SpMyD88 中仅 SpMyD88A 与 SpMyD88B 能在哺乳动物细胞中推动 NF-κB 激活。",
+        "cost_zh": "没有适应性免疫受体系统。参考基因组仅为 Scaffold 级，染色体条数 Datasets 未返回。2006 年论文的 814 Mb 与当前 921840143 bp 组装不是同一版本。",
+        "sources": [
+          "S2",
+          "S3",
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000002235.5",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 921840143,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前 reference GCF_000002235.5 / Spur_5.0，配对 GCA_000002235.4，Scaffold，Scaffold N50 37282239，Contig N50 2052140，BioProject PRJNA10736，Baylor College of Medicine，release 2019-09-06。2006 年 Science 摘要写 814-megabase，与当前组装不是同一版本。Datasets 未返回染色体数。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Scaffold 级组装 Spur_5.0；测序技术 PacBio Sequel；注释 NCBI Annotation Release 102，基因总数 33503，蛋白编码 27447。样本为雄性精子 isolate Spur 01。本轮该 TaxID 仅见 Scaffold 记录。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7668/dataset_report",
+        "sources": [
+          "S1",
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；基因组与先天免疫实验已在本种完成。",
+        "sampling_difficulty": "low",
+        "genetic_tools": "拥有参考基因组、先天免疫受体注释、SpTrf 重组蛋白与 MyD88 哺乳动物细胞功能实验。本体基因编辑流程本轮未核到 [待确认]。",
+        "ethics_or_permit": "本地库无 IUCN 记录；海胆采样与饲养须遵循当地渔业与实验动物规范。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S7",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Strongylocentrotus droebachiensis",
+          "common_zh": "绿海胆",
+          "oz_ott": 43578,
+          "oz_name": "Strongylocentrotus droebachiensis",
+          "oz_rank": "species",
+          "oz_note": "本地库无 IUCN 记录",
+          "relationship_zh": "同属近缘种。",
+          "trait_absent_zh": "本轮未核到绿海胆 222 TLR 或 SpTrf 17 基因的本种逐字证据。",
+          "difference_zh": "同属对照，本地库俗名 green sea urchin。",
+          "why_close_zh": "同属近缘对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Strongylocentrotus intermedius",
+          "common_zh": "中间球海胆",
+          "oz_ott": 564715,
+          "oz_name": "Strongylocentrotus intermedius",
+          "oz_rank": "species",
+          "oz_note": "本地库无 IUCN 记录",
+          "relationship_zh": "同属近缘种。",
+          "trait_absent_zh": "2024/2026 先天免疫论文实验种是本种，不能写成紫海胆事实。",
+          "difference_zh": "Rel 与 TRAF3 论文主材料是中间球海胆；紫海胆 p65 仅作聚类对照。",
+          "why_close_zh": "同属文献拆种对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Lytechinus pictus",
+          "common_zh": "彩绘海胆",
+          "oz_ott": 561247,
+          "oz_name": "Lytechinus pictus",
+          "oz_rank": "species",
+          "oz_note": "本地库无 IUCN 记录",
+          "relationship_zh": "同纲海胆，不同属。",
+          "trait_absent_zh": "2025 幼体免疫论文主材料是本种，并与紫海胆幼体作对照。",
+          "difference_zh": "同纲幼体免疫对照种。",
+          "why_close_zh": "同纲近缘对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Branchiostoma floridae",
+          "common_zh": "佛罗里达文昌鱼",
+          "oz_ott": 176532,
+          "oz_name": "Branchiostoma floridae",
+          "oz_rank": "species",
+          "oz_note": "本地库无 IUCN 记录",
+          "relationship_zh": "后口动物头索类，与棘皮动物紫海胆为后口动物两大支中的远缘对照。",
+          "shared_trait_zh": "都是后口无脊椎动物；文昌鱼无淋巴细胞，防御主要靠吞噬，紫海胆则把先天识别受体扩成大家族。",
+          "independence_zh": "后口动物先天免疫基线对照。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Petromyzon marinus",
+          "common_zh": "海七鳃鳗",
+          "oz_ott": 227494,
+          "oz_name": "Petromyzon marinus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "无颌脊椎动物，与无脊椎紫海胆在后口动物内部较早分岔。",
+          "shared_trait_zh": "紫海胆只靠先天免疫并保留 Rag 样基因但未见 V(D)J 重组；海七鳃鳗用 VLR 平行演化出适应性免疫淋巴细胞。",
+          "independence_zh": "先天免疫大爆发 vs 无颌 VLR 平行免疫。",
+          "source_id": "S3",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "strongylocentrotus-innate-receptor-complexity",
+          "title_zh": "先天免疫识别受体复杂度前所未见",
+          "genes_or_pathways": [
+            "Toll-like receptors",
+            "NACHT-LRR",
+            "SRCR"
+          ],
+          "summary_zh": "紫海胆有 222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白，以及庞大的 SRCR 家族。203 NLR 与 218 SRCR 精确计数待确认。",
+          "evidence_type": "genome_annotation",
+          "doi_or_url": "https://doi.org/10.1126/science.1134301",
+          "source_id": "S2",
+          "verbatim_quote": "These receptor genes include a vast repertoire of 222 Toll-like receptors, a superfamily of more than 200 NACHT domain-leucine-rich repeat proteins (similar to nucleotide-binding and oligomerization domain (NOD) and NALP proteins of vertebrates), and a large family of scavenger receptor cysteine-rich proteins."
+        },
+        {
+          "mechanism_id": "strongylocentrotus-sprag-linked-no-vdj",
+          "title_zh": "连锁 SpRag1L/SpRag2L，棘皮动物未见 V(D)J 重组",
+          "genes_or_pathways": [
+            "SpRag1L",
+            "SpRag2L",
+            "Rag1",
+            "Rag2"
+          ],
+          "summary_zh": "紫海胆紧密连锁的 SpRag1L 与 SpRag2L 在序列和基因组组织上与脊椎动物 Rag1/Rag2 相似；棘皮动物中未见 V(D)J 重组。",
+          "evidence_type": "gene_identification_and_genomic_organization",
+          "doi_or_url": "https://doi.org/10.1073/pnas.0509720103",
+          "source_id": "S3",
+          "verbatim_quote": "In combination with the apparent absence of V(D)J recombination in echinoderms, this finding strongly suggests that linked Rag1- and Rag2-like genes were already present and functioning in a different capacity in the common ancestor of living deuterostomes, and that their specific role in the adaptive immune system was acquired much later in an early jawed vertebrate."
+        },
+        {
+          "mechanism_id": "strongylocentrotus-sptrf-17-genes-phagocytosis",
+          "title_zh": "SpTransformer 家族 17 个基因并调节吞噬细胞结合",
+          "genes_or_pathways": [
+            "SpTransformer",
+            "SpTrf",
+            "Sp185/333"
+          ],
+          "summary_zh": "测序基因组有 4 个 SpTrf 基因簇、共 17 个基因。重组 SpTrf 蛋白在三种吞噬细胞亚型上表现不同的表面结合与吞噬增强。",
+          "evidence_type": "genome_annotation_and_phagocyte_binding_assay",
+          "doi_or_url": "https://doi.org/10.3389/fimmu.2021.744783",
+          "source_id": "S5",
+          "verbatim_quote": "In the sequenced sea urchin genome, there are four SpTrf gene clusters for a total of 17 genes."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "strongylocentrotus-nlr-srcr-exact-counts",
+          "question_zh": "[推测] Rast 2006 正文或补充材料里，NACHT-LRR 与 SRCR 的精确基因计数是否分别为 203 与 218？",
+          "why_tractable_zh": "PubMed 摘要只核到 more than 200 NACHT-LRR 与 large family of SRCR。可回读 PMC3707132 正文与补充表，并与当前 Spur_5.0 注释重计。",
+          "negative_ott": 564715,
+          "convergent_ott": 176532,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "strongylocentrotus-cdc-or-spleen-homolog",
+          "question_zh": "[推测] 紫海胆是否存在经典树突状细胞，或与脊椎动物脾脏同源的免疫器官？",
+          "why_tractable_zh": "本种已有 Scaffold 级基因组与吞噬细胞分型。可做体腔细胞单细胞图谱，并与护士鲨（OTT 400227）脾脏髓系 APC、文昌鱼（OTT 176532）吞噬细胞基线对照。",
+          "negative_ott": 176532,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Sea Urchin Genome Sequencing Consortium (2006). Science. PMID: 17095691. The 814-megabase genome of Strongylocentrotus purpuratus.",
+          "url": "https://doi.org/10.1126/science.1133609"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Rast JP et al. (2006). Science. PMID: 17095692. 222 Toll-like receptors and more than 200 NACHT-LRR proteins. Exact 203 NLR / 218 SRCR counts [待确认].",
+          "url": "https://doi.org/10.1126/science.1134301"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Fugmann SD et al. (2006). PNAS. PMID: 16505374. SpRag1L and SpRag2L; apparent absence of V(D)J recombination in echinoderms.",
+          "url": "https://doi.org/10.1073/pnas.0509720103"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Carmona LM et al. (2016). Genes & Development. PMID: 27056670. Purple sea urchin RAG1-like can initiate V(D)J recombination when coexpressed with RAG2.",
+          "url": "https://doi.org/10.1101/gad.278432.116"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Barela Hudgell MA, Smith LC. (2021). Frontiers in Immunology. PMID: 34867968. Four SpTrf gene clusters, 17 genes.",
+          "url": "https://doi.org/10.3389/fimmu.2021.744783"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Chou ST et al. (2023). Developmental & Comparative Immunology. PMID: 36306972. Only SpMyD88A and SpMyD88B facilitate NF-κB activation in mammalian cell lines.",
+          "url": "https://doi.org/10.1016/j.dci.2022.104580"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Crow RS et al. (2024). Frontiers in Immunology. PMID: 38742116. Relies solely on innate immunity; rSpTrf beads differ in phagocyte binding and phagocytosis.",
+          "url": "https://doi.org/10.3389/fimmu.2024.1372904"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Strongylocentrotus purpuratus (TaxID 7668): GCF_000002235.5 (Spur_5.0, Scaffold, 921,840,143 bp, PRJNA10736).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7668/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 834226, OTT 564702, no IUCN record; Echinodermata node 451020 age 509.0; Eleutherozoa 317277 age 480.0; Deuterostomia 147604 age 550.0) & GBIF Backbone usageKey 2278852.",
+          "url": "https://www.gbif.org/species/2278852"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Smith LC, Lun CM. (2017). Frontiers in Immunology. PMID: 28713368. Former name Sp185/333; estimated about 50 members, possibly differing among individuals.",
+          "url": "https://doi.org/10.3389/fimmu.2017.00725"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Crow RS et al. (2024). Frontiers in Immunology. PMID: 39936151. Recombinant SpTrf proteins bind phagocytes and modulate gene expression.",
+          "url": "https://doi.org/10.3389/fimmu.2024.1496832"
+        }
+      ],
+      "pending_notes": [
+        "Rast 2006 的 203 NLR 与 218 SRCR 精确计数 [待确认]",
+        "当前参考组装 Spur_5.0 染色体条数 [待确认]",
+        "染色体级更新组装是否存在 [待确认]",
+        "紫海胆是否存在经典树突状细胞或脾脏同源器官 [待确认]",
+        "本地 OneZoom 无 IUCN 记录",
+        "本种自然寿命与精确世代时间 [待确认]",
+        "2024/2026 S. intermedius 与 2025 L. pictus 论文结果不得写入本种事实"
+      ],
+      "source_file": "species/Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Echinodermata",
+        "Echinoidea",
+        "Camarodonta",
+        "Strongylocentrotidae",
+        "Strongylocentrotus",
+        "Strongylocentrotus_purpuratus"
+      ],
+      "github_doc_path": "species/Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "eptatretus-burgeri",
+      "sci_name": "Eptatretus burgeri",
+      "display_species": "Eptatretus burgeri",
+      "common_zh": "蒲氏盲鳗",
+      "common_en": "Inshore hagfish",
+      "kingdom_or_clade": "Animalia / Chordata / Myxini / Myxiniformes / Myxinidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7764,
+      "oz_ott": 852668,
+      "oz_name": "Eptatretus burgeri",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 852668（leaf 840897，IUCN NT）；属 Eptatretus（852681）age None；目 Myxiniformes（852676）age 110.0。本地无 Myxini、无 Myxinidae 节点。CYCLOSTOMATA（5424564）age 482.0；Vertebrata（801601）age 525.0；Chordata（125642）age 540.0。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Myxiniformes node 852676 age 110.0 Ma, CYCLOSTOMATA node 5424564 age 482.0 Ma, Vertebrata node 801601 age 525.0 Ma, and Chordata node 125642 age 540.0 Ma in local oz.sqlite; species-level origin of Eptatretus burgeri [待确认].",
+      "earth_periods": [
+        "ediacaran",
+        "cambrian",
+        "ordovician",
+        "cretaceous",
+        "quaternary"
+      ],
+      "habitat_biome": "近岸海域；NCBI 俗名 inshore hagfish。参考基因组样本采集地 China。精确分布定量 [待确认]。本档案配图为同属替补。",
+      "iucn_status": "NT",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "圆口类无颌双锚点：本种单细胞只装配一种 VLR，肠道造血巢不宜称原始脾；2024 Nature 基因组与 2013 PNAS 第三条 VLR 分属姐妹种",
+      "documentary_story": "蒲氏盲鳗是近岸盲鳗，和海七鳃鳗一起构成无颌类用可变淋巴细胞受体平行演化适应性免疫的两个现生锚点。2024 年 Nature Ecology and Evolution 给出本种基因组，并主张第一次全基因组复制发生在早寒武纪脊椎动物干群，第二次发生在有颌类干群、与圆口类分开之后。[S1] 同年 Nature 染色体级盲鳗基因组论文的实验种是褐盲鳗 Eptatretus atami，不能写成蒲氏盲鳗事实。[S2] 2010 年单细胞实验写明，近岸盲鳗每个淋巴细胞只装配并转录一种 VLR，VLRA 或 VLRB。[S7] 2005 年盲鳗两类 VLR 论文的摘要没有写种名，GenBank 显示同时用了蒲氏盲鳗和太平洋盲鳗。[S3] 2013 年第三条盲鳗 VLR 论文发表于 PNAS，GenBank 物种全部是太平洋盲鳗 Eptatretus stoutii。[S4] 七鳃鳗第三条谱系 VLRC 的 2013 年论文实验材料是七鳃鳗。[S5][S12] 1981 年形态学比较写明，蒲氏盲鳗肠道造血与侧支静脉无关，因此不宜把这块组织叫作原始脾或肠脾。[S6] 盲鳗缺少独立脾脏的逐字句本轮核在太平洋盲鳗论文，外推到本种仍待确认。[S10] 本档案配图因本种缺少高质量清晰活体图，改用同属太平洋盲鳗与 Eptatretus okinoseanus 替补，并已在图注标明。",
+      "earth_context": "本地 OneZoom 叶节点 Eptatretus burgeri（OTT 852668）无年代。目 Myxiniformes（OTT 852676）age 110.0 Ma，圆口类 CYCLOSTOMATA（OTT 5424564）age 482.0 Ma，Vertebrata（OTT 801601）age 525.0 Ma，Chordata（OTT 125642）age 540.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN NT。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出蒲氏盲鳗自然寿命定量值。",
+          "source_id": "S9"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S9"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出蒲氏盲鳗繁殖方式的定量描述。参考基因组样本为雄性精巢。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "eptatretus_burgeri_single_vlr_per_lymphocyte",
+          "name_zh": "单细胞水平每个淋巴细胞只装配一种 VLR",
+          "name_en": "one VLR type assembled per lymphocyte",
+          "description_zh": "在近岸盲鳗 Eptatretus burgeri 单细胞水平，每个淋巴细胞只装配并转录一种 VLR 基因，VLRA 或 VLRB。",
+          "value": "each lymphocyte assembles and transcribes only VLRA or VLRB",
+          "unit": "lymphocyte_receptor_assembly",
+          "quant_status": "measured",
+          "source_id": "S7",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "eptatretus_burgeri_intestinal_hematopoiesis_not_primitive_spleen",
+          "name_zh": "肠道造血巢不宜称为原始脾",
+          "name_en": "intestinal hematopoietic centers are not a primitive spleen",
+          "description_zh": "E. burgeri 肠道造血与侧支静脉的建立无关，因此把盲鳗肠道造血组织叫作原始脾或肠脾可能并不妥当。",
+          "value": "hagfish intestinal hematopoiesis not related to a collateral vein",
+          "unit": "hematopoietic_anatomy",
+          "quant_status": "measured",
+          "source_id": "S6",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "eptatretus_burgeri_genome_1r_2r_timing",
+          "name_zh": "本种基因组支持的 1R/2R 时序",
+          "name_en": "1R/2R timing inferred from the E. burgeri genome",
+          "description_zh": "Yu 2024 给出近岸盲鳗 E. burgeri 基因组，并主张 1R 发生在早寒武纪脊椎动物干群，2R 发生在有颌类干群、与圆口类分开之后。",
+          "value": "1R in vertebrate stem-lineage during early Cambrian; 2R in gnathostome stem-lineage after divergence from cyclostomes",
+          "unit": "genome_duplication_timing",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "无颌盲鳗。肠道有造血巢，但 Tanaka 1981 写明不宜称为原始脾或肠脾。本种是否完全缺乏独立脾脏 [待确认]。是否存在与七鳃鳗 thymoid 同构的类胸腺 [待确认]。",
+        "physiology_zh": "使用 VLR 平行适应性免疫。本种单细胞水平每个淋巴细胞只装配并转录 VLRA 或 VLRB。Pancer 2005 的两类盲鳗 VLR 记录同时包括本种与太平洋盲鳗。第三条盲鳗 VLR 的 2013 年证据来自太平洋盲鳗。",
+        "cost_zh": "缺少有颌类 RAG/Ig/TCR/MHC 成套受体与真正脾脏白髓的本种闭合证据。两篇 2024 年盲鳗基因组论文、以及若干 VLR 与抗菌肽论文，实验种并不都是本种，引用时必须拆开。",
+        "sources": [
+          "S1",
+          "S3",
+          "S6",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_056783735.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1996277198,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前 reference GCF_056783735.1 / Ebu_testis_v1，配对 GCA_056783735.1，Chromosome，total_number_of_chromosomes 26，Scaffold N50 108837000，Contig N50 1450558，BioProject PRJNA1174688，xiamen university，release 2026-04-19。Yu 2024 使用的是 GCA_900186335.3 / Eburgeri_4.0，Scaffold。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "26",
+        "ploidy": "[待确认]",
+        "sequencing_note": "染色体级组装 Ebu_testis_v1；Oxford Nanopore ultra-long；注释 GCF_056783735.1-RS_2026_07，基因总数 29649，蛋白编码 19022。样本为雄性精巢。Yu 2024 写明生殖系单倍体数目 26，同时该文 v.4.0 组装含 19 个接触簇；三者口径不同，不能混写。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7764/dataset_report",
+        "sources": [
+          "S1",
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；本种已有基因组、单细胞 VLR 与肠道造血形态学实验。",
+        "sampling_difficulty": "medium",
+        "genetic_tools": "拥有染色体级参考基因组、单细胞 VLR 装配分析与本种基因组论文。本体基因编辑本轮未核到 [待确认]。",
+        "ethics_or_permit": "IUCN NT；海洋盲鳗采样与饲养须遵循当地渔业与实验动物规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S7",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Eptatretus atami",
+          "common_zh": "褐盲鳗",
+          "oz_ott": 995305,
+          "oz_name": "Eptatretus atami",
+          "oz_rank": "species",
+          "oz_note": "IUCN DD",
+          "relationship_zh": "同属近缘种。",
+          "trait_absent_zh": "Marlétaz 2024 Nature 染色体级基因组实验种是本种，不是蒲氏盲鳗。",
+          "difference_zh": "姐妹种染色体级基因组与程序性 DNA 消除论文的实验种。",
+          "why_close_zh": "同属 2024 基因组拆种对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Eptatretus stoutii",
+          "common_zh": "太平洋盲鳗",
+          "oz_ott": 852671,
+          "oz_name": "Eptatretus stoutii",
+          "oz_rank": "species",
+          "oz_note": "IUCN DD",
+          "relationship_zh": "同属近缘种。",
+          "trait_absent_zh": "Li 2013 PNAS 第三条盲鳗 VLR 的 GenBank 物种全部为本种；Forster 2001 独立脾脏缺如句的实验种也是本种。",
+          "difference_zh": "同属 VLR 与脾脏文献拆种对照。本档案主图亦为该种替补实拍。",
+          "why_close_zh": "同属文献拆种对照。",
+          "source_id": "S4",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Myxine glutinosa",
+          "common_zh": "大西洋盲鳗",
+          "oz_ott": 852683,
+          "oz_name": "Myxine glutinosa",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同科不同属。",
+          "trait_absent_zh": "Uzzell 2003 肠道抗菌肽实验种是本种，不能写成蒲氏盲鳗事实。",
+          "difference_zh": "同科抗菌肽与免疫组织句的拆种对照。",
+          "why_close_zh": "同科不同属对照。",
+          "source_id": "S11",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Petromyzon marinus",
+          "common_zh": "海七鳃鳗",
+          "oz_ott": 227494,
+          "oz_name": "Petromyzon marinus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "圆口类另一支，与盲鳗同属无颌脊椎动物。",
+          "shared_trait_zh": "都使用 VLR 平行适应性免疫；海七鳃鳗幼体肠道盲道被写成前脾造血组织，蒲氏盲鳗肠道造血巢则不宜称为原始脾。",
+          "independence_zh": "圆口类 VLR 双锚点对照。",
+          "source_id": "S6",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "有颌软骨鱼，与无颌盲鳗在脊椎动物有颌/无颌分界两侧。",
+          "shared_trait_zh": "都具备适应性免疫淋巴细胞，但护士鲨有独立脾脏白髓与 RAG/Ig/TCR/MHC，蒲氏盲鳗使用 VLR，肠道造血巢不宜称为原始脾。",
+          "independence_zh": "无脾 VLR vs 真脾脏 Ig/TCR。",
+          "source_id": "S6",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": "本档案配图为同属替补：主图 Eptatretus stoutii，配图 Eptatretus okinoseanus。佛罗里达文昌鱼可作为无 VLR 淋巴细胞的站内对照。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "eptatretus-burgeri-genome-1r-2r",
+          "title_zh": "本种基因组支持 1R 在脊椎动物干群、2R 在有颌类干群",
+          "genes_or_pathways": [
+            "1R",
+            "2R",
+            "whole-genome duplication"
+          ],
+          "summary_zh": "Yu 2024 给出近岸盲鳗 E. burgeri 基因组，并主张 1R 发生在早寒武纪脊椎动物干群，2R 发生在有颌类干群、与圆口类分开之后。所用组装是 GCA_900186335.3。",
+          "evidence_type": "genome_assembly_synteny_and_phylogeny",
+          "doi_or_url": "https://doi.org/10.1038/s41559-023-02299-z",
+          "source_id": "S1",
+          "verbatim_quote": "Genome-wide synteny and phylogenetic analyses support a scenario in which 1R occurred in the vertebrate stem-lineage during the early Cambrian, and 2R occurred in the gnathostome stem-lineage, maximally in the late Cambrian-earliest Ordovician, after its divergence from cyclostomes."
+        },
+        {
+          "mechanism_id": "eptatretus-burgeri-one-vlr-per-lymphocyte",
+          "title_zh": "每个淋巴细胞只装配并转录一种 VLR",
+          "genes_or_pathways": [
+            "VLRA",
+            "VLRB"
+          ],
+          "summary_zh": "在近岸盲鳗 E. burgeri 单细胞水平，每个淋巴细胞只装配并转录一种 VLR 基因，VLRA 或 VLRB。",
+          "evidence_type": "single_cell_vlr_assembly",
+          "doi_or_url": "https://doi.org/10.1038/embor.2009.274",
+          "source_id": "S7",
+          "verbatim_quote": "Each lymphocyte assembles and transcribes only one type of VLR gene, either VLRA or VLRB."
+        },
+        {
+          "mechanism_id": "eptatretus-burgeri-intestinal-hematopoiesis-not-spleen",
+          "title_zh": "肠道造血巢不宜称为原始脾或肠脾",
+          "genes_or_pathways": [
+            "intestinal hematopoietic centers"
+          ],
+          "summary_zh": "比较 E. burgeri 与 Entosphenus reissneri 幼体后，作者写明盲鳗肠道造血与侧支静脉无关，因此原始脾或肠脾可能是不当叫法。",
+          "evidence_type": "comparative_morphology",
+          "doi_or_url": "https://doi.org/10.1002/jmor.1051700106",
+          "source_id": "S6",
+          "verbatim_quote": "Hematopoiesis in the hagfish intestine is not related to establishment of a collateral vein; hence \"primitive spleen\" or \"intestinal spleen\" may be improper terms in reference to the intestinal hematopoietic tissue of the hagfish."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "eptatretus-burgeri-distinct-spleen-absence",
+          "question_zh": "[推测] 蒲氏盲鳗本种是否完全缺乏独立脾脏？",
+          "why_tractable_zh": "Tanaka 1981 已否定本种肠道造血巢的原始脾叫法。Forster 2001 的 distinct spleen is lacking 实验种是 E. stouti。可在 E. burgeri 成体做连续切片，并与海七鳃鳗（OTT 227494）、护士鲨（OTT 400227）对照。",
+          "negative_ott": 852671,
+          "convergent_ott": 227494,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "eptatretus-burgeri-thymoid-homolog",
+          "question_zh": "[推测] 蒲氏盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺？",
+          "why_tractable_zh": "本轮摘要未给出盲鳗类胸腺证据。可在 E. burgeri 鳃区做组织学与 FOXN1 同源基因表达定位，并与海七鳃鳗 thymoid 对照。",
+          "negative_ott": 227494,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Yu D et al. (2024). Nature Ecology & Evolution. PMID: 38216617. Genome of the inshore hagfish Eptatretus burgeri. Assembly used: GCA_900186335.3.",
+          "url": "https://doi.org/10.1038/s41559-023-02299-z"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Marlétaz F et al. (2024). Nature. PMID: 38262590. Chromosome-scale genome of brown hagfish Eptatretus atami; not an E. burgeri genome paper.",
+          "url": "https://doi.org/10.1038/s41586-024-07070-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Pancer Z et al. (2005). PNAS. PMID: 15964979. Two types of VLR genes in hagfish. GenBank records linked to this PMID include both E. burgeri and E. stoutii.",
+          "url": "https://doi.org/10.1073/pnas.0503792102"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Li J et al. (2013). PNAS. PMID: 23980174. Third hagfish VLR. Journal is PNAS, not Nature. GenBank organism for MEDLINE SI KF314046-KF314110 is Eptatretus stoutii.",
+          "url": "https://doi.org/10.1073/pnas.1314540110"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Das S et al. (2013). PNAS. PMID: 23487799. Lamprey VLRC locus; abstract names lamprey species and does not report hagfish experiments.",
+          "url": "https://doi.org/10.1073/pnas.1302500110"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Tanaka Y et al. (1981). Journal of Morphology. PMID: 7288887. Intestinal hematopoietic centers of Eptatretus burgeri; primitive spleen may be an improper term.",
+          "url": "https://doi.org/10.1002/jmor.1051700106"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Kishishita N et al. (2010). EMBO Reports. PMID: 20075989. Single-cell VLR assembly in inshore hagfish Eptatretus burgeri.",
+          "url": "https://doi.org/10.1038/embor.2009.274"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Eptatretus burgeri (TaxID 7764): GCF_056783735.1 (Ebu_testis_v1, Chromosome, 1,996,277,198 bp, PRJNA1174688).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7764/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 840897, OTT 852668, IUCN NT; Myxiniformes node 852676 age 110.0; CYCLOSTOMATA 5424564 age 482.0; Vertebrata 801601 age 525.0; Chordata 125642 age 540.0) & GBIF Backbone usageKey 2498609.",
+          "url": "https://www.gbif.org/species/2498609"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Forster et al. (2001). PMID: 11517460. Experimental species Eptatretus stouti. Distinct spleen lacking in hagfish; extrapolation to E. burgeri [待确认].",
+          "url": "https://doi.org/10.1086/323032"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Uzzell et al. (2003). PMID: 15019197. Antimicrobial peptides from intestinal tissues of Myxine glutinosa.",
+          "url": "https://doi.org/10.1016/j.peptides.2003.08.024"
+        },
+        {
+          "id": "S12",
+          "tier": 1,
+          "citation": "Hirano M et al. (2013). Nature. PMID: 23934109. Third lymphocyte lineage paper; PMC methods name Petromyzon marinus and Lampetra planeri, not hagfish.",
+          "url": "https://doi.org/10.1038/nature12467"
+        },
+        {
+          "id": "S13",
+          "tier": 1,
+          "citation": "Jung et al. (2020). PMID: 31836656. Abstract names hagfish (Eptatretus burgeri) VLRB. DOI not extracted in source notes [待确认].",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31836656/"
+        }
+      ],
+      "pending_notes": [
+        "E. burgeri 本种是否完全缺乏独立脾脏 [待确认]",
+        "盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺 [待确认]",
+        "Yu 2024 的 19 个接触簇、生殖系单倍体 26、与当前 RefSeq 染色体数 26 需分开阅读",
+        "Pancer 2005 摘要未写种名；GenBank 同时有 E. burgeri 与 E. stoutii",
+        "Li 2013 是 PNAS，GenBank 物种是 E. stoutii",
+        "Marlétaz 2024 Nature 实验种是 E. atami",
+        "Jung 2020 DOI 本轮真源未摘 [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]",
+        "本档案两张配图均为同属替补，不是本种活体"
+      ],
+      "source_file": "species/Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Myxini",
+        "Myxiniformes",
+        "Myxinidae",
+        "Eptatretus",
+        "Eptatretus_burgeri"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "danio-rerio",
+      "sci_name": "Danio rerio",
+      "display_species": "Danio rerio",
+      "common_zh": "斑马鱼",
+      "common_en": "zebrafish",
+      "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Cypriniformes / Danionidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7955,
+      "oz_ott": 1005914,
+      "oz_name": "Danio rerio",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 1005914（leaf 846278，IUCN LC）；属 Danio（1005927）与目 Cypriniformes（1005931）age 均为 None。科 Danionidae / Cyprinidae 有名节点本轮 MISS。Actinopterygii（773483）age 382.6；Actinopteri（285821）age 350.1；Teleostei（212201）age 283.3；Ostariophysi（803544）age 200.5；Otophysi（285818）age 175.5。NCBI 科名 Danionidae；GBIF 科名 Cyprinidae。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Actinopterygii node 773483 age 382.6 Ma, Actinopteri node 285821 age 350.1 Ma, Teleostei node 212201 age 283.3 Ma, Ostariophysi node 803544 age 200.5 Ma, and Otophysi node 285818 age 175.5 Ma in local oz.sqlite; Cypriniformes age is None; species-level origin of Danio rerio [待确认].",
+      "earth_periods": [
+        "devonian",
+        "carboniferous",
+        "permian",
+        "jurassic",
+        "quaternary"
+      ],
+      "habitat_biome": "淡水模式种；本轮配图为水族箱活体。参考基因组样本 strain M-AB。野生精确分布定量 [待确认]。",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "硬骨鱼脾脏发育金标准：tlx1 突变造成先天无脾；成体造血在全肾髓；NCBI 科名 Danionidae，GBIF 传统科名 Cyprinidae",
+      "documentary_story": "斑马鱼是鲤形目小型淡水鱼，也是发育、造血与免疫研究里最常用的硬骨鱼模式种之一。NCBI 当前科名是 Danionidae，GBIF Backbone 仍把本种放在传统科名 Cyprinidae，两套科名都要记录。2019 年实验写明，斑马鱼 tlx1 突变造成先天无脾；无脾鱼在标准饲养下可存活繁殖，感染后存活率下降。[S1] 该文摘要没有出现人类孤立性先天无脾症字样，直接对读句目前待确认。造血干细胞早期在主动脉–性腺–中肾区出生，迁到尾部造血组织扩增，最后定居肾髓；成体全肾髓是造血场所。[S5][S12] 2018 年活体成像追踪的是尾部造血组织中的干细胞归巢，不是脾脏树突状细胞活体成像。[S6] 2010 年鉴定出与哺乳动物树突状细胞相似的抗原呈递细胞亚群，并能抗原依赖地激活 T 淋巴细胞；摘要没有点名脾脏。[S2] 2022 年进一步看到，Zbtb46 缺失后脾中肾髓来源树突状细胞堆积，脾内这些细胞对 CD4 阳性 T 细胞激活刺激强。[S3] 2023 年给出斑马鱼脾脏免疫细胞单细胞图谱。[S4] 2026 年从脾脏黑色素巨噬细胞中心找到带滤泡树突状细胞相关标志的群体，摘要用的是 suggesting，功能确认仍待确认。[S7] 当前参考基因组是 GRCz13ab，旧参考 GRCz11 已被抑制。[S8]",
+      "earth_context": "本地 OneZoom 叶节点 Danio rerio（OTT 1005914）无年代。目 Cypriniformes age 为 None。纲 Actinopterygii（OTT 773483）age 382.6 Ma，Actinopteri（OTT 285821）age 350.1 Ma，Teleostei（OTT 212201）age 283.3 Ma，Ostariophysi（OTT 803544）age 200.5 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出斑马鱼自然寿命定量值。",
+          "source_id": "S9"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出斑马鱼繁殖方式的定量描述。无脾 tlx1 突变鱼在标准饲养下可存活繁殖。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "danio_rerio_tlx1_congenital_asplenia",
+          "name_zh": "tlx1 突变造成先天无脾",
+          "name_en": "tlx1 mutation causes congenital asplenia",
+          "description_zh": "斑马鱼 tlx1 突变造成先天无脾；无脾鱼在标准饲养下可存活繁殖，感染后存活率下降。作者提出 tlx1 在鱼类中也是脾脏发育的关键调控因子。",
+          "value": "congenital asplenia caused by the tlx1 mutation",
+          "unit": "spleen_development",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "danio_rerio_dc_like_apc_t_activation",
+          "name_zh": "DC 样 APC 可抗原依赖激活 T 细胞",
+          "name_en": "DC-like APCs activate T lymphocytes in an antigen-dependent manner",
+          "description_zh": "斑马鱼存在与哺乳动物 DC 相似的 APC 亚群；PNA(hi) 细胞能抗原依赖地激活 T 淋巴细胞。摘要未点名脾脏。",
+          "value": "PNA(hi) cells can activate T lymphocytes in an antigen-dependent manner",
+          "unit": "antigen_presentation",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "danio_rerio_spleen_immune_atlas",
+          "name_zh": "脾脏免疫细胞单细胞图谱",
+          "name_en": "single-cell atlas of zebrafish spleen immune cells",
+          "description_zh": "从斑马鱼脾脏白细胞制备物中鉴定 11 大类免疫相关细胞，并记录 SVCV 感染后的差异应答。",
+          "value": "11 major categories from splenic leukocyte preparations",
+          "unit": "spleen_cell_atlas",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "鲤形目硬骨鱼，具独立脾脏。tlx1 突变可造成先天无脾。成体造血场所是全肾髓。脾脏有黑色素巨噬细胞中心。真正哺乳动物式 FDC 是否已功能确认 [待确认]。",
+        "physiology_zh": "保留硬骨鱼适应性免疫骨架。DC 样 APC 可抗原依赖激活 T 细胞。Zbtb46 控制肾髓来源 DC 的共刺激分子；缺失后脾内 KMDC 对 CD4+ T 激活刺激强。HSPC 经 AGM、尾部造血组织后定居肾髓。",
+        "cost_zh": "人类 ICA 与本种 tlx1 模型的直接对读句本轮未在 Xie 2019 摘要出现。脾脏 cDC 活体成像专门论文本轮未核到。NCBI 与 GBIF 科名不一致，引用分类时必须同时记录。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_052040795.2",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1455310570,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前 reference GCF_052040795.2 / GRCz13ab，配对 GCA_052040795.2，Complete Genome，total_number_of_chromosomes 25，Scaffold N50 与 Contig N50 均为 59431669，BioProject PRJNA1299309，National Human Genome Research Institute，release 2026-08-28。GRCz11 GCF_000002035.6 已 suppressed。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "25",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Complete Genome 级组装 GRCz13ab；Oxford Nanopore PromethION 与 PacBio；注释 GCF_052040795.2-RS_2026_08，基因总数 54900，蛋白编码 28509。样本 strain M-AB。当前参考不是 GRCz11。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7955/dataset_report",
+        "sources": [
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；tlx1 CRISPR、脾脏单细胞与活体成像实验已在本种完成。",
+        "sampling_difficulty": "low",
+        "genetic_tools": "拥有 Complete Genome 级参考基因组、CRISPR tlx1 无脾模型、脾脏单细胞图谱与造血活体成像。",
+        "ethics_or_permit": "IUCN LC；模式鱼饲养与实验须遵循当地实验动物规范。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S4",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Danio albolineatus",
+          "common_zh": "珍珠斑马鱼",
+          "oz_ott": 1027757,
+          "oz_name": "Danio albolineatus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属近缘种。",
+          "trait_absent_zh": "本轮未核到珍珠斑马鱼 tlx1 先天无脾或脾脏单细胞图谱的本种证据。",
+          "difference_zh": "同属对照，本地库俗名 pearl danio。",
+          "why_close_zh": "同属近缘对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Danio aesculapii",
+          "common_zh": "Danio aesculapii",
+          "oz_ott": 747161,
+          "oz_name": "Danio aesculapii",
+          "oz_rank": "species",
+          "oz_note": "IUCN NT",
+          "relationship_zh": "同属近缘种。",
+          "trait_absent_zh": "本轮未核到该种脾脏发育或免疫单细胞的本种证据。",
+          "difference_zh": "同属对照，本地库 IUCN NT。",
+          "why_close_zh": "同属近缘对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Cyprinus carpio",
+          "common_zh": "鲤",
+          "oz_ott": 429083,
+          "oz_name": "Cyprinus carpio",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同目鲤形目。",
+          "trait_absent_zh": "本轮未核到鲤的 tlx1 先天无脾模型证据。",
+          "difference_zh": "同目对照；GBIF 仍把斑马鱼放在 Cyprinidae 时可用。",
+          "why_close_zh": "同目鲤形目对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Gadus morhua",
+          "common_zh": "大西洋鳕",
+          "oz_ott": 114170,
+          "oz_name": "Gadus morhua",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "硬骨鱼，与鲤形目斑马鱼在辐鳍鱼内部较早分岔。",
+          "shared_trait_zh": "都有脾脏和适应性免疫；大西洋鳕天然丢失 MHC II、CD4 与 invariant chain，斑马鱼被鳕鱼档案列为保留 MHC II 的硬骨鱼对照。",
+          "independence_zh": "MHC II 通路保留 vs 天然敲除。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Xenopus tropicalis",
+          "common_zh": "热带爪蟾",
+          "oz_ott": 940184,
+          "oz_name": "Xenopus tropicalis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "两栖类，与硬骨鱼斑马鱼跨纲。",
+          "shared_trait_zh": "同为脾脏发育遗传模型：热带爪蟾 RPSA 敲低复现无脾；斑马鱼 tlx1 突变也可造成先天无脾。",
+          "independence_zh": "跨纲无脾遗传模型对照。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": "NCBI 科名 Danionidae 与 GBIF 传统科名 Cyprinidae 并存。海七鳃鳗可作为无独立脾脏的站内对照。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "danio-tlx1-congenital-asplenia",
+          "title_zh": "tlx1 突变造成斑马鱼先天无脾",
+          "genes_or_pathways": [
+            "tlx1",
+            "spleen development"
+          ],
+          "summary_zh": "斑马鱼 tlx1 突变造成先天无脾。作者提出 tlx1 在鱼类中也是脾脏发育的关键调控因子，与哺乳动物一致。摘要未写人类 ICA。",
+          "evidence_type": "crispr_knockout_and_infection_survival",
+          "doi_or_url": "https://doi.org/10.1016/j.fsi.2019.10.065",
+          "source_id": "S1",
+          "verbatim_quote": "Taken together, our data suggest that tlx1 is a crucial regulator of spleen development in fish, as it is in mammals."
+        },
+        {
+          "mechanism_id": "danio-dc-like-apc-t-activation",
+          "title_zh": "DC 样 APC 可抗原依赖激活 T 淋巴细胞",
+          "genes_or_pathways": [
+            "PNA",
+            "il12",
+            "iclp1",
+            "csf1r",
+            "MHC class II"
+          ],
+          "summary_zh": "斑马鱼存在与哺乳动物 DC 相似的 APC 亚群；PNA(hi) 细胞能抗原依赖地激活 T 淋巴细胞。摘要未点名脾脏，也未描述活体成像。",
+          "evidence_type": "apc_characterization_and_t_cell_activation",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1000494107",
+          "source_id": "S2",
+          "verbatim_quote": "Importantly, we show that PNA(hi) cells can activate T lymphocytes in an antigen-dependent manner."
+        },
+        {
+          "mechanism_id": "danio-spleen-immune-single-cell-atlas",
+          "title_zh": "斑马鱼脾脏免疫细胞单细胞图谱",
+          "genes_or_pathways": [
+            "splenic leukocytes",
+            "SVCV"
+          ],
+          "summary_zh": "基于单细胞转录组给出斑马鱼脾脏免疫细胞类型图谱，从脾脏白细胞制备物中鉴定 11 大类。",
+          "evidence_type": "single_cell_transcriptome",
+          "doi_or_url": "https://doi.org/10.1096/fj.202201505RRRR",
+          "source_id": "S4",
+          "verbatim_quote": "We identified 11 major categories from splenic leukocyte preparations, including neutrophils, natural killer cells, macrophages/myeloid cells, T cells, B cells, hematopoietic stem and progenitor cells, mast cells, remnants of endothelial cells, erythroid cells, erythroid progenitors, and a new type of serpin-secreting cells."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "danio-tlx1-human-ica-direct-link",
+          "question_zh": "[推测] 斑马鱼 tlx1 先天无脾模型能否与人类孤立性先天无脾症直接对读？",
+          "why_tractable_zh": "Xie 2019 已证明斑马鱼 tlx1 突变造成先天无脾，但摘要未写 ICA。人类 ICA 家系 NKX2-5 证据来自 Koss 2012。可并列临床遗传学与斑马鱼表型，并与热带爪蟾 RPSA 无脾模型（OTT 940184）对照。",
+          "negative_ott": 429083,
+          "convergent_ott": 940184,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "danio-spleen-fdc-and-cdc-live-imaging",
+          "question_zh": "[推测] 斑马鱼脾脏是否存在经典哺乳动物 FDC，脾脏 cDC 能否被活体成像？",
+          "why_tractable_zh": "Legaspi 2026 只写到 FDC 相关标志，摘要用 suggesting。Lugo-Villarino 2010 未把 DC 样细胞定位到脾脏。可在脾脏 MMC 图谱上补抗原滞留功能实验，并做脾脏 cDC 活体成像，对照护士鲨（OTT 400227）滤泡髓系 APC。",
+          "negative_ott": 114170,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Xie L et al. (2019). Fish & Shellfish Immunology. PMID: 31678534. Zebrafish congenital asplenia caused by the tlx1 mutation. Abstract does not mention human ICA.",
+          "url": "https://doi.org/10.1016/j.fsi.2019.10.065"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lugo-Villarino G et al. (2010). PNAS. PMID: 20733076. Zebrafish APC subset resembling mammalian DCs; PNA(hi) cells activate T lymphocytes. Abstract does not name spleen.",
+          "url": "https://doi.org/10.1073/pnas.1000494107"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Shao T et al. (2022). Journal of Immunology. PMID: 35675955. Zbtb46 deficiency expands KMDCs in spleen; splenic KMDCs strongly stimulate CD4+ T cells.",
+          "url": "https://doi.org/10.4049/jimmunol.2100952"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Hu CB et al. (2023). FASEB Journal. PMID: 37227178. Single-cell atlas of immune cell types in zebrafish spleen; 11 major categories.",
+          "url": "https://doi.org/10.1096/fj.202201505RRRR"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Bergo V, Trompouki E. (2021). Briefings in Functional Genomics. PMID: 33605988. HSPCs born in AGM, expand in caudal hematopoietic tissue, reside in kidney marrow.",
+          "url": "https://doi.org/10.1093/bfgp/elab001"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Li D et al. (2018). Nature. PMID: 30455424. Live imaging of HSPC homing in caudal haematopoietic tissue; not spleen cDC live imaging.",
+          "url": "https://doi.org/10.1038/s41586-018-0709-7"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Legaspi RJ et al. (2026). Frontiers in Immunology. PMID: 42740903. Single-cell RNA sequencing of zebrafish spleen MMCs; FDC-associated markers with suggesting. Functional FDC confirmation [待确认].",
+          "url": "https://doi.org/10.3389/fimmu.2026.1893026"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Danio rerio (TaxID 7955): GCF_052040795.2 (GRCz13ab, Complete Genome, 1,455,310,570 bp, 25 chromosomes, PRJNA1299309). GRCz11 suppressed.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7955/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 846278, OTT 1005914, IUCN LC; Actinopterygii 773483 age 382.6) & GBIF Backbone usageKey 9797255 (family Cyprinidae). NCBI family Danionidae TaxID 2743709.",
+          "url": "https://www.gbif.org/species/9797255"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Liu et al. (2022). Nature Communications. PMID: 36494371. Seahorse tlx1 amino-acid replacement associated with asplenia, confirmed by zebrafish CRISPR-Cas9.",
+          "url": "https://doi.org/10.1038/s41467-022-35338-7"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Koss M et al. (2012). Developmental Cell. PMID: 22560297. Heterozygous missense mutations in NKX2-5 in human ICA pedigrees. Not a zebrafish experiment.",
+          "url": "https://doi.org/10.1016/j.devcel.2012.02.009"
+        },
+        {
+          "id": "S12",
+          "tier": 1,
+          "citation": "Mahony et al. (2024). PMID: 38261517. Whole kidney marrow is the site for hematopoiesis in the adult zebrafish. DOI not extracted in source notes [待确认].",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38261517/"
+        }
+      ],
+      "pending_notes": [
+        "GBIF 科名 Cyprinidae 与 NCBI 科名 Danionidae 并存，必须同时记录",
+        "GBIF 纲级为空；本地 OneZoom 与 NCBI 分别给出 Actinopterygii / Actinopteri",
+        "Xie 2019 摘要未写人类 ICA [待确认]",
+        "斑马鱼 nkx2.3 / nkx2.5 直接调控脾脏发育 [待确认]",
+        "Lugo-Villarino 2010 摘要未定位到脾脏，也未描述活体成像",
+        "斑马鱼脾脏 cDC 活体成像专门论文 [待确认]",
+        "真正哺乳动物式 FDC 是否已在斑马鱼脾脏被功能确认 [待确认]",
+        "Mahony 2024 DOI 本轮真源未摘 [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Cypriniformes",
+        "Danionidae",
+        "Danio",
+        "Danio_rerio"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "gallus-gallus",
+      "sci_name": "Gallus gallus",
+      "display_species": "Gallus gallus",
+      "common_zh": "原鸡",
+      "common_en": "Red junglefowl",
+      "kingdom_or_clade": "Animalia / Chordata / Aves / Galliformes / Phasianidae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Gallus gallus domesticus",
+        "Gallus gallus f. domesticus"
+      ],
+      "ncbi_taxid": 9031,
+      "oz_ott": 153563,
+      "oz_name": "Gallus gallus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 153563（leaf 891061，IUCN LC）。属节点实名 GALLUS（OTT 153562，age 2.938989）；Phasianidae（728070）age 23.766269；目节点实名 GALLIFORMES（837585）age 56.581004；Aves（81461）age 113.25。库内无 Galliformes / Gallus / Animalia 节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Aves node 81461 age 113.25 Ma, GALLIFORMES node 837585 age 56.581004 Ma, Phasianidae node 728070 age 23.766269 Ma and GALLUS node 153562 age 2.938989 Ma in local oz.sqlite; species-level origin of Gallus gallus [待确认].",
+      "earth_periods": [
+        "cretaceous",
+        "paleogene",
+        "neogene",
+        "quaternary"
+      ],
+      "habitat_biome": "南亚与东南亚林缘及灌丛；本轮配图拍摄于泰国 Kaeng Krachan 野生个体。精确分布定量 [待确认]。",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "法氏囊把抗体产生从胸腺叙事中拆出；轻链库靠单一 Vλ1–J 重排加片段基因转换多样化；MHC 压缩为 92 kb、19 基因的最小必需集；禽类 FDC 已在生发中心呈递抗原，鸡 FDC 髓系起源主张与经典基质定义仍待对齐",
+      "documentary_story": "原鸡是家鸡的野生祖先种，也是免疫学把 B 细胞发育场所单独拿出来的经典鸟。Glick 与 Chang 1956 年 Poultry Science 原文，本轮 PubMed 未检出，PMID 与 DOI 仍待确认。Ribatti 2006 年综述写明：1956 年 Bruce Glick 与 Timothy Chang 报道法氏囊在抗体产生中起重要作用；切除法氏囊后多数鸡抗体应答受抑，这一结果成为现代免疫学基石。[S1] Oláh 2013 年回顾把发现年写成 1954，与 1956 不一致。[S10] 鸡免疫球蛋白轻链库完全来自单一 Vλ1–J 重排，个体发育中通过假基因库与唯一功能性 V 基因之间的片段基因转换实现多样化。[S2] 鸡 B 座位 92 kb 只含 19 个基因，约为人 MHC 的二十分之一，定义了鸟类与哺乳动物分异后仍保守的最小必需 MHC 基因集。[S3] 功能性 FDC 已从感染 Eimeria tenella 的鸡盲肠扁桃体分离；禽类 FDC 在生发中心呈递抗原。[S4][S5] 2026 年单细胞图谱鉴定胸腺、法氏囊和脾脏中的 24 种免疫与基质细胞；另一图谱主张鸡 FDC 具有髓系而非基质起源，细胞定义仍待确认。[S6][S7] 当前参考基因组 GRCg7b 来自家鸡杂交样本，挂在 Gallus gallus TaxID 9031 下。[S8]",
+      "earth_context": "本地 OneZoom 叶节点 Gallus gallus（OTT 153563）无年代。属 GALLUS（OTT 153562）age 2.938989 Ma，科 Phasianidae age 23.766269 Ma，目 GALLIFORMES age 56.581004 Ma，纲 Aves age 113.25 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出原鸡自然寿命定量值。",
+          "source_id": "S9"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S9"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出原鸡繁殖方式的定量描述。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "gallus_gallus_bursa_antibody_production",
+          "name_zh": "法氏囊与抗体产生",
+          "name_en": "bursa of Fabricius and antibody production",
+          "description_zh": "Ribatti 2006 回顾 1956 年 Glick 与 Chang：法氏囊在抗体产生中起重要作用；切除法氏囊后多数鸡抗体应答受抑。1956 原文 PMID/DOI 本轮未检出。",
+          "value": "bursectomy suppresses antibody responses in the majority of chickens",
+          "unit": "lymphoid_anatomy",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "gallus_gallus_light_chain_gene_conversion",
+          "name_zh": "轻链库由片段基因转换多样化",
+          "name_en": "light-chain repertoire diversified by segmental gene conversion",
+          "description_zh": "鸡免疫球蛋白轻链库完全来自单一 Vλ1–J 重排；个体发育中以每细胞世代 0.05–0.1 的频率，在假基因库与唯一功能性 V 基因之间做片段基因转换。",
+          "value": "0.05-0.1",
+          "unit": "gene_conversion_per_cell_generation",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "gallus_gallus_minimal_mhc_b_locus",
+          "name_zh": "最小必需 MHC B 座位",
+          "name_en": "minimal essential MHC B locus",
+          "description_zh": "鸡 B 座位 92 kb 只含 19 个基因，约为人 MHC 的 1/20；定义鸟–哺乳分异后仍保守的最小必需 MHC 基因集。",
+          "value": "19 genes in 92 kb",
+          "unit": "mhc_architecture",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "雉科鸟，具法氏囊、胸腺与脾脏。法氏囊是抗体产生相关 B 细胞发育场所。盲肠扁桃体可分离功能性 FDC。是否缺乏经典淋巴结 [待确认]。",
+        "physiology_zh": "轻链多样性主要靠片段基因转换。MHC 为最小必需基因集。禽类 FDC 在生发中心呈递抗原。2026 年摘要主张鸡 FDC 为髓系起源，与经典基质 FDC 定义如何对齐 [待确认]。",
+        "cost_zh": "参考基因组来自家鸡杂交样本，不能直接写成野生红原鸡专属组装。1956 年法氏囊原文未在本轮 PubMed 检出。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_016699485.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1053315467,
+          "unit": "bp",
+          "note": "NCBI Datasets 参考组装 GCF_016699485.2 / GCA_016699485.1，bGalGal1.mat.broiler.GRCg7b，Chromosome，total_number_of_chromosomes 41，scaffold N50 90861225，contig N50 18834961，release 2021-01-19，BioSample SAMN15960293。样本为 broiler × white leghorn 家鸡杂交。BioProject 本轮 Datasets 未返回 [待确认]。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "41",
+        "ploidy": "[待确认]",
+        "sequencing_note": "染色体级组装；annotation NCBI Gallus gallus Annotation Release 106。测序技术 PacBio Sequel I CLR; Illumina NovaSeq; Arima Genomics Hi-C; Bionano Genomics DLS。Datasets number_of_chromosomes 为 null，染色体数取 total_number_of_chromosomes=41。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9031/dataset_report",
+        "sources": [
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；法氏囊、基因转换、MHC 与单细胞实验已在鸡中完成。",
+        "sampling_difficulty": "low",
+        "genetic_tools": "拥有染色体级参考基因组、法氏囊切除与基因转换经典实验、FDC 分离与单细胞图谱。参考组装样本为家鸡杂交。",
+        "ethics_or_permit": "IUCN LC；实验用鸡须遵循当地实验动物规范。野生原鸡采样须遵循当地野生动物规范。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S2",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Gallus sonneratii",
+          "common_zh": "灰原鸡",
+          "oz_ott": 153560,
+          "oz_name": "Gallus sonneratii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属姐妹种。",
+          "trait_absent_zh": "本轮未核到灰原鸡法氏囊基因转换或 FDC 单细胞论文。",
+          "difference_zh": "同属近缘，可作野生原鸡属内对照。",
+          "why_close_zh": "同属姐妹种对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Gallus varius",
+          "common_zh": "绿原鸡",
+          "oz_ott": 153572,
+          "oz_name": "Gallus varius",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属。",
+          "trait_absent_zh": "本轮未核到绿原鸡免疫机制论文。",
+          "difference_zh": "同属近缘。",
+          "why_close_zh": "同属对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Meleagris gallopavo",
+          "common_zh": "火鸡",
+          "oz_ott": 446482,
+          "oz_name": "Meleagris gallopavo",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "雉科外、鸡形目内常用对照。",
+          "trait_absent_zh": "不是本档案指定的法氏囊与基因转换焦点种。",
+          "difference_zh": "同目近缘，本地库 IUCN LC。",
+          "why_close_zh": "鸡形目内科外对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Calypte anna",
+          "common_zh": "安氏蜂鸟",
+          "oz_ott": 810756,
+          "oz_name": "Calypte anna",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同纲鸟，站内已有档案；蜂鸟档案已把原鸡列为近缘对照。",
+          "shared_trait_zh": "同属鸟纲，但蜂鸟档案焦点是代谢与感官，原鸡档案焦点是法氏囊与抗体多样性。",
+          "independence_zh": "同纲不同免疫/代谢问题对照。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "软骨鱼，与鸟类原鸡在有颌脊椎动物内部较早分岔；站内已有档案。",
+          "shared_trait_zh": "都有脾脏滤泡与抗原呈递细胞；护士鲨滤泡 APC 为髓系，真正 FDC 迄今只在哺乳动物和鸟类中被确认。",
+          "independence_zh": "鲨脾髓系 APC vs 鸟类 FDC。",
+          "source_id": "S5",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "哺乳动物，站内已有长寿 / 抗癌档案。",
+          "shared_trait_zh": "都具备哺乳/鸟类一侧的适应性免疫器官背景；裸鼹鼠焦点是长寿与抗癌，原鸡焦点是法氏囊与 FDC。",
+          "independence_zh": "鸟类免疫创新 vs 哺乳长寿抗癌。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "gallus-bursa-antibody-production-ribatti-2006",
+          "title_zh": "法氏囊在抗体产生中的作用（2006 综述回顾 1956）",
+          "genes_or_pathways": [
+            "bursa of Fabricius",
+            "antibody production",
+            "B cell lineage"
+          ],
+          "summary_zh": "Ribatti 2006 写明 1956 年 Glick 与 Chang 报道法氏囊在抗体产生中起重要作用；切除法氏囊后多数鸡抗体应答受抑。1956 原文未在本轮 PubMed 检出。",
+          "evidence_type": "historical_review",
+          "doi_or_url": "https://doi.org/10.1111/j.1365-2249.2006.03131.x",
+          "source_id": "S1",
+          "verbatim_quote": "In 1956, Bruce Glick and Timothy Chang reported that the bursa of Fabricius plays an important role in antibody production."
+        },
+        {
+          "mechanism_id": "gallus-light-chain-gene-conversion",
+          "title_zh": "轻链库由片段基因转换多样化",
+          "genes_or_pathways": [
+            "V lambda 1",
+            "gene conversion",
+            "bursa of Fabricius"
+          ],
+          "summary_zh": "鸡免疫球蛋白轻链库完全来自单一 Vλ1–J 重排；个体发育中通过假基因库与唯一功能性 V 基因之间的片段基因转换多样化，频率为每细胞世代 0.05–0.1。",
+          "evidence_type": "molecular_repertoire_sequencing",
+          "doi_or_url": "https://doi.org/10.1016/0092-8674(87)90189-9",
+          "source_id": "S2",
+          "verbatim_quote": "The chicken immunoglobulin light chain repertoire has been shown to be entirely derived from a single V lambda 1-J rearranged combination."
+        },
+        {
+          "mechanism_id": "gallus-minimal-essential-mhc",
+          "title_zh": "鸡 MHC 是最小必需基因集",
+          "genes_or_pathways": [
+            "B locus",
+            "MHC"
+          ],
+          "summary_zh": "鸡 B 座位 92 kb 只含 19 个基因，约为人 MHC 的 1/20；几乎所有基因都能在人 MHC 中找到对应。",
+          "evidence_type": "mhc_locus_sequencing",
+          "doi_or_url": "https://doi.org/10.1038/44856",
+          "source_id": "S3",
+          "verbatim_quote": "This 92-kilobase region of the B locus contains only 19 genes, making the chicken MHC roughly 20-fold smaller than the human MHC."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "gallus-fdc-myeloid-vs-stromal-origin",
+          "question_zh": "[推测] 鸡滤泡树突状细胞应按髓系起源还是经典基质型定义？",
+          "why_tractable_zh": "Wang 2026 摘要主张髓系起源；Nagy 2016 与 Del Cacho 2008 支持禽类 FDC 抗原呈递。可在脾脏与法氏囊把 FDC 标记与髓系/基质标记共定位，并与护士鲨（OTT 400227）对照。",
+          "negative_ott": 153560,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "gallus-splenic-stromal-fdc-network",
+          "question_zh": "[推测] 鸡脾脏是否具备与哺乳动物同类的基质型 FDC 网络？",
+          "why_tractable_zh": "Del Cacho 2008 分离的是盲肠扁桃体 FDC。脾脏基质型 FDC 一手功能论文本轮未闭环。可与安氏蜂鸟（OTT 810756）等同纲鸟对照。",
+          "negative_ott": 446482,
+          "convergent_ott": 810756,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ribatti D, Crivellato E, Vacca A. (2006). The contribution of Bruce Glick to the definition of the role played by the bursa of Fabricius in the development of the B cell lineage. Clinical and Experimental Immunology. PMID: 16792666. Glick & Chang 1956 original paper not retrieved in PubMed this round [待确认].",
+          "url": "https://doi.org/10.1111/j.1365-2249.2006.03131.x"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Reynaud CA, Anquez V, Grimal H, Weill JC. (1987). A hyperconversion mechanism generates the chicken light chain preimmune repertoire. Cell. PMID: 3100050.",
+          "url": "https://doi.org/10.1016/0092-8674(87)90189-9"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Kaufman J et al. (1999). The chicken B locus is a minimal essential major histocompatibility complex. Nature. PMID: 10553909.",
+          "url": "https://doi.org/10.1038/44856"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Del Cacho E et al. (2008). Isolation of chicken follicular dendritic cells. Journal of Immunological Methods. PMID: 18374351. Tissue source: cecal tonsils, not spleen.",
+          "url": "https://doi.org/10.1016/j.jim.2008.02.001"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Nagy N, Bódi I, Oláh I. (2016). Avian dendritic cells: Phenotype and ontogeny in lymphoid organs. Developmental & Comparative Immunology. PMID: 26751596.",
+          "url": "https://doi.org/10.1016/j.dci.2015.12.020"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Liu H et al. (2026). Single-cell transcriptomics reveals diversity and conservation of chicken lymphocytes. Poultry Science. PMID: 41719991.",
+          "url": "https://doi.org/10.1016/j.psj.2026.106475"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Wang F et al. (2026). Cross-species comparison of amniote single-cell transcriptomes reveals evolutionary conservation and divergence in the chicken immune system. Nature Communications. PMID: 42086564.",
+          "url": "https://doi.org/10.1038/s41467-026-72642-y"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Gallus gallus (TaxID 9031): GCF_016699485.2 (bGalGal1.mat.broiler.GRCg7b, Chromosome, 1,053,315,467 bp). Sample is broiler × white leghorn hybrid.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9031/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 891061, OTT 153563, IUCN LC; GALLUS node 153562 age 2.938989; GALLIFORMES node 837585 age 56.581004; Aves node 81461 age 113.25) & GBIF Backbone usageKey 9326020.",
+          "url": "https://www.gbif.org/species/9326020"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Oláh I, Nagy N. (2013). Retrospection to discovery of bursal function and recognition of avian dendritic cells; past and present. Developmental & Comparative Immunology. PMID: 23570710. Abstract dates bursal-function discovery to 1954, conflicting with Ribatti 2006 year 1956.",
+          "url": "https://doi.org/10.1016/j.dci.2013.03.007"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Jin et al. (2023). Identification and Characterization of chCR2, a Protein That Binds Chicken Complement Component 3d. Journal of Immunology. PMID: 36971659.",
+          "url": "https://doi.org/10.4049/jimmunol.2200423"
+        }
+      ],
+      "pending_notes": [
+        "Glick & Chang 1956 Poultry Science 原文 PMID / DOI / 逐字摘要 [待确认]",
+        "发现年：Oláh 2013 写 1954，Ribatti 2006 写 1956 [待确认]",
+        "字母 B 作为 B 细胞命名来源的逐字句 [待确认]",
+        "Gallus lafayetii（OneZoom）与 Gallus lafayettii（GBIF）拼写边界",
+        "GRCg7b 为 broiler × white leghorn 家鸡杂交样本；野生红原鸡专属参考组装 [待确认]",
+        "鸡参考组装 BioProject [待确认]",
+        "鸟类无经典淋巴结：本轮未核解剖学一手论文 [待确认]",
+        "鸡脾脏基质 FDC / cDC 亚群一手定义，以及 Wang 2026 髓系起源主张与经典基质 FDC 概念如何对齐 [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Aves",
+        "Galliformes",
+        "Phasianidae",
+        "Gallus",
+        "Gallus_gallus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "rousettus-aegyptiacus",
+      "sci_name": "Rousettus aegyptiacus",
+      "display_species": "Rousettus aegyptiacus",
+      "common_zh": "埃及果蝠",
+      "common_en": "Egyptian fruit bat",
+      "kingdom_or_clade": "Animalia / Chordata / Mammalia / Chiroptera / Pteropodidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9407,
+      "oz_ott": 813034,
+      "oz_name": "Rousettus aegyptiacus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 813034（leaf 886790，IUCN LC）。Pteropodidae（574742）age 20.818925；目节点实名 CHIROPTERA（574724）age 59.056075；Mammalia（244265）age 180.0。库内无 Rousettus 属有名节点，无 Chiroptera 节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "CHIROPTERA node 574724 age 59.056075 Ma, Pteropodidae node 574742 age 20.818925 Ma and Mammalia node 244265 age 180.0 Ma in local oz.sqlite; species-level origin of Rousettus aegyptiacus [待确认].",
+      "earth_periods": [
+        "jurassic",
+        "paleogene",
+        "neogene",
+        "quaternary"
+      ],
+      "habitat_biome": "旧大陆果蝠；洞穴等栖息细节与精确分布定量 [待确认]。本轮配图含取食与动物园倒挂个体。",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "马尔堡病毒自然储存宿主；本种基因组扩展 KLRC/KLRD、MHC I 与 I 型干扰素；类器官组成性高表达 IFNε 与 ISG。Ahn 2019 NLRP3 与 Xie 2018 STING 实验物种不含 Rousettus，不能写成本种结果",
+      "documentary_story": "埃及果蝠是马尔堡病毒的自然储存宿主。Pavlovich 2018 测序并分析 Rousettus aegyptiacus 基因组，发现 KLRC/KLRD 家族、MHC I 类基因与 I 型干扰素被扩展并多样化，并据此提出耐受可能是蝙蝠无症状带毒的关键。[S1] Ahn 2019 报道蝙蝠原代免疫细胞 NLRP3 炎症小体激活显著减弱，但 PMC 全文实验物种是 Pteropus alecto，并延伸到 Myotis davidii，全文没有 Rousettus。[S2] Xie 2018 证明蝙蝠 STING 第 358 位丝氨酸被替换导致干扰素激活减弱，功能实验物种是 Myotis davidii、Pteropus alecto 与 Rhinolophus sinicus，全文也没有 Rousettus；本种该位点是否同样替换仍待确认。[S3] 本种幼体、亚成体与成体免疫细胞图谱显示组成随年龄变化，吞噬与脾脏淋巴细胞增殖相似。[S4] 本种 RIG-I 能识别 SARS-CoV-2 感染。[S5] 本种呼吸道与肠道类器官组成性高表达 IFNε 与 ISG。[S6] 实验感染后，MARV 在肝脏的复制信号远低于 KASV，并伴随局限的干扰素刺激应答。[S7] 当前 Datasets 同时把 2025 染色体级 GCA_014176215.2 与 2020 Scaffold GCF_014176215.1 标为 reference genome。[S8]",
+      "earth_context": "本地 OneZoom 叶节点 Rousettus aegyptiacus（OTT 813034）无年代。科 Pteropodidae age 20.818925 Ma，目 CHIROPTERA age 59.056075 Ma，纲 Mammalia age 180.0 Ma。库内无 Rousettus 属节点。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出埃及果蝠自然寿命定量值。计划书提到长寿医学接口，寿命数字未核。",
+          "source_id": "S9"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S4"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出埃及果蝠繁殖方式的定量描述。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "果蝠；主图为取食橙片。定量食谱 [待确认]。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "rousettus_aegyptiacus_klrc_klrd_mhc1_ifn_expansion",
+          "name_zh": "KLRC/KLRD、MHC I 与 I 型干扰素扩展多样化",
+          "name_en": "expanded and diversified KLRC/KLRD, MHC class I and type I interferons",
+          "description_zh": "本种基因组分析发现 NK 受体 KLRC/KLRD 家族、MHC I 与 I 型干扰素扩展并多样化，与其他哺乳动物功能对应物显著不同。",
+          "value": "expanded and diversified KLRC/KLRD family, MHC class I genes, and type I interferons",
+          "unit": "immune_gene_family",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "rousettus_aegyptiacus_constitutive_ifne_isg",
+          "name_zh": "黏膜组成性高表达 IFNε 与 ISG",
+          "name_en": "constitutive mucosal IFNε and ISG expression",
+          "description_zh": "本种呼吸道与肠道类器官及黏膜组织组成性高表达 IFNε 与干扰素刺激基因；感染后强烈诱导 I/III 型干扰素。",
+          "value": "elevated constitutive IFNε and ISGs",
+          "unit": "mucosal_innate_immunity",
+          "quant_status": "measured",
+          "source_id": "S6",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "rousettus_aegyptiacus_marv_controlled_liver_response",
+          "name_zh": "肝脏对马尔堡病毒复制的强控制",
+          "name_en": "strong hepatic control of Marburg virus replication",
+          "description_zh": "实验感染后第 3 天，复制中的 MARV 原位杂交信号比 KASV 低 300 倍，免疫细胞募集少，IFN 刺激应答局限。",
+          "value": "300x",
+          "unit": "fold_lower_MARV_ISH_vs_KASV_at_3_DPI",
+          "quant_status": "measured",
+          "source_id": "S7",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "狐蝠科果蝠。2026 年淋巴系统图谱摘要描述脾边缘区发达。免疫细胞组成随幼体到成体变化：幼体富集 CD79a+ B 细胞，成体以中性粒细胞、CD206+ 髓系细胞和 CD3+ T 细胞为主。",
+        "physiology_zh": "马尔堡病毒自然储存宿主。RIG-I 可识别 SARS-CoV-2。类器官组成性高表达 IFNε 与 ISG。MARV 肝脏复制受控。NLRP3 与 STING S358 结论目前来自其他蝙蝠物种，本种是否相同 [待确认]。",
+        "cost_zh": "姐妹属与其他蝙蝠的炎症小体、STING 结果若直接写成本种，会把实验边界抹掉。两条 reference 基因组必须并列。",
+        "sources": [
+          "S1",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_014176215.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1892781429,
+          "unit": "bp",
+          "note": "Datasets 同时返回两条 reference genome。最新染色体级 GenBank GCA_014176215.2 / mRouAeg1.pri，1,892,781,429 bp，total_number_of_chromosomes 19，release 2025-12-17，Bat1K，BioSample SAMN14734550，paired null，annotation null。仍被标为 reference 的 RefSeq Scaffold GCF_014176215.1 / mRouAeg1.p，1,893,602,072 bp，release 2020-08-07，annotation NCBI Rousettus aegyptiacus Annotation Release 101。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "19",
+        "ploidy": "[待确认]",
+        "sequencing_note": "染色体数取 GCA_014176215.2 的 total_number_of_chromosomes=19。GCF_014176215.1 的 total_number_of_chromosomes 为 null。Pavlovich 2018 组装版本与当前 mRouAeg1.pri 的对应关系 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9407/dataset_report",
+        "sources": [
+          "S1",
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；本种已有幼体到成体免疫图谱、类器官与实验感染。",
+        "sampling_difficulty": "medium",
+        "genetic_tools": "拥有本种基因组、单细胞免疫图谱、RIG-I 比较、呼吸道/肠道类器官与 MARV/KASV 实验感染。本体基因编辑本轮未核到 [待确认]。",
+        "ethics_or_permit": "IUCN LC；涉及马尔堡等病毒的实验须在相应生物安全等级实验室进行，并遵循当地实验动物与病原规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S6",
+          "S7",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Rousettus leschenaultii",
+          "common_zh": "莱氏果蝠",
+          "oz_ott": 813050,
+          "oz_name": "Rousettus leschenaultii",
+          "oz_rank": "species",
+          "oz_note": "IUCN NT",
+          "relationship_zh": "同属姐妹种。",
+          "trait_absent_zh": "本轮未核到莱氏果蝠马尔堡储存或类器官论文。",
+          "difference_zh": "同属近缘，本地库 IUCN NT。",
+          "why_close_zh": "同属姐妹种对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Pteropus alecto",
+          "common_zh": "黑果蝠",
+          "oz_ott": 813028,
+          "oz_name": "Pteropus alecto",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同科姐妹属；Ahn 2019 与 Xie 2018 的实验/序列物种。",
+          "trait_absent_zh": "Ahn 2019 NLRP3 减弱是黑果蝠实验结果，不能自动写成埃及果蝠表型。",
+          "difference_zh": "姐妹属实验边界：NLRP3 与 STING 功能数据目前主要来自该种及其他蝙蝠。",
+          "why_close_zh": "同科、且是必须拆开写的实验物种。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Eidolon helvum",
+          "common_zh": "非洲草黄色果蝠",
+          "oz_ott": 610862,
+          "oz_name": "Eidolon helvum",
+          "oz_rank": "species",
+          "oz_note": "IUCN NT",
+          "relationship_zh": "同科；Xie 2018 用其 STING 预测序列。",
+          "trait_absent_zh": "预测序列不等于本种 STING 功能实验。",
+          "difference_zh": "同科序列对照，本地库 IUCN NT。",
+          "why_close_zh": "同科 STING 序列边界对照。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同纲哺乳动物，站内已有长寿 / 抗癌档案。",
+          "shared_trait_zh": "都是站内哺乳对照；裸鼹鼠焦点是长寿与抗癌，埃及果蝠焦点是病毒耐受与炎症控制。本种寿命定量 [待确认]。",
+          "independence_zh": "病毒储存宿主免疫 vs 长寿抗癌。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Giraffa camelopardalis",
+          "common_zh": "长颈鹿",
+          "oz_ott": 768674,
+          "oz_name": "Giraffa camelopardalis",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同纲哺乳动物，站内已有档案。",
+          "shared_trait_zh": "同纲站内哺乳档案，问题焦点不同。",
+          "independence_zh": "同纲远缘生理对照。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Leptonychotes weddellii",
+          "common_zh": "韦德尔氏海豹",
+          "oz_ott": 175259,
+          "oz_name": "Leptonychotes weddellii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同纲哺乳动物，站内已有脾脏储血档案。",
+          "shared_trait_zh": "都涉及脾脏相关生理；海豹焦点是红髓储血，果蝠焦点是抗病毒耐受。",
+          "independence_zh": "脾脏功能远缘对照。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "软骨鱼，与哺乳动物埃及果蝠在有颌脊椎动物内部较早分岔；站内已有档案。",
+          "shared_trait_zh": "都有脾脏免疫背景；护士鲨提供真正 FDC 出现之前的滤泡对照。",
+          "independence_zh": "远缘脾脏免疫锚点。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "rousettus-genome-klrc-klrd-ifn-expansion",
+          "title_zh": "本种基因组扩展 KLRC/KLRD、MHC I 与 I 型干扰素",
+          "genes_or_pathways": [
+            "KLRC/KLRD",
+            "MHC class I",
+            "type I interferons"
+          ],
+          "summary_zh": "Pavlovich 2018 测序组装分析 Rousettus aegyptiacus 基因组，发现 KLRC/KLRD 家族、MHC I 与 I 型干扰素扩展并多样化。",
+          "evidence_type": "genome_assembly_and_comparative_annotation",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2018.03.070",
+          "source_id": "S1",
+          "verbatim_quote": "We found an expanded and diversified KLRC/KLRD family of natural killer cell receptors, MHC class I genes, and type I interferons, which dramatically differ from their functional counterparts in other mammals."
+        },
+        {
+          "mechanism_id": "rousettus-organoid-constitutive-ifne-isg",
+          "title_zh": "本种类器官组成性高表达 IFNε 与 ISG",
+          "genes_or_pathways": [
+            "IFNε",
+            "ISGs",
+            "type I interferon",
+            "type III interferon"
+          ],
+          "summary_zh": "Kellner 2025 建立本种呼吸道与肠道类器官；与人对应组织相比，组成性高表达 IFNε 与 ISG。",
+          "evidence_type": "organoid_and_mucosal_transcriptomics",
+          "doi_or_url": "https://doi.org/10.1038/s41590-025-02155-1",
+          "source_id": "S6",
+          "verbatim_quote": "In contrast to human counterparts, bat organoids and mucosal tissue exhibited elevated constitutive expression of innate immune effectors, including type I interferon-ε (IFNε) and IFN-stimulated genes (ISGs)."
+        },
+        {
+          "mechanism_id": "rousettus-marv-vs-kasv-liver-control",
+          "title_zh": "肝脏对 MARV 复制的控制强于 KASV",
+          "genes_or_pathways": [
+            "interferon-stimulated responses",
+            "MARV",
+            "KASV"
+          ],
+          "summary_zh": "实验感染后第 3 天，复制中的 MARV 原位杂交信号比 KASV 低 300 倍，免疫细胞募集少，IFN 刺激应答局限。",
+          "evidence_type": "experimental_infection_histopathology",
+          "doi_or_url": "https://doi.org/10.1016/j.antiviral.2025.106211",
+          "source_id": "S7",
+          "verbatim_quote": "At 3 days post-infection (DPI), in situ hybridization (ISH) signal for replicating MARV was 300x less evident than that of KASV, with little immune cell recruitment and localized interferon (IFN)-stimulated responses suggesting a tendency towards superb virus replication control and non-cytolytic viral clearance."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "rousettus-nlrp3-same-as-pteropus",
+          "question_zh": "[推测] 埃及果蝠自身 NLRP3 炎症小体激活是否与黑果蝠同样减弱？",
+          "why_tractable_zh": "Ahn 2019 实验物种是 Pteropus alecto（OTT 813028），全文无 Rousettus。可用本种原代免疫细胞重复 NLRP3 读出。",
+          "negative_ott": 813028,
+          "convergent_ott": 1048195,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "rousettus-sting-s358-status",
+          "question_zh": "[推测] 埃及果蝠 STING 第 358 位是否同样被替换并减弱干扰素激活？",
+          "why_tractable_zh": "Xie 2018 功能实验物种是 Myotis davidii、Pteropus alecto、Rhinolophus sinicus，全文无 Rousettus。可先核对本种 STING 序列再做功能实验。",
+          "negative_ott": 813028,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Pavlovich SS et al. (2018). The Egyptian Rousette Genome Reveals Unexpected Features of Bat Antiviral Immunity. Cell. PMID: 29706541.",
+          "url": "https://doi.org/10.1016/j.cell.2018.03.070"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Ahn M et al. (2019). Dampened NLRP3-mediated inflammation in bats and implications for a special viral reservoir host. Nature Microbiology. PMID: 30804542. PMC experiments used Pteropus alecto PBMCs; Rousettus count in full text = 0.",
+          "url": "https://doi.org/10.1038/s41564-019-0371-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Xie J et al. (2018). Dampened STING-Dependent Interferon Activation in Bats. Cell Host & Microbe. PMID: 29478775. Functional experiments used Myotis davidii, Pteropus alecto and Rhinolophus sinicus; Rousettus count in full text = 0.",
+          "url": "https://doi.org/10.1016/j.chom.2018.01.006"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Friedrichs V et al. (2022). Landscape and age dynamics of immune cells in the Egyptian rousette bat. Cell Reports. PMID: 36070695.",
+          "url": "https://doi.org/10.1016/j.celrep.2022.111305"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Schoen A et al. (2023). Functional comparisons of the virus sensor RIG-I from humans, the microbat Myotis daubentonii, and the megabat Rousettus aegyptiacus, and their response to SARS-CoV-2 infection. Journal of Virology. PMID: 37728614.",
+          "url": "https://doi.org/10.1128/jvi.00205-23"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Kellner MJ et al. (2025). Bat organoids reveal antiviral responses at epithelial surfaces. Nature Immunology. PMID: 40399606.",
+          "url": "https://doi.org/10.1038/s41590-025-02155-1"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Kirejczyk SGM et al. (2025). Marburg and Kasokero viruses elicit differential antiviral innate immune control by their natural reservoir bat, the Egyptian rousette (Rousettus aegyptiacus). Antiviral Research. PMID: 40494484.",
+          "url": "https://doi.org/10.1016/j.antiviral.2025.106211"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Rousettus aegyptiacus (TaxID 9407): two reference genomes, GCA_014176215.2 (mRouAeg1.pri, Chromosome, 1,892,781,429 bp, 2025-12-17) and GCF_014176215.1 (mRouAeg1.p, Scaffold, 1,893,602,072 bp, 2020-08-07).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9407/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 886790, OTT 813034, IUCN LC; Pteropodidae node 574742 age 20.818925; CHIROPTERA node 574724 age 59.056075; Mammalia node 244265 age 180.0) & GBIF Backbone usageKey 2432953.",
+          "url": "https://www.gbif.org/species/2432953"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Elbert JA et al. (2026). Atlas of gross, histologic, and immunohistologic anatomy of the lymphoid system in Egyptian rousettes (Rousettus aegyptiacus). Veterinary Research. PMID: 42661222.",
+          "url": "https://doi.org/10.1186/s13567-026-01786-y"
+        }
+      ],
+      "pending_notes": [
+        "Ahn 2019 NLRP3 实验主体是 Pteropus alecto，不是 Rousettus aegyptiacus",
+        "Xie 2018 STING S358 功能实验未包含 Rousettus",
+        "Datasets 同时返回两条 reference genome：GCA_014176215.2 与 GCF_014176215.1",
+        "Pavlovich 2018 所用组装版本与当前 GCA_014176215.2 的对应关系 [待确认]",
+        "埃及果蝠自身 NLRP3 / STING S358 是否与姐妹属相同 [待确认]",
+        "Myotis davidii 的 OTT / IUCN 本轮未查 [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Chiroptera",
+        "Pteropodidae",
+        "Rousettus",
+        "Rousettus_aegyptiacus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "vicugna-pacos",
+      "sci_name": "Vicugna pacos",
+      "display_species": "Vicugna pacos",
+      "common_zh": "羊驼",
+      "common_en": "Alpaca",
+      "kingdom_or_clade": "Animalia / Chordata / Mammalia / Artiodactyla / Camelidae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Lama pacos"
+      ],
+      "ncbi_taxid": 30538,
+      "oz_ott": 906301,
+      "oz_name": "Vicugna pacos",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 906301（leaf 886123）；iucn 表无记录。Vicugna（906305）age 8.551263；Camelidae（510775）age 18.09879；库内无 Artiodactyla 节点，最近有名目级节点 Cetartiodactyla（622916）age 54.628458；Mammalia（244265）age 180.0。leaf id 886123 与 Cetartiodactyla node id 同号，OTT 不同。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S10",
+      "origin_quote": "Vicugna node 906305 age 8.551263 Ma, Camelidae node 510775 age 18.09879 Ma, Cetartiodactyla node 622916 age 54.628458 Ma and Mammalia node 244265 age 180.0 Ma in local oz.sqlite; species-level origin of Vicugna pacos [待确认].",
+      "earth_periods": [
+        "jurassic",
+        "paleogene",
+        "neogene",
+        "quaternary"
+      ],
+      "habitat_biome": "南美骆驼科家养种；精确海拔与分布定量 [待确认]。本轮配图为草地全身与头部近景。",
+      "iucn_status": "本地库无记录",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "羊驼单一 IgH 座位同时产生四聚体 IgG 与无轻链同源二聚体 IgG，V 区含 VHH 与 VH。无轻链重链抗体的血清发现来自单峰驼 1993；VHH 与护士鲨 NAR/IgNAR 的共享特征被解释为分子趋同",
+      "documentary_story": "羊驼是南美骆驼科家养种，也是单域抗体走进临床的分子源头之一。Hamers-Casterman 1993 在单峰驼 Camelus dromedarius 血清中发现约 100 kDa、由重链二聚体组成、无轻链的 IgG，并写明重链 IgG 是所有骆驼科的特征；原论文实验物种是单峰驼。[S1] Achour 2008 用羊驼基因组粘粒文库证明，4 号染色体上的单一 IgH 座位包含产生四聚体 IgG 与无轻链同源二聚体 IgG 所需的全部遗传元件；摘要种名写作 Lama pacos。[S2] Poullin 2019 写明 caplacizumab 是靶向 vWF 的 nanobody，已在欧盟和美国获批用于成人 iTTP；Kaplon 2019 只把该药列入 2018 年首次批准名单，摘要未写纳米抗体字样。[S3][S4] Tanaka 2023 写明 ozoralizumab 于 2022 年 9 月在日本首次获批用于类风湿关节炎，分子量 38 kDa。[S5] Mendoza Cerna 2026 报道 VicPac4 染色体级参考基因组。[S6] Roux 1998 分析护士鲨 NAR 可变区，指出其不与轻链形成二聚体的特征类似于骆驼科 IgG，并将共享特征解释为分子水平趋同；摘要用 NAR，未用 IgNAR。[S7] 跨 4.5 亿年这一数字本轮摘要未出现，仍待确认。站内护士鲨档案提供 IgNAR 位点与脾脏免疫远缘锚点。",
+      "earth_context": "本地 OneZoom 叶节点 Vicugna pacos（OTT 906301）无年代。属 Vicugna age 8.551263 Ma，科 Camelidae age 18.09879 Ma，Cetartiodactyla age 54.628458 Ma，纲 Mammalia age 180.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪。本地 iucn 表无本种记录。[S10]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出羊驼自然寿命定量值。",
+          "source_id": "S10"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S10"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出羊驼繁殖方式的定量描述。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "vicugna_pacos_single_igh_two_igg_types",
+          "name_zh": "单一 IgH 座位产生两类 IgG",
+          "name_en": "single IgH locus generating tetrameric and homodimeric IgGs",
+          "description_zh": "Achour 2008 证明羊驼 4 号染色体单一 IgH 座位包含产生四聚体 IgG 与无轻链同源二聚体 IgG 的全部遗传元件；V 区含 VHH 与 VH。摘要种名 Lama pacos。",
+          "value": "single IgH locus on alpaca chromosome 4",
+          "unit": "immunoglobulin_locus",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "vicugna_pacos_vhh_clinical_nanobodies",
+          "name_zh": "临床纳米抗体接口",
+          "name_en": "clinical nanobody interface",
+          "description_zh": "caplacizumab 是靶向 vWF 的 nanobody，欧盟与美国获批用于成人 iTTP；ozoralizumab 2022 年 9 月在日本首次获批，分子量 38 kDa。",
+          "value": "38 kDa ozoralizumab; caplacizumab nanobody targeting vWF",
+          "unit": "therapeutic_antibody",
+          "quant_status": "measured",
+          "source_id": "S5",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "vicugna_pacos_vhh_nar_molecular_convergence",
+          "name_zh": "与护士鲨 NAR 的单域抗体分子趋同",
+          "name_en": "molecular convergence of camelid single-domain Ig and nurse-shark NAR",
+          "description_zh": "Roux 1998 写 NAR 可变区不形成轻链二聚体的特征类似于骆驼科 IgG，共享特征最可能来自分子水平趋同。摘要用 NAR，未用 IgNAR。跨 4.5 亿年数字本轮摘要未出现。",
+          "value": "convergent evolution at the molecular level",
+          "unit": "convergent_antibody_architecture",
+          "quant_status": "measured",
+          "source_id": "S7",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "南美骆驼科家养偶蹄类。免疫学关键结构是 4 号染色体上的单一 IgH 座位，V 区同时含 VHH 与 VH。",
+        "physiology_zh": "可产生带轻链的四聚体 IgG 与无轻链同源二聚体 IgG。重链抗体血清发现来自单峰驼 1993，羊驼座位证据来自 Achour 2008。单域 VHH 与护士鲨 NAR 被解释为分子趋同。",
+        "cost_zh": "若把单峰驼血清发现直接写成羊驼结果，会抹掉物种边界。当前参考基因组是 VicPac4，不能回写成 VicPac3.1。IUCN 本地库无记录。",
+        "sources": [
+          "S1",
+          "S2",
+          "S6",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_048564905.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2572244716,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前参考 GCF_048564905.1 / GCA_048564905.1，VicPac4，Chromosome，total_number_of_chromosomes 37，scaffold N50 75404351，contig N50 40278543，release 2025-03-12，Texas A&M University，BioSample SAMN46075394，annotation GCF_048564905.1-RS_2025_04。样本 isolate Carlotta，breed huacaya，female fibroblast。taxon 报告 BioProject PRJNA1206227；accession 报告 assembly_info.bioproject 为 null。",
+          "source_id": "S9"
+        },
+        "chromosome_number": "37",
+        "ploidy": "[待确认]",
+        "sequencing_note": "染色体级 VicPac4。历史组装 VicPac3.2 / GCA_000164845.5 为 Scaffold，非当前 reference；配对 RefSeq GCF_000164845.4 状态 suppressed。Richardson 2019 使用 VicPac3.1，与 NCBI VicPac3.2 对应关系 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/30538/dataset_report",
+        "sources": [
+          "S6",
+          "S9",
+          "S11"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；IgH 座位与基因组论文已完成。",
+        "sampling_difficulty": "medium",
+        "genetic_tools": "拥有染色体级参考基因组 VicPac4、IgH 粘粒图谱与临床纳米抗体文献。本体基因编辑本轮未核到 [待确认]。",
+        "ethics_or_permit": "本地 iucn 表无记录；家养羊驼采样与实验须遵循当地动物规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S2",
+          "S6",
+          "S9"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Vicugna vicugna",
+          "common_zh": "小羊驼",
+          "oz_ott": 986959,
+          "oz_name": "Vicugna vicugna",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属野生近亲。leaf id 与 Camelidae node id 同号，OTT 不同。",
+          "trait_absent_zh": "本轮未核到小羊驼 IgH 座位论文。",
+          "difference_zh": "同属野生近亲，本地库 IUCN LC。",
+          "why_close_zh": "同属野生对照。",
+          "source_id": "S10",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Lama glama",
+          "common_zh": "大羊驼",
+          "oz_ott": 986973,
+          "oz_name": "Lama glama",
+          "oz_rank": "species",
+          "oz_note": "本地 iucn 表无记录",
+          "relationship_zh": "同科家养种。",
+          "trait_absent_zh": "本轮未核到大羊驼 IgH 座位论文。",
+          "difference_zh": "同科家养近缘。",
+          "why_close_zh": "同科家养对照。",
+          "source_id": "S10",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Camelus dromedarius",
+          "common_zh": "单峰驼",
+          "oz_ott": 510752,
+          "oz_name": "Camelus dromedarius",
+          "oz_rank": "species",
+          "oz_note": "本地 iucn 表无记录",
+          "relationship_zh": "同科；Hamers-Casterman 1993 实验物种。",
+          "trait_absent_zh": "1993 年无轻链重链抗体血清发现来自单峰驼，不能改写成羊驼血清结果。",
+          "difference_zh": "发现史物种边界：血清实验在单峰驼，羊驼证据是 IgH 座位。",
+          "why_close_zh": "同科、且是必须拆开写的发现物种。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "软骨鱼，与骆驼科羊驼在有颌脊椎动物内部较早分岔；站内已有档案。",
+          "shared_trait_zh": "都演化出不与轻链配对的单域抗原受体可变区：羊驼为 VHH 重链抗体，护士鲨为 NAR/IgNAR。Roux 1998 将共享特征解释为分子水平趋同。",
+          "independence_zh": "VHH vs NAR/IgNAR 独立趋同。跨 4.5 亿年数字本轮摘要未出现 [待确认]。",
+          "source_id": "S7",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Giraffa camelopardalis",
+          "common_zh": "长颈鹿",
+          "oz_ott": 768674,
+          "oz_name": "Giraffa camelopardalis",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同纲，本地库同在 Cetartiodactyla 路径；站内已有档案。",
+          "shared_trait_zh": "同路径站内哺乳档案，问题焦点不同。",
+          "independence_zh": "同 Cetartiodactyla 远缘对照。",
+          "source_id": "S10",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同纲哺乳动物，站内已有档案。",
+          "shared_trait_zh": "同纲站内哺乳对照，问题焦点不同。",
+          "independence_zh": "远缘哺乳对照。",
+          "source_id": "S10",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Leptonychotes weddellii",
+          "common_zh": "韦德尔氏海豹",
+          "oz_ott": 175259,
+          "oz_name": "Leptonychotes weddellii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同纲哺乳动物，站内已有档案。",
+          "shared_trait_zh": "同纲站内哺乳对照，问题焦点不同。",
+          "independence_zh": "远缘哺乳对照。",
+          "source_id": "S10",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": "Roux 1998 与 Nguyen 2002 支持骆驼科重链抗体与护士鲨 NAR/HCAb 的分子趋同。计划书「跨 4.5 亿年」数字本轮摘要未出现；本地 Chordata 节点 age 540.0 Ma；精确分异年代 [待确认]。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "camelid-hcig-discovery-dromedary-1993",
+          "title_zh": "单峰驼血清中的无轻链重链抗体（物种边界）",
+          "genes_or_pathways": [
+            "heavy-chain IgG",
+            "camelid Ig"
+          ],
+          "summary_zh": "Hamers-Casterman 1993 在单峰驼血清中发现约 100 kDa、重链二聚体、无轻链的 IgG。实验物种是 Camelus dromedarius。作者写重链 IgG 是所有骆驼科的特征。",
+          "evidence_type": "serum_protein_characterization",
+          "doi_or_url": "https://doi.org/10.1038/363446a0",
+          "source_id": "S1",
+          "verbatim_quote": "These molecules are composed of heavy-chain dimers and are devoid of light chains, but nevertheless have an extensive antigen-binding repertoire, a finding that calls into question the role of light chains in the camel."
+        },
+        {
+          "mechanism_id": "vicugna-single-igh-locus-two-igg-types",
+          "title_zh": "羊驼单一 IgH 座位产生四聚体与同源二聚体 IgG",
+          "genes_or_pathways": [
+            "IgH",
+            "VHH",
+            "VH"
+          ],
+          "summary_zh": "Achour 2008 用羊驼（摘要作 Lama pacos）粘粒文库证明，4 号染色体单一 IgH 座位包含产生两类 IgG 的全部遗传元件。",
+          "evidence_type": "genomic_cosmid_mapping",
+          "doi_or_url": "https://doi.org/10.4049/jimmunol.181.3.2001",
+          "source_id": "S2",
+          "verbatim_quote": "We showed that a single IgH locus in alpaca chromosome 4 contains all of the genetic elements required for the generation of the two types of Igs."
+        },
+        {
+          "mechanism_id": "nurse-shark-nar-camelid-igg-convergence",
+          "title_zh": "护士鲨 NAR 与骆驼科 IgG 的分子趋同",
+          "genes_or_pathways": [
+            "NAR",
+            "camelid IgG",
+            "VH"
+          ],
+          "summary_zh": "Roux 1998 写 NAR 可变区特征类似于骆驼科 IgG；共享特征最可能来自分子水平趋同。摘要用 NAR，未用 IgNAR。",
+          "evidence_type": "structural_comparison",
+          "doi_or_url": "https://doi.org/10.1073/pnas.95.20.11804",
+          "source_id": "S7",
+          "verbatim_quote": "These unusual characteristics shared by NAR and unconventional mammalian Ig are most likely the result of convergent evolution at the molecular level."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "vicugna-vhh-vs-nurse-shark-ignar-alignment",
+          "question_zh": "[推测] 羊驼 VHH 与护士鲨 NAR/IgNAR 的趋同结构能否在 VicPac4 与护士鲨基因组上逐段对齐？",
+          "why_tractable_zh": "Roux 1998 与 Nguyen 2002 给出趋同解释。VicPac4 与护士鲨 IgNAR 位点论文已可引用。护士鲨 OTT 400227。",
+          "negative_ott": 986959,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "vicugna-homodimeric-igg-serum-fraction",
+          "question_zh": "[推测] 羊驼血清中无轻链同源二聚体 IgG 的定量比例是多少？",
+          "why_tractable_zh": "Hamers-Casterman 1993 定量来自单峰驼血清。羊驼比例本轮摘要未给出。可与小羊驼（OTT 986959）对照。",
+          "negative_ott": 510752,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Hamers-Casterman C et al. (1993). Naturally occurring antibodies devoid of light chains. Nature. PMID: 8502296. Experimental species: Camelus dromedarius, not Vicugna pacos.",
+          "url": "https://doi.org/10.1038/363446a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Achour I et al. (2008). Tetrameric and homodimeric camelid IgGs originate from the same IgH locus. Journal of Immunology. PMID: 18641337. Abstract species name: Lama pacos.",
+          "url": "https://doi.org/10.4049/jimmunol.181.3.2001"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Kaplon H, Reichert JM. (2019). Antibodies to watch in 2019. mAbs. PMID: 30516432. Abstract lists caplacizumab among 2018 first approvals; does not say nanobody.",
+          "url": "https://doi.org/10.1080/19420862.2018.1556465"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Poullin P et al. (2019). Caplacizumab to treat immune-mediated thrombotic thrombocytopenic purpura. Drugs of Today. PMID: 31250841.",
+          "url": "https://doi.org/10.1358/dot.2019.55.6.2989843"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Tanaka Y. (2023). Ozoralizumab: first Nanobody therapeutic for rheumatoid arthritis. Expert Opinion on Biological Therapy. PMID: 37431762.",
+          "url": "https://doi.org/10.1080/14712598.2023.2231344"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Mendoza Cerna MN et al. (2026). Alpaca chromosome-level reference genome VicPac4 reveals a novel NOR-associated satellite specific to south American camelids. Genomics. PMID: 41666997.",
+          "url": "https://doi.org/10.1016/j.ygeno.2026.111212"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Roux KH et al. (1998). Structural analysis of the nurse shark (new) antigen receptor (NAR): molecular convergence of NAR and unusual mammalian immunoglobulins. PNAS. PMID: 9751746. Abstract uses NAR, not IgNAR.",
+          "url": "https://doi.org/10.1073/pnas.95.20.11804"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "Nguyen VK et al. (2002). Heavy-chain antibodies in Camelidae; a case of evolutionary innovation. Immunogenetics. PMID: 11976790.",
+          "url": "https://doi.org/10.1007/s00251-002-0433-0"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Vicugna pacos (TaxID 30538): GCF_048564905.1 (VicPac4, Chromosome, 2,572,244,716 bp, 2025-03-12).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/30538/dataset_report"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 886123, OTT 906301, no iucn row; Vicugna node 906305 age 8.551263; Camelidae node 510775 age 18.09879; Cetartiodactyla node 622916 age 54.628458) & GBIF Backbone usageKey 7515593.",
+          "url": "https://www.gbif.org/species/7515593"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Richardson MF et al. (2019). Chromosome-Level Alpaca Reference Genome VicPac3.1 Improves Genomic Insight Into the Biology of New World Camelids. Frontiers in Genetics. PMID: 31293619. VicPac3.1 vs NCBI VicPac3.2 correspondence [待确认].",
+          "url": "https://doi.org/10.3389/fgene.2019.00586"
+        }
+      ],
+      "pending_notes": [
+        "Hamers-Casterman 1993 实验物种是 Camelus dromedarius",
+        "Achour 2008 摘要种名是 Lama pacos，GBIF 现接受名 Vicugna pacos",
+        "当前 NCBI 参考基因组是 VicPac4 / GCF_048564905.1",
+        "Richardson 2019 VicPac3.1 与 NCBI VicPac3.2 accession 对应关系 [待确认]",
+        "羊驼本地 iucn 表无记录",
+        "Caplacizumab 首个纳米抗体药物表述：Kaplon 2019 摘要未写纳米抗体 [待确认]",
+        "EMA 批准日期原文 [待确认]",
+        "跨 4.5 亿年数字未在本轮摘要出现 [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Artiodactyla",
+        "Camelidae",
+        "Vicugna",
+        "Vicugna_pacos"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md"
     }
   ],
   "by_ott": {
@@ -11198,7 +13524,13 @@
     "940184": "xenopus-tropicalis",
     "114170": "gadus-morhua",
     "3630306": "photocorynus-spiniceps",
-    "175259": "leptonychotes-weddellii"
+    "175259": "leptonychotes-weddellii",
+    "564702": "strongylocentrotus-purpuratus",
+    "852668": "eptatretus-burgeri",
+    "1005914": "danio-rerio",
+    "153563": "gallus-gallus",
+    "813034": "rousettus-aegyptiacus",
+    "906301": "vicugna-pacos"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -11317,7 +13649,31 @@
     "leptonychotes-weddellii": "leptonychotes-weddellii",
     "Leptonychotes_weddellii": "leptonychotes-weddellii",
     "Leptonychotes-weddellii": "leptonychotes-weddellii",
-    "leptonychotes_weddellii": "leptonychotes-weddellii"
+    "leptonychotes_weddellii": "leptonychotes-weddellii",
+    "strongylocentrotus-purpuratus": "strongylocentrotus-purpuratus",
+    "Strongylocentrotus_purpuratus": "strongylocentrotus-purpuratus",
+    "Strongylocentrotus-purpuratus": "strongylocentrotus-purpuratus",
+    "strongylocentrotus_purpuratus": "strongylocentrotus-purpuratus",
+    "eptatretus-burgeri": "eptatretus-burgeri",
+    "Eptatretus_burgeri": "eptatretus-burgeri",
+    "Eptatretus-burgeri": "eptatretus-burgeri",
+    "eptatretus_burgeri": "eptatretus-burgeri",
+    "danio-rerio": "danio-rerio",
+    "Danio_rerio": "danio-rerio",
+    "Danio-rerio": "danio-rerio",
+    "danio_rerio": "danio-rerio",
+    "gallus-gallus": "gallus-gallus",
+    "Gallus_gallus": "gallus-gallus",
+    "Gallus-gallus": "gallus-gallus",
+    "gallus_gallus": "gallus-gallus",
+    "rousettus-aegyptiacus": "rousettus-aegyptiacus",
+    "Rousettus_aegyptiacus": "rousettus-aegyptiacus",
+    "Rousettus-aegyptiacus": "rousettus-aegyptiacus",
+    "rousettus_aegyptiacus": "rousettus-aegyptiacus",
+    "vicugna-pacos": "vicugna-pacos",
+    "Vicugna_pacos": "vicugna-pacos",
+    "Vicugna-pacos": "vicugna-pacos",
+    "vicugna_pacos": "vicugna-pacos"
   },
   "by_period": {
     "hadean": [],
@@ -11334,14 +13690,21 @@
     "stenian": [],
     "tonian": [],
     "cryogenian": [],
-    "ediacaran": [],
+    "ediacaran": [
+      "strongylocentrotus-purpuratus",
+      "eptatretus-burgeri"
+    ],
     "cambrian": [
       "turritopsis-dohrnii",
       "ramazzottius-varieornatus",
-      "branchiostoma-floridae"
+      "branchiostoma-floridae",
+      "strongylocentrotus-purpuratus",
+      "eptatretus-burgeri"
     ],
     "ordovician": [
-      "petromyzon-marinus"
+      "petromyzon-marinus",
+      "strongylocentrotus-purpuratus",
+      "eptatretus-burgeri"
     ],
     "silurian": [
       "ginglymostoma-cirratum",
@@ -11349,15 +13712,18 @@
     ],
     "devonian": [
       "neoceratodus-forsteri",
-      "scyliorhinus-canicula"
+      "scyliorhinus-canicula",
+      "danio-rerio"
     ],
     "carboniferous": [
       "ophioglossum-reticulatum",
-      "xenopus-tropicalis"
+      "xenopus-tropicalis",
+      "danio-rerio"
     ],
     "permian": [
       "neoceratodus-forsteri",
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "danio-rerio"
     ],
     "triassic": [
       "ophioglossum-reticulatum"
@@ -11367,7 +13733,10 @@
       "ophioglossum-reticulatum",
       "petromyzon-marinus",
       "ginglymostoma-cirratum",
-      "callorhinchus-milii"
+      "callorhinchus-milii",
+      "danio-rerio",
+      "rousettus-aegyptiacus",
+      "vicugna-pacos"
     ],
     "cretaceous": [
       "welwitschia-mirabilis",
@@ -11379,7 +13748,9 @@
       "octopus-bimaculoides",
       "ophioglossum-reticulatum",
       "gadus-morhua",
-      "photocorynus-spiniceps"
+      "photocorynus-spiniceps",
+      "eptatretus-burgeri",
+      "gallus-gallus"
     ],
     "paleogene": [
       "welwitschia-mirabilis",
@@ -11397,7 +13768,10 @@
       "dionaea-muscipula",
       "ophioglossum-reticulatum",
       "gadus-morhua",
-      "photocorynus-spiniceps"
+      "photocorynus-spiniceps",
+      "gallus-gallus",
+      "rousettus-aegyptiacus",
+      "vicugna-pacos"
     ],
     "neogene": [
       "giraffa-camelopardalis",
@@ -11418,7 +13792,10 @@
       "ophioglossum-reticulatum",
       "gadus-morhua",
       "photocorynus-spiniceps",
-      "leptonychotes-weddellii"
+      "leptonychotes-weddellii",
+      "gallus-gallus",
+      "rousettus-aegyptiacus",
+      "vicugna-pacos"
     ],
     "quaternary": [
       "giraffa-camelopardalis",
@@ -11449,7 +13826,13 @@
       "xenopus-tropicalis",
       "gadus-morhua",
       "photocorynus-spiniceps",
-      "leptonychotes-weddellii"
+      "leptonychotes-weddellii",
+      "strongylocentrotus-purpuratus",
+      "eptatretus-burgeri",
+      "danio-rerio",
+      "gallus-gallus",
+      "rousettus-aegyptiacus",
+      "vicugna-pacos"
     ]
   },
   "generator": "build_species_atlas.py"

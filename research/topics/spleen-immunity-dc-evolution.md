@@ -8,7 +8,7 @@
 
 人类脾脏同时承担三件事：过滤血液、组织适应性免疫、储存可动员的红细胞。出生时没有脾脏的婴儿、切脾后的成人、疫苗需要长期记忆的健康人，以及深潜缺氧或器官移植中的患者，都直接碰到这三件事里的某一件。自然界已经把这些模块拆开做过实验：文昌鱼没有真正脾脏，却留下人类 `RAG1/2` 的转座子前体；海七鳃鳗用肠道盲道和 `VLR` 平行做出 B 样与 T 样分工；软骨鱼第一次出现独立脾脏白髓；热带爪蟾把 `RPSA` 无脾表型搬进活体胚胎；大西洋鳕和棘刺光角鮟鱇分别丢掉 `MHC II/CD4` 与整套 `RAG` 介导适应性免疫；韦德尔氏海豹和人类巴瑶族则把红髓储血推到生理与遗传两端。把这些天然实验读清楚，可以直接推进孤立性先天无脾症、疫苗长效记忆、`RAG` 相关免疫缺陷、移植耐受、缺氧储血，以及脾脏树突状细胞（DC）与滤泡树突状细胞（FDC）的三线临床转化。
 
-本专题覆盖本库已入库的 9 个代表物种。文内「阅读站内七级档案」指向仓库相对路径，「在互动生命树中定位」指向线上抽屉。
+本专题深度解读核心 9 个代表物种，并在文末「阅读路径」附 6 个已上线免疫延伸科档案（紫海胆、蒲氏盲鳗、斑马鱼、原鸡、埃及果蝠、羊驼）的双向直链。文内「阅读站内七级档案」指向仓库相对路径，「在互动生命树中定位」指向线上抽屉。
 
 ---
 
@@ -675,3 +675,12 @@ L48、L50、L51、L52、L55、L56、L58、L60、L61、L66、L67、L68 的第一�
 3. 打开第三节对应物种卡片，进入七级档案或互动生命树。  
 4. 若问题落在肿瘤疫苗、无脾败血症或 FDC 长期库，直接读第四节三线转化。  
 5. 选材时用第五节矩阵；所有 `[待确认]` 项在补核之前不要写成定论。
+
+### 延伸免疫闭环（已上线 6 科新档案）
+
+- **紫海胆** *Strongylocentrotus purpuratus*：后口动物无脊椎先天免疫对照。[阅读站内七级档案](../../species/Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strongylocentrotus-purpuratus)
+- **蒲氏盲鳗** *Eptatretus burgeri*：与海七鳃鳗构成圆口类 VLR 平行适应性免疫双锚点。[阅读站内七级档案](../../species/Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=eptatretus-burgeri)
+- **斑马鱼** *Danio rerio*：`tlx1` 突变造成先天无脾的活体模型。[阅读站内七级档案](../../species/Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=danio-rerio)
+- **原鸡** *Gallus gallus*：法氏囊 B 细胞起源、基因转换抗体多样性与禽类生发中心 FDC（细胞起源仍待确认）。[阅读站内七级档案](../../species/Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gallus-gallus)
+- **埃及果蝠** *Rousettus aegyptiacus*：马尔堡病毒自然储存宿主与抗病毒耐受。[阅读站内七级档案](../../species/Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus)
+- **羊驼** *Vicugna pacos*：单域纳米抗体 `VHH`，与护士鲨 `IgNAR` 形成分子趋同。[阅读站内七级档案](../../species/Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos)

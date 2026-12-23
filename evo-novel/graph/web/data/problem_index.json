@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-23T06:26:53Z",
+  "generated_at": "2026-12-23T07:45:07Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -332,7 +332,13 @@
         "xenopus-tropicalis",
         "gadus-morhua",
         "photocorynus-spiniceps",
-        "leptonychotes-weddellii"
+        "leptonychotes-weddellii",
+        "strongylocentrotus-purpuratus",
+        "eptatretus-burgeri",
+        "danio-rerio",
+        "gallus-gallus",
+        "rousettus-aegyptiacus",
+        "vicugna-pacos"
       ],
       "species_otts": [
         176532,
@@ -343,13 +349,19 @@
         940184,
         114170,
         3630306,
-        175259
+        175259,
+        564702,
+        852668,
+        1005914,
+        153563,
+        813034,
+        906301
       ],
-      "count": 9
+      "count": 15
     }
   ],
   "by_intake_type": {
-    "classic_solved": 22,
+    "classic_solved": 28,
     "emerging_model": 5,
     "understudied_experiment": 2
   },

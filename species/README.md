@@ -22,6 +22,10 @@
             - [Apis mellifera](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md)
   - [Chordata](Animalia/Chordata/)
     - [Actinopterygii](Animalia/Chordata/Actinopterygii/)
+      - [Cypriniformes](Animalia/Chordata/Actinopterygii/Cypriniformes/)
+        - [Danionidae](Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/)
+          - [Danio](Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/)
+            - [Danio rerio](Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md)
       - [Gadiformes](Animalia/Chordata/Actinopterygii/Gadiformes/)
         - [Gadidae](Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/)
           - [Gadus](Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/)
@@ -47,6 +51,10 @@
         - [Trochilidae](Animalia/Chordata/Aves/Apodiformes/Trochilidae/)
           - [Calypte](Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/)
             - [Calypte anna](Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md)
+      - [Galliformes](Animalia/Chordata/Aves/Galliformes/)
+        - [Phasianidae](Animalia/Chordata/Aves/Galliformes/Phasianidae/)
+          - [Gallus](Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/)
+            - [Gallus gallus](Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md)
     - [Dipneusti](Animalia/Chordata/Dipneusti/)
       - [Ceratodontiformes](Animalia/Chordata/Dipneusti/Ceratodontiformes/)
         - [Neoceratodontidae](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/)
@@ -73,6 +81,9 @@
             - [Branchiostoma floridae](Animalia/Chordata/Leptocardii/Amphioxiformes/Branchiostomatidae/Branchiostoma/Branchiostoma_floridae/README.md)
     - [Mammalia](Animalia/Chordata/Mammalia/)
       - [Artiodactyla](Animalia/Chordata/Mammalia/Artiodactyla/)
+        - [Camelidae](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/)
+          - [Vicugna](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/)
+            - [Vicugna pacos](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md)
         - [Giraffidae](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/)
           - [Giraffa](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/)
             - [Giraffa camelopardalis](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md)
@@ -80,10 +91,19 @@
         - [Phocidae](Animalia/Chordata/Mammalia/Carnivora/Phocidae/)
           - [Leptonychotes](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/)
             - [Leptonychotes weddellii](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md)
+      - [Chiroptera](Animalia/Chordata/Mammalia/Chiroptera/)
+        - [Pteropodidae](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/)
+          - [Rousettus](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/)
+            - [Rousettus aegyptiacus](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md)
       - [Rodentia](Animalia/Chordata/Mammalia/Rodentia/)
         - [Bathyergidae](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/)
           - [Heterocephalus](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/)
             - [Heterocephalus glaber](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md)
+    - [Myxini](Animalia/Chordata/Myxini/)
+      - [Myxiniformes](Animalia/Chordata/Myxini/Myxiniformes/)
+        - [Myxinidae](Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/)
+          - [Eptatretus](Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/)
+            - [Eptatretus burgeri](Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md)
     - [Petromyzonti](Animalia/Chordata/Petromyzonti/)
       - [Petromyzontiformes](Animalia/Chordata/Petromyzonti/Petromyzontiformes/)
         - [Petromyzontidae](Animalia/Chordata/Petromyzonti/Petromyzontiformes/Petromyzontidae/)
@@ -100,6 +120,12 @@
         - [Oceaniidae](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/)
           - [Turritopsis](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/)
             - [Turritopsis dohrnii](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md)
+  - [Echinodermata](Animalia/Echinodermata/)
+    - [Echinoidea](Animalia/Echinodermata/Echinoidea/)
+      - [Camarodonta](Animalia/Echinodermata/Echinoidea/Camarodonta/)
+        - [Strongylocentrotidae](Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/)
+          - [Strongylocentrotus](Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/)
+            - [Strongylocentrotus purpuratus](Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md)
   - [Mollusca](Animalia/Mollusca/)
     - [Cephalopoda](Animalia/Mollusca/Cephalopoda/)
       - [Octopoda](Animalia/Mollusca/Cephalopoda/Octopoda/)
@@ -187,3 +213,9 @@
 | 大西洋鳕 | *Gadus morhua* | 114170 | 已解经典 (`classic_solved`) | `immune_innovation`, `cold_tolerance` | [阅读档案](Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gadus-morhua) |
 | 棘刺光角鮟鱇 | *Photocorynus spiniceps* | 3630306 | 新兴模型 (`emerging_model`) | `immune_innovation`, `genome_reduction` | [阅读档案](Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=photocorynus-spiniceps) |
 | 韦德尔氏海豹 | *Leptonychotes weddellii* | 175259 | 已解经典 (`classic_solved`) | `immune_innovation`, `hypoxia_tolerance`, `cardiovascular_extreme` | [阅读档案](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptonychotes-weddellii) |
+| 紫海胆 | *Strongylocentrotus purpuratus* | 564702 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strongylocentrotus-purpuratus) |
+| 蒲氏盲鳗 | *Eptatretus burgeri* | 852668 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=eptatretus-burgeri) |
+| 斑马鱼 | *Danio rerio* | 1005914 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=danio-rerio) |
+| 原鸡 | *Gallus gallus* | 153563 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gallus-gallus) |
+| 埃及果蝠 | *Rousettus aegyptiacus* | 813034 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus) |
+| 羊驼 | *Vicugna pacos* | 906301 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos) |

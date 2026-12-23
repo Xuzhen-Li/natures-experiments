@@ -84,6 +84,12 @@ SPECIES_ORDER = (
     "gadus-morhua",
     "photocorynus-spiniceps",
     "leptonychotes-weddellii",
+    "strongylocentrotus-purpuratus",
+    "eptatretus-burgeri",
+    "danio-rerio",
+    "gallus-gallus",
+    "rousettus-aegyptiacus",
+    "vicugna-pacos",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",
