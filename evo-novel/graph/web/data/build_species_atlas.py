@@ -75,6 +75,15 @@ SPECIES_ORDER = (
     "dionaea-muscipula",
     "rosa-canina",
     "ophioglossum-reticulatum",
+    "branchiostoma-floridae",
+    "petromyzon-marinus",
+    "ginglymostoma-cirratum",
+    "scyliorhinus-canicula",
+    "callorhinchus-milii",
+    "xenopus-tropicalis",
+    "gadus-morhua",
+    "photocorynus-spiniceps",
+    "leptonychotes-weddellii",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",
@@ -241,6 +250,12 @@ PROBLEM_TAGS = (
         "label_zh": "极端盐度耐受",
         "label_en": "salinity tolerance",
         "description_zh": "高盐或快速盐度变化下的渗透调节",
+    },
+    {
+        "id": "immune_innovation",
+        "label_zh": "免疫与脾脏创新",
+        "label_en": "immune & spleen innovation",
+        "description_zh": "适应性免疫受体、脾脏与淋巴器官起源、树突状细胞分工及天然免疫缺失代偿",
     },
 )
 PROBLEM_TAG_IDS = tuple(row["id"] for row in PROBLEM_TAGS)
@@ -734,7 +749,7 @@ def validate_dossier(
         fail(f"{label}: duplicate problem_tags")
     bad_tags = [t for t in tags if t not in PROBLEM_TAG_IDS]
     if bad_tags:
-        fail(f"{label}: problem_tags not in 18-tag vocabulary: {bad_tags}")
+        fail(f"{label}: problem_tags not in {len(PROBLEM_TAG_IDS)}-tag vocabulary: {bad_tags}")
     earth = rec["earth_periods"]
     if not isinstance(earth, list) or not earth:
         fail(f"{label}: earth_periods empty")
@@ -880,7 +895,7 @@ def build_problem_index(records: list[dict], generated_at: str) -> dict:
         "schema_version": SCHEMA_VERSION,
         "generated_at": generated_at,
         "brand": BRAND,
-        "problem_count": 18,
+        "problem_count": len(PROBLEM_TAGS),
         "problems": problems,
         "by_intake_type": by_intake,
         "generator": GENERATOR,

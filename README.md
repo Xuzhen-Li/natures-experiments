@@ -5,17 +5,17 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-20%20科%2020%20种-0969da?style=flat-square)
-![遗传学问题](https://img.shields.io/badge/遗传学问题-18%2F18%20全覆盖-2da44e?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-29%20科%2029%20种-0969da?style=flat-square)
+![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
-### [打开互动生命树 ↗](https://xuzhen-li.github.io/natures-experiments/) · [浏览分类学图文库](species/README.md) · [项目架构与规范](research/rethink-2026/01-product-and-architecture.md)
+### [打开互动生命树 ↗](https://xuzhen-li.github.io/natures-experiments/) · [浏览分类学图文库](species/README.md) · [脾脏·免疫起源与 DC 演化专题](research/topics/spleen-immunity-dc-evolution.md) · [项目架构与规范](research/rethink-2026/01-product-and-architecture.md)
 
 </div>
 
 自然界在过去数亿年里，已经替我们做完了无数场极端演化实验：长颈鹿顶着两倍于常人的血压抬头觅食，裸鼹鼠活过三十年几乎不生肿瘤且断氧十八分钟还能靠果糖护脑，安氏蜂鸟把鲜味受体改造成糖分雷达又删掉 `FBP2` 点燃悬停肌，横纲水熊虫给染色质披上独创防弹蛋白 `Dsup` 扛过辐射与干涸，加州双斑蛸靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码点亮无脊椎动物最庞大大脑，捕蝇草没有一颗神经元却能靠 `DmMSL10/FLYC1` 连数两次触发毛迅猛合夹，狗蔷薇以双峰着丝粒打破五倍体奇数多倍体不育铁律，网脉瓶尔小草把超过一千二百条染色体塞进一枚巴掌大的心形蕨叶里，白骨壤扎根海水滩涂泵盐结晶，毒鹅膏用核糖体直接编织致命双环八肽。
 
-**「天然实验」**把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 6 大门类 / 植物界 3 大纲 6 科 / 真菌界担子菌门**共 **20 个代表科**，并将 **18 个遗传学核心问题全部点亮**）：
+「**天然实验**」把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 6 大门类 22 科 / 植物界 3 大纲 6 科 / 真菌界担子菌门 1 科**共 **29 个代表科**，并将 **19 个遗传学核心问题全部点亮**）：
 
 - **面向自然爱好者**：点开任意物种，先读一篇流畅好懂的自然志，看清它凭什么演化出极端绝技，又为此付出了什么代价。
 - **面向生命科学研究者**：展开同一份档案的科研层，直接查看生活史底账、基因组现状、近缘阴性与远缘趋同对照、已发表分子机制，以及按成熟度筛选的开放遗传学问题。
@@ -37,11 +37,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 20 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 29 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（20 个代表科 · 动物 / 植物 / 真菌三界 · 18/18 遗传学问题全亮）
+## 已收录物种（29 个代表科 · 动物 / 植物 / 真菌三界 · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -204,6 +204,84 @@
       <p><a href="species/Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ophioglossum-reticulatum">在生命树中定位 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Branchiostoma_lanceolatum.jpg/960px-Branchiostoma_lanceolatum.jpg" alt="同属替补：欧洲文昌鱼 Branchiostoma lanceolatum" width="100%" />
+      <p><strong>佛罗里达文昌鱼 <em>Branchiostoma floridae</em></strong> · <code>头索动物 · 文昌鱼科</code> · <code>已解经典</code></p>
+      <p>没有真正脾脏的头索动物，基因组里留下人类 RAG1/2 剪接机器的转座子前体 ProtoRAG。封面为同属替补实拍。</p>
+      <p>对照：近缘 <strong>白氏文昌鱼 / 欧洲文昌鱼 / 卢卡亚偏文昌鱼</strong>（OTT 406564 / 801608 / 1087767）；远缘 <strong>海七鳃鳗 / 玻璃海鞘</strong>（OTT 227494 / 744224）。</p>
+      <p><a href="species/Animalia/Chordata/Leptocardii/Amphioxiformes/Branchiostomatidae/Branchiostoma/Branchiostoma_floridae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=branchiostoma-floridae">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg/960px-Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg" alt="海七鳃鳗 Petromyzon marinus" width="100%" />
+      <p><strong>海七鳃鳗 <em>Petromyzon marinus</em></strong> · <code>圆口类 · 七鳃鳗科</code> · <code>已解经典</code></p>
+      <p>没有真正脾脏与 RAG/Ig/TCR/MHC，靠肠道盲道、鳃尖类胸腺和 VLRA/VLRB/VLRC 平行做出淋巴细胞。</p>
+      <p>对照：近缘 <strong>欧洲河七鳃鳗 / 北极七鳃鳗 / 蒲氏粘盲鳗</strong>（OTT 801627 / 272750 / 852668）；远缘 <strong>佛罗里达文昌鱼 / 护士鲨</strong>（OTT 176532 / 400227）。</p>
+      <p><a href="species/Animalia/Chordata/Petromyzonti/Petromyzontiformes/Petromyzontidae/Petromyzon/Petromyzon_marinus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=petromyzon-marinus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tibur%C3%B3n_nodriza_%28Ginglymostoma_cirratum%29%2C_San_Pedro%2C_Belice%2C_2025-12-18%2C_DD_02.jpg/960px-Tibur%C3%B3n_nodriza_%28Ginglymostoma_cirratum%29%2C_San_Pedro%2C_Belice%2C_2025-12-18%2C_DD_02.jpg" alt="护士鲨 Ginglymostoma cirratum" width="100%" />
+      <p><strong>护士鲨 <em>Ginglymostoma cirratum</em></strong> · <code>软骨鱼纲 · 铰口鲨科</code> · <code>已解经典</code></p>
+      <p>现存最早具备真正独立脾脏白髓、胸腺和经典适应性免疫受体的脊椎动物类群之一。</p>
+      <p>对照：近缘 <strong>小斑猫鲨 / 斑竹鲨 / 澳洲象鲨</strong>（OTT 1026500 / 962561 / 550662）；远缘 <strong>海七鳃鳗 / 大西洋鳕</strong>（OTT 227494 / 114170）。</p>
+      <p><a href="species/Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ginglymostoma-cirratum">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Ecomare_-_hondshaai_%28hondshaai-zeeaquarium-1108-sd%29.jpg/960px-Ecomare_-_hondshaai_%28hondshaai-zeeaquarium-1108-sd%29.jpg" alt="小斑猫鲨 Scyliorhinus canicula" width="100%" />
+      <p><strong>小斑猫鲨 <em>Scyliorhinus canicula</em></strong> · <code>软骨鱼纲 · 猫鲨科</code> · <code>新兴模型</code></p>
+      <p>半透明卵鞘里发育的卵生软骨鱼，配齐 31 条染色体级基因组；脾脏约 4 个月出现。</p>
+      <p>对照：近缘 <strong>护士鲨 / 澳洲象鲨 / 大斑猫鲨</strong>（OTT 400227 / 550662 / 901864）；远缘 <strong>海七鳃鳗</strong>（OTT 227494）。</p>
+      <p><a href="species/Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=scyliorhinus-canicula">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Callorhinchus_milii_Sunshine.jpg/960px-Callorhinchus_milii_Sunshine.jpg" alt="澳洲象鲨 Callorhinchus milii" width="100%" />
+      <p><strong>澳洲象鲨 <em>Callorhinchus milii</em></strong> · <code>全头亚纲 · 象鲨科</code> · <code>已解经典</code></p>
+      <p>慢演化基因组代表：缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II。</p>
+      <p>对照：近缘 <strong>小斑猫鲨 / 护士鲨 / 南非象鲨</strong>（OTT 1026500 / 400227 / 776015）；远缘 <strong>大西洋鳕</strong>（OTT 114170）。</p>
+      <p><a href="species/Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/Callorhinchus/Callorhinchus_milii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=callorhinchus-milii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Western_clawed_frog_%28Xenopus_tropicalis%29_Madden_Haag.jpg/960px-Western_clawed_frog_%28Xenopus_tropicalis%29_Madden_Haag.jpg" alt="热带爪蟾 Xenopus tropicalis" width="100%" />
+      <p><strong>热带爪蟾 <em>Xenopus tropicalis</em></strong> · <code>两栖纲 · 负子蟾科</code> · <code>已解经典</code></p>
+      <p>人类孤立性先天无脾症的活体模型：敲低 rpsa 会破坏脾脏发育；XL 细胞实证来自姊妹种非洲爪蟾。</p>
+      <p>对照：近缘 <strong>非洲爪蟾 / 金色箭毒蛙 / 北方爪蟾</strong>（OTT 465096 / 451900 / 465091）；远缘 <strong>斑马鱼 / 人类</strong>（OTT 1005914 / 770315）。</p>
+      <p><a href="species/Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=xenopus-tropicalis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg/960px-Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg" alt="大西洋鳕 Gadus morhua" width="100%" />
+      <p><strong>大西洋鳕 <em>Gadus morhua</em></strong> · <code>辐鳍鱼纲 · 鳕科</code> · <code>已解经典</code></p>
+      <p>天然丢失 MHC II、CD4 与不变链 Ii，靠扩张的 MHC I 内体呈递、胞内 TLR 与 TI-2 IgM 继续存活。</p>
+      <p>对照：近缘 <strong>斑马鱼 / 三刺鱼 / 黑线鳕 / 北极鳕</strong>（OTT 1005914 / 401066 / 635904 / 877055）；远缘 <strong>鮟鱇 / 棘刺光角鮟鱇 / 护士鲨</strong>（OTT 583649 / 3630306 / 400227）。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gadus-morhua">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Photocorynus_spiniceps_female.jpg/960px-Photocorynus_spiniceps_female.jpg" alt="棘刺光角鮟鱇 Photocorynus spiniceps 雌鱼博物馆模型" width="100%" />
+      <p><strong>棘刺光角鮟鱇 <em>Photocorynus spiniceps</em></strong> · <code>辐鳍鱼纲 · 树须鱼科</code> · <code>新兴模型</code></p>
+      <p>深海性寄生角鮟鱇彻底丢失 RAG 介导的经典适应性免疫；公开核参考基因组组装数为 0。封面为博物馆模型。</p>
+      <p>对照：近缘 <strong>霍氏角鮟鱇 / 鮟鱇 / 条纹躄鱼 / 软叶鮟鱇 / 三齿鮟鱇</strong>（OTT 60129 / 583649 / 496400 / 36659 / 36649）；远缘 <strong>大西洋鳕 / 澳洲象鲨</strong>（OTT 114170 / 550662）。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=photocorynus-spiniceps">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Fish8743_%2827968121936%29.jpg/960px-Fish8743_%2827968121936%29.jpg" alt="韦德尔氏海豹 Leptonychotes weddellii" width="100%" />
+      <p><strong>韦德尔氏海豹 <em>Leptonychotes weddellii</em></strong> · <code>哺乳纲 · 海豹科</code> · <code>已解经典</code></p>
+      <p>南极深潜海豹把巨大收缩性脾脏当成红髓储血库，安静时扣押约 20.1 升红细胞。</p>
+      <p>对照：近缘 <strong>斑海豹 / 狼 / 北象海豹 / 豹海豹</strong>（OTT 698422 / 247341 / 175268 / 180388）；远缘 <strong>智人</strong>（OTT 770315）。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptonychotes-weddellii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
+      <p>从文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，到鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并串起树突状细胞与滤泡树突状细胞的分工。</p>
+      <p><a href="research/topics/spleen-immunity-dc-evolution.md">阅读专题文档</a> · <a href="species/README.md">浏览七级分类图文库</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -214,18 +292,27 @@
 
 ```text
 species/
-├── Animalia（动物界 · 13 科）
+├── Animalia（动物界 · 22 科）
 │   ├── Annelida（环节动物门）
 │   │   └── Polychaeta / Sabellida / Siboglinidae / Riftia / Riftia_pachyptila（巨型管虫）
 │   ├── Arthropoda（节肢动物门）
 │   │   └── Insecta / Hymenoptera / Apidae / Apis / Apis_mellifera（西方蜜蜂）
 │   ├── Chordata（脊索动物门）
+│   │   ├── Actinopterygii / Gadiformes / Gadidae / Gadus / Gadus_morhua（大西洋鳕）
+│   │   ├── Actinopterygii / Lophiiformes / Linophrynidae / Photocorynus / Photocorynus_spiniceps（棘刺光角鮟鱇）
 │   │   ├── Actinopterygii / Perciformes / Channichthyidae / Chaenocephalus / Chaenocephalus_aceratus（南极鳄冰鱼）
 │   │   ├── Amphibia / Anura / Dendrobatidae / Phyllobates / Phyllobates_terribilis（金色箭毒蛙）
+│   │   ├── Amphibia / Anura / Pipidae / Xenopus / Xenopus_tropicalis（热带爪蟾）
 │   │   ├── Aves / Apodiformes / Trochilidae / Calypte / Calypte_anna（安氏蜂鸟）
 │   │   ├── Dipneusti / Ceratodontiformes / Neoceratodontidae / Neoceratodus / Neoceratodus_forsteri（澳洲肺鱼）
+│   │   ├── Elasmobranchii / Carcharhiniformes / Scyliorhinidae / Scyliorhinus / Scyliorhinus_canicula（小斑猫鲨）
+│   │   ├── Elasmobranchii / Orectolobiformes / Ginglymostomatidae / Ginglymostoma / Ginglymostoma_cirratum（护士鲨）
+│   │   ├── Holocephali / Chimaeriformes / Callorhinchidae / Callorhinchus / Callorhinchus_milii（澳洲象鲨）
+│   │   ├── Leptocardii / Amphioxiformes / Branchiostomatidae / Branchiostoma / Branchiostoma_floridae（佛罗里达文昌鱼）
 │   │   ├── Mammalia / Artiodactyla / Giraffidae / Giraffa / Giraffa_camelopardalis（长颈鹿）
+│   │   ├── Mammalia / Carnivora / Phocidae / Leptonychotes / Leptonychotes_weddellii（韦德尔氏海豹）
 │   │   ├── Mammalia / Rodentia / Bathyergidae / Heterocephalus / Heterocephalus_glaber（裸鼹鼠）
+│   │   ├── Petromyzonti / Petromyzontiformes / Petromyzontidae / Petromyzon / Petromyzon_marinus（海七鳃鳗）
 │   │   └── Reptilia / Squamata / Agamidae / Moloch / Moloch_horridus（澳洲棘蜥）
 │   ├── Cnidaria（刺胞动物门）
 │   │   └── Hydrozoa / Anthoathecata / Oceaniidae / Turritopsis / Turritopsis_dohrnii（灯塔水母）
@@ -254,7 +341,7 @@ species/
 ## 核心理念
 
 - **同一份档案，两层阅读**：表层讲清自然现象与演化代价，轻松可读；深层整理底账、对照组、分子机制与一手文献，满足科研检索与选题需要。
-- **三个探索入口**：沿着生命树看亲缘关系，拖着地质时间轴看物种所在的地球年代，或者从 18 个遗传学核心问题反查「自然界有哪些物种解过这道题」。
+- **三个探索入口**：沿着生命树看亲缘关系，拖着地质时间轴看物种所在的地球年代，或者从 19 个遗传学核心问题反查「自然界有哪些物种解过这道题」。
 - **按研究成熟度分层**：
   - `已解经典`：极端表型已有明确的比较基因组或功能实验机制论文。
   - `新兴模型`：已有基因组或转录组资源，但核心因果机制尚未完全闭合或仍处学术争鸣前沿。
@@ -307,7 +394,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 20 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
+本页展示的 29 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -331,3 +418,12 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 毒鹅膏 *Amanita phalloides* | Krzysztof Ślusarczyk | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:01_Amanita_phalloides_in_Zalas,_Poland.jpg](https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg) |
 | 狗蔷薇 *Rosa canina* | Agnes Monkelbaan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Bloem_van_een_Rosa_canina_01-06-2026._(actm.).jpg](<https://commons.wikimedia.org/wiki/File:Bloem_van_een_Rosa_canina_01-06-2026._(actm.).jpg>) |
 | 网脉瓶尔小草 *Ophioglossum reticulatum* | Andrés González | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Ophioglossum_reticulatum_1.jpg](https://commons.wikimedia.org/wiki/File:Ophioglossum_reticulatum_1.jpg) |
+| 佛罗里达文昌鱼（同属替补 *Branchiostoma lanceolatum*） | Hans Hillewaert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Branchiostoma_lanceolatum.jpg](https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg) |
+| 海七鳃鳗 *Petromyzon marinus* | Fernando Losada Rodríguez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg](https://commons.wikimedia.org/wiki/File:Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg) |
+| 护士鲨 *Ginglymostoma cirratum* | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Tiburón_nodriza_(Ginglymostoma_cirratum),_San_Pedro,_Belice,_2025-12-18,_DD_02.jpg](<https://commons.wikimedia.org/wiki/File:Tiburón_nodriza_(Ginglymostoma_cirratum),_San_Pedro,_Belice,_2025-12-18,_DD_02.jpg>) |
+| 小斑猫鲨 *Scyliorhinus canicula* | Ecomare/Sytske Dijksen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Ecomare_-_hondshaai_(hondshaai-zeeaquarium-1108-sd).jpg](<https://commons.wikimedia.org/wiki/File:Ecomare_-_hondshaai_(hondshaai-zeeaquarium-1108-sd).jpg>) |
+| 澳洲象鲨 *Callorhinchus milii* | Totti | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Callorhinchus_milii_Sunshine.jpg](https://commons.wikimedia.org/wiki/File:Callorhinchus_milii_Sunshine.jpg) |
+| 热带爪蟾 *Xenopus tropicalis* | MH Herpetology | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Western_clawed_frog_(Xenopus_tropicalis)_Madden_Haag.jpg](<https://commons.wikimedia.org/wiki/File:Western_clawed_frog_(Xenopus_tropicalis)_Madden_Haag.jpg>) |
+| 大西洋鳕 *Gadus morhua* | Wilhelm Thomas Fiege | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg](<https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg>) |
+| 棘刺光角鮟鱇 *Photocorynus spiniceps*（雌鱼模型） | Emőke Dénes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Photocorynus_spiniceps_female.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_female.jpg) |
+| 韦德尔氏海豹 *Leptonychotes weddellii* | NOAA Photo Library；摄影师 Amy Van Cise | Public domain | [File:Fish8743_(27968121936).jpg](<https://commons.wikimedia.org/wiki/File:Fish8743_(27968121936).jpg>) |

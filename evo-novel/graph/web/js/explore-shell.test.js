@@ -346,7 +346,7 @@ assert.strictEqual(okapi.hits[0].role, "close");
 var desert = R.resolveTreeOtt(671419);
 assert.strictEqual(desert.kind, "control");
 assert.ok(desert.hits.some(function (h) { return h.focal_zh.indexOf("澳洲棘蜥") >= 0; }), "desert horned lizard maps to moloch");
-assert.strictEqual(R.problemList().length, 18, "18 controlled problems");
+assert.strictEqual(R.problemList().length, problems.problems.length, "controlled problem count matches index");
 assert.strictEqual(
   problems.by_intake_type.classic_solved,
   atlas.species.filter(function (s) { return s.intake_type === "classic_solved"; }).length
@@ -410,9 +410,9 @@ var neoList = Shell.periodSpeciesHtml("neogene", R, earth.periods);
 assert.ok(neoList.indexOf("长颈鹿") >= 0 && neoList.indexOf("读档案") >= 0, "period species cards");
 
 var problemHtml = Shell.problemTabHtml(R, { intake: "all", tag: "" });
-assert.strictEqual((problemHtml.match(/data-problem-filter="/g) || []).length, 18, "all 18 tags rendered");
+assert.strictEqual((problemHtml.match(/data-problem-filter="/g) || []).length, problems.problems.length, "all controlled tags rendered");
 assert.ok(problemHtml.indexOf("全部 (" + R.atlasSpeciesList().length + ")") >= 0, "maturity all pill");
-assert.ok(problemHtml.indexOf("secondary_metabolism") >= 0 && problemHtml.indexOf("salinity_tolerance") >= 0, "all 18 tags rendered");
+assert.ok(problemHtml.indexOf("secondary_metabolism") >= 0 && problemHtml.indexOf("salinity_tolerance") >= 0 && problemHtml.indexOf("immune_innovation") >= 0, "all controlled tags rendered");
 var filtered = Shell.problemTabHtml(R, { intake: "classic_solved", tag: "cardiovascular_extreme" });
 assert.ok(filtered.indexOf("长颈鹿") >= 0, "filter keeps giraffe");
 assert.ok(filtered.indexOf("灯塔水母") < 0, "filter drops unmatched species");
@@ -432,7 +432,7 @@ var html = fs.readFileSync(path.join(__dirname, "../explore.html"), "utf8");
 assert.ok(html.indexOf("天然实验 · Nature's Experiments") >= 0, "brand title");
 assert.ok(html.indexOf("物种档案") >= 0 && html.indexOf(">地球史<") >= 0 && html.indexOf(">遗传学问题<") >= 0, "three tabs");
 assert.ok(html.indexOf('id="nodeToast"') >= 0, "node toast container");
-assert.ok(html.indexOf('id="quickDock"') >= 0 && html.indexOf("遗传学问题 (18)") >= 0, "quick dock");
+assert.ok(html.indexOf('id="quickDock"') >= 0 && html.indexOf("遗传学问题 (" + problems.problems.length + ")") >= 0, "quick dock");
 assert.ok(html.indexOf('id="btnEarth"') >= 0 && html.indexOf('id="earthTrigger"') >= 0, "earth dock controls");
 assert.ok(html.indexOf("地球 © Ian Webster · 古地理 C.R. Scotese/PALEOMAP") >= 0, "earth attribution");
 assert.ok(html.indexOf('id="paneTree"') >= 0 && html.indexOf('id="paneEarth"') >= 0, "tree and earth panes stay");

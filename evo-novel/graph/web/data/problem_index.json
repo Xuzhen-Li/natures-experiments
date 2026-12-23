@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-22T03:59:27Z",
+  "generated_at": "2026-12-23T06:26:53Z",
   "brand": "天然实验 · Nature's Experiments",
-  "problem_count": 18,
+  "problem_count": 19,
   "problems": [
     {
       "id": "regeneration",
@@ -10,12 +10,14 @@
       "label_en": "regeneration",
       "description_zh": "损伤后器官或附肢如何重建，哪些近缘失去了这种能力",
       "species_slugs": [
-        "turritopsis-dohrnii"
+        "turritopsis-dohrnii",
+        "xenopus-tropicalis"
       ],
       "species_otts": [
-        566397
+        566397,
+        940184
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "cancer_resistance",
@@ -37,13 +39,15 @@
       "description_zh": "高血压、长颈供血、潜水心率等循环极限",
       "species_slugs": [
         "giraffe",
-        "chaenocephalus-aceratus"
+        "chaenocephalus-aceratus",
+        "leptonychotes-weddellii"
       ],
       "species_otts": [
         768674,
-        708977
+        708977,
+        175259
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "desiccation_tolerance",
@@ -144,12 +148,14 @@
       "label_en": "genome reduction",
       "description_zh": "寄生、共生或极端精简导致的基因与内含子丢失",
       "species_slugs": [
-        "sapria-himalayana"
+        "sapria-himalayana",
+        "photocorynus-spiniceps"
       ],
       "species_otts": [
-        1053599
+        1053599,
+        3630306
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "extreme_metabolism",
@@ -186,14 +192,16 @@
       "species_slugs": [
         "heterocephalus-glaber",
         "chaenocephalus-aceratus",
-        "riftia-pachyptila"
+        "riftia-pachyptila",
+        "leptonychotes-weddellii"
       ],
       "species_otts": [
         1048195,
         708977,
-        954033
+        954033,
+        175259
       ],
-      "count": 3
+      "count": 4
     },
     {
       "id": "cold_tolerance",
@@ -202,13 +210,15 @@
       "description_zh": "冰点下膜稳定性、抗冻、过冷却",
       "species_slugs": [
         "chaenocephalus-aceratus",
-        "octopus-bimaculoides"
+        "octopus-bimaculoides",
+        "gadus-morhua"
       ],
       "species_otts": [
         708977,
-        609510
+        609510,
+        114170
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "symbiosis",
@@ -307,11 +317,40 @@
         77591
       ],
       "count": 1
+    },
+    {
+      "id": "immune_innovation",
+      "label_zh": "免疫与脾脏创新",
+      "label_en": "immune & spleen innovation",
+      "description_zh": "适应性免疫受体、脾脏与淋巴器官起源、树突状细胞分工及天然免疫缺失代偿",
+      "species_slugs": [
+        "branchiostoma-floridae",
+        "petromyzon-marinus",
+        "ginglymostoma-cirratum",
+        "scyliorhinus-canicula",
+        "callorhinchus-milii",
+        "xenopus-tropicalis",
+        "gadus-morhua",
+        "photocorynus-spiniceps",
+        "leptonychotes-weddellii"
+      ],
+      "species_otts": [
+        176532,
+        227494,
+        400227,
+        1026500,
+        550662,
+        940184,
+        114170,
+        3630306,
+        175259
+      ],
+      "count": 9
     }
   ],
   "by_intake_type": {
-    "classic_solved": 15,
-    "emerging_model": 3,
+    "classic_solved": 22,
+    "emerging_model": 5,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

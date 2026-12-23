@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-22T03:59:27Z",
+  "generated_at": "2026-12-23T06:26:53Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 20,
+  "species_count": 29,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -7828,6 +7828,3345 @@
         "Ophioglossum_reticulatum"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "branchiostoma-floridae",
+      "sci_name": "Branchiostoma floridae",
+      "display_species": "Branchiostoma floridae",
+      "common_zh": "佛罗里达文昌鱼",
+      "common_en": "Florida lancelet",
+      "kingdom_or_clade": "Animalia / Chordata / Leptocardii / Amphioxiformes / Branchiostomatidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7739,
+      "oz_ott": 176532,
+      "oz_name": "Branchiostoma floridae",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 176532（leaf 837556，本地库无 IUCN 记录）；属 Branchiostoma（176550）与 Cephalochordata（176555）无年代；Chordata（125642）age 540.0。本地无 Amphioxiformes / Branchiostomatidae 有名节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Branchiostoma node 176550 and Cephalochordata node 176555 have no age annotation in local oz.sqlite; Chordata node 125642 age 540.0 Ma; species-level origin of Branchiostoma floridae [待确认].",
+      "earth_periods": [
+        "cambrian",
+        "quaternary"
+      ],
+      "habitat_biome": "[待确认] 本轮真源笔记未给出佛罗里达文昌鱼精确栖息地描述；本地 OneZoom 俗名 Florida lancelet。",
+      "iucn_status": null,
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "无真正脾脏的头索动物留下 RAG1/2 的转座子前体 ProtoRAG；染色体基因组是 B. floridae，2016/2019 功能实验主材料是同属 B. belcheri",
+      "documentary_story": "佛罗里达文昌鱼没有颌，也没有真正的脾脏，身体像一根半透明的小矛。可人类剪接抗体基因用的 RAG1/2，能在这类最基部的现生脊索动物里找到转座子亲戚。[S2] 2008 年，研究者已经在佛罗里达文昌鱼的测序基因组里检索基因家族，追问脊索动物怎样走向脊椎动物。[S1] 2016 年，科学家在文昌鱼中发现 ProtoRAG，认为它是寻找已久的 RAG 转座子活化石。[S2] 这里必须把材料和物种分开：染色体参考基因组来自佛罗里达文昌鱼，组装号是 GCF_000003815.2；而 2016 与 2019 年把 ProtoRAG 拿去做活体和体外功能实验的，主要是同属白氏文昌鱼。[S2][S3][S8] 2019 年冷冻电镜看清，ProtoRAG 转座酶后来如何被改造成只会偶联切割、不再在细胞里跳跃的 RAG。[S3] 2025 年又证明，解开 V(D)J 发夹的 Artemis 核酸酶，也能解开 ProtoRAG 留下的发夹；该文同时写明佛罗里达文昌鱼第 5 号染色体上只有一份 Artemis。[S4] 文昌鱼缺少 MHC-II 和淋巴细胞，肠里只有少量巨噬细胞样细胞，防御主要靠吞噬，这是脾脏和专职抗原呈递出现之前的基线。[S6][S7]",
+      "earth_context": "本地 OneZoom 叶节点 Branchiostoma floridae（OTT 176532）无年代；属 Branchiostoma（176550）与 Cephalochordata（176555）亦无年代。可挂靠的有年代上级是 Chordata（OTT 125642，540.0 Ma）。物种级起源仍 [待确认]。现生个体存续至第四纪。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出佛罗里达文昌鱼自然寿命定量值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出佛罗里达文昌鱼繁殖方式的定量描述。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "branchiostoma_floridae_protorag_precursor",
+          "name_zh": "RAG1/2 的转座子前体 ProtoRAG",
+          "name_en": "ProtoRAG transposon precursor of RAG1/2 V(D)J recombination",
+          "description_zh": "文昌鱼拥有 ProtoRAG DNA 转座子家族，被提出为 RAG 转座子的分子活化石。基因组检索覆盖 B. floridae，2016/2019 功能实验主材料是同属 B. belcheri。",
+          "value": "ProtoRAG DNA transposon family in lancelets",
+          "unit": "immune_gene_ancestry",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "branchiostoma_floridae_no_spleen_phagocyte_baseline",
+          "name_zh": "无真正脾脏与原始吞噬 / 巨噬细胞样防御基线",
+          "name_en": "no true spleen; phagocyte and macrophage-like baseline",
+          "description_zh": "文昌鱼缺乏 MHC-II 与淋巴细胞；肠内有少量游离或固定的巨噬细胞样细胞。经典 cDC/FDC 尚未被鉴定。",
+          "value": "absence of MHC class II and lymphocytes; macrophage-like cells in gut",
+          "unit": "immune_anatomy",
+          "quant_status": "measured",
+          "source_id": "S7",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "头索动物，无上下颌、无真正脾脏；鳃与肠可见淋巴样组织聚集。经典胸腺、脾脏白髓与淋巴结尚未出现。",
+        "physiology_zh": "防御以吞噬细胞和巨噬细胞样细胞为主；基因组保留 ProtoRAG 与 Artemis 等后来被驯化进 V(D)J 重组的分子构件。缺乏 MHC-II 与淋巴细胞。",
+        "cost_zh": "缺少有颌类成套适应性免疫受体与专职 APC，依赖原始吞噬防御；功能实验若混用同属物种会错配结论。",
+        "sources": [
+          "S2",
+          "S4",
+          "S6",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000003815.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 513445848,
+          "unit": "bp",
+          "note": "NCBI Datasets 参考组装 GCF_000003815.2 / GCA_000003815.2，Bfl_VNyyK，Chromosome，19 条染色体，Scaffold N50 25441410，Contig N50 50413，GC 41.5%，BioProject PRJNA20249，DOE Joint Genome Institute，release 2020-04-29。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "19",
+        "ploidy": "[待确认]",
+        "sequencing_note": "参考组装为染色体级；RefSeq 注释基因 29857（protein coding 26689）。ProtoRAG 功能实验主材料多为 B. belcheri，其参考组装为 Scaffold GCF_001625305.1。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7739/dataset_report",
+        "sources": [
+          "S1",
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出本种世代时间；基因组检索可用，但 ProtoRAG 活体功能实验主材料是同属 B. belcheri。",
+        "sampling_difficulty": "[待确认]",
+        "genetic_tools": "拥有染色体级参考基因组 GCF_000003815.2；ProtoRAG 转座、冷冻电镜与 Artemis 发夹解开实验主要在 B. belcheri 完成。本种基因编辑流程本轮未核到 [待确认]。",
+        "ethics_or_permit": "本地库无 IUCN 记录 [待确认]；常规科研采样遵循当地海洋生物采集规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S2",
+          "S3",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Branchiostoma belcheri",
+          "common_zh": "白氏文昌鱼",
+          "oz_ott": 406564,
+          "oz_name": "Branchiostoma belcheri",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属文昌鱼属（Branchiostoma）的近缘种。",
+          "trait_absent_zh": "不是本档案的染色体级参考基因组焦点种；其参考组装为 Scaffold。",
+          "difference_zh": "2016/2019 ProtoRAG 活体与体外功能实验的主材料是本种，必须与佛罗里达文昌鱼基因组焦点分开书写。",
+          "why_close_zh": "同属功能实验材料对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Branchiostoma lanceolatum",
+          "common_zh": "欧洲文昌鱼",
+          "oz_ott": 801608,
+          "oz_name": "Branchiostoma lanceolatum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属文昌鱼属，亦有染色体级参考组装。",
+          "trait_absent_zh": "不是本档案指定的 ProtoRAG 基因组检索焦点种。",
+          "difference_zh": "参考组装 GCF_035083965.1，19 条染色体；本档案配图使用该种同属替补实拍。",
+          "why_close_zh": "同属染色体基因组与形态对照。",
+          "source_id": "S8",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Asymmetron lucayanum",
+          "common_zh": "卢卡亚偏文昌鱼",
+          "oz_ott": 1087767,
+          "oz_name": "Asymmetron lucayanum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "头索动物另一属，分支早于文昌鱼属。",
+          "trait_absent_zh": "本轮未把 ProtoRAG 功能实验写到该属。",
+          "difference_zh": "NCBI 当前公开组装为 Scaffold GCA_001663935.1；2026 PNAS 所称染色体组装与 Datasets 记录不一致。",
+          "why_close_zh": "头索动物属间基线。",
+          "source_id": "S5",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Petromyzon marinus",
+          "common_zh": "海七鳃鳗",
+          "oz_ott": 227494,
+          "oz_name": "Petromyzon marinus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "无颌脊椎动物，与头索动物文昌鱼在脊索动物早期分岔。",
+          "shared_trait_zh": "都没有有颌类那一套 RAG/Ig/TCR/MHC 成套受体；文昌鱼停留在 ProtoRAG 与吞噬基线，七鳃鳗则平行演化出 VLR 淋巴细胞受体。",
+          "independence_zh": "头索动物转座子前体 vs 无颌类 VLR 平行适应性免疫。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ciona intestinalis",
+          "common_zh": "玻璃海鞘",
+          "oz_ott": 744224,
+          "oz_name": "Ciona intestinalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "被囊动物，脊索动物另一支。",
+          "shared_trait_zh": "同属无真正脾脏的非脊椎脊索动物免疫基因对照，用来比较 RAG/MHC 等构件在头索与被囊支系中的有无。",
+          "independence_zh": "被囊动物远缘免疫基因对照。",
+          "source_id": "S5",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "branchiostoma-protorag-rag-transposon-living-fossil",
+          "title_zh": "文昌鱼 ProtoRAG 被提出为 RAG 转座子的分子活化石",
+          "genes_or_pathways": [
+            "ProtoRAG",
+            "RAG1",
+            "RAG2",
+            "RAGL transposon"
+          ],
+          "summary_zh": "2016 年在文昌鱼中发现 ProtoRAG DNA 转座子家族。基因组检索覆盖 B. belcheri 与 B. floridae；功能与 BAC 测序主材料是 B. belcheri。",
+          "evidence_type": "transposon_discovery_and_functional_assay",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2016.05.032",
+          "source_id": "S2",
+          "verbatim_quote": "Here, we report the discovery of ProtoRAG, a DNA transposon family from lancelets, the most basal extant chordates."
+        },
+        {
+          "mechanism_id": "branchiostoma-protorag-transposase-structure",
+          "title_zh": "ProtoRAG 转座酶结构解释 RAG 的偶联切割与转座丧失",
+          "genes_or_pathways": [
+            "ProtoRAG transposase",
+            "RAG coupled cleavage"
+          ],
+          "summary_zh": "从文昌鱼 ProtoRAG 转座酶冷冻电镜结构出发，鉴定获得或丢失后使 RAG 倾向偶联切割、偏好不对称 DNA 底物、并丧失细胞内转座能力的残基与结构域。原文材料为 Branchiostoma belcheri。",
+          "evidence_type": "cryo_em_structure_and_biochemistry",
+          "doi_or_url": "https://doi.org/10.1038/s41586-019-1093-7",
+          "source_id": "S3",
+          "verbatim_quote": "Here, beginning with cryo-electron microscopy structures of the amphioxus ProtoRAG transposase (an evolutionary relative of RAG), we identify amino acid residues and domains the acquisition or loss of which underpins the propensity of RAG for coupled cleavage, its preference for asymmetric DNA substrates and its inability to perform transposition in cells."
+        },
+        {
+          "mechanism_id": "branchiostoma-artemis-resolves-protorag-hairpins",
+          "title_zh": "Artemis 核酸酶同时解开 V(D)J 与 ProtoRAG 发夹末端",
+          "genes_or_pathways": [
+            "Artemis",
+            "ProtoRAG",
+            "V(D)J recombination"
+          ],
+          "summary_zh": "Artemis 既能解开 V(D)J 重组产生的 DNA 发夹，也能解开 ProtoRAG 介导的发夹末端。2025 年实验缩写指向 B. belcheri，并写明 B. floridae 第 5 号染色体只有一份 Artemis。",
+          "evidence_type": "nuclease_functional_assay",
+          "doi_or_url": "https://doi.org/10.1371/journal.pbio.3003056",
+          "source_id": "S4",
+          "verbatim_quote": "Here, we showed that the Artemis nuclease, which is capable of resolving DNA hairpin ends generated during V(D)J recombination, is also responsible for unraveling ProtoRAG-mediated DNA hairpin ends."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "branchiostoma-floridae-protorag-in-vivo-on-chromosome-assembly",
+          "question_zh": "[推测] 佛罗里达文昌鱼活体中 ProtoRAG 的转座频率与组织特异性是否与白氏文昌鱼相同？",
+          "why_tractable_zh": "本种已有染色体级组装 GCF_000003815.2，可与同属功能实验种 B. belcheri（OTT 406564）对照，直接追踪插入位点与 Artemis 依赖的发夹解开。",
+          "negative_ott": 406564,
+          "convergent_ott": 227494,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "branchiostoma-floridae-professional-apc-absence",
+          "question_zh": "[推测] 文昌鱼鳃和肠的吞噬细胞中，是否存在可称为专职 APC 的亚群？",
+          "why_tractable_zh": "现有证据支持巨噬细胞样防御，不支持经典 DC/FDC。可用本种染色体基因组做单细胞图谱，并与海七鳃鳗（OTT 227494）吞噬细胞对照。",
+          "negative_ott": 801608,
+          "convergent_ott": 227494,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Holland LZ et al. (2008). Genome Research. PMID: 18562680. Intensive search for genes, gene families, and conserved noncoding elements in the sequenced genome of Branchiostoma floridae.",
+          "url": "https://doi.org/10.1101/gr.073676.107"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Huang S et al. (2016). Cell. PMID: 27293192. Discovery of ProtoRAG, a DNA transposon family from lancelets.",
+          "url": "https://doi.org/10.1016/j.cell.2016.05.032"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Zhang Y et al. (2019). Nature. PMID: 30971819. Cryo-electron microscopy structures of the amphioxus ProtoRAG transposase; source notes state ProtoRAG from Branchiostoma belcheri.",
+          "url": "https://doi.org/10.1038/s41586-019-1093-7"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Huang S et al. (2025). PLoS Biology. PMID: 40245028. Artemis resolves DNA hairpin ends generated during V(D)J recombination and ProtoRAG-mediated cleavage.",
+          "url": "https://doi.org/10.1371/journal.pbio.3003056"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Ren Y et al. (2026). PNAS. PMID: 41860958. Survey of TLR, NLR, MHC, and RAG evolutionary dynamics in chordates.",
+          "url": "https://doi.org/10.1073/pnas.2521280123"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Han Y et al. (2010). Developmental & Comparative Immunology. PMID: 20363248. Free and fixed macrophage-like cells in the amphioxus gut.",
+          "url": "https://doi.org/10.1016/j.dci.2010.03.009"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Liu N et al. (2007). Molecular Immunology. PMID: 17250895. Amphioxus GILT homolog; absence of adaptive immune system including MHC class II and lymphocytes.",
+          "url": "https://doi.org/10.1016/j.molimm.2006.12.013"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Branchiostoma floridae (TaxID 7739): GCF_000003815.2 (Bfl_VNyyK, 19 chromosomes, 513,445,848 bp, PRJNA20249).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7739/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 837556, OTT 176532; Branchiostoma node 176550; Cephalochordata node 176555; Chordata node 125642 age 540.0) & GBIF Backbone usageKey 5227670.",
+          "url": "https://www.gbif.org/species/5227670"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Liu S et al. (2020). Nature Communications. PMID: 32908127. Functional regulation of ProtoRAG in lancelet; gene symbols bbYY1 / bbRAG1L correspond to B. belcheri.",
+          "url": "https://doi.org/10.1038/s41467-020-18261-7"
+        }
+      ],
+      "pending_notes": [
+        "佛罗里达文昌鱼 IUCN 正式评估（本地 oz.sqlite 无记录）[待确认]",
+        "本种自然寿命、世代时间与精确栖息地定量描述 [待确认]",
+        "文昌鱼是否存在可称为类树突抗原呈递细胞的专职 APC [待确认]",
+        "2016/2019 ProtoRAG 功能实验主材料为 B. belcheri，不得写成只在 B. floridae 活体完成",
+        "Asymmetron lucayanum 2026 PNAS 所称染色体组装与 NCBI Datasets 当前 Scaffold 记录不一致 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Leptocardii/Amphioxiformes/Branchiostomatidae/Branchiostoma/Branchiostoma_floridae/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Leptocardii",
+        "Amphioxiformes",
+        "Branchiostomatidae",
+        "Branchiostoma",
+        "Branchiostoma_floridae"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Leptocardii/Amphioxiformes/Branchiostomatidae/Branchiostoma/Branchiostoma_floridae/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "petromyzon-marinus",
+      "sci_name": "Petromyzon marinus",
+      "display_species": "Petromyzon marinus",
+      "common_zh": "海七鳃鳗",
+      "common_en": "Sea lamprey",
+      "kingdom_or_clade": "Animalia / Chordata / Petromyzonti / Petromyzontiformes / Petromyzontidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7757,
+      "oz_ott": 227494,
+      "oz_name": "Petromyzon marinus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 227494（leaf 840790，IUCN LC）；Petromyzontiformes（1067466）age 150.0；CYCLOSTOMATA（5424564）age 482.0。本地无 Petromyzonti / Petromyzontidae 节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S13",
+      "origin_quote": "Petromyzontiformes node 1067466 age 150.0 Ma and CYCLOSTOMATA node 5424564 age 482.0 Ma in local oz.sqlite; species-level origin of Petromyzon marinus [待确认].",
+      "earth_periods": [
+        "ordovician",
+        "jurassic",
+        "quaternary"
+      ],
+      "habitat_biome": "溯河性无颌脊椎动物；幼体与成体生活史跨越淡水与海洋阶段（精确流域分布定量 [待确认]）。",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "无真正脾脏与 RAG/Ig/TCR/MHC，靠肠道盲道、鳃尖类胸腺和 VLRA/VLRB/VLRC 平行演化出 B 样与两类 T 样淋巴细胞",
+      "documentary_story": "海七鳃鳗没有上下颌，也没有真正的脾脏，更没有人类那一套 RAG、免疫球蛋白、T 细胞受体和 MHC。它却平行演化出另一套适应性免疫：用富含亮氨酸重复的可变淋巴细胞受体来识别抗原。[S2] 幼体肠道里有一条叫盲道的造血组织，后肾也参与淋巴造血，相当于真正脾脏出现之前的前脾组织。[S4] B 样细胞在肠道盲道和肾中发育，T 样细胞则在幼体鳃丝尖端的类胸腺里装配受体。[S1][S9] 后来又发现第三条谱系 VLRC，和 VLRA 一起在鳃区完成多样化，分工很像有颌类的两类 T 细胞；这项工作的方法写明用了海七鳃鳗幼体。[S3] 海七鳃鳗的吞噬细胞也能像鱼类和小鼠那样，对酵母和凋亡细胞做出不同反应。[S10] 2011 年类胸腺论文的摘要只写七鳃鳗幼体，没有写出海七鳃鳗双名，引用时要留心。[S1] 2024 年单细胞图谱用的是同科东北七鳃鳗，不能直接写成海七鳃鳗的事实；经典树突状细胞和滤泡树突状细胞在海七鳃鳗中是否存在，目前仍待确认。[S8]",
+      "earth_context": "本地 OneZoom 叶节点 Petromyzon marinus（OTT 227494）无年代。目 Petromyzontiformes（OTT 1067466）age 150.0 Ma，圆口类 CYCLOSTOMATA（OTT 5424564）age 482.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S13]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出海七鳃鳗自然寿命定量值。",
+          "source_id": "S4"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S4"
+        },
+        "reproduction": "溯河性种类；幼体阶段用于 thymoid、typhlosole 与 VLR 研究。精确繁殖参数 [待确认]。[S4]",
+        "migration_or_dormancy": "文献描述为 larval anadromous sea lamprey Petromyzon marinus；迁徙定量参数 [待确认]。[S4]",
+        "diet_or_nutrition": "成体口盘吸附取食；本轮真源笔记未给出定量食谱 [待确认]。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "petromyzon_marinus_vlr_parallel_adaptive_immunity",
+          "name_zh": "VLRA/VLRB/VLRC 平行适应性免疫",
+          "name_en": "parallel adaptive immunity using VLRA/VLRB/VLRC",
+          "description_zh": "无 RAG/Ig/TCR/MHC 成套受体，改用亮氨酸丰富重复序列构成的可变淋巴细胞受体；B 样细胞在盲道和肾发育，T 样细胞在 thymoid 发育。",
+          "value": "VLRA/VLRB/VLRC leucine-rich repeat receptors",
+          "unit": "antigen_receptor_system",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "petromyzon_marinus_typhlosole_thymoid",
+          "name_zh": "肠道盲道前脾造血组织与鳃尖类胸腺",
+          "name_en": "typhlosole hematopoietic tissue and gill-tip thymoids",
+          "description_zh": "无真正脾脏；幼体 typhlosole 与 opisthonephros 承担淋巴—造血，鳃丝尖端 thymoid 提供 T 样细胞发育微环境。",
+          "value": "typhlosole + thymoid; no true spleen",
+          "unit": "lymphoid_anatomy",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "无颌，口盘具同心圆角质齿；无真正脾脏。幼体肠道盲道与后肾为淋巴—造血组织，鳃丝尖端有类胸腺 thymoid。",
+        "physiology_zh": "以 VLRA/VLRB/VLRC 完成受体多样化；B 样细胞在盲道和肾发育，T 样细胞在 thymoid 发育。吞噬细胞可对酵母聚糖和凋亡细胞作出不同反应。部分 VLRA 可直接识别未加工抗原。",
+        "cost_zh": "缺少有颌类 MHC 呈递与真正脾脏白髓；经典 cDC/FDC 是否存在仍待确认。寄生性生活史使实验世代周期较长。",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S9",
+          "S10"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_048934315.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1808332251,
+          "unit": "bp",
+          "note": "NCBI Datasets 参考组装 GCF_048934315.1 / GCA_048934315.1，UKy_Petmar_22M1.pri1.0，Chromosome，84 条染色体，Scaffold N50 13495987，Contig N50 4594409，BioProject PRJNA1226267，University of Kentucky，release 2025-03-25。",
+          "source_id": "S12"
+        },
+        "chromosome_number": "84",
+        "ploidy": "[待确认]",
+        "sequencing_note": "RefSeq 注释 GCF_048934315.1-RS_2025_08：基因 45433，protein coding 22381。历史体细胞组装 GCA_000148955.1 被标 atypical。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7757/dataset_report",
+        "sources": [
+          "S6",
+          "S12"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_lab",
+        "generation_time_note": "幼体广泛用于免疫与基因组研究；精确世代时间 [待确认]。",
+        "sampling_difficulty": "medium",
+        "genetic_tools": "拥有 2025 年染色体级参考基因组与幼体 VLRB 长读长测序流程；本体基因编辑本轮未核到 [待确认]。",
+        "ethics_or_permit": "IUCN LC；部分地区作为入侵寄生种管理，采样须遵循当地渔业与实验动物规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S5",
+          "S12",
+          "S13"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Lampetra fluviatilis",
+          "common_zh": "欧洲河七鳃鳗",
+          "oz_ott": 801627,
+          "oz_name": "Lampetra fluviatilis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同目七鳃鳗近缘种。",
+          "trait_absent_zh": "不是本档案指定的海七鳃鳗基因组与多数功能实验焦点种。",
+          "difference_zh": "同目近缘，用来对照材料选择与生活史差异。",
+          "why_close_zh": "同目近缘对照。",
+          "source_id": "S13",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Lethenteron camtschaticum",
+          "common_zh": "北极七鳃鳗",
+          "oz_ott": 272750,
+          "oz_name": "Lethenteron camtschaticum",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同目七鳃鳗近缘种。",
+          "trait_absent_zh": "不是本档案指定的染色体基因组焦点种。",
+          "difference_zh": "同目近缘，本地库有叶节点。",
+          "why_close_zh": "同目近缘对照。",
+          "source_id": "S13",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Eptatretus burgeri",
+          "common_zh": "蒲氏粘盲鳗",
+          "oz_ott": 852668,
+          "oz_name": "Eptatretus burgeri",
+          "oz_rank": "species",
+          "oz_note": "IUCN NT",
+          "relationship_zh": "圆口类另一支盲鳗。",
+          "trait_absent_zh": "文献不把其肠道造血巢称为原始脾。",
+          "difference_zh": "比较形态学研究指出盲鳗肠道造血与侧支静脉无关，primitive spleen 或 intestinal spleen 可能是不当用词。",
+          "why_close_zh": "圆口类肠道造血阴性对照。",
+          "source_id": "S11",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Branchiostoma floridae",
+          "common_zh": "佛罗里达文昌鱼",
+          "oz_ott": 176532,
+          "oz_name": "Branchiostoma floridae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "头索动物，与无颌脊椎动物在脊索动物早期分岔。",
+          "shared_trait_zh": "都没有有颌类成套 RAG/Ig/TCR/MHC；文昌鱼停留在吞噬基线并保留 ProtoRAG，七鳃鳗则演化出 VLR 淋巴细胞。",
+          "independence_zh": "头索吞噬基线 vs 无颌类平行适应性免疫。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "有颌软骨鱼，与无颌七鳃鳗在脊椎动物有颌/无颌分界两侧。",
+          "shared_trait_zh": "都具备适应性免疫淋巴细胞，但护士鲨使用 RAG/Ig/TCR/MHC 并出现独立脾脏白髓，七鳃鳗使用 VLR 与盲道/类胸腺。",
+          "independence_zh": "平行受体系统对照：VLR vs Ig/TCR。",
+          "source_id": "S3",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": "2024 Nat Commun 单细胞研究材料为 Lampetra morii，本地 OneZoom 叶节点未命中，故不列入对照 OTT。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "petromyzon-thymoid-foxn1-vlra",
+          "title_zh": "七鳃鳗幼体鳃尖类胸腺及 FOXN1/VLRA 共表达",
+          "genes_or_pathways": [
+            "FOXN1",
+            "CDA1",
+            "VLRA",
+            "thymoid"
+          ],
+          "summary_zh": "七鳃鳗幼体鳃丝尖端与邻近次级鳃瓣中存在离散胸腺样淋巴上皮结构 thymoid；仅在 thymoid 中 FOXN1 直系同源物与 CDA1、VLRA 共表达。摘要未写 Petromyzon marinus。",
+          "evidence_type": "histology_and_in_situ_expression",
+          "doi_or_url": "https://doi.org/10.1038/nature09655",
+          "source_id": "S1",
+          "verbatim_quote": "Here we identify discrete thymus-like lympho-epithelial structures, termed thymoids, in the tips of the gill filaments and the neighbouring secondary lamellae (both within the gill basket) of lamprey larvae."
+        },
+        {
+          "mechanism_id": "petromyzon-vlr-lrr-receptors",
+          "title_zh": "七鳃鳗可变淋巴细胞受体由高度多样 LRR 构成",
+          "genes_or_pathways": [
+            "VLR",
+            "LRR"
+          ],
+          "summary_zh": "在七鳃鳗中鉴定出新型可变淋巴细胞受体，由高度多样的亮氨酸丰富重复序列夹在氨基端与羧基端 LRR 之间。摘要未写双名。",
+          "evidence_type": "receptor_discovery",
+          "doi_or_url": "https://doi.org/10.1038/nature02740",
+          "source_id": "S2",
+          "verbatim_quote": "Our search for the phylogenetic roots of adaptive immunity in the lamprey has instead identified a new type of variable lymphocyte receptors (VLRs) composed of highly diverse leucine-rich repeats (LRR) sandwiched between amino- and carboxy-terminal LRRs."
+        },
+        {
+          "mechanism_id": "petromyzon-vlrc-third-lineage",
+          "title_zh": "VLRC 与 VLRA 在类胸腺完成装配并作为表面受体",
+          "genes_or_pathways": [
+            "VLRC",
+            "VLRA",
+            "thymoid"
+          ],
+          "summary_zh": "VLRC(+) 与 VLRA(+) 淋巴细胞表达有颌类 γδ 与 αβ T 细胞分化基因的直系同源物，在 thymoid 鳃区完成装配与库多样化，受体只作为细胞表面蛋白。方法写明使用 Petromyzon marinus。",
+          "evidence_type": "lymphocyte_lineage_characterization",
+          "doi_or_url": "https://doi.org/10.1038/nature12467",
+          "source_id": "S3",
+          "verbatim_quote": "Both VLRC(+) and VLRA(+) lymphocytes express orthologues of genes that gnathostome γδ and αβ T cells use for their differentiation, undergo VLRC and VLRA assembly and repertoire diversification in the 'thymoid' gill region, and express their VLRs solely as cell-surface proteins."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "petromyzon-marinus-cdc-fdc-absence",
+          "question_zh": "[推测] 海七鳃鳗盲道、肾或鳃区是否存在经典 cDC 或 FDC 样专职 APC？",
+          "why_tractable_zh": "本种已有染色体级基因组；2024 年单细胞材料是 Lampetra morii，需在 Petromyzon marinus 本种重做鳃、肠、血单细胞图谱，并与护士鲨（OTT 400227）脾脏髓系 APC 对照。",
+          "negative_ott": 852668,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "petromyzon-marinus-mhc-independent-vlra-selection",
+          "question_zh": "[推测] 无 MHC 条件下，VLRA/VLRC T 样细胞如何在 thymoid 中完成选择？",
+          "why_tractable_zh": "部分七鳃鳗 VLRA 可直接识别未加工抗原。可对照护士鲨 MHC-II 阳性 DC 网络，检验无颌类是否另有不依赖 MHC 的选择微环境。",
+          "negative_ott": 176532,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Bajoghli B et al. (2011). A thymus candidate in lampreys. Nature. PMID: 21293377.",
+          "url": "https://doi.org/10.1038/nature09655"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Pancer Z et al. (2004). Somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey. Nature. PMID: 15241406.",
+          "url": "https://doi.org/10.1038/nature02740"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Hirano M et al. (2013). Evolutionary implications of a third lymphocyte lineage in lampreys. Nature. PMID: 23934109.",
+          "url": "https://doi.org/10.1038/nature12467"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Ardavín CF et al. (1987). Ultrastructure and changes during metamorphosis of the lympho-hemopoietic tissue of the larval anadromous sea lamprey Petromyzon marinus. Developmental & Comparative Immunology. PMID: 3595947.",
+          "url": "https://doi.org/10.1016/0145-305x(87)90010-3"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Zia A et al. (2024). High throughput long-read sequencing of circulating lymphocytes of the evolutionarily distant sea lamprey reveals diversity and common elements of the VLRB repertoire. Frontiers in Immunology. PMID: 39170622.",
+          "url": "https://doi.org/10.3389/fimmu.2024.1427075"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Timoshevskaya N et al. (2023). An improved germline genome assembly for the sea lamprey Petromyzon marinus. Cell Reports. PMID: 36930644.",
+          "url": "https://doi.org/10.1016/j.celrep.2023.112263"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Smith JJ et al. (2013). Sequencing of the sea lamprey (Petromyzon marinus) genome provides insights into vertebrate evolution. Nature Genetics. PMID: 23435085.",
+          "url": "https://doi.org/10.1038/ng.2568"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "Huang Y et al. (2024). Discovery of an unconventional lamprey lymphocyte lineage highlights divergent features in vertebrate adaptive immune system evolution. Nature Communications. PMID: 39227584. Experimental species: Lampetra morii.",
+          "url": "https://doi.org/10.1038/s41467-024-51763-2"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Boehm T et al. (2018). Annual Review of Immunology. PMID: 29144837. B-like cells develop in the hematopoietic typhlosole and kidneys, whereas T-like cells develop in the thymoid.",
+          "url": "https://doi.org/10.1146/annurev-immunol-042617-053028"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Havixbeck JJ et al. (2014). PLoS ONE. PMID: 24465992. Individual phagocytes of Petromyzon marinus display divergent pro-inflammatory and homeostatic responses.",
+          "url": "https://doi.org/10.1371/journal.pone.0086255"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Tanaka Y et al. (1981). Vascular architecture and intestinal hematopoietic nests of two cyclostomes. Journal of Morphology. PMID: 7288887.",
+          "url": "https://doi.org/10.1002/jmor.1051700106"
+        },
+        {
+          "id": "S12",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Petromyzon marinus (TaxID 7757): GCF_048934315.1 (UKy_Petmar_22M1.pri1.0, 84 chromosomes, 1,808,332,251 bp, PRJNA1226267).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7757/dataset_report"
+        },
+        {
+          "id": "S13",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 840790, OTT 227494, IUCN LC; Petromyzontiformes node 1067466 age 150.0; CYCLOSTOMATA node 5424564 age 482.0) & GBIF Backbone usageKey 8236498.",
+          "url": "https://www.gbif.org/species/8236498"
+        }
+      ],
+      "pending_notes": [
+        "Bajoghli 2011 与 Pancer 2004 题名/摘要未写 Petromyzon marinus，全文物种名 [待确认]",
+        "海七鳃鳗是否存在经典 cDC 或 FDC [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]",
+        "2024 Nat Commun 单细胞材料为 Lampetra morii，不得写成 P. marinus 的事实",
+        "GBIF 纲名 Petromyzonti 与 NCBI 纲名 Hyperoartia 不一致，已在分类表下注明"
+      ],
+      "source_file": "species/Animalia/Chordata/Petromyzonti/Petromyzontiformes/Petromyzontidae/Petromyzon/Petromyzon_marinus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Petromyzonti",
+        "Petromyzontiformes",
+        "Petromyzontidae",
+        "Petromyzon",
+        "Petromyzon_marinus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Petromyzonti/Petromyzontiformes/Petromyzontidae/Petromyzon/Petromyzon_marinus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "ginglymostoma-cirratum",
+      "sci_name": "Ginglymostoma cirratum",
+      "display_species": "Ginglymostoma cirratum",
+      "common_zh": "护士鲨",
+      "common_en": "Nurse shark",
+      "kingdom_or_clade": "Animalia / Chordata / Elasmobranchii / Orectolobiformes / Ginglymostomatidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7801,
+      "oz_ott": 400227,
+      "oz_name": "Ginglymostoma cirratum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 400227（leaf 841140，IUCN VU）；Orectolobiformes（331723）age 149.085241；CHONDRICHTHYES（278108）age 420.0。本地无 Elasmobranchii 节点。Ginglymostomatidae（331731）age 原值 0.0，是否占位 [待确认]。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Orectolobiformes node 331723 age 149.085241 Ma and CHONDRICHTHYES node 278108 age 420.0 Ma in local oz.sqlite; Ginglymostomatidae age 0.0 may be a placeholder [待确认]; species-level origin of Ginglymostoma cirratum [待确认].",
+      "earth_periods": [
+        "silurian",
+        "jurassic",
+        "quaternary"
+      ],
+      "habitat_biome": "暖海近海底栖；本轮配图拍摄于伯利兹 San Pedro 礁区。精确分布定量 [待确认]。",
+      "iucn_status": "VU",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "现存最早具备真正独立脾脏白髓、胸腺和 RAG/Ig/TCR/MHC 的脊椎动物类群之一；脾滤泡有 GC 样 B 细胞选育区与完整抗原呈递髓系 APC，真正 FDC 迄今仅见于鸟类与哺乳动物",
+      "documentary_story": "护士鲨站在免疫演化的一级清楚台阶上：七鳃鳗还没有真正的脾脏，它却已经有独立脾脏和胸腺，并用 RAG、免疫球蛋白、T 细胞受体和 MHC 来应付抗原。脾脏作为最早的次级淋巴器官，与适应性免疫一起出现在早期有颌脊椎动物祖先中。[S4] 成体脾脏白髓中央是带 MHC-II 阳性树突状细胞网络的 T 细胞区，外围是表面免疫球蛋白阳性的 B 细胞区；新生鲨白髓几乎只有 B 细胞，大约五个月龄才出现 T 细胞与树突状细胞。[S2] 2023 年单核转录组把抗原追踪到脾滤泡，看见类似生发中心的 B 细胞选育格局，并找到表达 Irf4、Irf8、Batf3、Cd83、能呈递完整抗原的滤泡髓系细胞。[S1] 真正的间充质滤泡树突状细胞迄今只在鸟类和哺乳动物中被确认。[S1] 护士鲨初次免疫后超过 8 年仍能回忆应答，是当时非哺乳脊椎动物最长的免疫记忆记录。[S3] 小鼠脾脏白髓的形成起始于趋化因子 CXCL13，这一开关能否直接解释护士鲨白髓 B 细胞聚集，仍待确认。[S10] 骨髓和淋巴结是否在本种完全缺如，目前也还没有逐条核验。[S4]",
+      "earth_context": "本地 OneZoom 叶节点 Ginglymostoma cirratum（OTT 400227）无年代。目 Orectolobiformes（OTT 331723）age 149.085241 Ma，软骨鱼 CHONDRICHTHYES（OTT 278108）age 420.0 Ma。科节点 age 0.0 不宜写成起源年。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN VU。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出护士鲨自然寿命定量值。免疫记忆实验记录超过 8 年，不等于寿命。",
+          "source_id": "S3"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮真源笔记未给出本种精确世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "[待确认] 本轮真源笔记未给出护士鲨繁殖方式的定量描述。",
+        "migration_or_dormancy": "[待确认] 本轮真源笔记未给出迁徙或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮真源笔记未给出本种食性定量描述。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ginglymostoma_cirratum_true_spleen_white_pulp",
+          "name_zh": "真正独立脾脏与白髓 T/B 分区",
+          "name_en": "true spleen with white-pulp T/B zonation",
+          "description_zh": "成体脾脏有明确白髓：中央 T 区含 MHC-II 阳性 DC 网络，外围为 sIg+ B 细胞区。脾脏是最早次级淋巴器官。",
+          "value": "white pulp with MHC class II+ DC network and sIg+ B-cell zones",
+          "unit": "lymphoid_anatomy",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "ginglymostoma_cirratum_gc_like_follicles_myeloid_apc",
+          "name_zh": "脾滤泡 GC 样 B 细胞选育区与完整抗原呈递髓系 APC",
+          "name_en": "germinal-center-like splenic follicles and intact-antigen myeloid APCs",
+          "description_zh": "免疫后抗原进入脾滤泡，与中心细胞样 B 细胞及推定 Tfh 共定位；髓系 APC 表达 Irf4/Irf8/Batf3/Cd83。真正 FDC 迄今仅见于哺乳动物和鸟类。",
+          "value": "PE co-localizes with CXCR5high centrocyte-like B cells; true FDCs only in mammals and birds",
+          "unit": "splenic_microanatomy",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "ginglymostoma_cirratum_memory_over_8_years",
+          "name_zh": "超过 8 年的免疫记忆",
+          "name_en": "immunological memory lasting more than 8 years",
+          "description_zh": "初次免疫与成功回忆之间的间隔延长到超过 8 年，是当时非哺乳脊椎动物最长的免疫记忆记录。",
+          "value": ">8",
+          "unit": "years",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "软骨鱼，具独立脾脏与胸腺。成体脾脏白髓分区清楚：中央 T 区含 MHC-II 阳性 DC 网络，外围为 B 细胞区。骨髓与淋巴结是否完全缺如 [待确认]。",
+        "physiology_zh": "使用 RAG/Ig/TCR/MHC 成套适应性免疫。免疫后抗原进入脾滤泡，由髓系 APC 以非降解形式呈递完整抗原；可维持超过 8 年的回忆应答。胰腺也可形成 B 细胞滤泡。",
+        "cost_zh": "真正间充质 FDC 尚未出现，完整抗原滞留是否能达到哺乳动物 FDC 那种数月到数年尺度仍不清楚。参考基因组仅为 Scaffold 级，Contig N50 较低。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_024137785.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 4357855346,
+          "unit": "bp",
+          "note": "NCBI Datasets 该 TaxID 仅一条组装 GCA_024137785.1 / ASM2413778v1，Scaffold，Scaffold N50 40366410，Contig N50 55429，BioProject PRJNA732133，Texas A&M University，release 2022-06-30。无 RefSeq 配对，未返回染色体数。对应基因组论文 [待确认]。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Scaffold 级组装；Datasets 未返回 annotation_info。2024 年 IgNAR 论文写到 latest released genome data，但摘要未给出组装号。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7801/dataset_report",
+        "sources": [
+          "S5",
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_lab",
+        "generation_time_note": "[待确认] 本轮真源笔记未给出世代时间；脾脏免疫实验已在幼鲨与成鲨中完成。",
+        "sampling_difficulty": "medium",
+        "genetic_tools": "拥有脾脏单核转录组、RNAscope 与长间隔免疫回忆流程；参考基因组为 Scaffold 级。本体基因编辑本轮未核到 [待确认]。",
+        "ethics_or_permit": "IUCN VU；大型软骨鱼采样与饲养须遵循当地渔业、实验动物与受威胁物种规范。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S3",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Scyliorhinus canicula",
+          "common_zh": "小斑猫鲨",
+          "oz_ott": 1026500,
+          "oz_name": "Scyliorhinus canicula",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同纲软骨鱼，猫鲨科。",
+          "trait_absent_zh": "本轮未核到小斑猫鲨脾脏单细胞论文鉴定 FDC 样基质或 DC 样细胞。",
+          "difference_zh": "有染色体级参考基因组；胸腺、脾脏约 4 月龄出现，可对照护士鲨脾脏个体发生。",
+          "why_close_zh": "同纲脾脏发育与基因组对照。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Chiloscyllium plagiosum",
+          "common_zh": "斑竹鲨",
+          "oz_ott": 962561,
+          "oz_name": "Chiloscyllium plagiosum",
+          "oz_rank": "species",
+          "oz_note": "IUCN NT",
+          "relationship_zh": "同目须鲨近缘种。",
+          "trait_absent_zh": "不是本档案指定的脾脏单核转录组焦点种。",
+          "difference_zh": "同目近缘，本地库 IUCN NT。",
+          "why_close_zh": "同目近缘对照。",
+          "source_id": "S9",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Callorhinchus milii",
+          "common_zh": "澳洲象鲨",
+          "oz_ott": 550662,
+          "oz_name": "Callorhinchus milii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "软骨鱼全头类，与板鳃类护士鲨为软骨鱼两大支。",
+          "trait_absent_zh": "缺少经典 CD4 共受体及多数 CD4 谱系相关转录因子、细胞因子和受体。",
+          "difference_zh": "尽管存在多态 MHC-II，辅助 T 细胞模块不完整，可对照护士鲨较完整的有颌类免疫骨架。",
+          "why_close_zh": "软骨鱼 CD4 模块对照。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Petromyzon marinus",
+          "common_zh": "海七鳃鳗",
+          "oz_ott": 227494,
+          "oz_name": "Petromyzon marinus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "无颌脊椎动物，与有颌护士鲨在脊椎动物有颌/无颌分界两侧。",
+          "shared_trait_zh": "都具备适应性免疫淋巴细胞，但七鳃鳗无真正脾脏、无 RAG/Ig/TCR/MHC，改用 VLR；护士鲨有真脾脏白髓与有颌类成套受体。",
+          "independence_zh": "平行受体系统对照：VLR vs Ig/TCR。",
+          "source_id": "S4",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Gadus morhua",
+          "common_zh": "大西洋鳕",
+          "oz_ott": 114170,
+          "oz_name": "Gadus morhua",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "硬骨鱼，与软骨鱼护士鲨在有颌脊椎动物内部较早分岔。",
+          "shared_trait_zh": "都有脾脏和适应性免疫，但大西洋鳕天然丢失 MHC-II、CD4 与 invariant chain，护士鲨脾脏 T 区则保留 MHC-II 阳性 DC 网络。",
+          "independence_zh": "MHC-II 通路保留 vs 天然敲除。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "ginglymostoma-splenic-white-pulp-mhc2-dc",
+          "title_zh": "成体脾脏白髓含 MHC-II 阳性树突状细胞网络",
+          "genes_or_pathways": [
+            "MHC class II",
+            "splenic white pulp",
+            "sIg+ B cells"
+          ],
+          "summary_zh": "护士鲨成体脾脏有明确白髓：中央 T 区含 MHC-II 阳性 DC 网络和少量 Ig+ 分泌细胞，外围为 sIg+ B 细胞区。",
+          "evidence_type": "histology_and_immunohistochemistry",
+          "doi_or_url": "https://doi.org/10.1046/j.1365-3083.2002.01116.x",
+          "source_id": "S2",
+          "verbatim_quote": "In this study of nurse shark lymphoid tissue, we demonstrate that the adult spleen contains well-defined, highly vascularized white pulp (WP) areas, composed of a central T-cell zone containing a major histocompatibility complex (MHC) class II+ dendritic cell (DC) network and a small number of Ig+ secretory cells, surrounded by smaller zones of surface Ig+ (sIg+) B cells."
+        },
+        {
+          "mechanism_id": "ginglymostoma-gc-like-follicles-intact-antigen",
+          "title_zh": "脾滤泡具备生发中心进化基础并呈递完整抗原",
+          "genes_or_pathways": [
+            "CXCR5",
+            "AID",
+            "CXCR4",
+            "Irf4",
+            "Irf8",
+            "Batf3",
+            "Cd83"
+          ],
+          "summary_zh": "单核测序与 RNAscope 显示 PE 进入脾滤泡，与 CXCR5 高表达中心细胞样 B 细胞及推定 Tfh 共定位，外围为 Ki67+ AID+ CXCR4+ 中心母细胞样 B 细胞环。髓系 APC 表达 Irf4/Irf8/Batf3/Cd83。真正 FDC 迄今仅见于哺乳动物和鸟类。",
+          "evidence_type": "single_nucleus_rna_seq_and_rnascope",
+          "doi_or_url": "https://doi.org/10.1016/j.celrep.2023.112664",
+          "source_id": "S1",
+          "verbatim_quote": "We tracked PE to the splenic follicles where it co-localizes with CXCR5high centrocyte-like B cells and a population of putative T follicular helper (Tfh) cells, surrounded by a peripheral ring of Ki67+ AID+ CXCR4+ centroblast-like B cells."
+        },
+        {
+          "mechanism_id": "ginglymostoma-memory-over-8-years",
+          "title_zh": "初次免疫后超过 8 年仍可回忆应答",
+          "genes_or_pathways": [
+            "immunological memory"
+          ],
+          "summary_zh": "护士鲨初次免疫与成功回忆之间的间隔延长到超过 8 年，是当时非哺乳脊椎动物最长的免疫记忆记录。",
+          "evidence_type": "long_interval_recall_immunization",
+          "doi_or_url": "https://doi.org/10.1016/j.dci.2020.103674",
+          "source_id": "S3",
+          "verbatim_quote": "Herein, we extend the time between prime and successful recall to >8 years, the longest period for which immunological memory has been shown in any non-mammalian vertebrate."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "ginglymostoma-intact-antigen-apc-identity",
+          "question_zh": "[推测] 护士鲨脾滤泡中展示完整抗原的是髓系 DC 样细胞、Vsig4 阳性细胞，还是尚未识别的基质细胞？",
+          "why_tractable_zh": "Matz 2023 已有 PE 追踪与单核图谱。可用 RNAscope 把 PE 与 My1–My3 标记、基质标记同时定位，并与小斑猫鲨（OTT 1026500）、热带爪蟾（OTT 940184）对照。",
+          "negative_ott": 1026500,
+          "convergent_ott": 940184,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "ginglymostoma-cxcl13-white-pulp-initiation",
+          "question_zh": "[推测] 护士鲨脾脏白髓 B 细胞聚集是否同样由 CXCL13 启动？",
+          "why_tractable_zh": "小鼠脾白髓形成起始于 CXCL13（Neely & Flajnik 2015）。可在护士鲨脾脏个体发生切片上检测 CXCL13 与 B 细胞区出现的时序，并与小斑猫鲨对照。",
+          "negative_ott": 1026500,
+          "convergent_ott": 227494,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Matz H et al. (2023). Organized B cell sites in cartilaginous fishes reveal the evolutionary foundation of germinal centers. Cell Reports. PMID: 37342909.",
+          "url": "https://doi.org/10.1016/j.celrep.2023.112664"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Rumfelt LL et al. (2002). The development of primary and secondary lymphoid tissues in the nurse shark Ginglymostoma cirratum. Scandinavian Journal of Immunology. PMID: 12121433.",
+          "url": "https://doi.org/10.1046/j.1365-3083.2002.01116.x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Eve O et al. (2020). Proof of long-term immunological memory in cartilaginous fishes. Developmental & Comparative Immunology. PMID: 32165114.",
+          "url": "https://doi.org/10.1016/j.dci.2020.103674"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Hill TM et al. (2025). The unexpected role of nurse shark pancreas as a secondary lymphoid organ. Journal of Immunology. PMID: 40373270.",
+          "url": "https://doi.org/10.1093/jimmun/vkaf091"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Tang W et al. (2024). Characteristics and Genomic Localization of Nurse Shark (Ginglymostoma cirratum) IgNAR. International Journal of Molecular Sciences. PMID: 39684588.",
+          "url": "https://doi.org/10.3390/ijms252312879"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Bakke FK et al. (2022). Exploration of the Nurse Shark (Ginglymostoma cirratum) Plasma Immunoproteome Using High-Resolution LC-MS/MS. Frontiers in Immunology. PMID: 35734164.",
+          "url": "https://doi.org/10.3389/fimmu.2022.873390"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Neely HR, Flajnik MF. (2016). Annual Review of Cell and Developmental Biology. PMID: 27362646. A dedicated FDC derived from a vascular precursor is a recent evolutionary innovation.",
+          "url": "https://doi.org/10.1146/annurev-cellbio-111315-125306"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Ginglymostoma cirratum (TaxID 7801): GCA_024137785.1 (ASM2413778v1, Scaffold, 4,357,855,346 bp, PRJNA732133).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7801/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 841140, OTT 400227, IUCN VU; Orectolobiformes node 331723 age 149.085241; CHONDRICHTHYES node 278108 age 420.0) & GBIF Backbone usageKey 2417495.",
+          "url": "https://www.gbif.org/species/2417495"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Neely HR, Flajnik MF. (2015). Journal of Immunology. PMID: 25662995. Source notes: mouse splenic white pulp formation begins with CXCL13. Nurse-shark CXCL13 mechanism [待确认]. Verbatim abstract sentence not extracted in source notes.",
+          "url": "https://doi.org/10.4049/jimmunol.1401905"
+        }
+      ],
+      "pending_notes": [
+        "护士鲨参考组装 GCA_024137785.1 对应的基因组论文 [待确认]",
+        "本种是否完全缺乏骨髓与淋巴结 [待确认]",
+        "滤泡中展示完整抗原的具体 APC 身份，以及 CR/Fc 受体同源物 [待确认]",
+        "Ginglymostomatidae 节点 age 0.0 是否为占位 [待确认]",
+        "本种自然寿命与精确世代时间 [待确认]",
+        "Neely & Flajnik 2015 CXCL13 结论来自小鼠，护士鲨同源机制 [待确认]",
+        "真正间充质 FDC 迄今仅见于鸟类与哺乳动物"
+      ],
+      "source_file": "species/Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Elasmobranchii",
+        "Orectolobiformes",
+        "Ginglymostomatidae",
+        "Ginglymostoma",
+        "Ginglymostoma_cirratum"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "scyliorhinus-canicula",
+      "sci_name": "Scyliorhinus canicula",
+      "display_species": "Scyliorhinus canicula",
+      "common_zh": "小斑猫鲨",
+      "common_en": "Lesser-spotted catshark",
+      "kingdom_or_clade": "Animalia / Chordata / Elasmobranchii / Carcharhiniformes / Scyliorhinidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 7830,
+      "oz_ott": 1026500,
+      "oz_name": "Scyliorhinus canicula",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 1026500（leaf 841192，IUCN LC）。属 Scyliorhinus、科 Scyliorhinidae、目 Carcharhiniformes、纲 Elasmobranchii 在本地库均为 MISS。可挂靠最近已核上级：CHONDRICHTHYES OTT 278108 age 420.0；Gnathostomata OTT 278114 age 460.0。GBIF 纲名 Elasmobranchii；NCBI 纲名 Chondrichthyes。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "Local OneZoom has CHONDRICHTHYES node 278108 age 420.0 and Gnathostomata node 278114 age 460.0; Elasmobranchii, Carcharhiniformes, Scyliorhinidae and Scyliorhinus nodes MISS; species-level origin [待确认].",
+      "earth_periods": [
+        "silurian",
+        "devonian",
+        "quaternary"
+      ],
+      "habitat_biome": "水族箱成体与卵鞘胚胎已核验实拍；野生分布、水深与底质 [待确认]",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "半透明卵鞘里发育的卵生软骨鱼，配齐 31 条染色体级基因组；脾脏约 4 个月出现，但脾原基 Nkx2-5/Tlx1 与脾脏 DC/FDC 图谱仍待确认",
+      "documentary_story": "小斑猫鲨把下一代封进半透明卵鞘，蜷曲的橙色胚胎隔着鞘壁就能看见，附着丝把这枚卵鞘固定住。[S8] 成体细长、布满小黑斑，吻端有鼻须，是卵生软骨鱼里便于连续观察胚胎的小型代表。1993 年发育观察记录：胸腺、脾脏与 Leydig 器官约在 4 个月出现，epigonal 与肠相关淋巴髓样组织最晚分化。[S1] 这条时序让卵鞘胚胎成为追踪有颌类早期脾脏与造血器官出现顺序的窗口。可是本轮检索没有找到猫鲨脾原基 Nkx2-5/Tlx1 专项论文，脾脏 DC/FDC 单细胞图谱也未核到，这两项只能标待确认，不能写成已经阐明的发育机制。[S1] 免疫基因组一侧已经落地：全部 TCR 与 CD3 基因已被鉴定并做了多组织表达分析，同一基因组区域有三个 MHC IIβ 位点，还可诱导抗原特异单体 IgM 应答。[S2][S3][S4] 2024 年工作又把参考基因组、转录组与形态数据整合起来，讨论有颌类感觉器官演化。[S5] 桑格研究所 2021 年发布的参考组装达到染色体级，共 31 条染色体，为后续把胚胎时序接到基因组上准备了底图。[S6]",
+      "earth_context": "本地 OneZoom 无 Elasmobranchii、Carcharhiniformes、Scyliorhinidae 与 Scyliorhinus 节点。可挂靠的最近已核上级为 CHONDRICHTHYES（OTT 278108，age 420.0）与 Gnathostomata（OTT 278114，age 460.0）。物种级起源年代仍 [待确认]。现生个体见于水族箱饲养记录，野生分布 [待确认]。[S7][S8]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮核验文献未给出野生自然最大寿命。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮核验文献未给出精确世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "卵生；核验配图显示半透明卵鞘内胚胎与附着丝。卵鞘孵化时长与产卵季节 [待确认]。[S8]",
+        "migration_or_dormancy": "[待确认] 本轮核验笔记未给出洄游或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮核验笔记未给出食性定量记录。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "scyliorhinus_canicula_eggcase_embryo",
+          "name_zh": "半透明卵鞘内胚胎发育",
+          "name_en": "embryo development inside a translucent egg case",
+          "description_zh": "核验配图显示透明卵鞘内蜷曲的橙色胚胎与附着丝，使早期器官出现顺序可在体外连续观察。",
+          "value": "translucent egg case with visible embryo",
+          "unit": "reproductive_mode",
+          "quant_status": "measured",
+          "source_id": "S8",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "scyliorhinus_canicula_spleen_timing",
+          "name_zh": "脾脏约在发育第 4 个月出现",
+          "name_en": "spleen appears at about 4 months of development",
+          "description_zh": "1993 年发育观察记录胸腺、脾脏与 Leydig 器官约在 4 个月出现；脾原基 Nkx2-5/Tlx1 分子机制本轮未核到。",
+          "value": "thymus, spleen, and Leydig organ appear at 4 months",
+          "unit": "developmental_timing",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "细长小型猫鲨，体表小黑斑，吻端有鼻须；胚胎在半透明卵鞘内发育。淋巴髓样器官包括胸腺、脾脏、Leydig 器官、epigonal 与肠相关组织。",
+        "physiology_zh": "已鉴定全部 TCR 与 CD3 基因，同一基因组区域有三个 MHC IIβ 位点，并可诱导抗原特异单体 IgM 应答。脾脏 DC/FDC 细胞身份本轮未核到。",
+        "cost_zh": "卵鞘胚胎虽便于观察，但脾原基分子发育与脾脏单细胞图谱仍缺，限制了把它直接写成已解真脾脏发育模型。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S8"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_902713615.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 4220389930,
+          "unit": "bp",
+          "note": "Wellcome Sanger Institute 2021-01-28 发布的染色体级参考组装 sScyCan1.2（GCF_902713615.2 / GCA_902713615.2，31 条染色体，Scaffold N50 198790641，Contig N50 1862211，PRJEB35945）。RefSeq 注释 GCF_902713615.2-RS_2026_03（2026-03-17）：gene_counts total 29227，protein_coding 20575。",
+          "source_id": "S6"
+        },
+        "chromosome_number": "31",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Datasets 记录为 Chromosome 级；测序平台与组装软件细节本轮笔记未展开 [待确认]。备用单倍型 GCA_902713625.2。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7830/dataset_report",
+        "sources": [
+          "S5",
+          "S6"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "卵鞘胚胎可观察早期器官时序，但精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已有 31 条染色体级参考基因组、TCR/CD3 与 MHC IIβ 基因鉴定，以及感觉器官转录组整合。脾原基 Nkx2-5/Tlx1 功能实验与脾脏单细胞图谱 [待确认]。本体基因编辑流程 [待确认]。",
+        "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验取材仍须遵守软骨鱼伦理与当地采样许可；具体许可条款 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S5",
+          "S6"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同属板鳃类的近缘鲨，脾脏免疫组织学与单细胞证据更完整。",
+          "trait_absent_zh": "本轮未把护士鲨写成卵鞘胚胎脾原基模型；其参考组装为 Scaffold 级 GCA_024137785.1。",
+          "difference_zh": "成体脾有明确白髓与 MHC-II+ DC 网络，并有脾滤泡完整抗原与单核 RNA 测序证据，适合作为猫鲨脾脏细胞图谱的阳性对照。",
+          "why_close_zh": "同纲近缘、脾脏免疫证据最完整的阳性对照。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Callorhinchus milii",
+          "common_zh": "澳洲象鲨",
+          "oz_ott": 550662,
+          "oz_name": "Callorhinchus milii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "软骨鱼纲全头亚纲代表，与板鳃类猫鲨构成软骨鱼内部对照。",
+          "trait_absent_zh": "2014 基因组写明缺少经典 CD4 共受体及多数 CD4 谱系相关转录因子、细胞因子与受体。",
+          "difference_zh": "用来分开「有 MHC-II、辅助 T 模块文献更完整的猫鲨」与「缺失经典 CD4 模块的象鲨」。",
+          "why_close_zh": "软骨鱼内部免疫模块对照。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Scyliorhinus stellaris",
+          "common_zh": "大斑猫鲨",
+          "oz_ott": 901864,
+          "oz_name": "Scyliorhinus stellaris",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同属 Scyliorhinus 的近缘叶节点。",
+          "trait_absent_zh": "本轮未核其脾脏发育或免疫专题文献。",
+          "difference_zh": "提供同属形态与分布近缘基线，避免把小斑猫鲨的实验室便利直接外推到全属。",
+          "why_close_zh": "同属近缘对照。",
+          "source_id": "S7",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Petromyzon marinus",
+          "common_zh": "海七鳃鳗",
+          "oz_ott": 227494,
+          "oz_name": "Petromyzon marinus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "无颌类圆口纲代表，与有颌软骨鱼在有颌类起源前后分岔。",
+          "shared_trait_zh": "同为研究早期脊椎动物淋巴造血组织的模型：猫鲨已有可按时序出现的真脾脏，海七鳃鳗幼体造血见于 typhlosole 与后肾，并使用 VLR 而非 Ig/TCR。",
+          "independence_zh": "无颌类与有颌类独立演化出不同的适应性免疫受体与造血器官布局。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": "猫鲨脾原基 Nkx2-5/Tlx1 专项论文与脾脏 DC/FDC 单细胞图谱本轮未核到，远缘对照只选用本轮已核、且本批入库的海七鳃鳗。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "scyliorhinus-canicula-lymphomyeloid-timing",
+          "title_zh": "淋巴髓样器官出现时序：脾脏约在 4 个月出现",
+          "genes_or_pathways": [
+            "thymus",
+            "spleen",
+            "Leydig organ",
+            "epigonal",
+            "gut-associated lymphomyeloid tissue"
+          ],
+          "summary_zh": "1993 年发育观察记录胸腺、脾脏与 Leydig 器官约在 4 个月出现，epigonal 与肠相关淋巴髓样组织最晚分化。该文给出器官时序，未报告 Nkx2-5/Tlx1 脾原基分子机制。",
+          "evidence_type": "developmental_anatomy",
+          "doi_or_url": "https://doi.org/10.1016/s0145-305x(05)80006-0",
+          "source_id": "S1",
+          "verbatim_quote": "The thymus, spleen, and Leydig organ appears at 4 months while the epigonal and gut-associated lymphomyeloid tissues are the last tissues to differentiate."
+        },
+        {
+          "mechanism_id": "scyliorhinus-canicula-tcr-cd3",
+          "title_zh": "全部 TCR 与 CD3 基因鉴定及多组织表达",
+          "genes_or_pathways": [
+            "TCR",
+            "CD3"
+          ],
+          "summary_zh": "2017 年研究鉴定小斑猫鲨全部 TCR 与 CD3 基因，并在广泛组织中分析表达，为软骨鱼 T 细胞受体复合体演化提供本种直接证据。",
+          "evidence_type": "gene_characterization_and_expression",
+          "doi_or_url": "https://doi.org/10.1016/j.dci.2017.04.015",
+          "source_id": "S2",
+          "verbatim_quote": "In this study, we characterised all of the TCR and CD3 genes of small-spotted catshark (Scyliorhinus canicula) and analysed their expression in a broad range of tissues."
+        },
+        {
+          "mechanism_id": "scyliorhinus-canicula-mhc-iib-loci",
+          "title_zh": "同一基因组区域三个 MHC IIβ 位点",
+          "genes_or_pathways": [
+            "MHC IIβ"
+          ],
+          "summary_zh": "2023 年在小斑猫鲨同一基因组区域鉴定三个 MHC IIβ 位点，且均在不同组织中表达。",
+          "evidence_type": "mhc_locus_characterization",
+          "doi_or_url": "https://doi.org/10.1038/s41598-023-30876-6",
+          "source_id": "S3",
+          "verbatim_quote": "We identified three MHC IIβ loci within the same genomic region, all of which are expressed in different tissues."
+        },
+        {
+          "mechanism_id": "scyliorhinus-canicula-monomeric-igm",
+          "title_zh": "可诱导抗原特异单体 IgM 应答",
+          "genes_or_pathways": [
+            "IgM"
+          ],
+          "summary_zh": "2013 年实验表明小斑猫鲨可产生抗原特异单体 IgM 应答，轮廓与此前护士鲨报道相近。",
+          "evidence_type": "humoral_immunization",
+          "doi_or_url": "https://doi.org/10.1016/j.fsi.2013.01.025",
+          "source_id": "S4",
+          "verbatim_quote": "We show that an antigen-specific monomeric IgM response, with a profile similar to that described previously for nurse sharks, can be raised in small-spotted catshark."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "scyliorhinus-canicula-spleen-anlage-nkx-tlx",
+          "question_zh": "[推测] 卵鞘胚胎脾原基是否表达并依赖脊椎动物 Nkx2-5/Tlx1 网络？本轮专项论文检索为 0。",
+          "why_tractable_zh": "已有 31 条染色体级基因组与可观察卵鞘胚胎；可与热带爪蟾 RPSA 无脾模型（OTT 940184）对照 patterning 基因，但必须先补原位或功能实验。",
+          "negative_ott": 940184,
+          "convergent_ott": 227494,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "scyliorhinus-canicula-spleen-dc-fdc-atlas",
+          "question_zh": "[推测] 猫鲨脾脏是否存在可与护士鲨对照的 DC 样 APC，或能展示完整抗原的滤泡细胞？",
+          "why_tractable_zh": "护士鲨（OTT 400227）已有白髓 MHC-II+ DC 网络与脾滤泡单细胞证据；猫鲨染色体级基因组已就绪，缺的是平行脾脏单细胞与原位杂交。",
+          "negative_ott": 400227,
+          "convergent_ott": 550662,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Lloyd-Evans P (1993). Development of the lymphomyeloid system in the dogfish, Scyliorhinus canicula. Developmental and Comparative Immunology. PMID: 8299849.",
+          "url": "https://doi.org/10.1016/s0145-305x(05)80006-0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Pettinello R et al. (2017). Evolutionary history of the T cell receptor complex as revealed by small-spotted catshark (Scyliorhinus canicula). Developmental and Comparative Immunology. PMID: 28433528.",
+          "url": "https://doi.org/10.1016/j.dci.2017.04.015"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Gaigher A et al. (2023). Extensive MHC class IIβ diversity across multiple loci in the small-spotted catshark (Scyliorhinus canicula). Scientific Reports. PMID: 36882519.",
+          "url": "https://doi.org/10.1038/s41598-023-30876-6"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Crouch K et al. (2013). Humoral immune response of the small-spotted catshark, Scyliorhinus canicula. Fish and Shellfish Immunology. PMID: 23439398.",
+          "url": "https://doi.org/10.1016/j.fsi.2013.01.025"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Mayeur H et al. (2024). The Sensory Shark: High-quality Morphological, Genomic and Transcriptomic Data for the Small-spotted Catshark Scyliorhinus Canicula Reveal the Molecular Bases of Sensory Organ Evolution in Jawed Vertebrates. Molecular Biology and Evolution. PMID: 39657112.",
+          "url": "https://doi.org/10.1093/molbev/msae246"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Scyliorhinus canicula (TaxID 7830): GCF_902713615.2 (sScyCan1.2, Chromosome, 31 chromosomes, 4,220,389,930 bp, Scaffold N50 198,790,641, PRJEB35945, Wellcome Sanger Institute).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7830/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 841192, OTT 1026500, IUCN LC; CHONDRICHTHYES node 278108 age 420.0; Gnathostomata node 278114 age 460.0) & GBIF Backbone usageKey 2418684.",
+          "url": "https://www.gbif.org/species/2418684"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "Wikimedia Commons verified 960px images A4 (2026-12-23 HEAD 200): File:Ecomare - hondshaai (hondshaai-zeeaquarium-1108-sd).jpg and File:Ecomare - hondshaai in eikapsel (hondshaai-in-eikapsel-sdw).jpg.",
+          "url": "https://commons.wikimedia.org/wiki/File:Ecomare_-_hondshaai_(hondshaai-zeeaquarium-1108-sd).jpg"
+        }
+      ],
+      "pending_notes": [
+        "猫鲨脾原基 Nkx2-5/Tlx1 表达或功能论文 [待确认]",
+        "小斑猫鲨脾脏 DC/FDC 单细胞图谱 [待确认]",
+        "野生自然最大寿命、世代时间与完整地理分布 [待确认]",
+        "种级精确起源年代与倍性 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Elasmobranchii",
+        "Carcharhiniformes",
+        "Scyliorhinidae",
+        "Scyliorhinus",
+        "Scyliorhinus_canicula"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "callorhinchus-milii",
+      "sci_name": "Callorhinchus milii",
+      "display_species": "Callorhinchus milii",
+      "common_zh": "澳洲象鲨",
+      "common_en": "elephantfish, Ghost shark",
+      "kingdom_or_clade": "Animalia / Chordata / Holocephali / Chimaeriformes / Callorhinchidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7868,
+      "oz_ott": 550662,
+      "oz_name": "Callorhinchus milii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 550662（leaf 840899，IUCN LC）。属 Callorhinchus 与目 Chimaeriformes 本地 MISS。科 Callorhinchidae OTT 550645 age null；纲 Holocephali OTT 550652 age 170.0；CHONDRICHTHYES OTT 278108 age 420.0。GBIF 纲名 Holocephali；NCBI 纲名 Chondrichthyes，Holocephali 为亚纲。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "Holocephali node 550652 age 170.0; Callorhinchidae node 550645 age null; Chimaeriformes and Callorhinchus nodes MISS; species-level origin [待确认].",
+      "earth_periods": [
+        "jurassic",
+        "quaternary"
+      ],
+      "habitat_biome": "水族箱活体与海滩卵鞘已核验实拍；完整地理分布与水深 [待确认]",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "全头亚纲慢演化基因组代表：缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II",
+      "documentary_story": "澳洲象鲨又称鬼鲨，是软骨鱼纲全头亚纲代表。活体最醒目的是锄状吻、银白体侧深色斑和歪尾，繁殖时留下黑色宽扁、边缘波状的卵鞘。[S6] 2014 年 Nature 报告其全基因组，并把它写成已知演化最慢的脊椎动物基因组之一，使它成为有颌类比较基因组的慢演化标尺。[S1][S4] 同一篇论文对免疫的原话必须照录：软骨鱼适应性免疫缺少经典 CD4 共受体，以及多数与 CD4 谱系相关的转录因子、细胞因子和细胞因子受体，尽管存在多态 MHC II。[S1] 这就是本档案所说的缺失部分经典辅助 T 细胞基因模块，用来界定人类适应性免疫还剩下哪些必需零件。RAG、Ig、TCR 是否构成与人类一一对应的完整骨架，本轮象鲨摘要未逐项核到，不能写成已核事实。[S1] 2018 年再分析又指出软骨鱼能够产生与哺乳动物相当的一系列 CD4+ T 细胞亚群，但实验主体是小斑猫鲨，象鲨部分只是基因组再分析。[S2] 2012 年全长 cDNA 已覆盖包括脾脏在内的六个组织。近五年未见新的象鲨脾脏或辅助 T 细胞专题一手论文，脾脏 DC 鉴定仍待确认。[S1][S3]",
+      "earth_context": "本地 OneZoom 纲节点 Holocephali（OTT 550652）age 170.0，科 Callorhinchidae age null，目与属节点 MISS。物种级起源年代仍 [待确认]。核验影像包括水族馆活体与海滩卵鞘，完整野生分布 [待确认]。[S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮核验文献未给出野生自然最大寿命。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮核验文献未给出精确世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "卵生；核验第二图为海滩黑色宽扁卵鞘。产卵季节与孵化时长 [待确认]。[S6]",
+        "migration_or_dormancy": "[待确认] 本轮核验笔记未给出洄游或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮核验笔记未给出食性定量记录。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "callorhinchus_milii_slow_genome",
+          "name_zh": "已知演化最慢的脊椎动物基因组之一",
+          "name_en": "one of the slowest-evolving vertebrate genomes known",
+          "description_zh": "2014 年 Nature 全基因组分析将象鲨写成已知演化最慢的脊椎动物基因组之一。",
+          "value": "slowest-evolving vertebrate genome among those then analysed",
+          "unit": "genome_evolutionary_rate",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "callorhinchus_milii_missing_canonical_cd4_module",
+          "name_zh": "缺少经典 CD4 共受体及多数相关辅助模块",
+          "name_en": "lacks canonical CD4 co-receptor and most related helper-lineage modules",
+          "description_zh": "2014 原文写明软骨鱼适应性免疫缺少经典 CD4 共受体及多数 CD4 谱系相关转录因子、细胞因子与受体，尽管存在多态 MHC II。",
+          "value": "canonical CD4 co-receptor and most CD4-lineage TFs/cytokines/receptors missing; polymorphic MHC II present",
+          "unit": "immune_gene_module",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "全头亚纲软骨鱼，锄状吻、银白体侧深色斑、背鳍与歪尾；卵生，卵鞘黑色宽扁、边缘波状。2012 年转录组取样组织包括脾脏。",
+        "physiology_zh": "按 2014 原文，软骨鱼适应性免疫缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II。2018 再分析认为软骨鱼能够产生多样 CD4+ T 细胞亚群相关程序。脾脏 DC/FDC 身份本轮未核到。",
+        "cost_zh": "当前参考组装为 Scaffold 级并带 contaminated 警告；近五年缺少脾脏与辅助 T 细胞专题一手跟进，限制了把基因组结论直接写成活体细胞机制。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S6"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_018977255.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 991519186,
+          "unit": "bp",
+          "note": "IMCB A*STAR Singapore 2021-06-21 发布的参考组装 IMCB_Cmil_1.0（GCF_018977255.1 / GCA_018977255.1，Scaffold，Scaffold N50 69331348，Contig N50 1626615，PRJNA575613）。Datasets atypical=true，warning contaminated。染色体数未返回。2014 Nature 对应历史组装 GCA_000165045.2。",
+          "source_id": "S5"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "当前参考组装为 Scaffold 级；2014 论文使用历史组装 Callorhinchus_milii-6.1.3（GCA_000165045.2）。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7868/dataset_report",
+        "sources": [
+          "S1",
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]；水族馆可见饲养个体。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已有 2014 全基因组、2021 Scaffold 级参考组装、含脾脏的全长 cDNA 与免疫基因注释。脾脏单细胞与辅助 T 细胞活体分型 [待确认]。本体基因编辑流程 [待确认]。",
+        "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验取材仍须遵守软骨鱼伦理与当地采样许可；具体许可条款 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S3",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Scyliorhinus canicula",
+          "common_zh": "小斑猫鲨",
+          "oz_ott": 1026500,
+          "oz_name": "Scyliorhinus canicula",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "软骨鱼板鳃类近缘，2018 辅助/调节 T 细胞转录组实验主体。",
+          "trait_absent_zh": "已鉴定全部 TCR 与 CD3 基因，并有多位点 MHC IIβ；不是全头亚纲慢演化基因组代表。",
+          "difference_zh": "用来对照象鲨缺失经典 CD4 模块的结论，并承接 2018 年软骨鱼 CD4+ 亚群再分析。",
+          "why_close_zh": "软骨鱼内部免疫基因对照。",
+          "source_id": "S2",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "板鳃类近缘鲨，脾脏组织学与单细胞证据更完整。",
+          "trait_absent_zh": "本轮未把护士鲨写成缺失经典 CD4 模块的代表。",
+          "difference_zh": "成体脾有 MHC-II+ DC 网络；象鲨脾 APC/DC 本轮未核到，适合作为脾脏细胞对照。",
+          "why_close_zh": "软骨鱼脾脏 APC 证据对照。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Callorhinchus capensis",
+          "common_zh": "南非象鲨",
+          "oz_ott": 776015,
+          "oz_name": "Callorhinchus capensis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属 Callorhinchus 的近缘叶节点。",
+          "trait_absent_zh": "本轮未核其基因组或免疫专题文献。",
+          "difference_zh": "提供同属近缘基线，避免把澳洲象鲨的慢演化与 CD4 模块结论直接外推到全属。",
+          "why_close_zh": "同属近缘对照。",
+          "source_id": "S6",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Gadus morhua",
+          "common_zh": "大西洋鳕",
+          "oz_ott": 114170,
+          "oz_name": "Gadus morhua",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "辐鳍鱼纲鳕科，与软骨鱼象鲨在硬骨鱼—软骨鱼分岔后独立演化。",
+          "shared_trait_zh": "同为适应性免疫模块天然缺失对照：象鲨按 2014 原文缺少经典 CD4 共受体但仍有多态 MHC II；大西洋鳕则丢失 MHC II、CD4 与 Ii。",
+          "independence_zh": "软骨鱼与硬骨鱼分别走出「有 MHC-II 无经典 CD4」和「MHC-II 与 CD4 一起丢失」两种天然敲除。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": "象鲨 RAG/Ig/TCR 完整骨架与脾脏 DC/FDC 本轮未核到；远缘对照选用本批入库、且已核 MHC II/CD4 丢失的大西洋鳕。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "callorhinchus-milii-genome-2014",
+          "title_zh": "象鲨全基因组分析奠定慢演化软骨鱼参考",
+          "genes_or_pathways": [
+            "Callorhinchus milii whole genome"
+          ],
+          "summary_zh": "2014 年 Nature 报告象鲨全基因组分析，为有颌类比较基因组提供全头亚纲参考。调研笔记据此将其写成已知演化最慢的脊椎动物基因组之一。",
+          "evidence_type": "whole_genome_analysis",
+          "doi_or_url": "https://doi.org/10.1038/nature12826",
+          "source_id": "S1",
+          "verbatim_quote": "Here we report the whole-genome analysis of a cartilaginous fish, the elephant shark (Callorhinchus milii)."
+        },
+        {
+          "mechanism_id": "callorhinchus-milii-missing-canonical-cd4-module",
+          "title_zh": "软骨鱼缺少经典 CD4 共受体及多数相关辅助模块",
+          "genes_or_pathways": [
+            "CD4",
+            "MHC class II",
+            "CD4-lineage transcription factors",
+            "cytokines",
+            "cytokine receptors"
+          ],
+          "summary_zh": "2014 原文写明软骨鱼适应性免疫缺少经典 CD4 共受体及多数 CD4 谱系相关转录因子、细胞因子与受体，尽管存在多态 MHC II。不得外推为缺少全部辅助 T 细胞或缺少 RAG/Ig/TCR。",
+          "evidence_type": "comparative_immunogenomics",
+          "doi_or_url": "https://doi.org/10.1038/nature12826",
+          "source_id": "S1",
+          "verbatim_quote": "Furthermore, the adaptive immune system of cartilaginous fishes is unusual: it lacks the canonical CD4 co-receptor and most transcription factors, cytokines and cytokine receptors related to the CD4 lineage, despite the presence of polymorphic major histocompatibility complex class II molecules."
+        },
+        {
+          "mechanism_id": "callorhinchus-milii-cd4-subset-transcriptomes",
+          "title_zh": "软骨鱼转录组支持多样 CD4+ T 细胞亚群能力",
+          "genes_or_pathways": [
+            "CD4+ T cell subsets",
+            "helper T cells",
+            "regulatory T cells"
+          ],
+          "summary_zh": "2018 年系统转录组分析认为软骨鱼能够产生与哺乳动物相当的一系列 CD4+ T 细胞亚群。实验主体是小斑猫鲨，象鲨部分是对已发表基因组的再分析。",
+          "evidence_type": "phylotranscriptomics",
+          "doi_or_url": "https://doi.org/10.1186/s12862-018-1290-2",
+          "source_id": "S2",
+          "verbatim_quote": "Our analyses reveal that cartilaginous fishes are capable of producing a range of CD4+ T cell subsets comparable to that of mammals."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "callorhinchus-milii-mhc2-apc-without-canonical-cd4",
+          "question_zh": "[推测] 缺少经典 CD4 共受体及多数相关辅助模块后，象鲨 MHC-II+ APC 如何启动辅助应答？",
+          "why_tractable_zh": "可与小斑猫鲨（OTT 1026500，TCR/MHC 文献更完整）和大西洋鳕（OTT 114170，MHC II 与 CD4 一起丢失）对照；象鲨脾脏 DC 鉴定仍缺。",
+          "negative_ott": 1026500,
+          "convergent_ott": 114170,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "callorhinchus-milii-live-cd4-subsets",
+          "question_zh": "[推测] 2018 转录组所说的 CD4+ 亚群能力，在象鲨活体脾脏里对应哪些细胞？",
+          "why_tractable_zh": "已有含脾脏的 cDNA 与参考基因组；缺的是象鲨脾脏单细胞或蛋白水平分型，不能把猫鲨实验直接写成象鲨活体事实。",
+          "negative_ott": 400227,
+          "convergent_ott": 114170,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Venkatesh B et al. (2014). Elephant shark genome provides unique insights into gnathostome evolution. Nature. PMID: 24402279.",
+          "url": "https://doi.org/10.1038/nature12826"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Redmond AK et al. (2018). Phylotranscriptomics suggests the jawed vertebrate ancestor could generate diverse helper and regulatory T cell subsets. BMC Evolutionary Biology. PMID: 30442091.",
+          "url": "https://doi.org/10.1186/s12862-018-1290-2"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Tan YY et al. (2012). Sequencing and analysis of full-length cDNAs, 5'-ESTs and 3'-ESTs from a cartilaginous fish, the elephant shark (Callorhinchus milii). PLoS One. PMID: 23056606.",
+          "url": "https://doi.org/10.1371/journal.pone.0047174"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Worker C notes 2026-12-23: Venkatesh 2014 reports the elephant shark genome as one of the slowest-evolving vertebrate genomes known. PMID: 24402279.",
+          "url": "https://doi.org/10.1038/nature12826"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Callorhinchus milii (TaxID 7868): GCF_018977255.1 (IMCB_Cmil_1.0, Scaffold, 991,519,186 bp, Scaffold N50 69,331,348, PRJNA575613, atypical/contaminated) & historical GCA_000165045.2.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7868/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 840899, OTT 550662, IUCN LC; Holocephali node 550652 age 170.0; Callorhinchidae node 550645 age null) & GBIF Backbone usageKey 2417418; Wikimedia Commons A5 960px images HEAD 200.",
+          "url": "https://www.gbif.org/species/2417418"
+        }
+      ],
+      "pending_notes": [
+        "象鲨 RAG/Ig/TCR 与人类同源骨架的逐项核验 [待确认]",
+        "象鲨脾脏 DC/FDC 专职鉴定 [待确认]",
+        "2022–2026 年脾脏或辅助 T 细胞专题一手论文 [待确认]",
+        "当前参考组装染色体数、污染警告对免疫基因注释的影响 [待确认]",
+        "野生自然最大寿命、世代时间、完整地理分布、种级起源年代与倍性 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/Callorhinchus/Callorhinchus_milii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Holocephali",
+        "Chimaeriformes",
+        "Callorhinchidae",
+        "Callorhinchus",
+        "Callorhinchus_milii"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/Callorhinchus/Callorhinchus_milii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "xenopus-tropicalis",
+      "sci_name": "Xenopus tropicalis",
+      "display_species": "Xenopus tropicalis",
+      "common_zh": "热带爪蟾",
+      "common_en": "Tropical Clawed Frog",
+      "kingdom_or_clade": "Animalia / Chordata / Amphibia / Anura / Pipidae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Silurana tropicalis"
+      ],
+      "ncbi_taxid": 8364,
+      "oz_ott": 940184,
+      "oz_name": "Xenopus tropicalis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 940184（leaf 877685，IUCN LC）。属 Xenopus 本地 MISS。科 Pipidae OTT 465087 age null；目 Anura OTT 991547 age null；纲 Amphibia OTT 544595 age 310.0。另有 node Silurana OTT 940175。近缘叶 Xenopus laevis OTT 465096。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S11",
+      "origin_quote": "Amphibia node 544595 age 310.0; Anura node 991547 and Pipidae node 465087 age null; Xenopus genus node MISS; species-level origin [待确认].",
+      "earth_periods": [
+        "carboniferous",
+        "quaternary"
+      ],
+      "habitat_biome": "馆藏标本标签记录塞拉利昂；完整地理分布与栖息水体 [待确认]",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "人类孤立性先天无脾症的活体模型：敲低 rpsa 破坏 pre-rRNA 加工并复现脾脏缺失；XL 细胞实证来自姊妹种非洲爪蟾",
+      "documentary_story": "热带爪蟾是负子蟾科的小型全水栖蛙，也是人类孤立性先天无脾症最直接的活体功能模型。它与非洲爪蟾是姊妹种，当前参考基因组有 10 条染色体。[S8] 2018 年 Development 论文写明，RPSA 为这种蛙的正常脾脏发育所必需；早期胚胎敲低 Rpsa 会破坏 pre-rRNA 加工与核糖体生物发生，并损害脾原基中 nkx2-5、bapx1 与 pod1 的表达，从而给出第一个 RPSA 介导无脾的动物模型。[S1] 人类一侧，RPSA 单倍剂量不足导致出生时无脾，患者易发生危及生命的细菌感染；同一发育网还连着 NKX2-5、NKX2-3，以及 SF-1 对 TLX1 的反式激活。人类 ICA 以 TLX1 编码突变为主因的证据本轮未核到。[S3][S4][S5][S6][S7] 脾脏 XL 双功能细胞是另一条必须换物种来写的线索：单一细胞兼具 cDC 与 FDC 样属性，能把完整抗原展示给 B 细胞，但实证来自姊妹种非洲爪蟾；2026 年跟进显示抗原约第 30 天消失，尚非哺乳动物式长期抗原库。[S9][S10] 热带爪蟾是否同样具备 XL 细胞，本轮仍待确认。",
+      "earth_context": "本地 OneZoom 纲节点 Amphibia（OTT 544595）age 310.0；目 Anura 与科 Pipidae age null；属 Xenopus 本地 MISS。物种级起源年代仍 [待确认]。馆藏标本记录塞拉利昂 1969 年采集，完整分布 [待确认]。[S11]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮核验文献未给出野生自然最大寿命。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮核验文献未给出精确世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "体外受精的实验室爪蟾；精确自然繁殖参数 [待确认]。[S1]",
+        "migration_or_dormancy": "[待确认] 本轮核验笔记未给出迁移或休眠参数。",
+        "diet_or_nutrition": "[待确认] 本轮核验笔记未给出食性定量记录。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "xenopus_tropicalis_rpsa_asplenia_model",
+          "name_zh": "RPSA 敲低特异性复现脾脏缺失",
+          "name_en": "Rpsa knockdown specifically reproduces asplenia",
+          "description_zh": "早期胚胎敲低 Rpsa 破坏 pre-rRNA 加工与核糖体生物发生，并损害脾原基 nkx2-5、bapx1、pod1 表达，构成第一个 RPSA 介导无脾动物模型。",
+          "value": "Rpsa depletion disrupts pre-rRNA processing and spleen anlage patterning",
+          "unit": "developmental_phenotype",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "xenopus_tropicalis_xl_cells_sister_species",
+          "name_zh": "XL 双功能细胞实证来自姊妹种非洲爪蟾",
+          "name_en": "XL dual-duty cells documented in sister species Xenopus laevis",
+          "description_zh": "非洲爪蟾脾中单一 DC 兼具 cDC 与 FDC 属性并展示天然抗原；2026 年显示抗原约第 30 天消失。热带爪蟾是否同样具备 [待确认]。",
+          "value": "native antigen displayed, lost by about day 30 in X. laevis",
+          "unit": "antigen_retention",
+          "quant_status": "measured",
+          "source_id": "S10",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型全水栖负子蟾科蛙，扁头、侧位眼、后肢黑爪。脾脏是本档案的核心器官；馆藏标本与活体图均已核验。",
+        "physiology_zh": "RPSA 维持 pre-rRNA 加工与脾原基 patterning。人类 ICA 连着 RPSA、NKX2-5、NKX2-3 与 SF-1–TLX1 通路。XL 细胞把完整抗原展示给 B 细胞的证据来自非洲爪蟾，且抗原滞留短于哺乳动物 FDC。",
+        "cost_zh": "无脾表型会失去脾脏过滤与淋巴功能；人类 ICA 患者易发生危及生命的细菌感染。把非洲爪蟾 XL 细胞直接写成热带爪蟾事实会造成物种错配。",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S9",
+          "S10"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000004195.4",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1451283599,
+          "unit": "bp",
+          "note": "University of California, Berkeley 2019-11-14 发布的染色体级参考组装 UCB_Xtro_10.0（GCF_000004195.4 / GCA_000004195.4，xenTro10，10 条染色体，Scaffold N50 153961319，Contig N50 14634335，PRJNA577946）。RefSeq 注释 GCF_000004195.4-RS_2026_09（2026-09-22）。",
+          "source_id": "S8"
+        },
+        "chromosome_number": "10",
+        "ploidy": "[待确认]",
+        "sequencing_note": "2010 年 Science 发表草稿基因组；当前最佳参考为 2019 年染色体级组装 UCB_Xtro_10.0。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8364/dataset_report",
+        "sources": [
+          "S2",
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "实验室爪蟾可做早期胚胎敲低；精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "已有染色体级参考基因组、早期胚胎 Rpsa 敲低与脾原基基因表达读出。热带爪蟾 XL 细胞鉴定 [待确认]。",
+        "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验须遵守两栖类伦理与当地许可；具体条款 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Xenopus laevis",
+          "common_zh": "非洲爪蟾",
+          "oz_ott": 465096,
+          "oz_name": "Xenopus laevis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属 Xenopus 的姊妹种，XL 细胞一手实验种。",
+          "trait_absent_zh": "本轮未把非洲爪蟾写成 RPSA 无脾模型；它是 XL 细胞实证种。",
+          "difference_zh": "2018/2026 XL 论文实验主体是非洲爪蟾。该种不在本批 29 种内，无完整档案。",
+          "why_close_zh": "同属近缘，用来防止把 XL 细胞错写到热带爪蟾。",
+          "source_id": "S10",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Phyllobates terribilis",
+          "common_zh": "金色箭毒蛙",
+          "oz_ott": 451900,
+          "oz_name": "Phyllobates terribilis",
+          "oz_rank": "species",
+          "oz_note": "IUCN EN",
+          "relationship_zh": "同属无尾目的本库已有两栖档案。",
+          "trait_absent_zh": "不是 RPSA 无脾模型，也不是 XL 细胞实证种。",
+          "difference_zh": "提供同目、本库已上线的两栖对照，避免把爪蟾实验室便利外推到全部无尾类。",
+          "why_close_zh": "同目本库已有完整档案的阴性对照。",
+          "source_id": "S11",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Xenopus borealis",
+          "common_zh": "北方爪蟾",
+          "oz_ott": 465091,
+          "oz_name": "Xenopus borealis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同属 Xenopus 的近缘叶节点。",
+          "trait_absent_zh": "本轮未核其脾脏或 ICA 专题文献。",
+          "difference_zh": "提供同属近缘基线。",
+          "why_close_zh": "同属近缘对照。",
+          "source_id": "S11",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Danio rerio",
+          "common_zh": "斑马鱼",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "辐鳍鱼纲，与两栖类热带爪蟾在四足动物起源前后分岔。",
+          "shared_trait_zh": "同为脾脏发育遗传模型：热带爪蟾 RPSA 敲低复现无脾；斑马鱼 tlx1 突变也可造成先天无脾。",
+          "independence_zh": "硬骨鱼与两栖类分别用不同基因扰动得到无脾表型。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Homo sapiens",
+          "common_zh": "人类",
+          "oz_ott": 770315,
+          "oz_name": "Homo sapiens",
+          "oz_rank": "species",
+          "oz_note": "本地 iucn 表无行",
+          "relationship_zh": "哺乳纲灵长类，ICA 临床终点。",
+          "shared_trait_zh": "热带爪蟾 RPSA 模型直接对应人类 ICA：出生时无脾，患者易发生危及生命的细菌感染。",
+          "independence_zh": "人类临床遗传学与爪蟾胚胎功能实验从两端闭合同一基因。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": "XL 细胞实证种非洲爪蟾不在 29 种内；斑马鱼与人类亦无本库完整档案。金色箭毒蛙为本库已有两栖档案。",
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "xenopus-tropicalis-rpsa-spleen",
+          "title_zh": "RPSA 为热带爪蟾脾形成所必需",
+          "genes_or_pathways": [
+            "RPSA",
+            "Rpsa",
+            "pre-rRNA processing",
+            "nkx2-5",
+            "bapx1",
+            "pod1"
+          ],
+          "summary_zh": "2018 年 Development 论文证明 RPSA 为 Xenopus tropicalis 正常脾发育所必需；早期胚胎敲低 Rpsa 破坏 pre-rRNA 加工与核糖体生物发生，并损害脾原基 nkx2-5、bapx1、pod1 表达。",
+          "evidence_type": "embryonic_knockdown_and_in_situ",
+          "doi_or_url": "https://doi.org/10.1242/dev.166181",
+          "source_id": "S1",
+          "verbatim_quote": "Here we reveal that RPSA is required for normal spleen development in the frog, Xenopus tropicalis Depletion of Rpsa in early embryonic development disrupts pre-rRNA processing and ribosome biogenesis, and impairs expression of the key spleen patterning genes nkx2-5, bapx1 and pod1 in the spleen anlage."
+        },
+        {
+          "mechanism_id": "homo-sapiens-rpsa-ica",
+          "title_zh": "人类 RPSA 单倍剂量不足导致孤立性先天无脾",
+          "genes_or_pathways": [
+            "RPSA"
+          ],
+          "summary_zh": "2013 年 Science 将人类 ICA 定义为出生时无脾且无其他发育缺陷，并指出患者易发生危及生命的细菌感染；该文把病因落到 RPSA 单倍剂量不足。",
+          "evidence_type": "human_genetics",
+          "doi_or_url": "https://doi.org/10.1126/science.1234864",
+          "source_id": "S3",
+          "verbatim_quote": "Isolated congenital asplenia (ICA) is characterized by the absence of a spleen at birth in individuals with no other developmental defects."
+        },
+        {
+          "mechanism_id": "xenopus-laevis-xl-dual-duty-dc",
+          "title_zh": "非洲爪蟾单一 DC 兼具 cDC 与 FDC 属性",
+          "genes_or_pathways": [
+            "MHC class II",
+            "native antigen display",
+            "XL cells"
+          ],
+          "summary_zh": "2018 年论文证明爪蟾中单一类型 DC 兼具 cDC 与 FDC 属性。后续一手文献把实验种明确写为 Xenopus laevis。不得把该机制直接写成热带爪蟾本种事实。",
+          "evidence_type": "cellular_immunology",
+          "doi_or_url": "https://doi.org/10.1002/eji.201747260",
+          "source_id": "S9",
+          "verbatim_quote": "We demonstrate that in Xenopus, an amphibian in which immunoglobulin CSR and SHM occur without GC formation, a single type of DC has properties of both cDC and FDC, including high expression of MHC class II for the former and display of native antigen at the cell surface for the latter."
+        },
+        {
+          "mechanism_id": "xenopus-laevis-xl-not-long-term-depot",
+          "title_zh": "非洲爪蟾 XL 细胞展示天然抗原，但不作为长期抗原库",
+          "genes_or_pathways": [
+            "XL cells",
+            "MHC class II",
+            "native antigen"
+          ],
+          "summary_zh": "2026 年论文写明 XL 细胞是 Xenopus laevis 脾 B 滤泡中的 MHC-II hi、带 Ig、免疫后携带天然抗原的细胞。作者结论是它们在体液应答中充当 APC，但不作为维持记忆 B 细胞的抗原库；抗原约第 30 天消失。",
+          "evidence_type": "antigen_retention_assay",
+          "doi_or_url": "https://doi.org/10.1016/j.molimm.2025.11.008",
+          "source_id": "S10",
+          "verbatim_quote": "XL cells are class IIhi, Ig-bearing cells found in splenic B cell follicles of the amphibian Xenopus laevis, bearing native antigen after immunization."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "xenopus-tropicalis-xl-cells-unconfirmed",
+          "question_zh": "[推测] 热带爪蟾脾是否具有与非洲爪蟾相同的 XL 双功能细胞，以及抗原滞留是否同样约在第 30 天消失？",
+          "why_tractable_zh": "热带爪蟾已有染色体级基因组与脾发育功能实验；只需把非洲爪蟾（OTT 465096）的 MHC-II / 天然抗原展示与滞留测定平行做到本种。",
+          "negative_ott": 465096,
+          "convergent_ott": 1005914,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "xenopus-tropicalis-ica-apc-versus-igm-memory",
+          "question_zh": "[推测] 人 ICA 或热带爪蟾 RPSA 无脾后，荚膜菌易感性有多少来自脾 APC 网络，多少来自 IgM 记忆 B 细胞？",
+          "why_tractable_zh": "已有热带爪蟾 RPSA 无脾模型与人类 ICA 遗传学；人脾没有小鼠式连续边缘区，需要按人脾 perifollicular zone 来设计读出，而不能直接套用小鼠结论。",
+          "negative_ott": 770315,
+          "convergent_ott": 1005914,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation",
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Griffin JN et al. (2018). RPSA, a candidate gene for isolated congenital asplenia, is required for pre-rRNA processing and spleen formation in Xenopus. Development. PMID: 30337486.",
+          "url": "https://doi.org/10.1242/dev.166181"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Hellsten U et al. (2010). The genome of the Western clawed frog Xenopus tropicalis. Science. PMID: 20431018.",
+          "url": "https://doi.org/10.1126/science.1183670"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Bolze A et al. (2013). Ribosomal protein SA haploinsufficiency in humans with isolated congenital asplenia. Science. PMID: 23579497.",
+          "url": "https://doi.org/10.1126/science.1234864"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Bolze A et al. (2018). Incomplete penetrance for isolated congenital asplenia in humans with mutations in translated and untranslated RPSA exons. Proceedings of the National Academy of Sciences. PMID: 30072435.",
+          "url": "https://doi.org/10.1073/pnas.1805437115"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Koss M et al. (2012). Congenital asplenia in mice and humans with mutations in a Pbx/Nkx2-5/p15 module. Developmental Cell. PMID: 22560297.",
+          "url": "https://doi.org/10.1016/j.devcel.2012.02.009"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Kerkhofs C et al. (2020). Mutations in RPSA and NKX2-3 link development of the spleen and intestinal vasculature. Human Mutation. PMID: 31498527.",
+          "url": "https://doi.org/10.1002/humu.23909"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Zangen D et al. (2014). Testicular differentiation factor SF-1 is required for human spleen development. Journal of Clinical Investigation. PMID: 24905461.",
+          "url": "https://doi.org/10.1172/JCI73186"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Xenopus tropicalis (TaxID 8364): GCF_000004195.4 (UCB_Xtro_10.0, Chromosome, 10 chromosomes, 1,451,283,599 bp, PRJNA577946).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8364/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Neely HR et al. (2018). Double-duty conventional dendritic cells in the amphibian Xenopus as the prototype for antigen presentation to B cells. European Journal of Immunology. PMID: 29235109.",
+          "url": "https://doi.org/10.1002/eji.201747260"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Flowers EM et al. (2026). Double-duty dendritic cells in Xenopus laevis: Early vertebrate splenic APCs resemble conventional dendritic cells and limit native antigen presentation to B cells during a humoral response. Molecular Immunology. PMID: 41337938.",
+          "url": "https://doi.org/10.1016/j.molimm.2025.11.008"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 877685, OTT 940184, IUCN LC; Amphibia node 544595 age 310.0) & GBIF Backbone usageKey 8784293; Wikimedia Commons A6 960px images HEAD 200; Robert J (2018) Eur J Immunol comment naming XL cells, PMID 29522243.",
+          "url": "https://www.gbif.org/species/8784293"
+        }
+      ],
+      "pending_notes": [
+        "热带爪蟾脾是否具有与 Xenopus laevis 相同的 XL 细胞 [待确认]",
+        "人类 ICA 以 TLX1 编码突变为主因的证据 [待确认]；任务草稿 JCI 2016 本轮真源包未核到",
+        "本种再生机制作为独立遗传学问题的一手文献 [待确认]",
+        "野生自然最大寿命、世代时间、完整地理分布与种级起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Amphibia",
+        "Anura",
+        "Pipidae",
+        "Xenopus",
+        "Xenopus_tropicalis"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "gadus-morhua",
+      "sci_name": "Gadus morhua",
+      "display_species": "Gadus morhua",
+      "common_zh": "大西洋鳕",
+      "common_en": "Atlantic Cod",
+      "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Gadiformes / Gadidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 8049,
+      "oz_ott": 114170,
+      "oz_name": "Gadus morhua",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 114170（leaf 857158，IUCN VU，俗名 Atlantic Cod）；最近有名上级 Gadiformes OTT 114162 无年代；最近有年代上级 Gadariae OTT 5553758 / 81.5 Ma；Actinopterygii OTT 773483 / 382.6 Ma。本地无 Gadidae、无 Gadus 有名节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "Gadiformes node 114162 has no age annotation in local oz.sqlite; nearest dated ancestor Gadariae node 5553758 age 81.5 Ma; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene",
+        "cretaceous"
+      ],
+      "habitat_biome": "北大西洋冷水陆架与近海海域",
+      "iucn_status": "VU",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "天然丢失 MHC II、CD4 与不变链 Ii，靠扩张的 MHC I 内体呈递、胞内 TLR 与 TI-2 IgM 继续存活",
+      "documentary_story": "经典免疫学认为，有颌脊椎动物识别体外病原几乎都要走 MHC II 把外源肽交给 CD4 辅助 T 细胞这条主轴，不变链 Ii 负责护送 MHC II 进入正确区室。大西洋鳕却在 2011 年 Nature 基因组论文里被写成天然例外：它丢失了 MHC II、CD4 与不变链 Ii。[S1] 2016 年对 66 种真骨鱼的比较进一步表明，MHC II 在整个鳕形目谱系中缺失，是在共同祖先里一次丢失的。[S2] 丢掉主轴后，鳕鱼并没有在自然条件下显得格外容易生病。它的 MHC I 基因数目高度扩增，TLR 家族组成独特；后续细胞学把所测 MHC I 变体定位到内体溶酶体，并提出它可能交叉呈递外源肽以补偿 MHC II 缺失。[S1][S3][S4] 2025 年实验证实，鳕鱼对 TI-2 抗原仍能产生强烈半抗原特异 IgM；2026 年则看到胞内 TLR25 在感染后迁到核周并上调 IL-6 与 IL-18。[S5][S6] 单细胞研究找到了可能代表树突状细胞的簇，但失去 MHC II 后 cDC1 与 cDC2 的精确功能重塑仍属待确认前沿，这也使它成为研究人类 CD4 阳性 T 细胞缺陷后代偿免疫的天然模型。[S7]",
+      "earth_context": "本地 OneZoom 将 Gadariae 节点年代标为 81.5 Ma，Teleostei 为 283.3 Ma，Actinopterygii 为 382.6 Ma。MHC II 在鳕形目共同祖先一次丢失见 2016 年比较基因组；种级起源与丢失事件的精确百万年锚定仍 [待确认]。现生种群栖息北大西洋冷水并延续至第四纪（IUCN VU）。[S2][S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 自然最大寿命未在本轮真源笔记摘要中给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 性成熟年龄与世代时间未在本轮真源笔记摘要中给出。",
+          "source_id": "S1"
+        },
+        "reproduction": "体外受精的海洋硬骨鱼；精确产卵场、怀卵量与幼体发育时序本轮笔记未定量，标 [待确认]。[S9]",
+        "migration_or_dormancy": "北大西洋冷水鱼类；洄游路线与越冬水深本轮笔记未给出，标 [待确认]。",
+        "diet_or_nutrition": "海洋肉食性鱼类；具体食谱本轮笔记未列出，标 [待确认]。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "gadus_morhua_mhc2_cd4_ii_loss",
+          "name_zh": "天然丢失 MHC II、CD4 与不变链 Ii",
+          "name_en": "natural loss of MHC II, CD4 and invariant chain Ii",
+          "description_zh": "大西洋鳕丢失 MHC II 通路必需基因；2016 年比较表明该丢失发生在鳕形目共同祖先。CD74 基因符号与 Ii 的对应关系本轮标 [待确认]。",
+          "value": "MHC II, CD4 and invariant chain (Ii) genes lost",
+          "unit": "immune_pathway",
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "gadus_morhua_mhc1_endosome_tlr",
+          "name_zh": "MHC I 扩增并进入内体，胞内 TLR 补偿",
+          "name_en": "expanded MHC I endosomal routing and intracellular TLR compensation",
+          "description_zh": "MHC I 基因高度扩增并定位于内体溶酶体；胞内 TLR7/8/9 扩增，TLR25 感染后核周重定位并上调 IL-6 与 IL-18。",
+          "value": "highly expanded MHC I; TLR25 relocates to perinuclear region",
+          "unit": "immune_compensation",
+          "quant_status": "qualitative",
+          "source_id": "S6",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "gadus_morhua_ti2_igm",
+          "name_zh": "非 T 细胞依赖型 II IgM 应答仍在",
+          "name_en": "T-independent type II IgM response retained",
+          "description_zh": "对连接在 TI-2 抗原 ficoll 或 dextran 上的半抗原，鳕鱼产生强烈半抗原特异 IgM。",
+          "value": "strong hapten-specific IgM against TI-2 antigens",
+          "unit": "antibody_response",
+          "quant_status": "qualitative",
+          "source_id": "S5",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "典型鳕形目体型：三枚背鳍、颏须与明显侧线；水族箱活体可见斑驳体色。脾脏与外周血单细胞图谱已发表，DC 样簇的精确同源身份仍 [待确认]。",
+        "physiology_zh": "丢失 MHC II / CD4 / Ii 后，依赖扩增的 MHC I 内体区室、胞内 TLR 与 TI-2 IgM 维持免疫监视；冷水栖息，但抗冻糖蛋白等定量冷适应参数本轮笔记未给出。",
+        "cost_zh": "外源抗原呈递与辅助 T 细胞主轴缺失后，亲和力成熟与疫苗保护机制仍不清楚；交叉呈递是否已功能闭环亦未证实，构成对病原与免疫接种研究的持续约束。",
+        "sources": [
+          "S1",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_902167405.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 669949713,
+          "unit": "bp",
+          "note": "参考组装 gadMor3.0（GCF_902167405.1 / GCA_902167405.1），Chromosome 级，23 条染色体，scaffold N50 28732775，contig N50 1015663，GC 45.5%，BioProject PRJEB33455，发布 2019-07-16。",
+          "source_id": "S8"
+        },
+        "chromosome_number": 23,
+        "ploidy": "[待确认]",
+        "sequencing_note": "RefSeq 注释 GCF_902167405.1-RS_2025_07：基因 33114，BUSCO actinopterygii complete 0.96236265。另有 2026-09-14 单倍型组装 GCA_988265285.1，非当前 reference 标签。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8049/dataset_report",
+        "sources": [
+          "S8"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_and_lab",
+        "generation_time_note": "世代时间 [待确认]；海水养殖与免疫实验已有发表流程，本体基因编辑现状 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "染色体级参考基因组、脾脏/外周血单细胞、MHC I 区室细胞学与 TI-2 免疫实验已建立；本体基因编辑 [待确认]。",
+        "ethics_or_permit": "本地库 IUCN 为 VU；渔业与实验采样须遵守当地海洋生物伦理与捕捞许可。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S5",
+          "S8",
+          "S9"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Danio rerio",
+          "common_zh": "斑马鱼",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "保留 MHC II 的硬骨鱼模式种。",
+          "trait_absent_zh": "不具备大西洋鳕式 MHC II / CD4 / Ii 天然丢失。",
+          "difference_zh": "DC 表面 MHC II、CD4+ T 激活与交叉呈递分工研究成熟，是拆解鳕鱼代偿免疫的阴性基线。",
+          "why_close_zh": "保留 MHC II 的硬骨鱼模式阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Gasterosteus aculeatus",
+          "common_zh": "三刺鱼",
+          "oz_ott": 401066,
+          "oz_name": "Gasterosteus aculeatus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "鳕基因组论文常用的真骨鱼外群。",
+          "trait_absent_zh": "保留 MHC II 通路，不属于鳕形目 MHC II 缺失谱系。",
+          "difference_zh": "温带模式鱼类，提供鳕形目免疫丢失前的系统发育基线。",
+          "why_close_zh": "基因组论文常用外群阴性对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Melanogrammus aeglefinus",
+          "common_zh": "黑线鳕",
+          "oz_ott": 635904,
+          "oz_name": "Melanogrammus aeglefinus",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "同科鳕科近缘。",
+          "trait_absent_zh": "MHC II 在整个鳕形目缺失，故黑线鳕更可能同样丢失该通路，不能当作保留 MHC II 的阴性对照。",
+          "difference_zh": "用于同科基因组与免疫基因对照，而不是 MHC II 保留对照。",
+          "why_close_zh": "同科近缘，已有染色体级组装。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Boreogadus saida",
+          "common_zh": "北极鳕",
+          "oz_ott": 877055,
+          "oz_name": "Boreogadus saida",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同目鳕形目北极冷水近亲。",
+          "trait_absent_zh": "同属鳕形目，按 2016 年结论亦应缺失 MHC II；它主要用于拆开冷水适应与免疫丢失。",
+          "difference_zh": "已有染色体级组装，适合比较同目冷水种的基因组与免疫基因组成。",
+          "why_close_zh": "同目北极冷水对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Lophius piscatorius",
+          "common_zh": "鮟鱇",
+          "oz_ott": 583649,
+          "oz_name": "Lophius piscatorius",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "鮟鱇目非性寄生种，与鳕形目独立分支。",
+          "shared_trait_zh": "基因组中丢失 MHC II 通路全部组分基因（CD4、CD74 A/B 及经典与非经典 MHC II α/β）。",
+          "independence_zh": "Dubin 2019 证明的是鮟鱇目独立丢失，不是鳕形目祖先事件的延续。",
+          "source_id": "S10",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Photocorynus spiniceps",
+          "common_zh": "棘刺光角鮟鱇",
+          "oz_ott": 3630306,
+          "oz_name": "Photocorynus spiniceps",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "深海性寄生角鮟鱇，本库 29 种成员。",
+          "shared_trait_zh": "适应性免疫模块严重退化；该种进一步丢失 RAG 介导的经典适应性免疫。",
+          "independence_zh": "性寄生支系的免疫退化与鳕形目 MHC II 丢失是不同目级事件。",
+          "source_id": "S11",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Ginglymostoma cirratum",
+          "common_zh": "护士鲨",
+          "oz_ott": 400227,
+          "oz_name": "Ginglymostoma cirratum",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "软骨鱼，本库 29 种成员。",
+          "shared_trait_zh": "同为有颌脊椎动物免疫研究对象，但护士鲨成体脾脏 T 区保留 MHC II+ DC 网络。",
+          "independence_zh": "作为保留 MHC II 的有颌类基线，用来对照鳕鱼天然敲除后的 DC 重塑空缺。",
+          "source_id": "S1",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "gadus-morhua-mhc2-cd4-ii-loss",
+          "title_zh": "天然丢失 MHC II、CD4 与不变链 Ii，并扩增 MHC I 与重塑 TLR",
+          "genes_or_pathways": [
+            "MHC II",
+            "CD4",
+            "invariant chain (Ii)",
+            "MHC I",
+            "TLR"
+          ],
+          "summary_zh": "大西洋鳕丢失 MHC II 通路必需基因，同时 MHC I 基因数目高度扩增，TLR 家族组成独特。",
+          "evidence_type": "genome_sequencing_and_comparative_immunogenomics",
+          "doi_or_url": "https://doi.org/10.1038/nature10342",
+          "source_id": "S1",
+          "verbatim_quote": "The major histocompatibility complex (MHC) II is a conserved feature of the adaptive immune system of jawed vertebrates, but we show that Atlantic cod has lost the genes for MHC II, CD4 and invariant chain (Ii) that are essential for the function of this pathway."
+        },
+        {
+          "mechanism_id": "gadus-morhua-gadiformes-mhc2-loss",
+          "title_zh": "MHC II 在鳕形目共同祖先一次丢失",
+          "genes_or_pathways": [
+            "MHC II",
+            "Gadiformes"
+          ],
+          "summary_zh": "对 66 种真骨鱼的低覆盖度测序比较表明，MHC II 在整个鳕形目谱系中缺失，因此是在共同祖先里一次丢失的。",
+          "evidence_type": "comparative_genomics_66_teleosts",
+          "doi_or_url": "https://doi.org/10.1038/ng.3645",
+          "source_id": "S2",
+          "verbatim_quote": "Through low-coverage genome sequencing (9-39×), assembly and comparative analyses for 66 teleost species, we show here that MHC II is missing in the entire Gadiformes lineage and thus was lost once in their common ancestor."
+        },
+        {
+          "mechanism_id": "gadus-morhua-mhc1-endolysosome",
+          "title_zh": "MHC I 变体定位于内体溶酶体，指向潜在交叉呈递",
+          "genes_or_pathways": [
+            "MHC I",
+            "endolysosomal compartments",
+            "cMIC",
+            "Hsp90b1/grp94",
+            "LRP1/CD91"
+          ],
+          "summary_zh": "所测 MHC I 变体定位于内体溶酶体；cMIC 具备交叉呈递相关区室特征，作者提出鳕鱼 MHC I 可能呈递外源肽以补偿 MHC II 缺失。",
+          "evidence_type": "cell_biology_and_proteomics",
+          "doi_or_url": "https://doi.org/10.1038/s41598-024-76225-z",
+          "source_id": "S4",
+          "verbatim_quote": "As these two proteins are involved in cross-presentation in mammals, this further suggests that Atlantic cod MHC I might use a similar mechanism to present exogenous peptides, thus, compensating for the absence of MHC II."
+        },
+        {
+          "mechanism_id": "gadus-morhua-ti2-igm",
+          "title_zh": "对 TI-2 抗原仍产生强烈半抗原特异 IgM",
+          "genes_or_pathways": [
+            "IgM",
+            "TI-2",
+            "ficoll",
+            "dextran"
+          ],
+          "summary_zh": "在丢失 MHC II 与 CD4 的背景下，鳕鱼对连接在 ficoll 或 dextran 上的半抗原产生强烈半抗原特异 IgM。",
+          "evidence_type": "immunization_serology",
+          "doi_or_url": "https://doi.org/10.1016/j.dci.2025.105330",
+          "source_id": "S5",
+          "verbatim_quote": "Remarkably, cod generated strong hapten-specific IgM levels against hapten linked to the TI-2 antigens ficoll or dextran."
+        },
+        {
+          "mechanism_id": "gadus-morhua-tlr25-perinuclear",
+          "title_zh": "TLR25 感染后核周重定位并上调 IL-6 与 IL-18",
+          "genes_or_pathways": [
+            "TLR14",
+            "TLR25",
+            "TLR7",
+            "TLR8",
+            "TLR9",
+            "IL-6",
+            "IL-18"
+          ],
+          "summary_zh": "感染后 TLR14 与 TLR25 更多定位到晚期内体，但只有 TLR25 迁到核周并上调促炎细胞因子 IL-6 与 IL-18。",
+          "evidence_type": "infection_cell_biology",
+          "doi_or_url": "https://doi.org/10.3389/fimmu.2026.1798290",
+          "source_id": "S6",
+          "verbatim_quote": "While the localization of both TLR14 and TLR25 to late endosomal compartments increases upon infection with Fnn, only TLR25 relocates to the perinuclear region and triggers up-regulation of the pro-inflammatory cytokines IL-6 and IL-18."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "gadus-morhua-cross-presentation-executor",
+          "question_zh": "[推测] 鳕鱼 MHC I 交叉呈递若成立，执行者是 DC 样簇、巨噬细胞还是 B 细胞？",
+          "why_tractable_zh": "已有脾脏单细胞图谱与 MHC I 区室细胞学；与保留 MHC II 的斑马鱼（OTT 1005914）对照，可检验交叉呈递是否改由某一专职亚群执行。",
+          "negative_ott": 1005914,
+          "convergent_ott": 583649,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "gadus-morhua-cdc1-cdc2-remodeling",
+          "question_zh": "[推测] 失去 MHC II / CD4 后，鳕鱼 cDC1/cDC2 的精确细胞级功能如何重塑？",
+          "why_tractable_zh": "Worker C 笔记写明该问题仍属 [待确认]；可用染色体级基因组与单细胞图谱，对照护士鲨（OTT 400227）MHC II+ DC 网络，检查 XCR1、CLEC9A、ZBTB46、BATF3 同源标记。",
+          "negative_ott": 1005914,
+          "convergent_ott": 400227,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation",
+        "cold_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Star B et al. (2011). Nature. PMID: 21832995.",
+          "url": "https://doi.org/10.1038/nature10342"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Malmstrøm M et al. (2016). Nature Genetics. PMID: 27548311.",
+          "url": "https://doi.org/10.1038/ng.3645"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Bjørnestad SA et al. (2023). Frontiers in Cell and Developmental Biology. PMID: 36760361.",
+          "url": "https://doi.org/10.3389/fcell.2023.1050323"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Bjørnestad SA et al. (2024). Scientific Reports. PMID: 39455705.",
+          "url": "https://doi.org/10.1038/s41598-024-76225-z"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "López-Porras A et al. (2025). Developmental & Comparative Immunology. PMID: 39892681.",
+          "url": "https://doi.org/10.1016/j.dci.2025.105330"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Bjørnestad SA et al. (2026). Frontiers in Immunology. PMID: 42488673.",
+          "url": "https://doi.org/10.3389/fimmu.2026.1798290"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Guslund NC et al. (2020). Frontiers in Immunology. PMID: 33154745.",
+          "url": "https://doi.org/10.3389/fimmu.2020.559555"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Gadus morhua (TaxID 8049): GCF_902167405.1 / gadMor3.0, Chromosome, 669949713 bp, 23 chromosomes, PRJEB33455.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8049/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 857158, OTT 114170, IUCN VU; Gadiformes 114162; Gadariae 5553758 age 81.5; Actinopterygii 773483 age 382.6) & GBIF Backbone usageKey 8084280.",
+          "url": "https://www.gbif.org/species/8084280"
+        },
+        {
+          "id": "S10",
+          "tier": 1,
+          "citation": "Dubin A et al. (2019). Biology Letters. PMID: 31594494.",
+          "url": "https://doi.org/10.1098/rsbl.2019.0594"
+        },
+        {
+          "id": "S11",
+          "tier": 1,
+          "citation": "Swann JB, Holland SJ, Petersen M, Pietsch TW, Boehm T (2020). Science. PMID: 32732279.",
+          "url": "https://doi.org/10.1126/science.aaz9445"
+        }
+      ],
+      "pending_notes": [
+        "Star 2011 摘要用词为 invariant chain (Ii)；基因符号 CD74 与鳕鱼缺失的对应关系 [待确认]",
+        "MHC II 丢失的精确分子钟年代及「约 1 亿年前」表述 [待确认]",
+        "大西洋鳕自然最大寿命、性成熟年龄与世代时间 [待确认]",
+        "大西洋鳕抗冻糖蛋白与过冷却等冷适应定量参数 [待确认]",
+        "交叉呈递是否已在鳕鱼体内被功能实验闭环，以及 cDC1/cDC2 功能重塑 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Gadiformes",
+        "Gadidae",
+        "Gadus",
+        "Gadus_morhua"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "photocorynus-spiniceps",
+      "sci_name": "Photocorynus spiniceps",
+      "display_species": "Photocorynus spiniceps",
+      "common_zh": "棘刺光角鮟鱇",
+      "common_en": null,
+      "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Lophiiformes / Linophrynidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 2656797,
+      "oz_ott": 3630306,
+      "oz_name": "Photocorynus spiniceps",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 3630306（leaf 871991，IUCN LC）；sqlite vern_ott 无中文俗名。最近有名上级 Linophrynidae OTT 726673 无年代；最近有年代上级 Percomorphaceae OTT 5551466 / 135.5 Ma；Lophiiformes OTT 583640 无年代。本地无 Ceratioidei、无 Photocorynus 有名节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "Linophrynidae node 726673 and Lophiiformes node 583640 have no age annotation in local oz.sqlite; nearest dated ancestor Percomorphaceae node 5551466 age 135.5 Ma; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene",
+        "paleogene",
+        "cretaceous"
+      ],
+      "habitat_biome": "深海无光层；具体深度范围本轮笔记未给出 [待确认]",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "深海性寄生角鮟鱇彻底丢失 RAG 介导的经典适应性免疫，公开核参考基因组组装数为 0",
+      "documentary_story": "深海角鮟鱇里，棘刺光角鮟鱇的雄鱼远小于雌鱼，并以永久多雄附着的方式留在雌鱼身上。经典免疫学预期，遗传背景不同的脊椎动物个体发生异体组织接触时，完整的适应性免疫系统会识别非己并加以排斥。2020 年 Science 对 10 种角鮟鱇的全基因组测序却表明，临时附着种已缺少支撑抗体亲和力成熟的功能性 aicda；永久附着伴随更多改写，并在部分物种中丢失功能性 rag 基因，废除抗原受体基因的体细胞多样化，而这正是经典适应性免疫的标志。[S1] 正文把 Photocorynus spiniceps 与 Haplophryne mollis 写成标志种：二者免疫基因组缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征。该种还检测不到 mhc1u 与 mhc2a，每个个体仍有 1 至 2 个 mhc1z 等位基因。[S1] 同目对照呈梯度：Ceratias holboelli 保留 mhc2 多样性，Lophius piscatorius 丢失 MHC II 但并非性寄生，Antennarius striatus 保留全套 MHC II。[S1][S2] 截至本轮核验，该种公开核参考基因组组装数为 0，仅有 PRJNA578585 下 4 条原始 WGS 读段，因此按新兴模型入库。[S6]",
+      "earth_context": "本地 OneZoom 将 Percomorphaceae 节点年代标为 135.5 Ma，Actinopterygii 为 382.6 Ma；Lophiiformes 与 Linophrynidae 无年代标注。种级起源与 RAG 丢失的精确年代仍 [待确认]。Brownstein 2024 支持永久融合支系趋同退化适应性免疫。现生种群延续至第四纪（IUCN LC）。[S5][S7]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 自然最大寿命未在本轮真源笔记中给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 世代时间未在本轮真源笔记中给出。",
+          "source_id": "S1"
+        },
+        "reproduction": "深海角鮟鱇，本种为永久多雄附着（Swann 原文代码 PAn）；雄鱼显著小于雌鱼。血管融合共用循环的组织学细节 [待确认]。[S1][S7]",
+        "migration_or_dormancy": "深海栖息；垂直移动与季节节律本轮笔记未给出，标 [待确认]。",
+        "diet_or_nutrition": "深海肉食性鮟鱇；具体食谱本轮笔记未列出，标 [待确认]。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "photocorynus_rag_adaptive_immunity_loss",
+          "name_zh": "彻底丢失 RAG 介导的经典适应性免疫",
+          "name_en": "complete loss of RAG-mediated canonical adaptive immunity",
+          "description_zh": "与 Haplophryne mollis 一起，免疫基因组缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征；rag1 与 rag2 假基因化。",
+          "value": "rag1 and rag2 pseudogenized; RAG-mediated adaptive immunity defining features absent",
+          "unit": "immune_pathway",
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation",
+            "genome_reduction"
+          ]
+        },
+        {
+          "trait_id": "photocorynus_sexual_parasitism_pan",
+          "name_zh": "永久多雄附着的深海性寄生",
+          "name_en": "permanent multi-male attachment sexual parasitism",
+          "description_zh": "Swann 原文将该种标为 PAn 永久多雄附着；雄鱼模型体型显著小于雌鱼。血管共用循环细节 [待确认]。",
+          "value": "PAn permanent multi-male attachment",
+          "unit": "mating_system",
+          "quant_status": "qualitative",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "trait_id": "photocorynus_mhc_degeneration",
+          "name_zh": "MHC 呈递系统严重退化",
+          "name_en": "severe degeneration of MHC presentation genes",
+          "description_zh": "检测不到 mhc1u 与 mhc2a 序列，每个个体仍保有 1–2 个 mhc1z 等位基因；缺少功能性 cd4-1 与 cd4-2。",
+          "value": "no detectable mhc1u or mhc2a; 1-2 mhc1z alleles per individual",
+          "unit": "mhc_genotype",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "雌鱼模型显示粗短身体、巨大口裂、额部短柄发光器、胸鳍与尾鳍；雄鱼模型体型显著更小、眼大、口端位。两张配图均为博物馆科学模型，不是野外活体。",
+        "physiology_zh": "永久多雄附着的性寄生繁殖；免疫基因组丢失 RAG 介导适应性免疫的定义特征，MHC 呈递基因严重退化，但仍保留少量 mhc1z 等位基因。",
+        "cost_zh": "经典适应性免疫缺失后，如何在深海完成伤口愈合、抗感染与异体组织长期共存，机制仍未闭合；公开核基因组组装空白进一步限制功能验证。",
+        "sources": [
+          "S1",
+          "S5",
+          "S6"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": "none",
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "[待确认] NCBI Datasets 对 TaxID 2656797 公开核参考基因组组装数为 0；仅 PRJNA578585 下 4 条原始 WGS SRA 读段 SRR10320451–SRR10320454。",
+          "source_id": "S6"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Swann et al. 2020 鸟枪法全基因组测序；BioProject PRJNA578585，Study SRP226509。补充表覆盖度本轮未下载，标 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2656797/dataset_report",
+        "sources": [
+          "S1",
+          "S6"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_only",
+        "generation_time_note": "世代时间 [待确认]；深海采样与活体饲养条件本轮笔记未给出。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "无公开核参考基因组组装；可用 PRJNA578585 原始 WGS 读段做免疫基因座重注释。本体遗传操作 [待确认]。",
+        "ethics_or_permit": "本地库 IUCN 为 LC；深海采样须遵守远洋科考与海洋生物伦理规范。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S6",
+          "S7"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ceratias holboelli",
+          "common_zh": "霍氏角鮟鱇",
+          "oz_ott": 60129,
+          "oz_name": "Ceratias holboelli",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC；俗名 Kroyer's deep sea angler fish",
+          "relationship_zh": "同亚目角鮟鱇，永久一对一附着（PA1）。",
+          "trait_absent_zh": "原文写明 mhc2 diversity was maintained；丢失的是 aicda 与 cd8，并收缩 mhc1u，不是 RAG 全失代表。",
+          "difference_zh": "同文测序更深（SRA 12 条），适合作为保留 MHC II 多样性的永久附着对照。",
+          "why_close_zh": "同亚目永久附着、保留 mhc2 多样性的梯度对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Lophius piscatorius",
+          "common_zh": "鮟鱇",
+          "oz_ott": 583649,
+          "oz_name": "Lophius piscatorius",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同目鮟鱇目，非性寄生。",
+          "trait_absent_zh": "丢失 MHC II 通路，但不是性寄生种，也不被 Swann 2020 写成 RAG 全失代表。",
+          "difference_zh": "已有 Contig 组装 GCA_009660295.1，可把「MHC II 丢失」与「性寄生 + RAG 全失」拆开。",
+          "why_close_zh": "同目非寄生、MHC II 通路丢失对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Antennarius striatus",
+          "common_zh": "条纹躄鱼",
+          "oz_ott": 496400,
+          "oz_name": "Antennarius striatus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同目鮟鱇目，雄鱼不附着。",
+          "trait_absent_zh": "保留全套 MHC II 基因，不具备性寄生与 RAG 全失。",
+          "difference_zh": "染色体级参考基因组 GCF_040054535.1，是同目免疫完整基线。",
+          "why_close_zh": "同目保留 MHC II 的阴性对照。",
+          "source_id": "S2",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Haplophryne mollis",
+          "common_zh": "软叶鮟鱇",
+          "oz_ott": 36659,
+          "oz_name": "Haplophryne mollis",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "Swann 2020 与焦点种并列的 PAn 标志种。",
+          "trait_absent_zh": "同样丢失 RAG 介导适应性免疫的全部定义特征，因此不是阴性对照，而是同表型重复。",
+          "difference_zh": "SRA 13 条，测序更深；若后续更看重覆盖度可改作焦点，本档仍以 Photocorynus spiniceps 为焦点。",
+          "why_close_zh": "同文并列 RAG 全失标志种。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Cryptopsaras couesii",
+          "common_zh": "三齿鮟鱇",
+          "oz_ott": 36649,
+          "oz_name": "Cryptopsaras couesii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同科树须鱼科，同为永久多雄附着。",
+          "trait_absent_zh": "原文未写 rag 假基因化。",
+          "difference_zh": "附着模式相同但免疫基因型不同，可拆开「永久多雄附着」与「RAG 全失」。",
+          "why_close_zh": "同科同附着模式对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Gadus morhua",
+          "common_zh": "大西洋鳕",
+          "oz_ott": 114170,
+          "oz_name": "Gadus morhua",
+          "oz_rank": "species",
+          "oz_note": "IUCN VU",
+          "relationship_zh": "鳕形目，本库 29 种成员。",
+          "shared_trait_zh": "天然丢失 MHC II / CD4 / Ii 主轴，适应性免疫组成偏离典型有颌类。",
+          "independence_zh": "鳕形目共同祖先一次丢失 MHC II，与角鮟鱇性寄生支系的 RAG 全失是独立事件。",
+          "source_id": "S8",
+          "has_full_dossier": true
+        },
+        {
+          "sci_name": "Callorhinchus milii",
+          "common_zh": "澳洲象鲨",
+          "oz_ott": 550662,
+          "oz_name": "Callorhinchus milii",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "软骨鱼全头类，本库 29 种成员。",
+          "shared_trait_zh": "缺少经典 CD4 共受体及多数 CD4 谱系相关辅助 T 模块，但仍有多态 MHC II。",
+          "independence_zh": "象鲨是有 MHC II、无经典 CD4 的软骨鱼路线，与本种 RAG 全失且 MHC 严重退化不是同一事件。",
+          "source_id": "S9",
+          "has_full_dossier": true
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "photocorynus-rag-loss-sexual-parasitism",
+          "title_zh": "永久附着支系丢失功能性 rag，废除经典适应性免疫标志",
+          "genes_or_pathways": [
+            "aicda",
+            "rag1",
+            "rag2",
+            "antigen receptor somatic diversification"
+          ],
+          "summary_zh": "临时附着种缺少功能性 aicda；永久附着伴随更多改写，并在部分物种中丢失功能性 rag 基因，废除抗原受体基因的体细胞多样化。",
+          "evidence_type": "whole_genome_shotgun_immunogenomics",
+          "doi_or_url": "https://doi.org/10.1126/science.aaz9445",
+          "source_id": "S1",
+          "verbatim_quote": "The genomes of species with temporarily attaching males lack functional aicda genes that underpin affinity maturation of antibodies. Permanent attachment is associated with additional alterations, culminating in the loss of functional rag genes in some species, abolishing somatic diversification of antigen receptor genes, the hallmark of canonical adaptive immunity."
+        },
+        {
+          "mechanism_id": "photocorynus-haplophryne-lack-rag-defining-features",
+          "title_zh": "P. spiniceps 与 H. mollis 缺少 RAG 介导适应性免疫的全部定义特征",
+          "genes_or_pathways": [
+            "rag1",
+            "rag2",
+            "mhc1u",
+            "mhc2a",
+            "mhc1z",
+            "cd4-1",
+            "cd4-2"
+          ],
+          "summary_zh": "正文写明这两种 PAn 免疫基因组缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征；P. spiniceps 检测不到 mhc1u 与 mhc2a，每个个体仍有 1–2 个 mhc1z 等位基因。",
+          "evidence_type": "comparative_immunogenomics_fulltext",
+          "doi_or_url": "https://doi.org/10.1126/science.aaz9445",
+          "source_id": "S1",
+          "verbatim_quote": "The immunogenomes of P. spiniceps[PAn] and H. mollis[PAn] lack all defining features of RAG-mediated adaptive immunity of jawed vertebrates."
+        },
+        {
+          "mechanism_id": "lophius-mhc2-pathway-loss-nonparasitic",
+          "title_zh": "非性寄生鮟鱇 Lophius piscatorius 丢失 MHC II 通路全部组分",
+          "genes_or_pathways": [
+            "MHC II",
+            "CD4",
+            "CD74 A/B",
+            "MHC II alpha/beta"
+          ],
+          "summary_zh": "Dubin 2019 证明非性寄生鮟鱇丢失 MHC II 通路全部组分基因，说明 MHC II 丢失可以与性寄生分离。",
+          "evidence_type": "genome_immunogenetics",
+          "doi_or_url": "https://doi.org/10.1098/rsbl.2019.0594",
+          "source_id": "S2",
+          "verbatim_quote": "Here, we demonstrate the absence of all genes encoding MHC II components (CD4, CD74 A/B, and both classical and non-classical MHC II α/β) in the genome of an anglerfish, Lophius piscatorius, indicating loss of the MHC II pathway."
+        },
+        {
+          "mechanism_id": "anglerfish-permanent-fusion-convergent-immune-degeneration",
+          "title_zh": "永久融合支系趋同退化适应性免疫",
+          "genes_or_pathways": [
+            "adaptive immunity",
+            "sexual parasitism"
+          ],
+          "summary_zh": "鮟鱇演化史重建支持永久融合支系各自退化了适应性免疫。",
+          "evidence_type": "phylogenetic_comparative_analysis",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2024.04.066",
+          "source_id": "S5",
+          "verbatim_quote": "Our reconstruction of the evolutionary history of anglerfishes and the loss of immune genes support that permanently fusing clades have convergently degenerated their adaptive immunity."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "photocorynus-fusion-without-canonical-adaptive-immunity",
+          "question_zh": "[推测] 没有 RAG 与 MHC II 之后，永久附着界面靠哪些固有免疫与伤口愈合程序维持？",
+          "why_tractable_zh": "可对照保留 mhc2 多样性的 Ceratias holboelli（OTT 60129）与保留全套 MHC II 的 Antennarius striatus（OTT 496400），比较已发表 WGS 中的固有免疫受体与补体基因残迹。",
+          "negative_ott": 496400,
+          "convergent_ott": 114170,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        },
+        {
+          "puzzle_id": "photocorynus-zero-assembly-immune-loci",
+          "question_zh": "[推测] 在公开核组装为 0 的前提下，如何把 4 条 WGS 读段推进到可比较的 rag / mhc / cd4 基因座图？",
+          "why_tractable_zh": "PRJNA578585 已有 SRR10320451–SRR10320454；可与测序更深的 Haplophryne mollis 及有 Contig 组装的 Lophius piscatorius（OTT 583649）对照重注释。",
+          "negative_ott": 583649,
+          "convergent_ott": 114170,
+          "problem_tags": [
+            "genome_reduction",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation",
+        "genome_reduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Swann JB, Holland SJ, Petersen M, Pietsch TW, Boehm T (2020). Science. PMID: 32732279.",
+          "url": "https://doi.org/10.1126/science.aaz9445"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Dubin A et al. (2019). Biology Letters. PMID: 31594494.",
+          "url": "https://doi.org/10.1098/rsbl.2019.0594"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Swann JB et al. (2023). BMC Immunology. PMID: 37480016.",
+          "url": "https://doi.org/10.1186/s12865-023-00557-0"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Isakov N (2022). Life. PMID: 35054506.",
+          "url": "https://doi.org/10.3390/life12010113"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Brownstein CD et al. (2024). Current Biology. PMID: 38788708.",
+          "url": "https://doi.org/10.1016/j.cub.2024.04.066"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Photocorynus spiniceps (TaxID 2656797): 0 nuclear assemblies; BioProject PRJNA578585 SRA SRR10320451-SRR10320454.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2656797/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 871991, OTT 3630306, IUCN LC; Linophrynidae 726673; Lophiiformes 583640; Percomorphaceae 5551466 age 135.5) & GBIF Backbone usageKey 2414346.",
+          "url": "https://www.gbif.org/species/2414346"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "Star B et al. (2011). Nature. PMID: 21832995.",
+          "url": "https://doi.org/10.1038/nature10342"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Venkatesh B et al. (2014). Nature. PMID: 24402279.",
+          "url": "https://doi.org/10.1038/nature12826"
+        }
+      ],
+      "pending_notes": [
+        "雄鱼与雌鱼血管融合、共用循环的组织学细节 [待确认]",
+        "sqlite vern_ott 无中文俗名；英文通行俗名 [待确认]",
+        "Swann 补充表中的标本编号与测序覆盖度 [待确认]",
+        "种级起源年代、自然寿命与世代时间 [待确认]",
+        "公开核参考基因组何时发布（当前组装数为 0）[待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Lophiiformes",
+        "Linophrynidae",
+        "Photocorynus",
+        "Photocorynus_spiniceps"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "leptonychotes-weddellii",
+      "sci_name": "Leptonychotes weddellii",
+      "display_species": "Leptonychotes weddellii",
+      "common_zh": "韦德尔氏海豹",
+      "common_en": "Weddell seal",
+      "kingdom_or_clade": "Animalia / Chordata / Mammalia / Carnivora / Phocidae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Leptonychotes weddelli"
+      ],
+      "ncbi_taxid": 9713,
+      "oz_ott": 175259,
+      "oz_name": "Leptonychotes weddellii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "本地 OneZoom 生命树叶节点 OTT 175259（leaf 886641，IUCN LC，俗名 Weddell Seal / Weddell seal）；直接父节点 age 6.660496 但无名无 OTT；最近有名上级 Phocidae OTT 749626 / 18.296297 Ma；Mammalia OTT 244265 / 180.0 Ma。本地无 Leptonychotes、无 Pinnipedia 有名节点。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S8",
+      "origin_quote": "Phocidae node 749626 age 18.296297 Ma in local oz.sqlite; species-level origin of Leptonychotes weddellii [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "neogene"
+      ],
+      "habitat_biome": "南极海冰边缘与冰下海水",
+      "iucn_status": "LC",
+      "retrieved_on": "2026-12-23",
+      "authors": [
+        "grok-4.7-high"
+      ],
+      "hook_title": "南极深潜海豹把巨大收缩性脾脏当成红髓储血库，安静时扣押约 20.1 升红细胞",
+      "documentary_story": "韦德尔氏海豹在南极海冰下长时间屏息。对陆生哺乳动物，脾脏首先是滤血和免疫器官；对这种深潜者，脾脏还是一座可随时开闸的红细胞仓库，像随身携带的生物水肺。1986 年生理学论文推测，潜水反射中交感神经输出的延伸可能导致其非常巨大的脾脏深刻收缩，尸检时脾脏占体重 0.89%，作者同时写明没有直接证据。[S1] 1996 年研究估计安静时有 20.1 升红细胞被扣押，推测位于脾脏，并在注射肾上腺素或潜水时释放回外周循环。[S2] 同科北象海豹的磁共振成像则直接看到强迫潜水时脾脏迅速收缩、肝血窦同步充盈。[S3] 人类东南亚巴瑶族的比较基因组研究显示，PDE10A 变异上的自然选择增大了脾脏，提供更大的氧合红细胞储库，为缺氧、失血与贫血医学提供人群对照。[S4][S5] 2025 年 12 月 24 日发布的 17 条染色体参考组装，为把这条红髓储血极限接到基因组层面提供了新底座。[S7]",
+      "earth_context": "本地 OneZoom 将 Phocidae 节点年代标为 18.296297 Ma，CARNIVORA 为 51.438272 Ma，Mammalia 为 180.0 Ma。韦德尔氏海豹种级起源年代仍 [待确认]。现生种群栖息南极海冰区并延续至第四纪（IUCN LC）。[S8]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 自然最大寿命未在本轮真源笔记摘要中给出。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 世代时间未在本轮真源笔记摘要中给出。",
+          "source_id": "S1"
+        },
+        "reproduction": "南极冰上繁殖的鳍足类；产仔季节与哺乳期细节本轮笔记未给出，标 [待确认]。[S8]",
+        "migration_or_dormancy": "依赖海冰栖息与冰下潜水；具体洄游与季节禁食参数本轮笔记未给出，标 [待确认]。",
+        "diet_or_nutrition": "南极海洋捕食者；具体食谱本轮笔记未列出，标 [待确认]。2022 年基因组论文提到脂质代谢相关基因。[S6]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "weddell_contractile_splenic_rbc_store",
+          "name_zh": "巨大收缩性脾脏红髓储血",
+          "name_en": "large contractile spleen as red-pulp erythrocyte reservoir",
+          "description_zh": "尸检脾脏占体重 0.89%；安静时估计扣押 20.1 升红细胞，潜水或注射肾上腺素时释放。1986 年作者声明脾收缩尚无直接证据。",
+          "value": "spleen 0.89% body wt; 20.1 liters RBCs sequestered at rest",
+          "unit": "physiological_store",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "cardiovascular_extreme"
+          ]
+        },
+        {
+          "trait_id": "weddell_chromosome_assembly_2025",
+          "name_zh": "2025 年 17 条染色体参考组装",
+          "name_en": "2025 chromosome-level 17-chromosome reference assembly",
+          "description_zh": "2025-12-24 发布 GCF_054177405.1 / GCA_054177405.2，总长 2401725666 bp。",
+          "value": 17,
+          "unit": "chromosomes",
+          "quant_status": "measured",
+          "source_id": "S7",
+          "problem_tags": [
+            "hypoxia_tolerance"
+          ]
+        },
+        {
+          "trait_id": "bajau_pde10a_spleen_translation",
+          "name_zh": "人类巴瑶族 PDE10A 巨脾对照接口",
+          "name_en": "human Bajau PDE10A enlarged-spleen translational对照",
+          "description_zh": "巴瑶族 PDE10A 自然选择增大脾脏与氧合红细胞储库；2021 年提出与甲状腺激素有关，确切机制未知。无 EPO 依赖红系前体增殖本轮摘要未写出，标 [待确认]。",
+          "value": "PDE10A-associated increased spleen size in the Bajau",
+          "unit": "human_translation",
+          "quant_status": "qualitative",
+          "source_id": "S4",
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "圆头短吻、灰白斑驳被毛的南极海豹；脾脏相对体重巨大（尸检 0.89%）。脾脏内部红髓 / 白髓微解剖本轮笔记未给出，标 [待确认]。",
+        "physiology_zh": "安静时把大量红细胞扣押在脾脏，潜水或肾上腺素刺激后释放回外周循环；同科北象海豹 MRI 显示脾收缩与肝血窦充盈同步。深潜缺氧耐受还涉及 2022 年基因组论文讨论的缺氧相关基因。",
+        "cost_zh": "巨大储血脾脏增加腹部器官体积与收缩调控负担；屏息潜水依赖精确的脾收缩时序，具体能量代价本轮笔记未定量，标 [待确认]。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S6"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_054177405.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2401725666,
+          "unit": "bp",
+          "note": "DNA Zoo 参考组装 ASM5417740v2（GCF_054177405.1 / GCA_054177405.2），Chromosome 级，17 条染色体，scaffold N50 131171632，contig N50 46856，GC 41.5%，BioProject PRJNA512907，发布 2025-12-24。",
+          "source_id": "S7"
+        },
+        "chromosome_number": 17,
+        "ploidy": "[待确认]",
+        "sequencing_note": "RefSeq 注释 GCF_054177405.1-RS_2026_04：基因 34501，BUSCO carnivora complete 0.9117363。旧组装 GCA_000349705.1 为 Scaffold 并已被取代。Noh 2022 论文组装 accession [待确认]，与 2025 参考组装分开写。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9713/dataset_report",
+        "sources": [
+          "S6",
+          "S7"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field_only",
+        "generation_time_note": "世代时间 [待确认]；经典生理数据来自南极野外潜水实验。",
+        "sampling_difficulty": "hard",
+        "genetic_tools": "2025 年染色体级参考基因组与 2022 年注释论文可用；本体遗传操作 [待确认]。",
+        "ethics_or_permit": "本地库 IUCN 为 LC；南极采样须遵循《南极条约》环保议定书及海洋哺乳动物伦理审批。",
+        "overall_score": "low",
+        "sources": [
+          "S1",
+          "S7",
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Phoca vitulina",
+          "common_zh": "斑海豹",
+          "oz_ott": 698422,
+          "oz_name": "Phoca vitulina",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同科海豹科浅潜近亲。",
+          "trait_absent_zh": "本轮笔记未把它写成韦德尔氏海豹式极端红髓储血代表，用作浅潜生理基线。",
+          "difference_zh": "已有 17 条染色体参考组装 GCF_988265205.1，适合比较脾脏相对大小与潜水循环策略。",
+          "why_close_zh": "同科浅潜阴性 / 基线对照。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Canis lupus",
+          "common_zh": "狼",
+          "oz_ott": 247341,
+          "oz_name": "Canis lupus",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "陆生食肉目对照。",
+          "trait_absent_zh": "不具备鳍足类深潜红髓储血与屏息潜水表型。",
+          "difference_zh": "提供陆生食肉动物循环与脾脏功能基线。",
+          "why_close_zh": "陆生食肉阴性对照。",
+          "source_id": "S1",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Mirounga angustirostris",
+          "common_zh": "北象海豹",
+          "oz_ott": 175268,
+          "oz_name": "Mirounga angustirostris",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同科深潜近缘。",
+          "trait_absent_zh": "同样具备潜水相关脾脏储血，因此不是阴性对照，而是同科阳性生理对照。",
+          "difference_zh": "MRI 直接证明强迫潜水时脾脏迅速收缩、肝血窦同步充盈，补上韦德尔氏海豹 1986 年缺乏直接证据的缺口。",
+          "why_close_zh": "同科红髓储血 MRI 实证近缘。",
+          "source_id": "S3",
+          "has_full_dossier": false
+        },
+        {
+          "sci_name": "Hydrurga leptonyx",
+          "common_zh": "豹海豹",
+          "oz_ott": 180388,
+          "oz_name": "Hydrurga leptonyx",
+          "oz_rank": "species",
+          "oz_note": "IUCN LC",
+          "relationship_zh": "同科南极近亲。",
+          "trait_absent_zh": "本轮笔记未给出豹海豹脾脏储血定量，不能写成已证实的同等极端表型。",
+          "difference_zh": "提供南极海豹科生态与基因组近缘背景。",
+          "why_close_zh": "南极同科近缘。",
+          "source_id": "S8",
+          "has_full_dossier": false
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Homo sapiens",
+          "common_zh": "智人",
+          "oz_ott": 770315,
+          "oz_name": "Homo sapiens",
+          "oz_rank": "species",
+          "oz_note": "本地库无 IUCN 记录；巴瑶族是人群，不是独立物种节点",
+          "relationship_zh": "人类，跨目哺乳动物转化对照。",
+          "shared_trait_zh": "东南亚巴瑶族因 PDE10A 相关自然选择增大脾脏，获得更大氧合红细胞储库。",
+          "independence_zh": "人类潜水人群的巨脾遗传路径与鳍足类红髓储血独立演化，可对照缺氧医学。",
+          "source_id": "S4",
+          "has_full_dossier": false
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "weddell-large-spleen-contraction-hypothesis",
+          "title_zh": "巨大脾脏与潜水相关收缩假说",
+          "genes_or_pathways": [
+            "diving reflex",
+            "sympathetic outflow",
+            "spleen contraction"
+          ],
+          "summary_zh": "1986 年作者推测潜水反射交感输出延伸可能导致韦德尔氏海豹巨大脾脏深刻收缩，脾脏占体重 0.89%，同时声明无直接证据。",
+          "evidence_type": "diving_physiology",
+          "doi_or_url": "https://doi.org/10.1152/jappl.1986.61.4.1560",
+          "source_id": "S1",
+          "verbatim_quote": "We suggest that an extension of the sympathetic outflow of the diving reflex possibly caused profound contraction of the Weddell seal's very large spleen (0.89% of body wt at autopsy), although we have no direct evidence."
+        },
+        {
+          "mechanism_id": "weddell-20-1-liters-rbc-sequestration",
+          "title_zh": "安静时扣押约 20.1 升红细胞并在潜水时释放",
+          "genes_or_pathways": [
+            "splenic erythrocyte sequestration",
+            "epinephrine",
+            "diving"
+          ],
+          "summary_zh": "估计安静时有 20.1 升红细胞被扣押，推测位于脾脏，并在注射肾上腺素或潜水时释放。",
+          "evidence_type": "hematocrit_and_diving_physiology",
+          "doi_or_url": "https://doi.org/10.1152/jappl.1996.80.1.298",
+          "source_id": "S2",
+          "verbatim_quote": "We estimate 20.1 liters of RBCs were sequestered at rest, presumably in the spleen, and released either on epinephrine injection or during diving."
+        },
+        {
+          "mechanism_id": "elephant-seal-mri-spleen-hepatic-sinus",
+          "title_zh": "北象海豹 MRI 证实脾收缩与肝血窦充盈同步",
+          "genes_or_pathways": [
+            "spleen contraction",
+            "hepatic sinus"
+          ],
+          "summary_zh": "同科北象海豹强迫潜水时脾脏迅速收缩，同时肝血窦充盈，为鳍足类红髓储血提供直接影像证据。",
+          "evidence_type": "magnetic_resonance_imaging",
+          "doi_or_url": "https://doi.org/10.1073/pnas.151192098",
+          "source_id": "S3",
+          "verbatim_quote": "We used magnetic resonance imaging on Northern elephant seals to demonstrate a rapid contraction of the spleen and a simultaneous filling of the hepatic sinus during forced dives (P < 0.0001, R(2) = 0.97)."
+        },
+        {
+          "mechanism_id": "bajau-pde10a-spleen-size",
+          "title_zh": "巴瑶族 PDE10A 自然选择增大脾脏",
+          "genes_or_pathways": [
+            "PDE10A",
+            "spleen size",
+            "oxygenated red blood cells"
+          ],
+          "summary_zh": "比较基因组研究表明 PDE10A 遗传变异上的自然选择增大巴瑶人脾脏，提供更大氧合红细胞储库。",
+          "evidence_type": "comparative_genomics_human_population",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2018.03.054",
+          "source_id": "S4",
+          "verbatim_quote": "Using a comparative genomic study, we show that natural selection on genetic variants in the PDE10A gene have increased spleen size in the Bajau, providing them with a larger reservoir of oxygenated red blood cells."
+        },
+        {
+          "mechanism_id": "weddell-genome-hypoxia-lipid",
+          "title_zh": "韦德尔氏海豹基因组用于缺氧耐受与脂质代谢研究",
+          "genes_or_pathways": [
+            "hypoxia tolerance",
+            "lipid-based metabolism"
+          ],
+          "summary_zh": "2022 年论文生成韦德尔氏海豹基因组组装与高质量注释，研究缺氧耐受与脂质代谢相关基因的全基因组演化压力。该论文组装 accession 与 2025 参考组装分开，前者 [待确认]。",
+          "evidence_type": "genome_assembly_and_annotation",
+          "doi_or_url": "https://doi.org/10.1038/s42003-022-03089-2",
+          "source_id": "S6",
+          "verbatim_quote": "We generated the Weddell seal genome assembly and a high-quality annotation to investigate genome-wide evolutionary pressures that underlie its phenotype and to study genes implicated in hypoxia tolerance and a lipid-based metabolism."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "weddell-direct-spleen-imaging-gap",
+          "question_zh": "[推测] 韦德尔氏海豹潜水时脾脏收缩是否已有与北象海豹 MRI 同等级的直接影像证据？",
+          "why_tractable_zh": "1986 年作者声明无直接证据；同科北象海豹已有 MRI。可对照浅潜斑海豹（OTT 698422），并先回 Qvist 原文核对动脉血红蛋白数字。",
+          "negative_ott": 698422,
+          "convergent_ott": 770315,
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "cardiovascular_extreme"
+          ]
+        },
+        {
+          "puzzle_id": "weddell-bajau-shared-erythroid-switch",
+          "question_zh": "[推测] 巴瑶族 PDE10A 巨脾与海豹红髓储血是否共用同一套红系扩增或甲状腺激素开关？",
+          "why_tractable_zh": "已有 2025 染色体级海豹基因组与 Ilardo 2018/2021 人类遗传证据；人类 OTT 770315。无 EPO 依赖表述须回原文核对。",
+          "negative_ott": 247341,
+          "convergent_ott": 770315,
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation",
+        "hypoxia_tolerance",
+        "cardiovascular_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Qvist J et al. (1986). Journal of Applied Physiology. PMID: 3096941.",
+          "url": "https://doi.org/10.1152/jappl.1986.61.4.1560"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Hurford WE et al. (1996). Journal of Applied Physiology. PMID: 8847318.",
+          "url": "https://doi.org/10.1152/jappl.1996.80.1.298"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Thornton SJ et al. (2001). PNAS. PMID: 11481497.",
+          "url": "https://doi.org/10.1073/pnas.151192098"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Ilardo MA et al. (2018). Cell. PMID: 29677510.",
+          "url": "https://doi.org/10.1016/j.cell.2018.03.054"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Ilardo M et al. (2021). Frontiers in Physiology. PMID: 35177992.",
+          "url": "https://doi.org/10.3389/fphys.2021.760851"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Noh HJ et al. (2022). Communications Biology. PMID: 35177770.",
+          "url": "https://doi.org/10.1038/s42003-022-03089-2"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Leptonychotes weddellii (TaxID 9713): GCF_054177405.1 / GCA_054177405.2, ASM5417740v2, Chromosome, 17 chromosomes, 2401725666 bp, PRJNA512907, release 2025-12-24.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9713/dataset_report"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "Local OneZoom oz.sqlite (leaf 886641, OTT 175259, IUCN LC; Phocidae 749626 age 18.296297; Mammalia 244265 age 180.0) & GBIF Backbone usageKey 2434784.",
+          "url": "https://www.gbif.org/species/2434784"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "Schipke JD et al. (2026). Diving and Hyperbaric Medicine. PMID: 42743578.",
+          "url": "https://doi.org/10.28920/dhm56.3.365-370"
+        }
+      ],
+      "pending_notes": [
+        "Qvist 1986 动脉血红蛋白 15.1 至 22.4 g/100 ml [待确认]（本轮笔记摘要未收录这对数字）",
+        "Ilardo 文献中无 EPO 依赖红系前体增殖 [待确认]（本轮摘要引句未写出）",
+        "Noh 2022 论文对应的具体组装 accession [待确认]",
+        "自然最大寿命、潜水极限深度与世代时间 [待确认]",
+        "韦德尔氏海豹脾脏边缘区 / DC 微解剖 [待确认]"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Carnivora",
+        "Phocidae",
+        "Leptonychotes",
+        "Leptonychotes_weddellii"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md"
     }
   ],
   "by_ott": {
@@ -7850,7 +11189,16 @@
     "609510": "octopus-bimaculoides",
     "14971": "dionaea-muscipula",
     "333885": "rosa-canina",
-    "901720": "ophioglossum-reticulatum"
+    "901720": "ophioglossum-reticulatum",
+    "176532": "branchiostoma-floridae",
+    "227494": "petromyzon-marinus",
+    "400227": "ginglymostoma-cirratum",
+    "1026500": "scyliorhinus-canicula",
+    "550662": "callorhinchus-milii",
+    "940184": "xenopus-tropicalis",
+    "114170": "gadus-morhua",
+    "3630306": "photocorynus-spiniceps",
+    "175259": "leptonychotes-weddellii"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -7933,7 +11281,43 @@
     "ophioglossum-reticulatum": "ophioglossum-reticulatum",
     "Ophioglossum_reticulatum": "ophioglossum-reticulatum",
     "Ophioglossum-reticulatum": "ophioglossum-reticulatum",
-    "ophioglossum_reticulatum": "ophioglossum-reticulatum"
+    "ophioglossum_reticulatum": "ophioglossum-reticulatum",
+    "branchiostoma-floridae": "branchiostoma-floridae",
+    "Branchiostoma_floridae": "branchiostoma-floridae",
+    "Branchiostoma-floridae": "branchiostoma-floridae",
+    "branchiostoma_floridae": "branchiostoma-floridae",
+    "petromyzon-marinus": "petromyzon-marinus",
+    "Petromyzon_marinus": "petromyzon-marinus",
+    "Petromyzon-marinus": "petromyzon-marinus",
+    "petromyzon_marinus": "petromyzon-marinus",
+    "ginglymostoma-cirratum": "ginglymostoma-cirratum",
+    "Ginglymostoma_cirratum": "ginglymostoma-cirratum",
+    "Ginglymostoma-cirratum": "ginglymostoma-cirratum",
+    "ginglymostoma_cirratum": "ginglymostoma-cirratum",
+    "scyliorhinus-canicula": "scyliorhinus-canicula",
+    "Scyliorhinus_canicula": "scyliorhinus-canicula",
+    "Scyliorhinus-canicula": "scyliorhinus-canicula",
+    "scyliorhinus_canicula": "scyliorhinus-canicula",
+    "callorhinchus-milii": "callorhinchus-milii",
+    "Callorhinchus_milii": "callorhinchus-milii",
+    "Callorhinchus-milii": "callorhinchus-milii",
+    "callorhinchus_milii": "callorhinchus-milii",
+    "xenopus-tropicalis": "xenopus-tropicalis",
+    "Xenopus_tropicalis": "xenopus-tropicalis",
+    "Xenopus-tropicalis": "xenopus-tropicalis",
+    "xenopus_tropicalis": "xenopus-tropicalis",
+    "gadus-morhua": "gadus-morhua",
+    "Gadus_morhua": "gadus-morhua",
+    "Gadus-morhua": "gadus-morhua",
+    "gadus_morhua": "gadus-morhua",
+    "photocorynus-spiniceps": "photocorynus-spiniceps",
+    "Photocorynus_spiniceps": "photocorynus-spiniceps",
+    "Photocorynus-spiniceps": "photocorynus-spiniceps",
+    "photocorynus_spiniceps": "photocorynus-spiniceps",
+    "leptonychotes-weddellii": "leptonychotes-weddellii",
+    "Leptonychotes_weddellii": "leptonychotes-weddellii",
+    "Leptonychotes-weddellii": "leptonychotes-weddellii",
+    "leptonychotes_weddellii": "leptonychotes-weddellii"
   },
   "by_period": {
     "hadean": [],
@@ -7953,15 +11337,23 @@
     "ediacaran": [],
     "cambrian": [
       "turritopsis-dohrnii",
-      "ramazzottius-varieornatus"
+      "ramazzottius-varieornatus",
+      "branchiostoma-floridae"
     ],
-    "ordovician": [],
-    "silurian": [],
+    "ordovician": [
+      "petromyzon-marinus"
+    ],
+    "silurian": [
+      "ginglymostoma-cirratum",
+      "scyliorhinus-canicula"
+    ],
     "devonian": [
-      "neoceratodus-forsteri"
+      "neoceratodus-forsteri",
+      "scyliorhinus-canicula"
     ],
     "carboniferous": [
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "xenopus-tropicalis"
     ],
     "permian": [
       "neoceratodus-forsteri",
@@ -7972,7 +11364,10 @@
     ],
     "jurassic": [
       "octopus-bimaculoides",
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "petromyzon-marinus",
+      "ginglymostoma-cirratum",
+      "callorhinchus-milii"
     ],
     "cretaceous": [
       "welwitschia-mirabilis",
@@ -7982,7 +11377,9 @@
       "sapria-himalayana",
       "ramazzottius-varieornatus",
       "octopus-bimaculoides",
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "gadus-morhua",
+      "photocorynus-spiniceps"
     ],
     "paleogene": [
       "welwitschia-mirabilis",
@@ -7998,7 +11395,9 @@
       "calypte-anna",
       "apis-mellifera",
       "dionaea-muscipula",
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "gadus-morhua",
+      "photocorynus-spiniceps"
     ],
     "neogene": [
       "giraffa-camelopardalis",
@@ -8016,7 +11415,10 @@
       "apis-mellifera",
       "dionaea-muscipula",
       "rosa-canina",
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "gadus-morhua",
+      "photocorynus-spiniceps",
+      "leptonychotes-weddellii"
     ],
     "quaternary": [
       "giraffa-camelopardalis",
@@ -8038,7 +11440,16 @@
       "octopus-bimaculoides",
       "dionaea-muscipula",
       "rosa-canina",
-      "ophioglossum-reticulatum"
+      "ophioglossum-reticulatum",
+      "branchiostoma-floridae",
+      "petromyzon-marinus",
+      "ginglymostoma-cirratum",
+      "scyliorhinus-canicula",
+      "callorhinchus-milii",
+      "xenopus-tropicalis",
+      "gadus-morhua",
+      "photocorynus-spiniceps",
+      "leptonychotes-weddellii"
     ]
   },
   "generator": "build_species_atlas.py"

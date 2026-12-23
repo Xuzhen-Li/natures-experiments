@@ -173,7 +173,7 @@ assert.strictEqual(R.flyLinkBlocked({ name: "dinosauria" }), true, "null spine o
 var neo = R.atlasDestinationsForPeriod("neogene", 0);
 assert.ok(neo.some(function (d) { return d.ott === 768674 && d.pinpoint === "@=768674"; }), "giraffe neogene dest");
 assert.strictEqual(R.speciesForPeriod("cambrian")[0].species_id, "turritopsis-dohrnii");
-assert.strictEqual(problems.problems.length, 18);
+assert.strictEqual(problems.problems.length, 19);
 assert.ok(R.problemById("desiccation_tolerance").count >= 3, "desiccation_tolerance includes welwitschia, moloch, tardigrade");
 assert.strictEqual(R.speciesMatchingFilter("emerging_model", "regeneration")[0].common_zh, "灯塔水母");
 

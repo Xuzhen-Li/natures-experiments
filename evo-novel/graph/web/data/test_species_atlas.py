@@ -42,6 +42,15 @@ FOCAL = (
     ("dionaea-muscipula", "dionaea-muscipula.md", "dionaea-muscipula", 14971, "Dionaea muscipula", "classic_solved"),
     ("rosa-canina", "rosa-canina.md", "rosa-canina", 333885, "Rosa canina", "classic_solved"),
     ("ophioglossum-reticulatum", "ophioglossum-reticulatum.md", "ophioglossum-reticulatum", 901720, "Ophioglossum reticulatum", "understudied_experiment"),
+    ("branchiostoma-floridae", "branchiostoma-floridae.md", "branchiostoma-floridae", 176532, "Branchiostoma floridae", "classic_solved"),
+    ("petromyzon-marinus", "petromyzon-marinus.md", "petromyzon-marinus", 227494, "Petromyzon marinus", "classic_solved"),
+    ("ginglymostoma-cirratum", "ginglymostoma-cirratum.md", "ginglymostoma-cirratum", 400227, "Ginglymostoma cirratum", "classic_solved"),
+    ("scyliorhinus-canicula", "scyliorhinus-canicula.md", "scyliorhinus-canicula", 1026500, "Scyliorhinus canicula", "emerging_model"),
+    ("callorhinchus-milii", "callorhinchus-milii.md", "callorhinchus-milii", 550662, "Callorhinchus milii", "classic_solved"),
+    ("xenopus-tropicalis", "xenopus-tropicalis.md", "xenopus-tropicalis", 940184, "Xenopus tropicalis", "classic_solved"),
+    ("gadus-morhua", "gadus-morhua.md", "gadus-morhua", 114170, "Gadus morhua", "classic_solved"),
+    ("photocorynus-spiniceps", "photocorynus-spiniceps.md", "photocorynus-spiniceps", 3630306, "Photocorynus spiniceps", "emerging_model"),
+    ("leptonychotes-weddellii", "leptonychotes-weddellii.md", "leptonychotes-weddellii", 175259, "Leptonychotes weddellii", "classic_solved"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -103,6 +112,33 @@ RANKED_TAXA = {
     ],
     "ophioglossum-reticulatum": [
         "Plantae", "Tracheophyta", "Polypodiopsida", "Ophioglossales", "Ophioglossaceae", "Ophioglossum", "Ophioglossum_reticulatum",
+    ],
+    "branchiostoma-floridae": [
+        "Animalia", "Chordata", "Leptocardii", "Amphioxiformes", "Branchiostomatidae", "Branchiostoma", "Branchiostoma_floridae",
+    ],
+    "petromyzon-marinus": [
+        "Animalia", "Chordata", "Petromyzonti", "Petromyzontiformes", "Petromyzontidae", "Petromyzon", "Petromyzon_marinus",
+    ],
+    "ginglymostoma-cirratum": [
+        "Animalia", "Chordata", "Elasmobranchii", "Orectolobiformes", "Ginglymostomatidae", "Ginglymostoma", "Ginglymostoma_cirratum",
+    ],
+    "scyliorhinus-canicula": [
+        "Animalia", "Chordata", "Elasmobranchii", "Carcharhiniformes", "Scyliorhinidae", "Scyliorhinus", "Scyliorhinus_canicula",
+    ],
+    "callorhinchus-milii": [
+        "Animalia", "Chordata", "Holocephali", "Chimaeriformes", "Callorhinchidae", "Callorhinchus", "Callorhinchus_milii",
+    ],
+    "xenopus-tropicalis": [
+        "Animalia", "Chordata", "Amphibia", "Anura", "Pipidae", "Xenopus", "Xenopus_tropicalis",
+    ],
+    "gadus-morhua": [
+        "Animalia", "Chordata", "Actinopterygii", "Gadiformes", "Gadidae", "Gadus", "Gadus_morhua",
+    ],
+    "photocorynus-spiniceps": [
+        "Animalia", "Chordata", "Actinopterygii", "Lophiiformes", "Linophrynidae", "Photocorynus", "Photocorynus_spiniceps",
+    ],
+    "leptonychotes-weddellii": [
+        "Animalia", "Chordata", "Mammalia", "Carnivora", "Phocidae", "Leptonychotes", "Leptonychotes_weddellii",
     ],
 }
 
@@ -272,8 +308,8 @@ def test_atlas_files():
         con.close()
 
     problems = problem_obj["problems"]
-    check(problem_obj["problem_count"] == 18, problem_obj["problem_count"])
-    check(len(problems) == 18, len(problems))
+    check(problem_obj["problem_count"] == len(atlas.PROBLEM_TAGS), problem_obj["problem_count"])
+    check(len(problems) == len(atlas.PROBLEM_TAGS), len(problems))
     check([p["id"] for p in problems] == list(atlas.PROBLEM_TAG_IDS), [p["id"] for p in problems])
     for spec, row in zip(atlas.PROBLEM_TAGS, problems):
         check(row["id"] == spec["id"], row)
@@ -283,7 +319,7 @@ def test_atlas_files():
         check(row["count"] == len(row["species_slugs"]) == len(row["species_otts"]), row)
         check(row["count"] >= 0, row)
     empty = [p["id"] for p in problems if p["count"] == 0]
-    check(not empty, f"expected all 18 problem tags covered, still empty: {empty}")
+    check(not empty, f"expected all {len(atlas.PROBLEM_TAGS)} problem tags covered, still empty: {empty}")
     intake = problem_obj["by_intake_type"]
     check(set(intake) == set(atlas.INTAKE_TYPES), intake)
     expected_intake = {t: sum(1 for row in FOCAL if row[5] == t) for t in atlas.INTAKE_TYPES}
