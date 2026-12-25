@@ -57,6 +57,7 @@ FOCAL = (
     ("gallus-gallus", "gallus-gallus.md", "gallus-gallus", 153563, "Gallus gallus", "classic_solved"),
     ("rousettus-aegyptiacus", "rousettus-aegyptiacus.md", "rousettus-aegyptiacus", 813034, "Rousettus aegyptiacus", "classic_solved"),
     ("vicugna-pacos", "vicugna-pacos.md", "vicugna-pacos", 906301, "Vicugna pacos", "classic_solved"),
+    ("hippocampus-erectus", "hippocampus-erectus.md", "hippocampus-erectus", 630161, "Hippocampus erectus", "classic_solved"),
 )
 RANKED_TAXA = {
     "giraffa-camelopardalis": [
@@ -163,6 +164,9 @@ RANKED_TAXA = {
     ],
     "vicugna-pacos": [
         "Animalia", "Chordata", "Mammalia", "Artiodactyla", "Camelidae", "Vicugna", "Vicugna_pacos",
+    ],
+    "hippocampus-erectus": [
+        "Animalia", "Chordata", "Actinopterygii", "Syngnathiformes", "Syngnathidae", "Hippocampus", "Hippocampus_erectus",
     ],
 }
 

@@ -38,6 +38,10 @@
         - [Channichthyidae](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/)
           - [Chaenocephalus](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/)
             - [Chaenocephalus aceratus](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md)
+      - [Syngnathiformes](Animalia/Chordata/Actinopterygii/Syngnathiformes/)
+        - [Syngnathidae](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/)
+          - [Hippocampus](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/)
+            - [Hippocampus erectus](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md)
     - [Amphibia](Animalia/Chordata/Amphibia/)
       - [Anura](Animalia/Chordata/Amphibia/Anura/)
         - [Dendrobatidae](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/)
@@ -219,3 +223,4 @@
 | 原鸡 | *Gallus gallus* | 153563 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gallus-gallus) |
 | 埃及果蝠 | *Rousettus aegyptiacus* | 813034 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus) |
 | 羊驼 | *Vicugna pacos* | 906301 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos) |
+| 线纹海马 | *Hippocampus erectus* | 630161 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus) |

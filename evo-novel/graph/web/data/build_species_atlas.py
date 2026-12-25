@@ -90,6 +90,7 @@ SPECIES_ORDER = (
     "gallus-gallus",
     "rousettus-aegyptiacus",
     "vicugna-pacos",
+    "hippocampus-erectus",
 )
 SHORT_ALIAS = {
     "giraffa-camelopardalis": "giraffe",

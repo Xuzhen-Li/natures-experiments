@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-35%20科%2035%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-36%20科%2036%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -15,7 +15,7 @@
 
 自然界在过去数亿年里，已经替我们做完了无数场极端演化实验：长颈鹿顶着两倍于常人的血压抬头觅食，裸鼹鼠活过三十年几乎不生肿瘤且断氧十八分钟还能靠果糖护脑，安氏蜂鸟把鲜味受体改造成糖分雷达又删掉 `FBP2` 点燃悬停肌，横纲水熊虫给染色质披上独创防弹蛋白 `Dsup` 扛过辐射与干涸，加州双斑蛸靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码点亮无脊椎动物最庞大大脑，捕蝇草没有一颗神经元却能靠 `DmMSL10/FLYC1` 连数两次触发毛迅猛合夹，狗蔷薇以双峰着丝粒打破五倍体奇数多倍体不育铁律，网脉瓶尔小草把超过一千二百条染色体塞进一枚巴掌大的心形蕨叶里，白骨壤扎根海水滩涂泵盐结晶，毒鹅膏用核糖体直接编织致命双环八肽。
 
-「**天然实验**」把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 7 大门类 28 科**（首次纳入棘皮动物门 `Echinodermata`）/ **植物界 3 大纲 6 科** / **真菌界担子菌门 1 科**共 **35 个代表科**，并将 **19 个遗传学核心问题全部点亮**）：
+「**天然实验**」把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 7 大门类 29 科**（首次纳入棘皮动物门 `Echinodermata`）/ **植物界 3 大纲 6 科** / **真菌界担子菌门 1 科**共 **36 个代表科**，并将 **19 个遗传学核心问题全部点亮**）：
 
 - **面向自然爱好者**：点开任意物种，先读一篇流畅好懂的自然志，看清它凭什么演化出极端绝技，又为此付出了什么代价。
 - **面向生命科学研究者**：展开同一份档案的科研层，直接查看生活史底账、基因组现状、近缘阴性与远缘趋同对照、已发表分子机制，以及按成熟度筛选的开放遗传学问题。
@@ -37,11 +37,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 35 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 36 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（35 个代表科 · 动物 / 植物 / 真菌三界 · 19/19 遗传学问题全亮）
+## 已收录物种（36 个代表科 · 动物 / 植物 / 真菌三界 · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -325,6 +325,15 @@
       <p><a href="species/Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gfp-lined-seahorse.jpg/960px-Gfp-lined-seahorse.jpg" alt="线纹海马 Hippocampus erectus" width="100%" />
+      <p><strong>线纹海马 <em>Hippocampus erectus</em></strong> · <code>辐鳍鱼纲 · 海龙科</code> · <code>已解经典</code></p>
+      <p>雄性育儿袋妊娠，解剖无明确脾脏。斑马鱼同源敲入 <code>tlx1A208T</code> / <code>G622A</code> 复现全部个体无脾。</p>
+      <p>对照：近缘 <strong>虎尾海马 / 宽吻海龙</strong>（OTT 630158 / 251396）；远缘 <strong>斑马鱼 / 热带爪蟾 / 大西洋鳕</strong>（OTT 1005914 / 940184 / 114170）。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>从文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，到鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并串起树突状细胞与滤泡树突状细胞的分工。</p>
       <p><a href="research/topics/spleen-immunity-dc-evolution.md">阅读专题文档</a> · <a href="species/README.md">浏览七级分类图文库</a></p>
@@ -340,7 +349,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 28 科）
+├── Animalia（动物界 · 29 科）
 │   ├── Annelida（环节动物门）
 │   │   └── Polychaeta / Sabellida / Siboglinidae / Riftia / Riftia_pachyptila（巨型管虫）
 │   ├── Arthropoda（节肢动物门）
@@ -350,6 +359,7 @@ species/
 │   │   ├── Actinopterygii / Gadiformes / Gadidae / Gadus / Gadus_morhua（大西洋鳕）
 │   │   ├── Actinopterygii / Lophiiformes / Linophrynidae / Photocorynus / Photocorynus_spiniceps（棘刺光角鮟鱇）
 │   │   ├── Actinopterygii / Perciformes / Channichthyidae / Chaenocephalus / Chaenocephalus_aceratus（南极鳄冰鱼）
+│   │   ├── Actinopterygii / Syngnathiformes / Syngnathidae / Hippocampus / Hippocampus_erectus（线纹海马）
 │   │   ├── Amphibia / Anura / Dendrobatidae / Phyllobates / Phyllobates_terribilis（金色箭毒蛙）
 │   │   ├── Amphibia / Anura / Pipidae / Xenopus / Xenopus_tropicalis（热带爪蟾）
 │   │   ├── Aves / Apodiformes / Trochilidae / Calypte / Calypte_anna（安氏蜂鸟）
@@ -449,7 +459,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 35 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
+本页展示的 36 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -488,3 +498,4 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 原鸡 *Gallus gallus* | Jason Thompson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Red_Junglefowl.jpg](https://commons.wikimedia.org/wiki/File:Red_Junglefowl.jpg) |
 | 埃及果蝠 *Rousettus aegyptiacus* | Arpingstone | Public domain | [File:Egyptian.fruitbat.arp.jpg](https://commons.wikimedia.org/wiki/File:Egyptian.fruitbat.arp.jpg) |
 | 羊驼 *Vicugna pacos* | Gouwenaar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:20191229_alpaca.jpg](https://commons.wikimedia.org/wiki/File:20191229_alpaca.jpg) |
+| 线纹海马 *Hippocampus erectus* | Yinan Chen | Public Domain | [File:Gfp-lined-seahorse.jpg](https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg) |
