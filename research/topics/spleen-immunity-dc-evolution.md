@@ -2,13 +2,13 @@
 
 # 脾脏、适应性免疫与树突状细胞：从天然实验到人类临床
 
-> 专题执笔：Worker 4 · 核验日期 2026-12-23  
+> 专题执笔：Worker 4 · 核验日期 2026-12-23；海马 `tlx1` 单位点无脾专题增补：Worker 2B · 2026-12-25  
 > 全部 DOI、PMID、基因符号、组装号、统计数字与图片 URL 均取自本轮已核验真源包。未闭合项标 `[待确认]`，开放设想标 `[推测]`。  
-> 真源：`.cursor/plans/spleen-dc-notes/01-spleen-origin-and-ica.md`、`02-adaptive-immunity-knockouts-and-redpulp.md`、`03-dc-fdc-xl-evolution-and-human-translation.md`、`04-verified-wikimedia-media.md`。
+> 真源：`.cursor/plans/spleen-dc-notes/01-spleen-origin-and-ica.md`、`02-adaptive-immunity-knockouts-and-redpulp.md`、`03-dc-fdc-xl-evolution-and-human-translation.md`、`04-verified-wikimedia-media.md`；海马增补另核 `.cursor/plans/seahorse-notes/01-seahorse-tlx1-sources.md`、`02-verified-media.md`。
 
-人类脾脏同时承担三件事：过滤血液、组织适应性免疫、储存可动员的红细胞。出生时没有脾脏的婴儿、切脾后的成人、疫苗需要长期记忆的健康人，以及深潜缺氧或器官移植中的患者，都直接碰到这三件事里的某一件。自然界已经把这些模块拆开做过实验：文昌鱼没有真正脾脏，却留下人类 `RAG1/2` 的转座子前体；海七鳃鳗用肠道盲道和 `VLR` 平行做出 B 样与 T 样分工；软骨鱼第一次出现独立脾脏白髓；热带爪蟾把 `RPSA` 无脾表型搬进活体胚胎；大西洋鳕和棘刺光角鮟鱇分别丢掉 `MHC II/CD4` 与整套 `RAG` 介导适应性免疫；韦德尔氏海豹和人类巴瑶族则把红髓储血推到生理与遗传两端。把这些天然实验读清楚，可以直接推进孤立性先天无脾症、疫苗长效记忆、`RAG` 相关免疫缺陷、移植耐受、缺氧储血，以及脾脏树突状细胞（DC）与滤泡树突状细胞（FDC）的三线临床转化。
+人类脾脏同时承担三件事：过滤血液、组织适应性免疫、储存可动员的红细胞。出生时没有脾脏的婴儿、切脾后的成人、疫苗需要长期记忆的健康人，以及深潜缺氧或器官移植中的患者，都直接碰到这三件事里的某一件。自然界已经把这些模块拆开做过实验：文昌鱼没有真正脾脏，却留下人类 `RAG1/2` 的转座子前体；海七鳃鳗用肠道盲道和 `VLR` 平行做出 B 样与 T 样分工；软骨鱼第一次出现独立脾脏白髓；热带爪蟾把 `RPSA` 无脾表型搬进活体胚胎；线纹海马带着 `tlx1` 同源框单位点替换，斑马鱼同源敲入 `tlx1A208T` / `G622A` 后所检个体全数无脾；大西洋鳕和棘刺光角鮟鱇分别丢掉 `MHC II/CD4` 与整套 `RAG` 介导适应性免疫；韦德尔氏海豹和人类巴瑶族则把红髓储血推到生理与遗传两端。把这些天然实验读清楚，可以直接推进孤立性先天无脾症、疫苗长效记忆、`RAG` 相关免疫缺陷、移植耐受、缺氧储血，以及脾脏树突状细胞（DC）与滤泡树突状细胞（FDC）的三线临床转化。
 
-本专题深度解读核心 9 个代表物种，并在文末「阅读路径」附 6 个已上线免疫延伸科档案（紫海胆、蒲氏盲鳗、斑马鱼、原鸡、埃及果蝠、羊驼）的双向直链。文内「阅读站内七级档案」指向仓库相对路径，「在互动生命树中定位」指向线上抽屉。
+本专题深度解读核心 9 个代表物种，并增补海马 `tlx1` 单位点无脾专题（第三节 `3.6`），文末「阅读路径」附 7 个免疫延伸科档案直链（紫海胆、蒲氏盲鳗、斑马鱼、原鸡、埃及果蝠、羊驼、线纹海马）。文内「阅读站内七级档案」指向仓库相对路径，「在互动生命树中定位」指向线上抽屉。
 
 ---
 
@@ -16,7 +16,7 @@
 
 | 人类关键难题 | 临床或基础医学要点（已核） | 自然实验物种 | 核心基因 / 结构 | 当前证据边界 |
 |---|---|---|---|---|
-| 孤立性先天无脾症（ICA） | ICA 患者出生时无脾、无其他发育缺陷，易发生危及生命的细菌感染。`RPSA` 单倍剂量不足是已核主因之一；翻译区与非翻译区突变可呈不完全外显。 | 热带爪蟾 *Xenopus tropicalis*；人类 *Homo sapiens* | `RPSA`；脾原基 `nkx2-5`、`bapx1`、`pod1`；人类另核到 `NKX2-5`、`NKX2-3`、`SF-1`–`TLX1` | 人类 ICA 以 `TLX1` 编码突变为主因的英文摘要证据 `[待确认]`。斑马鱼 `tlx1` 突变可造成先天无脾，作为硬骨鱼对照。 |
+| 孤立性先天无脾症（ICA） | ICA 患者出生时无脾、无其他发育缺陷，易发生危及生命的细菌感染。`RPSA` 单倍剂量不足是已核主因之一；翻译区与非翻译区突变可呈不完全外显。 | 热带爪蟾 *Xenopus tropicalis*；线纹海马 *Hippocampus erectus*（`tlx1` 单点变异；斑马鱼同源敲入 `tlx1A208T` / `G622A` 致全数无脾）；斑马鱼 *Danio rerio*（`tlx1` 敲除）；人类 *Homo sapiens* | `RPSA`；脾原基 `nkx2-5`、`bapx1`、`pod1`；人类另核到 `NKX2-5`、`NKX2-3`、`SF-1`–`TLX1`；海马 / 海龙 `tlx1` 同源框 Ala→Thr，功能编号按斑马鱼 `tlx1A208T` | 人类 ICA 以 `TLX1` 编码突变为主因的英文摘要证据 `[待确认]`。三重对比：爪蟾 `RPSA` 敲低、斑马鱼 `tlx1` 敲除、海马 `tlx1` 单位点（斑马鱼敲入复现全数无脾）。敲入实验在斑马鱼完成，不是海马活体敲入。海马自身 Tlx1 残基编号 `[待确认]`。 |
 | 人类生发中心与疫苗长效记忆 | 哺乳动物 GC 亮区由 FDC 网络滞留未加工抗原；FDC 是高亲和力抗体与 B 细胞记忆所必需。 | 护士鲨 *Ginglymostoma cirratum*；非洲爪蟾 *Xenopus laevis*（姊妹种）；人类脾脏 | 护士鲨滤泡：`CXCR5`、`AID`、`Ki67`、`CXCR4`；哺乳动物 FDC：`CXCL13`、`CR1/CR2`、`FcγR` | 护士鲨有 GC 样滤泡与完整抗原呈递，初次免疫后 `>8` 年仍可回忆；真正基质 FDC 迄今仅见于鸟类与哺乳动物。爪蟾 `XL` 细胞抗原约第 30 天消失，尚非长期库。 |
 | `RAG1/2` 重排失控与免疫缺陷 / 淋巴瘤 | 有颌类用 `RAG` 完成抗原受体基因的体细胞多样化；这条机器的起源可追溯到头索动物转座子。 | 佛罗里达文昌鱼 *Branchiostoma floridae*；棘刺光角鮟鱇 *Photocorynus spiniceps* | `ProtoRAG`、`RAG1`、`RAG2`、`Artemis`；鮟鱇 `rag1`/`rag2` 假基因化，并丢失 `aicda` | `ProtoRAG` 2016/2019 功能实验主材料是同属 *B. belcheri*。人类 `RAG` 缺陷与淋巴瘤的临床队列本轮真源未单列 `[待确认]`。 |
 | CD4⁺ / MHC-II 缺陷与器官移植免疫耐受 | 经典辅助 T 细胞轴依赖 MHC-II、CD4 与不变链。软骨鱼可缺少经典 CD4 模块但仍有多态 MHC-II；鳕鱼把 MHC-II、CD4、Ii 一起丢掉；性寄生鮟鱇进一步拆掉 RAG 与 MHC 呈递。 | 澳洲象鲨 *Callorhinchus milii*；大西洋鳕 *Gadus morhua*；棘刺光角鮟鱇 | 象鲨：缺经典 `CD4` 及多数相关辅助模块，仍有多态 MHC-II。鳕鱼：丢失 MHC-II、CD4、invariant chain（`Ii`）。鮟鱇：`mhc1u`/`mhc2a` 检测不到，仍有 `mhc1z` | 鳕鱼 `Ii` 与基因符号 `CD74` 的对应关系 `[待确认]`。鮟鱇雄鱼与雌鱼血管完全共用循环的组织学逐字证据 `[待确认]`。移植耐受的直接临床外推 `[推测]`。 |
@@ -35,12 +35,13 @@ flowchart TB
   B["海七鳃鳗 Petromyzon marinus<br/>无真正脾脏 · 肠道盲道 typhlosole 前脾造血<br/>鳃尖类胸腺 thymoid · VLRA / VLRB / VLRC"]
   C["软骨鱼三杰<br/>护士鲨：首个真脾脏白髓 + MHC-II+ DC 网络 + GC 样滤泡<br/>小斑猫鲨：脾脏约 4 个月出现 · 31 条染色体基因组<br/>澳洲象鲨：缺经典 CD4 模块 · 仍有多态 MHC-II"]
   D["热带爪蟾 Xenopus tropicalis<br/>RPSA 敲低复现无脾 · 人类 ICA 活体模型<br/>姊妹种非洲爪蟾：XL 细胞一身二任 cDC 与 FDC 样功能"]
+  D2["线纹海马 Hippocampus erectus<br/>tlx1 同源框单位点 Ala→Thr · 解剖无明确脾脏<br/>斑马鱼敲入 tlx1A208T / G622A 与 tlx1 敲除同样全数无脾"]
   E["天然免疫敲除<br/>大西洋鳕：丢失 MHC-II / CD4 / Ii · MHC-I 进入内体<br/>棘刺光角鮟鱇：RAG1/2 假基因化 · MHC 呈递严重退化"]
   F["红髓储血天花板<br/>韦德尔氏海豹：巨脾收缩储血 · 约 20.1 L 红细胞<br/>人类巴瑶族：PDE10A 自然选择增大脾脏"]
-  A --> B --> C --> D --> E --> F
+  A --> B --> C --> D --> D2 --> E --> F
 ```
 
-这条阶梯按已核解剖与基因事实排列，用来对照人类问题，并不表示每一步都由前一种直接变成后一种。文昌鱼与七鳃鳗都还没有真正脾脏；软骨鱼第一次给出独立脾脏白髓；爪蟾把脾发育基因接到人类 ICA；鳕鱼与鮟鱇是有颌类内部的天然敲除；海豹与巴瑶族把同一器官的储血功能推到极限。
+这条阶梯按已核解剖与基因事实排列，用来对照人类问题，并不表示每一步都由前一种直接变成后一种。文昌鱼与七鳃鳗都还没有真正脾脏；软骨鱼第一次给出独立脾脏白髓；爪蟾把脾发育基因接到人类 ICA；线纹海马把同一条 ICA 问题接到 `tlx1` 单位点，功能验证落在斑马鱼同源敲入；鳕鱼与鮟鱇是有颌类内部的天然敲除；海豹与巴瑶族把同一器官的储血功能推到极限。
 
 ### 图 2 · 造血系 DC 与基质系 FDC 的分工，以及人类脾脏微解剖
 
@@ -75,7 +76,7 @@ flowchart LR
 
 ## 三、九大已上线代表物种深度解读与当前研究进展
 
-下列配图全部使用本轮 HEAD 实测 HTTP 200 的 `upload.wikimedia.org/.../960px-...` 地址。文昌鱼 Commons 无本种合格实拍，图为同属替补。鮟鱇图为伦敦自然史博物馆模型。
+下列配图全部使用本轮实测 HTTP 200 的 `upload.wikimedia.org/.../960px-...` 地址。文昌鱼 Commons 无本种合格实拍，图为同属替补。鮟鱇图为伦敦自然史博物馆模型。核心 9 种配图沿用 2026-12-23 HEAD 核验；`3.6` 线纹海马主图与配图为 2026-12-25 GET 实测 HTTP 200。
 
 ### 3.1 ProtoRAG 起源：没有脾脏的头索动物
 
@@ -292,6 +293,36 @@ flowchart LR
 </p>
 <p align="center"><sub>红髓储血对照：北象海豹 <em>Mirounga angustirostris</em>，加州 Año Nuevo。该种有 MRI 脾收缩证据，本库暂无完整七级档案。摄影：Grendelkhan，<a href="https://commons.wikimedia.org/wiki/File:Mirounga_angustirostris_calling_1_edit.jpg">Wikimedia Commons 文件页</a>，许可：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
 
+### 3.6 海马 `tlx1` 单位点替换与无脾：斑马鱼同源敲入证据
+
+核心 9 种之外，人类 ICA 还需要第三条硬骨鱼证据：自然界已经出现过「一个氨基酸替换对应整个脾脏缺席」的谱系。湿实验焦点种是线纹海马 *Hippocampus erectus*。功能开关本身是在斑马鱼里敲进去的同源位点，用来回答：单个点突变是否足以关掉整个器官。
+
+<table>
+  <tr>
+    <td width="42%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gfp-lined-seahorse.jpg/960px-Gfp-lined-seahorse.jpg" alt="线纹海马 Hippocampus erectus 水族箱活体侧视" width="100%" />
+      <p><sub>线纹海马水族箱活体侧视：吻管、冠状突、躯干骨环与背鳍清晰。摄影：Yinan Chen，<a href="https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg">Wikimedia Commons 文件页</a>，许可：Public Domain（Creative Commons Public Domain Dedication）。</sub></p>
+    </td>
+    <td valign="top">
+      <p><strong>线纹海马 <em>Hippocampus erectus</em></strong> · OTT <code>630161</code> · NCBI taxid <code>109281</code> · 本轮 NCBI Datasets 公开组装数 <code>0</code></p>
+      <p><strong>核心突破。</strong>Liu et al. 2022 <em>Nature Communications</em>（PMID <code>36494371</code>，PMC <code>PMC9734139</code>，DOI <code>10.1038/s41467-022-35338-7</code>）写明：海马 <code>tlx1</code> 转录因子同源框里一处特异氨基酸替换，与海马无脾相关，并用斑马鱼 CRISPR-Cas9 验证。解剖确认 *H. erectus* 等所检海马无明确脾脏。斑马鱼同源敲入 <code>tlx1A208T</code>（核苷酸供体 <code>G622A</code>）与全基因敲除 <code>tlx1▲</code> 一样，所有检查个体均无脾；紧邻位点 <code>tlx1A207T</code> 脾脏完全正常。单靠这一个点突变，就在斑马鱼里复现了整个脾脏缺失表型。</p>
+      <p><strong>为什么单个点突变就能关掉整个器官。</strong>脾脏要长出来，依赖 <code>tlx1</code> 这类同源框转录因子在原基里按时打开下游程序。Liu 2022 图注写：海马在同源框发生丙氨酸（A, Ala）到苏氨酸（T, Thr）的错义突变。18 种海马 PCR 全部检出苏氨酸密码子 <code>ACT</code>，其他脊椎动物为丙氨酸密码子 <code>GCT</code> / <code>GCC</code> / <code>GCG</code>。斑马鱼把同一位置改成 <code>A208T</code> 后，表型与整基因敲除 <code>tlx1▲</code> 重合：所检个体全数无脾。邻近的 <code>A207T</code> 只隔一个残基，脾脏仍与野生型相似。因此，关掉整个器官的是这一处特异残基，邻近位点替换本身不够。Methods 样本量：野生型 23，<code>tlx1▲</code> 11，<code>tlx1A208T</code> 27，<code>tlx1A207T</code> 17。</p>
+      <p><strong>雄性育儿袋免疫耐受假说。</strong>海龙科雄鱼育儿，海马雄性妊娠把卵包进胎盘样组织。摘要提出：父亲要免疫耐受异体胚胎，雄性妊娠与特定免疫适应共演化；<code>tlx1</code> 氨基酸替换与海马无脾相关。正文把无脾、MHC / 补体通路改变与育儿袋妊娠放在同一套免疫基因简化叙事里。作者同时保留因果保留意见：该突变当初是否直接造成这一海龙科支系的功能性无脾，还是另有突变先去掉脾发育基因的稳定选择、随后 <code>tlx1</code> 才突变，现有数据不能判定。</p>
+      <p><strong>海马与海龙的物种边界。</strong>Liu 2022：所检 *Hippocampus* 与 *Syngnathus* 均无明确脾脏，并共享该 <code>tlx1</code> 突变；*Syngnathoides biaculeatus* 与 *Nerophis ophidion* 保留脾脏。Roth et al. 2020 <em>PNAS</em>（PMID <code>32284407</code>，DOI <code>10.1073/pnas.1916251117</code>）必须按属拆开：海龙属 *Syngnathus* 丢失 MHC II 通路若干基因；海马属 *Hippocampus* 的不变链（<code>CD74</code>）高度分歧，MHC II 序列也高度分歧，但没有出现与 *Syngnathus* 相同的 MHC II 基因丢失。不得把「海龙科丢失 MHC II」写成海马与海龙同一件事。Roth 2020 基因组样本无 *H. erectus*。</p>
+      <p><strong>基因组与实验就绪度。</strong>焦点种 *H. erectus* 本轮 NCBI Datasets / Assembly 组装数为 0。已发表染色体级组装见 Li et al. 2021（PMID <code>33597547</code>）：总长 <code>420.66 Mb</code>，22 条 superscaffold，contig N50 <code>15.5 Mb</code>，数据在 BioProject <code>PRJNA613175</code> / <code>PRJNA613176</code> / <code>PRJNA612146</code>，本轮仍无 NCBI 组装号。近缘对照虎尾海马 *H. comes* 有 RefSeq 参考基因组 <code>GCF_001891065.2</code>（Scaffold）。IUCN <code>VU</code>。功能验证在斑马鱼，实验可及性按斑马鱼模型计；海马活体敲入本轮未见。</p>
+      <p><strong>尚存边界。</strong>这是斑马鱼同源位点敲入，不是海马活体敲入。海马自身 Tlx1 蛋白残基编号 OA 正文未给出 <code>[待确认]</code>。功能实验编号一律按斑马鱼 <code>A208T</code> / 核苷酸位点 <code>622</code>。Liu 2022 Results / Methods 有一处把方向写成亲水苏氨酸被疏水丙氨酸替换（T→A），与图注、密码子 PCR 及 CRISPR 基因型 A→T 冲突；功能基因型仍按 <code>A208T</code> 记录，冲突原文并列保留。人类 ICA 是否以 <code>TLX1</code> 编码突变为主因，仍 <code>[待确认]</code>。</p>
+      <p><a href="../../species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md">阅读站内七级档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus">在互动生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Boulogne_sur_mer.-_Nausica%C3%A0_%28Hippocampe%29.jpg/960px-Boulogne_sur_mer.-_Nausica%C3%A0_%28Hippocampe%29.jpg" alt="线纹海马活体侧视，尾部卷附" width="50%" />
+</p>
+<p align="center"><sub>线纹海马活体侧视，尾部卷附：头冠、躯干与卷尾完整可见。拍摄地 Nausicaá, Boulogne-sur-Mer。摄影：PIERRE ANDRE LECLERCQ，<a href="https://commons.wikimedia.org/wiki/File:Boulogne_sur_mer.-_Nausica%C3%A0_(Hippocampe).jpg">Wikimedia Commons 文件页</a>，许可：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
+
+人类 ICA 由此形成三重对比。热带爪蟾：<code>RPSA</code> 敲低破坏核糖体生物发生与脾原基基因，给出第一个 <code>RPSA</code> 介导无脾的动物模型。斑马鱼：既有 <code>tlx1</code> 突变造成先天无脾的硬骨鱼对照（Xie 2019，PMID <code>31678534</code>），也有 Liu 2022 的全基因敲除 <code>tlx1▲</code>。线纹海马：天然携带 <code>tlx1</code> 同源框单位点替换，斑马鱼同源敲入 <code>tlx1A208T</code> / <code>G622A</code> 后所检个体全数无脾。三条证据分别对应剂量敏感的核糖体基因、转录因子整基因缺失，以及转录因子上的一个氨基酸开关。斑马鱼延伸档案见文末阅读路径。
+
 ---
 
 ## 四、重点扩展专题：树突状细胞与滤泡树突状细胞的演化与人类三线均衡转化
@@ -346,6 +377,7 @@ flowchart LR
 | 软骨鱼平行种 | 小斑猫鲨、澳洲象鲨 | 猫鲨有 MHC-IIβ 多位点与 TCR/CD3；象鲨缺经典 CD4 模块但仍有多态 MHC-II。 | 两物种脾脏 DC/FDC 单细胞图谱本轮均未核到 `[待确认]`。 |
 | 硬骨鱼 DC 程序 | 斑马鱼、虹鳟（对照，本库无本批档案） | 斑马鱼有 MHC-II+ DC 样细胞，跨器官单细胞鉴定 cDC 与 pDC；虹鳟脾可分离 DC，鳃 CD8α+ DC 转录 Batf3、IRF8 等交叉呈递相关分子。 | 斑马鱼脾脏专职交叉呈递 cDC1 `[待确认]`。虹鳟 XCR1/CLEC9A/ZBTB46 `[待确认]`。 |
 | 天然敲除 | 大西洋鳕 | 丢失 MHC-II、CD4、Ii。MHC-I 进入内体溶酶体。单细胞可见 DC 样簇。 | 鳕鱼 DC cluster 是否等于 cDC1/cDC2，以及交叉呈递是否已由专职 DC 亚群执行，`[待确认]`。鳕鱼是否存在 FDC 或 XL 样细胞 `[待确认]`。 |
+| 脾脏器官缺席 | 线纹海马 *H. erectus* | 解剖无明确脾脏；`tlx1` 同源框 Ala→Thr 与无脾相关。斑马鱼敲入 `tlx1A208T` 所检个体全数无脾。 | 海马脾脏 DC / FDC 图谱本轮未核到 `[待确认]`。Roth 2020：*Hippocampus* 为 CD74 / MHC-II 高度分歧，MHC II 基因丢失只在 *Syngnathus* 成立。 |
 | 两栖双功能 | 非洲爪蟾 *X. laevis* | 免疫球蛋白类别转换与体细胞高频突变发生在没有 GC 的条件下。单一 DC 兼具 cDC 与 FDC 属性：高表达 MHC-II，并把天然抗原展示在细胞表面。评论把这群细胞叫做 XL 细胞。Paiola 2022 提出 XL 为造血起源。 | 一手实验种是 *X. laevis*。Flowers 2026：抗原第 16 天仍在表面，第 30 天消失；XL 在体液应答中充当 APC，但不作为维持记忆 B 细胞的长期抗原库。热带爪蟾是否同样具备 `[待确认]`。 |
 | 哺乳动物拆分 | 小鼠与人类 | 造血 cDC 与基质 FDC 分成两条谱系，并形成 GC。人脾 DNGR-1+ BDCA3hi DC 能交叉呈递。 | 人脾没有小鼠式连续边缘区；人脾用滤泡周区与鞘毛细血管完成监视。健康人脾空间图谱 `[待确认]`。 |
 
@@ -372,7 +404,7 @@ cDC1 交叉呈递是抗肿瘤 CD8 应答的保守瓶颈。小鼠 Batf3 / XCR1 / 
 
 #### 线 2 · 人类脾脏微解剖分区清除血源荚膜菌与无脾 / 切脾爆发性败血症
 
-脾负责免疫调节和血液过滤。无脾或脾功能低下显著增加侵袭性感染，尤其是荚膜菌 *N. meningitidis*、*S. pneumoniae*、*H. influenzae* type b。解剖破坏和免疫细胞耗竭、尤其是 IgM 记忆 B 细胞减少，被认为是主要临床原因（Lenti 2022）。美国约 100 万人有功能性或解剖性无脾/脾功能低下；风险终身存在，切脾后 40 年仍可发病（Lee 2020）。识别无脾是为了预防 OPSI 或侵袭性肺炎球菌病（Squire 2020）。近年病例包括切脾后复发性肺炎球菌 OPSI（Nishiyama 2025），以及切脾 26 年后致死性迟发 OPSI、血培养为肺炎链球菌（Ramzy 2026）。ICA 患者易发生危及生命的细菌感染；散发 ICA 可以暴发性肺炎球菌脑膜炎起病（Iijima 2017）。热带爪蟾 `RPSA` 模型把这条发育缺陷接到活体胚胎。
+脾负责免疫调节和血液过滤。无脾或脾功能低下显著增加侵袭性感染，尤其是荚膜菌 *N. meningitidis*、*S. pneumoniae*、*H. influenzae* type b。解剖破坏和免疫细胞耗竭、尤其是 IgM 记忆 B 细胞减少，被认为是主要临床原因（Lenti 2022）。美国约 100 万人有功能性或解剖性无脾/脾功能低下；风险终身存在，切脾后 40 年仍可发病（Lee 2020）。识别无脾是为了预防 OPSI 或侵袭性肺炎球菌病（Squire 2020）。近年病例包括切脾后复发性肺炎球菌 OPSI（Nishiyama 2025），以及切脾 26 年后致死性迟发 OPSI、血培养为肺炎链球菌（Ramzy 2026）。ICA 患者易发生危及生命的细菌感染；散发 ICA 可以暴发性肺炎球菌脑膜炎起病（Iijima 2017）。热带爪蟾 `RPSA` 模型把这条发育缺陷接到活体胚胎。线纹海马天然无明确脾脏，斑马鱼同源敲入 `tlx1A208T` 把同一器官缺席接到单氨基酸开关；人类 ICA 是否同样由 `TLX1` 编码突变主导，仍 `[待确认]`。
 
 小鼠边缘区血流慢，是血源抗原与病原体首先接触脾免疫细胞的地方。边缘区巨噬细胞上的 SIGN-R1（人同源 DC-SIGN）与 C1q 形成复合物，加速针对肺炎链球菌的非 Ig 经典补体途径（Yang 2019）。边缘区 B 细胞把补体包被抗原交给 FDC；桥接通道 DC 捕获血源颗粒抗原。2026 年机制论文显示，B 细胞经 LTβ 维持边缘区金属嗜性巨噬细胞，再维持 Langerin+ cDC1，支持抗病毒 CD8 应答；该文病原体是病毒。
 
@@ -398,7 +430,7 @@ HIV / 病毒库一侧必须把两种储存分开写。淋巴结 FDC 能长期保
 
 | 若你要研究的人类问题 | 首选入库物种 | 关键读出 | 必须同时准备的对照 | 不要直接外推的事项 |
 |---|---|---|---|---|
-| ICA / 脾脏器官发生 | 热带爪蟾 | `Rpsa` 敲低后脾缺失；脾原基 `nkx2-5`/`bapx1`/`pod1` | 人类 ICA 家系（`RPSA`、`NKX2-5`、`NKX2-3`、`SF-1`–`TLX1`）；斑马鱼 `tlx1` 无脾 | 把 XL 细胞写成热带爪蟾本种事实 |
+| ICA / 脾脏器官发生 | 热带爪蟾；线纹海马（天然 `tlx1` 单位点）；斑马鱼（敲除与同源敲入） | 爪蟾：`Rpsa` 敲低后脾缺失，脾原基 `nkx2-5`/`bapx1`/`pod1`。海马：解剖无明确脾脏。斑马鱼：`tlx1A208T` / `G622A` 与 `tlx1▲` 所检个体全数无脾，`tlx1A207T` 脾脏正常 | 人类 ICA 家系（`RPSA`、`NKX2-5`、`NKX2-3`、`SF-1`–`TLX1`）；斑马鱼 `tlx1` 敲除对照；近缘 *H. comes* 基因组 `GCF_001891065.2` | 把 XL 细胞写成热带爪蟾本种事实。把斑马鱼敲入写成海马活体敲入。把 *Syngnathus* MHC II 基因丢失写成 *Hippocampus* 事实。把 *H. erectus* 写成已有 NCBI 参考组装 |
 | `RAG` 起源与受体多样化 | 佛罗里达文昌鱼 | 基因组 `ProtoRAG`；`Artemis` 发夹解开 | 同属 *B. belcheri* 功能实验材料；棘刺光角鮟鱇 RAG 全失 | 把 2016/2019 功能实验写成只在 *B. floridae* 活体完成 |
 | 无 MHC 的平行适应性免疫 | 海七鳃鳗 | 盲道、类胸腺、`VLRA/B/C` | 护士鲨 MHC-II+ DC 网络；*Lampetra morii* 单细胞须单独标注物种 | 把 2024 *Lampetra morii* 单细胞写成海七鳃鳗事实 |
 | 最早脾脏白髓与 GC 进化基础 | 护士鲨 | 白髓 T/B 分区；滤泡完整抗原；`>8` 年记忆 | 小斑猫鲨发育时序；小鼠/人 FDC | 把护士鲨髓系 APC 写成已鉴定基质 FDC |
@@ -408,7 +440,7 @@ HIV / 病毒库一侧必须把两种储存分开写。淋巴结 FDC 能长期保
 | RAG 介导适应性免疫全失与性寄生 | 棘刺光角鮟鱇 | `rag1`/`rag2` 假基因化；`aicda` 缺失；MHC 退化 | *Haplophryne mollis*；保留 `mhc2` 的 *Ceratias holboelli* | 把 *C. holboelli* 写成 RAG 全失代表；把公开基因组写成已有组装 |
 | 红髓储血与缺氧 | 韦德尔氏海豹 | 脾脏相对体重；红细胞扣押与释放 | 北象海豹 MRI；斑海豹浅潜基线；巴瑶族 `PDE10A` | 把未核的血红蛋白跃升数字或「无 EPO」写成定量结论 |
 | cDC1 交叉呈递疫苗 / 肿瘤 | 人类与小鼠程序；人脾 DNGR-1+ DC | `BATF3`/`XCR1`/`CLEC9A` | 虹鳟/斑马鱼程序保守证据 | 把鱼类 DC 写成已注册的人用疫苗靶点 |
-| 无脾荚膜菌败血症 | 人类 OPSI / ICA 临床；小鼠边缘区机制 | 荚膜菌侵袭；IgM 记忆 B 细胞 | 人脾滤泡周区与鞘毛细血管；热带爪蟾无脾模型 | 把小鼠边缘区结构直接画进健康人脾 |
+| 无脾荚膜菌败血症 | 人类 OPSI / ICA 临床；小鼠边缘区机制 | 荚膜菌侵袭；IgM 记忆 B 细胞 | 人脾滤泡周区与鞘毛细血管；热带爪蟾无脾模型；线纹海马天然无脾与斑马鱼 `tlx1A208T` 敲入 | 把小鼠边缘区结构直接画进健康人脾。把海马无脾直接写成人类 ICA 感染队列 |
 | FDC 长期抗原库 | 人类与小鼠 FDC | `CR1/2`、滞留时长、GC 应答 | 护士鲨完整抗原；爪蟾 XL 30 天消失 | 把 XL 写成可滞留抗原数月到数年 |
 
 ### 5.2 开放前沿问题 `[推测]`
@@ -423,6 +455,8 @@ HIV / 病毒库一侧必须把两种储存分开写。淋巴结 FDC 能长期保
 8. 韦德尔氏海豹脾脏收缩的直接影像证据是否已补齐 1986 年留下的缺口？巴瑶族 `PDE10A` 巨脾与海豹红髓储血是否共用同一套红系扩增开关？`[推测]` 「无 EPO 依赖」须回原文核对。
 9. 热带爪蟾脾是否具有与非洲爪蟾相同的 XL 细胞？`[推测]`
 10. 性寄生鮟鱇在丢失 RAG 之后，靠哪一套残留的 `mhc1z` 与固有免疫维持组织共存？`[推测]` 血管融合细节先回组织学原文。
+11. 海马 `tlx1` 同源框 Ala→Thr 当初是否直接造成无脾，还是另有突变先去掉稳定选择？`[推测]` Liu 2022 写明现有数据不能判定。可检验路径是把斑马鱼 `tlx1A208T` 的下游脾原基程序，与 *H. erectus* 胚胎 `tlx1` 原位杂交及 small white organ 转录组对照；海马自身残基编号先回蛋白序列 `[待确认]`。
+12. *Hippocampus* 的 CD74 / MHC-II 高度分歧，与 *Syngnathus* 的 MHC II 通路基因丢失，是否分别对应雄性妊娠强度不同的免疫耐受方案？`[推测]` 两属都无明确脾脏且共享 `tlx1` 突变，MHC II 改写必须按属分开检验。
 
 ### 5.3 完整一手文献溯源表
 
@@ -471,6 +505,30 @@ DOI 均取自本轮 PubMed XML `ArticleIdList`。无 DOI 者单独注明。
 | L37 | Iijima S et al. 2017. *BMC Infect Dis*. 真源作 Iijima 2017 | `29254492` | `10.1186/s12879-017-2896-5` | 散发 ICA 以暴发性肺炎球菌脑膜炎起病 |
 
 L37 作者名按 Worker C 笔记作 Iijima 2017；本轮专题未再打开该条 PubMed XML 核对作者拼写，作者全名 `[待确认]`，PMID 与 DOI 按真源保留。
+
+#### 海马 `tlx1` 单位点无脾与海龙科免疫（2026-12-25 增补）
+
+| 编号 | 文献 | PMID | DOI | 本专题用法 |
+|---|---|---|---|---|
+| L172 | Liu Y et al. 2022. *Nat Commun*. 共同第一作者含 Yali Liu；完整作者名单见真源 PubMed AuthorList | `36494371` | `10.1038/s41467-022-35338-7` | 海马 `tlx1` 氨基酸替换与无脾相关；斑马鱼 CRISPR 敲入 `tlx1A208T` / `G622A`。PMC `PMC9734139` |
+| L173 | Roth et al. 2020. *PNAS*. 真源未给作者全名 | `32284407` | `10.1073/pnas.1916251117` | *Syngnathus* 丢失 MHC II 通路若干基因；*Hippocampus* 为高度分歧 `CD74`。PMC `PMC7196912`。样本无 *H. erectus* |
+| L174 | Lin et al. 2016. *Nature*. 真源未给作者全名 | `27974754` | `10.1038/nature20595` | 虎尾海马 *H. comes* 首个基因组；主题是形态特化，正文未写脾脏 / `tlx1` |
+| L175 | Lin et al. 2017. *GigaScience*. 真源未给作者全名 | `28444302` | `10.1093/gigascience/gix030` | *H. erectus* 基因组草案；本轮 NCBI Assembly 仍为 0 |
+| L176 | Li et al. 2021. *Nat Commun*. 真源未给作者全名 | `33597547` | `10.1038/s41467-021-21379-x` | *H. erectus* 染色体级组装 420.66 Mb；本轮 NCBI 仍无组装号 |
+| L177 | Haase, Roth et al. 2013. *Biol Lett*. 真源未给作者全名 | `23445951` | `10.1098/rsbl.2013.0044` | *Syngnathus typhle* 深度转录组未检出 MHC class IIα/β；物种是海龙，不是海马 |
+| L178 | Luo et al. 2016. *Fish Shellfish Immunol*. 真源未给作者全名 | `27697560` | `10.1016/j.fsi.2016.09.057` | *H. erectus* MHC IIα / IIβ 各 1 拷贝；摘要写 lack of spleen and GALT |
+| L179 | 真源未给作者全名. 2022. *Front Immunol*. | `35154138` | `10.3389/fimmu.2022.820152` | 实验种 *S. typhle*；摘要写 syngnathids lost the spleen 以及 functional MHC II |
+| L180 | 真源未给作者全名. 2022. *Dev Comp Immunol*. | `35276317` | `10.1016/j.dci.2022.104393` | *Nerophis ophidion* 与 *S. typhle* 移植比较；有 / 无功能性 MHC II |
+| L181 | 真源未给作者全名. 2022. *Front Immunol*. | `35529860` | `10.3389/fimmu.2022.884417` | 海马育儿袋 hepcidin 共选择；父系免疫保护与雄性妊娠 |
+| L182 | 真源未给作者全名. 2023. *Mol Ecol*. | `34951070` | `10.1111/mec.16333` | 四种海龙科妊娠期免疫基因表达；摘要沿用 functional MHC II pathway loss |
+| L183 | 真源未给作者全名. 2023. *Ecotoxicol Environ Saf*. | `36868035` | `10.1016/j.ecoenv.2023.114711` | *H. erectus*；摘要写 loss of gut-associated lymphatic tissues and spleen |
+| L184 | 真源未给作者全名. 2023. *Front Immunol*. | `37588592` | `10.3389/fimmu.2023.1224698` | 海龙科丢失 TLR1/2/9；OA 正文实验种含 *H. erectus* |
+| L185 | 真源未给作者全名. 2023. *Dev Comp Immunol*. | `36738950` | `10.1016/j.dci.2023.104654` | pregnancy-lined seahorse *H. erectus* 溶菌酶与育儿袋免疫 |
+| L186 | 真源未给作者全名. 2023. *Mar Life Sci Technol*. | `38045539` | `10.1007/s42995-023-00205-x` | 海龙科比较基因组丢失 `cxcl13`/`cxcr5`，作者关联淋巴器官发育 |
+| L187 | 真源未给作者全名. 2023. *Int J Mol Sci*. | `37298663` | `10.3390/ijms24119712` | 海马雄性妊娠与免疫适应综述；非原始实验 |
+| L188 | 真源未给作者全名. 2024. *Dev Comp Immunol*. | `38185263` | `10.1016/j.dci.2024.105136` | *H. erectus* 细菌暴露后免疫应答；摘要讨论 MHC II 通路组分，不与 *Syngnathus* 基因丢失混写 |
+
+L173–L188 的作者全名海马真源笔记未给出；PMID 与 DOI 按该笔记保留，作者全名 `[待确认]`。L172 作者名单取自同一笔记转录的 PubMed AuthorList。
 
 #### ProtoRAG、鳕鱼、鮟鱇、红髓储血
 
@@ -643,12 +701,14 @@ L48、L50、L51、L52、L55、L56、L58、L60、L61、L66、L67、L68 的第一�
 | A9-1 | 韦德尔氏海豹岸上 | `https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Fish8743_%2827968121936%29.jpg/960px-Fish8743_%2827968121936%29.jpg` | NOAA Photo Library；摄影师 Amy Van Cise | Public domain | https://commons.wikimedia.org/wiki/File:Fish8743_(27968121936).jpg |
 | A9-2 | 韦德尔氏海豹冰面 | `https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2024_Leptonychotes_weddellii_-_Weddellrobbe_-_by_2eight_-_9SC3673.jpg/960px-2024_Leptonychotes_weddellii_-_Weddellrobbe_-_by_2eight_-_9SC3673.jpg` | Stefan Brending (2eight) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:2024_Leptonychotes_weddellii_-_Weddellrobbe_-_by_2eight_-_9SC3673.jpg |
 | A9b | 北象海豹对照 | `https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Mirounga_angustirostris_calling_1_edit.jpg/960px-Mirounga_angustirostris_calling_1_edit.jpg` | Grendelkhan | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mirounga_angustirostris_calling_1_edit.jpg |
+| A10-1 | 线纹海马活体主图 | `https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gfp-lined-seahorse.jpg/960px-Gfp-lined-seahorse.jpg` | Yinan Chen | Public Domain | https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg |
+| A10-2 | 线纹海马卷尾配图 | `https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Boulogne_sur_mer.-_Nausica%C3%A0_%28Hippocampe%29.jpg/960px-Boulogne_sur_mer.-_Nausica%C3%A0_%28Hippocampe%29.jpg` | PIERRE ANDRE LECLERCQ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Boulogne_sur_mer.-_Nausica%C3%A0_(Hippocampe).jpg |
 | B1 | 哺乳动物脾切片 | `https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Spleen_%28254_07%29_Section%3B_mammal.jpg/960px-Spleen_%28254_07%29_Section%3B_mammal.jpg` | Doc. RNDr. Josef Reischig, CSc. | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Spleen_(254_07)_Section;_mammal.jpg |
 | B2 | 人类脾脏荧光滤泡 | `https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Human_splenic_symmetrical_and_asymmetrical_secondary_follicles.png/960px-Human_splenic_symmetrical_and_asymmetrical_secondary_follicles.png` | Lettau M, Wiedemann A, Schrezenmeier EV, Giesecke-Thiel C, Dörner T | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Human_splenic_symmetrical_and_asymmetrical_secondary_follicles.png |
 | B3 | NIH 树突状细胞 | `https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Dendritic_cell_revealed.jpg/960px-Dendritic_cell_revealed.jpg` | National Institutes of Health (NIH) | Public domain | https://commons.wikimedia.org/wiki/File:Dendritic_cell_revealed.jpg |
 | B4 | 成熟髓系 DC 扫描电镜 | `https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Mature_myeloid_dendritic_cells.png/960px-Mature_myeloid_dendritic_cells.png` | Josef Neumüller, Sylvia Emanuela Neumüller-Guber, Johannes Huber, Adolf Ellinger and Thomas Wagner | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Mature_myeloid_dendritic_cells.png |
 
-本专题未嵌入 B 备用皮肤树突状细胞免疫组化图。全部上表 960px URL 在 2026-12-23 真源核验中 HEAD 返回 HTTP 200。
+本专题未嵌入 B 备用皮肤树突状细胞免疫组化图。A1–A9b 与 B1–B4 的 960px URL 在 2026-12-23 真源核验中 HEAD 返回 HTTP 200。A10-1 与 A10-2 取自 2026-12-25 海马配图笔记，GET 实测 HTTP 200，`Content-Type: image/jpeg`。
 
 ### 5.5 本专题仍未闭合的核对清单
 
@@ -665,6 +725,10 @@ L48、L50、L51、L52、L55、L56、L58、L60、L61、L66、L67、L68 的第一�
 - 健康人脾 cDC/FDC 空间图谱、人脾 FDC 在 HIV 库中的定量贡献 `[待确认]`
 - Mandel 1981 PubMed XML 无 DOI
 - 文献表中部分作者全名与期刊全称著录完整度 `[待确认]`
+- 海马自身 Tlx1 蛋白残基编号 `[待确认]`
+- Liu 2022 Results / Methods 一处 T→A 与图注、PCR、CRISPR A→T 冲突，原文并列保留
+- *H. erectus* 本轮 NCBI Datasets 公开组装数为 0；已发表组装尚未进入 NCBI Assembly
+- 海马 `tlx1` 突变是否直接造成无脾，作者写明现有数据不能判定
 
 ---
 
@@ -672,11 +736,11 @@ L48、L50、L51、L52、L55、L56、L58、L60、L61、L66、L67、L68 的第一�
 
 1. 先读第一节问题地图，选定你关心的人类难题。  
 2. 用图 1 找到对应的自然实验台阶，再用图 2 分清造血 DC 与基质 FDC。  
-3. 打开第三节对应物种卡片，进入七级档案或互动生命树。  
+3. 打开第三节对应物种卡片，进入七级档案或互动生命树。ICA 问题同时读 `3.4` 热带爪蟾、`3.6` 线纹海马，以及文末斑马鱼延伸档案。  
 4. 若问题落在肿瘤疫苗、无脾败血症或 FDC 长期库，直接读第四节三线转化。  
 5. 选材时用第五节矩阵；所有 `[待确认]` 项在补核之前不要写成定论。
 
-### 延伸免疫闭环（已上线 6 科新档案）
+### 延伸免疫闭环（7 科档案直链）
 
 - **紫海胆** *Strongylocentrotus purpuratus*：后口动物无脊椎先天免疫对照。[阅读站内七级档案](../../species/Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strongylocentrotus-purpuratus)
 - **蒲氏盲鳗** *Eptatretus burgeri*：与海七鳃鳗构成圆口类 VLR 平行适应性免疫双锚点。[阅读站内七级档案](../../species/Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=eptatretus-burgeri)
@@ -684,3 +748,4 @@ L48、L50、L51、L52、L55、L56、L58、L60、L61、L66、L67、L68 的第一�
 - **原鸡** *Gallus gallus*：法氏囊 B 细胞起源、基因转换抗体多样性与禽类生发中心 FDC（细胞起源仍待确认）。[阅读站内七级档案](../../species/Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gallus-gallus)
 - **埃及果蝠** *Rousettus aegyptiacus*：马尔堡病毒自然储存宿主与抗病毒耐受。[阅读站内七级档案](../../species/Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus)
 - **羊驼** *Vicugna pacos*：单域纳米抗体 `VHH`，与护士鲨 `IgNAR` 形成分子趋同。[阅读站内七级档案](../../species/Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos)
+- **线纹海马** *Hippocampus erectus*：`tlx1` 同源框单位点替换与天然无脾；斑马鱼同源敲入 `tlx1A208T` / `G622A` 所检个体全数无脾。[阅读站内七级档案](../../species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus)

@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-23T07:45:07Z",
+  "generated_at": "2026-12-25T07:54:48Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -338,7 +338,8 @@
         "danio-rerio",
         "gallus-gallus",
         "rousettus-aegyptiacus",
-        "vicugna-pacos"
+        "vicugna-pacos",
+        "hippocampus-erectus"
       ],
       "species_otts": [
         176532,
@@ -355,13 +356,14 @@
         1005914,
         153563,
         813034,
-        906301
+        906301,
+        630161
       ],
-      "count": 15
+      "count": 16
     }
   ],
   "by_intake_type": {
-    "classic_solved": 28,
+    "classic_solved": 29,
     "emerging_model": 5,
     "understudied_experiment": 2
   },
