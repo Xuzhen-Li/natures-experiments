@@ -5,7 +5,7 @@
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`630161` · **IUCN**：`VU` · **NCBI TaxID**：`109281` · **GBIF**：[`5201075`](https://www.gbif.org/species/5201075)  
 **遗传学问题标签**：`免疫与脾脏创新`
 
-> 雄性育儿袋妊娠的海龙科鱼类：解剖无明确脾脏。Liu et al. 2022 在斑马鱼同源位点敲入 `tlx1A208T`（核苷酸 `G622A`）后，全部受检个体失去脾脏；邻近对照 `tlx1A207T` 脾脏正常。这是斑马鱼同源位点实验。本轮 NCBI 对本种公开参考基因组组装数为 `0`。
+> 线纹海马是一种由雄性借助育儿袋妊娠的海龙科鱼类，解剖上不存在明确的脾脏。Liu 等人 2022 年在斑马鱼同源位点敲入 `tlx1A208T`（核苷酸 `G622A`）后，全部受检个体均失去脾脏，而邻近对照 `tlx1A207T` 脾脏正常。该功能验证完成于斑马鱼同源位点；本轮核验中，NCBI 对本种公开的参考基因组组装数仍为 `0`。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -17,9 +17,9 @@
 | 属 Genus | `Hippocampus` |
 | 种 Species | `Hippocampus erectus` |
 
-> **分类路径**：`Animalia > Chordata > Actinopterygii > Syngnathiformes > Syngnathidae > Hippocampus > Hippocampus erectus`（本地生命树叶节点 OTT `630161`；本库首份海龙科深度档案）。
+> **分类路径**：`Animalia > Chordata > Actinopterygii > Syngnathiformes > Syngnathidae > Hippocampus > Hippocampus erectus`（本地生命树叶节点 OTT `630161`，本库首份海龙科深度档案）。
 
-> 分类阶元说明：GBIF Backbone（`usageKey: 5201075`）对辐鳍鱼常把纲级 `class` 留空，七级记录为 `Animalia / Chordata / class 空 / Syngnathiformes / Syngnathidae / Hippocampus / Hippocampus erectus`。NCBI 纲路径含 `Actinopteri`（TaxID `186623`），并把 `Actinopterygii` 放在 superclass（TaxID `7898`）；亚科为 `Hippocampinae`（TaxID `129917`）。为保持林奈七级目录完整，本库按项目惯例补齐 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，节点估计年代 `382.6 Ma`），并在此注明 GBIF 处理差异。本地 OneZoom 有 `Syngnathidae`（OTT `1007057`，age `null`）与 `Hippocampinae`（OTT `145129`，age `null`）；属 `Hippocampus`（OTT `1007058`）与目 `Syngnathiformes`（OTT `145120`）本轮 **MISS**。sqlite `vern_ott` 俗名为 `lined seahorse`；本档中文名沿用专题计划用名「线纹海马」。
+> 分类阶元说明：GBIF Backbone（`usageKey: 5201075`）对辐鳍鱼常将纲级 `class` 字段留空，七级记录写作 `Animalia / Chordata / class 空 / Syngnathiformes / Syngnathidae / Hippocampus / Hippocampus erectus`。NCBI 的纲级路径包含 `Actinopteri`（TaxID `186623`），将 `Actinopterygii` 置于 superclass（TaxID `7898`），亚科记为 `Hippocampinae`（TaxID `129917`）。为保持林奈七级目录完整，本库按惯例补齐 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，估计年代 `382.6 Ma`），同时在此注明 GBIF 的处理差异。本地 OneZoom 收录了 `Syngnathidae`（OTT `1007057`，age `null`）与 `Hippocampinae`（OTT `145129`，age `null`），而属 `Hippocampus`（OTT `1007058`）与目 `Syngnathiformes`（OTT `145120`）在本轮核验中均为 **MISS**。sqlite 的 `vern_ott` 表记录英文俗名为 `lined seahorse`，本档案中文名沿用专题计划中的「线纹海马」。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gfp-lined-seahorse.jpg/960px-Gfp-lined-seahorse.jpg" alt="线纹海马 Hippocampus erectus 水族箱活体侧视" width="100%" />
@@ -30,37 +30,37 @@
 
 ## 自然志 · 雄鱼怀孕，脾脏缺席，因果实验做在斑马鱼身上
 
-线纹海马是海龙科海马属的海水鱼类，本地库 IUCN 评估为易危（`VU`），英文俗名 lined seahorse。海龙科把亲代抚育推到雄性身体上：雌鱼把卵交给雄鱼后，海马雄鱼用育儿袋接住胚胎，袋内有类似胎盘的组织，承担气体与营养交换。父亲因此要免疫耐受异体胚胎。Liu et al. 2022 *Nature Communications* 把这条妊娠路线与免疫基因简化放在同一套叙事里，湿实验主种写明是 lined seahorse / *Hippocampus erectus*。[S1]
+线纹海马是海龙科海马属的海水鱼类，英文俗名 lined seahorse，本地库记录的 IUCN 评估等级为易危（`VU`）。海龙科将亲代抚育的负担彻底转移到了雄性身上：雌鱼把卵排入雄鱼的育儿袋后，胚胎由袋内类似胎盘的组织包裹，并借此完成气体与营养交换。为了容留带有异体遗传背景的胚胎，雄性亲本必须建立免疫耐受。Liu 等人 2022 年发表于 *Nature Communications* 的研究将雄性妊娠与免疫系统的简化联系在同一演化脉络下，论文明确的湿实验主种即为 lined seahorse / *Hippocampus erectus*。[S1]
 
-该文对非妊娠与妊娠雄鱼育儿袋做了 qPCR（各 `n = 4`），解剖样本包含 *H. erectus*，并用 *H. erectus* small white organ 做转录组，用 lined seahorse 胚胎做 `tlx` 原位杂交。18 种海马 PCR 同时包含 *H. comes* 与 *H. erectus*。正文写明：所检 *Hippocampus* 与 *Syngnathus* 均无明确脾脏；*Syngnathoides biaculeatus* 与 *Nerophis ophidion* 保留脾脏。[S1] Luo et al. 2016 摘要也写本种 `lack of spleen and gut-associated lymphatic tissue (GALT)`，并记录 MHC IIα 与 IIβ 各仅 1 个拷贝。[S4] 2023 年生态毒理摘要同样写 lined seahorse `loss of gut-associated lymphatic tissues and spleen`。[S11]
+在实验设计上，该文对非妊娠与妊娠雄鱼的育儿袋开展了 qPCR 检测（每组 `n = 4`），解剖样本纳入了 *H. erectus*，同时利用 *H. erectus* 的 small white organ 进行了转录组测序，并在 lined seahorse 胚胎中做了 `tlx` 原位杂交；覆盖 18 种海马的 PCR 检测也同时包含 *H. comes* 与 *H. erectus*。论文正文记录，所有受检的 *Hippocampus* 与 *Syngnathus* 物种均无明确脾脏，而 *Syngnathoides biaculeatus* 与 *Nerophis ophidion* 仍保留脾脏。[S1] 此前，Luo 等人 2016 年的论文摘要同样记述本种 `lack of spleen and gut-associated lymphatic tissue (GALT)`，并发现其 MHC IIα 与 IIβ 各自仅剩 1 个拷贝。[S4] 2023 年的一篇生态毒理学论文摘要亦提到 lined seahorse 存在 `loss of gut-associated lymphatic tissues and spleen`。[S11]
 
-功能闭合发生在斑马鱼，见站内[斑马鱼档案](../../../../Cypriniformes/Danionidae/Danio/Danio_rerio/README.md)。PMC 正文写明：`both tlx1▲ and tlx1A208T zebrafish were found to lose their spleen in all examined individuals`。敲入基因型是斑马鱼 `tlx1A208T`，CRISPR HR donor 核苷酸为 `G622A`；邻近对照 `tlx1A207T` 脾脏正常。Methods 样本量：WT 23，`tlx1▲` 11，`tlx1A208T` 27，`tlx1A207T` 17。[S1] 这是斑马鱼同源位点敲入。海马蛋白自身残基编号在 OA 正文未给出，标 `[待确认]`。作者同时保留因果保留意见：该突变是 originally caused 海马无脾，还是另有突变先去掉脾脏发育基因的稳定选择、`tlx1` 随后才变，`cannot be resolved using our data-set`。[S1]
+真正的功能验证是在斑马鱼体内完成的（可对照站内[斑马鱼档案](../../../../Cypriniformes/Danionidae/Danio/Danio_rerio/README.md)）。PMC 正文指出，`both tlx1▲ and tlx1A208T zebrafish were found to lose their spleen in all examined individuals`。该实验敲入的是斑马鱼基因型 `tlx1A208T`，对应的 CRISPR HR donor 核苷酸变化为 `G622A`，而邻近位点对照 `tlx1A207T` 的脾脏则发育正常；Methods 部分给出的受检样本量分别为 WT 23 尾、`tlx1▲` 11 尾、`tlx1A208T` 27 尾与 `tlx1A207T` 17 尾。[S1] 该结果来自斑马鱼同源位点敲入，开放获取正文并未给出海马 Tlx1 蛋白自身的残基编号，此处标 `[待确认]`。作者对演化因果方向也保持了审慎态度：这一突变究竟是最初导致（originally caused）海马无脾的直接动因，还是先有其他突变解除了脾脏发育基因上的稳定选择、随后才在 `tlx1` 上发生替换，论文明确写到 `cannot be resolved using our data-set`。[S1]
 
-位点方向必须并列记录。图注写 `missense mutation of A (Alanine, Ala) to T (Threonine, Thr)`；18 种海马 PCR 写全部检出个体为 `T (ACT)`。Results 与 Methods 各有一处写成亲水苏氨酸被疏水丙氨酸替换，与图注、密码子 PCR 及 CRISPR 基因型 `A208T` 冲突。功能基因型按 `A208T` 记录，冲突句不改写。[S1]
+关于该位点的替换方向，原文存在表述冲突，需要并列留存。论文图注写的是 `missense mutation of A (Alanine, Ala) to T (Threonine, Thr)`，18 种海马 PCR 结果也显示全部检出个体均为 `T (ACT)`；然而 Results 与 Methods 中各有一处写成了亲水苏氨酸被疏水丙氨酸替换，与图注、密码子 PCR 及 CRISPR 基因型 `A208T` 相互矛盾。本档案的功能基因型按 `A208T` 记述，同时原样保留这处文献内部冲突，不作擅自改写。[S1]
 
-免疫通路要按属拆开。Haase, Roth et al. 2013 在 *Syngnathus typhle* 深度转录组未检出 MHC class IIα/β 及相关受体基因。[S3] Roth et al. 2020 摘要写明：`The pipefishes (Syngnathus) displayed loss of several genes of the MHC II pathway while seahorses (Hippocampus) featured a highly divergent invariant chain (CD74).` 该文 Table 1 含 *Hippocampus comes*、*H. kuda*、*H. whitei*，不含 *H. erectus*。正文进一步写：三个 *Syngnathus* 种丢失经典 MHC IIα/β；*Hippocampus* 的 MHC II 序列高度分歧，但没有出现与 *Syngnathus* 相同的 MHC II 基因丢失。[S2]
+涉及免疫通路演化的结论必须按属严格区分。Haase、Roth 等人 2013 年在 *Syngnathus typhle* 的深度转录组中未能检出 MHC class IIα/β 及相关受体基因。[S3] 到了 2020 年，Roth 等人在摘要中清晰界定了两属的差异：`The pipefishes (Syngnathus) displayed loss of several genes of the MHC II pathway while seahorses (Hippocampus) featured a highly divergent invariant chain (CD74).` 该文 Table 1 收录了 *Hippocampus comes*、*H. kuda* 与 *H. whitei*，并未包含 *H. erectus*。正文进一步指出，三个 *Syngnathus* 物种丢失了经典 MHC IIα/β，而 *Hippocampus* 虽表现出高度分歧的 MHC II 序列，但并未发生与 *Syngnathus* 相同的 MHC II 基因丢失。[S2]
 
-基因组这边必须按 NCBI 现状写。本轮 Datasets / Assembly 对 *H. erectus* taxid `109281` 返回公开组装数 `0`。Lin et al. 2017 报告约 458 Mb 组装，原始数据在 `PRJNA347499`；Li et al. 2021 报告染色体级组装 420.66 Mb、22 条 superscaffold、contig N50 15.5 Mb，数据在 `PRJNA613175` / `PRJNA613176` / `PRJNA612146`。上述项目本轮仍无 NCBI Assembly 组装号。同属对照 *H. comes* 有 RefSeq 参考基因组 `GCF_001891065.2`；同科对照 *S. typhle* 有 `GCF_033458585.1`。[S6][S7][S8][S9][S10]
+基因组资源现状需严格以 NCBI 实际收录为准。本轮查询 NCBI Datasets 与 Assembly 时，*H. erectus*（TaxID `109281`）对应的公开核基因组组装数为 `0`。尽管 Lin 等人 2017 年曾报道约 458 Mb 的组装（原始数据存于 `PRJNA347499`），Li 等人 2021 年也报道了总长 420.66 Mb、含 22 条 superscaffold、contig N50 达 15.5 Mb 的染色体级组装（数据存于 `PRJNA613175` / `PRJNA613176` / `PRJNA612146`），但这些项目在本轮核查中均未挂载 NCBI Assembly 组装号。相比之下，同属对照 *H. comes* 已拥有 RefSeq 参考基因组 `GCF_001891065.2`，同科对照 *S. typhle* 也有参考基因组 `GCF_033458585.1`。[S6][S7][S8][S9][S10]
 
-站内远缘对照可对读：斑马鱼 `tlx1` 突变可造成先天无脾；[热带爪蟾](../../../../../Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md) 以 `RPSA` 敲低复现无脾；[大西洋鳕](../../../../Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md) 天然丢失 MHC II / CD4 / Ii；[棘刺光角鮟鱇](../../../../Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md) 彻底丢失 RAG 介导的经典适应性免疫。四条路线与海马 `tlx1` 替换各自独立。
+放在本仓库更广的脊椎动物比较图景中，斑马鱼的 `tlx1` 突变同样会导致先天无脾，[热带爪蟾](../../../../../Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md)可通过敲低 `RPSA` 复现无脾表型，[大西洋鳕](../../../../Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md)天然丢失了 MHC II、CD4 与 Ii，[棘刺光角鮟鱇](../../../../Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md)则彻底失去了 RAG 介导的经典适应性免疫。这四条演化与遗传路线彼此独立，也各自独立于海马的 `tlx1` 氨基酸替换。
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`第四纪（Quaternary）`、`新近纪（Neogene）`、`古近纪（Paleogene）`、`白垩纪（Cretaceous）`
-- **生命树节点年代**：本地 OneZoom 收有海龙科（`Syngnathidae`，OTT `1007057`，无年代）与海马亚科（`Hippocampinae`，OTT `145129`，无年代）；属 `Hippocampus` 与目 `Syngnathiformes` 本轮 MISS。最近有年代上级为 `Percomorphaceae`（OTT `5551466`，年代 `135.5 Ma`）；真骨鱼 `Teleostei` 年代 `283.3 Ma`；辐鳍鱼纲 `Actinopterygii` 年代 `382.6 Ma`。
-- **物种级年代**：*Hippocampus erectus* 种级起源、无脾与 `tlx1` 替换的精确分子钟年代 `[待确认]`。Liu 2022 重建无脾与雄性妊娠在 *Hippocampus* 与 *Syngnathus* 枝上共现。[S1] 现生种群延续至第四纪（IUCN `VU`）。
+本种所涉演化跨度锚定于四个地质时代，依次为 `第四纪（Quaternary）`、`新近纪（Neogene）`、`古近纪（Paleogene）` 与 `白垩纪（Cretaceous）`。
+
+本地 OneZoom 生命树收录了海龙科（`Syngnathidae`，OTT `1007057`）与海马亚科（`Hippocampinae`，OTT `145129`），但二者均无年代标注，属 `Hippocampus` 与目 `Syngnathiformes` 在本轮核验中则为 MISS。最近的有年代上级节点为 `Percomorphaceae`（OTT `5551466`，年代 `135.5 Ma`），再往上依次为真骨鱼 `Teleostei`（年代 `283.3 Ma`）与辐鳍鱼纲 `Actinopterygii`（年代 `382.6 Ma`）。物种层面上，*Hippocampus erectus* 的精确起源时间，以及无脾表型与 `tlx1` 替换的分子钟年代目前仍 `[待确认]`；Liu 等人 2022 年的祖先状态重建显示，无脾与雄性妊娠在 *Hippocampus* 与 *Syngnathus* 支系上共同出现。[S1] 现生种群延续至第四纪，IUCN 评级为 `VU`。
 
 ---
 
 ## 身体构造与关键表型
 
-- **雄性育儿袋妊娠**：雌鱼把卵交给雄鱼后，胚胎被胎盘样组织包裹；Liu 2022 湿实验主种为 lined seahorse。[S1]
-- **无明确脾脏**：所检 *Hippocampus* 与 *Syngnathus* 均无明确脾脏；Luo 2016 与 2023 年摘要亦写本种缺脾与 GALT。[S1][S4][S11]
-- **斑马鱼同源位点 `tlx1A208T` 足以使受检个体全部无脾**：`tlx1▲` 与 `tlx1A208T` 全部受检个体无脾；`tlx1A207T` 脾脏正常。海马活体敲入未做。[S1]
-- **MHC II 状态按属分开**：*Syngnathus* 丢失 MHC II 通路若干基因；*Hippocampus* 为 CD74 / MHC II 序列高度分歧。Roth 2020 Table 1 未含 *H. erectus*。[S2]
-- **公开核基因组组装为 0**：NCBI Datasets / Assembly 本轮返回 *H. erectus* 组装数 `0`。论文报告过组装，但本轮无组装号。[S8]
+线纹海马实行典型的雄性育儿袋妊娠：雌鱼将卵交付雄鱼后，胚胎由袋内胎盘样组织包裹发育，Liu 等人 2022 年的湿实验即以 lined seahorse 作为主种。[S1] 解剖学上，所有受检的 *Hippocampus* 与 *Syngnathus* 均找不到明确的脾脏，Luo 等人 2016 年及 2023 年的论文摘要也都指出本种缺失脾脏与 GALT。[S1][S4][S11]
+
+在遗传功能验证层面，于斑马鱼同源位点引入 `tlx1A208T` 便足以令全部受检个体无脾，结果与敲除突变体 `tlx1▲` 一样，而邻近对照 `tlx1A207T` 的脾脏则保持正常；不过，针对海马活体的直接敲入实验尚未开展。[S1] 至于 MHC II 通路的演化状态，必须按属加以区分：*Syngnathus* 丢失了 MHC II 通路的若干基因，*Hippocampus* 则表现为 CD74 与 MHC II 序列高度分歧，且 Roth 等人 2020 年论文的 Table 1 并未涵盖 *H. erectus*。[S2]
+
+基因组组装方面，虽然已有文献报道过本种基因组组装，但本轮检索 NCBI Datasets 与 Assembly 得到的 *H. erectus* 公开核基因组组装数仍为 `0`，尚未分配公开组装号。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Boulogne_sur_mer.-_Nausica%C3%A0_%28Hippocampe%29.jpg/960px-Boulogne_sur_mer.-_Nausica%C3%A0_%28Hippocampe%29.jpg" alt="线纹海马 Hippocampus erectus 活体卷尾附着" width="100%" />
@@ -110,32 +110,34 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：**无**。`has_reference_genome: false`，`assembly_level: "none"`。NCBI Datasets v2 本轮对 TaxID `109281` 的 `dataset_report` 返回空对象；`filters.reference_only=true` 报告数 0；Assembly esearch count 0。Lin 2017 报告约 458 Mb（contig N50 14.57 kb，scaffold N50 1.97 Mb），数据 `PRJNA347499`。Li 2021 报告 420.66 Mb、22 条 superscaffold、contig N50 15.5 Mb，BioProject `PRJNA613175` / `PRJNA613176` / `PRJNA612146`；Datasets 对这些 BioProject 返回 `NO_ASSEMBLIES_FOR_BIOPROJECTS`。BioProject `PRJNA1038703`（2023-11-10）同样无组装。[S6][S7][S8]
-- **近缘组装对照**：*H. comes* 参考基因组 `GCF_001891065.2`（Scaffold，`492114877` bp，scaffold N50 `2034572`，contig N50 `39720`，release 2016-12-08，BioProject `PRJNA314292`）。*S. typhle* 参考基因组 `GCF_033458585.1`（Chromosome，`435284570` bp，22 条染色体，scaffold N50 `14905450`，contig N50 `9083732`，release 2023-11-13，BioProject `PRJNA851781`）。[S9][S10]
-- **实验可及性（`medium`）**：本种已有育儿袋 qPCR、解剖、转录组与胚胎原位杂交；因果敲入做在斑马鱼。本种 NCBI 参考基因组空白。IUCN `VU`。自然寿命、世代时间与本种活体基因编辑现状 `[待确认]`。
+本种目前在 NCBI 中没有公开的参考基因组（`has_reference_genome: false`，`assembly_level: "none"`）。本轮通过 NCBI Datasets v2 查询 TaxID `109281` 的 `dataset_report` 返回空对象，`filters.reference_only=true` 报告数为 0，Assembly esearch count 同样为 0。文献中虽先后报道过两版组装，包括 Lin 等人 2017 年约 458 Mb 的草图（contig N50 为 14.57 kb，scaffold N50 为 1.97 Mb，关联 `PRJNA347499`）以及 Li 等人 2021 年总长 420.66 Mb、含 22 条 superscaffold 且 contig N50 达 15.5 Mb 的组装（关联 BioProject `PRJNA613175` / `PRJNA613176` / `PRJNA612146`），但 Datasets 对上述 BioProject 均返回 `NO_ASSEMBLIES_FOR_BIOPROJECTS`，2023-11-10 提交的 BioProject `PRJNA1038703` 同样未见公开组装。[S6][S7][S8]
+
+在近缘基因组参照方面，同属的 *H. comes* 已有 RefSeq 参考基因组 `GCF_001891065.2`（Scaffold 级，总长 `492114877` bp，scaffold N50 `2034572`，contig N50 `39720`，于 2016-12-08 发布，BioProject `PRJNA314292`）；同科的 *S. typhle* 已有染色体级参考基因组 `GCF_033458585.1`（Chromosome 级，总长 `435284570` bp，22 条染色体，scaffold N50 `14905450`，contig N50 `9083732`，于 2023-11-13 发布，BioProject `PRJNA851781`）。[S9][S10]
+
+实验可及性评定为 `medium`。线纹海马本身已完成育儿袋 qPCR、解剖观察、转录组测序与胚胎原位杂交等工作，但核心因果敲入实验仍在斑马鱼上开展，且本种的 NCBI 参考基因组仍属空白，保护等级为 IUCN `VU`。至于该种的自然寿命、世代时间以及本种活体基因编辑进展，目前均 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-- **斑马鱼 `tlx1A208T` 敲入使全部受检个体无脾（*Nature Communications* 2022）**：`tlx1▲` 与 `tlx1A208T` 全部受检个体失去脾脏；`tlx1A207T` 脾脏正常。这是斑马鱼同源位点实验。[S1]
-- **海马 `tlx1` 氨基酸替换与无脾相关**：摘要写明 specific amino-acid replacement in the tlx1 transcription factor is associated with seahorses' asplenia，并由 zebrafish CRISPR-Cas9 确认。[S1]
-- **海龙属丢失 MHC II 通路基因，海马属为 CD74 / MHC II 高度分歧（*PNAS* 2020）**：两属结论必须分开写；Table 1 未含 *H. erectus*。[S2]
-- **宽吻海龙转录组未检出 MHC class II 相关基因（*Biology Letters* 2013）**：实验种是 *S. typhle*。[S3]
+2022 年发表于 *Nature Communications* 的研究指出，海马 `tlx1` 转录因子上的特定氨基酸替换与无脾表型相关（原文摘要表述为 specific amino-acid replacement in the tlx1 transcription factor is associated with seahorses' asplenia），并通过 zebrafish CRISPR-Cas9 实验加以验证。[S1] 在斑马鱼同源位点敲入 `tlx1A208T` 后，与敲除品系 `tlx1▲` 一样，全部受检个体均失去脾脏，而邻近位点对照 `tlx1A207T` 的脾脏发育正常，这一因果验证属于斑马鱼同源位点实验。[S1]
+
+在适应性免疫基因库的改写方面，2020 年 *PNAS* 论文将海龙科内的两属区分得十分明确：海龙属丢失了 MHC II 通路中的若干基因，海马属则表现为 CD74 与 MHC II 序列高度分歧，因此两属结论不能混为一谈，且该文 Table 1 并未纳入 *H. erectus*。[S2] 更早的 2013 年 *Biology Letters* 研究也已在宽吻海龙（*S. typhle*）的深度转录组中确认未能检出 MHC class II 相关基因。[S3]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- **海马活体里，`tlx1` 替换是否就是无脾的最初原因？`[推测]`**：作者写明 cannot be resolved。可在保留脾脏的 *Syngnathoides biaculeatus*（OTT `763321`）与 *Nerophis ophidion*（OTT `806821`）上对照脾脏发育基因选择压力，并继续用斑马鱼 `tlx1A208T` / `tlx1A207T` 作功能读出。
-- **本种 NCBI 组装为 0 时，如何把已发表测序推进到可比较的 `tlx1` 与 MHC 基因座图？`[推测]`**：可先用 `PRJNA347499` 与 Li 2021 的 BioProject 读段重注释，并与 *H. comes* `GCF_001891065.2`、*S. typhle* `GCF_033458585.1` 对照。海马 MHC II 序列高度分歧，不得直接套用海龙属的基因丢失结论。
+第一个悬而未决的问题是，在海马活体演化史上，`tlx1` 氨基酸替换究竟是不是无脾表型的最初动因，这一方向目前仍属 `[推测]`。原论文作者已坦承该因果顺序无法仅凭现有数据集定论（cannot be resolved）；后续可将保留脾脏的 *Syngnathoides biaculeatus*（OTT `763321`）与 *Nerophis ophidion*（OTT `806821`）纳入比较，检验脾脏发育基因上的选择压力变化，并继续借助斑马鱼 `tlx1A208T` / `tlx1A207T` 体系开展功能读出。
+
+第二个同样处于 `[推测]` 阶段的技术问题是，在 NCBI 公开组装数为 0 的现状下，如何把已发表的测序数据整理为可供比较的 `tlx1` 与 MHC 基因座图谱。可行的路径是先基于 `PRJNA347499` 以及 Li 等人 2021 年 BioProject 中的原始读段重新注释目标区域，再与 *H. comes*（`GCF_001891065.2`）及 *S. typhle*（`GCF_033458585.1`）的参考组装逐一比对；由于海马属 MHC II 序列高度分歧，注释与判读时不可直接套用海龙属的基因丢失结论。
 
 ### 4. 待核实事项
 
-- 海马 Tlx1 蛋白自身残基编号 `[待确认]`（功能实验编号是斑马鱼 `A208T`）。
-- Results / Methods 一处写成 T 被 A 替换，与图注、PCR、CRISPR 的 A→T 冲突；两套原文都保留。
-- 海马活体因果方向：作者写 cannot be resolved。
-- 本轮 NCBI Assembly 对本种组装数为 0；论文组装何时进入 NCBI `[待确认]`。
-- GBIF 纲级为空；本地 OneZoom 缺属、目节点。
-- sqlite `vern_ott` 无中文俗名。
+- 海马 Tlx1 蛋白自身的残基编号 `[待确认]`（功能实验使用的是斑马鱼位点编号 `A208T`）。
+- 原文 Results 与 Methods 各有一处写作 T 被 A 替换，与图注、PCR 及 CRISPR 中的 A→T 方向冲突，两套原文表述均予以保留。
+- 海马活体的演化因果方向尚未定论，原论文明确写为 cannot be resolved。
+- 本轮 NCBI Assembly 中本种的公开组装数为 0，论文已报道的组装何时入库 `[待确认]`。
+- GBIF 记录的纲级字段为空，本地 OneZoom 亦缺少属级与目级节点。
+- sqlite 的 `vern_ott` 表中未收录中文俗名。
 - 种级起源年代、自然寿命与世代时间 `[待确认]`。
-- Roth 2020 Table 1 未含 *H. erectus*；本种 MHC II 基因座位的逐条清单 `[待确认]`。
+- Roth 等人 2020 年论文的 Table 1 未包含 *H. erectus*，本种 MHC II 基因座位的逐条清单 `[待确认]`。
 
 ---
 
@@ -158,8 +160,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Gfp-lined-seahorse.jpg](https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg) — 摄影：Yinan Chen，许可协议：Public Domain（Creative Commons Public Domain Dedication）。
-- 配图：[File:Boulogne sur mer.- Nausicaà (Hippocampe).jpg](https://commons.wikimedia.org/wiki/File:Boulogne_sur_mer.-_Nausica%C3%A0_(Hippocampe).jpg) — 摄影：PIERRE ANDRE LECLERCQ，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 主图：[File:Gfp-lined-seahorse.jpg](https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg)，摄影：Yinan Chen，许可协议：Public Domain（Creative Commons Public Domain Dedication）。
+- 配图：[File:Boulogne sur mer.- Nausicaà (Hippocampe).jpg](https://commons.wikimedia.org/wiki/File:Boulogne_sur_mer.-_Nausica%C3%A0_(Hippocampe).jpg)，摄影：PIERRE ANDRE LECLERCQ，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
 ---
 

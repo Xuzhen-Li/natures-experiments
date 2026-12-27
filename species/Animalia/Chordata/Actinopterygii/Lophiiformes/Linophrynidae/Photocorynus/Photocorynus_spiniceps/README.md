@@ -5,7 +5,7 @@
 **研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`3630306` · **IUCN**：`LC` · **NCBI TaxID**：`2656797` · **GBIF**：[`2414346`](https://www.gbif.org/species/2414346)  
 **遗传学问题标签**：`免疫创新` · `基因组缩小 / 丢失`
 
-> 深海性寄生角鮟鱇：微小雄鱼永久多雄附着于雌鱼。Swann et al. 2020 *Science* 全基因组测序表明，该种与 *Haplophryne mollis* 一起彻底丢失 RAG 介导的经典适应性免疫，打破「脊椎动物异体组织接触必然按经典适应性免疫排斥」的预期。公开核参考基因组组装数为 `0`。
+> 棘刺光角鮟鱇是一种行深海性寄生的角鮟鱇，体形微小的雄鱼会以多雄方式永久附着在雌鱼身上。Swann 等人 2020 年发表于 *Science* 的全基因组测序结果显示，它与 *Haplophryne mollis* 均彻底丢失了 RAG 介导的经典适应性免疫，打破了脊椎动物异体组织接触必然触发经典适应性免疫排斥的固有预期。该种目前的公开核参考基因组组装数仍为 `0`。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -17,9 +17,9 @@
 | 属 Genus | `Photocorynus` |
 | 种 Species | `Photocorynus spiniceps` |
 
-> **分类路径**：`Animalia > Chordata > Actinopterygii > Lophiiformes > Linophrynidae > Photocorynus > Photocorynus spiniceps`（本地生命树叶节点 OTT `3630306`；本库首份树须鱼科深度档案）。
+> **分类路径**：`Animalia > Chordata > Actinopterygii > Lophiiformes > Linophrynidae > Photocorynus > Photocorynus spiniceps`（本地生命树叶节点 OTT `3630306`，本库首份树须鱼科深度档案）。
 
-> 分类阶元说明：GBIF Backbone（`usageKey: 2414346`）对辐鳍鱼常把纲级 `class` 留空，七级记录为 `Animalia / Chordata / class 空 / Lophiiformes / Linophrynidae / Photocorynus / Photocorynus spiniceps`。NCBI 路径含 `Lophiiformes; Ceratioidei; Linophrynidae; Photocorynus`。为保持林奈七级目录完整，本库按项目惯例补齐 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，节点估计年代 `382.6 Ma`），并在此注明 GBIF 处理差异。本地 OneZoom 有 `Lophiiformes`（OTT `583640`）与 `Linophrynidae`（OTT `726673`），无 `Ceratioidei`、无 `Photocorynus` 有名节点。sqlite `vern_ott` 无中文俗名记录；本档中文名沿用专题计划用名「棘刺光角鮟鱇」。
+> 分类阶元说明：GBIF Backbone（`usageKey: 2414346`）对辐鳍鱼常将纲级 `class` 字段留空，其七级记录写作 `Animalia / Chordata / class 空 / Lophiiformes / Linophrynidae / Photocorynus / Photocorynus spiniceps`，而 NCBI 分类路径包含 `Lophiiformes; Ceratioidei; Linophrynidae; Photocorynus`。为保持林奈七级目录完整，本库按惯例补齐 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，估计年代 `382.6 Ma`），同时在此注明 GBIF 的处理差异。本地 OneZoom 收录了 `Lophiiformes`（OTT `583640`）与 `Linophrynidae`（OTT `726673`），但未收录 `Ceratioidei` 与 `Photocorynus` 的有名节点。由于 sqlite 的 `vern_ott` 表暂无中文俗名记录，本档案中文名沿用专题计划中的「棘刺光角鮟鱇」。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Photocorynus_spiniceps_female.jpg/960px-Photocorynus_spiniceps_female.jpg" alt="棘刺光角鮟鱇 Photocorynus spiniceps 雌鱼博物馆模型" width="100%" />
@@ -30,31 +30,31 @@
 
 ## 自然志 · 把雄鱼焊在身上，并拆掉经典适应性免疫的深海鮟鱇
 
-深海角鮟鱇生活在阳光到不了的水层。雌鱼身体粗短、口裂巨大，额前伸出带发光器的短柄；雄鱼则小得多，眼睛相对更大。在树须鱼科里，*Photocorynus spiniceps* 属于「**永久多雄附着**」（Swann 原文代码 `[PAn]`）：雄鱼找到雌鱼后不再离开。经典免疫学预期，两个遗传背景不同的脊椎动物个体若发生异体组织接触，完整的适应性免疫系统会把对方识别为非己并加以排斥。这种鱼却把繁殖策略推到永久附着，同时在基因组里拆掉了支撑这套识别的核心机器。
+深海角鮟鱇栖息在阳光无法穿透的水层。雌鱼身体粗短、口裂巨大，额前伸出一根带发光器的短柄；雄鱼体形则小得多，眼睛比例却明显偏大。在树须鱼科中，*Photocorynus spiniceps* 采取永久多雄附着策略（Swann 原文编码为 `[PAn]`），雄鱼一旦寻获雌鱼便终生不再分离。按经典免疫学的常规预期，两个遗传背景不同的脊椎动物个体发生异体组织接触时，完整的适应性免疫系统会将其识别为非己并发动排斥。棘刺光角鮟鱇却把繁殖方式推向了永久附着，并在基因组层面拆除了支撑这套识别的核心机制。
 
-2020 年 Swann 等人在 *Science* 发表对 10 种角鮟鱇（Ceratioidei）的鸟枪法全基因组测序。摘要写明：临时附着种缺少支撑抗体亲和力成熟的功能性 `aicda`；永久附着伴随更多改写，并在部分物种中「**丢失功能性 rag 基因，从而废除抗原受体基因的体细胞多样化——这正是经典适应性免疫的标志**」。[S1] 正文进一步把 *P. spiniceps* 与 *H. mollis* 写成标志种：二者免疫基因组「**缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征**」。[S1] 该种还检测不到 `mhc1u` 与 `mhc2a` 序列，但每个个体仍保有 `1–2` 个 `mhc1z` 等位基因。[S1]
+2020 年，Swann 等人在 *Science* 发表了对 10 种角鮟鱇（Ceratioidei）的鸟枪法全基因组测序研究。论文摘要指出，行临时附着的物种缺少支撑抗体亲和力成熟的功能性 `aicda`；行永久附着的物种则经历了更剧烈的免疫改写，其中部分种类彻底丢失了功能性 rag 基因，从而废除了抗原受体基因的体细胞多样化，而这一机制正是经典适应性免疫的标志。[S1] 正文进一步将 *P. spiniceps* 与 *H. mollis* 列为代表种，指出两者的免疫基因组已缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征。[S1] 在 *P. spiniceps* 体内，研究者也未能检出 `mhc1u` 与 `mhc2a` 序列，不过每个个体仍保留着 `1–2` 个 `mhc1z` 等位基因。[S1]
 
-雄鱼是否与雌鱼血管系统完全融合、共用循环，是性寄生鮟鱇的经典自然志描述；本轮真源笔记核到的原文用词是永久附着（permanently attaching）与永久融合支系（permanently fusing clades），血管共用循环的组织学逐字引句本轮未单列，细节标 `[待确认]`。[S1][S5]
+雄鱼与雌鱼的血管系统是否完全融合并共用血液循环，常被视作性寄生鮟鱇的经典自然志特征。不过，本轮真源笔记直接核查到的原文表述为永久附着（permanently attaching）与永久融合支系（permanently fusing clades），尚未单列关于血管共用循环的组织学逐字证据，这部分细节暂标 `[待确认]`。[S1][S5]
 
-同一目里，免疫基因并没有一起丢光，正好构成梯度对照：*Ceratias holboelli*（OTT `60129`）属于永久一对一附着，原文写明 `mhc2` 多样性仍在；*Lophius piscatorius*（OTT `583649`）丢失 MHC II 通路，但不是性寄生种；*Antennarius striatus*（OTT `496400`）保留全套 MHC II 基因。[S2][S3] 截至本轮核验，NCBI Datasets 对 *Photocorynus spiniceps* 的公开核参考基因组组装数为 `0`，仅 BioProject `PRJNA578585` 下有 4 条原始 WGS SRA 读段。[S6]
+在鮟鱇目内部，免疫基因的丢失呈现清晰的梯度变化，恰好构成天然的比较序列。永久一对一附着的 *Ceratias holboelli*（OTT `60129`）仍保留着 `mhc2` 多样性；非性寄生的 *Lophius piscatorius*（OTT `583649`）丢失了 MHC II 通路；而 *Antennarius striatus*（OTT `496400`）则完整保留了全套 MHC II 基因。[S2][S3] 截至本轮核验，NCBI Datasets 中尚未收录 *Photocorynus spiniceps* 的公开核参考基因组（组装数为 `0`），仅在 BioProject `PRJNA578585` 下存有 4 条原始 WGS SRA 测序读段。[S6]
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`第四纪（Quaternary）`、`新近纪（Neogene）`、`古近纪（Paleogene）`、`白垩纪（Cretaceous）`
-- **生命树节点年代**：本地 OneZoom 收有鮟鱇目（`Lophiiformes`，OTT `583640`，无年代）与树须鱼科（`Linophrynidae`，OTT `726673`，无年代）；最近有年代上级为 `Percomorphaceae`（OTT `5551466`，年代 `135.5 Ma`）；辐鳍鱼纲 `Actinopterygii` 年代 `382.6 Ma`。
-- **物种级年代**：*Photocorynus spiniceps* 种级起源与 RAG 丢失的精确分子钟年代 `[待确认]`。Brownstein et al. 2024 指出永久融合支系趋同退化了适应性免疫。[S5] 现生种群延续至第四纪（IUCN `LC`）。
+本种所涉演化跨度锚定于四个地质时代，依次为 `第四纪（Quaternary）`、`新近纪（Neogene）`、`古近纪（Paleogene）` 与 `白垩纪（Cretaceous）`。
+
+在本地 OneZoom 生命树中，鮟鱇目（`Lophiiformes`，OTT `583640`）与树须鱼科（`Linophrynidae`，OTT `726673`）均未附带年代标注，最近的有年代上级节点为 `Percomorphaceae`（OTT `5551466`，年代 `135.5 Ma`），更上层的辐鳍鱼纲 `Actinopterygii` 估算年代为 `382.6 Ma`。在物种层面，*Photocorynus spiniceps* 的起源时间及 RAG 基因丢失的精确分子钟年代仍 `[待确认]`。Brownstein et al. 2024 指出，永久融合支系趋同退化了适应性免疫。[S5] 现生种群延续至第四纪，IUCN 评估等级为 `LC`。
 
 ---
 
 ## 身体构造与关键表型
 
-- **极端两性异形与永久多雄附着（`[PAn]`）**：雌鱼模型显示巨大口裂与额部短柄发光器；雄鱼模型体型显著小于雌鱼、眼大、口端位。馆藏模型未展示附着状态。[S7]
-- **彻底丢失 RAG 介导的经典适应性免疫**：*P. spiniceps* 与 *H. mollis* 的 `rag1` 与 `rag2` 均为假基因化版本；免疫基因组缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征。[S1]
-- **MHC 呈递系统严重退化**：检测不到 `mhc1u` 与 `mhc2a`，每个个体仍有 `1–2` 个 `mhc1z` 等位基因；并缺少功能性 `cd4-1` 与 `cd4-2`。[S1]
-- **全部 10 个被测角鮟鱇均缺 `aicda`**：临时附着种已丢失亲和力成熟关键基因；从不附着的对照鮟鱇则保留完整 `aicda`。[S1]
-- **公开核基因组组装为 0**：NCBI Datasets v2 本轮首次返回 `total_count=0`，复查返回空对象；Assembly 检索 count `0`。原始测序为 `PRJNA578585` 下 4 条 WGS：`SRR10320451`–`SRR10320454`。[S6]
+棘刺光角鮟鱇在形态上表现为极端两性异形与永久多雄附着（`[PAn]`）。从馆藏模型可见，雌鱼口裂巨大，额部生有短柄发光器，雄鱼则体型远小于雌鱼，眼大且口端位，不过两件馆藏模型均未呈现附着状态。[S7]
+
+在免疫遗传表型上，该种呈现出有颌脊椎动物中罕见的彻底退化。*P. spiniceps* 与 *H. mollis* 的 `rag1` 和 `rag2` 均已假基因化，其免疫基因组缺失了有颌脊椎动物 RAG 介导适应性免疫的全部定义特征。[S1] 与此对应，MHC 呈递系统同样严重退化：基因组中检测不到 `mhc1u` 与 `mhc2a`，也缺少功能性的 `cd4-1` 与 `cd4-2`，仅每个个体仍留有 `1–2` 个 `mhc1z` 等位基因。[S1] 放眼整个角鮟鱇类群，所有 10 个被测物种均缺少负责抗体亲和力成熟的 `aicda`，连临时附着种也不例外，唯有从不附着的对照鮟鱇还保留着完整的 `aicda`。[S1]
+
+基因组资源方面，该种目前没有公开核基因组组装。本轮在 NCBI Datasets v2 首次检索返回 `total_count=0`，复查返回空对象，Assembly 检索结果 count 同样为 `0`；现存公开测序数据仅为 BioProject `PRJNA578585` 下的 4 条原始 WGS 读段，编号从 `SRR10320451` 至 `SRR10320454`。[S6]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Photocorynus_spiniceps_male.jpg/960px-Photocorynus_spiniceps_male.jpg" alt="棘刺光角鮟鱇 Photocorynus spiniceps 雄鱼博物馆模型" width="100%" />
@@ -98,26 +98,27 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：**无**。`has_reference_genome: false`，`assembly_level: "none"`。NCBI Datasets 当前公开核参考基因组组装数为 `0`；仅 BioProject `PRJNA578585`（题名 *The immunogenetics of sexual parasitism*）下 4 条原始 WGS SRA 读段 `SRR10320451`–`SRR10320454`（eye / whole body / skin-muscle）。Study `SRP226509`。[S6]
-- **实验可及性（`low`）**：深海采样依赖远洋科考，公开组装空白；机制论文已发表，适合作为 `emerging_model` 入库，但湿实验与连续饲养条件本轮笔记未给出，标 `[待确认]`。Swann 补充表 S1–S4 本轮未下载，标本编号与覆盖度 `[待确认]`。
+本种目前尚无公开的核参考基因组（`has_reference_genome: false`，`assembly_level: "none"`），NCBI Datasets 中的核参考基因组组装数为 `0`。当前可获取的原始测序数据仅限于 BioProject `PRJNA578585`（题名 *The immunogenetics of sexual parasitism*，关联 Study `SRP226509`）下的 4 条 WGS SRA 读段，编号覆盖 `SRR10320451` 至 `SRR10320454`，取材自眼部、整体及皮肤肌肉组织（eye / whole body / skin-muscle）。[S6]
+
+实验可及性评定为 `low`。由于深海采样高度依赖远洋科考，且公开参考组装仍为空白，虽然核心机制论文已经发表、适合作为 `emerging_model` 入库，但湿实验操作与连续饲养条件在本轮笔记中暂无记录，标 `[待确认]`。此外，Swann 论文的补充表 S1 至 S4 本轮尚未下载，对应的标本编号与测序覆盖度同样标 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-- **临时附着丢失 `aicda`，永久附着进一步丢失 `rag`（*Science* 2020）**：10 种角鮟鱇全部 `aicda` 缺陷；从不附着的三种鮟鱇保留完整 `aicda`；永久附着种出现更多改写，部分物种丢失功能性 `rag`。[S1]
-- ***P. spiniceps* 与 *H. mollis* 丢失 RAG 介导适应性免疫的全部定义特征**：二者 `rag1` / `rag2` 假基因化；*P. spiniceps* 检测不到 `mhc1u` 与 `mhc2a`，仍保留 `mhc1z`。[S1]
-- **同目 MHC II 丢失并不等于性寄生**：Dubin 2019 证明非性寄生的 *Lophius piscatorius* 丢失 MHC II 通路全部组分；同文指出 *Antennarius striatus* 保留全套 MHC II 基因。[S2]
-- **永久融合支系趋同退化适应性免疫（*Current Biology* 2024）**：鮟鱇演化史重建支持永久融合支系各自退化适应性免疫。[S5]
+2020 年发表在 *Science* 的比较基因组研究勾勒出了角鮟鱇免疫基因逐步丢失的轨迹：全部 10 种被测角鮟鱇均存在 `aicda` 缺陷，而从不附着的三种对照鮟鱇仍保留完整的 `aicda`；进入永久附着谱系后，基因组改写进一步加深，部分物种连功能性 `rag` 也一并丢失。[S1] 在 *P. spiniceps* 与 *H. mollis* 中，这一退化达到极端程度，二者的 `rag1` 和 `rag2` 均已假基因化，彻底失去了有颌脊椎动物 RAG 介导适应性免疫的全部定义特征，其中 *P. spiniceps* 还检测不到 `mhc1u` 与 `mhc2a`，仅保留 `mhc1z`。[S1]
+
+在更宽的鮟鱇目视野下，MHC II 丢失并不等同于性寄生。Dubin 等人 2019 年的工作表明，非性寄生的 *Lophius piscatorius* 同样丢失了 MHC II 通路的全部组分，而同目的 *Antennarius striatus* 则完整保留着全套 MHC II 基因。[S2] 随后，2024 年发表在 *Current Biology* 的鮟鱇演化史重建进一步支持了趋同演化的格局，表明各个永久融合支系分别独立退化了适应性免疫。[S5]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- **没有 RAG 与 MHC II 之后，永久附着界面靠什么避免组织坏死或感染？`[推测]`**：对照保留 `mhc2` 多样性的 *Ceratias holboelli*（OTT `60129`）与保留全套 MHC II 的 *Antennarius striatus*（OTT `496400`），比较固有免疫受体、补体与伤口愈合基因，才能判断免疫丢失是融合的前提还是融合后的结果。
-- **公开核基因组组装为 0 时，如何把 4 条 WGS 读段推进到可比较的免疫基因座图？`[推测]`**：可先用已发表读段重注释 `rag`、`aicda`、`mhc` 与 `cd4` 残迹，并与同文测序更深的 *Haplophryne mollis*（SRA 13 条）及有 Contig 组装的 *Lophius piscatorius*（OTT `583649`）对照。
+第一个核心问题是，在失去 RAG 与 MHC II 之后，永久附着界面究竟依靠何种机制避免组织坏死或感染，这部分研究方向目前仍属 `[推测]`。只有将本种与仍保留 `mhc2` 多样性的 *Ceratias holboelli*（OTT `60129`）以及保留全套 MHC II 的 *Antennarius striatus*（OTT `496400`）放在同一框架下，比较固有免疫受体、补体通路与伤口愈合相关基因，才有望判断免疫丢失究竟是组织融合的前提，还是融合之后的继发结果。
+
+第二个同样处于 `[推测]` 阶段的技术问题是，在公开核基因组组装数为 0 的现状下，如何利用现有 4 条原始 WGS 读段推进到可供比较的免疫基因座图谱。可行的切入点是先依托已发表读段重新注释 `rag`、`aicda`、`mhc` 与 `cd4` 的残迹序列，再与同篇论文中测序更深的 *Haplophryne mollis*（SRA 13 条）以及具备 Contig 组装的 *Lophius piscatorius*（OTT `583649`）开展比对。
 
 ### 4. 待核实事项
 
-- 雄鱼与雌鱼血管融合、共用循环的组织学细节 `[待确认]`（本轮笔记原文用词为永久附着 / permanently fusing）。
-- sqlite `vern_ott` 无中文俗名；英文通行俗名 `[待确认]`。
-- Swann 补充表中的标本编号与测序覆盖度 `[待确认]`。
+- 雄鱼与雌鱼血管融合、共用循环的组织学细节 `[待确认]`（本轮笔记核对到的原文用词为永久附着 / permanently fusing）。
+- sqlite 的 `vern_ott` 表中无中文俗名记录，英文通行俗名 `[待确认]`。
+- Swann 论文补充表中的标本编号与测序覆盖度 `[待确认]`。
 - 种级起源年代、自然寿命与世代时间 `[待确认]`。
 - 公开核参考基因组何时发布 `[待确认]`（当前组装数为 0）。
 
@@ -139,8 +140,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图（雌鱼模型）：[File:Photocorynus_spiniceps_female.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_female.jpg) — 摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。馆藏 / 科学模型展示图，并非野外活体。
-- 第二图（雄鱼模型）：[File:Photocorynus_spiniceps_male.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_male.jpg) — 摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。馆藏 / 科学模型展示图，并非野外活体。
+- 主图（雌鱼模型）：[File:Photocorynus_spiniceps_female.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_female.jpg)，摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。馆藏 / 科学模型展示图，并非野外活体。
+- 第二图（雄鱼模型）：[File:Photocorynus_spiniceps_male.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_male.jpg)，摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。馆藏 / 科学模型展示图，并非野外活体。
 
 ---
 

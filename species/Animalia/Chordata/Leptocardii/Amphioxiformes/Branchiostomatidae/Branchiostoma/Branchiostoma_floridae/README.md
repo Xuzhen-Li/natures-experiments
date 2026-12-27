@@ -5,7 +5,7 @@
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`176532` · **IUCN**：`未评定（本地库无记录）` · **NCBI TaxID**：`7739` · **GBIF**：[`5227670`](https://www.gbif.org/species/5227670)  
 **遗传学问题标签**：`免疫与脾脏创新`
 
-> 现存最基部的脊索动物之一：没有颌、没有真正的脾脏，却在基因组里留下人类 `RAG1/2` V(D)J 重排的转座子前体 `ProtoRAG`。入库焦点用本种染色体级组装 `GCF_000003815.2`；2016/2019 年活体与体外功能实验的主材料是同属白氏文昌鱼 *B. belcheri*（OTT `406564`）。
+> 佛罗里达文昌鱼属于现存最基部的脊索动物类群，既没有上下颌，也没有真正的脾脏，基因组中却保留着人类 `RAG1/2` V(D)J 重排的转座子前体 `ProtoRAG`。本档案以该种的染色体级参考组装 `GCF_000003815.2` 为入库焦点；不过，2016 年与 2019 年围绕 `ProtoRAG` 开展活体与体外功能实验的主材料是同属的白氏文昌鱼 *B. belcheri*（OTT `406564`）。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 种 Species | `Branchiostoma floridae` |
 
 > **分类路径**：`Animalia > Chordata > Leptocardii > Amphioxiformes > Branchiostomatidae > Branchiostoma > Branchiostoma floridae`（本地生命树叶节点 OTT `176532`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `5227670`）纲名为 `Leptocardii`，但 **目级为空**（`order=None`）；NCBI 谱系则完整写出 `Leptocardii; Amphioxiformes; Branchiostomatidae`。本目录按 NCBI 补入 `Amphioxiformes`，并在此注明 GBIF 目级空缺。本地 OneZoom **无** `Branchiostomatidae`、**无** `Amphioxiformes` 有名节点；可挂靠的有名上级是属 `Branchiostoma`（OTT `176550`）与头索动物 `Cephalochordata`（OTT `176555`）。
+> **分类阶元说明**：GBIF Backbone（usageKey `5227670`）收录的纲名为 `Leptocardii`，但目级处于空缺状态（`order=None`），而 NCBI 谱系完整列出了 `Leptocardii; Amphioxiformes; Branchiostomatidae`。本目录依 NCBI 补入 `Amphioxiformes`，同时保留 GBIF 目级空缺的记录。本地 OneZoom 未收录 `Branchiostomatidae` 与 `Amphioxiformes` 两个具名节点，可挂靠的具名上级为文昌鱼属 `Branchiostoma`（OTT `176550`）以及头索动物 `Cephalochordata`（OTT `176555`）。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Branchiostoma_lanceolatum.jpg/960px-Branchiostoma_lanceolatum.jpg" alt="同属替补实拍：欧洲文昌鱼 Branchiostoma lanceolatum 半透明矛形身体侧视" width="100%" />
@@ -29,31 +29,29 @@
 
 ## 自然志 · 没有脾脏的脊索动物，却藏着抗体剪接机器的前身
 
-走进浅海沙底，文昌鱼看起来更像一根半透明的小矛，而不像我们熟悉的鱼。它没有上下颌，没有成对的偶鳍，也没有后来脊椎动物用来过滤血液、组织免疫应答的真正脾脏。可正是这类最基部的现生脊索动物，给人类适应性免疫留下了一份意外的分子档案：我们剪接抗体基因和 T 细胞受体基因时用到的 `RAG1/2`，能在文昌鱼基因组里找到仍像转座子一样活动的亲戚——`ProtoRAG`。[S2]
+潜伏在浅海沙底的文昌鱼，形如一枚半透明的细小矛尖，与常见鱼类相去甚远。它没有上下颌，没有成对的偶鳍，也缺乏脊椎动物用来过滤血液和组织适应性免疫应答的真正脾脏。即便如此，这类最基部的现生脊索动物仍在基因组里保存了人类适应性免疫的远古前身。人类重排抗体基因与 T 细胞受体基因所依赖的 `RAG1/2`，在文昌鱼基因组里就能找到依然保有转座活性的亲缘元件，即 DNA 转座子家族 `ProtoRAG`。[S2]
 
-2016 年，研究者在文昌鱼中发现 `ProtoRAG` 这一 DNA 转座子家族，并把它写成寻找已久的 RAG 转座子「**活化石**」。[S2] 这里必须把材料和物种分开：本档案入库焦点是佛罗里达文昌鱼 *Branchiostoma floridae*，因为它有染色体级参考基因组 `GCF_000003815.2`；但 2016 年 *Cell* 与 2019 年 *Nature* 把 `ProtoRAG` 拿去做活体、BAC 测序和冷冻电镜功能实验的主材料，是同属的白氏文昌鱼 *Branchiostoma belcheri*（OTT `406564`），不能写成只在佛罗里达文昌鱼活体上完成。[S2][S3][S10]
+2016 年，研究团队在文昌鱼中鉴定出 `ProtoRAG`，将其视为学界寻找已久的 RAG 转座子活化石。[S2] 讨论这部分证据时，必须将基因组检索物种与功能实验材料严格区分开。本档案以佛罗里达文昌鱼 *Branchiostoma floridae* 为入库焦点，看重的是它拥有染色体级参考基因组 `GCF_000003815.2`；而 2016 年 *Cell* 与 2019 年 *Nature* 围绕 `ProtoRAG` 开展活体实验、BAC 测序与冷冻电镜结构解析时，实际使用的主材料均为同属的白氏文昌鱼 *Branchiostoma belcheri*（OTT `406564`），因此不能将相关功能结果直接归入佛罗里达文昌鱼的活体实验。[S2][S3][S10]
 
-2019 年的结构工作从文昌鱼 `ProtoRAG` 转座酶出发，找出哪些氨基酸和结构域的得失，让后来的 RAG 变得善于做偶联切割、偏好不对称 DNA 底物，并且不再能在细胞里完成转座。[S3] 2025 年 *PLoS Biology* 进一步证明：有颌脊椎动物用来解开 V(D)J 重组发夹末端的 `Artemis` 核酸酶，同样能解开 `ProtoRAG` 留下的 DNA 发夹；该文实验缩写仍指向 *B. belcheri*，同时写明佛罗里达文昌鱼第 5 号染色体上只有一份 `Artemis` 基因拷贝。[S4]
+2019 年的结构生物学研究从文昌鱼 `ProtoRAG` 转座酶出发，理清了 RAG 演化途中关键氨基酸残基与结构域的获得与丢失。正是这些结构变化，使后来的脊椎动物 RAG 转向偶联切割，偏好不对称的 DNA 底物，并最终丧失了在细胞内完成转座的能力。[S3] 2025 年发表于 *PLoS Biology* 的研究进一步证明，有颌脊椎动物用来切开 V(D)J 重组发夹末端的 `Artemis` 核酸酶，同样能够解开 `ProtoRAG` 切割后留下的 DNA 发夹。该文实验材料缩写依然对应 *B. belcheri*，同时也明确写明，佛罗里达文昌鱼第 5 号染色体上仅有一份 `Artemis` 基因拷贝。[S4]
 
-免疫细胞这边，文昌鱼走的是另一条更早的路。文献写明文昌鱼缺乏包括 MHC-II 和淋巴细胞在内的适应性免疫系统；鳃和肠可见淋巴样组织聚集，微生物刺激后出现大量吞噬细胞，肠里还有少量游离或固定的巨噬细胞样细胞。[S6][S7] 经典 cDC1/cDC2/pDC 或滤泡树突状细胞（FDC）在文昌鱼中尚未被鉴定，专职「类树突抗原呈递细胞」是否存在仍 `[待确认]`。[S6]
+在细胞免疫层面，文昌鱼延续的是更古老的防御模式。已有文献表明，文昌鱼缺乏由 MHC-II 分子和淋巴细胞构成的适应性免疫系统；它的鳃部与肠道可见淋巴样组织聚集，受到微生物刺激后会出现大量吞噬细胞，肠道内也分布着少量游离或固定的巨噬细胞样细胞。[S6][S7] 至于经典的 cDC1/cDC2/pDC 或滤泡树突状细胞（FDC），迄今尚未在文昌鱼中得到鉴定，该类群是否存在专职的类树突抗原呈递细胞也仍 `[待确认]`。[S6]
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`寒武纪（Cambrian）`、`第四纪（Quaternary）`
-- **生命树节点年代**：本地 OneZoom 叶节点 *Branchiostoma floridae*（OTT `176532`）无年代；属 `Branchiostoma`（OTT `176550`）与 `Cephalochordata`（OTT `176555`）亦无年代标注。可挂靠的有年代上级是 `Chordata`（OTT `125642`，`540.0 Ma`）。
-- **物种级年代**：佛罗里达文昌鱼本身的精确起源年代仍 `[待确认]`。`Chordata` 节点 `540.0 Ma` 落在本地地球年代表寒武纪起点（`538.8 Ma`）之前的埃迪卡拉纪末端附近，档案只把它当作脊索动物冠群的近似时间坐标，不把它写成佛罗里达文昌鱼的物种起源年。
+本种在地质年表上的锚定时代为 `寒武纪（Cambrian）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Branchiostoma floridae*（OTT `176532`）以及上级节点文昌鱼属 `Branchiostoma`（OTT `176550`）和头索动物 `Cephalochordata`（OTT `176555`）均未标注分化年代；目前可供挂靠的最近有年代上级节点是脊索动物门 `Chordata`（OTT `125642`，`540.0 Ma`）。
+
+就物种尺度而言，佛罗里达文昌鱼自身的确切起源时间仍 `[待确认]`。`Chordata` 节点对应的 `540.0 Ma` 落在本地地球年代表寒武纪底界（`538.8 Ma`）之前的埃迪卡拉纪末端附近，因此本档案仅将其用作脊索动物冠群的近似时间坐标，而不等同于佛罗里达文昌鱼的物种起源年代。
 
 ---
 
 ## 身体构造与关键表型
 
-- **无真正脾脏、无经典适应性免疫器官**：文昌鱼缺乏 MHC-II 分子和淋巴细胞；防御主要依靠吞噬细胞与巨噬细胞样细胞，构成脾脏与专职 APC 出现之前的基线。[S6][S7]
-- **`ProtoRAG` 转座子前体**：文昌鱼拥有 DNA 转座子家族 `ProtoRAG`，被提出为 RAG 转座子的分子活化石；人类 `RAG1/2` 介导的 V(D)J 重排由此追溯到头索动物。[S2]
-- **`Artemis` 协同驯化**：`Artemis` 既能解开 V(D)J 重组产生的 DNA 发夹，也能解开 `ProtoRAG` 介导的发夹末端；佛罗里达文昌鱼第 5 号染色体上仅有一份 `Artemis` 拷贝。[S4]
-- **原始吞噬基线**：鳃和肠有淋巴样聚集，微生物刺激后血管内充满吞噬细胞，肠上皮活跃吞噬，并有少量游离或固定的巨噬细胞样细胞。[S6]
-- **染色体级参考基因组**：`GCF_000003815.2`，19 条染色体，总长 `513,445,848 bp`。[S8]
+佛罗里达文昌鱼不具备真正的脾脏，也没有经典的适应性免疫器官。由于缺乏 MHC-II 分子和淋巴细胞，它的免疫防御主要依赖吞噬细胞与巨噬细胞样细胞，呈现出脊椎动物脾脏及专职抗原呈递细胞（APC）演化出现之前的原始基线。[S6][S7] 具体到组织层面，文昌鱼的鳃和肠道分布着淋巴样细胞聚集，受微生物刺激后血管内会迅速充斥大量吞噬细胞，肠上皮表现出活跃的吞噬功能，肠组织中还存在少量游离或固定的巨噬细胞样细胞。[S6]
+
+在分子与基因组层面，文昌鱼保留着人类适应性免疫重排机制的远古构件。其基因组内的 DNA 转座子家族 `ProtoRAG` 被视为 RAG 转座子的分子活化石，使人类 `RAG1/2` 介导的 V(D)J 重排得以一路追溯至头索动物。[S2] 与之协同驯化的 `Artemis` 核酸酶既能切开 V(D)J 重组形成的 DNA 发夹，也能解开 `ProtoRAG` 介导产生的发夹末端；在佛罗里达文昌鱼第 5 号染色体上，仅存有一份 `Artemis` 基因拷贝。[S4] 目前该种已建成染色体级参考基因组 `GCF_000003815.2`，包含 19 条染色体，组装总长为 `513,445,848 bp`。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Branchiostoma_%28I1342%29_%2829014085923%29.jpg/960px-Branchiostoma_%28I1342%29_%2829014085923%29.jpg" alt="同属替补实拍：未定种 Branchiostoma sp. 黑底全身横幅" width="100%" />
@@ -94,27 +92,28 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：有。NCBI Datasets 当前参考组装为 `GCF_000003815.2`（配对 `GCA_000003815.2`，assembly name `Bfl_VNyyK`），`Chromosome` 级，总长 `513,445,848 bp`，Scaffold N50 `25,441,410`，Contig N50 `50,413`，染色体 `19`，GC `41.5%`。BioProject `PRJNA20249`，提交方 DOE Joint Genome Institute，release `2020-04-29`。RefSeq 注释基因 `29857`（protein coding `26689`）。[S8]
-- **实验可及性（`medium`）**：本种基因组检索成熟，但 `ProtoRAG` 活体/体外功能实验主材料是 *B. belcheri*；把功能结论直接写成本种活体结果会错配物种。本种 IUCN 本地库无记录 `[待确认]`。
+佛罗里达文昌鱼已具备高质量参考基因组。NCBI Datasets 当前收录的参考组装为 `GCF_000003815.2`（配对版本 `GCA_000003815.2`，组装名称 `Bfl_VNyyK`），达到 `Chromosome` 级水平，序列总长 `513,445,848 bp`，包含 `19` 条染色体，Scaffold N50 为 `25,441,410`，Contig N50 为 `50,413`，GC 含量 `41.5%`。该组装隶属于 BioProject `PRJNA20249`，由 DOE Joint Genome Institute 提交，发布日期为 `2020-04-29`；RefSeq 共注释出 `29857` 个基因，其中编码蛋白基因（protein coding）占 `26689` 个。[S8]
+
+在实验可及性方面，本种评定为 `medium`。尽管基于该参考基因组的序列检索已相当成熟，但目前围绕 `ProtoRAG` 的活体与体外功能实验仍主要在 *B. belcheri* 中完成，若将这部分功能结论直接套用到佛罗里达文昌鱼活体上，便会造成物种错配。此外，本种的 IUCN 濒危等级在本地数据库中暂无记录 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-- **`ProtoRAG` 作为 RAG 转座子活化石（*Cell* 2016）**：在文昌鱼中发现 `ProtoRAG` DNA 转座子家族；作者提出它代表寻找已久的 RAG 转座子。检索覆盖 *B. belcheri* 与 *B. floridae* 基因组，功能与 BAC 测序主材料是 *B. belcheri*。[S2]
-- **`ProtoRAG` 转座酶结构解释 RAG 的切割偏好（*Nature* 2019）**：从文昌鱼 `ProtoRAG` 转座酶冷冻电镜结构出发，鉴定获得或丢失后使 RAG 倾向偶联切割、偏好不对称底物、并丧失细胞内转座能力的残基与结构域。原文写明 `ProtoRAG from Branchiostoma belcheri`。[S3]
-- **`Artemis` 同时处理 V(D)J 与 `ProtoRAG` 发夹（*PLoS Biology* 2025）**：`Artemis` 核酸酶既能解开 V(D)J 重组产生的 DNA 发夹，也能解开 `ProtoRAG` 介导的发夹末端；佛罗里达文昌鱼第 5 号染色体上只有一份 `Artemis`。[S4]
-- **原始吞噬与巨噬细胞样防御，而非经典 DC/FDC**：文昌鱼肠内有少量游离或固定的巨噬细胞样细胞；同时缺乏 MHC-II 与淋巴细胞。经典树突状细胞或滤泡树突状细胞尚未被鉴定。[S6][S7]
+在重排机制的分子起源上，2016 年发表于 *Cell* 的研究首次在文昌鱼中发现 `ProtoRAG` 这一 DNA 转座子家族，并提出它代表学界寻找已久的 RAG 转座子。该项基因组检索同时覆盖了 *B. belcheri* 与 *B. floridae*，但功能验证与 BAC 测序的主材料均为 *B. belcheri*。[S2] 2019 年的 *Nature* 论文从文昌鱼 `ProtoRAG` 转座酶的冷冻电镜结构入手，原文明确标注材料为 `ProtoRAG from Branchiostoma belcheri`；借助这一结构对比，研究者鉴定出决定功能转向的关键残基与结构域，说明这些位点的获得或丢失如何让 RAG 倾向于偶联切割、偏好不对称底物并丧失细胞内转座能力。[S3] 2025 年 *PLoS Biology* 的研究将这一演化关联延伸至发夹修复环节，证明 `Artemis` 核酸酶既能解开 V(D)J 重组产生的 DNA 发夹，也能解开 `ProtoRAG` 介导的发夹末端，同时确认佛罗里达文昌鱼第 5 号染色体上只有一份 `Artemis`。[S4]
+
+在细胞免疫层面，文昌鱼依赖的是原始吞噬与巨噬细胞样防御，而非经典的 DC 或 FDC 体系。现有证据显示，文昌鱼肠道内有少量游离或固定的巨噬细胞样细胞，但缺乏 MHC-II 分子与淋巴细胞，经典树突状细胞和滤泡树突状细胞目前均未被鉴定。[S6][S7]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- **佛罗里达文昌鱼活体中 `ProtoRAG` 的转座频率与组织特异性 `[推测]`**：现有功能实验主材料是 *B. belcheri*。若能在本种染色体组装 `GCF_000003815.2` 上直接追踪 `ProtoRAG` 插入位点与 `Artemis` 依赖的发夹解开，才能判断两物种是否共用同一套驯化路径。
-- **文昌鱼是否存在可称为专职 APC 的吞噬细胞亚群 `[推测]`**：现有证据支持原始吞噬/巨噬细胞样防御，不支持经典 DC 或 FDC。单细胞图谱若能把鳃、肠吞噬细胞按抗原摄取与呈递分子分开，将补上脾脏起源之前的 APC 基线。
+佛罗里达文昌鱼活体中 `ProtoRAG` 的转座频率与组织特异性目前尚不明朗 `[推测]`。由于已发表的功能实验主材料集中在 *B. belcheri*，未来仍需依托本种染色体级组装 `GCF_000003815.2`，直接追踪活体内的 `ProtoRAG` 插入位点以及依赖 `Artemis` 的发夹解开过程，才能验证这两个近缘种是否共享同一套分子驯化路径。
+
+另一个悬而未决的问题，是文昌鱼体内是否存在可视为专职 APC 的吞噬细胞亚群 `[推测]`。当前证据支持它具备原始吞噬与巨噬细胞样防御能力，却不支持经典 DC 或 FDC 的存在。如果后续的单细胞图谱能够依据抗原摄取与呈递相关分子，将鳃和肠道的吞噬细胞进一步细分，就有望补全脊椎动物脾脏出现之前的 APC 演化基线。
 
 ### 4. 待核实事项
 
-- 佛罗里达文昌鱼 IUCN 正式评估（本地 `oz.sqlite` 无记录）`[待确认]`。
-- 本种自然寿命、世代时间与精确栖息地定量描述，本轮真源笔记未给出 `[待确认]`。
-- 文昌鱼是否存在可称为「类树突抗原呈递细胞」的专职 APC `[待确认]`。
-- 2026 *PNAS* 所称 *Asymmetron lucayanum* 染色体组装尚未出现在 NCBI Datasets 当前记录中 `[待确认]`。
+- 佛罗里达文昌鱼的 IUCN 正式评估等级尚未补录（本地 `oz.sqlite` 无相关记录）`[待确认]`。
+- 本种的自然寿命、世代时间及精确栖息地定量数据，在本轮真源笔记中尚未收录 `[待确认]`。
+- 文昌鱼体内是否存在可界定为「类树突抗原呈递细胞」的专职 APC，仍有待证实 `[待确认]`。
+- 2026 年 *PNAS* 论文提及的 *Asymmetron lucayanum* 染色体级组装，目前尚未出现在 NCBI Datasets 的公开记录中 `[待确认]`。
 
 ---
 
@@ -135,8 +134,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图（同属替补）：[File:Branchiostoma lanceolatum.jpg](https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg) — 摄影：Hans Hillewaert，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。画面物种为 *Branchiostoma lanceolatum*，不是 *B. floridae*。
-- 第二图（同属替补）：[File:Branchiostoma (I1342) (29014085923).jpg](<https://commons.wikimedia.org/wiki/File:Branchiostoma_(I1342)_(29014085923).jpg>) — 摄影：Smithsonian Environmental Research Center，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。画面物种为 *Branchiostoma* sp.，不能定为 *B. floridae*。
+- 主图（同属替补）：[File:Branchiostoma lanceolatum.jpg](https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg)，摄影：Hans Hillewaert，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。画面物种为 *Branchiostoma lanceolatum*，而非 *B. floridae*。
+- 第二图（同属替补）：[File:Branchiostoma (I1342) (29014085923).jpg](<https://commons.wikimedia.org/wiki/File:Branchiostoma_(I1342)_(29014085923).jpg>)，摄影：Smithsonian Environmental Research Center，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。画面物种为 *Branchiostoma* sp.，不能定种为 *B. floridae*。
 
 ---
 
