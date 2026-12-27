@@ -5,7 +5,7 @@
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`114170` · **IUCN**：`VU` · **NCBI TaxID**：`8049` · **GBIF**：[`8084280`](https://www.gbif.org/species/8084280)  
 **遗传学问题标签**：`免疫创新` · `极寒耐受`
 
-> 天然丢掉 `MHC II`、`CD4` 与不变链（`Ii`）的有颌脊椎动物：外源抗原呈递与辅助 T 细胞主轴缺失后，靠极度扩张的 `MHC I` 内体分选、胞内 `TLR7/8/9/25` 以及非 T 细胞依赖型 II（TI-2）IgM 应答继续活在北大西洋冷水里。
+> 大西洋鳕是天然缺失 `MHC II`、`CD4` 与不变链（`Ii`）的有颌脊椎动物。外源抗原呈递与辅助 T 细胞主轴缺位后，它凭借大幅扩张并进入内体分选途径的 `MHC I`、胞内 `TLR7/8/9/25` 以及非 T 细胞依赖型 II（TI-2）IgM 应答，继续在北大西洋冷水中生存。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -17,9 +17,9 @@
 | 属 Genus | `Gadus` |
 | 种 Species | `Gadus morhua` |
 
-> **分类路径**：`Animalia > Chordata > Actinopterygii > Gadiformes > Gadidae > Gadus > Gadus morhua`（本地生命树叶节点 OTT `114170`；本库首份鳕科深度档案）。
+> **分类路径**：`Animalia > Chordata > Actinopterygii > Gadiformes > Gadidae > Gadus > Gadus morhua`（本地生命树叶节点 OTT `114170`，本库首份鳕科深度档案）。
 
-> 分类阶元说明：GBIF Backbone（`usageKey: 8084280`）对辐鳍鱼常把纲级 `class` 留空，七级记录为 `Animalia / Chordata / class 空 / Gadiformes / Gadidae / Gadus / Gadus morhua`。NCBI 纲路径含 `Actinopterygii; Actinopteri`。为保持林奈七级目录完整，本库按项目惯例补齐 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，节点估计年代 `382.6 Ma`），并在此注明 GBIF 处理差异。本地 OneZoom 有 `Gadiformes`（OTT `114162`），无 `Gadidae`、无 `Gadus` 有名节点。
+> 分类阶元说明：GBIF Backbone（`usageKey: 8084280`）对辐鳍鱼常将纲级 `class` 字段留空，其七级记录写作 `Animalia / Chordata / class 空 / Gadiformes / Gadidae / Gadus / Gadus morhua`，而 NCBI 的纲级路径包含 `Actinopterygii; Actinopteri`。为保持林奈七级目录完整，本库按惯例补齐 `Actinopterygii`（辐鳍鱼纲，本地 OneZoom 节点 OTT `773483`，估计年代 `382.6 Ma`），同时在此说明 GBIF 的处理差异。本地 OneZoom 收录了 `Gadiformes`（OTT `114162`），但未收录 `Gadidae` 与 `Gadus` 的有名节点。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg/960px-Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg" alt="大西洋鳕 Gadus morhua 水族箱活体全身侧视" width="100%" />
@@ -28,7 +28,7 @@
 
 ## 已核验配图
 
-以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均采用公有领域、CC0 或 CC BY 许可，来源与授权信息标注在每张图下方。
 
 ![A live Atlantic cod (Gadus morhua).](../../../../../../../../figures/verified_20261224/PH10_gadus_morhua.jpg)
 
@@ -42,31 +42,31 @@
 
 ## 自然志 · 丢掉辅助 T 细胞主轴的北大西洋鳕鱼
 
-在经典免疫学教科书里，有颌脊椎动物要识别体外入侵的细菌和寄生虫，几乎都要走同一条主轴：抗原呈递细胞用「**MHC II 类分子**」把外源肽段举到细胞表面，再交给带着 `CD4` 共受体的辅助 T 细胞，后者再指挥 B 细胞做出高亲和力抗体。这条通路还依赖不变链（invariant chain，`Ii`）护送 MHC II 进入正确的胞内区室。大西洋鳕（*Gadus morhua*）却在 2011 年 *Nature* 基因组论文里被写成这条铁律的天然例外：它「**丢失了 MHC II、CD4 与不变链（Ii）**」——也就是外源抗原呈递与辅助 T 细胞主轴所必需的整套基因。[S1]
+在经典免疫学框架中，有颌脊椎动物识别胞外细菌和寄生虫几乎都依赖同一条主轴：抗原呈递细胞通过 MHC II 类分子将外源肽段呈递到细胞表面，交由携带 `CD4` 共受体的辅助 T 细胞识别，再由辅助 T 细胞协助 B 细胞产生高亲和力抗体。这条通路还离不开不变链（invariant chain，`Ii`）护送 MHC II 进入正确的胞内区室。2011 年发表于 *Nature* 的基因组研究却发现，大西洋鳕（*Gadus morhua*）打破了这条通行规则。它天然丢失了 MHC II、CD4 与不变链（Ii），也就是说，外源抗原呈递与辅助 T 细胞主轴所必需的整套核心基因都已从基因组中消失。[S1]
 
-更惊人的是，这种丢失并不限于鳕鱼一种。2016 年对 66 种真骨鱼的低覆盖度测序比较表明，「**MHC II 在整个鳕形目谱系中缺失，因此是在它们共同祖先里一次丢失的**」。[S2] 本地生命树把鳕形目所在的 `Gadariae` 节点年代标为 `81.5 Ma`；把这次丢失精确写成「约 1 亿年前」仍缺本轮分子钟原文，种级与目级丢失年代一并标 `[待确认]`。鳕鱼生活在北大西洋冷水与陆架海域，本地库 IUCN 评估为易危（`VU`），是北半球最重要的冷水经济鱼类之一。
+这种基因丢失并不局限于大西洋鳕一个物种。2016 年一项涵盖 66 种真骨鱼的低覆盖度测序比较证实，MHC II 在整个鳕形目谱系中均已缺失，意味着这次丢失发生在它们的共同祖先节点上，属于一次性事件。[S2] 本地生命树将鳕形目所属的 `Gadariae` 节点年代标定为 `81.5 Ma`；至于将此次丢失精确表述为「约 1 亿年前」的说法，本轮尚未核查到对应的分子钟原文，因此种级与目级的确切丢失年代一并标 `[待确认]`。大西洋鳕栖息于北大西洋冷水与大陆架海域，本地库记录的 IUCN 评估等级为易危（`VU`），也是北半球重要的冷水经济鱼类之一。
 
-丢掉主轴之后，鳕鱼并没有在野外显得特别容易生病。2011 年论文同时看到「**MHC I 基因数目高度扩增，以及 Toll 样受体（TLR）家族组成独特**」。[S1] 后续细胞学把几乎所有被测的鳕鱼 MHC I 变体都定位到内体溶酶体区室，并在该区室找到与哺乳动物交叉呈递有关的蛋白，作者据此提出：鳕鱼 MHC I「**可能用类似机制呈递外源肽，从而补偿 MHC II 缺失**」。[S3][S4] 2026 年 *Frontiers in Immunology* 进一步写明，鳕鱼胞内 `TLR7/8/9` 扩增，`TLR25` 位于晚期内体，感染后可迁到核周并上调 `IL-6` 与 `IL-18`。[S6] 2025 年 *Developmental & Comparative Immunology* 则证实，鳕鱼对连接在 TI-2 抗原 ficoll 或 dextran 上的半抗原，仍能产生强烈的半抗原特异 IgM。[S5]
+失去这条免疫主轴后，大西洋鳕在野外并未表现出明显的免疫脆弱。2011 年的基因组论文同时观察到，大西洋鳕的 MHC I 基因拷贝数高度扩增，Toll 样受体（TLR）家族的组成也颇具特色。[S1] 随后的细胞学研究将几乎所有被检测的鳕鱼 MHC I 变体都定位到了内体溶酶体区室，并在同一区室检出与哺乳动物交叉呈递相关的蛋白；作者据此推测，鳕鱼 MHC I 或许借由类似机制呈递外源肽段，以补偿 MHC II 的缺失。[S3][S4] 2026 年发表在 *Frontiers in Immunology* 的工作进一步报道，鳕鱼胞内 `TLR7/8/9` 发生扩增，定位于晚期内体的 `TLR25` 在感染后可迁移至核周，并上调 `IL-6` 与 `IL-18` 的表达。[S6] 而在体液免疫方面，2025 年 *Developmental & Comparative Immunology* 的实验证实，面对偶联在 TI-2 抗原 ficoll 或 dextran 上的半抗原，大西洋鳕依然能激发强烈的半抗原特异性 IgM 应答。[S5]
 
-树突状细胞这一层仍未闭环。单细胞研究找到了「可能代表 DC」的细胞簇，但大西洋鳕失去 MHC II 后，cDC1/cDC2 的精确细胞级功能重塑仍属 `[待确认]` 前沿空缺。[S7] 这使它成为研究人类 CD4⁺ T 细胞缺陷后代偿免疫的绝佳天然模型：一边是已经写进基因组的天然敲除，一边是交叉呈递与胞内核酸识别的候选补偿，中间还隔着尚未被功能实验钉死的 DC 分工。
+不过，树突状细胞层面的机制拼图尚未完整。单细胞转录组研究虽然识别出了可能对应 DC 的细胞簇，但在大西洋鳕丢失 MHC II 的背景下，cDC1/cDC2 的精细细胞功能究竟如何重塑，目前仍属 `[待确认]` 的前沿空缺。[S7] 正因如此，大西洋鳕成了探索人类 CD4⁺ T 细胞缺陷后免疫代偿机制的理想天然模型。一端是写进基因组的天然通路敲除，另一端是交叉呈递与胞内核酸识别构成的候选补偿网络，而衔接两者的 DC 细胞分工，仍有待直接的功能实验予以确认。
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`第四纪（Quaternary）`、`新近纪（Neogene）`、`古近纪（Paleogene）`、`白垩纪（Cretaceous）`
-- **生命树节点年代**：本地 OneZoom 收有辐鳍鱼纲（`Actinopterygii`，OTT `773483`，年代 `382.6 Ma`）、真骨鱼（`Teleostei`，OTT `212201`，年代 `283.3 Ma`）与 `Gadariae`（OTT `5553758`，年代 `81.5 Ma`）；鳕形目（`Gadiformes`，OTT `114162`）无年代标注。
-- **物种级年代**：大西洋鳕种级起源年代 `[待确认]`。MHC II 在鳕形目共同祖先一次丢失见 Malmstrøm et al., 2016；把丢失事件精确锚定到某一百万年仍 `[待确认]`。现生种群分布于北大西洋冷水并延续至第四纪。
+本种所涉演化跨度锚定于四个地质时代，依次为 `第四纪（Quaternary）`、`新近纪（Neogene）`、`古近纪（Paleogene）` 与 `白垩纪（Cretaceous）`。
+
+本地 OneZoom 生命树收录了多个关键上级节点的估算年代：辐鳍鱼纲（`Actinopterygii`，OTT `773483`）为 `382.6 Ma`，真骨鱼（`Teleostei`，OTT `212201`）为 `283.3 Ma`，`Gadariae`（OTT `5553758`）为 `81.5 Ma`，而鳕形目（`Gadiformes`，OTT `114162`）目前没有年代标注。物种层面上，大西洋鳕的精确起源年代尚 `[待确认]`。Malmstrøm et al., 2016 已指出 MHC II 在鳕形目共同祖先中一次性丢失，但要将该事件精确锚定到具体的百万年节点仍 `[待确认]`。现生种群分布于北大西洋冷水海域并延续至第四纪。
 
 ---
 
 ## 身体构造与关键表型
 
-- **天然丢失 MHC II / CD4 / 不变链（Ii）**：2011 年 *Nature* 写明大西洋鳕丢失这条外源抗原呈递通路必需基因；`CD74` 作为 `Ii` 的基因符号，2011 摘要未写出，对应关系 `[待确认]`。[S1]
-- **MHC I 高度扩增并进入内体溶酶体**：所测 MHC I 变体定位于内体溶酶体；2024 年进一步刻画鳕鱼 MHC I 区室（cMIC），提出可能交叉呈递外源肽以补偿 MHC II 缺失。交叉呈递是否已在鳕鱼体内被功能实验闭环，2024 全文仍写此前缺乏实验证据。[S3][S4]
-- **胞内 TLR 扩张与 TLR25 核周重定位**：丢失部分细胞膜 TLR 后，胞内 `TLR7/8/9` 扩增；`TLR14` 与 `TLR25` 在感染后更多定位到晚期内体，但只有 `TLR25` 迁到核周并上调 `IL-6`、`IL-18`。[S6]
-- **非 T 细胞依赖型 II（TI-2）IgM 应答仍在**：对 ficoll 或 dextran 连接的半抗原，鳕鱼产生强烈半抗原特异 IgM；在丢失 MHC II 与 CD4 的背景下，仍能产生保护性 IgM，被动转移免疫血清可保护幼稚鱼抵抗弧菌。[S5]
-- **冷水栖息与极寒耐受标签**：本档按任务挂 `cold_tolerance`。大西洋鳕抗冻糖蛋白、过冷却点等定量冷适应参数，本轮真源笔记未给出，标 `[待确认]`。同目北极近亲北极鳕（*Boreogadus saida*，OTT `877055`）在本库南极鳄冰鱼档案中被用作跨半球抗冻糖蛋白对照，其 AFGP 机制不自动外推到大西洋鳕。
+大西洋鳕最突出的免疫表型是天然丢失 MHC II、CD4 与不变链（Ii）。2011 年 *Nature* 论文确认其基因组中缺少这条外源抗原呈递通路的必需基因；不过，2011 年的摘要并未列出 `CD74` 作为 `Ii` 的基因符号，二者在鳕鱼中的对应关系仍标 `[待确认]`。[S1] 与此同时，大西洋鳕的 MHC I 家族高度扩增，已检测的 MHC I 变体均定位于内体溶酶体；2024 年的研究进一步刻画了鳕鱼 MHC I 区室（cMIC），提出它可能通过交叉呈递外源肽来补偿 MHC II 的缺失，但该文也明确指出，交叉呈递在鳕鱼体内此前仍缺乏直接的功能实验证据。[S3][S4]
+
+在固有免疫与体液免疫层面，大西洋鳕丢失了部分细胞膜定位的 TLR，但胞内 `TLR7/8/9` 发生扩张。感染发生后，`TLR14` 与 `TLR25` 都会更多富集到晚期内体，其中只有 `TLR25` 会进一步向核周重定位，并推动 `IL-6` 和 `IL-18` 上调。[S6] 尽管缺乏 MHC II 与 CD4，大西洋鳕仍保留了非 T 细胞依赖型 II（TI-2）IgM 应答能力。面对偶联于 ficoll 或 dextran 的半抗原，它能产生强烈的半抗原特异性 IgM；被动转移免疫血清也能保护幼稚鱼抵御弧菌感染，说明其体内依然能够生成具有保护作用的 IgM。[S5]
+
+生态与生理适应方面，本档案按任务归入 `cold_tolerance` 标签，但本轮真源笔记尚未收录大西洋鳕抗冻糖蛋白与过冷却点等定量冷适应参数，暂标 `[待确认]`。同目北极近亲北极鳕（*Boreogadus saida*，OTT `877055`）虽在本库南极鳄冰鱼档案中被用作跨半球抗冻糖蛋白对照，其 AFGP 机制并不能自动外推至大西洋鳕。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cod_at_MacDuff_Aquarium_by_Bruce_McAdam.jpg/960px-Cod_at_MacDuff_Aquarium_by_Bruce_McAdam.jpg" alt="大西洋鳕 Gadus morhua 头部近景，可见颏须与斑驳体色" width="100%" />
@@ -113,29 +113,29 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：有。NCBI Datasets 对 TaxID `8049` 返回 `total_count=11`。当前参考组装 `GCF_902167405.1` / `GCA_902167405.1`，组装名 `gadMor3.0`，级别 `Chromosome`，总长 `669949713` bp，scaffold N50 `28732775`，contig N50 `1015663`，染色体 `23`，GC `45.5%`，BioProject `PRJEB33455`，发布日期 `2019-07-16`。RefSeq 注释更新 `GCF_902167405.1-RS_2025_07`：基因 `33114`，BUSCO actinopterygii complete `0.96236265`。另有 2026-09-14 单倍型组装 `GCA_988265285.1`（`fGadMor3.1.hap2`，Chromosome，`709428025` bp），不是当前 reference 标签。[S8]
-- **实验可及性（`medium`）**：染色体级参考基因组、脾脏与外周血单细胞图谱、MHC I 区室细胞学和 TI-2 免疫实验均已发表；活体依赖海水养殖或野外捕捞，世代时间与本体基因编辑现状本轮笔记未给出，标 `[待确认]`。
+大西洋鳕已具备参考基因组。在 NCBI Datasets 中，TaxID `8049` 共返回 `total_count=11` 条组装记录。当前参考组装为 `GCF_902167405.1` / `GCA_902167405.1`（组装名 `gadMor3.0`），级别为 `Chromosome`，于 `2019-07-16` 在 BioProject `PRJEB33455` 下发布，总长 `669949713` bp，含 `23` 条染色体，scaffold N50 为 `28732775`，contig N50 为 `1015663`，GC 含量 `45.5%`。最新一轮 RefSeq 注释更新为 `GCF_902167405.1-RS_2025_07`，共注释 `33114` 个基因，BUSCO actinopterygii complete 达到 `0.96236265`。此外，2026-09-14 还发布了一版染色体级单倍型组装 `GCA_988265285.1`（`fGadMor3.1.hap2`，Chromosome，总长 `709428025` bp），但目前并未挂载为 reference 版本。[S8]
+
+实验可及性评定为 `medium`。染色体级参考基因组、脾脏与外周血单细胞图谱、MHC I 区室细胞学研究及 TI-2 免疫实验都已有公开成果，但活体材料仍依赖海水养殖或野外捕捞，世代时间与本种基因编辑进展在本轮笔记中暂无记录，标 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-- **天然丢失 MHC II / CD4 / Ii，并伴随 MHC I 与 TLR 重塑（*Nature* 2011）**：大西洋鳕丢失 MHC II 通路必需基因，同时 MHC I 基因数目高度扩增、TLR 家族组成独特。[S1]
-- **MHC II 在鳕形目共同祖先一次丢失（*Nature Genetics* 2016）**：66 种真骨鱼比较表明 MHC II 在整个鳕形目谱系缺失。[S2]
-- **MHC I 进入内体溶酶体，指向潜在交叉呈递（2023–2024）**：所测 MHC I 变体定位于内体溶酶体；cMIC 含 Rab7、LAMP1、CD63 等晚期内体标记，质谱找到与哺乳动物交叉呈递有关的 Hsp90b1/grp94 和 LRP1/CD91。[S3][S4]
-- **TI-2 IgM 与保护性抗体仍可产生（2025）**：对 ficoll / dextran 半抗原产生强烈 IgM；免疫血清被动转移可保护幼稚鱼抵抗弧菌。[S5]
-- **胞内 TLR25 响应感染并上调促炎细胞因子（*Frontiers in Immunology* 2026）**：`TLR14` 与 `TLR25` 感染后更多进入晚期内体，仅 `TLR25` 迁到核周并上调 `IL-6`、`IL-18`。[S6]
+2011 年发表于 *Nature* 的研究首先揭示，大西洋鳕天然丢失了 MHC II、CD4 与 Ii 等外源抗原呈递通路必需基因，同时伴随 MHC I 基因数目高度扩增与 TLR 家族组成的重塑。[S1] 2016 年 *Nature Genetics* 对 66 种真骨鱼的比较基因组分析进一步表明，MHC II 在整个鳕形目谱系中均已缺失，属于共同祖先层面的一次性丢失事件。[S2]
+
+围绕缺失后的代偿机制，2023 至 2024 年的细胞学与蛋白质组学工作发现，被测的鳕鱼 MHC I 变体均定位于内体溶酶体，其特化的 cMIC 区室带有 Rab7、LAMP1 与 CD63 等晚期内体标记，质谱分析还检出了与哺乳动物交叉呈递相关的 Hsp90b1/grp94 和 LRP1/CD91，指向潜在的外源肽交叉呈递能力。[S3][S4] 2025 年的免疫学实验证实，大西洋鳕依然能针对 ficoll / dextran 半抗原产生强烈的 TI-2 IgM，将免疫血清被动转移后也可保护幼稚鱼抵抗弧菌。[S5] 2026 年发表在 *Frontiers in Immunology* 的研究则补充了胞内天然免疫应答的细节：感染发生后，`TLR14` 与 `TLR25` 都会更多进入晚期内体，但只有 `TLR25` 迁移到核周并上调促炎细胞因子 `IL-6` 与 `IL-18`。[S6]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- **鳕鱼 MHC I 交叉呈递的细胞执行者是谁？`[推测]`**：对照保留完整 MHC II 的斑马鱼（OTT `1005914`）。可检验单细胞 DC 样簇是否承担交叉呈递，或该功能是否改由巨噬 / B 细胞 / 其他 APC 分担。鳕鱼 DC cluster 是否等于哺乳动物 cDC1 与 cDC2，仍 `[待确认]`。
-- **失去 MHC II / CD4 后，cDC1/cDC2 精确细胞级功能如何重塑？`[推测]`**：Worker C 笔记写明，本轮没有找到把鳕鱼 DC 分成哺乳动物同源 cDC1/cDC2 并证明交叉呈递功能的一手论文。鳕鱼是否表达 XCR1、CLEC9A、ZBTB46、BATF3，以及是否存在 FDC 或 XL 样完整抗原展示细胞，均 `[待确认]`。
+第一个尚未解答的问题，是鳕鱼体内 MHC I 交叉呈递究竟由哪类细胞执行，这部分思路目前属于 `[推测]`。以保留完整 MHC II 的斑马鱼（OTT `1005914`）为参照，后续可以检验单细胞图谱中的 DC 样簇是否承担交叉呈递，抑或这一功能已转由巨噬细胞、B 细胞或其他 APC 分担；至于鳕鱼的 DC cluster 能否等同于哺乳动物的 cDC1 与 cDC2，目前仍 `[待确认]`。
+
+第二个同样处于 `[推测]` 阶段的问题，是失去 MHC II 与 CD4 之后，cDC1/cDC2 的精确细胞级功能究竟经历了怎样的重塑。根据 Worker C 笔记记录，本轮尚未检索到将鳕鱼 DC 明确划分为哺乳动物同源 cDC1/cDC2 并直接证明其交叉呈递功能的一手文献。大西洋鳕是否表达 XCR1、CLEC9A、ZBTB46 与 BATF3，以及体内是否存在 FDC 或 XL 样完整抗原展示细胞，目前均 `[待确认]`。
 
 ### 4. 待核实事项
 
-- Star 2011 摘要用词为 invariant chain（`Ii`）；基因符号 `CD74` 与鳕鱼缺失的对应关系 `[待确认]`。
-- MHC II 丢失的精确分子钟年代，以及「约 1 亿年前」表述 `[待确认]`（`Gadariae` 节点年代为 `81.5 Ma`）。
-- 大西洋鳕自然最大寿命、性成熟年龄与世代时间 `[待确认]`。
+- Star 等人 2011 年论文摘要中的用词为 invariant chain（`Ii`），基因符号 `CD74` 与鳕鱼缺失之间的对应关系 `[待确认]`。
+- MHC II 丢失的精确分子钟年代，以及「约 1 亿年前」这一表述的原始依据 `[待确认]`（`Gadariae` 节点年代为 `81.5 Ma`）。
+- 大西洋鳕的自然最大寿命、性成熟年龄与世代时间 `[待确认]`。
 - 大西洋鳕抗冻糖蛋白与过冷却等冷适应定量参数 `[待确认]`。
-- 交叉呈递是否已在鳕鱼体内被功能实验闭环 `[待确认]`。
+- 交叉呈递是否已在鳕鱼体内获得完整的功能实验验证 `[待确认]`。
 
 ---
 
@@ -157,8 +157,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg](https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg) — 摄影：Wilhelm Thomas Fiege，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
-- 头部近景：[File:Cod_at_MacDuff_Aquarium_by_Bruce_McAdam.jpg](https://commons.wikimedia.org/wiki/File:Cod_at_MacDuff_Aquarium_by_Bruce_McAdam.jpg) — 摄影：Bruce McAdam，许可协议：[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)。
+- 主图：[File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg](https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg)，摄影：Wilhelm Thomas Fiege，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 头部近景：[File:Cod_at_MacDuff_Aquarium_by_Bruce_McAdam.jpg](https://commons.wikimedia.org/wiki/File:Cod_at_MacDuff_Aquarium_by_Bruce_McAdam.jpg)，摄影：Bruce McAdam，许可协议：[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)。
 
 ---
 

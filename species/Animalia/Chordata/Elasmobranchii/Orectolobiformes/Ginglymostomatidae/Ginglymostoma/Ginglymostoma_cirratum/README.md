@@ -5,7 +5,7 @@
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`400227` · **IUCN**：`VU` · **NCBI TaxID**：`7801` · **GBIF**：[`2417495`](https://www.gbif.org/species/2417495)  
 **遗传学问题标签**：`免疫与脾脏创新`
 
-> 现存最早同时具备真正独立脾脏（白髓分区清楚）、胸腺和 `RAG/Ig/TCR/MHC` 成套适应性免疫的脊椎动物类群之一。脾脏里已出现原始生发中心样 B 细胞选育区，以及能捕获完整抗原的滤泡髓系 APC；真正的间充质 FDC 迄今仅见于鸟类与哺乳动物。
+> 护士鲨隶属于现存最早同时具备真正独立脾脏（白髓分区清晰）、胸腺以及成套 `RAG/Ig/TCR/MHC` 适应性免疫体系的脊椎动物类群之一。其脾脏内已演化出原始生发中心样的 B 细胞选育区，以及能够捕获完整抗原的滤泡髓系 APC，而真正意义上的间充质 FDC 迄今仅在鸟类与哺乳动物中被发现。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 种 Species | `Ginglymostoma cirratum` |
 
 > **分类路径**：`Animalia > Chordata > Elasmobranchii > Orectolobiformes > Ginglymostomatidae > Ginglymostoma > Ginglymostoma cirratum`（本地生命树叶节点 OTT `400227`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `2417495`）把板鳃类提升为纲 `Elasmobranchii`（classKey `121`）；NCBI 纲名为 `Chondrichthyes`（TaxID `7777`），`Elasmobranchii` 为亚纲（TaxID `7778`）。`Chondrichthyes` 的 GBIF Backbone `match` 为 `NONE`。本地 OneZoom 有 `CHONDRICHTHYES` 节点（OTT `278108`，age `420.0`），**无** `Elasmobranchii` 节点。科节点 `Ginglymostomatidae`（OTT `331731`）库内 age 原值为 `0.0`，是否为占位 `[待确认]`，不宜写成 0 Ma 起源。
+> **分类阶元说明**：GBIF Backbone（usageKey `2417495`）将板鳃类提升至纲级 `Elasmobranchii`（classKey `121`），NCBI 则以 `Chondrichthyes` 为纲（TaxID `7777`）、将 `Elasmobranchii` 置为亚纲（TaxID `7778`）；在 GBIF Backbone `match` 中，`Chondrichthyes` 返回 `NONE`。本地 OneZoom 收录了 `CHONDRICHTHYES` 节点（OTT `278108`，age `420.0`），未收录 `Elasmobranchii` 节点。科级节点 `Ginglymostomatidae`（OTT `331731`）在库内的 age 原值为 `0.0`，是否属于占位数值尚 `[待确认]`，因此不宜据此写作 0 Ma 起源。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tibur%C3%B3n_nodriza_%28Ginglymostoma_cirratum%29%2C_San_Pedro%2C_Belice%2C_2025-12-18%2C_DD_02.jpg/960px-Tibur%C3%B3n_nodriza_%28Ginglymostoma_cirratum%29%2C_San_Pedro%2C_Belice%2C_2025-12-18%2C_DD_02.jpg" alt="护士鲨 Ginglymostoma cirratum 水下头部侧视" width="100%" />
@@ -29,32 +29,29 @@
 
 ## 自然志 · 第一批真正的脾脏，和还没有专职 FDC 的生发中心雏形
 
-护士鲨是暖海底栖的须鲨。对免疫学家来说，它站在一条清楚的演化台阶上：无颌的七鳃鳗用 VLR 和肠道盲道应付抗原，文昌鱼甚至还没有淋巴细胞；到了软骨鱼，脾脏作为最早的次级淋巴器官，与适应性免疫一起出现在早期有颌脊椎动物祖先中。[S4] 护士鲨成体脾脏已经有界限清楚、血管丰富的白髓：中央是 T 细胞区，里面铺着 MHC-II 阳性树突状细胞网络，并有少量 Ig 阳性分泌细胞，外围是表面 Ig 阳性的 B 细胞区。[S2] 新生鲨白髓几乎只有 B 细胞，约 5 月龄才出现 T 细胞与树突状细胞。[S2]
+护士鲨是一种栖息于温暖海域底层的须鲨。在比较免疫学的演进序列里，它处于一道分明的分水岭上：无颌类的七鳃鳗仅靠 VLR 与肠道盲道应对抗原，文昌鱼甚至尚未分化出淋巴细胞；直到早期有颌脊椎动物祖先中，脾脏才作为最早的次级淋巴器官与经典适应性免疫相伴出现，而软骨鱼正是这一演化阶段最早的现生代表。[S4] 护士鲨成体脾脏已经具备界限分明、血管丰富的白髓结构：中央为 T 细胞区，内部铺展着 MHC-II 阳性的树突状细胞网络并零星分布着 Ig 阳性分泌细胞，外围则环绕着表面 Ig 阳性的 B 细胞区。[S2] 从个体发育来看，新生护士鲨的白髓几乎完全由 B 细胞构成，约至 5 月龄时 T 细胞与树突状细胞才陆续迁入成形。[S2]
 
-它同时拥有胸腺，并使用有颌类成套的 `RAG/Ig/TCR/MHC` 受体系统。骨髓和淋巴结是否在本种完全缺如，本轮真源笔记没有给出护士鲨组织学逐条核验句，这两项标 `[待确认]`。2024 年研究还在护士鲨基因组中定位了 `IgNAR` 位点，补上了先前缺失的区域。[S5]
+除了独立脾脏，护士鲨也具备胸腺，并采用有颌类成套的 `RAG/Ig/TCR/MHC` 受体体系。至于骨髓与淋巴结在本种体内是否完全缺如，本轮查阅的真源笔记尚未逐条核对护士鲨的组织学原文，这两项目前标为 `[待确认]`。在免疫基因定位方面，2024 年发表的研究已在护士鲨基因组中准确锁定了 `IgNAR` 位点，补齐了此前组装中缺失的区段。[S5]
 
-2023 年 *Cell Reports* 用脾脏单核 RNA 测序加 RNAscope，追踪免疫后的 R-藻红蛋白（PE）。抗原进入脾滤泡，与 `CXCR5` 高表达的中心细胞样 B 细胞、以及一群推定的滤泡辅助 T 细胞共定位，外围是 `Ki67+ AID+ CXCR4+` 的中心母细胞样 B 细胞环；从这些滤泡取出的 B 细胞克隆显示突变选择。[S1] 髓系簇表达与巨噬/DC 命运相关的转录因子 `Irf4`、`Irf8`、`Batf3`、`Id2`，并表达 MHC-II 相关基因，因此作者认为它们可充当专职 APC；APC 相关标记还包括 `Cd83`。[S1] 这些滤泡髓系细胞能以保留 BCR 表位的非降解形式呈递抗原。作者同时写明：真正的 FDC 迄今只在哺乳动物和鸟类中被发现。具体是哪一群髓系细胞在滤泡中展示完整抗原，作者自己也说标记缺失使预测困难，仍 `[待确认]`。[S1]
+2023 年发表于 *Cell Reports* 的研究结合脾脏单核 RNA 测序与 RNAscope 原位杂交，系统追踪了免疫注射后 R-藻红蛋白（PE）的去向。结果显示，抗原进入脾滤泡后会与高表达 `CXCR5` 的中心细胞样 B 细胞以及一群推定的滤泡辅助 T 细胞共定位，外圈则环绕着 `Ki67+ AID+ CXCR4+` 的中心母细胞样 B 细胞环，从这些滤泡中分离出的 B 细胞克隆亦显示出突变选择。[S1] 滤泡内的髓系细胞簇高表达调控巨噬细胞与树突状细胞分化的转录因子 `Irf4`、`Irf8`、`Batf3` 与 `Id2`，同时表达 MHC-II 相关基因及 APC 标记 `Cd83`，因此作者认为它们能够承担专职抗原呈递细胞的角色。[S1] 这些滤泡髓系细胞还可以保留 BCR 表位的非降解形式展示抗原。不过作者同样明确指出，真正的 FDC 迄今仅见于哺乳动物与鸟类；在护士鲨滤泡中具体是哪一髓系亚群负责展示完整抗原，由于特异标记仍不完备，目前尚难精确界定 `[待确认]`。[S1]
 
-记忆这边，护士鲨初次免疫后超过 8 年仍可成功回忆，是当时非哺乳脊椎动物最长的免疫记忆记录。[S3] 小鼠脾脏白髓的形成起始于趋化因子 `CXCL13`（Neely & Flajnik 2015，PMID `25662995`）；护士鲨白髓 B 细胞聚集是否同样由 `CXCL13` 启动，本轮真源没有给出本种逐字证据，标 `[待确认]`。演化综述则提出：完整抗原向 B 细胞展示的功能很可能在适应性免疫起源时就已出现，专职的血管来源 FDC 是晚近创新。[S7]
+在免疫记忆的持久度上，护士鲨的表现同样突出：初次免疫后间隔超过 8 年仍可成功触发回忆应答，创下了当时非哺乳脊椎动物中最长的免疫记忆纪录。[S3] 小鼠脾脏白髓的构建由趋化因子 `CXCL13` 启动（Neely & Flajnik 2015，PMID `25662995`），但护士鲨白髓 B 细胞聚集是否也由同一分子驱动，本轮真源尚未查得本种直接证据，暂标 `[待确认]`。综合演化综述的推论，向 B 细胞展示完整抗原的功能很可能在适应性免疫诞生之初便已具备，而源自血管前体的专职 FDC 则是更晚近的演化创新。[S7]
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`志留纪（Silurian）`、`侏罗纪（Jurassic）`、`第四纪（Quaternary）`
-- **生命树节点年代**：本地 OneZoom 叶节点 *Ginglymostoma cirratum*（OTT `400227`）无年代。属 `Ginglymostoma`（OTT `400230`）age `null`。目 `Orectolobiformes`（OTT `331723`）age `149.085241 Ma`（侏罗纪）。软骨鱼 `CHONDRICHTHYES`（OTT `278108`）age `420.0 Ma`（志留纪）。科 `Ginglymostomatidae` age 原值 `0.0`，不宜直接写成起源年代。
-- **物种级年代**：护士鲨本身的精确起源年代仍 `[待确认]`。
+本种在地质年表上的锚定时代为 `志留纪（Silurian）`、`侏罗纪（Jurassic）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Ginglymostoma cirratum*（OTT `400227`）没有年代标注，属级节点 `Ginglymostoma`（OTT `400230`）的 age 字段为 `null`，科级节点 `Ginglymostomatidae` 的 age 原值为 `0.0` 且不宜直接视作起源年代；向上追溯，须鲨目 `Orectolobiformes`（OTT `331723`）的节点年代为 `149.085241 Ma`（侏罗纪），软骨鱼纲 `CHONDRICHTHYES`（OTT `278108`）则为 `420.0 Ma`（志留纪）。
+
+在物种层级上，护士鲨本身的精确起源年代仍 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-- **独立脾脏与白髓分区**：成体脾脏有明确白髓，中央 T 区含 MHC-II 阳性 DC 网络，外围为 sIg+ B 细胞区。[S2]
-- **胸腺与有颌类成套适应性免疫**：脾脏作为最早次级淋巴器官，与适应性免疫一起出现在早期有颌脊椎动物祖先中；护士鲨具备胸腺及 `RAG/Ig/TCR/MHC`。骨髓/淋巴结缺如 `[待确认]`。[S4]
-- **原始生发中心样滤泡**：PE 抗原进入脾滤泡，与中心细胞样 B 细胞及推定 Tfh 共定位，外围为中心母细胞样 B 细胞环。[S1]
-- **滤泡髓系 APC**：表达 `Irf4`/`Irf8`/`Batf3`/`Cd83` 等标记，并能呈递完整抗原；真正间充质 FDC 迄今仅见于鸟类与哺乳动物。[S1]
-- **超长免疫记忆**：初次免疫后 `>8` 年仍可回忆应答。[S3]
-- **Scaffold 级参考基因组**：`GCA_024137785.1`，总长 `4,357,855,346 bp`，无 RefSeq 配对。[S8]
+护士鲨拥有独立的脾脏和清晰的胸腺，呈现出有颌类成套适应性免疫的典型解剖格局。脾脏作为最早的次级淋巴器官，与适应性免疫相伴出现在早期有颌脊椎动物祖先中，本种已齐备 `RAG/Ig/TCR/MHC` 受体体系，而骨髓与淋巴结是否完全缺如仍 `[待确认]`。[S4] 在显微结构上，成体脾脏具有界限明确的白髓分区，中央 T 细胞区分布着 MHC-II 阳性的树突状细胞网络，外围则由 sIg+ B 细胞区包裹。[S2]
+
+在免疫应答的细胞组织层面，护士鲨脾脏中已形成原始的生发中心样滤泡：PE 抗原进入滤泡后，与中心细胞样 B 细胞及推定的 Tfh 细胞共定位，外周环绕着中心母细胞样 B 细胞环；滤泡中的髓系 APC 表达 `Irf4`/`Irf8`/`Batf3`/`Cd83` 等标记并能呈递完整抗原，但真正意义上的间充质 FDC 迄今仅见于鸟类与哺乳动物。[S1] 此外，该种具备超长的免疫记忆，初次免疫后间隔 `>8` 年仍可诱发回忆应答。[S3] 基因组资源方面，当前参考组装 `GCA_024137785.1` 为 Scaffold 级，序列总长 `4,357,855,346 bp`，暂无 RefSeq 配对版本。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ginglymostoma_cirratum_%28tibur%C3%B3n_gata%29_01.jpg/960px-Ginglymostoma_cirratum_%28tibur%C3%B3n_gata%29_01.jpg" alt="护士鲨 Ginglymostoma cirratum 沙底上方全身俯视" width="100%" />
@@ -95,30 +92,30 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：有，但是 Scaffold 级。该 TaxID 仅一条组装，且被标为 reference genome：`GCA_024137785.1`（无 RefSeq 配对），assembly name `ASM2413778v1`，release `2022-06-30`，Texas A&M University，BioProject `PRJNA732133`，总长 `4,357,855,346 bp`，Scaffold N50 `40,366,410`，Contig N50 `55,429`。Datasets 未返回染色体数与 annotation_info。本轮 PubMed 未检出专门报道该组装号的基因组论文，组装文献 `[待确认]`。[S8]
-- **实验可及性（`medium`）**：脾脏免疫组织学、单核转录组和长间隔回忆实验已经做成；动物体型大、IUCN `VU`，饲养与采样成本高于模式鱼。本体基因编辑本轮未核到 `[待确认]`。
+护士鲨目前仅有 Scaffold 级参考基因组。该 TaxID 下仅收录一条组装记录并被指定为参考基因组，即 `GCA_024137785.1`（无 RefSeq 配对版本），组装名称 `ASM2413778v1`，由 Texas A&M University 提交，发布日期为 `2022-06-30`，隶属 BioProject `PRJNA732133`。该组装序列总长 `4,357,855,346 bp`，Scaffold N50 为 `40,366,410`，Contig N50 为 `55,429`，NCBI Datasets 未返回染色体数目与 annotation_info 字段；本轮在 PubMed 中亦未检索到专门报道该组装号的基因组论文，对应文献仍 `[待确认]`。[S8]
+
+在实验可及性方面，本种评定为 `medium`。脾脏免疫组织学切片、单核转录组测序以及长间隔免疫回忆实验均已在护士鲨中成功开展；但受限于体型较大且 IUCN 评估为易危（`VU`），其饲养与采样成本显著高于常规模式鱼类，适用于本种的活体基因编辑方法在本轮核查中也未见到报道 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-- **成体脾脏白髓与 MHC-II 阳性 DC 网络（2002）**：中央 T 区含 MHC-II 阳性 DC 网络，外围为 sIg+ B 细胞区；个体发生上 B 细胞区先于 DC 迁入和 T 区形成。[S2]
-- **脾滤泡具备生发中心进化基础（*Cell Reports* 2023）**：单核测序鉴定护士鲨脾脏细胞类型；PE 进入滤泡后与中心细胞样 B 细胞及推定 Tfh 共定位，外围为中心母细胞样 B 细胞环。髓系 APC 表达 `Irf4`/`Irf8`/`Batf3`/`Cd83` 并呈递完整抗原。真正 FDC 迄今仅见于哺乳动物和鸟类。[S1]
-- **超过 8 年的免疫记忆（2020）**：初次免疫与成功回忆之间的间隔延长到 `>8` 年。[S3]
-- **脾脏作为最早次级淋巴器官（2025）**：脾脏与适应性免疫一起出现在早期有颌脊椎动物祖先中；同文还报道护士鲨胰腺可作为次级淋巴器官。[S4]
-- **专职 FDC 是晚近创新（2016 综述）**：完整抗原呈递功能很可能在适应性免疫起源时出现；血管前体来源的专职 FDC 是晚近演化创新。[S7]
+围绕护士鲨脾脏结构与适应性免疫的演化，已有跨越二十余年的实证链条。2002 年的免疫组织学研究阐明了成体脾脏白髓的精细分区：中央 T 细胞区密布 MHC-II 阳性树突状细胞网络，外围为 sIg+ B 细胞区，而在个体发生顺序上，B 细胞区的建立早于树突状细胞迁入和 T 区的成形。[S2] 2023 年发表于 *Cell Reports* 的研究进一步借助单核测序系统划分了护士鲨脾脏的细胞类型，证实免疫后的 PE 抗原进入滤泡后会与中心细胞样 B 细胞及推定 Tfh 共定位，外围环绕中心母细胞样 B 细胞环；滤泡中的髓系 APC 表达 `Irf4`/`Irf8`/`Batf3`/`Cd83` 并能够呈递完整抗原，说明脾滤泡已具备生发中心的演化基础，尽管真正的 FDC 迄今仅见于哺乳动物与鸟类。[S1]
+
+在长程免疫功能与次级淋巴器官演化定位上，2020 年的研究将护士鲨初次免疫与成功回忆应答的间隔推至 `>8` 年；[S3] 2025 年的新论文重申脾脏与适应性免疫共同起源于早期有颌脊椎动物祖先，同时报道护士鲨的胰腺也可承担次级淋巴器官的功能。[S4] 结合 2016 年演化综述的观点，向 B 细胞呈递完整抗原的能力很可能伴随适应性免疫的起源而出现，而来源于血管前体的专职 FDC 则属于较晚近的演化创新。[S7]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- **护士鲨滤泡里展示完整抗原的 APC 身份 `[推测]`**：Matz 2023 支持髓系 DC/巨噬样 APC 与完整抗原呈递，但不支持把这些细胞直接写成已鉴定的基质 FDC。可用 RNAscope 把 PE 信号与髓系标记、基质标记同时定位。
-- **护士鲨白髓 B 细胞聚集是否由 `CXCL13` 启动 `[推测]`**：小鼠脾白髓形成起始于 `CXCL13`。护士鲨是否使用同一趋化因子，需要本种表达与功能实验，目前 `[待确认]`。
+护士鲨脾滤泡中具体由哪一类 APC 负责展示完整抗原，其精确细胞身份仍有待确定 `[推测]`。Matz 2023 年的证据支持髓系 DC 或巨噬样 APC 参与完整抗原呈递，但并不支持将这些细胞直接界定为已鉴定的基质来源 FDC；未来可通过多重 RNAscope 原位杂交，将 PE 抗原信号与髓系标记、基质标记同步共定位加以甄别。
+
+另一项待解问题是护士鲨白髓中的 B 细胞聚集是否同样由趋化因子 `CXCL13` 启动 `[推测]`。目前已知小鼠脾白髓的形成起始于 `CXCL13`，但护士鲨是否沿用同一趋化因子通路，尚需开展本种的表达检测与功能验证 `[待确认]`。
 
 ### 4. 待核实事项
 
-- 护士鲨参考组装 `GCA_024137785.1` 对应的基因组论文 `[待确认]`。
-- 本种是否完全缺乏骨髓与淋巴结 `[待确认]`。
-- 滤泡中展示完整抗原的具体 APC 身份，以及 CR/Fc 受体同源物 `[待确认]`。
-- `Ginglymostomatidae` 节点 age `0.0` 是否为占位 `[待确认]`。
-- 本种自然寿命与精确世代时间 `[待确认]`。
-- Neely & Flajnik 2015 的 `CXCL13` 结论来自小鼠，护士鲨同源机制 `[待确认]`。
+- 护士鲨参考组装 `GCA_024137785.1` 对应的正式基因组发表论文 `[待确认]`。
+- 本种体内是否完全缺乏骨髓与淋巴结的直接组织学文献 `[待确认]`。
+- 脾滤泡中展示完整抗原的具体 APC 细胞身份，以及相关 CR/Fc 受体同源物 `[待确认]`。
+- 本地生命树中 `Ginglymostomatidae` 节点的 age 原值 `0.0` 是否属于占位数值 `[待确认]`。
+- 护士鲨的自然寿命与精确世代时间 `[待确认]`。
+- Neely & Flajnik 2015 关于 `CXCL13` 启动白髓形成的结论源自小鼠，护士鲨中是否存在同源机制 `[待确认]`。
 
 ---
 
@@ -139,8 +136,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Tiburón nodriza (Ginglymostoma cirratum), San Pedro, Belice, 2025-12-18, DD 02.jpg](<https://commons.wikimedia.org/wiki/File:Tiburón_nodriza_(Ginglymostoma_cirratum),_San_Pedro,_Belice,_2025-12-18,_DD_02.jpg>) — 摄影：Diego Delso，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
-- 全身图：[File:Ginglymostoma cirratum (tiburón gata) 01.jpg](<https://commons.wikimedia.org/wiki/File:Ginglymostoma_cirratum_(tiburón_gata)_01.jpg>) — 摄影：ElasmoGirl，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- 主图：[File:Tiburón nodriza (Ginglymostoma cirratum), San Pedro, Belice, 2025-12-18, DD 02.jpg](<https://commons.wikimedia.org/wiki/File:Tiburón_nodriza_(Ginglymostoma_cirratum),_San_Pedro,_Belice,_2025-12-18,_DD_02.jpg>)，摄影：Diego Delso，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 全身图：[File:Ginglymostoma cirratum (tiburón gata) 01.jpg](<https://commons.wikimedia.org/wiki/File:Ginglymostoma_cirratum_(tiburón_gata)_01.jpg>)，摄影：ElasmoGirl，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
 ---
 

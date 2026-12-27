@@ -5,7 +5,7 @@
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`852668` · **IUCN**：`NT` · **NCBI TaxID**：`7764` · **GBIF**：[`2498609`](https://www.gbif.org/species/2498609)  
 **遗传学问题标签**：`免疫与脾脏创新`
 
-> 圆口类无颌双锚点之一：与海七鳃鳗一样使用 VLR 平行适应性免疫。本种单细胞水平每个淋巴细胞只装配并转录一种 VLR（`VLRA` 或 `VLRB`）。肠道造血巢不宜称为原始脾或肠脾。2024 年 *Nature* 染色体级基因组论文实验种是姐妹种褐盲鳗 *E. atami*；第三条盲鳗 VLR 的 2013 年 *PNAS* 实验种是太平洋盲鳗 *E. stoutii*。
+> 作为无颌圆口类中的两个关键现生锚点之一，蒲氏盲鳗与海七鳃鳗一样依托 VLR 演化出平行适应性免疫，在单细胞水平上，每个淋巴细胞只装配并转录一种 VLR（`VLRA` 或 `VLRB`），其肠道造血巢则不宜称为原始脾或肠脾。使用文献时需注意区分近缘种：2024 年 *Nature* 染色体级基因组论文的实验材料是姐妹种褐盲鳗 *E. atami*，而报道盲鳗第三条 VLR 的 2013 年 *PNAS* 论文实验种为太平洋盲鳗 *E. stoutii*。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 种 Species | `Eptatretus burgeri` |
 
 > **分类路径**：`Animalia > Chordata > Myxini > Myxiniformes > Myxinidae > Eptatretus > Eptatretus burgeri`（本地生命树叶节点 OTT `852668`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `2498609`）纲名为 `Myxini`，与 NCBI 一致。本地 OneZoom **无** `Myxini`、**无** `Myxinidae` 节点。可挂靠的有名上级是属 `Eptatretus`（OTT `852681`，age `None`）、目 `Myxiniformes`（OTT `852676`，age `110.0`）、圆口类 `CYCLOSTOMATA`（OTT `5424564`，age `482.0`）与 `Vertebrata`（OTT `801601`，age `525.0`）。本档案配图因本种 Commons 无高质量清晰活体图，改用同属替补，图注已标明实际物种。
+> **分类阶元说明**：GBIF Backbone（usageKey `2498609`）收录的纲名为 `Myxini`，与 NCBI 保持一致。本地 OneZoom 未收录 `Myxini` 与 `Myxinidae` 节点，可挂靠的具名上级依次为盲鳗属 `Eptatretus`（OTT `852681`，age `None`）、盲鳗目 `Myxiniformes`（OTT `852676`，age `110.0`）、圆口类 `CYCLOSTOMATA`（OTT `5424564`，age `482.0`）与脊椎动物亚门 `Vertebrata`（OTT `801601`，age `525.0`）。由于 Wikimedia Commons 暂无蒲氏盲鳗的高质量清晰活体照片，本档案配图改用同属物种替补，并在图注中注明了实际入镜物种。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Eptatretus_stoutii.jpg/960px-Eptatretus_stoutii.jpg" alt="同属替补实拍：太平洋盲鳗 Eptatretus stoutii NOAA 水下活体" width="100%" />
@@ -29,36 +29,33 @@
 
 ## 自然志 · 无颌、用 VLR，肠道造血巢不宜叫原始脾
 
-蒲氏盲鳗是近岸盲鳗，属于现存无颌脊椎动物圆口类中的盲鳗一支。本地库 IUCN 评估为近危（`NT`），俗名 Inshore hagfish。它和海七鳃鳗一起，构成无颌类用「**可变淋巴细胞受体**」（VLR）平行演化适应性免疫的两个现生锚点。
+蒲氏盲鳗又称近岸盲鳗（Inshore hagfish），隶属于现存无颌脊椎动物圆口类的盲鳗一支，在本地数据库中对应的 IUCN 评估等级为近危（`NT`）。它与海七鳃鳗分别代表圆口类的两大分支，共同构成无颌脊椎动物借助可变淋巴细胞受体（VLR）演化出平行适应性免疫的两个现生锚点。
 
-基因组这边必须把两篇 2024 年论文拆开。Yu 等 2024 年 *Nature Ecology & Evolution* 写明：「**Here we present the genome of the inshore hagfish, Eptatretus burgeri.**」该文用全基因组共线性与系统发育分析，主张 1R 发生在早寒武纪脊椎动物干群，2R 发生在有颌类干群、与圆口类分开之后。[S1] PMC 数据可用性写明该文使用的 v.4.0 基因组是 GenBank `GCA_900186335.3`。Marlétaz 等 2024 年 *Nature* 的实验种是褐盲鳗 *Eptatretus atami*，PMC 只把 *E. burgeri* 当作已发表近缘基因组引用。[S2] 当前 NCBI 参考组装是 2026 年染色体级 `Ebu_testis_v1`（`GCF_056783735.1`），与 Yu 2024 使用的 `GCA_900186335.3` 不是同一套组装。[S8]
+在基因组研究上，2024 年发表的两篇重要论文必须按物种严格拆开。Yu 等人发表于 *Nature Ecology & Evolution* 的论文开宗明义地写道：「Here we present the genome of the inshore hagfish, Eptatretus burgeri.」作者基于全基因组共线性与系统发育分析认为，第一轮全基因组复制（1R）发生在早寒武纪的脊椎动物干群，而第二轮复制（2R）则发生在有颌类干群与圆口类分化之后。[S1] 根据 PMC 数据可用性说明，该文所用的 v.4.0 版本基因组对应 GenBank 编号 `GCA_900186335.3`。相比之下，同年 Marlétaz 等人发表在 *Nature* 上的染色体级基因组研究，实际测序物种是姐妹种褐盲鳗 *Eptatretus atami*，文中仅将 *E. burgeri* 作为已发表的近缘基因组加以引用。[S2] 此外，NCBI 当前收录的蒲氏盲鳗参考组装是 2026 年发布的染色体级版本 `Ebu_testis_v1`（`GCF_056783735.1`），与 Yu 等人 2024 年使用的 `GCA_900186335.3` 并非同一套组装。[S8]
 
-Yu 2024 还写明 *E. burgeri* 的生殖系单倍体数目是 26，同时该文 v.4.0 组装含 19 个接触簇、作者视作染色体。当前 NCBI 参考 `GCF_056783735.1` 的 `total_number_of_chromosomes=26`。这三套口径不能混写成同一个数字故事。
+涉及染色体数目时，不同来源的统计口径也需分别看待。Yu 等人在 2024 年论文中指出，*E. burgeri* 的生殖系单倍体染色体数为 26，而该文组装出的 v.4.0 版本包含 19 个互作接触簇，作者将其视作染色体；到了当前的 NCBI 参考基因组 `GCF_056783735.1`，记录的染色体总数为 `total_number_of_chromosomes=26`。这三套数字各有其生物学与组装背景，不能混写成同一口径的结论。
 
-VLR 这边同样要拆物种。Pancer 等 2005 年 *PNAS* 摘要只写盲鳗有两类 VLR 基因 `VLR-A` 与 `VLR-B`，未写种加词。[S3] 本轮 GenBank 回读显示，关联该 PMID 的记录同时包括蒲氏盲鳗 *E. burgeri* 与太平洋盲鳗 *E. stoutii*，因此不能写成只做了本种。Kishishita 等 2010 年 *EMBO Reports* 则明确在近岸盲鳗 *E. burgeri* 单细胞水平分析 VLR 装配：每个淋巴细胞只装配并转录一种 VLR 基因，`VLRA` 或 `VLRB`。[S7] Jung 等 2020 年摘要也写明材料是 *E. burgeri* 的 `VLRB`。
+关于 VLR 免疫受体的研究同样需要厘清实验物种。Pancer 等人 2005 年发表于 *PNAS* 的论文摘要仅指出盲鳗拥有 `VLR-A` 与 `VLR-B` 两类基因，并未点明种加词；[S3] 回查该 PMID 关联的 GenBank 序列记录可以发现，其中同时涵盖蒲氏盲鳗 *E. burgeri* 与太平洋盲鳗 *E. stoutii*，因此不能将结果归为单一物种。Kishishita 等人 2010 年发表于 *EMBO Reports* 的研究则明确以近岸盲鳗 *E. burgeri* 为对象，在单细胞水平解析了 VLR 的基因装配规律，证实单个淋巴细胞只会装配并转录 `VLRA` 或 `VLRB` 中的一种。[S7] 2020 年 Jung 等人的论文摘要同样写明，其研究材料取自 *E. burgeri* 的 `VLRB`。
 
-第三条盲鳗 VLR 的论文是 Li 等 2013 年 *PNAS*，期刊不是 *Nature*。该文 GenBank 记录物种全部为 *E. stoutii*，本轮未见 *E. burgeri*。[S4] 七鳃鳗第三条谱系 `VLRC` 的 Das 2013 *PNAS* 与 Hirano 2013 *Nature*，实验材料是七鳃鳗，摘要没有盲鳗实验。[S5][S12]
+至于盲鳗的第三条 VLR 谱系，相关发现由 Li 等人于 2013 年发表在 *PNAS*（而非 *Nature*），该文在 GenBank 中登记的序列全部来自太平洋盲鳗 *E. stoutii*，本轮核查未见 *E. burgeri* 的记录。[S4] 另外，Das 等人 2013 年发表于 *PNAS* 以及 Hirano 等人同年发表于 *Nature* 的论文虽然报道了第三条谱系 `VLRC`，但两项研究的实验材料均为七鳃鳗，摘要中并未涉及盲鳗实验。[S5][S12]
 
-脾脏与造血这边，Tanaka 等 1981 年比较了 *E. burgeri* 与 *Entosphenus reissneri* 幼体的肠道造血巢，并写明：盲鳗肠道造血与侧支静脉的建立无关，因此把盲鳗肠道造血组织叫作「原始脾」或「肠脾」可能并不妥当。[S6] 海七鳃鳗站内档案把幼体肠道盲道写成前脾造血组织，正好与这句本种形态学结论对照。Forster 等 2001 年写明盲鳗缺少独立脾脏、肝脏看起来承担扣留红细胞的功能；该文实验种是 *E. stouti*，外推到 *E. burgeri* 仍需本种组织学原文，标 `[待确认]`。[S10] 大西洋盲鳗 *Myxine glutinosa* 肠道抗菌肽的实验种是 *M. glutinosa*，不能写成蒲氏盲鳗事实。[S11] 盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺，本轮摘要未给出，标 `[待确认]`。
+在脾脏缺如与造血器官的形态学界定上，Tanaka 等人早在 1981 年便比较了 *E. burgeri* 与 *Entosphenus reissneri* 幼体的肠道造血巢，并明确指出盲鳗的肠道造血过程与侧支静脉的建立无关，因此将其称为「原始脾」或「肠脾」并不恰当。[S6] 这条针对蒲氏盲鳗的形态学结论，恰好与站内海七鳃鳗档案中将幼体肠道盲道视作前脾造血组织的描述形成对照。Forster 等人 2001 年的研究曾指出盲鳗缺乏独立脾脏、似乎由肝脏承担扣留红细胞的功能，但该文实验种为 *E. stouti*，这一论断能否直接外推至 *E. burgeri* 仍有待核对本种的组织学原文 `[待确认]`。[S10] 同样，Uzzell 等人报道肠道抗菌肽的实验材料是大西洋盲鳗 *Myxine glutinosa*，不能视作蒲氏盲鳗的已知事实。[S11] 此外，盲鳗是否具有与七鳃鳗 thymoid 同构的类胸腺结构，本轮核查的文献摘要中尚未给出明确证据 `[待确认]`。
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`埃迪卡拉纪（Ediacaran）`、`寒武纪（Cambrian）`、`奥陶纪（Ordovician）`、`白垩纪（Cretaceous）`、`第四纪（Quaternary）`
-- **生命树节点年代**：本地 OneZoom 叶节点 *Eptatretus burgeri*（OTT `852668`）无年代。属 `Eptatretus`（OTT `852681`）age `None`。目 `Myxiniformes`（OTT `852676`）age `110.0 Ma`（白垩纪）。圆口类 `CYCLOSTOMATA`（OTT `5424564`）age `482.0 Ma`（奥陶纪）。`Vertebrata`（OTT `801601`）age `525.0 Ma`（寒武纪）。`Chordata`（OTT `125642`）age `540.0 Ma`（埃迪卡拉纪）。
-- **物种级年代**：蒲氏盲鳗本身的精确起源年代仍 `[待确认]`。现生个体存续至第四纪，IUCN `NT`。
+本种在演化谱系上横跨的锚定地质时代包括 `埃迪卡拉纪（Ediacaran）`、`寒武纪（Cambrian）`、`奥陶纪（Ordovician）`、`白垩纪（Cretaceous）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Eptatretus burgeri*（OTT `852668`）与属级节点 `Eptatretus`（OTT `852681`，age `None`）均未标注具体年代；向上追溯，盲鳗目 `Myxiniformes`（OTT `852676`）节点年代为 `110.0 Ma`（白垩纪），圆口类 `CYCLOSTOMATA`（OTT `5424564`）为 `482.0 Ma`（奥陶纪），脊椎动物亚门 `Vertebrata`（OTT `801601`）为 `525.0 Ma`（寒武纪），脊索动物门 `Chordata`（OTT `125642`）则为 `540.0 Ma`（埃迪卡拉纪）。
+
+在物种层级上，蒲氏盲鳗自身的精确起源年代仍 `[待确认]`，现生种群延续至今（第四纪），IUCN 评估等级为 `NT`。
 
 ---
 
 ## 身体构造与关键表型
 
-- **无颌圆口类**：盲鳗目现生代表；与海七鳃鳗构成圆口类两支。[S9]
-- **单细胞水平只装配一种 VLR**：每个淋巴细胞只装配并转录 `VLRA` 或 `VLRB`。[S7]
-- **肠道造血巢不宜称为原始脾**：*E. burgeri* 肠道造血与侧支静脉无关。[S6]
-- **本种基因组与 1R/2R 时序**：Yu 2024 给出 *E. burgeri* 基因组，并主张 1R 在早寒武纪脊椎动物干群、2R 在有颌类干群。[S1]
-- **染色体级参考基因组**：`GCF_056783735.1`，`Ebu_testis_v1`，总长 `1,996,277,198 bp`，`total_number_of_chromosomes=26`。[S8]
-- **姐妹种结果不得混入本种**：Marlétaz 2024 = *E. atami*；Li 2013 *PNAS* = *E. stoutii*；Forster 2001 = *E. stouti*；Uzzell 2003 = *M. glutinosa*。
+蒲氏盲鳗是无颌圆口类中盲鳗目的现生代表，与海七鳃鳗并列构成圆口类的两大演化分支。[S9] 在免疫细胞表型上，单细胞分析表明其每个淋巴细胞只装配并转录一种可变淋巴细胞受体，即 `VLRA` 或 `VLRB`。[S7] 在造血器官结构方面，*E. burgeri* 的肠道造血活动与侧支静脉的形成无关，因此其肠道造血巢不宜称为原始脾。[S6]
+
+在基因组与演化节点上，Yu 等人 2024 年公布的 *E. burgeri* 基因组支持将第一轮全基因组复制（1R）定位于早寒武纪脊椎动物干群，并将第二轮复制（2R）定位于有颌类干群。[S1] 目前 NCBI 收录的本种染色体级参考基因组为 `GCF_056783735.1`（`Ebu_testis_v1`），组装总长 `1,996,277,198 bp`，注释染色体数为 `total_number_of_chromosomes=26`。[S8] 整理表型与分子证据时，须严防将近缘种结果混入本种：Marlétaz 2024 对应褐盲鳗 *E. atami*，Li 2013 *PNAS* 对应太平洋盲鳗 *E. stoutii*，Forster 2001 对应 *E. stouti*，而 Uzzell 2003 对应大西洋盲鳗 *M. glutinosa*。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Eptatretus_okinoseanus_%28Takeshima_aquarium%29.jpg/960px-Eptatretus_okinoseanus_%28Takeshima_aquarium%29.jpg" alt="同属替补实拍：Eptatretus okinoseanus Takeshima 水族馆活体" width="100%" />
@@ -93,7 +90,7 @@ graph LR
 | 远缘比较对照 | **海七鳃鳗** *Petromyzon marinus* | `227494` | 站内已有；圆口类另一支，盲道、类胸腺与 VLR 对照 |
 | 远缘比较对照 | **护士鲨** *Ginglymostoma cirratum* | `400227` | 站内已有；有颌类独立脾脏与 `Ig/TCR` 对照 |
 
-佛罗里达文昌鱼 *Branchiostoma floridae*（OTT `176532`）可作为无 VLR 淋巴细胞的站内对照。同属 *Eptatretus okinoseanus*（OTT `852674`）是 Shi 2024 体细胞基因组实验种，本档案配图之一也是该种替补实拍。
+此外，站内收录的佛罗里达文昌鱼 *Branchiostoma floridae*（OTT `176532`）可作为缺乏 VLR 淋巴细胞的基部对照；同属物种 *Eptatretus okinoseanus*（OTT `852674`）则是 Shi 等人 2024 年体细胞基因组研究的实验材料，同时也是本档案第二张替补实拍配图的入镜物种。
 
 ---
 
@@ -101,31 +98,32 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：有，染色体级。NCBI Datasets 该 TaxID 当前 reference 为 `GCF_056783735.1`（配对 `GCA_056783735.1`），assembly name `Ebu_testis_v1`，release `2026-04-19`（配对 GenBank `2026-04-16`），submitter `xiamen university`，BioProject `PRJNA1174688`，BioSample `SAMN44349538`，总长 `1,996,277,198 bp`，`total_number_of_chromosomes=26`，Scaffold N50 `108,837,000`，Contig N50 `1,450,558`，测序技术 Oxford Nanopore ultra-long。注释 `GCF_056783735.1-RS_2026_07`（`2026-07-16`），基因总数 `29649`，蛋白编码 `19022`。样本为雄性精巢 isolate `ZD-2024b`，采集地 China，采集日期 `2022-10-15`。同 TaxID 另有 Scaffold 组装 `GCA_900186335.3`（`Eburgeri_4.0`，Yu 2024 所用）与 `GCA_024346535.1`。[S8]
-- **实验可及性（`medium`）**：本种已有基因组、单细胞 VLR 装配与肠道造血形态学；IUCN `NT`，海洋采样成本高于模式鱼。本体基因编辑本轮未核到 `[待确认]`。
+蒲氏盲鳗已具备染色体级参考基因组。NCBI Datasets 在该 TaxID 下当前指定的参考组装为 `GCF_056783735.1`（配对 GenBank 版本 `GCA_056783735.1`），组装名称 `Ebu_testis_v1`，由 `xiamen university` 提交，RefSeq 发布日期为 `2026-04-19`（配对 GenBank 为 `2026-04-16`），关联 BioProject `PRJNA1174688` 与 BioSample `SAMN44349538`。该组装采用 Oxford Nanopore ultra-long 测序技术构建，序列总长 `1,996,277,198 bp`，染色体数为 `total_number_of_chromosomes=26`，Scaffold N50 达 `108,837,000`，Contig N50 为 `1,450,558`；配套注释版本 `GCF_056783735.1-RS_2026_07`（发布于 `2026-07-16`）共注释 `29649` 个基因，其中蛋白编码基因 `19022` 个。测序材料取自中国（China）于 `2022-10-15` 采集的雄性个体精巢样本（isolate `ZD-2024b`）。同一 TaxID 下另存有两套 Scaffold 级组装，分别为 Yu 2024 所用的 `GCA_900186335.3`（`Eburgeri_4.0`）以及 `GCA_024346535.1`。[S8]
+
+在实验可及性方面，本种评定为 `medium`。虽然基因组、单细胞 VLR 装配及肠道造血形态学基础均已齐备，但该种在 IUCN 评估中处于近危（`NT`）状态，海洋采样与暂养成本也明显高于常见模式鱼类；此外，针对本种的活体基因编辑体系在本轮核查中暂未检索到记录 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-- **本种基因组与 1R/2R 时序（*Nature Ecology & Evolution* 2024）**：给出 *E. burgeri* 基因组；主张 1R 在早寒武纪脊椎动物干群，2R 在有颌类干群、与圆口类分开之后。[S1]
-- **盲鳗两类 VLR 基因（*PNAS* 2005）**：摘要写明盲鳗有 `VLR-A` 与 `VLR-B`；GenBank 显示同时用了 *E. burgeri* 与 *E. stoutii*。[S3]
-- **单细胞水平只装配一种 VLR（*EMBO Reports* 2010）**：*E. burgeri* 每个淋巴细胞只装配并转录 `VLRA` 或 `VLRB`。[S7]
-- **肠道造血巢不宜称为原始脾（1981）**：*E. burgeri* 肠道造血与侧支静脉无关。[S6]
+在基因组演化与适应性免疫受体的研究脉络中，已有几项关键证据直接立足于本种。2024 年发表于 *Nature Ecology & Evolution* 的研究公布了 *E. burgeri* 基因组，并据此主张 1R 发生在早寒武纪脊椎动物干群，而 2R 则发生在有颌类干群与圆口类分化之后。[S1] 围绕盲鳗免疫受体，2005 年 *PNAS* 论文在摘要中确立了盲鳗存在 `VLR-A` 与 `VLR-B` 两类基因，其对应的 GenBank 序列记录显示研究同时涵盖了 *E. burgeri* 与 *E. stoutii*。[S3] 随后，2010 年发表于 *EMBO Reports* 的工作在单细胞水平证实，*E. burgeri* 的每个淋巴细胞仅会装配并转录 `VLRA` 或 `VLRB` 中的一种受体。[S7]
+
+在造血器官形态学方面，1981 年的经典比较研究明确指出，*E. burgeri* 肠道内的造血活动与侧支静脉的发育并无关联，因此不宜把盲鳗的肠道造血巢称为原始脾。[S6]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- ***E. burgeri* 本种是否完全缺乏独立脾脏 `[推测]`**：Tanaka 1981 否定的是「原始脾 / 肠脾」叫法。独立脾脏缺如的逐字句本轮核在 *E. stouti* 论文，外推到本种需要本种组织学原文。
-- **盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺 `[推测]`**：本轮摘要未给出。可在 *E. burgeri* 鳃区做组织学与 `FOXN1` 同源基因表达定位，并与海七鳃鳗对照。
+*E. burgeri* 本种是否完全缺乏独立脾脏仍需进一步核实 `[推测]`。Tanaka 1981 年的论文否定的只是将盲鳗肠道造血巢称为「原始脾」或「肠脾」的命名方式，而明确写出独立脾脏缺如的原始文献在本轮核查中出自 *E. stouti* 的研究，要将这一判断安全外推至蒲氏盲鳗，仍需回溯本种的组织学原文。
+
+盲鳗体内是否存在与七鳃鳗 thymoid 同构的类胸腺器官，同样有待解答 `[推测]`。本轮检索到的摘要尚未提供这方面的直接证据，后续可以在 *E. burgeri* 的鳃区开展组织学切片与 `FOXN1` 同源基因的表达定位，并与海七鳃鳗的相应结构进行对照。
 
 ### 4. 待核实事项
 
-- *E. burgeri* 本种是否完全缺乏独立脾脏 `[待确认]`。
-- 盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺 `[待确认]`。
-- Yu 2024 的 19 个接触簇、生殖系单倍体 26、与当前 RefSeq `total_number_of_chromosomes=26` 三套口径需分开阅读。
-- Pancer 2005 摘要未写种名；引用时须同时标明 *E. burgeri* 与 *E. stoutii*。
-- Li 2013 是 *PNAS*，GenBank 物种是 *E. stoutii*。
-- Marlétaz 2024 *Nature* 实验种是 *E. atami*。
-- 本种自然寿命与精确世代时间 `[待确认]`。
-- 本档案两张配图均为同属替补，不是本种活体。
+- *E. burgeri* 本种是否完全缺乏独立脾脏，仍需核对本种组织学文献 `[待确认]`。
+- 盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺结构 `[待确认]`。
+- Yu 2024 报告的 19 个接触簇、生殖系单倍体数目 26，以及当前 RefSeq 中的 `total_number_of_chromosomes=26` 属于三套不同口径，阅读和引用时须分别注明。
+- Pancer 2005 论文摘要未写出种加词，引用时应同时注明关联序列涵盖 *E. burgeri* 与 *E. stoutii*。
+- 报道第三条盲鳗 VLR 的 Li 2013 发表期刊为 *PNAS*，其 GenBank 序列全部来自 *E. stoutii*。
+- Marlétaz 2024 *Nature* 基因组论文的实验种为褐盲鳗 *E. atami*，不可混作本种成果。
+- 蒲氏盲鳗的自然寿命与精确世代时间 `[待确认]`。
+- 本档案收录的两张配图均为同属物种替补实拍，并非蒲氏盲鳗活体。
 
 ---
 
@@ -149,8 +147,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图（同属替补）：[File:Eptatretus stoutii.jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_stoutii.jpg) — 实际物种 *Eptatretus stoutii*，摄影：Linda Snook, NOAA / CBNMS，许可协议：Public domain。
-- 配图（同属替补）：[File:Eptatretus okinoseanus (Takeshima aquarium).jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_okinoseanus_(Takeshima_aquarium).jpg) — 实际物种 *Eptatretus okinoseanus*，摄影：雪野滾滾，许可协议：[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)。
+- 主图（同属替补）：[File:Eptatretus stoutii.jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_stoutii.jpg)，实际物种 *Eptatretus stoutii*，摄影：Linda Snook, NOAA / CBNMS，许可协议：Public domain。
+- 配图（同属替补）：[File:Eptatretus okinoseanus (Takeshima aquarium).jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_okinoseanus_(Takeshima_aquarium).jpg)，实际物种 *Eptatretus okinoseanus*，摄影：雪野滾滾，许可协议：[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)。
 
 ---
 
