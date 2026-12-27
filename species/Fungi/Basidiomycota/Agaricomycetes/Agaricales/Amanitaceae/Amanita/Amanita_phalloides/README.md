@@ -23,6 +23,14 @@
 
 <sub>毒鹅膏（*Amanita phalloides*）。摄影：Krzysztof Ślusarczyk，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg)，许可协议：[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![Death cap mushrooms (Amanita phalloides) in Zalas, Poland.](../../../../../../../../figures/verified_20261224/PH08_amanita_phalloides.jpg)
+
+*Death cap mushrooms (Amanita phalloides) in Zalas, Poland.* Photo: Krzysztof Ślusarczyk. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 核糖体上的致命环肽流水线

@@ -25,6 +25,18 @@
 
 <sub>绿叶海天牛（*Elysia chlorotica*）。摄影：Smithsonian Environmental Research Center，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Elysia_chlorotica_(I0402)_(13048556073).jpg)，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![The eastern emerald elysia (Elysia chlorotica), about 6 mm long, York River, Virginia.](../../../../../../../../figures/verified_20261224/PH04_elysia_chlorotica.jpg)
+
+*The eastern emerald elysia (Elysia chlorotica), about 6 mm long, York River, Virginia.* Photo: Smithsonian Environmental Research Center (photo by Natalia Agudelo). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elysia_chlorotica_%28I0402%29_%2813048556073%29.jpg). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
+![Repair and avoidance mechanisms involved in kleptoplast longevity: repair, photoprotection and shielding mechanisms proposed to keep stolen chloroplasts working in sacoglossan sea slugs.](../../../../../../../../figures/verified_20261224/OA05_cruz2022_fig3_kleptoplast_longevity_schematic.jpg)
+
+*Repair and avoidance mechanisms involved in kleptoplast longevity: repair, photoprotection and shielding mechanisms proposed to keep stolen chloroplasts working in sacoglossan sea slugs.* Cruz S, Cartaxana P (2022). Kleptoplasty: getting away with stolen chloroplasts. PLOS Biology 20, Fig 3. [doi:10.1371/journal.pbio.3001857](https://doi.org/10.1371/journal.pbio.3001857) (PMC9642861). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 靠偷来的叶绿体晒太阳活完一生的「绿色动物」

@@ -23,6 +23,14 @@
 
 灯塔水母（*Turritopsis dohrnii*）。摄影：Dr. Karen J. Osborn（Smithsonian NMNH）。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg)，许可协议：[CC0](https://creativecommons.org/publicdomain/zero/1.0/)。
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![The jellyfish Turritopsis dohrnii.](../../../../../../../../figures/verified_20261224/PH03_turritopsis_dohrnii.jpeg)
+
+*The jellyfish Turritopsis dohrnii.* Photo: Dr. Karen J. Osborn. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg). Licence: [CC0](https://creativecommons.org/publicdomain/zero/1.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 把生命拨回起点的微型水母

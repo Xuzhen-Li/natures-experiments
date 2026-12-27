@@ -25,6 +25,18 @@
 
 <sub>裸鼹鼠（*Heterocephalus glaber*）。摄影：Roman Klementschitz, Wien，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Nacktmull.jpg)，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![Museum exhibit of naked mole-rats (Heterocephalus glaber) at the Museo Civico di Storia Naturale, Genoa, Italy.](../../../../../../../../figures/verified_20261224/PH05_heterocephalus_glaber_museum.jpg)
+
+*Museum exhibit of naked mole-rats (Heterocephalus glaber) at the Museo Civico di Storia Naturale, Genoa, Italy.* Photo: Daderot. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heterocephalus_glaber_-_Museo_Civico_di_Storia_Naturale_Giacomo_Doria_-_Genoa,_Italy_-_DSC02834.JPG). Licence: [CC0](https://creativecommons.org/publicdomain/zero/1.0/); reproduced unchanged.
+
+![Schematic model of how very-high-molecular-mass hyaluronan from the naked mole-rat protects cells: it weakens CD44 protein interactions and p53-linked signalling, unlike ordinary high-molecular-mass hyaluronan.](../../../../../../../../figures/verified_20261224/OA10_takasugi2020_fig5_naked_mole_rat_hyaluronan_schematic.jpg)
+
+*Schematic model of how very-high-molecular-mass hyaluronan from the naked mole-rat protects cells: it weakens CD44 protein interactions and p53-linked signalling, unlike ordinary high-molecular-mass hyaluronan.* Takasugi M, Firsanov D, Tombline G et al. (2020). Naked mole-rat very-high-molecular-mass hyaluronan exhibits superior cytoprotective properties. Nature Communications 11, Fig. 5. [doi:10.1038/s41467-020-16050-w](https://doi.org/10.1038/s41467-020-16050-w) (PMC7217962). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 地下暗道里的不老抗癌者

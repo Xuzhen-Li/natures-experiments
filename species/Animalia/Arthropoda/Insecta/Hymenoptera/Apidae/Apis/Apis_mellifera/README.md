@@ -24,6 +24,14 @@
 </p>
 <p align="center"><sub>西方蜜蜂（<em>Apis mellifera</em>）工蜂。摄影：Andreas Trepte，<a href="https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![A female western honey bee (Apis mellifera), side view, with pollen in the pollen basket on the hind leg.](../../../../../../../../figures/verified_20261224/PH09_apis_mellifera_usgs.jpg)
+
+*A female western honey bee (Apis mellifera), side view, with pollen in the pollen basket on the hind leg.* Photo: USGS Bee Inventory and Monitoring Lab. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apis_mellifera,_f,_side_corbicula_pollen_%2853389589185%29.jpg). Licence: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 同一份基因组写出的两种命运

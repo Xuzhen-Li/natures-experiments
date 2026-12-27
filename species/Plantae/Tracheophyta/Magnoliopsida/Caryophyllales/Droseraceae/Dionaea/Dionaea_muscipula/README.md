@@ -24,6 +24,18 @@
 </p>
 <p align="center"><sub>捕蝇草（<em>Dionaea muscipula</em>）鲜红捕虫夹内侧清晰可见的机械感觉触发毛。摄影：Noah Elhardt，<a href="https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![Venus flytrap (Dionaea muscipula) at the Zagreb Botanical Garden, showing open traps.](../../../../../../../../figures/verified_20261224/PH06_dionaea_muscipula.jpg)
+
+*Venus flytrap (Dionaea muscipula) at the Zagreb Botanical Garden, showing open traps.* Photo: ImagePerson. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venus_flytrap_%28Dionaea_muscipula%29_Zagreb_Botanical_Garden_1060.jpg). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+![Venus flytrap trigger-hair action potentials: a mechanical stimulus starts an action potential, ion and water fluxes lower cell turgor, and the potassium channel KDM1 helps restore the resting state.](../../../../../../../../figures/verified_20261224/OA09_iosip2020_fig5_flytrap_action_potential.jpg)
+
+*Venus flytrap trigger-hair action potentials: a mechanical stimulus starts an action potential, ion and water fluxes lower cell turgor, and the potassium channel KDM1 helps restore the resting state.* Iosip AL, Böhm J, Scherzer S et al. (2020). The Venus flytrap trigger hair-specific potassium channel KDM1 can reestablish the K+ gradient required for hapto-electric signaling. PLOS Biology 18, Fig 5. [doi:10.1371/journal.pbio.3000964](https://doi.org/10.1371/journal.pbio.3000964) (PMC7725304). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 没有大脑却会「数到二」的绿色猎手

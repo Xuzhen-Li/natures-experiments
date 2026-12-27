@@ -25,6 +25,14 @@
 </p>
 <p align="center"><sub>斑马鱼（<em>Danio rerio</em>）Oregon State University 水族箱活体侧面：体侧条纹清楚。摄影：Stephen Ward，作者署名 Oregon State University，<a href="https://commons.wikimedia.org/wiki/File:Zebrafish_(53185086821).jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![A female zebrafish (Danio rerio) of a fantail breed.](../../../../../../../../figures/verified_20261224/PH01_danio_rerio_zebrafish.jpg)
+
+*A female zebrafish (Danio rerio) of a fantail breed.* Photo: Marrabbio2. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brachydanio_rerio.jpg). Licence: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 有脾、可被 `tlx1` 敲成无脾的透明模式鱼

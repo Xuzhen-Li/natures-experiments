@@ -24,6 +24,14 @@
 </p>
 <p align="center"><sub>加州双斑蛸（<em>Octopus bimaculoides</em>），眼下方可见标志性蓝环眼斑。摄影：Kate Hildenbrand，<a href="https://commons.wikimedia.org/wiki/File:California_Two-Spot,_Octopus_bimaculoides.jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![A California two-spot octopus (Octopus bimaculoides).](../../../../../../../../figures/verified_20261224/PH02_octopus_bimaculoides.jpg)
+
+*A California two-spot octopus (Octopus bimaculoides).* Photo: Jerry Kirkhart. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Two-Spot_Octopus_%28Octopus_bimaculoides%29.jpg). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 靠改写 RNA 实时升级大脑的海洋异星客

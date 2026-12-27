@@ -25,6 +25,14 @@
 
 <sub>澳洲肺鱼（*Neoceratodus forsteri*）。摄影：Mitch Ames，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Neoceratodus_forsteri,_2014-09-19.JPG)，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![Composition of repetitive elements in the giant Australian lungfish genome.](../../../../../../../../figures/verified_20261224/OA03_meyer2021_fig3_lungfish_repeat_composition.jpg)
+
+*Composition of repetitive elements in the giant Australian lungfish genome.* Meyer A, Schloissnig S, Franchini P et al. (2021). Giant lungfish genome elucidates the conquest of land by vertebrates. Nature 590, Fig. 3. [doi:10.1038/s41586-021-03198-8](https://doi.org/10.1038/s41586-021-03198-8) (PMC7875771). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 拖着十四倍人类基因组游过亿年的活化石

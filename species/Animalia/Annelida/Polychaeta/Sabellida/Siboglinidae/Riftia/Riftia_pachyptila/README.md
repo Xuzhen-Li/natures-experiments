@@ -23,6 +23,18 @@
 
 <sub>深海热液喷口的巨型管虫群落（*Riftia pachyptila*）。摄影：C. Van Dover（OAR/NOAA National Undersea Research Program, College of William &amp; Mary），[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Nur04505.jpg)，许可协议：Public domain（公有领域）。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![Giant tube worms (Riftia pachyptila) at a deep-sea hydrothermal vent, photographed during the GEOCYATHERM cruise.](../../../../../../../../figures/verified_20261224/PH14_riftia_pachyptila.jpg)
+
+*Giant tube worms (Riftia pachyptila) at a deep-sea hydrothermal vent, photographed during the GEOCYATHERM cruise.* Photo: Ifremer (named in the file title; the Commons artist field is empty). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Campagne_GEOCYATHERM_-_Vers_g%C3%A9ants_%28Riftia_Pachyptila%29_%28Ifremer_00795-90701%29.jpg). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+![Main interactions in the Riftia symbiosis between host tissues and the bacterial endosymbiont, including carbon, sulfur and nitrogen exchange.](../../../../../../../../figures/verified_20261224/OA06_hinzke2019_fig1_riftia_symbiosis_interactions.jpg)
+
+*Main interactions in the Riftia symbiosis between host tissues and the bacterial endosymbiont, including carbon, sulfur and nitrogen exchange.* Hinzke T, Kleiner M, Breusing C et al. (2019). Host-microbe interactions in the chemosynthetic Riftia pachyptila symbiosis. mBio 10, Fig 1. [doi:10.1128/mBio.02243-19](https://doi.org/10.1128/mBio.02243-19) (PMC6918071). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 深海黑烟囱旁的无口农场主

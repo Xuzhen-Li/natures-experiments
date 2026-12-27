@@ -24,6 +24,18 @@
 </p>
 <p align="center"><sub>雄性安氏蜂鸟（<em>Calypte anna</em>）在空中悬停。摄影：Charles J. Sharp，<a href="https://commons.wikimedia.org/wiki/File:Anna%27s_hummingbird_(Calypte_anna)_male_in_flight_Campbell_River.jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![An Anna's hummingbird (Calypte anna) perched on a branch, Seattle, Washington.](../../../../../../../../figures/verified_20261224/PH12_calypte_anna.jpg)
+
+*An Anna's hummingbird (Calypte anna) perched on a branch, Seattle, Washington.* Photo: Andy Reago & Chrissy McClarren. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anna%27s_Hummingbird_%2830682888447%29.jpg). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
+![Functional tests of ancestral taste receptors show that sugar responses arose early in the hummingbird radiation.](../../../../../../../../figures/verified_20261224/OA07_cockburn2022_fig2_hummingbird_taste_receptors.jpg)
+
+*Functional tests of ancestral taste receptors show that sugar responses arose early in the hummingbird radiation.* Cockburn G, Ko MC, Sadanandan KR et al. (2022). Synergism, bifunctionality, and the evolution of a gradual sensory trade-off in hummingbird taste receptors. Molecular Biology and Evolution 39, Fig. 2. [doi:10.1093/molbev/msab367](https://doi.org/10.1093/molbev/msab367) (PMC8826506). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 把糖水烧成悬停引擎的掌心飞鸟
