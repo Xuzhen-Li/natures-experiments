@@ -5,7 +5,7 @@
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`153563` · **IUCN**：`LC` · **NCBI TaxID**：`9031` · **GBIF**：[`9326020`](https://www.gbif.org/species/9326020)  
 **遗传学问题标签**：`免疫与脾脏创新`
 
-> 法氏囊把抗体产生这件事从胸腺叙事里拆了出来。鸡的轻链库几乎只靠一次 `Vλ1–J` 重排起步，再用法氏囊里的片段基因转换把多样性做出来；MHC 被压缩成约 92 kb、19 个基因的最小必需集。真正的滤泡树突状细胞在鸟类与哺乳动物中被确认，但鸡 FDC 究竟是基质起源还是髓系起源，2026 年摘要层面仍未对齐。
+> 法氏囊的发现首次将抗体产生与胸腺主导的细胞免疫区分开来。鸡的免疫球蛋白轻链库几乎仅以单一的 `Vλ1–J` 重排起步，再依托法氏囊内的片段基因转换生成多样性；其 MHC 则被精简为仅约 92 kb、包含 19 个基因的最小必需集。尽管真正的滤泡树突状细胞目前仅在鸟类与哺乳动物中得到确认，但鸡的 FDC 究竟源于基质细胞还是髓系细胞，截至 2026 年的文献摘要层面仍未达成一致。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -29,36 +29,33 @@
 
 ## 自然志 · 法氏囊、一次轻链重排，和还在争论起源的滤泡树突状细胞
 
-原鸡是南亚与东南亚的雉科鸟，也是家鸡的野生祖先种。对免疫学家来说，它首先是一台把 B 细胞发育场所单独拿出来的天然实验：胸腺管 T 细胞，法氏囊管抗体产生。Glick & Chang 1956 年 *Poultry Science* 原文，本轮用多组 PubMed 检索式均未检出，PMID、DOI 与逐字摘要标 `[待确认]`。能直接核到的是 Ribatti、Crivellato 与 Vacca 2006 年综述：1956 年 Bruce Glick 与 Timothy Chang 报道法氏囊在抗体产生中起重要作用；切除法氏囊后，多数鸡的抗体应答受抑，这一结果成为现代免疫学的基石。[S1] 同一综述摘要使用的是 `B cell lineage` 表述；字母 `B` 是否作为命名来源的逐字句，本轮摘要未出现，标 `[待确认]`。[S1] Oláh 与 Nagy 2013 年回顾把法氏囊功能发现年写成 1954，与 Ribatti 2006 的 1956 不一致，发现年边界一并保留。[S10]
+原鸡分布于南亚与东南亚，属于雉科，是家鸡的野生祖先。在免疫学史上，它提供了一套将 B 细胞发育场所独立拆解出来的天然体系：胸腺负责 T 细胞发育，法氏囊则主导抗体产生。需要说明的是，Glick 与 Chang 1956 年发表于 *Poultry Science* 的原始论文，本轮经多组 PubMed 检索式均未检出，其 PMID、DOI 与逐字摘要仍标为 `[待确认]`。当前可直接核验的文献为 Ribatti、Crivellato 与 Vacca 于 2006 年发表的综述，其中记述 Bruce Glick 与 Timothy Chang 在 1956 年报道了法氏囊在抗体产生中的关键作用：切除法氏囊后，大多数鸡的抗体应答受到抑制，这一发现成为现代免疫学的重要基石。[S1] 该综述摘要采用 `B cell lineage` 一词，但并未出现明确说明字母 `B` 源自法氏囊命名的逐字表述，此处标为 `[待确认]`。[S1] 此外，Oláh 与 Nagy 在 2013 年的回顾中将法氏囊功能的发现年份记为 1954 年，与 Ribatti 等 2006 年所记的 1956 年存在出入，两处年代口径均予以保留。[S10]
 
-抗体多样性这边，鸡走了一条和哺乳动物 V(D)J 组合库很不一样的路。Reynaud、Anquez、Grimal 与 Weill 1987 年证明：鸡免疫球蛋白轻链库完全来自单一的 `Vλ1–J` 重排组合；胚胎期与出壳后法氏囊细胞中，轻链序列多样化发生在个体发育过程中，机制是假基因库与唯一功能性、已重排 V 基因之间的片段基因转换，频率为每细胞世代 `0.05–0.1`。[S2]
+在抗体多样性的产生策略上，鸡走了与哺乳动物依赖庞大 V(D)J 组合库截然不同的演化路径。Reynaud、Anquez、Grimal 与 Weill 在 1987 年证明，鸡的免疫球蛋白轻链库完全起步于单一的 `Vλ1–J` 重排组合；在胚胎期与出壳后的法氏囊细胞中，轻链序列的多样化在个体发育进程里逐步完成，其核心机制是上游假基因库与唯一具有功能的已重排 V 基因之间发生片段基因转换，频率约为每细胞世代 `0.05–0.1`。[S2]
 
-MHC 也被压缩到可以一眼看完。Kaufman 等 1999 年测序鸡 `B` 座位：这一 92 kb 区域只含 19 个基因，鸡 MHC 约为人 MHC 的二十分之一；几乎所有基因都能在人 MHC 中找到对应，从而定义了鸟类与哺乳动物分异超过 2 亿年后仍保守的最小必需 MHC 基因集。[S3]
+鸡的主要组织相容性复合体（MHC）同样高度紧凑。Kaufman 等在 1999 年对鸡的 `B` 座位完成测序，发现这段仅 92 kb 的基因组区域只包含 19 个基因，体量大约只有人类 MHC 的二十分之一；然而其中几乎所有基因都能在人类 MHC 中找到直系对应，由此界定了鸟类与哺乳动物分异逾 2 亿年后依然保守的最小必需 MHC 基因集。[S3]
 
-脾脏与滤泡这边，护士鲨档案已经写明：真正的 FDC 迄今只在哺乳动物和鸟类中被确认。原鸡提供了鸟类一侧的实验入口。Del Cacho 等 2008 年从感染 *Eimeria tenella* 的鸡盲肠扁桃体分离到功能性 FDC，表型为 IgG/IgM、C3、ICAM-1、VCAM-1 阳性，CD45 及巨噬/T/B 标记阴性，能捕获鸡免疫复合物并促进 B 细胞增殖与免疫球蛋白产生；组织来源是盲肠扁桃体，摘要未写脾脏。[S4] Nagy、Bódi 与 Oláh 2016 年综述写明：禽类滤泡树突状细胞与法氏囊分泌型树突状细胞（BSDC）高度相似，表达 CD83、74.3 与 CSF1R，并在生发中心呈递抗原。[S5] 2026 年鸡胸腺、法氏囊和脾脏单细胞图谱鉴定了 24 种免疫与基质细胞类型，B 细胞主要定位于法氏囊，T 细胞亚群富集于胸腺；该摘要未点名 FDC 或 cDC 亚群。[S6] 同年覆盖 157 万细胞的鸡单细胞图谱则提出：鸡的滤泡树突状细胞与哺乳动物不同，具有髓系而非基质起源，并在法氏囊促进 B 细胞增殖与迁移。[S7] 「真正 FDC 迄今只在哺乳动物和鸟类中被确认」与「鸡 FDC 是否仍按哺乳动物基质型定义」可以并存，但细胞定义在摘要层面出现冲突，全文定义标 `[待确认]`。[S7]
+在脾脏与淋巴滤泡结构方面，护士鲨档案已指出真正的滤泡树突状细胞（FDC）迄今仅在哺乳动物和鸟类中得到确认，而原鸡正是解析鸟类一侧的关键实验体系。Del Cacho 等在 2008 年从感染 *Eimeria tenella* 的鸡盲肠扁桃体中分离出功能性 FDC，该群体呈 IgG/IgM、C3、ICAM-1、VCAM-1 阳性，CD45 及巨噬细胞、T 细胞与 B 细胞标志物阴性，能够捕获鸡免疫复合物并促进 B 细胞增殖及免疫球蛋白产生；不过该研究的取材部位为盲肠扁桃体，摘要并未涉及脾脏。[S4] Nagy、Bódi 与 Oláh 在 2016 年的综述中指出，禽类 FDC 与法氏囊分泌型树突状细胞（BSDC）高度相似，表达 CD83、74.3 与 CSF1R，并在生发中心承担抗原呈递功能。[S5] 2026 年发表的鸡胸腺、法氏囊与脾脏单细胞图谱鉴定出 24 种免疫与基质细胞类型，确认 B 细胞主要定位于法氏囊、T 细胞亚群富集于胸腺，但摘要并未明确列出 FDC 或 cDC 亚群。[S6] 同年发布的另一项涵盖 157 万细胞的鸡单细胞图谱则提出不同观点，认为鸡的 FDC 与哺乳动物有别，属于髓系起源而非基质起源，并可在法氏囊内促进 B 细胞增殖与迁移。[S7] 真正 FDC 仅确认于鸟类与哺乳动物这一宏观格局，与鸡 FDC 是否应沿用哺乳动物基质型定义并不必然互斥，但在现有摘要层面细胞定义已现分歧，其全文界定仍标为 `[待确认]`。[S7]
 
-鸡缺乏经典淋巴结、却保留法氏囊与脾脏生发中心，这一解剖命题本轮未另核解剖学一手论文，标 `[待确认]`。脾脏基质型 FDC 的 2015–2026 一手功能论文，本轮摘要也未闭环，标 `[待确认]`。鸡 cDC1/cDC2 与哺乳动物的同源命名，Nagy 2016 给出 BSDC / FDC / TDC / Langerhans 等禽类亚型，Liu 2026 与 Wang 2026 摘要未使用 cDC1/cDC2 标签，同源命名标 `[待确认]`。
+此外，几项解剖与细胞分型边界仍有待进一步核证。鸡缺乏经典淋巴结而保留法氏囊与脾脏生发中心这一解剖命题，本轮未另行核验解剖学一手论文，暂标 `[待确认]`；2015–2026 年间关于鸡脾脏基质型 FDC 的一手功能研究在摘要层面亦未闭环，标为 `[待确认]`；至于鸡树突状细胞亚群与哺乳动物 cDC1/cDC2 之间的同源命名，Nagy 2016 综述列出的是 BSDC、FDC、TDC 与 Langerhans 等禽类亚型，Liu 2026 与 Wang 2026 的摘要均未采用 cDC1/cDC2 标签，相关同源对应关系同样标为 `[待确认]`。
 
-站内对照：安氏蜂鸟档案已把原鸡列为鸟纲基线；护士鲨档案提供软骨鱼脾滤泡与「真正 FDC 仅见于鸟类与哺乳动物」的边界；裸鼹鼠档案提供长寿哺乳动物对照。
+就本库站内对照而言，安氏蜂鸟档案已将原鸡设为鸟纲基线对照；护士鲨档案则提供了软骨鱼脾滤泡的演化参照，并明确了真正 FDC 仅见于鸟类与哺乳动物的分布边界；裸鼹鼠档案则可作为长寿哺乳动物的远缘参照。
 
 ---
 
 ## 演化时间坐标
 
-- **锚定地质时代**：`白垩纪（Cretaceous）`、`古近纪（Paleogene）`、`新近纪（Neogene）`、`第四纪（Quaternary）`
-- **生命树节点年代**：本地 OneZoom 叶节点 *Gallus gallus*（OTT `153563`）无年代。属 `GALLUS`（OTT `153562`）age `2.938989 Ma`（新近纪）。科 `Phasianidae`（OTT `728070`）age `23.766269 Ma`（古近纪末 / 新近纪初附近）。目 `GALLIFORMES`（OTT `837585`）age `56.581004 Ma`（古近纪）。纲 `Aves`（OTT `81461`）age `113.25 Ma`（白垩纪）。门 `Chordata`（OTT `125642`）age `540.0 Ma`。
-- **物种级年代**：原鸡本身的精确起源年代仍 `[待确认]`。现生个体存续至第四纪，IUCN `LC`。
+原鸡谱系的演化时间坐标跨越 `白垩纪（Cretaceous）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）` 四个锚定地质时代。在本地 OneZoom 生命树中，叶节点 *Gallus gallus*（OTT `153563`）未记录年代；向上追溯，属节点 `GALLUS`（OTT `153562`）的年代为 age `2.938989 Ma`（新近纪），科节点 `Phasianidae`（OTT `728070`）为 age `23.766269 Ma`（接近古近纪末至新近纪初），目节点 `GALLIFORMES`（OTT `837585`）为 age `56.581004 Ma`（古近纪），纲节点 `Aves`（OTT `81461`）为 age `113.25 Ma`（白垩纪），门节点 `Chordata`（OTT `125642`）则为 age `540.0 Ma`。原鸡物种自身的精确起源年代目前仍 `[待确认]`，现生种群存续至第四纪，受威胁等级为 IUCN `LC`。
 
 ---
 
 ## 身体构造与关键表型
 
-- **法氏囊与抗体产生**：Ribatti 2006 回顾 1956 年 Glick 与 Chang 的法氏囊–抗体实验；切除法氏囊后多数鸡抗体应答受抑。1956 原文 PMID/DOI `[待确认]`。[S1]
-- **轻链基因转换多样化**：轻链库完全来自单一 `Vλ1–J` 重排；个体发育中以每细胞世代 `0.05–0.1` 的频率，在假基因库与唯一功能性 V 基因之间做片段基因转换。[S2]
-- **最小必需 MHC**：`B` 座位 92 kb、仅 19 个基因，约为人 MHC 的 1/20；定义鸟–哺乳分异后仍保守的最小必需 MHC 基因集。[S3]
-- **禽类 FDC 在生发中心呈递抗原**：盲肠扁桃体可分离功能性 FDC；综述写禽类 FDC 与 BSDC 高度相似，并在生发中心呈递抗原。[S4][S5]
-- **2026 年单细胞图谱**：胸腺 / 法氏囊 / 脾脏图谱鉴定 24 种免疫与基质细胞；另一图谱覆盖 157 万细胞、157 种细胞类型、36 个组织。后者摘要主张鸡 FDC 为髓系起源，与经典基质 FDC 概念如何对齐 `[待确认]`。[S6][S7]
-- **染色体级参考基因组**：`GCF_016699485.2`（配对 `GCA_016699485.1`），组装名 `bGalGal1.mat.broiler.GRCg7b`，总长 `1,053,315,467 bp`，`total_number_of_chromosomes=41`。样本是 broiler × white leghorn 家鸡杂交，挂在 TaxID `9031` 下。[S8]
+在适应性免疫体系上，原鸡与家鸡展现出几项标志性特征。Ribatti 等 2006 年的综述回顾了 1956 年 Glick 与 Chang 关于法氏囊与抗体产生的经典实验：切除法氏囊后，大多数鸡的抗体应答显著受抑，不过 1956 年原文的 PMID 与 DOI 仍 `[待确认]`。[S1] 在抗体多样性生成方面，鸡的免疫球蛋白轻链库完全源于单一的 `Vλ1–J` 重排，并在个体发育过程中以每细胞世代 `0.05–0.1` 的频率，借助上游假基因库与唯一功能性 V 基因之间的片段基因转换完成多样化。[S2] 其主要组织相容性复合体 `B` 座位全长仅 92 kb、含 19 个基因，约为人类 MHC 的 1/20，勾勒出鸟类与哺乳动物分异后依然保守的最小必需 MHC 基因集。[S3]
+
+在淋巴滤泡与细胞图谱层面，研究者已从鸡的盲肠扁桃体分离出具备免疫复合物捕获能力的功能性 FDC，综述文献亦指出禽类 FDC 与 BSDC 高度相似，能够在生发中心呈递抗原。[S4][S5] 2026 年发布的两项单细胞图谱进一步拓展了细胞分辨率：一项针对胸腺、法氏囊与脾脏的图谱鉴定了 24 种免疫与基质细胞，另一项跨器官图谱则覆盖 36 个组织、157 万个细胞及 157 种细胞类型；后者在摘要中提出鸡 FDC 属于髓系起源，这一观点与经典基质型 FDC 概念应如何对齐仍 `[待确认]`。[S6][S7]
+
+在基因组资源方面，该物种现行染色体级参考基因组为 `GCF_016699485.2`（配对 `GCA_016699485.1`），组装名为 `bGalGal1.mat.broiler.GRCg7b`，全长 `1,053,315,467 bp`，记录为 `total_number_of_chromosomes=41`。该参考样本取自 broiler × white leghorn 家鸡杂交个体，在数据库中归入 TaxID `9031` 名下。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gallus_gallus_female_-_Kaeng_Krachan.jpg/960px-Gallus_gallus_female_-_Kaeng_Krachan.jpg" alt="野生原鸡 Gallus gallus 母鸡全身" width="100%" />
@@ -96,7 +93,7 @@ graph LR
 | 远缘比较对照 | **[护士鲨](../../../../../Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md)** *Ginglymostoma cirratum* | `400227` | 站内已有；脾脏专题写明真正 FDC 迄今只在哺乳动物和鸟类中被确认 |
 | 远缘比较对照 | **[裸鼹鼠](../../../../../Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md)** *Heterocephalus glaber* | `1048195` | 站内已有哺乳动物长寿 / 抗癌对照 |
 
-同科还可对照日本鹌鹑 *Coturnix japonica*（OTT `803622`，IUCN `NT`）与蓝孔雀 *Pavo cristatus*（OTT `453575`，IUCN `LC`）。斯里兰卡原鸡本地库学名 `Gallus lafayetii`（OTT `153554`），GBIF 接受名拼写见分类说明。
+同科内还可纳入日本鹌鹑 *Coturnix japonica*（OTT `803622`，IUCN `NT`）与蓝孔雀 *Pavo cristatus*（OTT `453575`，IUCN `LC`）作为补充对照。此外，斯里兰卡原鸡在本地生命树库中的学名为 `Gallus lafayetii`（OTT `153554`），其 GBIF 接受名拼写差异见前文分类说明。
 
 ---
 
@@ -104,36 +101,38 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-- **参考基因组**：有，染色体级。Datasets v2 对 TaxID `9031` 且 `filters.reference_only=true` 仅返回 1 条：`GCF_016699485.2`（配对 `GCA_016699485.1`），assembly name `bGalGal1.mat.broiler.GRCg7b`，assembly level `Chromosome`，assembly status `current`，refseq category `reference genome`，总长 `1,053,315,467 bp`，`total_number_of_chromosomes=41`（`number_of_chromosomes` 为 `null`），scaffold N50 `90,861,225`，contig N50 `18,834,961`，scaffolds / contigs `213` / `676`，release `2021-01-19`，submitter `Vertebrate Genomes Project`，BioSample `SAMN15960293`，annotation `NCBI Gallus gallus Annotation Release 106`。测序技术：`PacBio Sequel I CLR; Illumina NovaSeq; Arima Genomics Hi-C; Bionano Genomics DLS`。Datasets 本轮 `assembly_info.bioproject` 为 `null` `[待确认]`。该 TaxID 组装总数本轮为 `59`。配对 GenBank `GCA_016699485.1` 与 RefSeq 同名、同长度、同 N50、同发布日期。[S8]
-- **样本边界**：BioSample 原文为雌性个体 `bGalGal1`，breed 为 `Cross of Broiler mother + white leghorn layer father`。这是家鸡杂交参考组装，挂在 NCBI TaxID `9031` *Gallus gallus* 下。野生红原鸡专属参考组装是否另立 TaxID / 组装：`[待确认]`。同 TaxID 下另有 `RJF_Ggm_1`（`GCA_059054405.1`，2026-07-07，非 reference）。[S8]
-- **实验可及性（`high`）**：法氏囊切除、轻链基因转换、MHC 测序、FDC 分离与单细胞图谱均已做成。家鸡杂交参考组装与野生原鸡的对应关系须在引用基因组时写明。
+该物种已具备高质量的染色体级参考基因组。经 NCBI Datasets v2 按 TaxID `9031` 与 `filters.reference_only=true` 检索，仅返回 1 条记录，即 `GCF_016699485.2`（配对 GenBank 版本 `GCA_016699485.1`），其 assembly name 为 `bGalGal1.mat.broiler.GRCg7b`，assembly level 为 `Chromosome`，assembly status 为 `current`，refseq category 为 `reference genome`。该组装全长 `1,053,315,467 bp`，记录 `total_number_of_chromosomes=41`（其中 `number_of_chromosomes` 字段为 `null`），scaffold N50 达 `90,861,225`，contig N50 达 `18,834,961`，scaffolds 与 contigs 数量分别为 `213` 与 `676`，发布日期为 `2021-01-19`，提交方为 `Vertebrate Genomes Project`，对应 BioSample 为 `SAMN15960293`，采用注释版本 `NCBI Gallus gallus Annotation Release 106`，测序平台组合为 `PacBio Sequel I CLR; Illumina NovaSeq; Arima Genomics Hi-C; Bionano Genomics DLS`。需要留意的是，本轮检索中 Datasets 返回的 `assembly_info.bioproject` 字段为 `null`，归属 BioProject 仍 `[待确认]`。该 TaxID 下当前共收录 `59` 套组装，而配对 GenBank 版本 `GCA_016699485.1` 在组装名、总长、N50 及发布日期上均与 RefSeq 版本完全一致。[S8]
+
+在样本界定方面，BioSample 记录明确标明测序材料为雌性个体 `bGalGal1`，breed 字段写作 `Cross of Broiler mother + white leghorn layer father`。也就是说，这套归入 NCBI TaxID `9031`（*Gallus gallus*）的参考基因组实际上来自家鸡杂交品系；野生红原鸡是否存在独立的专属参考组装或单列 TaxID 目前仍 `[待确认]`，不过同一 TaxID 下另收录有 `RJF_Ggm_1`（`GCA_059054405.1`，发布于 2026-07-07，非 reference 组装）。[S8]
+
+从实验操作角度评估，原鸡与家鸡体系的实验可及性处于高水平（`high`）。包括法氏囊切除、轻链基因转换解析、MHC 测序、FDC 分离培养以及大规模单细胞图谱绘制在内的关键实验均已成熟落地，但在引用参考基因组开展比较分析时，务必明确注明家鸡杂交参考组装与野生原鸡种群之间的样本对应边界。
 
 ### 2. 已阐明的核心分子机制
 
-- **法氏囊在抗体产生中的作用（2006 综述回顾 1956）**：切除法氏囊后多数鸡抗体应答受抑，成为现代免疫学基石。1956 原文未在本轮 PubMed 检出。[S1]
-- **轻链库由片段基因转换多样化（*Cell* 1987）**：单一 `Vλ1–J` 重排起步；假基因库与唯一功能性 V 基因之间的基因转换频率为每细胞世代 `0.05–0.1`。[S2]
-- **鸡 MHC 是最小必需基因集（*Nature* 1999）**：92 kb、19 个基因；鸟–哺乳分异超过 2 亿年后仍保守。[S3]
-- **盲肠扁桃体功能性 FDC（2008）与禽类 FDC 在生发中心呈递抗原（2016）**。[S4][S5]
-- **2026 年免疫器官单细胞图谱**：24 种免疫与基质细胞；B 细胞主要在法氏囊，T 细胞亚群富集于胸腺。[S6]
-- **2026 年鸡 FDC 髓系起源主张**：与哺乳动物基质型 FDC 定义如何对齐，全文 `[待确认]`。[S7]
+在体液免疫起源与多样性机制方面，经典研究奠定了三条核心脉络。首先，2006 年综述回顾了 1956 年关于法氏囊功能的奠基实验，确认切除法氏囊会使多数鸡的抗体应答明显受抑，成为现代免疫学分立 T、B 细胞体系的基石（1956 年原文在本轮 PubMed 检索中未检出）。[S1] 其次，*Cell*（1987）证明鸡的轻链库从单一 `Vλ1–J` 重排起步，随后依托假基因库与唯一功能性 V 基因之间的片段基因转换完成序列多样化，频率达每细胞世代 `0.05–0.1`。[S2] 再次，*Nature*（1999）揭示鸡的 MHC 构成仅 92 kb、含 19 个基因的最小必需基因集，在鸟类与哺乳动物分异逾 2 亿年后依然高度保守。[S3]
+
+在生发中心与滤泡抗原呈递层面，2008 年的研究从鸡盲肠扁桃体成功分离出功能性 FDC，2016 年的综述也系统总结了禽类 FDC 在生发中心呈递抗原的特征。[S4][S5]
+
+近期单细胞组学为这些经典免疫器官补充了精细的细胞图景，同时也带来了新的机制争议。2026 年发表的免疫器官单细胞图谱在胸腺、法氏囊与脾脏中鉴定出 24 种免疫与基质细胞类型，显示 B 细胞主要分布于法氏囊，而 T 细胞亚群富集于胸腺。[S6] 同年另一项单细胞研究则在摘要中主张鸡的 FDC 源自髓系细胞，这一判断与哺乳动物经典基质型 FDC 的定义应如何对齐，仍有待核验全文细节，现标为 `[待确认]`。[S7]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-- **鸡 FDC 应按基质型还是髓系起源来定义 `[推测]`**：Wang 2026 摘要主张髓系起源；Nagy 2016 与 Del Cacho 2008 支持禽类 FDC 的抗原呈递与分离表型。可用脾脏与法氏囊切片把 FDC 标记与髓系 / 基质标记同时定位，并与护士鲨（OTT `400227`）滤泡髓系 APC 对照。
-- **鸡脾脏是否具备与哺乳动物同类的基质型 FDC 网络 `[推测]`**：Del Cacho 2008 的组织来源是盲肠扁桃体。脾脏基质型 FDC 的 2015–2026 一手功能论文本轮未闭环。可与安氏蜂鸟（OTT `810756`）等同纲鸟对照。
+当前最核心的细胞学争议，在于鸡的 FDC 究竟应归入基质型起源还是髓系起源 `[推测]`。Wang 2026 的摘要提出髓系起源假说，而 Nagy 2016 与 Del Cacho 2008 则从抗原呈递功能和分离表型层面支持禽类 FDC 的经典角色。要正面厘清这一分歧，未来可在鸡的脾脏与法氏囊组织切片上同步定位 FDC 标志物以及髓系与基质标志物，并将其与护士鲨（OTT `400227`）脾滤泡中的髓系 APC 展开跨纲比对。
+
+另一个待解的问题，是鸡脾脏本身是否建构了与哺乳动物同类的基质型 FDC 网络 `[推测]`。Del Cacho 2008 所分离的功能性 FDC 取材于盲肠扁桃体，而 2015–2026 年间针对鸡脾脏基质型 FDC 的一手功能研究在本轮摘要检索中尚未形成证据闭环；后续可将鸡脾脏与安氏蜂鸟（OTT `810756`）等同纲鸟类并列对照，检验鸟类脾滤泡基质结构的保守程度。
 
 ### 4. 待核实事项
 
-- Glick & Chang 1956 *Poultry Science* 原文 PMID / DOI / 逐字摘要 `[待确认]`。
-- 发现年：Oláh 2013 写 1954，Ribatti 2006 写 1956 `[待确认]`。
-- 字母 `B` 作为 B 细胞命名来源的逐字句 `[待确认]`。
-- `Gallus lafayetii`（OneZoom）与 `Gallus lafayettii`（GBIF）拼写边界。
-- GRCg7b 为 broiler × white leghorn 家鸡杂交样本；野生红原鸡专属参考组装 `[待确认]`。
-- Datasets `number_of_chromosomes` 为 `null`，染色体数取 `total_number_of_chromosomes=41`。
-- 鸡参考组装 BioProject `[待确认]`。
-- 鸟类无经典淋巴结：本轮未核解剖学一手论文 `[待确认]`。
-- 鸡脾脏基质 FDC / cDC 亚群的 2015–2026 一手定义，以及 Wang 2026 髓系起源主张与经典基质 FDC 概念如何对齐 `[待确认]`。
-- 本种自然寿命与精确世代时间 `[待确认]`。
+- Glick & Chang 1956 年 *Poultry Science* 原文的 PMID、DOI 与逐字摘要 `[待确认]`。
+- 法氏囊功能发现年份的文献口径差异：Oláh 2013 记为 1954 年，Ribatti 2006 记为 1956 年 `[待确认]`。
+- 字母 `B` 作为 B 细胞命名来源的原始逐字表述 `[待确认]`。
+- 斯里兰卡原鸡在 OneZoom 中的 `Gallus lafayetii` 与 GBIF 中的 `Gallus lafayettii` 拼写边界。
+- GRCg7b 为 broiler × white leghorn 家鸡杂交样本，野生红原鸡是否存在专属参考组装 `[待确认]`。
+- NCBI Datasets 中 `number_of_chromosomes` 字段为 `null`，当前染色体数暂取 `total_number_of_chromosomes=41`。
+- 鸡参考组装对应的 BioProject 编号 `[待确认]`。
+- 鸟类缺乏经典淋巴结这一解剖命题的一手解剖学论文 `[待确认]`。
+- 鸡脾脏基质 FDC 与 cDC 亚群在 2015–2026 年间的一手定义，以及 Wang 2026 髓系起源主张与经典基质 FDC 概念的对齐方式 `[待确认]`。
+- 本种野生自然寿命与精确世代时间 `[待确认]`。
 
 ---
 
@@ -157,8 +156,8 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Red_Junglefowl.jpg](https://commons.wikimedia.org/wiki/File:Red_Junglefowl.jpg) — 摄影：Jason Thompson，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
-- 配图：[File:Gallus_gallus_female_-_Kaeng_Krachan.jpg](https://commons.wikimedia.org/wiki/File:Gallus_gallus_female_-_Kaeng_Krachan.jpg) — 摄影：JJ Harrison，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 主图：[File:Red_Junglefowl.jpg](https://commons.wikimedia.org/wiki/File:Red_Junglefowl.jpg)，摄影：Jason Thompson，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
+- 配图：[File:Gallus_gallus_female_-_Kaeng_Krachan.jpg](https://commons.wikimedia.org/wiki/File:Gallus_gallus_female_-_Kaeng_Krachan.jpg)，摄影：JJ Harrison，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
 
 ---
 
