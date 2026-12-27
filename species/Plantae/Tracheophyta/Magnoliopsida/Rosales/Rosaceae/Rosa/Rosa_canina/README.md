@@ -24,6 +24,14 @@
 </p>
 <p align="center"><sub>狗蔷薇（<em>Rosa canina</em>）淡粉色五瓣野生花朵与金黄雄蕊群焦距叠加实拍。摄影：Agnes Monkelbaan，<a href="https://commons.wikimedia.org/wiki/File:Bloem_van_een_Rosa_canina_01-06-2026._(actm.).jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![FISH of meiotic chromosomes in dogroses: diakinesis in pentaploid Rosa canina and related species, with bivalents marked and the CANR4 satellite (red) and 18S rDNA (green) probes.](../../../../../../../../figures/verified_20261224/OA01_lunerova2020_fig6_canina_meiosis_fish.jpg)
+
+*FISH of meiotic chromosomes in dogroses: diakinesis in pentaploid Rosa canina and related species, with bivalents marked and the CANR4 satellite (red) and 18S rDNA (green) probes.* Lunerová J, Herklotz V, Laudien M et al. (2020). Asymmetrical canina meiosis is accompanied by the expansion of a pericentromeric satellite in non-recombining univalent chromosomes in the genus Rosa. Annals of Botany 125, Fig. 6. [doi:10.1093/aob/mcaa028](https://doi.org/10.1093/aob/mcaa028) (PMC7262465). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 打破「奇数倍必不育」铁律的野蔷薇

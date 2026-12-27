@@ -23,6 +23,14 @@
 
 <sub>金色箭毒蛙（*Phyllobates terribilis*）。摄影：Yinan Chen，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Gfp-golden-arrow-poison-dart-frog.jpg)，许可协议：Public Domain（公有领域）。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![A golden poison frog (Phyllobates terribilis), yellow form.](../../../../../../../../figures/verified_20261224/PH11_phyllobates_terribilis.jpg)
+
+*A golden poison frog (Phyllobates terribilis), yellow form.* Photo: Brian Gratwicke. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden_Poison_dart_frog_Phyllobates_terribilis.jpg). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 满身剧毒却不知如何自保的悬案

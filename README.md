@@ -13,12 +13,13 @@
 
 </div>
 
-自然界在过去数亿年里，已经替我们做完了无数场极端演化实验：长颈鹿顶着两倍于常人的血压抬头觅食，裸鼹鼠活过三十年几乎不生肿瘤且断氧十八分钟还能靠果糖护脑，安氏蜂鸟把鲜味受体改造成糖分雷达又删掉 `FBP2` 点燃悬停肌，横纲水熊虫给染色质披上独创防弹蛋白 `Dsup` 扛过辐射与干涸，加州双斑蛸靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码点亮无脊椎动物最庞大大脑，捕蝇草没有一颗神经元却能靠 `DmMSL10/FLYC1` 连数两次触发毛迅猛合夹，狗蔷薇以双峰着丝粒打破五倍体奇数多倍体不育铁律，网脉瓶尔小草把超过一千二百条染色体塞进一枚巴掌大的心形蕨叶里，白骨壤扎根海水滩涂泵盐结晶，毒鹅膏用核糖体直接编织致命双环八肽。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。
 
-「**天然实验**」把**交互式生命之树**、**可旋转古地球**与 **27 个地质纪时间轴**放进同一个页面，同时配套一套按林奈七级分类组织的跨界图文物种库（涵盖**动物界 7 大门类 29 科**（首次纳入棘皮动物门 `Echinodermata`）/ **植物界 3 大纲 6 科** / **真菌界担子菌门 1 科**共 **36 个代表科**，并将 **19 个遗传学核心问题全部点亮**）：
+数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-- **面向自然爱好者**：点开任意物种，先读一篇流畅好懂的自然志，看清它凭什么演化出极端绝技，又为此付出了什么代价。
-- **面向生命科学研究者**：展开同一份档案的科研层，直接查看生活史底账、基因组现状、近缘阴性与远缘趋同对照、已发表分子机制，以及按成熟度筛选的开放遗传学问题。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 7 大门类 29 科（首次纳入棘皮动物门 `Echinodermata`）、植物界 3 大纲 6 科以及真菌界担子菌门 1 科，共 36 个代表科，覆盖全部 19 个遗传学核心问题。
+
+每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
 ---
 
@@ -28,11 +29,11 @@
   <tr>
     <td width="50%" valign="top">
       <img src="docs/screenshots/tree-home.jpg" alt="全屏互动生命树、顶部 27 纪地质时间轴与右下角古地球入口" width="100%" />
-      <p>全屏互动生命树 × 27 纪地质时间轴 × 可展开旋转古地球（打开即用，无需搭建后台）</p>
+      <p>全屏互动生命树、27 纪地质时间轴与可展开旋转的古地球视图，纯静态页面运行，无需搭建后台。</p>
     </td>
     <td width="50%" valign="top">
       <img src="docs/screenshots/species-drawer.jpg" alt="侧边物种档案抽屉叠在生命树右侧，展示自然志与对照飞树条" width="100%" />
-      <p>双层侧边阅读抽屉：表层纯净自然志，深层收录底账、对照组、已解机制与选材设想</p>
+      <p>双层侧边阅读抽屉，表层呈现自然志正文，深层收录生活史数据、对照组、已发表机制与实验选材思路。</p>
     </td>
   </tr>
 </table>
@@ -48,14 +49,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg/960px-South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_Kruger.jpg" alt="南非长颈鹿 Giraffa camelopardalis giraffa" width="100%" />
       <p><strong>长颈鹿 <em>Giraffa camelopardalis</em></strong> · <code>哺乳纲 · 长颈鹿科</code> · <code>已解经典</code></p>
-      <p>脖子越长，心脏越要扛住更高的血压。</p>
+      <p>随着颈部极端拉长，心脏必须长期维持更高的泵血压力。</p>
       <p>对照：近缘 <strong>霍加狓</strong>（OTT 207426）；远缘 <strong>鸵鸟</strong>（OTT 647692）。</p>
       <p><a href="species/Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=giraffe">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nacktmull.jpg/960px-Nacktmull.jpg" alt="裸鼹鼠 Heterocephalus glaber" width="100%" />
       <p><strong>裸鼹鼠 <em>Heterocephalus glaber</em></strong> · <code>哺乳纲 · 滨鼠科</code> · <code>已解经典</code></p>
-      <p>小鼠体型活过三十年几乎不生肿瘤，断氧十八分钟还能靠果糖护脑。</p>
+      <p>体型与小鼠相近，寿命却超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑。</p>
       <p>对照：近缘 <strong>豚鼠 / 小鼠</strong>（OTT 744000 / 542509）；远缘 <strong>盲鼹鼠 / 弓头鲸</strong>（OTT 936616 / 397231）。</p>
       <p><a href="species/Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=heterocephalus-glaber">在生命树中定位 ↗</a></p>
     </td>
@@ -64,14 +65,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg/960px-Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg" alt="安氏蜂鸟 Calypte anna" width="100%" />
       <p><strong>安氏蜂鸟 <em>Calypte anna</em></strong> · <code>鸟纲 · 蜂鸟科</code> · <code>已解经典</code></p>
-      <p>把鲜味受体改造成糖分雷达，又删掉肌肉糖异生酶 FBP2 点燃悬停飞行引擎。</p>
+      <p>鲜味受体改用于感知糖分，同时丢失肌肉糖异生酶 FBP2，以适应高耗能的悬停飞行。</p>
       <p>对照：近缘 <strong>烟囱雨燕 / 原鸡</strong>（OTT 609785 / 153563）；远缘 <strong>斑胸草雀</strong>（OTT 708327）。</p>
       <p><a href="species/Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=calypte-anna">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Neoceratodus_forsteri%2C_2014-09-19.JPG/960px-Neoceratodus_forsteri%2C_2014-09-19.JPG" alt="澳洲肺鱼 Neoceratodus forsteri" width="100%" />
       <p><strong>澳洲肺鱼 <em>Neoceratodus forsteri</em></strong> · <code>肺鱼亚纲 · 角齿鱼科</code> · <code>已解经典</code></p>
-      <p>四足动物现存最近的鱼类亲戚，携带着比人类大 14 倍的巨型基因组。</p>
+      <p>现存鱼类中与四足动物亲缘最近的一支，基因组大小达到人类的 14 倍。</p>
       <p>对照：近缘 <strong>腔棘鱼 / 斑马鱼</strong>（OTT 773491 / 1005914）；远缘 <strong>墨西哥钝口螈</strong>（OTT 984726）。</p>
       <p><a href="species/Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=neoceratodus-forsteri">在生命树中定位 ↗</a></p>
     </td>
@@ -80,14 +81,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/C._aceratus.jpg/960px-C._aceratus.jpg" alt="南极鳄冰鱼 Chaenocephalus aceratus" width="100%" />
       <p><strong>南极鳄冰鱼 <em>Chaenocephalus aceratus</em></strong> · <code>辐鳍鱼纲 · 鳄冰鱼科</code> · <code>已解经典</code></p>
-      <p>唯一丢掉血红蛋白与红细胞的脊椎动物家族，靠透明血液与抗冻糖蛋白称霸冰海。</p>
+      <p>唯一丢失血红蛋白与红细胞的脊椎动物类群，凭透明血液与抗冻糖蛋白在冰海生存。</p>
       <p>对照：近缘 <strong>黑头南极鱼 / 三刺鱼</strong>（OTT 258643 / 401066）；远缘 <strong>北极鳕</strong>（OTT 877055）。</p>
       <p><a href="species/Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chaenocephalus-aceratus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Gfp-golden-arrow-poison-dart-frog.jpg/960px-Gfp-golden-arrow-poison-dart-frog.jpg" alt="金色箭毒蛙 Phyllobates terribilis" width="100%" />
       <p><strong>金色箭毒蛙 <em>Phyllobates terribilis</em></strong> · <code>两栖纲 · 箭毒蛙科</code> · <code>新兴模型</code></p>
-      <p>皮肤蓄满致命箭毒蛙毒素，圈养无毒子代却天生百毒不侵——通道突变还是毒素海绵悬而未决。</p>
+      <p>皮肤富集致命的箭毒蛙毒素，圈养无毒子代同样对毒素天然耐受，其自抗机制究竟源于通道突变还是毒素海绵，目前仍未确定。</p>
       <p>对照：近缘 <strong>热带爪蟾 / 林蛙</strong>（OTT 940184 / 14718）；远缘 <strong>红鳍东方鲀 / 毒鹅膏</strong>（OTT 65341 / 545199）。</p>
       <p><a href="species/Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phyllobates-terribilis">在生命树中定位 ↗</a></p>
     </td>
@@ -96,14 +97,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Thornydevil.jpg/960px-Thornydevil.jpg" alt="澳洲棘蜥 Moloch horridus" width="100%" />
       <p><strong>澳洲棘蜥 <em>Moloch horridus</em></strong> · <code>爬行纲 · 飞蜥科</code> · <code>待解天然实验 · 零公开基因组</code></p>
-      <p>从不低头喝水洼，却能用全身皮肤把雨水吸到嘴边。</p>
+      <p>从不低头饮用积水，而是通过全身皮肤将雨水引流至嘴边。</p>
       <p>对照：近缘 <strong>中部须蜥</strong>（OTT 913382）；远缘 <strong>德州角蜥</strong>（OTT 968168）。</p>
       <p><a href="species/Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=moloch-horridus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/960px-Apis_mellifera_Western_honey_bee.jpg" alt="西方蜜蜂 Apis mellifera" width="100%" />
       <p><strong>西方蜜蜂 <em>Apis mellifera</em></strong> · <code>节肢动物门 · 蜜蜂科</code> · <code>已解经典</code></p>
-      <p>同一套基因组靠蜂王浆与 Dnmt3 甲基化分出长寿蜂王与不育工蜂，连性别都靠单基因 csd 杂合。</p>
+      <p>同一套基因组在蜂王浆与 Dnmt3 甲基化调控下分化出长寿蜂王与不育工蜂，性别决定则取决于单基因 csd 的杂合状态。</p>
       <p>对照：近缘 <strong>地熊蜂 / 黑腹果蝇</strong>（OTT 161197 / 505714）；远缘 <strong>裸鼹鼠</strong>（OTT 1048195）。</p>
       <p><a href="species/Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=apis-mellifera">在生命树中定位 ↗</a></p>
     </td>
@@ -112,14 +113,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/41598_2019_56965_Fig1_HTML.webp/960px-41598_2019_56965_Fig1_HTML.webp" alt="横纲水熊虫 Ramazzottius varieornatus" width="100%" />
       <p><strong>横纲水熊虫 <em>Ramazzottius varieornatus</em></strong> · <code>缓步动物门 · Ramazzottiidae</code> · <code>已解经典</code></p>
-      <p>脱水缩成小桶扛过辐射与极干，靠独创染色质防弹蛋白 Dsup 降低约 40% X 射线 DNA 损伤。</p>
+      <p>脱水后缩成桶状以耐受极度干旱与辐射，借助特有的染色质保护蛋白 Dsup，可将 X 射线引起的 DNA 损伤降低约 40%。</p>
       <p>对照：近缘 <strong>杜氏高生熊虫 / 秀丽线虫</strong>（OTT 7485612 / 395048）；远缘 <strong>沉睡摇蚊</strong>（OTT 129872）。</p>
       <p><a href="species/Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ramazzottius-varieornatus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/California_Two-Spot%2C_Octopus_bimaculoides.jpg/960px-California_Two-Spot%2C_Octopus_bimaculoides.jpg" alt="加州双斑蛸 Octopus bimaculoides" width="100%" />
       <p><strong>加州双斑蛸 <em>Octopus bimaculoides</em></strong> · <code>头足纲 · 蛸科</code> · <code>已解经典</code></p>
-      <p>无全基因组加倍却靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码点亮庞大大脑与变色皮肤。</p>
+      <p>未经历全基因组加倍，却由原钙黏蛋白家族大幅扩增与广泛的神经 mRNA 实时重编码，演化出庞大的大脑与可变色皮肤。</p>
       <p>对照：近缘 <strong>鹦鹉螺 / 绿叶海天牛 / 巨笠贝</strong>（OTT 616359 / 388568 / 840650）。</p>
       <p><a href="species/Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=octopus-bimaculoides">在生命树中定位 ↗</a></p>
     </td>
@@ -128,14 +129,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Elysia_chlorotica_%28I0402%29_%2813048556073%29.jpg/960px-Elysia_chlorotica_%28I0402%29_%2813048556073%29.jpg" alt="绿叶海天牛 Elysia chlorotica" width="100%" />
       <p><strong>绿叶海天牛 <em>Elysia chlorotica</em></strong> · <code>腹足纲 · 扁海天牛科</code> · <code>新兴模型</code></p>
-      <p>偷藏藻类叶绿体晒太阳活完一整年，且生殖系卵 DNA 不含藻类核基因水平转移。</p>
+      <p>保留摄取自藻类的叶绿体，单凭光照即可存活一整年，而其生殖系卵 DNA 中不含藻类核基因的水平转移。</p>
       <p>对照：近缘 <strong>加州海兔</strong>（OTT 51009）；远缘 <strong>巨型管虫</strong>（OTT 954033）。</p>
       <p><a href="species/Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=elysia-chlorotica">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Nur04505.jpg/960px-Nur04505.jpg" alt="巨型管虫 Riftia pachyptila" width="100%" />
       <p><strong>巨型管虫 <em>Riftia pachyptila</em></strong> · <code>环节动物门 · 西伯加虫科</code> · <code>已解经典</code></p>
-      <p>成体无口无肠，在深海热液口靠体内硫氧化细菌把剧毒硫化氢炼成全套食粮。</p>
+      <p>成体无口无肠，栖息于深海热液口，由体内硫氧化细菌将剧毒的硫化氢转化为自身所需的全部营养。</p>
       <p>对照：近缘 <strong>小头虫</strong>（OTT 707082）；远缘 <strong>绿叶海天牛</strong>（OTT 388568）。</p>
       <p><a href="species/Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=riftia-pachyptila">在生命树中定位 ↗</a></p>
     </td>
@@ -144,14 +145,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Turritopsisdohrnii.jpeg/960px-Turritopsisdohrnii.jpeg" alt="灯塔水母 Turritopsis dohrnii" width="100%" />
       <p><strong>灯塔水母 <em>Turritopsis dohrnii</em></strong> · <code>刺胞动物门 · Oceaniidae</code> · <code>新兴模型</code></p>
-      <p>受伤或衰老后，成熟水母体能退回幼年水螅体。</p>
+      <p>在受伤或衰老之后，成熟水母体能够逆转发育，退回幼年的水螅体阶段。</p>
       <p>对照：同属 <strong><em>Turritopsis rubra</em></strong>（OTT 975495）；远缘 <strong>水螅</strong>（OTT 111442）。</p>
       <p><a href="species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=turritopsis-dohrnii">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Welwitschia_mirabilis%282%29.jpg/960px-Welwitschia_mirabilis%282%29.jpg" alt="百岁兰 Welwitschia mirabilis" width="100%" />
       <p><strong>百岁兰 <em>Welwitschia mirabilis</em></strong> · <code>裸子植物 · 百岁兰科</code> · <code>已解经典</code></p>
-      <p>一生只守两片叶子，却能在纳米布荒漠活过千年。</p>
+      <p>终生仅具两片叶子，却能在纳米布荒漠中存活超过千年。</p>
       <p>对照：近缘 <strong>小叶买麻藤</strong>（OTT 673440）；同纲外群 <strong>草麻黄</strong>（OTT 332582）。</p>
       <p><a href="species/Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=welwitschia-mirabilis">在生命树中定位 ↗</a></p>
     </td>
@@ -160,14 +161,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Venus_Flytrap_showing_trigger_hairs.jpg/960px-Venus_Flytrap_showing_trigger_hairs.jpg" alt="捕蝇草 Dionaea muscipula" width="100%" />
       <p><strong>捕蝇草 <em>Dionaea muscipula</em></strong> · <code>食虫植物 · 茅膏菜科</code> · <code>已解经典</code></p>
-      <p>无神经元却靠触发毛 DmMSL10/FLYC1 通道连数两次钙波合夹，并把根部基因征召进捕虫叶。</p>
+      <p>虽无神经元，却能经由触发毛上的 DmMSL10/FLYC1 通道记录连续两次钙波信号并迅速合夹，同时将根部基因重新调用至捕虫叶。</p>
       <p>对照：近缘 <strong>貉藻 / 好望角茅膏菜 / 甜菜</strong>（OTT 857648 / 14963 / 273185）；远缘 <strong>小猪笼草</strong>（OTT 984027）。</p>
       <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dionaea-muscipula">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Sapria_himalaya.jpg/960px-Sapria_himalaya.jpg" alt="喜马拉雅寄生花 Sapria himalayana" width="100%" />
       <p><strong>喜马拉雅寄生花 <em>Sapria himalayana</em></strong> · <code>全寄生植物 · 大花草科</code> · <code>已解经典</code></p>
-      <p>扔掉根茎叶与全部叶绿体基因组，潜伏寄主体内窃取基因并开出硕大红花。</p>
+      <p>丢失了根、茎、叶与全部叶绿体基因组，隐蔽寄生于寄主体内并从中获取基因，同时能开出硕大的红花。</p>
       <p>对照：近缘 <strong>木薯</strong>（OTT 339369）；远缘 <strong>南美菟丝子 / 兔脑炎微孢子虫</strong>（OTT 839684 / 537032）。</p>
       <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sapria-himalayana">在生命树中定位 ↗</a></p>
     </td>
@@ -176,14 +177,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Mature_mangrove_tree_%28Avicennia_marina%29_at_edge_of_Lake_Be_Malae.jpg/960px-Mature_mangrove_tree_%28Avicennia_marina%29_at_edge_of_Lake_Be_Malae.jpg" alt="白骨壤 Avicennia marina" width="100%" />
       <p><strong>白骨壤 <em>Avicennia marina</em></strong> · <code>红树植物 · 爵床科</code> · <code>已解经典</code></p>
-      <p>扎根在海水天天淹没的潮间带滩涂，靠叶面数以万计的盐腺把钠离子泵出体外结晶。</p>
+      <p>扎根于每日受海水淹没的潮间带滩涂，通过叶面数以万计的盐腺将钠离子泵出体外并析出结晶。</p>
       <p>对照：近缘 <strong>芝麻</strong>（OTT 504628）；远缘 <strong>红海榄 / 杜氏盐藻</strong>（OTT 81500 / 347103）。</p>
       <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=avicennia-marina">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/01_Amanita_phalloides_in_Zalas%2C_Poland.jpg/960px-01_Amanita_phalloides_in_Zalas%2C_Poland.jpg" alt="毒鹅膏 Amanita phalloides" width="100%" />
       <p><strong>毒鹅膏 <em>Amanita phalloides</em></strong> · <code>真菌界 · 鹅膏科</code> · <code>已解经典</code></p>
-      <p>靠核糖体直接编织致命双环八肽 α-鹅膏蕈碱，独自造成全球约九成蘑菇致死案。</p>
+      <p>由核糖体直接合成致命的双环八肽 α-鹅膏蕈碱，全球约九成的毒蘑菇致死案例均由该物种导致。</p>
       <p>对照：近缘 <strong>毒蝇鹅膏 / 双孢蘑菇</strong>（OTT 75257 / 564405）；远缘 <strong>金色箭毒蛙</strong>（OTT 451900）。</p>
       <p><a href="species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=amanita-phalloides">在生命树中定位 ↗</a></p>
     </td>
@@ -192,14 +193,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bloem_van_een_Rosa_canina_01-06-2026._%28actm.%29.jpg/960px-Bloem_van_een_Rosa_canina_01-06-2026._%28actm.%29.jpg" alt="狗蔷薇 Rosa canina" width="100%" />
       <p><strong>狗蔷薇 <em>Rosa canina</em></strong> · <code>被子植物 · 蔷薇科</code> · <code>已解经典</code></p>
-      <p>永久五倍体（2n=5x=35）把五套染色体劈成「7 对双亲二价体 + 21 条母系单价体」，靠双峰着丝粒打破奇数倍不育铁律。</p>
+      <p>作为永久五倍体（2n=5x=35），其减数分裂将五套染色体分为 7 对双亲二价体与 21 条母系单价体，并以双峰着丝粒绕开了奇数倍体通常不育的限制。</p>
       <p>对照：近缘 <strong>月季花 / 玫瑰 / 森林草莓</strong>（OTT 1054817 / 1054790 / 852873）；跨纲 <strong>网脉瓶尔小草</strong>（OTT 901720）。</p>
       <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rosa-canina">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Ophioglossum_reticulatum_1.jpg/960px-Ophioglossum_reticulatum_1.jpg" alt="网脉瓶尔小草 Ophioglossum reticulatum" width="100%" />
       <p><strong>网脉瓶尔小草 <em>Ophioglossum reticulatum</em></strong> · <code>真蕨纲 · 瓶尔小草科</code> · <code>待解天然实验 · 零核基因组</code></p>
-      <p>巴掌大的单叶小蕨却塞着地球真核生物最多的染色体（多倍体细胞型高达 2n ≈ 1,260–1,520），整科至今仍无公开核基因组。</p>
+      <p>仅巴掌大小的单叶小蕨，却拥有地球真核生物中最多的染色体（多倍体细胞型高达 2n ≈ 1,260–1,520），整科至今尚无公开的核基因组。</p>
       <p>对照：近缘 <strong>瓶尔小草 / 月蕨 / 满江红</strong>（OTT 499332 / 658631 / 58528）；趋同 <strong>新喀里多尼亚松叶蕨 / 狗蔷薇</strong>（OTT 78175 / 333885）。</p>
       <p><a href="species/Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ophioglossum-reticulatum">在生命树中定位 ↗</a></p>
     </td>
@@ -208,14 +209,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Branchiostoma_lanceolatum.jpg/960px-Branchiostoma_lanceolatum.jpg" alt="同属替补：欧洲文昌鱼 Branchiostoma lanceolatum" width="100%" />
       <p><strong>佛罗里达文昌鱼 <em>Branchiostoma floridae</em></strong> · <code>头索动物 · 文昌鱼科</code> · <code>已解经典</code></p>
-      <p>没有真正脾脏的头索动物，基因组里留下人类 RAG1/2 剪接机器的转座子前体 ProtoRAG。封面为同属替补实拍。</p>
+      <p>不具备真正脾脏的头索动物，基因组中保留了人类 RAG1/2 重排机器的转座子前体 ProtoRAG。封面为同属替补实拍。</p>
       <p>对照：近缘 <strong>白氏文昌鱼 / 欧洲文昌鱼 / 卢卡亚偏文昌鱼</strong>（OTT 406564 / 801608 / 1087767）；远缘 <strong>海七鳃鳗 / 玻璃海鞘</strong>（OTT 227494 / 744224）。</p>
       <p><a href="species/Animalia/Chordata/Leptocardii/Amphioxiformes/Branchiostomatidae/Branchiostoma/Branchiostoma_floridae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=branchiostoma-floridae">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg/960px-Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg" alt="海七鳃鳗 Petromyzon marinus" width="100%" />
       <p><strong>海七鳃鳗 <em>Petromyzon marinus</em></strong> · <code>圆口类 · 七鳃鳗科</code> · <code>已解经典</code></p>
-      <p>没有真正脾脏与 RAG/Ig/TCR/MHC，靠肠道盲道、鳃尖类胸腺和 VLRA/VLRB/VLRC 平行做出淋巴细胞。</p>
+      <p>缺乏真正的脾脏及 RAG/Ig/TCR/MHC，借助肠道盲道、鳃尖类胸腺与 VLRA/VLRB/VLRC 受体平行演化出淋巴细胞。</p>
       <p>对照：近缘 <strong>欧洲河七鳃鳗 / 北极七鳃鳗 / 蒲氏粘盲鳗</strong>（OTT 801627 / 272750 / 852668）；远缘 <strong>佛罗里达文昌鱼 / 护士鲨</strong>（OTT 176532 / 400227）。</p>
       <p><a href="species/Animalia/Chordata/Petromyzonti/Petromyzontiformes/Petromyzontidae/Petromyzon/Petromyzon_marinus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=petromyzon-marinus">在生命树中定位 ↗</a></p>
     </td>
@@ -224,14 +225,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tibur%C3%B3n_nodriza_%28Ginglymostoma_cirratum%29%2C_San_Pedro%2C_Belice%2C_2025-12-18%2C_DD_02.jpg/960px-Tibur%C3%B3n_nodriza_%28Ginglymostoma_cirratum%29%2C_San_Pedro%2C_Belice%2C_2025-12-18%2C_DD_02.jpg" alt="护士鲨 Ginglymostoma cirratum" width="100%" />
       <p><strong>护士鲨 <em>Ginglymostoma cirratum</em></strong> · <code>软骨鱼纲 · 铰口鲨科</code> · <code>已解经典</code></p>
-      <p>现存最早具备真正独立脾脏白髓、胸腺和经典适应性免疫受体的脊椎动物类群之一。</p>
+      <p>现存脊椎动物中最早具备真正独立脾脏白髓、胸腺以及经典适应性免疫受体的类群之一。</p>
       <p>对照：近缘 <strong>小斑猫鲨 / 斑竹鲨 / 澳洲象鲨</strong>（OTT 1026500 / 962561 / 550662）；远缘 <strong>海七鳃鳗 / 大西洋鳕</strong>（OTT 227494 / 114170）。</p>
       <p><a href="species/Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ginglymostoma-cirratum">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Ecomare_-_hondshaai_%28hondshaai-zeeaquarium-1108-sd%29.jpg/960px-Ecomare_-_hondshaai_%28hondshaai-zeeaquarium-1108-sd%29.jpg" alt="小斑猫鲨 Scyliorhinus canicula" width="100%" />
       <p><strong>小斑猫鲨 <em>Scyliorhinus canicula</em></strong> · <code>软骨鱼纲 · 猫鲨科</code> · <code>新兴模型</code></p>
-      <p>半透明卵鞘里发育的卵生软骨鱼，配齐 31 条染色体级基因组；脾脏约 4 个月出现。</p>
+      <p>在半透明卵鞘中发育的卵生软骨鱼，已具备 31 条染色体级参考基因组，脾脏在发育约 4 个月时出现。</p>
       <p>对照：近缘 <strong>护士鲨 / 澳洲象鲨 / 大斑猫鲨</strong>（OTT 400227 / 550662 / 901864）；远缘 <strong>海七鳃鳗</strong>（OTT 227494）。</p>
       <p><a href="species/Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=scyliorhinus-canicula">在生命树中定位 ↗</a></p>
     </td>
@@ -240,14 +241,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Callorhinchus_milii_Sunshine.jpg/960px-Callorhinchus_milii_Sunshine.jpg" alt="澳洲象鲨 Callorhinchus milii" width="100%" />
       <p><strong>澳洲象鲨 <em>Callorhinchus milii</em></strong> · <code>全头亚纲 · 象鲨科</code> · <code>已解经典</code></p>
-      <p>慢演化基因组代表：缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II。</p>
+      <p>基因组演化速率缓慢的代表物种，缺少经典 CD4 共受体及多数相关辅助模块，但仍保留多态性的 MHC II。</p>
       <p>对照：近缘 <strong>小斑猫鲨 / 护士鲨 / 南非象鲨</strong>（OTT 1026500 / 400227 / 776015）；远缘 <strong>大西洋鳕</strong>（OTT 114170）。</p>
       <p><a href="species/Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/Callorhinchus/Callorhinchus_milii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=callorhinchus-milii">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Western_clawed_frog_%28Xenopus_tropicalis%29_Madden_Haag.jpg/960px-Western_clawed_frog_%28Xenopus_tropicalis%29_Madden_Haag.jpg" alt="热带爪蟾 Xenopus tropicalis" width="100%" />
       <p><strong>热带爪蟾 <em>Xenopus tropicalis</em></strong> · <code>两栖纲 · 负子蟾科</code> · <code>已解经典</code></p>
-      <p>人类孤立性先天无脾症的活体模型：敲低 rpsa 会破坏脾脏发育；XL 细胞实证来自姊妹种非洲爪蟾。</p>
+      <p>用于研究人类孤立性先天无脾症的活体模型，敲低 rpsa 会破坏脾脏发育；关于 XL 细胞的实证来自姊妹种非洲爪蟾。</p>
       <p>对照：近缘 <strong>非洲爪蟾 / 金色箭毒蛙 / 北方爪蟾</strong>（OTT 465096 / 451900 / 465091）；远缘 <strong>斑马鱼 / 人类</strong>（OTT 1005914 / 770315）。</p>
       <p><a href="species/Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=xenopus-tropicalis">在生命树中定位 ↗</a></p>
     </td>
@@ -256,14 +257,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg/960px-Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg" alt="大西洋鳕 Gadus morhua" width="100%" />
       <p><strong>大西洋鳕 <em>Gadus morhua</em></strong> · <code>辐鳍鱼纲 · 鳕科</code> · <code>已解经典</code></p>
-      <p>天然丢失 MHC II、CD4 与不变链 Ii，靠扩张的 MHC I 内体呈递、胞内 TLR 与 TI-2 IgM 继续存活。</p>
+      <p>天然丢失 MHC II、CD4 与不变链 Ii，依靠扩增的 MHC I 内体呈递通路、胞内 TLR 以及 TI-2 IgM 维持生存。</p>
       <p>对照：近缘 <strong>斑马鱼 / 三刺鱼 / 黑线鳕 / 北极鳕</strong>（OTT 1005914 / 401066 / 635904 / 877055）；远缘 <strong>鮟鱇 / 棘刺光角鮟鱇 / 护士鲨</strong>（OTT 583649 / 3630306 / 400227）。</p>
       <p><a href="species/Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gadus-morhua">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Photocorynus_spiniceps_female.jpg/960px-Photocorynus_spiniceps_female.jpg" alt="棘刺光角鮟鱇 Photocorynus spiniceps 雌鱼博物馆模型" width="100%" />
       <p><strong>棘刺光角鮟鱇 <em>Photocorynus spiniceps</em></strong> · <code>辐鳍鱼纲 · 树须鱼科</code> · <code>新兴模型</code></p>
-      <p>深海性寄生角鮟鱇彻底丢失 RAG 介导的经典适应性免疫；公开核参考基因组组装数为 0。封面为博物馆模型。</p>
+      <p>深海性寄生角鮟鱇彻底丢失了 RAG 介导的经典适应性免疫，目前公开核参考基因组组装数为 0。封面为博物馆模型。</p>
       <p>对照：近缘 <strong>霍氏角鮟鱇 / 鮟鱇 / 条纹躄鱼 / 软叶鮟鱇 / 三齿鮟鱇</strong>（OTT 60129 / 583649 / 496400 / 36659 / 36649）；远缘 <strong>大西洋鳕 / 澳洲象鲨</strong>（OTT 114170 / 550662）。</p>
       <p><a href="species/Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=photocorynus-spiniceps">在生命树中定位 ↗</a></p>
     </td>
@@ -272,14 +273,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Fish8743_%2827968121936%29.jpg/960px-Fish8743_%2827968121936%29.jpg" alt="韦德尔氏海豹 Leptonychotes weddellii" width="100%" />
       <p><strong>韦德尔氏海豹 <em>Leptonychotes weddellii</em></strong> · <code>哺乳纲 · 海豹科</code> · <code>已解经典</code></p>
-      <p>南极深潜海豹把巨大收缩性脾脏当成红髓储血库，安静时扣押约 20.1 升红细胞。</p>
+      <p>这种南极深潜海豹将巨大的收缩性脾脏用作红髓储血库，静息状态下可在脾内储存约 20.1 升红细胞。</p>
       <p>对照：近缘 <strong>斑海豹 / 狼 / 北象海豹 / 豹海豹</strong>（OTT 698422 / 247341 / 175268 / 180388）；远缘 <strong>智人</strong>（OTT 770315）。</p>
       <p><a href="species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptonychotes-weddellii">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Purple_Sea_Urchins_%287622488604%29.jpg/960px-Purple_Sea_Urchins_%287622488604%29.jpg" alt="紫海胆 Strongylocentrotus purpuratus" width="100%" />
       <p><strong>紫海胆 <em>Strongylocentrotus purpuratus</em></strong> · <code>海胆纲 · 球海胆科</code> · <code>已解经典</code></p>
-      <p>只靠先天免疫应付海洋病原，却把 Toll 样受体扩到 222 个，并保留连锁的 SpRag1L/SpRag2L。</p>
+      <p>仅凭先天免疫应对海洋病原，基因组中却将 Toll 样受体扩增至 222 个，并保留了彼此连锁的 SpRag1L/SpRag2L。</p>
       <p>对照：近缘 <strong>绿海胆 / 中间球海胆 / 彩绘海胆</strong>（OTT 43578 / 564715 / 561247）；远缘 <strong>佛罗里达文昌鱼 / 海七鳃鳗</strong>（OTT 176532 / 227494）。</p>
       <p><a href="species/Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strongylocentrotus-purpuratus">在生命树中定位 ↗</a></p>
     </td>
@@ -288,14 +289,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Eptatretus_stoutii.jpg/960px-Eptatretus_stoutii.jpg" alt="同属替补：太平洋盲鳗 Eptatretus stoutii" width="100%" />
       <p><strong>蒲氏盲鳗 <em>Eptatretus burgeri</em></strong> · <code>盲鳗纲 · 盲鳗科</code> · <code>已解经典</code></p>
-      <p>与海七鳃鳗构成圆口类 VLR 平行适应性免疫双锚点；单细胞只装配一种 VLR。封面为同属替补实拍。</p>
+      <p>与海七鳃鳗同为圆口类 VLR 平行适应性免疫的代表物种，其单个细胞仅装配一种 VLR。封面为同属替补实拍。</p>
       <p>对照：近缘 <strong>褐盲鳗 / 太平洋盲鳗 / 大西洋盲鳗</strong>（OTT 995305 / 852671 / 852683）；远缘 <strong>海七鳃鳗 / 护士鲨</strong>（OTT 227494 / 400227）。</p>
       <p><a href="species/Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=eptatretus-burgeri">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Zebrafish_%2853185086821%29.jpg/960px-Zebrafish_%2853185086821%29.jpg" alt="斑马鱼 Danio rerio" width="100%" />
       <p><strong>斑马鱼 <em>Danio rerio</em></strong> · <code>辐鳍鱼纲 · 鲐科</code> · <code>已解经典</code></p>
-      <p><code>tlx1</code> 先天无脾模型与尾部造血龛活体成像经典模式种。</p>
+      <p>常用于 <code>tlx1</code> 先天无脾研究与尾部造血龛活体成像的经典模式鱼类。</p>
       <p>对照：近缘 <strong>珍珠斑马鱼 / Danio aesculapii / 鲤</strong>（OTT 1027757 / 747161 / 429083）；远缘 <strong>大西洋鳕 / 热带爪蟾</strong>（OTT 114170 / 940184）。</p>
       <p><a href="species/Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=danio-rerio">在生命树中定位 ↗</a></p>
     </td>
@@ -304,14 +305,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Red_Junglefowl.jpg/960px-Red_Junglefowl.jpg" alt="原鸡 Gallus gallus" width="100%" />
       <p><strong>原鸡 <em>Gallus gallus</em></strong> · <code>鸟纲 · 雉科</code> · <code>已解经典</code></p>
-      <p>法氏囊把抗体产生从胸腺叙事中拆出；轻链库靠基因转换多样化。禽类生发中心存在抗原呈递 FDC，鸡脾脏基质型 FDC 起源仍待确认。</p>
+      <p>法氏囊的发现将抗体产生独立于胸腺之外，轻链库依靠基因转换实现多样化；禽类生发中心存在抗原呈递 FDC，但鸡脾脏基质型 FDC 的起源仍待确认。</p>
       <p>对照：近缘 <strong>灰原鸡 / 绿原鸡 / 火鸡</strong>（OTT 153560 / 153572 / 446482）；远缘 <strong>安氏蜂鸟 / 护士鲨</strong>（OTT 810756 / 400227）。</p>
       <p><a href="species/Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gallus-gallus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Egyptian.fruitbat.arp.jpg/960px-Egyptian.fruitbat.arp.jpg" alt="埃及果蝠 Rousettus aegyptiacus" width="100%" />
       <p><strong>埃及果蝠 <em>Rousettus aegyptiacus</em></strong> · <code>哺乳纲 · 狐蝠科</code> · <code>已解经典</code></p>
-      <p>马尔堡病毒自然储存宿主；本种基因组扩展 KLRC/KLRD、MHC I 与 I 型干扰素。</p>
+      <p>马尔堡病毒的自然储存宿主，基因组中扩增了 KLRC/KLRD、MHC I 与 I 型干扰素。</p>
       <p>对照：近缘 <strong>莱氏果蝠 / 黑果蝠 / 非洲草黄色果蝠</strong>（OTT 813050 / 813028 / 610862）；远缘 <strong>裸鼹鼠 / 护士鲨</strong>（OTT 1048195 / 400227）。</p>
       <p><a href="species/Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus">在生命树中定位 ↗</a></p>
     </td>
@@ -320,14 +321,14 @@
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/20191229_alpaca.jpg/960px-20191229_alpaca.jpg" alt="羊驼 Vicugna pacos" width="100%" />
       <p><strong>羊驼 <em>Vicugna pacos</em></strong> · <code>哺乳纲 · 骆驼科</code> · <code>已解经典</code></p>
-      <p>同一 IgH 座位同时产生四聚体 IgG 与无轻链 VHH，与护士鲨 <code>IgNAR</code> 形成无轻链单域抗体的独立趋同。</p>
+      <p>同一 IgH 座位可同时编码四聚体 IgG 与无轻链 VHH，与护士鲨的 <code>IgNAR</code> 构成无轻链单域抗体的独立趋同演化。</p>
       <p>对照：近缘 <strong>小羊驼 / 大羊驼 / 单峰驼</strong>（OTT 986959 / 986973 / 510752）；远缘 <strong>护士鲨 / 长颈鹿</strong>（OTT 400227 / 768674）。</p>
       <p><a href="species/Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gfp-lined-seahorse.jpg/960px-Gfp-lined-seahorse.jpg" alt="线纹海马 Hippocampus erectus" width="100%" />
       <p><strong>线纹海马 <em>Hippocampus erectus</em></strong> · <code>辐鳍鱼纲 · 海龙科</code> · <code>已解经典</code></p>
-      <p>雄性育儿袋妊娠，解剖无明确脾脏。斑马鱼同源敲入 <code>tlx1A208T</code> / <code>G622A</code> 复现全部个体无脾。</p>
+      <p>雄性以育儿袋妊娠，解剖结构中无明确脾脏；在斑马鱼中同源敲入 <code>tlx1A208T</code> / <code>G622A</code> 后，所有个体均复现无脾表型。</p>
       <p>对照：近缘 <strong>虎尾海马 / 宽吻海龙</strong>（OTT 630158 / 251396）；远缘 <strong>斑马鱼 / 热带爪蟾 / 大西洋鳕</strong>（OTT 1005914 / 940184 / 114170）。</p>
       <p><a href="species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus">在生命树中定位 ↗</a></p>
     </td>
@@ -335,7 +336,7 @@
   <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
-      <p>从文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，到鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并串起树突状细胞与滤泡树突状细胞的分工。</p>
+      <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
       <p><a href="research/topics/spleen-immunity-dc-evolution.md">阅读专题文档</a> · <a href="species/README.md">浏览七级分类图文库</a></p>
     </td>
   </tr>
@@ -345,7 +346,7 @@
 
 ## 七级分类学图文库
 
-所有物种档案按林奈七级分类（**界 / 门 / 纲 / 目 / 科 / 属 / 种**）组织在 `species/` 下，完整可点击分类树与速览表见 [`species/README.md`](species/README.md)。传统纲/目阶与 GBIF Backbone 之间的系统发育处理差异（如 `Reptilia`/`Squamata`、`Actinopterygii`、`Dipneusti`、`Sacoglossa`）均已在对应物种档案中注明。
+所有物种档案均按林奈七级分类（界 / 门 / 纲 / 目 / 科 / 属 / 种）存放在 `species/` 目录下，完整的分类目录与物种速览表见 [`species/README.md`](species/README.md)。传统纲、目阶分类与 GBIF Backbone 在系统发育处理上的差异（如 `Reptilia`/`Squamata`、`Actinopterygii`、`Dipneusti`、`Sacoglossa`）均已在对应档案中逐一说明。
 
 ```text
 species/
@@ -399,19 +400,19 @@ species/
         └── Polypodiopsida / Ophioglossales / Ophioglossaceae / Ophioglossum / Ophioglossum_reticulatum（网脉瓶尔小草）
 ```
 
-每份图文档案末尾都折叠了一份 41 键结构化元数据，与互动网页保持同步：在 GitHub 上直接阅读图文版，在网页里按生命树、地球史和遗传学问题交互浏览，两处内容出自同一份档案。
+每份物种档案末尾都附有一段折叠的 41 键结构化元数据，并与互动网页保持同步。无论是直接在 GitHub 浏览图文页面，还是在网页端按生命树、地球史与遗传学问题检索，两端展示的内容均来源于同一份档案。
 
 ---
 
 ## 核心理念
 
-- **同一份档案，两层阅读**：表层讲清自然现象与演化代价，轻松可读；深层整理底账、对照组、分子机制与一手文献，满足科研检索与选题需要。
-- **三个探索入口**：沿着生命树看亲缘关系，拖着地质时间轴看物种所在的地球年代，或者从 19 个遗传学核心问题反查「自然界有哪些物种解过这道题」。
-- **按研究成熟度分层**：
-  - `已解经典`：极端表型已有明确的比较基因组或功能实验机制论文。
-  - `新兴模型`：已有基因组或转录组资源，但核心因果机制尚未完全闭合或仍处学术争鸣前沿。
-  - `待解天然实验`：奇特表型与天然对照都很清楚，但基因组和遗传研究仍近乎空白，最值得挖掘新课题。
-- **严格溯源，绝不编造**：所有机制表述均来自核验过的开放全文、PubMed 摘要或权威数据库字段，并附原始英文引文；尚无公开数据的条目明确标注 `[待确认]`，面向未来的选题设想统一标注 `[推测]`。
+每份档案都基于同一份资料组织为两层阅读结构。表层以平实的自然志交代生物现象与演化代价，方便普通读者直接阅读；深层则整理生活史基础数据、对照组、分子机制与一手文献，用于科研检索与课题调研。
+
+页面提供三个检索入口。读者可以沿着生命树查看物种间的亲缘关系，也可以拖动地质时间轴定位物种所处的地质年代，还可以从 19 个遗传学核心问题出发，反查自然界中演化出相应极端性状的物种。
+
+为便于判断研究进展，所有收录物种按成熟度分为三类。标注为 `已解经典` 的物种，其极端表型已有明确的比较基因组学或功能实验机制论文支持；标注为 `新兴模型` 的物种虽已具备基因组或转录组资源，但核心因果机制尚未完全明晰，或仍存在学术争议；标注为 `待解天然实验` 的物种则表型特征与天然对照清晰，而基因组与遗传学研究仍近乎空白，适合探索新的研究课题。
+
+所有机制陈述均严格溯源，依据经核验的开放全文、PubMed 摘要或权威数据库字段，并附原始英文引文，不作杜撰。尚缺乏公开数据支持的条目统一标注 `[待确认]`，面向后续研究的选题设想则统一标注 `[推测]`。
 
 ---
 
@@ -431,16 +432,16 @@ species/
 └── index.html                   在线入口页
 ```
 
-**本地完整离线运行**（需本机已有 OneZoom 镜像数据）：
+若本机已备好 OneZoom 镜像数据，可在本地启动完整离线服务：
 
 ```bash
 python3 serve_evo.py --port 8790 --offline
 # 启动后访问 http://127.0.0.1:8790/evo-novel/graph/web/explore.html
 ```
 
-`--offline` 模式以只读方式打开本地数据库 `oz.sqlite`，不写入文件，也不访问外网。本地大体积数据 `oz.sqlite`（约 561 MB）与缩略图缓存 `vendor/OZtree/static/FinalOutputs/img/`（约 517 MB）已通过 `.gitignore` 排除在仓库外，如需重建可参考 [`vendor/OZtree/localdb/README.md`](vendor/OZtree/localdb/README.md)。
+`--offline` 模式以只读方式打开本地数据库 `oz.sqlite`，不写入本地文件，也不访问外网。体积较大的 `oz.sqlite`（约 561 MB）与缩略图缓存 `vendor/OZtree/static/FinalOutputs/img/`（约 517 MB）均已通过 `.gitignore` 排除在仓库之外，如需重新构建，可参考 [`vendor/OZtree/localdb/README.md`](vendor/OZtree/localdb/README.md)。
 
-**更新物种档案后重新生成索引并校验**：
+更新物种档案后，可运行以下命令重新生成静态索引并执行校验：
 
 ```bash
 python3 evo-novel/graph/web/data/build_species_atlas.py
@@ -451,7 +452,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 
 ## 数据来源、图片署名与许可
 
-本项目整合了多套开源或公开科学数据与可视化组件，使用范围遵循各自原许可条款：
+本项目使用了多套开源或公开的科学数据与可视化组件，各项内容均遵循其原始许可条款：
 
 | 来源 | 用途 | 许可与说明 |
 |------|------|------------|
@@ -459,7 +460,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 36 张物种实拍均来自 Wikimedia Commons（已验证 960px 缩略图）：
+本页展示的 36 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|

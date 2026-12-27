@@ -26,6 +26,18 @@
 </p>
 <p align="center"><sub>大西洋鳕（<em>Gadus morhua</em>）水族箱活体全身侧视：三背鳍、颏须与侧线清晰。摄影：Wilhelm Thomas Fiege，德国 Stralsund Ozeaneum，<a href="https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![A live Atlantic cod (Gadus morhua).](../../../../../../../../figures/verified_20261224/PH10_gadus_morhua.jpg)
+
+*A live Atlantic cod (Gadus morhua).* Photo: Zserghei (as stated on Commons). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atlantic_cod_live.jpg). Licence: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); reproduced unchanged.
+
+![Single-cell transcriptome profiling of Atlantic cod immune cells: UMAP clusters of cell populations, marker heatmap and dot plot, in a species that naturally lacks MHC class II.](../../../../../../../../figures/verified_20261224/OA11_guslund2020_fig1_atlantic_cod_immune_cells_umap.jpg)
+
+*Single-cell transcriptome profiling of Atlantic cod immune cells: UMAP clusters of cell populations, marker heatmap and dot plot, in a species that naturally lacks MHC class II.* Guslund NC, Solbakken MH, Brieuc MSO et al. (2020). Single-cell transcriptome profiling of immune cell repertoire of the Atlantic cod which naturally lacks the major histocompatibility class II system. Frontiers in Immunology 11, Figure 1. [doi:10.3389/fimmu.2020.559555](https://doi.org/10.3389/fimmu.2020.559555) (PMC7588623). Licence: [CC BY](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 丢掉辅助 T 细胞主轴的北大西洋鳕鱼

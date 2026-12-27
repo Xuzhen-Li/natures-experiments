@@ -23,6 +23,18 @@
 
 南非长颈鹿（*Giraffa camelopardalis giraffa*），摄于南非克鲁格国家公园。摄影：Charles J. Sharp。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:South_African_giraffe_(Giraffa_camelopardalis_giraffa)_Kruger.jpg)，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![A reticulated giraffe (Giraffa camelopardalis reticulata) at the Calauit Game Preserve and Wildlife Sanctuary.](../../../../../../../../figures/verified_20261224/PH13_giraffa_camelopardalis.jpg)
+
+*A reticulated giraffe (Giraffa camelopardalis reticulata) at the Calauit Game Preserve and Wildlife Sanctuary.* Photo: lumoplank. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calauit_Island_-_Calauit1793.jpg). Licence: [CC0](https://creativecommons.org/publicdomain/zero/1.0/); reproduced unchanged.
+
+![How the left ventricle of the giraffe responds to rising blood pressure during development, compared with the human ventricular response to chronic hypertension.](../../../../../../../../figures/verified_20261224/OA08_nattersonhorowitz2021_fig2_giraffe_ventricle_hypertension.jpg)
+
+*How the left ventricle of the giraffe responds to rising blood pressure during development, compared with the human ventricular response to chronic hypertension.* Natterson-Horowitz B, Baccouche BM, Head JM et al. (2021). Did giraffe cardiovascular evolution solve the problem of heart failure with preserved ejection fraction? Evolution, Medicine, and Public Health 9, Figure 2. [doi:10.1093/emph/eoab016](https://doi.org/10.1093/emph/eoab016) (PMC8385250). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 极端高个子背后的生理账单

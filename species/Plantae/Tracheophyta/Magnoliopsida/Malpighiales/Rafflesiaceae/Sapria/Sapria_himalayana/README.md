@@ -23,6 +23,14 @@
 
 <sub>喜马拉雅寄生花（*Sapria himalayana*）。摄影：Djkitiwat，[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Sapria_himalaya.jpg)，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。</sub>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![The male flower of Sapria himalayana: the parasite in the host root, flower buds, a longitudinal section and top and side views of the open flower.](../../../../../../../../figures/verified_20261224/OA04_guo2023_fig1_sapria_male_flower.jpg)
+
+*The male flower of Sapria himalayana: the parasite in the host root, flower buds, a longitudinal section and top and side views of the open flower.* Guo X, Hu X, Li J et al. (2023). The Sapria himalayana genome provides new insights into the lifestyle of endoparasitic plants. BMC Biology 21, Fig. 1. [doi:10.1186/s12915-023-01620-3](https://doi.org/10.1186/s12915-023-01620-3) (PMC10246380). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 扔掉植物躯体与叶绿体的「隐形巨花」

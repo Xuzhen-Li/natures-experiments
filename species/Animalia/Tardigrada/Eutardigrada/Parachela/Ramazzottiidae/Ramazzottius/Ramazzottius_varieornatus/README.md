@@ -24,6 +24,14 @@
 </p>
 <p align="center"><sub>横纲水熊虫（<em>Ramazzottius varieornatus</em>）显微镜形态。来源：Ricardo Cardoso Neves 等，<a href="https://commons.wikimedia.org/wiki/File:41598_2019_56965_Fig1_HTML.webp">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</sub></p>
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![The tardigrade damage suppressor protein Dsup protects chromatin from hydroxyl radical-mediated DNA cleavage.](../../../../../../../../figures/verified_20261224/OA02_chavez2019_fig6_dsup_dna_protection.jpg)
+
+*The tardigrade damage suppressor protein Dsup protects chromatin from hydroxyl radical-mediated DNA cleavage.* Chavez C, Cruz-Becerra G, Fei J et al. (2019). The tardigrade damage suppressor protein binds to nucleosomes and protects DNA from hydroxyl radicals. eLife 8, Figure 6. [doi:10.7554/eLife.47682](https://doi.org/10.7554/eLife.47682) (PMC6773438). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 给染色质披上物理防弹衣的微型铁甲

@@ -23,6 +23,14 @@
 
 纳米布荒漠中的百岁兰（*Welwitschia mirabilis*）。摄影：Thomas Schoch。[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:Welwitschia_mirabilis(2).jpg)，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
 
+## 已核验配图
+
+以下配图来自本仓库的[配图库](../../../../../../../../figures/verified_20261224/README.md)，均为公有领域、CC0 或 CC BY，来源和许可写在每张图下方。
+
+![Welwitschia mirabilis in the Namib desert, Namibia, with leaves sprawling over the sand.](../../../../../../../../figures/verified_20261224/PH07_welwitschia_mirabilis.jpg)
+
+*Welwitschia mirabilis in the Namib desert, Namibia, with leaves sprawling over the sand.* Photo: P. Hughes. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Namibia_-_Welwitschia_mirabilis.jpg). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
 ---
 
 ## 自然志 · 两片活过千年的传送带叶片
