@@ -33,6 +33,10 @@
 
 *A female zebrafish (Danio rerio) of a fantail breed.* Photo: Marrabbio2. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brachydanio_rerio.jpg). Licence: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); reproduced unchanged.
 
+![斑马鱼 tlx1 在 52 hpf 的脾原基中表达；CRISPR 敲除后先天无脾。](../../../../../../../../figures/schematics_20261231/Danio_rerio_tlx1_asplenia.png)
+
+*tlx1 and spleen development in zebrafish.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 有脾、可被 `tlx1` 敲成无脾的透明模式鱼

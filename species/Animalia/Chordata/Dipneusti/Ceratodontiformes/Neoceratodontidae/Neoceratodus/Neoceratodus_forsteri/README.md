@@ -33,6 +33,10 @@
 
 *Composition of repetitive elements in the giant Australian lungfish genome.* Meyer A, Schloissnig S, Franchini P et al. (2021). Giant lungfish genome elucidates the conquest of land by vertebrates. Nature 590, Fig. 3. [doi:10.1038/s41586-021-03198-8](https://doi.org/10.1038/s41586-021-03198-8) (PMC7875771). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![澳洲肺鱼的肉质偶鳍近一亿年几乎未变，仍接近泥盆纪肉鳍鱼的构型。](../../../../../../../../figures/schematics_20261231/Neoceratodus_forsteri_living_fossil.png)
+
+*The Australian lungfish, closest living fish relative of land vertebrates.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 拖着十四倍人类基因组游过亿年的活化石

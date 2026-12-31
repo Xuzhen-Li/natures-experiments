@@ -38,6 +38,10 @@
 
 *Single-cell transcriptome profiling of Atlantic cod immune cells: UMAP clusters of cell populations, marker heatmap and dot plot, in a species that naturally lacks MHC class II.* Guslund NC, Solbakken MH, Brieuc MSO et al. (2020). Single-cell transcriptome profiling of immune cell repertoire of the Atlantic cod which naturally lacks the major histocompatibility class II system. Frontiers in Immunology 11, Figure 1. [doi:10.3389/fimmu.2020.559555](https://doi.org/10.3389/fimmu.2020.559555) (PMC7588623). Licence: [CC BY](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![大西洋鳕丢失 MHC II、CD4 与不变链，并伴随 MHC I、胞内 TLR 与 TI-2 IgM 应答。](../../../../../../../../figures/schematics_20261231/Gadus_morhua_mhc2_loss.png)
+
+*Atlantic cod without the MHC II helper T cell axis.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 丢掉辅助 T 细胞主轴的北大西洋鳕鱼

@@ -31,6 +31,10 @@
 
 *A golden poison frog (Phyllobates terribilis), yellow form.* Photo: Brian Gratwicke. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden_Poison_dart_frog_Phyllobates_terribilis.jpg). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
 
+![金色箭毒蛙皮肤腺体中的箭毒蛙毒素来自食物，圈养 F1 子代检不出该毒素。](../../../../../../../../figures/schematics_20261231/Phyllobates_terribilis_toxin_diet.png)
+
+*Dietary origin of batrachotoxin in the golden poison frog.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 满身剧毒却不知如何自保的悬案
