@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T17:05:27Z",
+  "generated_at": "2026-12-31T17:41:45Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2839,6 +2839,96 @@
           "pinpoint": "@=422679",
           "ozid": -544289,
           "ott": 422679
+        }
+      ]
+    },
+    "100737": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=100737",
+          "ozid": -945709,
+          "ott": 100737
+        }
+      ]
+    },
+    "987409": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=987409",
+          "ozid": -978925,
+          "ott": 987409
+        }
+      ]
+    },
+    "158423": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=158423",
+          "ozid": -838400,
+          "ott": 158423
+        }
+      ]
+    },
+    "721060": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=721060",
+          "ozid": -836653,
+          "ott": 721060
+        }
+      ]
+    },
+    "1043510": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1043510",
+          "ozid": -59665,
+          "ott": 1043510
+        }
+      ]
+    },
+    "252145": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=252145",
+          "ozid": -80529,
+          "ott": 252145
+        }
+      ]
+    },
+    "1075736": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1075736",
+          "ozid": -173381,
+          "ott": 1075736
+        }
+      ]
+    },
+    "120250": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=120250",
+          "ozid": -543282,
+          "ott": 120250
+        }
+      ]
+    },
+    "694358": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=694358",
+          "ozid": -60691,
+          "ott": 694358
         }
       ]
     }
@@ -7675,6 +7765,62 @@
       "Physarum polycephalum",
       null,
       1000
+    ],
+    "945709": [
+      945709,
+      100737,
+      84946.98,
+      "Bugula neritina",
+      null,
+      2000
+    ],
+    "978925": [
+      978925,
+      987409,
+      103289.73,
+      "Magallana gigas",
+      null,
+      2000
+    ],
+    "838400": [
+      838400,
+      158423,
+      114970.17,
+      "Botrylloides leachii",
+      null,
+      2000
+    ],
+    "836653": [
+      836653,
+      721060,
+      101168.34,
+      "Apostichopus japonicus",
+      null,
+      2000
+    ],
+    "59665": [
+      59665,
+      1043510,
+      4363.83,
+      "Pyrococcus furiosus",
+      null,
+      500
+    ],
+    "173381": [
+      173381,
+      1075736,
+      80461.57,
+      "Pinus taeda",
+      null,
+      2000
+    ],
+    "60691": [
+      60691,
+      694358,
+      42402.5,
+      "Giardia intestinalis",
+      null,
+      null
     ]
   },
   "nodes": {
@@ -11301,6 +11447,60 @@
       "id": 544289,
       "ozid": -544289,
       "name": "Physarum polycephalum"
+    },
+    "100737": {
+      "table": "leaf",
+      "id": 945709,
+      "ozid": -945709,
+      "name": "Bugula neritina"
+    },
+    "987409": {
+      "table": "leaf",
+      "id": 978925,
+      "ozid": -978925,
+      "name": "Magallana gigas"
+    },
+    "158423": {
+      "table": "leaf",
+      "id": 838400,
+      "ozid": -838400,
+      "name": "Botrylloides leachii"
+    },
+    "721060": {
+      "table": "leaf",
+      "id": 836653,
+      "ozid": -836653,
+      "name": "Apostichopus japonicus"
+    },
+    "1043510": {
+      "table": "leaf",
+      "id": 59665,
+      "ozid": -59665,
+      "name": "Pyrococcus furiosus"
+    },
+    "252145": {
+      "table": "leaf",
+      "id": 80529,
+      "ozid": -80529,
+      "name": "Toxoplasma gondii"
+    },
+    "1075736": {
+      "table": "leaf",
+      "id": 173381,
+      "ozid": -173381,
+      "name": "Pinus taeda"
+    },
+    "120250": {
+      "table": "leaf",
+      "id": 543282,
+      "ozid": -543282,
+      "name": "Entamoeba histolytica"
+    },
+    "694358": {
+      "table": "leaf",
+      "id": 60691,
+      "ozid": -60691,
+      "name": "Giardia intestinalis"
     }
   },
   "vernacular_by_ott": [
@@ -13791,6 +13991,30 @@
     [
       422679,
       "Many-headed slime"
+    ],
+    [
+      100737,
+      "Spiral-tufted Bushy Bryozoan"
+    ],
+    [
+      987409,
+      "Miyagi oyster"
+    ],
+    [
+      158423,
+      "Leach's compound ascidian"
+    ],
+    [
+      721060,
+      "Japanese sea cucumber"
+    ],
+    [
+      1075736,
+      "loblolly pine"
+    ],
+    [
+      694358,
+      "giardia parasite"
     ]
   ],
   "vernacular_by_name": [],
@@ -18014,6 +18238,42 @@
       19670645,
       99,
       25000
+    ],
+    [
+      100737,
+      24929208,
+      99,
+      25000
+    ],
+    [
+      987409,
+      19678841,
+      99,
+      25000
+    ],
+    [
+      158423,
+      26790610,
+      99,
+      25000
+    ],
+    [
+      721060,
+      31800246,
+      99,
+      25000
+    ],
+    [
+      1075736,
+      26879234,
+      99,
+      40000
+    ],
+    [
+      694358,
+      26783626,
+      99,
+      25000
     ]
   ],
   "reservations": [
@@ -18610,6 +18870,13 @@
       "by",
       "Tom McNally",
       "Ancestor’s Trail 2016\u001d",
+      null
+    ],
+    [
+      694358,
+      "for",
+      "Steven M. Singer",
+      "Happy 7th Anniversary!",
       null
     ]
   ],

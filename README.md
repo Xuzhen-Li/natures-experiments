@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-89%20科%2089%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-100%20科%20100%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 47 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 19 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 4 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 2 科、`Chromista` 6 科和 `Protozoa` 4 科，共 89 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 14 大门类 52 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera` 和苔藓动物门 `Bryozoa`）、植物界 20 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 5 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 3 科、`Chromista` 7 科和 `Protozoa` 6 科，共 100 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 89 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 100 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（89 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（100 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -720,6 +720,84 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Dalian_sea_cucumber.jpg/960px-Dalian_sea_cucumber.jpg" alt="仿刺参 Apostichopus japonicus" width="100%" />
+      <p><strong>仿刺参 <em>Apostichopus japonicus</em></strong> · <code>海参纲 · 刺参科</code> · <code>新兴模型</code></p>
+      <p>排脏后可以再生肠道。</p>
+      <p><a href="species/Animalia/Echinodermata/Holothuroidea/Synallactida/Stichopodidae/Apostichopus/Apostichopus_japonicus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=apostichopus-japonicus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Botrylloidesleachi.jpg/960px-Botrylloidesleachi.jpg" alt="利氏菊海鞘 Botrylloides leachii" width="100%" />
+      <p><strong>利氏菊海鞘 <em>Botrylloides leachii</em></strong> · <code>海鞘纲 · 柄海鞘科</code> · <code>新兴模型</code></p>
+      <p>去掉全部成体后，可由共用血管系统再生出新的成体。</p>
+      <p><a href="species/Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=botrylloides-leachii">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Toxoplasma_gondii_%2814215776670%29.jpg/960px-Toxoplasma_gondii_%2814215776670%29.jpg" alt="刚地弓形虫 Toxoplasma gondii" width="100%" />
+      <p><strong>刚地弓形虫 <em>Toxoplasma gondii</em></strong> · <code>类锥体纲 · 肉孢子虫科</code> · <code>已解经典</code></p>
+      <p>含有四周膜的顶质体。</p>
+      <p><a href="species/Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/Toxoplasma_gondii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=toxoplasma-gondii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Giardia_lamblia_SEM_8698_lores.jpg/960px-Giardia_lamblia_SEM_8698_lores.jpg" alt="蓝氏贾第鞭毛虫 Giardia intestinalis" width="100%" />
+      <p><strong>蓝氏贾第鞭毛虫 <em>Giardia intestinalis</em></strong> · <code>Trepomonadea · 六鞭毛科</code> · <code>已解经典</code></p>
+      <p>保留线粒体残余细胞器线粒体小体。</p>
+      <p><a href="species/Protozoa/Metamonada/Trepomonadea/Distomatida/Hexamitidae/Giardia/Giardia_intestinalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=giardia-intestinalis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Entamoeba_histolytica_01.jpg/960px-Entamoeba_histolytica_01.jpg" alt="溶组织内阿米巴 Entamoeba histolytica" width="100%" />
+      <p><strong>溶组织内阿米巴 <em>Entamoeba histolytica</em></strong> · <code>叶足纲 · 内阿米巴科</code> · <code>已解经典</code></p>
+      <p>基因组显示大多数线粒体代谢通路被缩减或丢失。</p>
+      <p><a href="species/Protozoa/Amoebozoa/Lobosa/Amoebida/Entamoebidae/Entamoeba/Entamoeba_histolytica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=entamoeba-histolytica">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Loblolly_Pine_%285746273275%29.jpg/960px-Loblolly_Pine_%285746273275%29.jpg" alt="火炬松 Pinus taeda" width="100%" />
+      <p><strong>火炬松 <em>Pinus taeda</em></strong> · <code>松纲 · 松科</code> · <code>已解经典</code></p>
+      <p>草稿基因组跨越 23.2 Gbp。</p>
+      <p><a href="species/Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pinus-taeda">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Aplysia_californica%2C_dorsal.jpg/960px-Aplysia_californica%2C_dorsal.jpg" alt="加州海兔 Aplysia californica" width="100%" />
+      <p><strong>加州海兔 <em>Aplysia californica</em></strong> · <code>腹足纲 · 海兔科</code> · <code>已解经典</code></p>
+      <p>学习与记忆的细胞和分子研究模型。</p>
+      <p><a href="species/Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aplysia-californica">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Crassostrea_gigas_%28Pacific_oyster%3B_Tio%29_%2848740321902%29.jpg/960px-Crassostrea_gigas_%28Pacific_oyster%3B_Tio%29_%2848740321902%29.jpg" alt="长牡蛎 Crassostrea gigas" width="100%" />
+      <p><strong>长牡蛎 <em>Crassostrea gigas</em></strong> · <code>双壳纲 · 牡蛎科</code> · <code>已解经典</code></p>
+      <p>基因组研究涉及潮间带胁迫适应和贝壳形成。</p>
+      <p><a href="species/Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=crassostrea-gigas">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Bugula_neritina_%28YPM_IZ_088150%29.jpeg/960px-Bugula_neritina_%28YPM_IZ_088150%29.jpeg" alt="多室草苔虫 Bugula neritina" width="100%" />
+      <p><strong>多室草苔虫 <em>Bugula neritina</em></strong> · <code>裸唇纲 · 草苔虫科</code> · <code>新兴模型</code></p>
+      <p>幼虫上的苔藓虫素由共生细菌合成。</p>
+      <p><a href="species/Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bugula-neritina">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/201108_fission_yeast.png/960px-201108_fission_yeast.png" alt="粟酒裂殖酵母 Schizosaccharomyces pombe" width="100%" />
+      <p><strong>粟酒裂殖酵母 <em>Schizosaccharomyces pombe</em></strong> · <code>裂殖酵母纲 · 裂殖酵母科</code> · <code>已解经典</code></p>
+      <p>缺失 Atp12 会缩短时序寿命。</p>
+      <p><a href="species/Fungi/Ascomycota/Schizosaccharomycetes/Schizosaccharomycetales/Schizosaccharomycetaceae/Schizosaccharomyces/Schizosaccharomyces_pombe/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=schizosaccharomyces-pombe">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png/960px-Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png" alt="激烈火球菌 Pyrococcus furiosus" width="100%" />
+      <p><strong>激烈火球菌 <em>Pyrococcus furiosus</em></strong> · <code>热球菌纲 · 热球菌科</code> · <code>已解经典</code></p>
+      <p>超嗜热古菌。</p>
+      <p><a href="species/Archaea/Methanobacteriota/Thermococci/Thermococcales/Thermococcaceae/Pyrococcus/Pyrococcus_furiosus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pyrococcus-furiosus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -962,3 +1040,14 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 美洲鲎 *Limulus polyphemus* | domdomegg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Atlantic horseshoe crab (Limulus polyphemus) (1).jpg](<https://commons.wikimedia.org/wiki/File:Atlantic_horseshoe_crab_(Limulus_polyphemus)_(1).jpg>) |
 | 多头绒泡菌 *Physarum polycephalum* | frankenstoen | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Physarum polycephalum plasmodium.jpg](https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg) |
 | 水稻 *Oryza sativa* | Rison Thumboor | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Asian rice (Oryza sativa) നെല്ല്. (32398084044).jpg](<https://commons.wikimedia.org/wiki/File:Asian_rice_(Oryza_sativa)_നെല്ല്._(32398084044).jpg>) |
+| 仿刺参 *Apostichopus japonicus* | Fumikas Sagisavas | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Dalian sea cucumber.jpg](https://commons.wikimedia.org/wiki/File:Dalian_sea_cucumber.jpg) |
+| 利氏菊海鞘 *Botrylloides leachii* | Liza Gross | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Botrylloidesleachi.jpg](https://commons.wikimedia.org/wiki/File:Botrylloidesleachi.jpg) |
+| 刚地弓形虫 *Toxoplasma gondii* | Michael Wunderli | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Toxoplasma gondii (14215776670).jpg](<https://commons.wikimedia.org/wiki/File:Toxoplasma_gondii_(14215776670).jpg>) |
+| 蓝氏贾第鞭毛虫 *Giardia intestinalis* | CDC / Mahmud Tari | Public domain | [File:Giardia lamblia SEM 8698 lores.jpg](https://commons.wikimedia.org/wiki/File:Giardia_lamblia_SEM_8698_lores.jpg) |
+| 溶组织内阿米巴 *Entamoeba histolytica* | CDC / Dr. George Healy | Public domain | [File:Entamoeba histolytica 01.jpg](https://commons.wikimedia.org/wiki/File:Entamoeba_histolytica_01.jpg) |
+| 火炬松 *Pinus taeda* | Chris M Morris | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Loblolly Pine (5746273275).jpg](<https://commons.wikimedia.org/wiki/File:Loblolly_Pine_(5746273275).jpg>) |
+| 加州海兔 *Aplysia californica* | Jerry Kirkhart | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Aplysia californica, dorsal.jpg](<https://commons.wikimedia.org/wiki/File:Aplysia_californica,_dorsal.jpg>) |
+| 长牡蛎 *Crassostrea gigas* | Auckland Museum | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Crassostrea gigas (Pacific oyster; Tio) (48740321902).jpg](<https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_(Pacific_oyster;_Tio)_(48740321902).jpg>) |
+| 多室草苔虫 *Bugula neritina* | Alison M. Fortunato | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Bugula neritina (YPM IZ 088150).jpeg](<https://commons.wikimedia.org/wiki/File:Bugula_neritina_(YPM_IZ_088150).jpeg>) |
+| 粟酒裂殖酵母 *Schizosaccharomyces pombe* | Database Center for Life Science (DBCLS) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:201108 fission yeast.png](https://commons.wikimedia.org/wiki/File:201108_fission_yeast.png) |
+| 激烈火球菌 *Pyrococcus furiosus* | Servé Kengen | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png](https://commons.wikimedia.org/wiki/File:Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png) |
