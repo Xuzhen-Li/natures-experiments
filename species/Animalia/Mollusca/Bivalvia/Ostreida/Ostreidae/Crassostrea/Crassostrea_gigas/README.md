@@ -18,7 +18,7 @@
 | 属 Genus | `Crassostrea` |
 | 种 Species | `Crassostrea gigas` |
 
-> **分类路径**：`Animalia > Mollusca > Bivalvia > Ostreida > Ostreidae > Crassostrea > Crassostrea gigas`（OneZoom 节点 OTT `987409`）。本页学名用文献中的 Crassostrea gigas。GBIF Backbone 将 Crassostrea gigas 记为 SYNONYM，接受名为 Magallana gigas，路径为 Animalia / Mollusca / Bivalvia / Ostreida / Ostreidae。中文名「长牡蛎」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Mollusca > Bivalvia > Ostreida > Ostreidae > Crassostrea > Crassostrea gigas`（OneZoom 节点 OTT `987409`）。本页学名用文献中的 Crassostrea gigas。GBIF Backbone 将 Crassostrea gigas 记为 SYNONYM，接受名为 Magallana gigas，路径为 Animalia / Mollusca / Bivalvia / Ostreida / Ostreidae。中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Crassostrea_gigas_%28Pacific_oyster%3B_Tio%29_%2848740321902%29.jpg/960px-Crassostrea_gigas_%28Pacific_oyster%3B_Tio%29_%2848740321902%29.jpg" alt="长牡蛎 Crassostrea gigas" width="100%" />
@@ -96,7 +96,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
 
 ### 4. 待核实事项
 
-- 中文名「长牡蛎」是否为通用译名 `[待确认]`。
+- 中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
 - GBIF 接受名是 Magallana gigas，本页沿用文献名 Crassostrea gigas。
 - 物种精确起源年代 `[待确认]`。
 
@@ -315,7 +315,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
     }
   ],
   "pending_notes": [
-    "中文名「长牡蛎」是否为通用译名 `[待确认]`。",
+    "中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。",
     "GBIF 接受名是 Magallana gigas，本页沿用文献名 Crassostrea gigas。",
     "物种精确起源年代 `[待确认]`。"
   ]

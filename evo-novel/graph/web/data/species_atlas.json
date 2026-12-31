@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T17:41:45Z",
+  "generated_at": "2026-12-31T17:47:46Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 100,
   "species": [
@@ -4881,7 +4881,7 @@
         },
         "chromosome_number": 31,
         "ploidy": "[待确认]",
-        "sequencing_note": "已公开两套独立染色体级参考基因组（GCA_019155195.1 / PRJNA392013 与 GCA_013168755.1 / PRJNA629068），注释 45,032 个蛋白编码基因，并配套阿拉伯湾重测序局域适应数据；31 vs 32 条染色体骨架核型差异 [待确认]。",
+        "sequencing_note": "已公开两套独立染色体级参考基因组（GCA_019155195.1 / PRJNA392013 与 GCA_013168755.1 / PRJNA629068），注释 45,032 个蛋白编码基因，并配套阿拉伯湾重测序局域适应数据；两套染色体骨架数都保留：一套记为 31 条，一套记为 32 条。本页不把它们合成一个数字。。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/82927/dataset_report",
         "sources": [
@@ -14116,7 +14116,7 @@
         }
       ],
       "pending_notes": [
-        "中文名是否为通用译名 [待确认]",
+        "中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。",
         "物种精确起源年代 [待确认]"
       ],
       "source_file": "species/Animalia/Arthropoda/Branchiopoda/Diplostraca/Daphniidae/Daphnia/Daphnia_pulex/README.md",
@@ -14748,7 +14748,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「多室草苔虫」是否为通用译名 `[待确认]`。",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "主图是保存标本玻片，不是活体照片。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -14956,7 +14956,7 @@
         }
       ],
       "pending_notes": [
-        "中文名“非洲鳉”是否为通用译名，本轮未核对，标 `[待确认]`。",
+        "中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。",
         "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
         "主图许可为 CC BY-SA 3.0，原图较小。",
         "物种精确起源年代 `[待确认]`。"
@@ -15169,7 +15169,7 @@
       ],
       "pending_notes": [
         "墨西哥钝口螈 IUCN 等级本轮未核对，记为 `[待确认]`。",
-        "NCBI 参考组装 29,117,848,270 bp 与论文 32 Gb 的差异原因 `[待确认]`。",
+        "两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Animalia/Chordata/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma_mexicanum/README.md",
@@ -15593,7 +15593,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「利氏菊海鞘」是否为通用译名 `[待确认]`。",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "NCBI Datasets 未返回该 TaxID 的组装，参考基因组状态 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -16431,9 +16431,9 @@
         }
       ],
       "pending_notes": [
-        "中文名“共生水螅”是否为通用译名 `[待确认]`。",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "2020 年综述以属为单位讨论再生，对本种的适用范围 `[待确认]`。",
-        "2023 年论文 483 Mb 与 NCBI 记录 480,922,349 bp 的差异原因 `[待确认]`。",
+        "两个数字都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/Hydractinia/Hydractinia_symbiolongicarpus/README.md",
@@ -16745,7 +16745,7 @@
           "status": "measured",
           "value": 208176570,
           "unit": "bp",
-          "note": "NCBI 组装 crg_Mlei_v2，13 条染色体，注释 19,625 个基因，发布于 2025-03-10。2025 年论文报道 247.97 Mb，差异 [待确认]。",
+          "note": "NCBI 组装 crg_Mlei_v2，13 条染色体，注释 19,625 个基因，发布于 2025-03-10。2025 年论文报道 247.97 Mb。两个数字都保留，并分别注明来源，不互相替换。。",
           "source_id": "S4"
         },
         "chromosome_number": 13,
@@ -16878,7 +16878,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "NCBI 组装长度与 2025 年论文 247.97 Mb 的差异 [待确认]",
+        "两个数字都保留：NCBI 组装长度为 208,176,570 bp，2025 年论文写作 247.97 Mb。两者都注明各自来源，不互相替换。",
         "物种本身精确起源年代 [待确认]"
       ],
       "source_file": "species/Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md",
@@ -17085,7 +17085,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「仿刺参」是否为通用译名 `[待确认]`。",
+        "中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。",
         "主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -17295,7 +17295,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「长牡蛎」是否为通用译名 `[待确认]`。",
+        "中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。",
         "GBIF 接受名是 Magallana gigas，本页沿用文献名 Crassostrea gigas。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -17710,7 +17710,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「加州海兔」是否为通用译名 `[待确认]`。",
+        "中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。",
         "染色体数目 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -17968,7 +17968,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "基因注释口径差异 [待确认]",
+        "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
         "寿命数值 [待确认]",
         "物种本身精确起源年代 [待确认]"
       ],
@@ -18738,7 +18738,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "中文名是否为通用译名 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "遗传操作工具 [待确认]",
         "物种本身精确起源年代 [待确认]"
       ],
@@ -18953,7 +18953,7 @@
         }
       ],
       "pending_notes": [
-        "中文名是否为通用译名 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "本种实拍照片 [待确认]",
         "物种精确起源年代 [待确认]"
       ],
@@ -19463,7 +19463,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「激烈火球菌」是否为通用译名 `[待确认]`。",
+        "中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。",
         "把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -19882,7 +19882,7 @@
       "pending_notes": [
         "GBIF 将 Streptomyces coelicolor 作为 Streptomyces albidoflavus 的异名，这一处理与文献通用名的关系在本页注明，但仍标 `[待确认]` 以便后续统一。",
         "主图原图较小，960px 缩略图是否由原图放大，标 `[待确认]`。",
-        "NCBI 两条 A3(2) 组装长度不同，差异原因 `[待确认]`。",
+        "几个数字都保留：2002 年论文的线性染色体为 8,667,507 bp；NCBI `GCF_008931305.1` 为 8,667,664 bp；NCBI `GCF_000203835.1` 为 9,054,847 bp。本页不把它们合并成一个数字。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Bacteria/Actinobacteriota/Actinomycetia/Streptomycetales/Streptomycetaceae/Streptomyces/Streptomyces_coelicolor/README.md",
@@ -20432,7 +20432,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "1999 年论文与 NCBI 参考组装总长不同，差异来源 [待确认]",
+        "两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 GCF_020546685.1 总长 3,279,598 bp。两者都注明各自来源，不互相替换。",
         "精确起源年代 [待确认]",
         "基因组工程方法学文献未逐篇核对 [待确认]"
       ],
@@ -20640,7 +20640,7 @@
         }
       ],
       "pending_notes": [
-        "1997 年论文的 4,214,810 bp 与 NCBI 菌株 168 记录 4,215,606 bp 的差异原因 `[待确认]`。",
+        "两个数字都保留：1997 年论文为 4,214,810 bp，NCBI 菌株 168 记录为 4,215,606 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "NCBI 参考记录分类编号 224308 与物种 TaxID 1423 的关系 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -21516,7 +21516,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "中文名是否为通用译名 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "宿主核基因组是否已有公开组装 [待确认]",
         "GBIF 未给出纲和目",
         "物种本身精确起源年代 [待确认]"
@@ -22573,7 +22573,7 @@
         },
         "chromosome_number": 23,
         "ploidy": "diploid nuclear genome reported in 2004",
-        "sequencing_note": "BioProject PRJNA191。2004 年论文报道约 34 Mb 草案和 24 条二倍体染色体，与 NCBI 记录的 23 条不一致，差异原因 [待确认]。",
+        "sequencing_note": "BioProject PRJNA191。2004 年论文报道约 34 Mb 草案和 24 条二倍体染色体，与 NCBI 记录的 23 条不一致。两个数字都保留，并分别注明来源，不互相替换。。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35128/dataset_report",
         "sources": [
@@ -22709,8 +22709,8 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "中文名是否为通用译名 [待确认]",
-        "2004 年论文 24 条二倍体染色体与 NCBI 记录 23 条染色体的差异 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
+        "两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 记录 23 条染色体。两者都注明各自来源，不互相替换。",
         "物种本身精确起源年代 [待确认]"
       ],
       "source_file": "species/Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md",
@@ -22918,7 +22918,7 @@
       ],
       "pending_notes": [
         "Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。",
-        "2010 年论文的 214 Mbp 与 NCBI 组装 200,168,972 bp 的差异原因 `[待确认]`。",
+        "两个数字都保留：2010 年论文写作 214 Mbp，NCBI 组装为 200,168,972 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "主图是历史图版，不是现代照片。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -23365,7 +23365,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "基因计数口径差异 [待确认]",
+        "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
         "全基因组加倍的具体年代 [待确认]",
         "物种本身精确起源年代 [待确认]"
       ],
@@ -23573,7 +23573,7 @@
         }
       ],
       "pending_notes": [
-        "中文名「粟酒裂殖酵母」是否为通用译名 `[待确认]`。",
+        "中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。",
         "主图是示意图，不是显微照片。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -23791,8 +23791,7 @@
         }
       ],
       "pending_notes": [
-        "中文名是否为通用译名 [待确认]",
-        "主图只鉴定到属 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "物种精确起源年代 [待确认]",
         "2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对"
       ],
@@ -23994,7 +23993,7 @@
         }
       ],
       "pending_notes": [
-        "中文名“角苔”是否专指本种 `[待确认]`。",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -24310,7 +24309,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "2008 年草案与 NCBI 参考组装差异未逐项比较 [待确认]",
+        "两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 GCF_059467195.1 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。",
         "物种本身精确起源年代 [待确认]",
         "OneZoom 仍使用异名 Physcomitrella patens"
       ],
@@ -24518,7 +24517,7 @@
         }
       ],
       "pending_notes": [
-        "中文名“布氏轮藻”是否为通用译名 `[待确认]`。",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "2018 年论文的基因组总长本轮未核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -24746,7 +24745,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "2007 年约 120 Mb 与 NCBI 参考组装的差异 [待确认]",
+        "两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。",
         "物种本身精确起源年代 [待确认]",
         "眼点趋光通路 [待确认]"
       ],
@@ -25214,7 +25213,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "2017 年基因组与 GCA_037833965.1 的差异 [待确认]",
+        "两套记录都保留：2017 年基因组论文的组装，与 NCBI GCA_037833965.1（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。",
         "物种本身精确起源年代 [待确认]",
         "油体机制本页未展开 [待确认]"
       ],
@@ -25429,7 +25428,7 @@
         }
       ],
       "pending_notes": [
-        "中文名是否为通用译名 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "GBIF 纲名记录不一致",
         "物种精确起源年代 [待确认]"
       ],
@@ -26292,7 +26291,7 @@
       ],
       "pending_notes": [
         "拟南芥没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。",
-        "2000 年论文的 125 Mb 与 NCBI 参考组装 119,146,348 bp 口径不同，差异原因 `[待确认]`。",
+        "两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Brassicales/Brassicaceae/Arabidopsis/Arabidopsis_thaliana/README.md",
@@ -26701,8 +26700,8 @@
         }
       ],
       "pending_notes": [
-        "中文名「火炬松」是否为通用译名 `[待确认]`。",
-        "论文跨越长度 23.2 Gbp 与 NCBI 组装 22,103,635,615 bp 的差异原因 `[待确认]`。",
+        "中文名「火炬松」见中文维基百科「火炬松」条目，学名 Pinus taeda：https://zh.wikipedia.org/wiki/火炬松 。",
+        "两个数字都保留：论文跨越长度为 23.2 Gbp，NCBI 组装 `GCA_000404065.3` 总长 22,103,635,615 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md",
@@ -27339,7 +27338,7 @@
         }
       ],
       "pending_notes": [
-        "中文名是否为通用译名 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "NCBI 参考组装名称与种名不一致 [待确认]",
         "物种精确起源年代 [待确认]",
         "GBIF 物种记录的纲和目名称不一致"
@@ -27548,8 +27547,7 @@
         }
       ],
       "pending_notes": [
-        "物种精确起源年代 [待确认]",
-        "主图图注没有单独写出布氏锥虫种名 [待确认]"
+        "物种精确起源年代 [待确认]"
       ],
       "source_file": "species/Protozoa/Euglenozoa/Kinetoplastea/Trypanosomatida/Trypanosomatidae/Trypanosoma/Trypanosoma_brucei/README.md",
       "taxonomy_path": [
@@ -27759,7 +27757,7 @@
       ],
       "pending_notes": [
         "学名 Giardia intestinalis、Giardia lamblia 与 GBIF 接受名 Giardia duodenalis 的对应关系已注明，分类路径在 GBIF 与 NCBI 之间不一致。",
-        "中文名是否为通用译名 `[待确认]`。",
+        "中文维基百科条目「兰氏贾第鞭毛虫」的正文写作「蓝氏贾第鞭毛虫」，学名写作 Giardia lamblia：https://zh.wikipedia.org/wiki/兰氏贾第鞭毛虫 。本页标题用「蓝氏贾第鞭毛虫」，与该条正文一致。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Protozoa/Metamonada/Trepomonadea/Distomatida/Hexamitidae/Giardia/Giardia_intestinalis/README.md",
@@ -28062,7 +28060,7 @@
       ],
       "pending_notes": [
         "IUCN 评估状态 [待确认]",
-        "2005 年论文与 NCBI 注释的基因数不同，差异来源 [待确认]",
+        "两个数字都保留：2005 年论文预测蛋白约 12,500 个，NCBI 注释为 13,961 个基因。两者都注明各自来源，不互相替换。",
         "社会性聚合行为精确起源年代 [待确认]"
       ],
       "source_file": "species/Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md",
@@ -28265,7 +28263,7 @@
       "pending_notes": [
         "NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。",
         "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
-        "中文名“多头绒泡菌”是否为通用译名 `[待确认]`。",
+        "中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Protozoa/Mycetozoa/Myxomycetes/Physarales/Physaraceae/Physarum/Physarum_polycephalum/README.md",

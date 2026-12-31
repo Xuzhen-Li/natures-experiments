@@ -18,7 +18,7 @@
 | 属 Genus | `Salpingoeca` |
 | 种 Species | `Salpingoeca rosetta` |
 
-> **分类路径**：`Protozoa > Choanozoa > Choanoflagellatea > Choanoflagellida > Salpingoecidae > Salpingoeca > Salpingoeca rosetta`（OneZoom 节点 OTT `1002450`）。GBIF 对这个种名有不止一条记录。本页采用 usageKey 165596636，纲为 Choanoflagellatea，目为 Choanoflagellida。另有记录把纲写作 Choanoflagellata、目写作 Craspedida。界和门按 GBIF 属级匹配记为 Protozoa 和 Choanozoa。中文名是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Protozoa > Choanozoa > Choanoflagellatea > Choanoflagellida > Salpingoecidae > Salpingoeca > Salpingoeca rosetta`（OneZoom 节点 OTT `1002450`）。GBIF 对这个种名有不止一条记录。本页采用 usageKey 165596636，纲为 Choanoflagellatea，目为 Choanoflagellida。另有记录把纲写作 Choanoflagellata、目写作 Craspedida。界和门按 GBIF 属级匹配记为 Protozoa 和 Choanozoa。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Salpingoeca_rosetta_Colonia_roseta.jpg/960px-Salpingoeca_rosetta_Colonia_roseta.jpg" alt="玫瑰领鞭毛虫 Salpingoeca rosetta 的细胞形态" width="100%" />
@@ -88,7 +88,7 @@ NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongi
 
 ### 4. 待核实事项
 
-- 中文名是否为通用译名 [待确认]
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - NCBI 参考组装名称与种名不一致 [待确认]
 - 物种精确起源年代 [待确认]
 - GBIF 物种记录的纲和目名称不一致
@@ -328,7 +328,7 @@ NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongi
     }
   ],
   "pending_notes": [
-    "中文名是否为通用译名 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "NCBI 参考组装名称与种名不一致 [待确认]",
     "物种精确起源年代 [待确认]",
     "GBIF 物种记录的纲和目名称不一致"

@@ -18,7 +18,7 @@
 | 属 Genus | `Adineta` |
 | 种 Species | `Adineta vaga` |
 
-> **分类路径**：`Animalia > Rotifera > Eurotatoria > Bdelloidea > Adinetidae > Adineta > Adineta vaga`（OneZoom 节点 OTT `681215`）。GBIF Backbone 路径为 Animalia / Rotifera / Eurotatoria / Bdelloidea / Adinetidae。中文名是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Rotifera > Eurotatoria > Bdelloidea > Adinetidae > Adineta > Adineta vaga`（OneZoom 节点 OTT `681215`）。GBIF Backbone 路径为 Animalia / Rotifera / Eurotatoria / Bdelloidea / Adinetidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 本种实拍照片本轮未在 Wikimedia Commons 找到可确认到种的文件，标 `[待确认]`。
 
@@ -83,7 +83,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 
 ### 4. 待核实事项
 
-- 中文名是否为通用译名 [待确认]
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 本种实拍照片 [待确认]
 - 物种精确起源年代 [待确认]
 
@@ -306,7 +306,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
     }
   ],
   "pending_notes": [
-    "中文名是否为通用译名 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "本种实拍照片 [待确认]",
     "物种精确起源年代 [待确认]"
   ]

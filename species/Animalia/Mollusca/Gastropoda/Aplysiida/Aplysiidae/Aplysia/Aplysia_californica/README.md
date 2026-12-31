@@ -18,7 +18,7 @@
 | 属 Genus | `Aplysia` |
 | 种 Species | `Aplysia californica` |
 
-> **分类路径**：`Animalia > Mollusca > Gastropoda > Aplysiida > Aplysiidae > Aplysia > Aplysia californica`（OneZoom 节点 OTT `51009`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Aplysiida / Aplysiidae。中文名「加州海兔」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Mollusca > Gastropoda > Aplysiida > Aplysiidae > Aplysia > Aplysia californica`（OneZoom 节点 OTT `51009`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Aplysiida / Aplysiidae。中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Aplysia_californica%2C_dorsal.jpg/960px-Aplysia_californica%2C_dorsal.jpg" alt="加州海兔 Aplysia californica" width="100%" />
@@ -94,7 +94,7 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
 
 ### 4. 待核实事项
 
-- 中文名「加州海兔」是否为通用译名 `[待确认]`。
+- 中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
 - 染色体数目 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -311,7 +311,7 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
     }
   ],
   "pending_notes": [
-    "中文名「加州海兔」是否为通用译名 `[待确认]`。",
+    "中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。",
     "染色体数目 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

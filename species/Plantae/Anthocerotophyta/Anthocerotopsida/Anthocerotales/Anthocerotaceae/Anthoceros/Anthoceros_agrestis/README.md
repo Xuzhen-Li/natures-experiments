@@ -18,7 +18,7 @@
 | 属 Genus | `Anthoceros` |
 | 种 Species | `Anthoceros agrestis` |
 
-> **分类路径**：`Plantae > Anthocerotophyta > Anthocerotopsida > Anthocerotales > Anthocerotaceae > Anthoceros > Anthoceros agrestis`（OneZoom 节点 OTT `199300`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae。中文名“角苔”是类群名，是否专指本种，标 `[待确认]`。
+> **分类路径**：`Plantae > Anthocerotophyta > Anthocerotopsida > Anthocerotales > Anthocerotaceae > Anthoceros > Anthoceros agrestis`（OneZoom 节点 OTT `199300`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG/960px-Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG" alt="角苔 Anthoceros agrestis" width="100%" />
@@ -94,7 +94,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
 
 ### 4. 待核实事项
 
-- 中文名“角苔”是否专指本种 `[待确认]`。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -304,7 +304,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
     }
   ],
   "pending_notes": [
-    "中文名“角苔”是否专指本种 `[待确认]`。",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

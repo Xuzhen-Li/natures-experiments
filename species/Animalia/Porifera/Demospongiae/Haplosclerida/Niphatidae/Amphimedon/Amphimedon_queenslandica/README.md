@@ -18,7 +18,7 @@
 | 属 Genus | `Amphimedon` |
 | 种 Species | `Amphimedon queenslandica` |
 
-> **分类路径**：`Animalia > Porifera > Demospongiae > Haplosclerida > Niphatidae > Amphimedon > Amphimedon queenslandica`（OneZoom 生命树叶节点 OTT `707499`；本库首份海绵深度档案）。中文名「昆士兰海绵」的通用程度本页未核对，标 `[待确认]`。
+> **分类路径**：`Animalia > Porifera > Demospongiae > Haplosclerida > Niphatidae > Amphimedon > Amphimedon queenslandica`（OneZoom 生命树叶节点 OTT `707499`；本库首份海绵深度档案）。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Amphimedon_queenslandica_adult.png/960px-Amphimedon_queenslandica_adult.png" alt="昆士兰海绵 Amphimedon queenslandica 成体" width="100%" />
@@ -104,7 +104,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000090795.2`（`v1.1`），组装
 ### 4. 待核实事项
 
 - 该物种没有可引用的 IUCN 评估，状态记为 `[待确认]`。
-- 中文名是否为通用译名 `[待确认]`。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 实验室遗传操作工具 `[待确认]`。
 - 物种本身的精确起源年代 `[待确认]`。
 
@@ -344,7 +344,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000090795.2`（`v1.1`），组装
   ],
   "pending_notes": [
     "IUCN 评估状态 [待确认]",
-    "中文名是否为通用译名 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "遗传操作工具 [待确认]",
     "物种本身精确起源年代 [待确认]"
   ]

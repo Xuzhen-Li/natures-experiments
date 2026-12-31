@@ -18,7 +18,7 @@
 | 属 Genus | `Paulinella` |
 | 种 Species | `Paulinella chromatophora` |
 
-> **分类路径**：`Chromista > Cercozoa > Imbricatea > Euglyphida > Paulinellideae > Paulinella > Paulinella chromatophora`（OneZoom 生命树叶节点 OTT `247676`）。GBIF Backbone 在门和科之间没有给出纲和目；这里的纲 `Imbricatea` 和目 `Euglyphida` 取自 NCBI Taxonomy。GBIF 的科名是 `Paulinellideae`，NCBI 写作 `Paulinellidae`。中文名「着色泡林虫」的通用程度本页未核对，标 `[待确认]`。
+> **分类路径**：`Chromista > Cercozoa > Imbricatea > Euglyphida > Paulinellideae > Paulinella > Paulinella chromatophora`（OneZoom 生命树叶节点 OTT `247676`）。GBIF Backbone 在门和科之间没有给出纲和目；这里的纲 `Imbricatea` 和目 `Euglyphida` 取自 NCBI Taxonomy。GBIF 的科名是 `Paulinellideae`，NCBI 写作 `Paulinellidae`。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Paulinella-chromatophora-fig1ab.jpg/960px-Paulinella-chromatophora-fig1ab.jpg" alt="着色泡林虫 Paulinella chromatophora 光学显微照片" width="100%" />
@@ -106,7 +106,7 @@ Lhee 等（2019）把这次内共生放在约 9000 万到 1.4 亿年前，并与
 ### 4. 待核实事项
 
 - 该物种没有可引用的 IUCN 评估，状态记为 `[待确认]`。
-- 中文名是否为通用译名 `[待确认]`。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 宿主核基因组是否已有公开组装 `[待确认]`。
 - GBIF 未给出纲和目，本页采用 NCBI Taxonomy 的 `Imbricatea` 和 `Euglyphida`。
 - 物种本身的精确起源年代 `[待确认]`。
@@ -360,7 +360,7 @@ Lhee 等（2019）把这次内共生放在约 9000 万到 1.4 亿年前，并与
   ],
   "pending_notes": [
     "IUCN 评估状态 [待确认]",
-    "中文名是否为通用译名 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "宿主核基因组是否已有公开组装 [待确认]",
     "GBIF 未给出纲和目",
     "物种本身精确起源年代 [待确认]"

@@ -18,7 +18,7 @@
 | 属 Genus | `Schizosaccharomyces` |
 | 种 Species | `Schizosaccharomyces pombe` |
 
-> **分类路径**：`Fungi > Ascomycota > Schizosaccharomycetes > Schizosaccharomycetales > Schizosaccharomycetaceae > Schizosaccharomyces > Schizosaccharomyces pombe`（OneZoom 节点 OTT `990004`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Fungi / Ascomycota / Schizosaccharomycetes / Schizosaccharomycetales / Schizosaccharomycetaceae。中文名「粟酒裂殖酵母」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Fungi > Ascomycota > Schizosaccharomycetes > Schizosaccharomycetales > Schizosaccharomycetaceae > Schizosaccharomyces > Schizosaccharomyces pombe`（OneZoom 节点 OTT `990004`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Fungi / Ascomycota / Schizosaccharomycetes / Schizosaccharomycetales / Schizosaccharomycetaceae。中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/201108_fission_yeast.png/960px-201108_fission_yeast.png" alt="粟酒裂殖酵母 Schizosaccharomyces pombe" width="100%" />
@@ -96,7 +96,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
 
 ### 4. 待核实事项
 
-- 中文名「粟酒裂殖酵母」是否为通用译名 `[待确认]`。
+- 中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。
 - 主图是示意图，不是显微照片。
 - 物种精确起源年代 `[待确认]`。
 
@@ -313,7 +313,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
     }
   ],
   "pending_notes": [
-    "中文名「粟酒裂殖酵母」是否为通用译名 `[待确认]`。",
+    "中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。",
     "主图是示意图，不是显微照片。",
     "物种精确起源年代 `[待确认]`。"
   ]

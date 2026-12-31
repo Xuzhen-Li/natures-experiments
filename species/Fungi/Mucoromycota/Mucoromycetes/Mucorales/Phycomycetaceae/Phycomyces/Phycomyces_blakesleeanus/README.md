@@ -18,12 +18,12 @@
 | 属 Genus | `Phycomyces` |
 | 种 Species | `Phycomyces blakesleeanus` |
 
-> **分类路径**：`Fungi > Mucoromycota > Mucoromycetes > Mucorales > Phycomycetaceae > Phycomyces > Phycomyces blakesleeanus`（OneZoom 节点 OTT `735973`）。GBIF Backbone 路径为 Fungi / Mucoromycota / Mucoromycetes / Mucorales / Phycomycetaceae。中文名是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Fungi > Mucoromycota > Mucoromycetes > Mucorales > Phycomycetaceae > Phycomyces > Phycomyces blakesleeanus`（OneZoom 节点 OTT `735973`）。GBIF Backbone 路径为 Fungi / Mucoromycota / Mucoromycetes / Mucorales / Phycomycetaceae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Phycomyces_fungus.jpg/960px-Phycomyces_fungus.jpg" alt="须霉属真菌" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Phycomyces_blakesleeanus1.jpg/960px-Phycomyces_blakesleeanus1.jpg" alt="布拉克须霉 Phycomyces blakesleeanus" width="100%" />
 </p>
-<p align="center"><sub>须霉属（Phycomyces）真菌。文件说明只写到属，没有单独确认到布拉克须霉。作者：JaxSail，许可协议：CC0。</sub></p>
+<p align="center"><sub>Phycomyces blakesleeanus 的有丝分裂孢子囊。文件说明写出了种名。摄影：Nhu Nguyen，许可协议：CC BY-SA 3.0。</sub></p>
 
 ---
 
@@ -88,8 +88,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 
 ### 4. 待核实事项
 
-- 中文名是否为通用译名 [待确认]
-- 主图只鉴定到属 [待确认]
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 物种精确起源年代 [待确认]
 - 2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对
 
@@ -105,7 +104,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 
 ### 图片版权与署名
 
-- 主图：[File:Phycomyces_fungus.jpg](https://commons.wikimedia.org/wiki/File:Phycomyces_fungus.jpg)。须霉属（Phycomyces）真菌。文件说明只写到属，没有单独确认到布拉克须霉。作者：JaxSail，许可协议：CC0。
+- 主图：[File:Phycomyces blakesleeanus1.jpg](https://commons.wikimedia.org/wiki/File:Phycomyces_blakesleeanus1.jpg)。Phycomyces blakesleeanus 的有丝分裂孢子囊。文件说明写出了种名。摄影：Nhu Nguyen，许可协议：CC BY-SA 3.0。
 
 ---
 
@@ -315,9 +314,8 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
     }
   ],
   "pending_notes": [
-    "中文名是否为通用译名 [待确认]",
-    "主图只鉴定到属 [待确认]",
-    "物种精确起源年代 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
+        "物种精确起源年代 [待确认]",
     "2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对"
   ]
 }
