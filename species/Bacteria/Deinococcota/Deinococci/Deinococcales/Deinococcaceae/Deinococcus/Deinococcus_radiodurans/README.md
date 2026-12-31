@@ -73,8 +73,8 @@
 ```mermaid
 graph LR
   A["焦点种 · 耐辐射奇球菌<br/>Deinococcus radiodurans (OTT 563955)<br/>耐辐射 · 耐干燥 · 多拷贝基因组"]
-  B["近缘对照 · 沙漠奇球菌<br/>Deinococcus deserti (OTT 291509)<br/>同属耐辐射种 · 适合比较抗逆基因组合"]
-  C["近缘阴性对照 · 大肠杆菌<br/>Escherichia coli (OTT 474506)<br/>辐射敏感细菌 · 细胞内铁高锰低"]
+  B["近缘对照 · 嗜热奇球菌<br/>Deinococcus geothermalis (OTT 744354)<br/>同属奇球菌 · 适合比较抗逆基因组合"]
+  C["近缘阴性对照 · 肠道沙门氏菌<br/>Salmonella enterica (OTT 338023)<br/>常用实验细菌 · 作为辐射敏感基线"]
   D["远缘对照 · 横纲水熊虫<br/>Ramazzottius varieornatus (OTT 320817)<br/>动物中的耐辐射与耐干燥代表"]
   A ---|同属抗逆比较| B
   A ---|辐射敏感基线| C
@@ -84,8 +84,8 @@ graph LR
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
 | 焦点种 | **耐辐射奇球菌** *Deinococcus radiodurans* | `563955` | 抗电离辐射与耐干燥的经典细菌，基因组多拷贝，锰依赖的蛋白质保护 |
-| 近缘对照 | **沙漠奇球菌** *Deinococcus deserti* | `291509` | 同属的耐辐射物种，适合比较奇球菌属内部抗逆基因组合的异同 |
-| 近缘阴性对照 | **大肠杆菌** *Escherichia coli* | `474506` | 常用的辐射敏感细菌，作为修复能力与锰铁比例的基线 |
+| 近缘对照 | **嗜热奇球菌** *Deinococcus geothermalis* | `744354` | 同属物种，适合比较奇球菌属内部抗逆基因组合的异同。沙漠奇球菌 *Deinococcus deserti* 在 OneZoom 公开接口中没有可定位节点，因此改用同属且可定位的本种 |
+| 近缘阴性对照 | **肠道沙门氏菌** *Salmonella enterica* | `338023` | 常用实验细菌，作为辐射敏感基线。大肠杆菌 *Escherichia coli* 在 OneZoom 公开接口中没有可定位节点，因此改用可定位的本种 |
 | 远缘对照 | **横纲水熊虫** *Ramazzottius varieornatus* | `320817` | 动物中兼具耐辐射与耐干燥能力的代表，本库已有档案，可跨域比较 DNA 与蛋白质保护策略 |
 
 ---
@@ -290,10 +290,10 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
   },
   "close_negative_controls": [
     {
-      "sci_name": "Deinococcus deserti",
-      "common_zh": "沙漠奇球菌",
-      "oz_ott": 291509,
-      "oz_name": "Deinococcus deserti",
+      "sci_name": "Deinococcus geothermalis",
+      "common_zh": "嗜热奇球菌",
+      "oz_ott": 744354,
+      "oz_name": "Deinococcus geothermalis",
       "oz_rank": "species",
       "oz_note": null,
       "relationship_zh": "同属耐辐射物种。",
@@ -304,10 +304,10 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
       "why_close_zh": "同属对照。"
     },
     {
-      "sci_name": "Escherichia coli",
-      "common_zh": "大肠杆菌",
-      "oz_ott": 474506,
-      "oz_name": "Escherichia coli",
+      "sci_name": "Salmonella enterica",
+      "common_zh": "肠道沙门氏菌",
+      "oz_ott": 338023,
+      "oz_name": "Salmonella enterica",
       "oz_rank": "species",
       "oz_note": null,
       "relationship_zh": "常用的辐射敏感细菌。",
@@ -378,7 +378,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
       "puzzle_id": "deinococcus-mechanism-weights",
       "question_zh": "[推测] 锰复合物保护蛋白质、限制断片扩散和多拷贝模板，各自对存活的贡献有多大？",
       "why_tractable_zh": "在野生型和锰摄取缺陷株中同时测量蛋白质氧化、双链断裂和修复完成时间。",
-      "negative_ott": 474506,
+      "negative_ott": 338023,
       "convergent_ott": 320817,
       "problem_tags": [
         "desiccation_tolerance"
@@ -388,7 +388,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
       "puzzle_id": "deinococcus-desiccation-origin",
       "question_zh": "[推测] 耐辐射是否由耐干燥选择而来？",
       "why_tractable_zh": "比较奇球菌属内不同耐干燥能力的物种在干燥和辐照下的修复基因表达。",
-      "negative_ott": 291509,
+      "negative_ott": 744354,
       "convergent_ott": 320817,
       "problem_tags": [
         "desiccation_tolerance",
