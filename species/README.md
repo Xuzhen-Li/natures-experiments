@@ -9,6 +9,11 @@
 
 - [Animalia](Animalia/)
   - [Annelida](Animalia/Annelida/)
+    - [Clitellata](Animalia/Annelida/Clitellata/)
+      - [Arhynchobdellida](Animalia/Annelida/Clitellata/Arhynchobdellida/)
+        - [Hirudinidae](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/)
+          - [Hirudo](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/)
+            - [Hirudo medicinalis](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md)
     - [Polychaeta](Animalia/Annelida/Polychaeta/)
       - [Phyllodocida](Animalia/Annelida/Polychaeta/Phyllodocida/)
         - [Nereididae](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/)
@@ -29,6 +34,11 @@
         - [Linotaeniidae](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/)
           - [Strigamia](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/)
             - [Strigamia maritima](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md)
+    - [Collembola](Animalia/Arthropoda/Collembola/)
+      - [Entomobryomorpha](Animalia/Arthropoda/Collembola/Entomobryomorpha/)
+        - [Isotomidae](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/)
+          - [Folsomia](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/)
+            - [Folsomia candida](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md)
     - [Insecta](Animalia/Arthropoda/Insecta/)
       - [Diptera](Animalia/Arthropoda/Insecta/Diptera/)
         - [Drosophilidae](Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/)
@@ -372,6 +382,12 @@
         - [Deinococcaceae](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/)
           - [Deinococcus](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/)
             - [Deinococcus radiodurans](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md)
+  - [Desulfobacterota](Bacteria/Desulfobacterota/)
+    - [Desulfuromonadia](Bacteria/Desulfobacterota/Desulfuromonadia/)
+      - [Geobacterales](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/)
+        - [Geobacteraceae](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/)
+          - [Geobacter](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/)
+            - [Geobacter sulfurreducens](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md)
   - [Firmicutes](Bacteria/Firmicutes/)
     - [Bacilli](Bacteria/Firmicutes/Bacilli/)
       - [Bacillales](Bacteria/Firmicutes/Bacilli/Bacillales/)
@@ -399,6 +415,12 @@
         - [Vibrionaceae](Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/)
           - [Aliivibrio](Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/)
             - [Aliivibrio fischeri](Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md)
+  - [Spirochaetota](Bacteria/Spirochaetota/)
+    - [Leptospirae](Bacteria/Spirochaetota/Leptospirae/)
+      - [Leptospirales](Bacteria/Spirochaetota/Leptospirae/Leptospirales/)
+        - [Leptospiraceae](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/)
+          - [Leptospira](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/)
+            - [Leptospira interrogans](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md)
   - [Thermotogota](Bacteria/Thermotogota/)
     - [Thermotogae](Bacteria/Thermotogota/Thermotogae/)
       - [Thermotogales](Bacteria/Thermotogota/Thermotogae/Thermotogales/)
@@ -499,6 +521,9 @@
         - [Amanitaceae](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/)
           - [Amanita](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/)
             - [Amanita phalloides](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md)
+        - [Schizophyllaceae](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/)
+          - [Schizophyllum](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/)
+            - [Schizophyllum commune](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md)
     - [Pucciniomycetes](Fungi/Basidiomycota/Pucciniomycetes/)
       - [Pucciniales](Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/)
         - [Pucciniaceae](Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/)
@@ -520,6 +545,12 @@
         - [Spizellomycetaceae](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/)
           - [Spizellomyces](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/)
             - [Spizellomyces punctatus](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md)
+  - [Entomophthoromycota](Fungi/Entomophthoromycota/)
+    - [Entomophthoromycetes](Fungi/Entomophthoromycota/Entomophthoromycetes/)
+      - [Entomophthorales](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/)
+        - [Entomophthoraceae](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/)
+          - [Entomophthora](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/)
+            - [Entomophthora muscae](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md)
   - [Glomeromycota](Fungi/Glomeromycota/)
     - [Glomeromycetes](Fungi/Glomeromycota/Glomeromycetes/)
       - [Glomerales](Fungi/Glomeromycota/Glomeromycetes/Glomerales/)
@@ -756,9 +787,11 @@
 | 埃及果蝠 | *Rousettus aegyptiacus* | 813034 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus) |
 | 羊驼 | *Vicugna pacos* | 906301 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos) |
 | 线纹海马 | *Hippocampus erectus* | 630161 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus) |
+| Hirudo medicinalis | *Hirudo medicinalis* | 954042 | 已解经典 (`classic_solved`) | `secondary_metabolism` | [阅读档案](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hirudo-medicinalis) |
 | Platynereis dumerilii | *Platynereis dumerilii* | 305770 | 已解经典 (`classic_solved`) | `sensory_extreme`, `regeneration` | [阅读档案](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=platynereis-dumerilii) |
 | 蚤状溞 | *Daphnia pulex* | 59086 | 已解经典 (`classic_solved`) | `genome_expansion` | [阅读档案](Animalia/Arthropoda/Branchiopoda/Diplostraca/Daphniidae/Daphnia/Daphnia_pulex/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=daphnia-pulex) |
 | Strigamia maritima | *Strigamia maritima* | 274999 | 已解经典 (`classic_solved`) | `terrestrialization` | [阅读档案](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strigamia-maritima) |
+| Folsomia candida | *Folsomia candida* | 861693 | 已解经典 (`classic_solved`) | `terrestrialization`, `symbiosis` | [阅读档案](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=folsomia-candida) |
 | 黑腹果蝇 | *Drosophila melanogaster* | 505714 | 已解经典 (`classic_solved`) | `appendage_innovation` | [阅读档案](Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/Drosophila/Drosophila_melanogaster/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=drosophila-melanogaster) |
 | 美洲鲎 | *Limulus polyphemus* | 511973 | 已解经典 (`classic_solved`) | `sensory_extreme` | [阅读档案](Animalia/Arthropoda/Merostomata/Xiphosurida/Limulidae/Limulus/Limulus_polyphemus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=limulus-polyphemus) |
 | 鸭嘴海豆芽 | *Lingula anatina* | 1027439 | 已解经典 (`classic_solved`) | `appendage_innovation` | [阅读档案](Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lingula-anatina) |
@@ -800,11 +833,13 @@
 | 多形拟杆菌 | *Bacteroides thetaiotaomicron* | 41294 | 已解经典 (`classic_solved`) | `symbiosis`, `sensory_extreme` | [阅读档案](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bacteroides-thetaiotaomicron) |
 | 原绿球藻 | *Prochlorococcus marinus* | 4646 | 已解经典 (`classic_solved`) | `genome_reduction`, `extreme_metabolism` | [阅读档案](Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=prochlorococcus-marinus) |
 | 耐辐射奇球菌 | *Deinococcus radiodurans* | 563955 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `dormancy` | [阅读档案](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=deinococcus-radiodurans) |
+| Geobacter sulfurreducens | *Geobacter sulfurreducens* | 1089839 | 已解经典 (`classic_solved`) | `extreme_metabolism` | [阅读档案](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=geobacter-sulfurreducens) |
 | 枯草芽孢杆菌 | *Bacillus subtilis* | 1084928 | 已解经典 (`classic_solved`) | `secondary_metabolism` | [阅读档案](Bacteria/Firmicutes/Bacilli/Bacillales/Bacillaceae/Bacillus/Bacillus_subtilis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bacillus-subtilis) |
 | 黄色粘球菌 | *Myxococcus xanthus* | 351447 | 已解经典 (`classic_solved`) | `dormancy` | [阅读档案](Bacteria/Myxococcota/Myxococcia/Myxococcales/Myxococcaceae/Myxococcus/Myxococcus_xanthus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=myxococcus-xanthus) |
 | 隐球出芽菌 | *Gemmata obscuriglobus* | 686207 | 已解经典 (`classic_solved`) | `extreme_metabolism` | [阅读档案](Bacteria/Planctomycetota/Planctomycetia/Gemmatales/Gemmataceae/Gemmata/Gemmata_obscuriglobus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gemmata-obscuriglobus) |
 | 大肠杆菌 | *Escherichia coli* | 756477 | 已解经典 (`classic_solved`) | `extreme_metabolism` | [阅读档案](Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Enterobacteriaceae/Escherichia/Escherichia_coli/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=escherichia-coli) |
 | 费氏弧菌 | *Aliivibrio fischeri* | 79581 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aliivibrio-fischeri) |
+| 肾脏钩端螺旋体 | *Leptospira interrogans* | 979379 | 已解经典 (`classic_solved`) | `sensory_extreme` | [阅读档案](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptospira-interrogans) |
 | 海栖热袍菌 | *Thermotoga maritima* | 1044370 | 已解经典 (`classic_solved`) | `extreme_metabolism` | [阅读档案](Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thermotoga-maritima) |
 | 嗜黏蛋白阿克曼菌 | *Akkermansia muciniphila* | 39156 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=akkermansia-muciniphila) |
 | 着色泡林虫 | *Paulinella chromatophora* | 247676 | 新兴模型 (`emerging_model`) | `symbiosis`, `genome_reduction` | [阅读档案](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paulinella-chromatophora) |
@@ -822,10 +857,12 @@
 | 酿酒酵母 | *Saccharomyces cerevisiae* | 356221 | 已解经典 (`classic_solved`) | `polyploidy` | [阅读档案](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=saccharomyces-cerevisiae) |
 | 粟酒裂殖酵母 | *Schizosaccharomyces pombe* | 990004 | 已解经典 (`classic_solved`) | `longevity` | [阅读档案](Fungi/Ascomycota/Schizosaccharomycetes/Schizosaccharomycetales/Schizosaccharomycetaceae/Schizosaccharomyces/Schizosaccharomyces_pombe/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=schizosaccharomyces-pombe) |
 | Podospora anserina | *Podospora anserina* | 155361 | 已解经典 (`classic_solved`) | `longevity` | [阅读档案](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=podospora-anserina) |
+| 裂褶菌 | *Schizophyllum commune* | 8357 | 已解经典 (`classic_solved`) | `secondary_metabolism` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=schizophyllum-commune) |
 | 禾柄锈菌 | *Puccinia graminis* | 665704 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/Puccinia/Puccinia_graminis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=puccinia-graminis) |
 | 新型隐球菌 | *Cryptococcus neoformans* | 48333 | 已解经典 (`classic_solved`) | `polyploidy` | [阅读档案](Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=cryptococcus-neoformans) |
 | 玉米黑粉菌 | *Ustilago maydis* | 285447 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ustilago-maydis) |
 | Spizellomyces punctatus | *Spizellomyces punctatus* | 708156 | 新兴模型 (`emerging_model`) | `terrestrialization` | [阅读档案](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=spizellomyces-punctatus) |
+| 蝇虫霉 | *Entomophthora muscae* | 167668 | 已解经典 (`classic_solved`) | `genome_expansion` | [阅读档案](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=entomophthora-muscae) |
 | Rhizophagus irregularis | *Rhizophagus irregularis* | 403130 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rhizophagus-irregularis) |
 | 布拉克须霉 | *Phycomyces blakesleeanus* | 735973 | 已解经典 (`classic_solved`) | `sensory_extreme`, `polyploidy` | [阅读档案](Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phycomyces-blakesleeanus) |
 | 角苔 | *Anthoceros agrestis* | 199300 | 新兴模型 (`emerging_model`) | `terrestrialization` | [阅读档案](Plantae/Anthocerotophyta/Anthocerotopsida/Anthocerotales/Anthocerotaceae/Anthoceros/Anthoceros_agrestis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=anthoceros-agrestis) |

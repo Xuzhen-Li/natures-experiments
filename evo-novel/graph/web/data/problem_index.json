@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:32:02Z",
+  "generated_at": "2026-12-31T21:34:21Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -213,6 +213,7 @@
         "crassostrea-gigas",
         "tetrahymena-thermophila",
         "phytophthora-infestans",
+        "entomophthora-muscae",
         "ginkgo-biloba",
         "pinus-taeda",
         "euglena-gracilis",
@@ -227,12 +228,13 @@
         987409,
         180195,
         775725,
+        167668,
         994084,
         1075736,
         1073327,
         494245
       ],
-      "count": 12
+      "count": 13
     },
     {
       "id": "genome_reduction",
@@ -292,6 +294,7 @@
         "thermoplasma-acidophilum",
         "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
+        "geobacter-sulfurreducens",
         "gemmata-obscuriglobus",
         "escherichia-coli",
         "thermotoga-maritima",
@@ -314,13 +317,14 @@
         891210,
         98118,
         4646,
+        1089839,
         686207,
         756477,
         1044370,
         695761,
         753596
       ],
-      "count": 20
+      "count": 21
     },
     {
       "id": "hypoxia_tolerance",
@@ -369,6 +373,7 @@
         "riftia-pachyptila",
         "sapria-himalayana",
         "elysia-chlorotica",
+        "folsomia-candida",
         "bugula-neritina",
         "exaiptasia-diaphana",
         "euprymna-scolopes",
@@ -393,6 +398,7 @@
         954033,
         1053599,
         388568,
+        861693,
         100737,
         135923,
         528814,
@@ -413,7 +419,7 @@
         1002450,
         1073327
       ],
-      "count": 22
+      "count": 23
     },
     {
       "id": "terrestrialization",
@@ -424,6 +430,7 @@
         "neoceratodus-forsteri",
         "avicennia-marina",
         "strigamia-maritima",
+        "folsomia-candida",
         "latimeria-chalumnae",
         "spizellomyces-punctatus",
         "anthoceros-agrestis",
@@ -437,6 +444,7 @@
         773500,
         77591,
         274999,
+        861693,
         773491,
         708156,
         199300,
@@ -446,7 +454,7 @@
         56596,
         799880
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "secondary_metabolism",
@@ -456,12 +464,14 @@
       "species_slugs": [
         "amanita-phalloides",
         "phyllobates-terribilis",
+        "hirudo-medicinalis",
         "bugula-neritina",
         "notospermus-geniculatus",
         "streptomyces-coelicolor",
         "bacillus-subtilis",
         "aspergillus-nidulans",
         "penicillium-rubens",
+        "schizophyllum-commune",
         "selaginella-moellendorffii",
         "artemisia-annua",
         "catharanthus-roseus",
@@ -471,19 +481,21 @@
       "species_otts": [
         545199,
         451900,
+        954042,
         100737,
         317572,
         102276,
         1084928,
         117339,
         1034308,
+        8357,
         799880,
         637444,
         524094,
         756728,
         160850
       ],
-      "count": 13
+      "count": 15
     },
     {
       "id": "sensory_extreme",
@@ -502,6 +514,7 @@
         "aplysia-californica",
         "halobacterium-salinarum",
         "bacteroides-thetaiotaomicron",
+        "leptospira-interrogans",
         "phycomyces-blakesleeanus",
         "chlamydomonas-reinhardtii",
         "volvox-carteri",
@@ -520,13 +533,14 @@
         51009,
         33192,
         41294,
+        979379,
         735973,
         33153,
         391120,
         120245,
         422679
       ],
-      "count": 16
+      "count": 17
     },
     {
       "id": "appendage_innovation",
@@ -619,7 +633,7 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 112,
+    "classic_solved": 118,
     "emerging_model": 24,
     "understudied_experiment": 2
   },

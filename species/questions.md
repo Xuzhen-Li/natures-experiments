@@ -11,16 +11,16 @@
 - [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（17 个物种）
 - [多细胞个体怎样形成，合作怎样维持](#multicellularity)（14 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（16 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（17 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（13 个物种）
-- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（15 个物种）
+- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（16 个物种）
 - [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（20 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（12 个物种）
 - [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（16 个物种）
-- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（15 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（24 个物种）
-- [植物和脊椎动物怎样进入陆地生活](#land-transition)（13 个物种）
-- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（13 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（16 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（25 个物种）
+- [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（14 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -122,6 +122,7 @@
 | [詹氏甲烷球菌 · *Methanocaldococcus jannaschii*](Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md) | 来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。 | 只解决了问题的一部分 |
 | [Thermoplasma acidophilum · *Thermoplasma acidophilum*](Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md) | 这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。 | 只解决了问题的一部分 |
 | [海栖热袍菌 · *Thermotoga maritima*](Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md) | 高温厌氧发酵细菌，其基因组中有许多与古菌相似的基因，为不同域之间的水平基因转移提供了证据。 | 只解决了问题的一部分 |
+| [Geobacter sulfurreducens · *Geobacter sulfurreducens*](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md) | 能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -168,6 +169,7 @@
 | [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 从专性有性到专性无性有多次独立转变，表型相似的有性和无性类型共存。 | 只解决了问题的一部分 |
 | [新型隐球菌 · *Cryptococcus neoformans*](Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md) | 异性交配和同性交配都能诱导酵母转变为菌丝。两条途径共用许多信号组分，但对交配型位点编码蛋白的依赖不同。 | 只解决了问题的一部分 |
 | [禾柄锈菌 · *Puccinia graminis*](Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/Puccinia/Puccinia_graminis/README.md) | 双核真菌可通过体细胞杂交交换整个细胞核，在没有有性生殖的情况下产生新的遗传组合。 | 只解决了问题的一部分 |
+| [裂褶菌 · *Schizophyllum commune*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md) | 降解木材的模式蘑菇。交配时，一个菌丝体把细胞核送入另一个菌丝体；转录因子 fst3 和 fst4 调控蘑菇的形成。 | 只解决了问题的一部分 |
 
 <a id="development-body-plan"></a>
 
@@ -267,6 +269,7 @@
 | [Acanthamoeba castellanii · *Acanthamoeba castellanii*](Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md) | 单细胞、自由生活的阿米巴已具有完整的酪氨酸激酶信号系统，以及多种预测的模式识别受体，为多细胞生物信号系统的起源提供了参照。 | 只解决了问题的一部分 |
 | [多形拟杆菌 · *Bacteroides thetaiotaomicron*](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | 肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。 | 只解决了问题的一部分 |
 | [Platynereis dumerilii · *Platynereis dumerilii*](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | 海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。 | 只解决了问题的一部分 |
+| [肾脏钩端螺旋体 · *Leptospira interrogans*](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md) | 生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>
 
@@ -300,6 +303,7 @@
 | [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 基因组分析发现近期全基因组加倍的证据。 | 只解决了问题的一部分 |
 | [骑行纳古菌 · *Nanoarchaeum equitans*](Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md) | 基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。 | 只解决了问题的一部分 |
 | [致病疫霉 · *Phytophthora infestans*](Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md) | 重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。 | 只解决了问题的一部分 |
+| [蝇虫霉 · *Entomophthora muscae*](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md) | 寄生于蝇类的真菌，基因组超过 1 Gb。虫霉科真菌的巨大基因组与过去 Ty3 反转录转座子的大量活动有关。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 
@@ -322,6 +326,7 @@
 | [火炬松 · *Pinus taeda*](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | 松纲裸子植物。本页主要记录巨大基因组，没有单独讨论登陆过程。 | 只解决了问题的一部分 |
 | [Klebsormidium nitens · *Klebsormidium nitens*](Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md) | 可在陆地生活的早期链型藻。强光下激活叶黄素循环和蛋白修复相关机制。 | 只解决了问题的一部分 |
 | [Strigamia maritima · *Strigamia maritima*](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md) | 多足类独立于昆虫进入陆地生活。该种缺少昆虫的嗅觉受体基因家族，可能依靠其他受体家族的扩张在空气中感知气味。 | 只解决了问题的一部分 |
+| [Folsomia candida · *Folsomia candida*](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md) | 广泛分布的孤雌生殖跳虫。其基因组中应激相关基因家族发生扩张，并通过水平基因转移获得了数百个基因，许多与木质纤维素降解有关。 | 只解决了问题的一部分 |
 
 <a id="secondary-metabolism"></a>
 
@@ -344,4 +349,5 @@
 | [黄花蒿 · *Artemisia annua*](Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md) | AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。 | 只解决了问题的一部分 |
 | [Notospermus geniculatus · *Notospermus geniculatus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md) | 纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。 | 只解决了问题的一部分 |
 | [Penicillium rubens · *Penicillium rubens*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md) | 生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。 | 只解决了问题的一部分 |
+| [Hirudo medicinalis · *Hirudo medicinalis*](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md) | 吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。 | 只解决了问题的一部分 |
 

@@ -352,6 +352,11 @@
           "species_id": "thermotoga-maritima",
           "contribution_zh": "高温厌氧发酵细菌，其基因组中有许多与古菌相似的基因，为不同域之间的水平基因转移提供了证据。",
           "status": "partial"
+        },
+        {
+          "species_id": "geobacter-sulfurreducens",
+          "contribution_zh": "能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。",
+          "status": "partial"
         }
       ]
     },
@@ -505,6 +510,11 @@
         {
           "species_id": "puccinia-graminis",
           "contribution_zh": "双核真菌可通过体细胞杂交交换整个细胞核，在没有有性生殖的情况下产生新的遗传组合。",
+          "status": "partial"
+        },
+        {
+          "species_id": "schizophyllum-commune",
+          "contribution_zh": "降解木材的模式蘑菇。交配时，一个菌丝体把细胞核送入另一个菌丝体；转录因子 fst3 和 fst4 调控蘑菇的形成。",
           "status": "partial"
         }
       ]
@@ -849,6 +859,11 @@
           "species_id": "platynereis-dumerilii",
           "contribution_zh": "海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。",
           "status": "partial"
+        },
+        {
+          "species_id": "leptospira-interrogans",
+          "contribution_zh": "生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。",
+          "status": "partial"
         }
       ]
     },
@@ -976,6 +991,11 @@
           "species_id": "phytophthora-infestans",
           "contribution_zh": "重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。",
           "status": "partial"
+        },
+        {
+          "species_id": "entomophthora-muscae",
+          "contribution_zh": "寄生于蝇类的真菌，基因组超过 1 Gb。虫霉科真菌的巨大基因组与过去 Ty3 反转录转座子的大量活动有关。",
+          "status": "partial"
         }
       ]
     },
@@ -1048,6 +1068,11 @@
           "species_id": "strigamia-maritima",
           "contribution_zh": "多足类独立于昆虫进入陆地生活。该种缺少昆虫的嗅觉受体基因家族，可能依靠其他受体家族的扩张在空气中感知气味。",
           "status": "partial"
+        },
+        {
+          "species_id": "folsomia-candida",
+          "contribution_zh": "广泛分布的孤雌生殖跳虫。其基因组中应激相关基因家族发生扩张，并通过水平基因转移获得了数百个基因，许多与木质纤维素降解有关。",
+          "status": "partial"
         }
       ]
     },
@@ -1119,6 +1144,11 @@
         {
           "species_id": "penicillium-rubens",
           "contribution_zh": "生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。",
+          "status": "partial"
+        },
+        {
+          "species_id": "hirudo-medicinalis",
+          "contribution_zh": "吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。",
           "status": "partial"
         }
       ]
@@ -1606,6 +1636,24 @@
     ],
     "schistosoma-mansoni": [
       "symbiosis"
+    ],
+    "entomophthora-muscae": [
+      "genome-size"
+    ],
+    "geobacter-sulfurreducens": [
+      "dna-repair-extremes"
+    ],
+    "hirudo-medicinalis": [
+      "secondary-metabolism"
+    ],
+    "schizophyllum-commune": [
+      "sex-reproduction"
+    ],
+    "folsomia-candida": [
+      "land-transition"
+    ],
+    "leptospira-interrogans": [
+      "sensory-behaviour"
     ]
   }
 }

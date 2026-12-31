@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-137%20科%20138%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-143%20科%20144%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 63 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 11 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 11 科、古菌界 `Archaea` 6 科、`Chromista` 10 科和 `Protozoa` 10 科，共 137 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 65 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 13 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 13 科、古菌界 `Archaea` 6 科、`Chromista` 10 科和 `Protozoa` 10 科，共 143 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 137 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 143 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（137 个代表科、138 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（143 个代表科、144 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -1064,6 +1064,48 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg/960px-Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg" alt="蝇虫霉 Entomophthora muscae" width="100%" />
+      <p><strong>蝇虫霉 <em>Entomophthora muscae</em></strong> · <code>Entomophthoromycetes · Entomophthoraceae</code> · <code>已解经典</code></p>
+      <p>虫霉门；感染蝇类，基因组超过 1 Gb。</p>
+      <p><a href="species/Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=entomophthora-muscae">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Geobacter_sulfurreducens.TIF/lossy-page1-960px-Geobacter_sulfurreducens.TIF.jpg" alt="Geobacter sulfurreducens" width="100%" />
+      <p><strong>Geobacter sulfurreducens <em>Geobacter sulfurreducens</em></strong> · <code>Desulfuromonadia · Geobacteraceae</code> · <code>已解经典</code></p>
+      <p>脱硫杆菌门；通过导电菌毛和细胞色素向细胞外传递电子。</p>
+      <p><a href="species/Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=geobacter-sulfurreducens">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/European_medicinal_leech_%28Hirudo_medicinalis%29_at_the_California_Academy_of_Sciences_01.jpg/960px-European_medicinal_leech_%28Hirudo_medicinalis%29_at_the_California_Academy_of_Sciences_01.jpg" alt="Hirudo medicinalis" width="100%" />
+      <p><strong>Hirudo medicinalis <em>Hirudo medicinalis</em></strong> · <code>Clitellata · Hirudinidae</code> · <code>已解经典</code></p>
+      <p>吸血环节动物；唾液中的水蛭素抑制凝血酶。</p>
+      <p><a href="species/Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hirudo-medicinalis">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Gemeiner_Spaltbl%C3%A4ttling%2C_Schizophyllum_commune-20191216-RM-152856.jpg/960px-Gemeiner_Spaltbl%C3%A4ttling%2C_Schizophyllum_commune-20191216-RM-152856.jpg" alt="裂褶菌 Schizophyllum commune" width="100%" />
+      <p><strong>裂褶菌 <em>Schizophyllum commune</em></strong> · <code>Agaricomycetes · Schizophyllaceae</code> · <code>已解经典</code></p>
+      <p>降解木材的蘑菇；细胞核在菌丝体之间迁移以完成交配。</p>
+      <p><a href="species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=schizophyllum-commune">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Folsomia_candida_%288416640195%29.jpg/960px-Folsomia_candida_%288416640195%29.jpg" alt="Folsomia candida" width="100%" />
+      <p><strong>Folsomia candida <em>Folsomia candida</em></strong> · <code>Collembola · Isotomidae</code> · <code>已解经典</code></p>
+      <p>土壤中的孤雌生殖跳虫；通过水平基因转移获得大量基因。</p>
+      <p><a href="species/Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=folsomia-candida">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Leptospira_interrogans_strain_RGA_01.png/960px-Leptospira_interrogans_strain_RGA_01.png" alt="肾脏钩端螺旋体 Leptospira interrogans" width="100%" />
+      <p><strong>肾脏钩端螺旋体 <em>Leptospira interrogans</em></strong> · <code>Leptospirae · Leptospiraceae</code> · <code>已解经典</code></p>
+      <p>螺旋体门；能在环境中生活，也能感染宿主。</p>
+      <p><a href="species/Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptospira-interrogans">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -1080,8 +1122,13 @@
 
 ```text
 species/
-├── Animalia（动物界 · 63 科）
+├── Animalia（动物界 · 65 科）
 │   ├── Annelida
+│   │   ├── Clitellata
+│   │   │   └── Arhynchobdellida
+│   │   │       └── Hirudinidae
+│   │   │           └── Hirudo
+│   │   │               └── Hirudo_medicinalis
 │   │   └── Polychaeta
 │   │       ├── Phyllodocida
 │   │       │   └── Nereididae
@@ -1102,6 +1149,11 @@ species/
 │   │   │       └── Linotaeniidae
 │   │   │           └── Strigamia
 │   │   │               └── Strigamia_maritima
+│   │   ├── Collembola
+│   │   │   └── Entomobryomorpha
+│   │   │       └── Isotomidae
+│   │   │           └── Folsomia
+│   │   │               └── Folsomia_candida
 │   │   ├── Insecta
 │   │   │   ├── Diptera
 │   │   │   │   └── Drosophilidae
@@ -1420,7 +1472,7 @@ species/
 │               └── Sulfolobaceae
 │                   └── Sulfolobus
 │                       └── Sulfolobus_acidocaldarius（嗜酸热硫化叶菌）
-├── Bacteria（细菌界 · 11 科）
+├── Bacteria（细菌界 · 13 科）
 │   ├── Actinobacteriota
 │   │   └── Actinomycetia
 │   │       └── Streptomycetales
@@ -1445,6 +1497,12 @@ species/
 │   │           └── Deinococcaceae
 │   │               └── Deinococcus
 │   │                   └── Deinococcus_radiodurans（耐辐射奇球菌）
+│   ├── Desulfobacterota
+│   │   └── Desulfuromonadia
+│   │       └── Geobacterales
+│   │           └── Geobacteraceae
+│   │               └── Geobacter
+│   │                   └── Geobacter_sulfurreducens
 │   ├── Firmicutes
 │   │   └── Bacilli
 │   │       └── Bacillales
@@ -1472,6 +1530,12 @@ species/
 │   │           └── Vibrionaceae
 │   │               └── Aliivibrio
 │   │                   └── Aliivibrio_fischeri（费氏弧菌）
+│   ├── Spirochaetota
+│   │   └── Leptospirae
+│   │       └── Leptospirales
+│   │           └── Leptospiraceae
+│   │               └── Leptospira
+│   │                   └── Leptospira_interrogans（肾脏钩端螺旋体）
 │   ├── Thermotogota
 │   │   └── Thermotogae
 │   │       └── Thermotogales
@@ -1542,7 +1606,7 @@ species/
 │               └── Peronosporaceae
 │                   └── Phytophthora
 │                       └── Phytophthora_infestans（致病疫霉）
-├── Fungi（真菌界 · 11 科、12 种）
+├── Fungi（真菌界 · 13 科、14 种）
 │   ├── Ascomycota
 │   │   ├── Eurotiomycetes
 │   │   │   └── Eurotiales
@@ -1569,9 +1633,12 @@ species/
 │   ├── Basidiomycota
 │   │   ├── Agaricomycetes
 │   │   │   └── Agaricales
-│   │   │       └── Amanitaceae
-│   │   │           └── Amanita
-│   │   │               └── Amanita_phalloides（毒鹅膏）
+│   │   │       ├── Amanitaceae
+│   │   │       │   └── Amanita
+│   │   │       │       └── Amanita_phalloides（毒鹅膏）
+│   │   │       └── Schizophyllaceae
+│   │   │           └── Schizophyllum
+│   │   │               └── Schizophyllum_commune（裂褶菌）
 │   │   ├── Pucciniomycetes
 │   │   │   └── Pucciniales
 │   │   │       └── Pucciniaceae
@@ -1593,6 +1660,12 @@ species/
 │   │           └── Spizellomycetaceae
 │   │               └── Spizellomyces
 │   │                   └── Spizellomyces_punctatus
+│   ├── Entomophthoromycota
+│   │   └── Entomophthoromycetes
+│   │       └── Entomophthorales
+│   │           └── Entomophthoraceae
+│   │               └── Entomophthora
+│   │                   └── Entomophthora_muscae（蝇虫霉）
 │   ├── Glomeromycota
 │   │   └── Glomeromycetes
 │   │       └── Glomerales
@@ -1984,3 +2057,9 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Porphyra umbilicalis* | Gabriele Kothe-Heinrich | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Porphyra umbilicalis Helgoland.JPG](<https://commons.wikimedia.org/wiki/File:Porphyra_umbilicalis_Helgoland.JPG>) |
 | 曼森氏裂体吸虫 *Schistosoma mansoni* | CDC | Public domain | [File:Schistosoma mansoni trematodes.jpg](<https://commons.wikimedia.org/wiki/File:Schistosoma_mansoni_trematodes.jpg>) |
 | 游荡旋轮虫 *Adineta vaga* | Wang W, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC12650600 Figure 2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12650600/>) |
+| 蝇虫霉 *Entomophthora muscae* | Hans Hillewaert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Entomophthora muscae on Scathophaga stercoraria (lateral view).jpg](<https://commons.wikimedia.org/wiki/File:Entomophthora_muscae_on_Scathophaga_stercoraria_(lateral_view).jpg>) |
+| *Geobacter sulfurreducens* | Mantapia11147 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Geobacter sulfurreducens.TIF](<https://commons.wikimedia.org/wiki/File:Geobacter_sulfurreducens.TIF>) |
+| *Hirudo medicinalis* | Evan Baldonado / AquariumKids.org | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:European medicinal leech (Hirudo medicinalis) at the California Academy of Sciences 01.jpg](<https://commons.wikimedia.org/wiki/File:European_medicinal_leech_(Hirudo_medicinalis)_at_the_California_Academy_of_Sciences_01.jpg>) |
+| 裂褶菌 *Schizophyllum commune* | Ermell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Gemeiner Spaltblättling, Schizophyllum commune-20191216-RM-152856.jpg](<https://commons.wikimedia.org/wiki/File:Gemeiner_Spaltbl%C3%A4ttling,_Schizophyllum_commune-20191216-RM-152856.jpg>) |
+| *Folsomia candida* | Andy Murray | CC BY-SA 2.0 | [File:Folsomia candida (8416640195).jpg](<https://commons.wikimedia.org/wiki/File:Folsomia_candida_(8416640195).jpg>) |
+| 肾脏钩端螺旋体 *Leptospira interrogans* | CDC/NCID/HIP/Janice Carr | Public domain | [File:Leptospira interrogans strain RGA 01.png](<https://commons.wikimedia.org/wiki/File:Leptospira_interrogans_strain_RGA_01.png>) |

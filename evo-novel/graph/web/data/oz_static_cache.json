@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T21:32:02Z",
+  "generated_at": "2026-12-31T21:34:21Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3309,6 +3309,66 @@
           "pinpoint": "@=726207",
           "ozid": -112833,
           "ott": 726207
+        }
+      ]
+    },
+    "954042": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=954042",
+          "ozid": -967149,
+          "ott": 954042
+        }
+      ]
+    },
+    "861693": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=861693",
+          "ozid": -1266568,
+          "ott": 861693
+        }
+      ]
+    },
+    "1089839": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1089839",
+          "ozid": -38483,
+          "ott": 1089839
+        }
+      ]
+    },
+    "979379": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=979379",
+          "ozid": -33437,
+          "ott": 979379
+        }
+      ]
+    },
+    "8357": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=8357",
+          "ozid": -599740,
+          "ott": 8357
+        }
+      ]
+    },
+    "167668": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=167668",
+          "ozid": -547671,
+          "ott": 167668
         }
       ]
     }
@@ -8489,6 +8549,54 @@
       "Porphyra umbilicalis",
       null,
       2000
+    ],
+    "967149": [
+      967149,
+      954042,
+      91426.27,
+      "Hirudo medicinalis",
+      null,
+      2000
+    ],
+    "1266568": [
+      1266568,
+      861693,
+      123476.02,
+      "Folsomia candida",
+      null,
+      4000
+    ],
+    "38483": [
+      38483,
+      1089839,
+      31118.05,
+      "Geobacter sulfurreducens",
+      null,
+      500
+    ],
+    "33437": [
+      33437,
+      979379,
+      20987.65,
+      "Leptospira interrogans",
+      null,
+      500
+    ],
+    "599740": [
+      599740,
+      8357,
+      66667.65,
+      "Schizophyllum commune",
+      null,
+      2000
+    ],
+    "547671": [
+      547671,
+      167668,
+      70051.58,
+      "Entomophthora muscae",
+      null,
+      2000
     ]
   },
   "nodes": {
@@ -12397,6 +12505,42 @@
       "id": 112833,
       "ozid": -112833,
       "name": "Porphyra umbilicalis"
+    },
+    "954042": {
+      "table": "leaf",
+      "id": 967149,
+      "ozid": -967149,
+      "name": "Hirudo medicinalis"
+    },
+    "861693": {
+      "table": "leaf",
+      "id": 1266568,
+      "ozid": -1266568,
+      "name": "Folsomia candida"
+    },
+    "1089839": {
+      "table": "leaf",
+      "id": 38483,
+      "ozid": -38483,
+      "name": "Geobacter sulfurreducens"
+    },
+    "979379": {
+      "table": "leaf",
+      "id": 33437,
+      "ozid": -33437,
+      "name": "Leptospira interrogans"
+    },
+    "8357": {
+      "table": "leaf",
+      "id": 599740,
+      "ozid": -599740,
+      "name": "Schizophyllum commune"
+    },
+    "167668": {
+      "table": "leaf",
+      "id": 547671,
+      "ozid": -547671,
+      "name": "Entomophthora muscae"
     }
   },
   "vernacular_by_ott": [
@@ -14971,6 +15115,18 @@
     [
       191483,
       "bilharzia"
+    ],
+    [
+      954042,
+      "Medicinal leech"
+    ],
+    [
+      861693,
+      "White springtail"
+    ],
+    [
+      8357,
+      "Common Porecrust"
     ]
   ],
   "vernacular_by_name": [],
@@ -19344,6 +19500,30 @@
       25709378,
       99,
       30000
+    ],
+    [
+      954042,
+      5823376,
+      99,
+      40000
+    ],
+    [
+      979379,
+      3602715,
+      99,
+      25000
+    ],
+    [
+      8357,
+      5821736,
+      99,
+      25000
+    ],
+    [
+      167668,
+      1994548,
+      99,
+      40000
     ]
   ],
   "reservations": [
