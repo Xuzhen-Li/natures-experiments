@@ -33,6 +33,10 @@
 
 *MpGMFR is essential for the formation of gemma cups and gemmae.* Takahashi G, Yamaya S, Romani F et al. (2026). Initiation of asexual reproduction by the AP2/ERF gene GEMMIFER in Marchantia polymorpha. Current Biology, Fig. 1. [doi:10.1016/j.cub.2026.03.083](https://doi.org/10.1016/j.cub.2026.03.083) (PMC13386412). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![地钱的生活史](../../../../../../../../figures/verified_20270101_wave14m/PMC5784723.jpg)
+
+地钱的生活史。Schmid MW, et al. (2018). Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha. Genome biology, Fig. 1. [doi:10.1186/s13059-017-1383-z](https://doi.org/10.1186/s13059-017-1383-z) ([PMC5784723](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784723/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 遗传冗余较低的苔类，以及胞芽杯里的无性繁殖
@@ -120,11 +124,13 @@ MpGMFR 怎么把诱导强度转成胞芽或胞芽杯，也还得靠更细的时�
 | `S2` | `1` | Takahashi G, Yamaya S, Romani F, et al. (2026), *Current Biology*, [doi:10.1016/j.cub.2026.03.083](https://doi.org/10.1016/j.cub.2026.03.083)（PMC13386412，CC BY） | 同行评议论文 | MpGMFR 为胞芽和胞芽杯形成所必需 |
 | `S3` | `1` | [NCBI Datasets v2 Genome API（TaxID 3197）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3197/dataset_report) | 基因组数据库 | 组装 `GCA_037833965.1`（`MpTak2_v7.1`，`241,484,302 bp`，9 条染色体，`18,391` 个基因，PRJDB16711） |
 | `S4` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `2688570`](https://www.gbif.org/species/2688570) | 分类与系统树数据库 | OTT `56596`（leaf `131242`）；GBIF 分类路径 Plantae > Marchantiophyta > Marchantiopsida > Marchantiales > Marchantiaceae |
+| `S5` | `1` | Schmid MW, et al. (2018). Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha. Genome biology. [https://doi.org/10.1186/s13059-017-1383-z](https://doi.org/10.1186/s13059-017-1383-z) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Brunnenlebermoos Marchantia polymorpha 1.jpg](https://commons.wikimedia.org/wiki/File:Brunnenlebermoos_Marchantia_polymorpha_1.jpg)，摄影：Holger Krisp，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 论文配图：Takahashi 等（2026）Current Biology Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 论文配图：Schmid MW, et al. (2018). [Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha](https://doi.org/10.1186/s13059-017-1383-z), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -365,6 +371,12 @@ MpGMFR 怎么把诱导强度转成胞芽或胞芽杯，也还得靠更细的时�
       "tier": 1,
       "citation": "OneZoom public API (leaf 131242, OTT 56596) and GBIF Backbone usageKey 2688570.",
       "url": "https://www.gbif.org/species/2688570"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Schmid MW, et al. (2018). Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha. Genome biology.",
+      "url": "https://doi.org/10.1186/s13059-017-1383-z"
     }
   ],
   "pending_notes": [

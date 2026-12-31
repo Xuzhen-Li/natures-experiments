@@ -33,6 +33,10 @@
 
 温泉红藻完整基因组的整体结构。Nozaki H, et al. (2007). A 100%-complete sequence reveals unusually simple genomic features in the hot-spring red alga Cyanidioschyzon merolae. BMC biology, Fig. 1. [doi:10.1186/1741-7007-5-28](https://doi.org/10.1186/1741-7007-5-28) ([PMC1955436](https://pmc.ncbi.nlm.nih.gov/articles/PMC1955436/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
 
+![在 Cyanidioschyzon merolae 染色体上构建稳定表达 sfGFP 的菌株](../../../../../../../../figures/verified_20270101_wave14m/PMC4549557.jpg)
+
+在 Cyanidioschyzon merolae 染色体上构建稳定表达 sfGFP 的菌株。Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science, Fig. 1. [doi:10.3389/fpls.2015.00657](https://doi.org/10.3389/fpls.2015.00657) ([PMC4549557](https://pmc.ncbi.nlm.nih.gov/articles/PMC4549557/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S4]
+
 ---
 
 ## 自然志 · 一个很小的红藻基因组
@@ -107,11 +111,13 @@ graph LR
 | `S1` | `1` | Matsuzaki M, Misumi O, Shin-i T, et al. (2004). Genome sequence of the ultrasmall unicellular red alga Cyanidioschyzon merolae 10D. Nature. [https://doi.org/10.1038/nature02398](https://doi.org/10.1038/nature02398) | 来源 | 16,520,305 bp，20 条染色体，5,331 个基因 |
 | `S2` | `1` | NCBI Datasets v2 genome report for Cyanidioschyzon merolae (TaxID 45157). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report) | 来源 | GCF_000091205.1，16,546,747 bp |
 | `S3` | `1` | OneZoom public API and GBIF usageKey 179155952. [https://www.gbif.org/species/179155952](https://www.gbif.org/species/179155952) | 来源 | OTT 85503 |
+| `S4` | `1` | Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science. [https://doi.org/10.3389/fpls.2015.00657](https://doi.org/10.3389/fpls.2015.00657) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Cyanidioschyzon_merolae_10D.jpg](https://commons.wikimedia.org/wiki/File:Cyanidioschyzon_merolae_10D.jpg)。Cyanidioschyzon merolae 10D，有丝分裂期。显微镜：Olympus BX51。作者：NEON，许可协议：CC BY-SA 3.0。
 - 论文配图：Nozaki H, et al. (2007). [A 100%-complete sequence reveals unusually simple genomic features in the hot-spring red alga Cyanidioschyzon merolae](https://doi.org/10.1186/1741-7007-5-28), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
+- 论文配图：Fujiwara T, et al. (2015). [A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae](https://doi.org/10.3389/fpls.2015.00657), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -315,6 +321,12 @@ graph LR
       "tier": 1,
       "citation": "OneZoom public API and GBIF usageKey 179155952.",
       "url": "https://www.gbif.org/species/179155952"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science.",
+      "url": "https://doi.org/10.3389/fpls.2015.00657"
     }
   ],
   "pending_notes": [

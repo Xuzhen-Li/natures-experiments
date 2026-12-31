@@ -33,6 +33,10 @@
 
 *Carrot root with extraradical hyphae and spores of Rhizophagus irregularis. Manley BF, et al. (2023). A highly contiguous genome assembly reveals sources of genomic novelty in the symbiotic fungus Rhizophagus irregularis. G3 (Bethesda, Md.), Fig. 1. doi:10.1093/g3journal/jkad077 (PMC10234402). Licence: CC BY 4.0; reproduced unchanged.*
 
+![Rhizophagus irregularis 中推测的铜、铁、锌转运系统](../../../../../../../../figures/verified_20270101_wave14m/PMC4196481.jpg)
+
+Rhizophagus irregularis 中推测的铜、铁、锌转运系统。Tamayo E, et al. (2014). Genome-wide analysis of copper, iron and zinc transporters in the arbuscular mycorrhizal fungus Rhizophagus irregularis. Frontiers in plant science, Fig. 9. [doi:10.3389/fpls.2014.00547](https://doi.org/10.3389/fpls.2014.00547) ([PMC4196481](https://pmc.ncbi.nlm.nih.gov/articles/PMC4196481/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 与植物根系共生的多核真菌
@@ -113,10 +117,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizo
 | `S4` | `1` | OneZoom 生命树与 GBIF 7764042 [https://www.gbif.org/species/7764042](https://www.gbif.org/species/7764042) | 来源 | OTT 403130；GBIF ACCEPTED |
 | `S5` | `1` | Keymer A, Pimprikar P, Wewer V, et al. (2017). Lipid transfer from plants to arbuscular mycorrhiza fungi. eLife. [https://doi.org/10.7554/elife.29107](https://doi.org/10.7554/elife.29107) | 来源 | 补充研究 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/588596/4837](https://timetree.org/pairwise/588596/4837) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Tamayo E, et al. (2014). Genome-wide analysis of copper, iron and zinc transporters in the arbuscular mycorrhizal fungus Rhizophagus irregularis. Frontiers in plant science. [https://doi.org/10.3389/fpls.2014.00547](https://doi.org/10.3389/fpls.2014.00547) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Mycorhize_dans_racine.jpg](https://commons.wikimedia.org/wiki/File:Mycorhize_dans_racine.jpg)。蚕豆根细胞内的 Rhizophagus irregularis 菌丝网络。作者：Mylène Durant，许可协议：CC BY-SA 4.0。
+- 论文配图：Tamayo E, et al. (2014). [Genome-wide analysis of copper, iron and zinc transporters in the arbuscular mycorrhizal fungus Rhizophagus irregularis](https://doi.org/10.3389/fpls.2014.00547), Fig. 9. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -325,6 +331,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizo
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/588596/4837"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Tamayo E, et al. (2014). Genome-wide analysis of copper, iron and zinc transporters in the arbuscular mycorrhizal fungus Rhizophagus irregularis. Frontiers in plant science.",
+      "url": "https://doi.org/10.3389/fpls.2014.00547"
     }
   ],
   "pending_notes": [

@@ -33,6 +33,10 @@
 
 *Structure of the glycan related to the S-layer glycoprotein. Peyfoon E, Meyer B, Hitchen PG, et al. (2010). The S-Layer Glycoprotein of the Crenarchaeote Sulfolobus acidocaldarius Is Glycosylated at Multiple Sites with Chitobiose-Linked N-Glycans. Archaea, Fig. 1. doi:10.1155/2010/754101 (PMC2948927). Licence: CC BY; reproduced unchanged.*
 
+![嗜酸热硫化叶菌中 FadR 对脂质降解相关基因的转录抑制](../../../../../../../../figures/verified_20270101_wave14m/PMC6449355.jpg)
+
+嗜酸热硫化叶菌中 FadR 对脂质降解相关基因的转录抑制。Wang K, et al. (2019). A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius. Nature communications, Fig. 6. [doi:10.1038/s41467-019-09479-1](https://doi.org/10.1038/s41467-019-09479-1) ([PMC6449355](https://pmc.ncbi.nlm.nih.gov/articles/PMC6449355/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 高温强酸中的古菌，以及较稳定的基因组
@@ -111,10 +115,12 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
 | `S2` | `1` | Peyfoon E, Meyer B, Hitchen PG, et al. (2010). The S-Layer Glycoprotein of the Crenarchaeote Sulfolobus acidocaldarius Is Glycosylated at Multiple Sites with Chitobiose-Linked N-Glycans. Archaea. [https://doi.org/10.1155/2010/754101](https://doi.org/10.1155/2010/754101) | 来源 | S 层糖蛋白的 N-糖基化，CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 330779 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report) | 来源 | DSM 639 组装 GCF_000012285.1，2,225,959 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 1000053 [https://www.gbif.org/species/1000053](https://www.gbif.org/species/1000053) | 来源 | OTT 98118 |
+| `S5` | `1` | Wang K, et al. (2019). A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius. Nature communications. [https://doi.org/10.1038/s41467-019-09479-1](https://doi.org/10.1038/s41467-019-09479-1) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:MW001-good_022-new.jpg](https://commons.wikimedia.org/wiki/File:MW001-good_022-new.jpg)。嗜酸热硫化叶菌（Sulfolobus acidocaldarius）的细胞表面结构。作者：Ag.archaea，许可协议：CC BY-SA 3.0。
+- 论文配图：Wang K, et al. (2019). [A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius](https://doi.org/10.1038/s41467-019-09479-1), Fig. 6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -311,6 +317,12 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 1000053",
       "url": "https://www.gbif.org/species/1000053"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Wang K, et al. (2019). A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius. Nature communications.",
+      "url": "https://doi.org/10.1038/s41467-019-09479-1"
     }
   ],
   "pending_notes": [

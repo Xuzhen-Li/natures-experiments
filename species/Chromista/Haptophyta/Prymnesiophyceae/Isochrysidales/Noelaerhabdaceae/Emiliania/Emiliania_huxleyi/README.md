@@ -33,6 +33,10 @@
 
 赫氏颗石藻 CCMP2090 在不同吲哚乙酸处理下的微分干涉相差显微照片。Labeeuw L, et al. (2016). Indole-3-Acetic Acid Is Produced by Emiliania huxleyi Coccolith-Bearing Cells and Triggers a Physiological Response in Bald Cells. Frontiers in microbiology, Fig. 5. [doi:10.3389/fmicb.2016.00828](https://doi.org/10.3389/fmicb.2016.00828) ([PMC4896954](https://pmc.ncbi.nlm.nih.gov/articles/PMC4896954/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![与赫氏颗石藻相伴的细菌群落组成](../../../../../../../../figures/verified_20270101_wave14m/PMC4529885.jpg)
+
+与赫氏颗石藻相伴的细菌群落组成。Green DH, et al. (2015). Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii. BioMed research international, Fig. 2. [doi:10.1155/2015/194540](https://doi.org/10.1155/2015/194540) ([PMC4529885](https://pmc.ncbi.nlm.nih.gov/articles/PMC4529885/)). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 颗石，以及菌株之间的泛基因组
@@ -111,11 +115,13 @@ NCBI Datasets 给菌株 CCMP1516（TaxID 280463）的参考基因组记录是 `G
 | `S2` | `1` | von Dassow P, Ogata H, Probert I, et al. (2009). Transcriptome analysis of functional differentiation between haploid and diploid cells of Emiliania huxleyi. Genome Biology. [https://doi.org/10.1186/gb-2009-10-10-r114](https://doi.org/10.1186/gb-2009-10-10-r114) | 来源 | 单倍体与二倍体细胞的功能分化 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 280463 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/280463/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/280463/dataset_report) | 来源 | CCMP1516 组装 GCF_000372725.1，167,675,649 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5423960 [https://www.gbif.org/species/5423960](https://www.gbif.org/species/5423960) | 来源 | OTT 695761 |
+| `S5` | `1` | Green DH, et al. (2015). Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii. BioMed research international. [https://doi.org/10.1155/2015/194540](https://doi.org/10.1155/2015/194540) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Emiliania_huxleyi_coccolithophore_(PLoS).png](https://commons.wikimedia.org/wiki/File:Emiliania_huxleyi_coccolithophore_(PLoS).png)。赫氏颗石藻（Emiliania huxleyi）单个细胞的扫描电镜照片，可见碳酸钙颗石。作者：Alison R. Taylor, University of North Carolina Wilmington Microscopy Facility，许可协议：CC BY 2.5。
 - 论文配图：Labeeuw L, et al. (2016). [Indole-3-Acetic Acid Is Produced by Emiliania huxleyi Coccolith-Bearing Cells and Triggers a Physiological Response in Bald Cells](https://doi.org/10.3389/fmicb.2016.00828), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 论文配图：Green DH, et al. (2015). [Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii](https://doi.org/10.1155/2015/194540), Fig. 2. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
 
 ---
 
@@ -312,6 +318,12 @@ NCBI Datasets 给菌株 CCMP1516（TaxID 280463）的参考基因组记录是 `G
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 5423960",
       "url": "https://www.gbif.org/species/5423960"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Green DH, et al. (2015). Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii. BioMed research international.",
+      "url": "https://doi.org/10.1155/2015/194540"
     }
   ],
   "pending_notes": [

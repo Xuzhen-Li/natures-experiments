@@ -33,6 +33,10 @@
 
 玫瑰领鞭毛虫作为多细胞性起源的研究模型。Booth DS, et al. (2020). Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta. eLife, Fig. 1. [doi:10.7554/elife.56193](https://doi.org/10.7554/elife.56193) ([PMC7314544](https://pmc.ncbi.nlm.nih.gov/articles/PMC7314544/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![具鞘的 Salpingoeca rosetta 细胞捕获和吞入猎物的过程](../../../../../../../../figures/verified_20270101_wave14m/PMC4012994.jpg)
+
+具鞘的 Salpingoeca rosetta 细胞捕获和吞入猎物的过程。Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one, Fig. 1. [doi:10.1371/journal.pone.0095577](https://doi.org/10.1371/journal.pone.0095577) ([PMC4012994](https://pmc.ncbi.nlm.nih.gov/articles/PMC4012994/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 从单体到玫瑰花结，以及细菌发出的发育信号
@@ -112,11 +116,13 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
 | `S3` | `1` | Booth DS, King N (2020). Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta. eLife. [https://doi.org/10.7554/eLife.56193](https://doi.org/10.7554/eLife.56193) | 来源 | rosetteless 为玫瑰花结发育所必需 |
 | `S4` | `1` | NCBI Datasets v2 genome report for Salpingoeca rosetta (TaxID 946362). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/946362/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/946362/dataset_report) | 来源 | 参考记录组装名为 Proterospongia sp. ATCC 50818 |
 | `S5` | `1` | OneZoom public API and GBIF usageKey 165596636. [https://www.gbif.org/species/165596636](https://www.gbif.org/species/165596636) | 来源 | OTT 1002450 |
+| `S6` | `1` | Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one. [https://doi.org/10.1371/journal.pone.0095577](https://doi.org/10.1371/journal.pone.0095577) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Salpingoeca_rosetta_Colonia_roseta.jpg](https://commons.wikimedia.org/wiki/File:Salpingoeca_rosetta_Colonia_roseta.jpg)。Salpingoeca rosetta 培养物中的不同细胞形态，包括玫瑰花结状群体。作者：Mark J. Dayel、Rosanna A. Alegado、Stephen R. Fairclough 等，许可协议：CC BY 4.0。
 - 论文配图：Booth DS, et al. (2020). [Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta](https://doi.org/10.7554/elife.56193), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 论文配图：Dayel MJ, et al. (2014). [Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta](https://doi.org/10.1371/journal.pone.0095577), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -334,6 +340,12 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
       "tier": 1,
       "citation": "OneZoom public API and GBIF usageKey 165596636.",
       "url": "https://www.gbif.org/species/165596636"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0095577"
     }
   ],
   "pending_notes": [
