@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T21:20:04Z",
+  "generated_at": "2026-12-31T21:27:35Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3229,6 +3229,86 @@
           "pinpoint": "@=665704",
           "ozid": -559912,
           "ott": 665704
+        }
+      ]
+    },
+    "305770": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=305770",
+          "ozid": -955215,
+          "ott": 305770
+        }
+      ]
+    },
+    "174354": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=174354",
+          "ozid": -831388,
+          "ott": 174354
+        }
+      ]
+    },
+    "191483": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=191483",
+          "ozid": -932274,
+          "ott": 191483
+        }
+      ]
+    },
+    "686207": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=686207",
+          "ozid": -32844,
+          "ott": 686207
+        }
+      ]
+    },
+    "39156": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=39156",
+          "ozid": -33359,
+          "ott": 39156
+        }
+      ]
+    },
+    "703499": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=703499",
+          "ozid": -84405,
+          "ott": 703499
+        }
+      ]
+    },
+    "1034308": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1034308",
+          "ozid": -765978,
+          "ott": 1034308
+        }
+      ]
+    },
+    "726207": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=726207",
+          "ozid": -112833,
+          "ott": 726207
         }
       ]
     }
@@ -8345,6 +8425,70 @@
       "Puccinia graminis",
       null,
       1000
+    ],
+    "955215": [
+      955215,
+      305770,
+      83246.43,
+      "Platynereis dumerilii",
+      null,
+      2000
+    ],
+    "831388": [
+      831388,
+      174354,
+      105365.12,
+      "Patiria miniata",
+      null,
+      2000
+    ],
+    "932274": [
+      932274,
+      191483,
+      97152.06,
+      "Schistosoma mansoni",
+      null,
+      2000
+    ],
+    "32844": [
+      32844,
+      686207,
+      36814.09,
+      "Gemmata obscuriglobus",
+      null,
+      1000
+    ],
+    "33359": [
+      33359,
+      39156,
+      37963.24,
+      "Akkermansia muciniphila",
+      null,
+      1000
+    ],
+    "84405": [
+      84405,
+      703499,
+      42583.78,
+      "Stentor coeruleus",
+      null,
+      1000
+    ],
+    "765978": [
+      765978,
+      1034308,
+      72533.44,
+      "Penicillium rubens",
+      null,
+      2000
+    ],
+    "112833": [
+      112833,
+      726207,
+      69016.25,
+      "Porphyra umbilicalis",
+      null,
+      2000
     ]
   },
   "nodes": {
@@ -12205,6 +12349,54 @@
       "id": 559912,
       "ozid": -559912,
       "name": "Puccinia graminis"
+    },
+    "305770": {
+      "table": "leaf",
+      "id": 955215,
+      "ozid": -955215,
+      "name": "Platynereis dumerilii"
+    },
+    "174354": {
+      "table": "leaf",
+      "id": 831388,
+      "ozid": -831388,
+      "name": "Patiria miniata"
+    },
+    "191483": {
+      "table": "leaf",
+      "id": 932274,
+      "ozid": -932274,
+      "name": "Schistosoma mansoni"
+    },
+    "686207": {
+      "table": "leaf",
+      "id": 32844,
+      "ozid": -32844,
+      "name": "Gemmata obscuriglobus"
+    },
+    "39156": {
+      "table": "leaf",
+      "id": 33359,
+      "ozid": -33359,
+      "name": "Akkermansia muciniphila"
+    },
+    "703499": {
+      "table": "leaf",
+      "id": 84405,
+      "ozid": -84405,
+      "name": "Stentor coeruleus"
+    },
+    "1034308": {
+      "table": "leaf",
+      "id": 765978,
+      "ozid": -765978,
+      "name": "Penicillium rubens"
+    },
+    "726207": {
+      "table": "leaf",
+      "id": 112833,
+      "ozid": -112833,
+      "name": "Porphyra umbilicalis"
     }
   },
   "vernacular_by_ott": [
@@ -14767,6 +14959,18 @@
     [
       665704,
       "wheat rust"
+    ],
+    [
+      305770,
+      "Dumeril's Clam Worm"
+    ],
+    [
+      174354,
+      "Bat star"
+    ],
+    [
+      191483,
+      "bilharzia"
     ]
   ],
   "vernacular_by_name": [],
@@ -19116,6 +19320,30 @@
       27176594,
       99,
       25000
+    ],
+    [
+      305770,
+      27770704,
+      99,
+      25000
+    ],
+    [
+      174354,
+      31952358,
+      99,
+      30000
+    ],
+    [
+      703499,
+      34097842,
+      99,
+      25000
+    ],
+    [
+      726207,
+      25709378,
+      99,
+      30000
     ]
   ],
   "reservations": [
@@ -19726,6 +19954,13 @@
       "by",
       "Dan Edgcumbe",
       "Oxford, UK",
+      null
+    ],
+    [
+      191483,
+      "by",
+      "Professor Emmitt R Jolly",
+      "",
       null
     ]
   ],
