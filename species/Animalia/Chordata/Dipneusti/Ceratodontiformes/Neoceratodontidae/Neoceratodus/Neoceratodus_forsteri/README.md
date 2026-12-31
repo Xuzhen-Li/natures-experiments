@@ -115,7 +115,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - AnAge 记录的最大寿命为 85 年（样本来源：captivity；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Neoceratodus_forsteri）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
-- 本种对应的 CITES 附录等级，仍需核验官方原表 `[待确认]`。
+- CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 - 澳洲肺鱼基因组内含子长度分布的实测上限，以及体内转录延伸速率数据 `[待确认]`。
 
 ---
@@ -276,7 +276,7 @@ flowchart LR
     "generation_time_note": "野生个体寿限可达 77 年以上，世代周期漫长，不适合多代正向遗传杂交。",
     "sampling_difficulty": "hard",
     "genetic_tools": "已具备顶级染色体级参考基因组、全肺鱼比较基因组及非致死 DNA 甲基化表观时钟；发育功能研究主要依赖胚胎原位表达分析及斑马鱼/小鼠异源增强子验证。",
-    "ethics_or_permit": "IUCN 濒危（EN），受澳大利亚联邦及州级野生动物法严格保护，禁止致死性耳石采样，须采用非致死鳞片/鳍条取样并持科研许可；CITES 附录级别 [待确认]。",
+    "ethics_or_permit": "IUCN 濒危（EN），受澳大利亚联邦及州级野生动物法严格保护，禁止致死性耳石采样，须采用非致死鳞片/鳍条取样并持科研许可；CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
     "overall_score": "medium",
     "sources": [
       "S1",
@@ -433,7 +433,7 @@ flowchart LR
   "pending_notes": [
     "野生种群最大寿限上限与平均世代时间实测值 [待确认]",
     "详细野外食谱构成与产卵孵化定量参数 [待确认]",
-    "CITES 附录等级 [待确认]"
+    "CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

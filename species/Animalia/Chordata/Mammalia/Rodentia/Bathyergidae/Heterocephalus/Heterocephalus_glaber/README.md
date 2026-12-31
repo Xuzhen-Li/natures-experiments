@@ -124,7 +124,7 @@ flowchart LR
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。
 - AnAge 记录的最大寿命为 31 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Heterocephalus_glaber）。 AnAge 的 31 年记录来自圈养样本，不是野外实测。AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - NCBI 参考组装 GCF_053883595.1 级别为 Scaffold，总长 2,561,259,134 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053883595.1/）。
-- CITES 附录等级 `[待确认]`。
+- 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -283,7 +283,7 @@ flowchart LR
     "generation_time_note": "真社会性群落仅由女王生育，本体跨代繁殖周期长于小鼠，但室内实验群落与原代细胞系已在多国实验室常态化运行。",
     "sampling_difficulty": "easy",
     "genetic_tools": "高质量参考基因组、转录组、原代成纤维细胞 RNAi/过表达与小鼠异源功能验证体系均已成熟；本体品系化基因编辑仍受真社会繁殖体制限制。",
-    "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。实验群落与动物实验按常规哺乳动物实验伦理审批。",
+    "ethics_or_permit": "IUCN 无危（LC）；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。实验群落与动物实验按常规哺乳动物实验伦理审批。",
     "overall_score": "high",
     "sources": [
       "S1",
@@ -474,7 +474,7 @@ flowchart LR
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。",
     "野外自然种群最大寿命与平均世代时间实测值 [待确认]",
     "2025 年 RefSeq 参考组装 GCF_053883595.1 对应的染色体锚定数 [待确认]",
-    "CITES 附录等级 [待确认]"
+    "未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

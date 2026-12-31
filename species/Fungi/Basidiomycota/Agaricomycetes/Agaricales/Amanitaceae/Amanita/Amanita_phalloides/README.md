@@ -111,7 +111,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - AnAge 数据集中没有 Amanita phalloides 的记录，因此没有可引用的菌丝体寿命或世代周期。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 - 剧毒鹅膏组（section *Phalloidae*）的精确起源地质年代 `[待确认]`。
 
 ---
@@ -254,7 +254,7 @@ flowchart LR
     "generation_time_note": "外生菌根蘑菇难以在室内纯培养条件下闭环出菇，但 39 Mb 小基因组与 RiPP 基因模块极适合异源酵母/真菌表达与酶学体外重构。",
     "sampling_difficulty": "moderate",
     "genetic_tools": "具备 2026 年双单倍型染色体级基因组、成熟的核糖体环肽基因识别体系及哺乳动物 CRISPR 毒理筛选框架；本体遗传转化受外生菌根培养限制。",
-    "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。子实体与纯化 α-鹅膏蕈碱具极高剧毒风险，实验须遵守剧毒生物毒素安全规范。",
+    "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。子实体与纯化 α-鹅膏蕈碱具极高剧毒风险，实验须遵守剧毒生物毒素安全规范。",
     "overall_score": "medium",
     "sources": [
       "S1",
@@ -399,7 +399,7 @@ flowchart LR
   ],
   "pending_notes": [
     "地下菌丝体自然最大寿命与世代周期实测值 [待确认]",
-    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
     "剧毒鹅膏组（section Phalloidae）精确起源年代 [待确认]"
   ]
 }

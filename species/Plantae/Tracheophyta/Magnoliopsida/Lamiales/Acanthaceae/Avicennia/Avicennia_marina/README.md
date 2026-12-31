@@ -104,7 +104,7 @@ flowchart LR
 
 - AnAge 数据集中没有 Avicennia marina 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 两套染色体级组装分别锚定 31 条与 32 条染色体骨架的核型精确核对（`2n` 实测值与倍性史）`[待确认]`。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 CITES 附录级别 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -247,7 +247,7 @@ flowchart LR
     "generation_time_note": "木本乔木跨代育种周期较长，但幼苗极易在温室盐度梯度下开展生理、电镜、非损伤离子流微测（NMT）与表皮转录组实验。",
     "sampling_difficulty": "easy",
     "genetic_tools": "拥有两套染色体级参考基因组、45,032 基因高质量注释、多盐度表皮 qPCR/转录组与群体 FST 扫描体系；稳定遗传转化尚待完善。",
-    "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。滨海红树林湿地采样须遵守当地海岸带湿地保护规定。",
+    "ethics_or_permit": "IUCN 无危（LC）；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。滨海红树林湿地采样须遵守当地海岸带湿地保护规定。",
     "overall_score": "high",
     "sources": [
       "S1",
@@ -399,7 +399,7 @@ flowchart LR
   "pending_notes": [
     "自然野生群体最大寿命与平均世代时间实测值 [待确认]",
     "两套染色体级组装 31 vs 32 条骨架对应的精确二倍体核型与古多倍化史 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 CITES 附录级别 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

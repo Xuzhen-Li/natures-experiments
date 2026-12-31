@@ -115,7 +115,7 @@ flowchart LR
 | 参考基因组 | **多套高质量组装并存（需注意版本对应）**：NCBI 当前挂为参考组装的是 Iridian Genomes 的 Scaffold 级组装 `GCA_051453625.1`（6.27 Gb，Illumina）；而 **Wan 等 2021**（*Nature Communications*）与 **Han 等 2022** 已分别发表染色体级组装（前者 6.86 Gb，Nanopore 108× + Illumina 134× + Hi-C 锚定至 **21 条伪染色体**，预测 26,990 个基因，重复序列占 86.85%、LTR 占 55.26%，数据存放在 BioProject `PRJNA680422` 与 Dryad，尚未同步入 NCBI Assembly）。个体倍性与细胞学核型原始计数 `[待确认]`。 |
 | 实验与采样场景 | 野外分布区破碎且须获纳米比亚官方科研许可；深圳仙湖植物园等迁地保育机构已有稳定成年植株与温室材料供测序与采样；采样难度为 **困难（hard）**。 |
 | 遗传工具 | 已在百岁兰叶盘水平跑通病毒诱导基因沉默（TRV-VIGS）与瞬时转化（Xu et al. 2025），并有 130 个体全基因组重测序、表观甲基化组与转录组数据；尚无稳定遗传转化、全株再生或 CRISPR 体系。 |
-| 伦理与许可 | 野外采样须持纳米比亚官方许可（如 `RCIV00032018`）；IUCN 评估等级与 CITES 附录级别 `[待确认]`。 |
+| 伦理与许可 | 野外采样须持纳米比亚官方许可（如 `RCIV00032018`）；CITES 附录 II，注释 #4。 |
 | 选材综合评估 | **中等（medium）** —— 比较基因组、表观组与叶盘瞬时功能验证已成型，适合研究长寿分生组织维持与转座子沉默机制，但超长生长周期与稳定转化缺失限制了常规正向遗传学。 |
 
 ### 已解分子机制
@@ -151,7 +151,7 @@ flowchart LR
 ### 待确认事项
 
 - AnAge 数据集中没有 Welwitschia mirabilis 的记录，因此没有可引用的世代时间。NCBI 参考组装 GCA_051453625.1 级别为 Scaffold，组装报告没有列出染色体数，也不给出倍性。来源：AnAge 数据集；NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051453625.1/）。单株种子产量级 [待确认]。
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录 II，注释 #4。2025-02-07 起生效的植物附录转载本也把 Welwitschia mirabilis #4 列在附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 植物附录转载：https://www.nargs.org/files/pages/cites_flora_e-appendices-2025-02-07.pdf。
 - 叶片是否能直接吸收海雾水分 `[待确认]`；CAM 与 C3 光合路径争议尚无最终定论。
 - NCBI Datasets 目前只列出 Welwitschia mirabilis 的一条组装 GCA_051453625.1（ASM5145362v1），级别 Scaffold，总长 6,274,573,688 bp。这条记录的名称不是 Wan 2021 或 Han 2022。2026 年 Cell Reports 性别决定论文全文细节 [待确认]。来源：NCBI Datasets genome taxon report。
 
@@ -411,7 +411,7 @@ flowchart LR
     "generation_time_note": "世代时间 [待确认]；千年寿命与极慢生长意味着它不适合按一年生模式植物思路开展正向遗传筛选。",
     "sampling_difficulty": "hard",
     "genetic_tools": "已在叶盘水平建立 TRV 病毒诱导基因沉默（VIGS）与瞬时转化体系（Xu et al. 2025），并具备比较基因组、甲基化组与 130 个体重测序数据；尚无稳定遗传转化、全株再生或 CRISPR 体系。",
-    "ethics_or_permit": "野外采样需持纳米比亚官方研究许可（如 RCIV00032018）；IUCN 等级与 CITES 附录级别 [待确认]。",
+    "ethics_or_permit": "野外采样需持纳米比亚官方研究许可（如 RCIV00032018）；IUCN 等级与 CITES 附录 II，注释 #4。2025-02-07 起生效的植物附录转载本也把 Welwitschia mirabilis #4 列在附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 植物附录转载：https://www.nargs.org/files/pages/cites_flora_e-appendices-2025-02-07.pdf。",
     "overall_score": "medium",
     "sources": [
       "S1",
@@ -944,7 +944,7 @@ flowchart LR
   "pending_notes": [
     "世代时间 [待确认]",
     "个体倍性与细胞学染色体计数 [待确认]",
-    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录 II，注释 #4。2025-02-07 起生效的植物附录转载本也把 Welwitschia mirabilis #4 列在附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 植物附录转载：https://www.nargs.org/files/pages/cites_flora_e-appendices-2025-02-07.pdf。",
     "叶片是否能直接吸收海雾水分 [待确认]",
     "单株球果与种子产量级 [待确认]",
     "CAM 与 C3 光合路径文献争议尚无定论",

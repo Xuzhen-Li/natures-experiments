@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T18:57:39Z",
+  "generated_at": "2026-12-31T19:00:18Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 108,
   "species": [
@@ -194,7 +194,7 @@
         "generation_time_note": "世代时间 [待确认]（雌性性成熟约 1,278 天，繁殖周期长，不适合本体正向遗传筛选）。",
         "sampling_difficulty": "hard",
         "genetic_tools": "已具备高质量染色体级基因组与比较基因组分析基础；功能验证目前依托小鼠异源编辑（如 CRISPR-Cas9 敲入长颈鹿型 FGFRL1 的 7 个氨基酸替换），尚无长颈鹿本体基因编辑或转基因体系。",
-        "ethics_or_permit": "IUCN 易危（VU）；CITES 附录级别 [待确认]。动物园体检采样及跨物种小鼠实验均须经机构伦理委员会审批。",
+        "ethics_or_permit": "IUCN 易危（VU）；CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。动物园体检采样及跨物种小鼠实验均须经机构伦理委员会审批。",
         "overall_score": "medium",
         "sources": [
           "S1",
@@ -609,7 +609,7 @@
         "长颈鹿—霍加狓分歧年代（11.5 Ma 与科节点 6.48 Ma 差异）[待确认]",
         "世代时间 [待确认]",
         "长颈鹿血压绝对值（mmHg）、心率与每日睡眠小时数 [待确认]",
-        "CITES 附录等级 [待确认]",
+        "CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
         "长颈鹿四种说与现行单种亚种分类的对应 [待确认]",
         "鸵鸟高血压分子机制 [待确认]",
         "霍加狓食谱中有毒植物的定量对比 [待确认]"
@@ -838,7 +838,7 @@
         "generation_time_note": "世代时间 [待确认]；千年寿命与极慢生长意味着它不适合按一年生模式植物思路开展正向遗传筛选。",
         "sampling_difficulty": "hard",
         "genetic_tools": "已在叶盘水平建立 TRV 病毒诱导基因沉默（VIGS）与瞬时转化体系（Xu et al. 2025），并具备比较基因组、甲基化组与 130 个体重测序数据；尚无稳定遗传转化、全株再生或 CRISPR 体系。",
-        "ethics_or_permit": "野外采样需持纳米比亚官方研究许可（如 RCIV00032018）；IUCN 等级与 CITES 附录级别 [待确认]。",
+        "ethics_or_permit": "野外采样需持纳米比亚官方研究许可（如 RCIV00032018）；IUCN 等级与 CITES 附录 II，注释 #4。2025-02-07 起生效的植物附录转载本也把 Welwitschia mirabilis #4 列在附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 植物附录转载：https://www.nargs.org/files/pages/cites_flora_e-appendices-2025-02-07.pdf。",
         "overall_score": "medium",
         "sources": [
           "S1",
@@ -1371,7 +1371,7 @@
       "pending_notes": [
         "世代时间 [待确认]",
         "个体倍性与细胞学染色体计数 [待确认]",
-        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录 II，注释 #4。2025-02-07 起生效的植物附录转载本也把 Welwitschia mirabilis #4 列在附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 植物附录转载：https://www.nargs.org/files/pages/cites_flora_e-appendices-2025-02-07.pdf。",
         "叶片是否能直接吸收海雾水分 [待确认]",
         "单株球果与种子产量级 [待确认]",
         "CAM 与 C3 光合路径文献争议尚无定论",
@@ -2392,7 +2392,7 @@
         "generation_time_note": "世代时间 [待确认]；皮肤输水实验可在短期圈养或野外放归条件下完成，但缺乏多代实验室繁殖群。",
         "sampling_difficulty": "hard",
         "genetic_tools": "尚无宿主基因组、CRISPR、转基因或遗传图谱；现有研究手段以活体高速摄像、µCT、SEM 显微成像与取食运动学分析为主。",
-        "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。澳洲野外采样与实验需持州级野生动物许可及高校动物伦理审批。",
+        "ethics_or_permit": "IUCN 无危（LC）；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。澳洲野外采样与实验需持州级野生动物许可及高校动物伦理审批。",
         "overall_score": "low",
         "sources": [
           "S1",
@@ -2544,7 +2544,7 @@
           "negative_ott": 913382,
           "convergent_ott": null,
           "recommended_strategy_zh": "[推测] 先建立标准化非损伤采样与短期放归实验流程，确保高质量长读长测序样本后再拓展群体研究。",
-          "bottleneck_zh": "宿主基因组空白；CITES 附录级别 [待确认]。",
+          "bottleneck_zh": "宿主基因组空白；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
           "depends_on_source_ids": [
             "S4",
             "S1",
@@ -2922,7 +2922,7 @@
         "中部须蜥是否缺乏皮肤毛细集水表型 [待确认]",
         "中部须蜥不同组装染色体数（18 与 16）[待确认]",
         "蚁酸与蚂蚁化学防御的生理耐受测定 [待确认]",
-        "CITES 附录等级 [待确认]"
+        "未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md",
       "taxonomy_path": [
@@ -3068,7 +3068,7 @@
         "generation_time_note": "真社会性群落仅由女王生育，本体跨代繁殖周期长于小鼠，但室内实验群落与原代细胞系已在多国实验室常态化运行。",
         "sampling_difficulty": "easy",
         "genetic_tools": "高质量参考基因组、转录组、原代成纤维细胞 RNAi/过表达与小鼠异源功能验证体系均已成熟；本体品系化基因编辑仍受真社会繁殖体制限制。",
-        "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。实验群落与动物实验按常规哺乳动物实验伦理审批。",
+        "ethics_or_permit": "IUCN 无危（LC）；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。实验群落与动物实验按常规哺乳动物实验伦理审批。",
         "overall_score": "high",
         "sources": [
           "S1",
@@ -3259,7 +3259,7 @@
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。",
         "野外自然种群最大寿命与平均世代时间实测值 [待确认]",
         "2025 年 RefSeq 参考组装 GCF_053883595.1 对应的染色体锚定数 [待确认]",
-        "CITES 附录等级 [待确认]"
+        "未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md",
       "taxonomy_path": [
@@ -3407,7 +3407,7 @@
         "generation_time_note": "野生个体寿限可达 77 年以上，世代周期漫长，不适合多代正向遗传杂交。",
         "sampling_difficulty": "hard",
         "genetic_tools": "已具备顶级染色体级参考基因组、全肺鱼比较基因组及非致死 DNA 甲基化表观时钟；发育功能研究主要依赖胚胎原位表达分析及斑马鱼/小鼠异源增强子验证。",
-        "ethics_or_permit": "IUCN 濒危（EN），受澳大利亚联邦及州级野生动物法严格保护，禁止致死性耳石采样，须采用非致死鳞片/鳍条取样并持科研许可；CITES 附录级别 [待确认]。",
+        "ethics_or_permit": "IUCN 濒危（EN），受澳大利亚联邦及州级野生动物法严格保护，禁止致死性耳石采样，须采用非致死鳞片/鳍条取样并持科研许可；CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
         "overall_score": "medium",
         "sources": [
           "S1",
@@ -3564,7 +3564,7 @@
       "pending_notes": [
         "野生种群最大寿限上限与平均世代时间实测值 [待确认]",
         "详细野外食谱构成与产卵孵化定量参数 [待确认]",
-        "CITES 附录等级 [待确认]"
+        "CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md",
       "taxonomy_path": [
@@ -3712,7 +3712,7 @@
         "generation_time_note": "世代时间 [待确认]；极寒海洋生活史与采集限制使其无法在常规实验室建立多代繁育品系。",
         "sampling_difficulty": "hard",
         "genetic_tools": "具备高质量 Hi-C 染色体级参考基因组、完整基因注释与多组织生理比较数据，尚无本体基因编辑或转基因工具。",
-        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
         "overall_score": "low",
         "sources": [
           "S1",
@@ -3862,7 +3862,7 @@
       "pending_notes": [
         "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。",
         "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 CITES 附录级别 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md",
       "taxonomy_path": [
@@ -4011,7 +4011,7 @@
         "generation_time_note": "世代时间 [待确认]；依赖深海热液航次采样与高压循环水族舱原位维持，无多代实验室繁育体系。",
         "sampling_difficulty": "hard",
         "genetic_tools": "已具备宿主基因组草图、多组织转录组、共生菌宏基因组与高压舱生理酶活测定手段，尚无遗传转化或基因编辑工具。",
-        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。深海热液区采样须遵守国际海域科研规范及相应专属经济区采样许可。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。深海热液区采样须遵守国际海域科研规范及相应专属经济区采样许可。",
         "overall_score": "low",
         "sources": [
           "S1",
@@ -4170,7 +4170,7 @@
       "pending_notes": [
         "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
         "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 CITES 附录级别 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md",
       "taxonomy_path": [
@@ -4319,7 +4319,7 @@
         "generation_time_note": "世代时间 [待确认]；专性热带内寄生植物，目前无法脱离木质藤本寄主进行常规实验室培养或遗传杂交。",
         "sampling_difficulty": "hard",
         "genetic_tools": "拥有两套公开核基因组组装、40 环线粒体基因组与寄生界面转录组，比较基因组资源丰富，但尚无本体转化或基因编辑体系。",
-        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。热带山地野生居群采样须遵循所在国野生植物保护法规与林区采研许可。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。热带山地野生居群采样须遵循所在国野生植物保护法规与林区采研许可。",
         "overall_score": "low",
         "sources": [
           "S1",
@@ -4485,7 +4485,7 @@
       "pending_notes": [
         "核基因组染色体数目与倍性 [待确认]",
         "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 CITES 附录级别 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md",
       "taxonomy_path": [
@@ -4616,7 +4616,7 @@
         "generation_time_note": "外生菌根蘑菇难以在室内纯培养条件下闭环出菇，但 39 Mb 小基因组与 RiPP 基因模块极适合异源酵母/真菌表达与酶学体外重构。",
         "sampling_difficulty": "moderate",
         "genetic_tools": "具备 2026 年双单倍型染色体级基因组、成熟的核糖体环肽基因识别体系及哺乳动物 CRISPR 毒理筛选框架；本体遗传转化受外生菌根培养限制。",
-        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。子实体与纯化 α-鹅膏蕈碱具极高剧毒风险，实验须遵守剧毒生物毒素安全规范。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。子实体与纯化 α-鹅膏蕈碱具极高剧毒风险，实验须遵守剧毒生物毒素安全规范。",
         "overall_score": "medium",
         "sources": [
           "S1",
@@ -4761,7 +4761,7 @@
       ],
       "pending_notes": [
         "地下菌丝体自然最大寿命与世代周期实测值 [待确认]",
-        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
         "剧毒鹅膏组（section Phalloidae）精确起源年代 [待确认]"
       ],
       "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md",
@@ -4894,7 +4894,7 @@
         "generation_time_note": "木本乔木跨代育种周期较长，但幼苗极易在温室盐度梯度下开展生理、电镜、非损伤离子流微测（NMT）与表皮转录组实验。",
         "sampling_difficulty": "easy",
         "genetic_tools": "拥有两套染色体级参考基因组、45,032 基因高质量注释、多盐度表皮 qPCR/转录组与群体 FST 扫描体系；稳定遗传转化尚待完善。",
-        "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。滨海红树林湿地采样须遵守当地海岸带湿地保护规定。",
+        "ethics_or_permit": "IUCN 无危（LC）；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。滨海红树林湿地采样须遵守当地海岸带湿地保护规定。",
         "overall_score": "high",
         "sources": [
           "S1",
@@ -5046,7 +5046,7 @@
       "pending_notes": [
         "自然野生群体最大寿命与平均世代时间实测值 [待确认]",
         "两套染色体级组装 31 vs 32 条骨架对应的精确二倍体核型与古多倍化史 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 CITES 附录级别 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md",
       "taxonomy_path": [
@@ -5190,7 +5190,7 @@
         "generation_time_note": "人工圈养群可稳定产出无毒 F1 代供安全取材，但野生居群濒危（IUCN EN），尚无成熟本体基因编辑品系。",
         "sampling_difficulty": "moderate",
         "genetic_tools": "已拥有 2024 年 10.57 Gb 高连续度 RefSeq 参考基因组及成熟的异源钠通道/毒素结合蛋白电生理验证平台（HEK293t / 爪蟾卵母细胞）。",
-        "ethics_or_permit": "IUCN 濒危（EN）；CITES 附录级别 [待确认]。实验取材须使用合法人工繁育群并遵守两栖类伦理与濒危物种许可。",
+        "ethics_or_permit": "IUCN 濒危（EN）；CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。实验取材须使用合法人工繁育群并遵守两栖类伦理与濒危物种许可。",
         "overall_score": "medium",
         "sources": [
           "S1",
@@ -5342,7 +5342,7 @@
       "pending_notes": [
         "2024 年 RefSeq 参考组装 GCF_046119375.1 对应的染色体精确锚定数 [待确认]",
         "野外最大自然寿命、平均世代时间与 BTX 确切野外节肢动物食源 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录级别 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
       ],
       "source_file": "species/Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md",
       "taxonomy_path": [
@@ -5475,7 +5475,7 @@
         "generation_time_note": "一年生短寿命海洋软体动物（约 10 个月），可在实验室海水箱配藻培养追踪盗质体建立全过程。",
         "sampling_difficulty": "moderate",
         "genetic_tools": "具备 557 Mb 高完整度基因组草图（BUSCO 93.3%）、24,980 基因注释与成熟卵/成体 DNA/RNA 比较方案；尚缺常规本体基因编辑品系。",
-        "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。作为无脊椎软体动物，潮间带盐沼采样按常规海洋科研采集规范执行。",
+        "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。作为无脊椎软体动物，潮间带盐沼采样按常规海洋科研采集规范执行。",
         "overall_score": "medium",
         "sources": [
           "S1",
@@ -5599,7 +5599,7 @@
       ],
       "pending_notes": [
         "核基因组染色体数目与倍性 [待确认]",
-        "TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 CITES 附录级别 [待确认]。",
+        "TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
         "成体样本中偶见藻类核基因片段是否源自染色体外暂留 DNA [待确认]"
       ],
       "source_file": "species/Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md",

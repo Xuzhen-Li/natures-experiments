@@ -117,7 +117,7 @@ flowchart LR
 
 - NCBI 参考组装 GCF_046119375.1 级别为 Scaffold，总长 10,565,289,555 bp，scaffold N50 657,084,709 bp。组装报告没有列出染色体数，也不能据此判断倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_046119375.1/）。
 - AnAge 数据集中没有 Phyllobates terribilis 的最大寿命记录。世代时间也没有在 AnAge 中给出。野外 BTX 的确切节肢动物食源种类 [待确认]。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录级别 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -273,7 +273,7 @@ flowchart LR
     "generation_time_note": "人工圈养群可稳定产出无毒 F1 代供安全取材，但野生居群濒危（IUCN EN），尚无成熟本体基因编辑品系。",
     "sampling_difficulty": "moderate",
     "genetic_tools": "已拥有 2024 年 10.57 Gb 高连续度 RefSeq 参考基因组及成熟的异源钠通道/毒素结合蛋白电生理验证平台（HEK293t / 爪蟾卵母细胞）。",
-    "ethics_or_permit": "IUCN 濒危（EN）；CITES 附录级别 [待确认]。实验取材须使用合法人工繁育群并遵守两栖类伦理与濒危物种许可。",
+    "ethics_or_permit": "IUCN 濒危（EN）；CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。实验取材须使用合法人工繁育群并遵守两栖类伦理与濒危物种许可。",
     "overall_score": "medium",
     "sources": [
       "S1",
@@ -425,7 +425,7 @@ flowchart LR
   "pending_notes": [
     "2024 年 RefSeq 参考组装 GCF_046119375.1 对应的染色体精确锚定数 [待确认]",
     "野外最大自然寿命、平均世代时间与 BTX 确切野外节肢动物食源 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录级别 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```
