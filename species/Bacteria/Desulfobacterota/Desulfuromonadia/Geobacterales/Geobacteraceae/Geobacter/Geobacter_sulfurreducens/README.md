@@ -4,7 +4,7 @@
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1089839` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`35554` · **GBIF**：[`3220519`](https://www.gbif.org/species/3220519)  
 **遗传学问题标签**：`极端代谢`
-**大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
+**大生物学问题**：[生物怎样获取能量、固定碳或捕食其他生物](../../../../../../../questions.md#energy-metabolism)
 
 > Geobacter sulfurreducens 是一种能还原金属的细菌，也能把电子传递给电极。[S1][S2]
 

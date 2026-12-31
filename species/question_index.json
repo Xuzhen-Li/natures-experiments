@@ -91,11 +91,6 @@
           "species_id": "gemmata-obscuriglobus",
           "contribution_zh": "属于浮霉菌门的细菌，拟核由两层膜包裹，并以出芽方式分裂。它可用于比较细菌内部分区与真核细胞核。",
           "status": "partial"
-        },
-        {
-          "species_id": "dunaliella-salina",
-          "contribution_zh": "耐盐的单细胞绿藻，能积累大量 β-胡萝卜素；线粒体和质体基因组含有大量非编码 DNA。",
-          "status": "partial"
         }
       ]
     },
@@ -369,18 +364,8 @@
           "status": "partial"
         },
         {
-          "species_id": "geobacter-sulfurreducens",
-          "contribution_zh": "能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。",
-          "status": "partial"
-        },
-        {
           "species_id": "hypsibius-exemplaris",
           "contribution_zh": "可在实验室培养的透明缓步动物。干燥时细胞和线粒体会缩小，细胞外围出现特殊结构，复水后逐渐恢复。",
-          "status": "partial"
-        },
-        {
-          "species_id": "chlorobaculum-tepidum",
-          "contribution_zh": "厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。",
           "status": "partial"
         },
         {
@@ -401,6 +386,11 @@
         {
           "species_id": "brachionus-plicatilis",
           "contribution_zh": "能耐受较大盐度变化的单巢轮虫，交替进行有性和无性生殖，并用休眠卵度过不利环境。",
+          "status": "partial"
+        },
+        {
+          "species_id": "dunaliella-salina",
+          "contribution_zh": "耐盐的单细胞绿藻，能积累大量 β-胡萝卜素；线粒体和质体基因组含有大量非编码 DNA。",
           "status": "partial"
         }
       ]
@@ -688,6 +678,11 @@
           "species_id": "beroe-ovata",
           "contribution_zh": "专门捕食其他栉水母的栉水母，可用于研究基因丢失和基因调控变化如何改变食性与身体结构。",
           "status": "partial"
+        },
+        {
+          "species_id": "platynereis-dumerilii",
+          "contribution_zh": "海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。",
+          "status": "partial"
         }
       ]
     },
@@ -936,18 +931,8 @@
           "status": "partial"
         },
         {
-          "species_id": "platynereis-dumerilii",
-          "contribution_zh": "海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。",
-          "status": "partial"
-        },
-        {
           "species_id": "leptospira-interrogans",
           "contribution_zh": "生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。",
-          "status": "partial"
-        },
-        {
-          "species_id": "bdellovibrio-bacteriovorus",
-          "contribution_zh": "捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。",
           "status": "partial"
         }
       ]
@@ -1254,6 +1239,28 @@
         {
           "species_id": "lineus-longissimus",
           "contribution_zh": "表皮黏液中含有作用于电压门控钠通道的肽类毒素；其神经肽还用于比较螺旋卵裂动物的信号系统。",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "id": "energy-metabolism",
+      "title_zh": "生物怎样获取能量、固定碳或捕食其他生物",
+      "open_problem_zh": "不同生物利用光、化学物质或其他生物获得能量和物质。这些代谢途径在什么条件下演化出来，又如何随环境切换，仍需在更多物种中比较。",
+      "species": [
+        {
+          "species_id": "geobacter-sulfurreducens",
+          "contribution_zh": "能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。",
+          "status": "partial"
+        },
+        {
+          "species_id": "chlorobaculum-tepidum",
+          "contribution_zh": "厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bdellovibrio-bacteriovorus",
+          "contribution_zh": "捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。",
           "status": "partial"
         }
       ]
@@ -1725,7 +1732,7 @@
       "eukaryote-organelles"
     ],
     "platynereis-dumerilii": [
-      "sensory-behaviour"
+      "development-body-plan"
     ],
     "patiria-miniata": [
       "regeneration"
@@ -1746,7 +1753,7 @@
       "genome-size"
     ],
     "geobacter-sulfurreducens": [
-      "dna-repair-extremes"
+      "energy-metabolism"
     ],
     "hirudo-medicinalis": [
       "secondary-metabolism"
@@ -1779,7 +1786,7 @@
       "multicellularity"
     ],
     "chlorobaculum-tepidum": [
-      "dna-repair-extremes"
+      "energy-metabolism"
     ],
     "priapulus-caudatus": [
       "development-body-plan"
@@ -1791,7 +1798,7 @@
       "secondary-metabolism"
     ],
     "dunaliella-salina": [
-      "eukaryote-organelles"
+      "dna-repair-extremes"
     ],
     "loxodonta-africana": [
       "ageing"
@@ -1812,7 +1819,7 @@
       "symbiosis"
     ],
     "bdellovibrio-bacteriovorus": [
-      "sensory-behaviour"
+      "energy-metabolism"
     ],
     "drosera-rotundifolia": [
       "genome-size"

@@ -4,7 +4,7 @@
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`347103` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`3046` · **GBIF**：[`2687984`](https://www.gbif.org/species/2687984)  
 **遗传学问题标签**：`极端盐度耐受` · `次生代谢`
-**大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
+**大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
 > 杜氏盐藻（*Dunaliella salina*）是一种耐高盐的单细胞绿藻，能产生大量 β-胡萝卜素。[S2]
 

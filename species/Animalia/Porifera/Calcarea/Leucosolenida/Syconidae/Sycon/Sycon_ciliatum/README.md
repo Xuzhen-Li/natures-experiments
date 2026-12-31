@@ -3,7 +3,7 @@
 # *Sycon ciliatum*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`684951` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`27933` · **GBIF**：[`2237814`](https://www.gbif.org/species/2237814)  
-**遗传学问题标签**：`附肢或角的创新`
+**遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
 > Sycon ciliatum 是一种钙质海绵，研究者用它比较海绵与其他动物的发育，并研究碳酸钙骨针的形成。[S1][S2]
@@ -183,7 +183,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_964019385.1`，记录名为 Sycon
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "appendage_innovation"
+        "development_reproduction"
       ]
     }
   ],
@@ -286,12 +286,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_964019385.1`，记录名为 Sycon
       "negative_ott": 707499,
       "convergent_ott": 1053060,
       "problem_tags": [
-        "appendage_innovation"
+        "development_reproduction"
       ]
     }
   ],
   "problem_tags": [
-    "appendage_innovation"
+    "development_reproduction"
   ],
   "sources": [
     {

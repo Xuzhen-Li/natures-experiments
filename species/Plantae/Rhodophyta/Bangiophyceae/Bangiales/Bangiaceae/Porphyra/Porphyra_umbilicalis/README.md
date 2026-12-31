@@ -3,7 +3,7 @@
 # *Porphyra umbilicalis*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`726207` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`2786` · **GBIF**：[`5275705`](https://www.gbif.org/species/5275705)  
-**遗传学问题标签**：`耐脱水 / 复苏`
+**遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
 > Porphyra umbilicalis 是一种可供食用的多细胞红藻，生长在环境条件严酷的高潮间带。[S1]
@@ -183,7 +183,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porph
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "desiccation_tolerance"
+        "development_reproduction"
       ]
     }
   ],
@@ -277,12 +277,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porph
       "negative_ott": 85503,
       "convergent_ott": 878345,
       "problem_tags": [
-        "desiccation_tolerance"
+        "development_reproduction"
       ]
     }
   ],
   "problem_tags": [
-    "desiccation_tolerance"
+    "development_reproduction"
   ],
   "sources": [
     {

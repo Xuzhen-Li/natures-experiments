@@ -264,6 +264,12 @@ PROBLEM_TAGS = (
         "label_en": "immune & spleen innovation",
         "description_zh": "适应性免疫受体、脾脏与淋巴器官起源、树突状细胞分工及天然免疫缺失代偿",
     },
+    {
+        "id": "development_reproduction",
+        "label_zh": "发育与繁殖",
+        "label_en": "development and reproduction",
+        "description_zh": "身体结构和组织如何形成，发育如何响应环境，以及有性生殖和交配如何进行",
+    },
 )
 PROBLEM_TAG_IDS = tuple(row["id"] for row in PROBLEM_TAGS)
 

@@ -3,7 +3,7 @@
 # *Priapulus caudatus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1033111` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`37621` · **GBIF**：[`2501343`](https://www.gbif.org/species/2501343)  
-**遗传学问题标签**：`附肢或角的创新`
+**遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
 > Priapulus caudatus 属于曳鳃动物门。曳鳃动物是生活在海底的一类海洋蠕虫。[S1]
@@ -183,7 +183,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000485595.1`，记录名为 Priap
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "appendage_innovation"
+        "development_reproduction"
       ]
     }
   ],
@@ -285,12 +285,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000485595.1`，记录名为 Priap
       "negative_ott": 395048,
       "convergent_ott": 305770,
       "problem_tags": [
-        "appendage_innovation"
+        "development_reproduction"
       ]
     }
   ],
   "problem_tags": [
-    "appendage_innovation"
+    "development_reproduction"
   ],
   "sources": [
     {

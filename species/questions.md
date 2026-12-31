@@ -4,23 +4,24 @@
 
 这里按问题归类，不按分类阶元。同一个物种可以属于几个问题。每个物种后面注明它实际提供了什么，以及哪里仍然只是部分证据、仍有争论，或仍待确认。问题是从现有物种档案里归纳出来的，不是事先套用的模板。
 
-遗传学问题的 19 个标签仍保留在各物种档案中。下面这些是更大的生物学问题，一个大问题可以包含多个遗传学标签。
+遗传学问题的 20 个标签仍保留在各物种档案中。下面这些是更大的生物学问题，一个大问题可以包含多个遗传学标签。
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（18 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（17 个物种）
 - [多细胞个体怎样形成，合作怎样维持](#multicellularity)（16 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（23 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（22 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（14 个物种）
 - [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（16 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（23 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（24 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（13 个物种）
 - [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（18 个物种）
-- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（17 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（15 个物种）
 - [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（27 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（16 个物种）
+- [生物怎样获取能量、固定碳或捕食其他生物](#energy-metabolism)（3 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -47,7 +48,6 @@
 | [Cyanophora paradoxa · *Cyanophora paradoxa*](Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md) | 灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。 | 只解决了问题的一部分 |
 | [Guillardia theta · *Guillardia theta*](Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md) | 隐藻保留了被吞入的真核藻类的缩小细胞核，即类核体，可用于研究次级内共生中内共生体的残余基因组为什么没有完全消失。 | 只解决了问题的一部分 |
 | [隐球出芽菌 · *Gemmata obscuriglobus*](Bacteria/Planctomycetota/Planctomycetia/Gemmatales/Gemmataceae/Gemmata/Gemmata_obscuriglobus/README.md) | 属于浮霉菌门的细菌，拟核由两层膜包裹，并以出芽方式分裂。它可用于比较细菌内部分区与真核细胞核。 | 只解决了问题的一部分 |
-| [杜氏盐藻 · *Dunaliella salina*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Dunaliellaceae/Dunaliella/Dunaliella_salina/README.md) | 耐盐的单细胞绿藻，能积累大量 β-胡萝卜素；线粒体和质体基因组含有大量非编码 DNA。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -70,9 +70,9 @@
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 群体苔藓动物，摄食个员排列成两列。群体中个员怎样分工，本页没有展开。 | 只解决了问题的一部分 |
 | [Capsaspora owczarzaki · *Capsaspora owczarzaki*](Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md) | 能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。 | 只解决了问题的一部分 |
 | [Spizellomyces punctatus · *Spizellomyces punctatus*](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md) | 多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。 | 只解决了问题的一部分 |
-| [Porphyra umbilicalis · *Porphyra umbilicalis*](Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md) | 多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。 | 只解决了问题的一部分 |
+| [*Porphyra umbilicalis*](Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md) | 多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。 | 只解决了问题的一部分 |
 | [灰色拟鬼伞 · *Coprinopsis cinerea*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md) | 研究真菌多细胞发育的模式蘑菇，两周可完成生命周期。染色体重组频率与不同类型基因的分布有关。 | 只解决了问题的一部分 |
-| [Sycon ciliatum · *Sycon ciliatum*](Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md) | 钙质海绵；发育基因的表达可用于比较海绵与其他动物的身体轴线，也能用于研究碳酸钙骨针的形成。 | 只解决了问题的一部分 |
+| [*Sycon ciliatum*](Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md) | 钙质海绵；发育基因的表达可用于比较海绵与其他动物的身体轴线，也能用于研究碳酸钙骨针的形成。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -125,13 +125,12 @@
 | [詹氏甲烷球菌 · *Methanocaldococcus jannaschii*](Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md) | 来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。 | 只解决了问题的一部分 |
 | [Thermoplasma acidophilum · *Thermoplasma acidophilum*](Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md) | 这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。 | 只解决了问题的一部分 |
 | [海栖热袍菌 · *Thermotoga maritima*](Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md) | 高温厌氧发酵细菌，其基因组中有许多与古菌相似的基因，为不同域之间的水平基因转移提供了证据。 | 只解决了问题的一部分 |
-| [Geobacter sulfurreducens · *Geobacter sulfurreducens*](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md) | 能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。 | 只解决了问题的一部分 |
-| [Hypsibius exemplaris · *Hypsibius exemplaris*](Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md) | 可在实验室培养的透明缓步动物。干燥时细胞和线粒体会缩小，细胞外围出现特殊结构，复水后逐渐恢复。 | 只解决了问题的一部分 |
-| [Chlorobaculum tepidum · *Chlorobaculum tepidum*](Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md) | 厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。 | 只解决了问题的一部分 |
+| [*Hypsibius exemplaris*](Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md) | 可在实验室培养的透明缓步动物。干燥时细胞和线粒体会缩小，细胞外围出现特殊结构，复水后逐渐恢复。 | 只解决了问题的一部分 |
 | [黑鲫 · *Carassius carassius*](Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md) | 鳃的呼吸面积随氧气和温度变化；能够耐受完全无氧，并能维持无氧条件下的心脏输出。 | 只解决了问题的一部分 |
 | [北象海豹 · *Mirounga angustirostris*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md) | 血液储存大量氧气，静息屏息时血液氧含量大幅下降，仍能维持有氧代谢。 | 只解决了问题的一部分 |
 | [北美林蛙 · *Lithobates sylvaticus*](Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md) | 冬季体内大部分水分可以结冰；葡萄糖提高其耐冻能力，组织在缺氧时减少细胞凋亡。 | 只解决了问题的一部分 |
 | [褶皱臂尾轮虫 · *Brachionus plicatilis*](Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md) | 能耐受较大盐度变化的单巢轮虫，交替进行有性和无性生殖，并用休眠卵度过不利环境。 | 只解决了问题的一部分 |
+| [杜氏盐藻 · *Dunaliella salina*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Dunaliellaceae/Dunaliella/Dunaliella_salina/README.md) | 耐盐的单细胞绿藻，能积累大量 β-胡萝卜素；线粒体和质体基因组含有大量非编码 DNA。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -152,9 +151,9 @@
 | [仿刺参 · *Apostichopus japonicus*](Animalia/Echinodermata/Holothuroidea/Synallactida/Stichopodidae/Apostichopus/Apostichopus_japonicus/README.md) | 排脏后可以再生肠道。2026 年研究显示，干扰 AjTEAD1 会抑制肠道再生，并减弱细胞增殖。 | 只解决了问题的一部分 |
 | [利氏菊海鞘 · *Botrylloides leachii*](Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md) | 去掉群体中全部成体后，功能完整的成体可以从共用血管系统形成，大约需要 10 天。启动新个员的细胞来源仍未收束。 | 只解决了问题的一部分 |
 | [Holothuria glaberrima · *Holothuria glaberrima*](Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md) | 肠道再生早期出现大量差异表达转录本。哪些基因驱动肠道重新形成，仍未收束。 | 只解决了问题的一部分 |
-| [Stentor coeruleus · *Stentor coeruleus*](Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md) | 单个巨大细胞切除大部分后，剩余部分能重新组织成较小但比例正常的细胞。Mob1 蛋白参与这一再生过程。 | 只解决了问题的一部分 |
-| [Patiria miniata · *Patiria miniata*](Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md) | *Patiria miniata*幼虫被切成两半后能重新形成完整幼虫；再生涉及三个胚层的细胞命运重新分配。 | 只解决了问题的一部分 |
-| [Macrostomum lignano · *Macrostomum lignano*](Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md) | 可再生的自由生活扁形动物，依靠成体干细胞再生组织，已建立转基因方法。 | 只解决了问题的一部分 |
+| [*Stentor coeruleus*](Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md) | 单个巨大细胞切除大部分后，剩余部分能重新组织成较小但比例正常的细胞。Mob1 蛋白参与这一再生过程。 | 只解决了问题的一部分 |
+| [*Patiria miniata*](Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md) | *Patiria miniata*幼虫被切成两半后能重新形成完整幼虫；再生涉及三个胚层的细胞命运重新分配。 | 只解决了问题的一部分 |
+| [*Macrostomum lignano*](Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md) | 可再生的自由生活扁形动物，依靠成体干细胞再生组织，已建立转基因方法。 | 只解决了问题的一部分 |
 
 <a id="sex-reproduction"></a>
 
@@ -209,9 +208,10 @@
 | [Saccoglossus kowalevskii · *Saccoglossus kowalevskii*](Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md) | 半索动物、棘皮动物和脊索动物同属后口动物。该种的胚胎实验表明，经典 Wnt 信号抑制前端命运并促进中轴命运，但最末端的命运不受同样影响。 | 只解决了问题的一部分 |
 | [鸭嘴海豆芽 · *Lingula anatina*](Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md) | 腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。 | 只解决了问题的一部分 |
 | [海月水母 · *Aurelia aurita*](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md) | 季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。 | 只解决了问题的一部分 |
-| [Pristionchus pacificus · *Pristionchus pacificus*](Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md) | 与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。 | 只解决了问题的一部分 |
-| [Priapulus caudatus · *Priapulus caudatus*](Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md) | 演化较慢的海底蜕皮动物，用于推断蜕皮动物祖先的身体结构和消化道发育方式。 | 只解决了问题的一部分 |
-| [Beroe ovata · *Beroe ovata*](Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md) | 专门捕食其他栉水母的栉水母，可用于研究基因丢失和基因调控变化如何改变食性与身体结构。 | 只解决了问题的一部分 |
+| [*Pristionchus pacificus*](Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md) | 与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。 | 只解决了问题的一部分 |
+| [*Priapulus caudatus*](Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md) | 演化较慢的海底蜕皮动物，用于推断蜕皮动物祖先的身体结构和消化道发育方式。 | 只解决了问题的一部分 |
+| [*Beroe ovata*](Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md) | 专门捕食其他栉水母的栉水母，可用于研究基因丢失和基因调控变化如何改变食性与身体结构。 | 只解决了问题的一部分 |
+| [*Platynereis dumerilii*](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | 海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -259,7 +259,7 @@
 | [玉米黑粉菌 · *Ustilago maydis*](Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md) | 作为互利共生的对照，这种活体营养真菌依赖活的玉米组织增殖。不同感染阶段表达的效应因子具有不同的演化速度。 | 只解决了问题的一部分 |
 | [嗜黏蛋白阿克曼菌 · *Akkermansia muciniphila*](Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md) | 生活在肠道黏液层中的疣微菌门细菌，可以把黏蛋白作为唯一的碳源和氮源；小鼠实验显示它会影响肠道屏障和宿主代谢。 | 只解决了问题的一部分 |
 | [曼森氏裂体吸虫 · *Schistosoma mansoni*](Animalia/Platyhelminthes/Trematoda/Diplostomida/Schistosomatidae/Schistosoma/Schistosoma_mansoni/README.md) | 寄生性扁形动物，脂质代谢存在缺陷，因此依赖宿主获取所需物质；转录过程中还存在较普遍的反式剪接。 | 只解决了问题的一部分 |
-| [Xanthoria parietina · *Xanthoria parietina*](Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md) | 由真菌与绿藻组成的地衣。地衣色素 parietin保护光合系统免受强光伤害，生长在树皮和石头上的个体利用的氮源有所不同。 | 只解决了问题的一部分 |
+| [*Xanthoria parietina*](Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md) | 由真菌与绿藻组成的地衣。地衣色素 parietin保护光合系统免受强光伤害，生长在树皮和石头上的个体利用的氮源有所不同。 | 只解决了问题的一部分 |
 | [双色蜡蘑 · *Laccaria bicolor*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md) | 外生菌根真菌，分泌小型蛋白影响宿主植物的激素信号，用于研究真菌与植物根系的共生。 | 只解决了问题的一部分 |
 
 <a id="sensory-behaviour"></a>
@@ -284,9 +284,7 @@
 | [加州海兔 · *Aplysia californica*](Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md) | 学习与记忆的细胞和分子研究模型。长期敏感化后 1 天内有广泛转录变化，一周之内几乎所有转录变化回到基线。 | 只解决了问题的一部分 |
 | [Acanthamoeba castellanii · *Acanthamoeba castellanii*](Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md) | 单细胞、自由生活的阿米巴已具有完整的酪氨酸激酶信号系统，以及多种预测的模式识别受体，为多细胞生物信号系统的起源提供了参照。 | 只解决了问题的一部分 |
 | [多形拟杆菌 · *Bacteroides thetaiotaomicron*](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | 肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。 | 只解决了问题的一部分 |
-| [Platynereis dumerilii · *Platynereis dumerilii*](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | 海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。 | 只解决了问题的一部分 |
 | [问号钩端螺旋体 · *Leptospira interrogans*](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md) | 生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。 | 只解决了问题的一部分 |
-| [Bdellovibrio bacteriovorus · *Bdellovibrio bacteriovorus*](Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md) | 捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>
 
@@ -321,7 +319,7 @@
 | [骑行纳古菌 · *Nanoarchaeum equitans*](Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md) | 基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。 | 只解决了问题的一部分 |
 | [致病疫霉 · *Phytophthora infestans*](Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md) | 重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。 | 只解决了问题的一部分 |
 | [蝇虫霉 · *Entomophthora muscae*](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md) | 寄生于蝇类的真菌，基因组超过 1 Gb。虫霉科真菌的巨大基因组与过去 Ty3 反转录转座子的大量活动有关。 | 只解决了问题的一部分 |
-| [Paramecium tetraurelia · *Paramecium tetraurelia*](Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md) | 经历至少三次全基因组复制的纤毛虫。大核形成时会精确切除至少 45,000 段序列，DNA 切割与修复紧密相连。 | 只解决了问题的一部分 |
+| [*Paramecium tetraurelia*](Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md) | 经历至少三次全基因组复制的纤毛虫。大核形成时会精确切除至少 45,000 段序列，DNA 切割与修复紧密相连。 | 只解决了问题的一部分 |
 | [圆叶茅膏菜 · *Drosera rotundifolia*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Drosera/Drosera_rotundifolia/README.md) | 食虫植物，质体基因组高度重排并丢失多个基因，叶片会根据猎物成分分泌消化酶。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
@@ -345,7 +343,7 @@
 | [火炬松 · *Pinus taeda*](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | 松纲裸子植物。本页主要记录巨大基因组，没有单独讨论登陆过程。 | 只解决了问题的一部分 |
 | [Klebsormidium nitens · *Klebsormidium nitens*](Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md) | 可在陆地生活的早期链型藻。强光下激活叶黄素循环和蛋白修复相关机制。 | 只解决了问题的一部分 |
 | [Strigamia maritima · *Strigamia maritima*](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md) | 多足类独立于昆虫进入陆地生活。该种缺少昆虫的嗅觉受体基因家族，可能依靠其他受体家族的扩张在空气中感知气味。 | 只解决了问题的一部分 |
-| [Folsomia candida · *Folsomia candida*](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md) | 广泛分布的孤雌生殖跳虫。其基因组中应激相关基因家族发生扩张，并通过水平基因转移获得了数百个基因，许多与木质纤维素降解有关。 | 只解决了问题的一部分 |
+| [*Folsomia candida*](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md) | 广泛分布的孤雌生殖跳虫。其基因组中应激相关基因家族发生扩张，并通过水平基因转移获得了数百个基因，许多与木质纤维素降解有关。 | 只解决了问题的一部分 |
 
 <a id="secondary-metabolism"></a>
 
@@ -367,8 +365,19 @@
 | [葡萄 · *Vitis vinifera*](Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md) | 酚类化合物参与防御和葡萄酒品质。成熟和灰霉病感染会改变酚类谱，变化主要涉及羟基肉桂酸和甲氧基化合物。 | 只解决了问题的一部分 |
 | [黄花蒿 · *Artemisia annua*](Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md) | AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。 | 只解决了问题的一部分 |
 | [Notospermus geniculatus · *Notospermus geniculatus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md) | 纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。 | 只解决了问题的一部分 |
-| [Penicillium rubens · *Penicillium rubens*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md) | 生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。 | 只解决了问题的一部分 |
-| [Hirudo medicinalis · *Hirudo medicinalis*](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md) | 吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。 | 只解决了问题的一部分 |
+| [*Penicillium rubens*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md) | 生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。 | 只解决了问题的一部分 |
+| [*Hirudo medicinalis*](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md) | 吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。 | 只解决了问题的一部分 |
 | [二斑叶螨 · *Tetranychus urticae*](Animalia/Arthropoda/Arachnida/Trombidiformes/Tetranychidae/Tetranychus/Tetranychus_urticae/README.md) | 可取食 1,100 多种植物的植食性螨。与消化和解毒有关的基因家族扩张，部分新基因来自水平基因转移。 | 只解决了问题的一部分 |
-| [Lineus longissimus · *Lineus longissimus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md) | 表皮黏液中含有作用于电压门控钠通道的肽类毒素；其神经肽还用于比较螺旋卵裂动物的信号系统。 | 只解决了问题的一部分 |
+| [*Lineus longissimus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md) | 表皮黏液中含有作用于电压门控钠通道的肽类毒素；其神经肽还用于比较螺旋卵裂动物的信号系统。 | 只解决了问题的一部分 |
 
+<a id="energy-metabolism"></a>
+
+## 生物怎样获取能量、固定碳或捕食其他生物
+
+不同生物利用光、化学物质或其他生物获得能量和物质。这些代谢途径在什么条件下演化出来，又如何随环境切换，仍需在更多物种中比较。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [*Geobacter sulfurreducens*](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md) | 能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。 | 只解决了问题的一部分 |
+| [*Chlorobaculum tepidum*](Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md) | 厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。 | 只解决了问题的一部分 |
+| [*Bdellovibrio bacteriovorus*](Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md) | 捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。 | 只解决了问题的一部分 |

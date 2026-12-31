@@ -4,7 +4,7 @@
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`379944` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`959` · **GBIF**：[`3220689`](https://www.gbif.org/species/3220689)  
 **遗传学问题标签**：`极端代谢`
-**大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
+**大生物学问题**：[生物怎样获取能量、固定碳或捕食其他生物](../../../../../../../questions.md#energy-metabolism)
 
 > Bdellovibrio bacteriovorus 是一种革兰氏阴性细菌，会侵入并消耗其他革兰氏阴性细菌。[S1]
 

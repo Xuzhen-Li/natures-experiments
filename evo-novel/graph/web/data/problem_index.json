@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:10:57Z",
+  "generated_at": "2026-12-31T22:18:28Z",
   "brand": "天然实验 · Nature's Experiments",
-  "problem_count": 19,
+  "problem_count": 20,
   "problems": [
     {
       "id": "regeneration",
@@ -93,8 +93,7 @@
         "adineta-vaga",
         "hypsibius-exemplaris",
         "deinococcus-radiodurans",
-        "physcomitrium-patens",
-        "porphyra-umbilicalis"
+        "physcomitrium-patens"
       ],
       "species_otts": [
         47947,
@@ -103,10 +102,9 @@
         681215,
         7485612,
         563955,
-        821359,
-        726207
+        821359
       ],
-      "count": 8
+      "count": 7
     },
     {
       "id": "longevity",
@@ -231,7 +229,6 @@
         "crassostrea-gigas",
         "tetrahymena-thermophila",
         "phytophthora-infestans",
-        "coprinopsis-cinerea",
         "entomophthora-muscae",
         "ginkgo-biloba",
         "pinus-taeda",
@@ -247,14 +244,13 @@
         987409,
         180195,
         775725,
-        737441,
         167668,
         994084,
         1075736,
         1073327,
         494245
       ],
-      "count": 14
+      "count": 13
     },
     {
       "id": "genome_reduction",
@@ -507,7 +503,6 @@
         "hirudo-medicinalis",
         "tetranychus-urticae",
         "bugula-neritina",
-        "pristionchus-pacificus",
         "lineus-longissimus",
         "notospermus-geniculatus",
         "streptomyces-coelicolor",
@@ -515,7 +510,6 @@
         "aspergillus-nidulans",
         "penicillium-rubens",
         "xanthoria-parietina",
-        "schizophyllum-commune",
         "dunaliella-salina",
         "selaginella-moellendorffii",
         "artemisia-annua",
@@ -530,7 +524,6 @@
         954042,
         106112,
         100737,
-        197875,
         283800,
         317572,
         102276,
@@ -538,7 +531,6 @@
         117339,
         1034308,
         1001387,
-        8357,
         347103,
         799880,
         637444,
@@ -547,7 +539,7 @@
         756728,
         160850
       ],
-      "count": 21
+      "count": 19
     },
     {
       "id": "sensory_extreme",
@@ -560,7 +552,6 @@
         "apis-mellifera",
         "octopus-bimaculoides",
         "dionaea-muscipula",
-        "platynereis-dumerilii",
         "limulus-polyphemus",
         "aurelia-aurita",
         "aplysia-californica",
@@ -579,7 +570,6 @@
         461645,
         609510,
         14971,
-        305770,
         511973,
         404481,
         51009,
@@ -592,7 +582,7 @@
         120245,
         422679
       ],
-      "count": 17
+      "count": 16
     },
     {
       "id": "appendage_innovation",
@@ -606,9 +596,7 @@
         "drosophila-melanogaster",
         "lingula-anatina",
         "ciona-intestinalis",
-        "saccoglossus-kowalevskii",
-        "sycon-ciliatum",
-        "priapulus-caudatus"
+        "saccoglossus-kowalevskii"
       ],
       "species_otts": [
         768674,
@@ -617,11 +605,9 @@
         505714,
         1027439,
         744224,
-        570370,
-        684951,
-        1033111
+        570370
       ],
-      "count": 9
+      "count": 7
     },
     {
       "id": "salinity_tolerance",
@@ -690,6 +676,31 @@
         201128
       ],
       "count": 18
+    },
+    {
+      "id": "development_reproduction",
+      "label_zh": "发育与繁殖",
+      "label_en": "development and reproduction",
+      "description_zh": "身体结构和组织如何形成，发育如何响应环境，以及有性生殖和交配如何进行",
+      "species_slugs": [
+        "platynereis-dumerilii",
+        "pristionchus-pacificus",
+        "sycon-ciliatum",
+        "priapulus-caudatus",
+        "coprinopsis-cinerea",
+        "schizophyllum-commune",
+        "porphyra-umbilicalis"
+      ],
+      "species_otts": [
+        305770,
+        197875,
+        684951,
+        1033111,
+        737441,
+        8357,
+        726207
+      ],
+      "count": 7
     }
   ],
   "by_intake_type": {
