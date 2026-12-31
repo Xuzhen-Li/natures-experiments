@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:06:50Z",
+  "generated_at": "2026-12-31T22:10:07Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 159,
+  "species_count": 165,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -19444,6 +19444,216 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "beroe-ovata",
+      "sci_name": "Beroe ovata",
+      "display_species": "Beroe ovata",
+      "common_zh": "Beroe ovata",
+      "common_en": "Beroe ovata",
+      "kingdom_or_clade": "Animalia / Ctenophora / Nuda / Beroida / Beroidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 10201,
+      "oz_ott": 622399,
+      "oz_name": "Beroe ovata",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 622399（ozid -814247）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "TimeTree 查询 Beroe ovata 与 Mnemiopsis leidyi 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海水 [S2]",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "专门捕食其他栉水母的栉水母",
+      "documentary_story": "Beroe ovata 是一种栉水母。与食性较广的其他肉食性栉水母不同，Beroe 属的栉水母只捕食其他栉水母。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `622399`），叶节点不带年代。[S4] TimeTree 查询 Beroe ovata 与 Mnemiopsis leidyi 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "beroe-ovata-trait",
+          "name_zh": "专门捕食其他栉水母的栉水母",
+          "name_en": "Beroe ovata",
+          "description_zh": "Beroe ovata 只捕食栉水母，其基因组中缺少消化许多其他猎物所需的几丁质酶基因。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "Beroe ovata 吞食其他栉水母。它缺少几丁质酶，但保留了感光视蛋白基因。[S1]",
+        "physiology_zh": "Beroe ovata 只捕食栉水母，其基因组中缺少消化许多其他猎物所需的几丁质酶基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_946803715.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 91597139,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_946803715.1`，记录名为 Beroe ovata，级别 Scaffold，总长 91,597,139 bp，该记录没有给出染色体数。[S3] 2024 年的基因组研究将大量基因丢失和基因调控变化与该种的食性联系起来。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_946803715.1`，记录名为 Beroe ovata，级别 Scaffold，总长 91,597,139 bp，该记录没有给出染色体数。[S3] 2024 年的基因组研究将大量基因丢失和基因调控变化与该种的食性联系起来。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10201/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Mnemiopsis leidyi",
+          "common_zh": "淡海栉水母",
+          "oz_ott": 161877,
+          "oz_name": "Mnemiopsis leidyi",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种栉水母，食性较广，可用于比较食性与基因丢失的关系。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种栉水母，食性较广，可用于比较食性与基因丢失的关系。",
+          "why_close_zh": "另一种栉水母，食性较广，可用于比较食性与基因丢失的关系。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Aurelia aurita",
+          "common_zh": "海月水母",
+          "oz_ott": 404481,
+          "oz_name": "Aurelia aurita",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "属于刺胞动物的凝胶状海洋动物，可用于比较不同门类浮游动物的身体结构。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "属于刺胞动物的凝胶状海洋动物，可用于比较不同门类浮游动物的身体结构。",
+          "independence_zh": "属于刺胞动物的凝胶状海洋动物，可用于比较不同门类浮游动物的身体结构。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "beroe-ovata-solved",
+          "title_zh": "专门捕食栉水母的动物丢失了哪些基因",
+          "genes_or_pathways": [
+            "chitinase",
+            "opsins"
+          ],
+          "summary_zh": "Beroe ovata 只捕食栉水母，其基因组中缺少消化许多其他猎物所需的几丁质酶基因。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1093/nargab/lqae072",
+          "source_id": "S1",
+          "verbatim_quote": "As the sister group to all other animals, ctenophores (comb jellies) are important for understanding the emergence and diversification of numerous animal traits"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "beroe-ovata-open",
+          "question_zh": "基因丢失和基因表达变化分别在多大程度上造成了该种身体结构和食性的改变？",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 161877,
+          "convergent_ott": 404481,
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Vargas AM, DeBiasse MB, Dykes LL, et al. (2024). Morphological and dietary changes encoded in the genome of Beroe ovata, a ctenophore-eating ctenophore. NAR genomics and bioinformatics.",
+          "url": "https://doi.org/10.1093/nargab/lqae072"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Breitbart M, Benner BE, Jernigan PE, et al. (2015). Discovery, Prevalence, and Persistence of Novel Circular Single-Stranded DNA Viruses in the Ctenophores Mnemiopsis leidyi and Beroe ovata. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2015.01427"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 10201",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10201/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5233152",
+          "url": "https://www.gbif.org/species/5233152"
+        }
+      ],
+      "pending_notes": [
+        "TimeTree 查询 Beroe ovata 与 Mnemiopsis leidyi 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5233152/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Ctenophora",
+        "Nuda",
+        "Beroida",
+        "Beroidae",
+        "Beroe",
+        "Beroe_ovata"
+      ],
+      "github_doc_path": "species/Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "mnemiopsis-leidyi",
       "sci_name": "Mnemiopsis leidyi",
       "display_species": "Mnemiopsis leidyi",
@@ -23342,6 +23552,213 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "macrostomum-lignano",
+      "sci_name": "Macrostomum lignano",
+      "display_species": "Macrostomum lignano",
+      "common_zh": "Macrostomum lignano",
+      "common_en": "Macrostomum lignano",
+      "kingdom_or_clade": "Animalia / Platyhelminthes / Turbellaria / Macrostomorpha / Macrostomidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 282301,
+      "oz_ott": 735030,
+      "oz_name": "Macrostomum lignano",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 735030（ozid -918600）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "TimeTree 查询 Macrostomum lignano 与 Dugesia japonica 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "[待确认]",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "可再生的扁形动物；研究成体干细胞",
+      "documentary_story": "Macrostomum lignano 是一种自由生活的扁形动物。受伤后，它依靠大量称为新母细胞的体干细胞进行再生。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `735030`），叶节点不带年代。[S4] TimeTree 查询 Macrostomum lignano 与 Dugesia japonica 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "macrostomum-lignano-trait",
+          "name_zh": "可再生的扁形动物；研究成体干细胞",
+          "name_en": "Macrostomum lignano",
+          "description_zh": "显微注射结合低剂量照射可以建立稳定遗传的转基因品系，用于追踪不同组织在再生中的变化。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "体内有丰富的体干细胞，即新母细胞，受伤后参与组织再生。[S1]",
+        "physiology_zh": "显微注射结合低剂量照射可以建立稳定遗传的转基因品系，用于追踪不同组织在再生中的变化。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_002269645.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 764410778,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_002269645.1`，记录名为 Macrostomum lignano，级别 Scaffold，总长 764,410,778 bp，该记录没有给出染色体数。[S3] 2015 年的研究发现，约 75% 的基因组序列由简单重复序列和转座子序列组成，因此使用长读长测序进行组装。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_002269645.1`，记录名为 Macrostomum lignano，级别 Scaffold，总长 764,410,778 bp，该记录没有给出染色体数。[S3] 2015 年的研究发现，约 75% 的基因组序列由简单重复序列和转座子序列组成，因此使用长读长测序进行组装。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/282301/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种可再生的自由生活扁形动物，可用于比较扁形动物的再生机制。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种可再生的自由生活扁形动物，可用于比较扁形动物的再生机制。",
+          "why_close_zh": "另一种可再生的自由生活扁形动物，可用于比较扁形动物的再生机制。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ambystoma mexicanum",
+          "common_zh": "墨西哥钝口螈",
+          "oz_ott": 984726,
+          "oz_name": "Ambystoma mexicanum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "脊椎动物中的再生模型，可用于比较远缘动物的组织再生。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "脊椎动物中的再生模型，可用于比较远缘动物的组织再生。",
+          "independence_zh": "脊椎动物中的再生模型，可用于比较远缘动物的组织再生。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "macrostomum-lignano-solved",
+          "title_zh": "用转基因方法研究扁形动物的再生",
+          "genes_or_pathways": [],
+          "summary_zh": "显微注射结合低剂量照射可以建立稳定遗传的转基因品系，用于追踪不同组织在再生中的变化。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1516718112",
+          "source_id": "S1",
+          "verbatim_quote": "The free-living flatworm, Macrostomum lignano has an impressive regenerative capacity"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "macrostomum-lignano-open",
+          "question_zh": "新母细胞如何决定要形成哪一种组织，并在再生完成后停止增殖？",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 101220,
+          "convergent_ott": 984726,
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Wasik K, Gurtowski J, Zhou X, et al. (2015). Genome and transcriptome of the regeneration-competent flatworm, Macrostomum lignano. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1516718112"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wudarski J, Simanov D, Ustyantsev K, et al. (2017). Efficient transgenesis and annotated genome sequence of the regenerative flatworm model Macrostomum lignano. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-017-02214-8"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 282301",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/282301/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5891912",
+          "url": "https://www.gbif.org/species/5891912"
+        }
+      ],
+      "pending_notes": [
+        "TimeTree 查询 Macrostomum lignano 与 Dugesia japonica 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5891912/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Platyhelminthes",
+        "Turbellaria",
+        "Macrostomorpha",
+        "Macrostomidae",
+        "Macrostomum",
+        "Macrostomum_lignano"
+      ],
+      "github_doc_path": "species/Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "sycon-ciliatum",
       "sci_name": "Sycon ciliatum",
       "display_species": "Sycon ciliatum",
@@ -24250,6 +24667,227 @@
         "Adineta_vaga"
       ],
       "github_doc_path": "species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "brachionus-plicatilis",
+      "sci_name": "Brachionus plicatilis",
+      "display_species": "Brachionus plicatilis",
+      "common_zh": "褶皱壁尾轮虫",
+      "common_en": "Brachionus plicatilis",
+      "kingdom_or_clade": "Animalia / Rotifera / Eurotatoria / Ploima / Brachionidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 10195,
+      "oz_ott": 471703,
+      "oz_name": "Brachionus plicatilis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 471703（ozid -914289）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "TimeTree 查询 Brachionus plicatilis 与 Adineta vaga 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "水环境 [S1]",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "广盐性轮虫；研究休眠卵和生殖方式转换",
+      "documentary_story": "褶皱壁尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `471703`），叶节点不带年代。[S4] TimeTree 查询 Brachionus plicatilis 与 Adineta vaga 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "brachionus-plicatilis-trait",
+          "name_zh": "广盐性轮虫；研究休眠卵和生殖方式转换",
+          "name_en": "Brachionus plicatilis",
+          "description_zh": "该种可以在无性生殖和有性生殖之间转换，有性生殖周期与休眠卵的形成有关。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "dormancy",
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "成体属于微型单巢轮虫；休眠卵使种群能够度过不利环境。[S1]",
+        "physiology_zh": "该种可以在无性生殖和有性生殖之间转换，有性生殖周期与休眠卵的形成有关。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_010279815.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 106939251,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_010279815.1`，记录名为 Brachionus plicatilis，级别 Scaffold，总长 106,939,251 bp，该记录没有给出染色体数。[S3] 2007 年的 cDNA 研究获得了 2,300 多条表达序列标签，对应 450 多条转录本，为了解该种的基因表达提供了早期数据。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_010279815.1`，记录名为 Brachionus plicatilis，级别 Scaffold，总长 106,939,251 bp，该记录没有给出染色体数。[S3] 2007 年的 cDNA 研究获得了 2,300 多条表达序列标签，对应 450 多条转录本，为了解该种的基因表达提供了早期数据。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10195/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Adineta vaga",
+          "common_zh": "游荡旋轮虫",
+          "oz_ott": 681215,
+          "oz_name": "Adineta vaga",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种轮虫，可用于比较轮虫的休眠、生殖和环境耐受方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种轮虫，可用于比较轮虫的休眠、生殖和环境耐受方式。",
+          "why_close_zh": "另一种轮虫，可用于比较轮虫的休眠、生殖和环境耐受方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Daphnia pulex",
+          "common_zh": "蚤状溞",
+          "oz_ott": 59086,
+          "oz_name": "Daphnia pulex",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同样具有孤雌生殖的水生动物，可用于比较不同类群的生殖周期。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "同样具有孤雌生殖的水生动物，可用于比较不同类群的生殖周期。",
+          "independence_zh": "同样具有孤雌生殖的水生动物，可用于比较不同类群的生殖周期。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "brachionus-plicatilis-solved",
+          "title_zh": "用休眠卵度过不利环境的轮虫",
+          "genes_or_pathways": [
+            "lea-1",
+            "lea-2",
+            "lea-3",
+            "shsp-3"
+          ],
+          "summary_zh": "该种可以在无性生殖和有性生殖之间转换，有性生殖周期与休眠卵的形成有关。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/1471-2164-10-108",
+          "source_id": "S1",
+          "verbatim_quote": "Background Microscopic monogonont rotifers, including the euryhaline species Brachionus plicatilis, are typically found in water bodies where environmental factors restrict population growth to short periods lasting days or months"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "brachionus-plicatilis-open",
+          "question_zh": "环境中的哪些变化会触发有性生殖，休眠卵又如何维持数十年的活力？",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 681215,
+          "convergent_ott": 59086,
+          "problem_tags": [
+            "dormancy",
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "dormancy",
+        "salinity_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Denekamp NY, Thorne MA, Clark MS, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics.",
+          "url": "https://doi.org/10.1186/1471-2164-10-108"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Suga K, Welch DM, Tanaka Y, Sakakura Y, Hagiwara A (2007). Analysis of expressed sequence tags of the cyclically parthenogenetic rotifer Brachionus plicatilis. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0000671"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 10195",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10195/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 4984146",
+          "url": "https://www.gbif.org/species/4984146"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q2488359: Brachionus plicatilis",
+          "url": "https://www.wikidata.org/wiki/Q2488359"
+        }
+      ],
+      "pending_notes": [
+        "TimeTree 查询 Brachionus plicatilis 与 Adineta vaga 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/4984146/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Rotifera",
+        "Eurotatoria",
+        "Ploima",
+        "Brachionidae",
+        "Brachionus",
+        "Brachionus_plicatilis"
+      ],
+      "github_doc_path": "species/Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -26555,6 +27193,221 @@
         "Chlorobaculum_tepidum"
       ],
       "github_doc_path": "species/Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "bdellovibrio-bacteriovorus",
+      "sci_name": "Bdellovibrio bacteriovorus",
+      "display_species": "Bdellovibrio bacteriovorus",
+      "common_zh": "Bdellovibrio bacteriovorus",
+      "common_en": "Bdellovibrio bacteriovorus",
+      "kingdom_or_clade": "Bacteria / Bdellovibrionota / Bdellovibrionia / Bdellovibrionales / Bdellovibrionaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 959,
+      "oz_ott": 379944,
+      "oz_name": "Bdellovibrio bacteriovorus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 379944（ozid -38983）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "多种自然环境 [S2]",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "捕食其他细菌的细菌",
+      "documentary_story": "Bdellovibrio bacteriovorus 是一种革兰氏阴性细菌，会侵入并消耗其他革兰氏阴性细菌。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `379944`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "bdellovibrio-bacteriovorus-trait",
+          "name_zh": "捕食其他细菌的细菌",
+          "name_en": "Bdellovibrio bacteriovorus",
+          "description_zh": "研究者确定了 140 个攻击期启动子，其中常见的 DNA 结合位点与大肠杆菌 FliA 的结合位点相似。他们据此推断，FliA 已成为 Bdellovibrio 攻击期的全局调控因子。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "攻击期细胞能快速游动；进入猎物后的生长期细胞不能运动。[S2]",
+        "physiology_zh": "研究者确定了 140 个攻击期启动子，其中常见的 DNA 结合位点与大肠杆菌 FliA 的结合位点相似。他们据此推断，FliA 已成为 Bdellovibrio 攻击期的全局调控因子。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000196175.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 3782950,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000196175.1`，记录名为 Bdellovibrio bacteriovorus HD100，级别 Complete Genome，总长 3,782,950 bp，记录的染色体数为 1。[S3] 2004 年的研究报道了 HD100 的完整基因组，并分析了与捕食有关的酶和转运蛋白基因。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000196175.1`，记录名为 Bdellovibrio bacteriovorus HD100，级别 Complete Genome，总长 3,782,950 bp，记录的染色体数为 1。[S3] 2004 年的研究报道了 HD100 的完整基因组，并分析了与捕食有关的酶和转运蛋白基因。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/959/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "一种革兰氏阴性细菌，也被用作 Bdellovibrio 捕食实验中的猎物。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "一种革兰氏阴性细菌，也被用作 Bdellovibrio 捕食实验中的猎物。",
+          "why_close_zh": "一种革兰氏阴性细菌，也被用作 Bdellovibrio 捕食实验中的猎物。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Myxococcus xanthus",
+          "common_zh": "黄色粘球菌",
+          "oz_ott": 351447,
+          "oz_name": "Myxococcus xanthus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "远离 Bdellovibrio 的另一个细菌类群，可用于比较细菌的生活方式和基因组。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "远离 Bdellovibrio 的另一个细菌类群，可用于比较细菌的生活方式和基因组。",
+          "independence_zh": "远离 Bdellovibrio 的另一个细菌类群，可用于比较细菌的生活方式和基因组。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "bdellovibrio-bacteriovorus-solved",
+          "title_zh": "捕食性细菌怎样在寻找猎物和摄食之间切换",
+          "genes_or_pathways": [
+            "fliA"
+          ],
+          "summary_zh": "研究者确定了 140 个攻击期启动子，其中常见的 DNA 结合位点与大肠杆菌 FliA 的结合位点相似。他们据此推断，FliA 已成为 Bdellovibrio 攻击期的全局调控因子。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.1093027",
+          "source_id": "S1",
+          "verbatim_quote": "Predatory bacteria remain molecularly enigmatic, despite their presence in many microbial communities"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "bdellovibrio-bacteriovorus-open",
+          "question_zh": "细胞进入猎物后，是什么信号使它从攻击期切换到生长期？",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 351447,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Rendulic S, Jagtap P, Rosinus A, et al. (2004). A predator unmasked: life cycle of Bdellovibrio bacteriovorus from a genomic perspective. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.1093027"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Karunker I, Rotem O, Dori-Bachash M, Jurkevitch E, Sorek R (2013). A global transcriptional switch between the attack and growth forms of Bdellovibrio bacteriovorus. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0061850"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 959",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/959/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3220689",
+          "url": "https://www.gbif.org/species/3220689"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/959/562"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3220689/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Bdellovibrionota",
+        "Bdellovibrionia",
+        "Bdellovibrionales",
+        "Bdellovibrionaceae",
+        "Bdellovibrio",
+        "Bdellovibrio_bacteriovorus"
+      ],
+      "github_doc_path": "species/Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -33050,6 +33903,229 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "laccaria-bicolor",
+      "sci_name": "Laccaria bicolor",
+      "display_species": "Laccaria bicolor",
+      "common_zh": "双色蜡蘑",
+      "common_en": "Laccaria bicolor",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Agaricomycetes / Agaricales / Hydnangiaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 29883,
+      "oz_ott": 985685,
+      "oz_name": "Laccaria bicolor",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 985685（ozid -613430）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Laccaria bicolor 与 Amanita phalloides 的最近共同祖先中位分化时间为 211 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29883/67723）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤和植物根系 [S1]",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "外生菌根真菌；研究真菌与植物根系的共生",
+      "documentary_story": "双色蜡蘑（*Laccaria bicolor*）是一种外生菌根担子菌，与植物根系形成共生关系。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `985685`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Laccaria bicolor 与 Amanita phalloides 的最近共同祖先中位分化时间为 211 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29883/67723）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "laccaria-bicolor-trait",
+          "name_zh": "外生菌根真菌；研究真菌与植物根系的共生",
+          "name_en": "Laccaria bicolor",
+          "description_zh": "MiSSP7 增强 PtJAZ6 与 PtMYC2.1 的结合，并抑制 PtJAZ6 自身及与其他 JAZ 蛋白的二聚化。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "双色蜡蘑与植物根形成外生菌根，并分泌可影响植物茉莉酸信号的蛋白。[S1][S2]",
+        "physiology_zh": "MiSSP7 增强 PtJAZ6 与 PtMYC2.1 的结合，并抑制 PtJAZ6 自身及与其他 JAZ 蛋白的二聚化。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000143565.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 64877444,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000143565.1`，记录名为 Laccaria bicolor S238N-H82，级别 Scaffold，总长 64,877,444 bp，该记录没有给出染色体数。[S3] 2008 年发表的组装约为 65 Mb，预测约有 20,000 个蛋白编码基因，并含有大量转座子和重复序列。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000143565.1`，记录名为 Laccaria bicolor S238N-H82，级别 Scaffold，总长 64,877,444 bp，该记录没有给出染色体数。[S3] 2008 年发表的组装约为 65 Mb，预测约有 20,000 个蛋白编码基因，并含有大量转座子和重复序列。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/29883/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Amanita phalloides",
+          "common_zh": "毒鹅膏",
+          "oz_ott": 545199,
+          "oz_name": "Amanita phalloides",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种担子菌，可用于比较担子菌与植物根系的不同关系。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种担子菌，可用于比较担子菌与植物根系的不同关系。",
+          "why_close_zh": "另一种担子菌，可用于比较担子菌与植物根系的不同关系。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Rhizophagus irregularis",
+          "common_zh": "Rhizophagus irregularis",
+          "oz_ott": 403130,
+          "oz_name": "Rhizophagus irregularis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "属于球囊菌门的丛枝菌根真菌，可用于比较不同类型的菌根共生。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "属于球囊菌门的丛枝菌根真菌，可用于比较不同类型的菌根共生。",
+          "independence_zh": "属于球囊菌门的丛枝菌根真菌，可用于比较不同类型的菌根共生。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "laccaria-bicolor-solved",
+          "title_zh": "菌根真菌如何与植物根系建立共生",
+          "genes_or_pathways": [
+            "MiSSP7",
+            "PtJAZ6",
+            "PtMYC2"
+          ],
+          "summary_zh": "MiSSP7 增强 PtJAZ6 与 PtMYC2.1 的结合，并抑制 PtJAZ6 自身及与其他 JAZ 蛋白的二聚化。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature06556",
+          "source_id": "S1",
+          "verbatim_quote": "Mycorrhizal symbioses--the union of roots and soil fungi--are universal in terrestrial ecosystems and may have been fundamental to land colonization by plants"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "laccaria-bicolor-open",
+          "question_zh": "双色蜡蘑的其他小型分泌蛋白在共生建立和维持过程中分别起什么作用？",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 545199,
+          "convergent_ott": 403130,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Martin F, Aerts A, Ahrén D, et al. (2008). The genome of Laccaria bicolor provides insights into mycorrhizal symbiosis. Nature.",
+          "url": "https://doi.org/10.1038/nature06556"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Daguerre Y, Basso V, Hartmann-Wittulski S, et al. (2020). The mutualism effector MiSSP7 of Laccaria bicolor alters the interactions between the poplar JAZ6 protein and its associated proteins. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-020-76832-6"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 29883",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/29883/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2530973",
+          "url": "https://www.gbif.org/species/2530973"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q373625: Laccaria bicolor",
+          "url": "https://www.wikidata.org/wiki/Q373625"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/29883/67723"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Laccaria bicolor 与 Amanita phalloides 的最近共同祖先中位分化时间为 211 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29883/67723）。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2530973/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Agaricomycetes",
+        "Agaricales",
+        "Hydnangiaceae",
+        "Laccaria",
+        "Laccaria_bicolor"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "coprinopsis-cinerea",
       "sci_name": "Coprinopsis cinerea",
       "display_species": "Coprinopsis cinerea",
@@ -38726,6 +39802,231 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "drosera-rotundifolia",
+      "sci_name": "Drosera rotundifolia",
+      "display_species": "Drosera rotundifolia",
+      "common_zh": "圆叶茅膏菜",
+      "common_en": "Drosera rotundifolia",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Caryophyllales / Droseraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 173423,
+      "oz_ott": 845045,
+      "oz_name": "Drosera rotundifolia",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 845045（ozid -390383）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosera rotundifolia 与 Dionaea muscipula 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173423/4362）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "养分贫乏的环境 [S1]",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "食虫植物；研究质体基因组变化和消化酶分泌",
+      "documentary_story": "圆叶茅膏菜（*Drosera rotundifolia*）是一种食虫植物，能捕捉并消化小动物，以获得额外营养。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `845045`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosera rotundifolia 与 Dionaea muscipula 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173423/4362）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "drosera-rotundifolia-trait",
+          "name_zh": "食虫植物；研究质体基因组变化和消化酶分泌",
+          "name_en": "Drosera rotundifolia",
+          "description_zh": "模拟猎物的不同化学物质会诱导不同的消化酶活性。几丁质酶可能参与分解昆虫猎物。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "叶片上有触毛，腺体头部的分泌细胞在受到诱导后会表达几丁质酶基因。[S2]",
+        "physiology_zh": "模拟猎物的不同化学物质会诱导不同的消化酶活性。几丁质酶可能参与分解昆虫猎物。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_054661215.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1144479430,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_054661215.1`，记录名为 Drosera rotundifolia，级别 Scaffold，总长 1,144,479,430 bp，该记录没有给出染色体数。[S3] 2019 年的研究测定的是质体基因组，而不是核基因组；其中的基因丢失和重排与一些寄生植物的演化变化相似。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_054661215.1`，记录名为 Drosera rotundifolia，级别 Scaffold，总长 1,144,479,430 bp，该记录没有给出染色体数。[S3] 2019 年的研究测定的是质体基因组，而不是核基因组；其中的基因丢失和重排与一些寄生植物的演化变化相似。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173423/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Dionaea muscipula",
+          "common_zh": "捕蝇草",
+          "oz_ott": 14971,
+          "oz_name": "Dionaea muscipula",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属茅膏菜科的食虫植物，可用于比较肉食性植物的营养获取方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同属茅膏菜科的食虫植物，可用于比较肉食性植物的营养获取方式。",
+          "why_close_zh": "同属茅膏菜科的食虫植物，可用于比较肉食性植物的营养获取方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Sapria himalayana",
+          "common_zh": "喜马拉雅寄生花",
+          "oz_ott": 1053599,
+          "oz_name": "Sapria himalayana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "丢失叶绿体基因组的寄生植物，可用于比较质体基因组的简化。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "丢失叶绿体基因组的寄生植物，可用于比较质体基因组的简化。",
+          "independence_zh": "丢失叶绿体基因组的寄生植物，可用于比较质体基因组的简化。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "drosera-rotundifolia-solved",
+          "title_zh": "食虫植物的质体基因组和消化酶",
+          "genes_or_pathways": [
+            "ycf1",
+            "ycf2"
+          ],
+          "summary_zh": "模拟猎物的不同化学物质会诱导不同的消化酶活性。几丁质酶可能参与分解昆虫猎物。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.3390/ijms20174107",
+          "source_id": "S1",
+          "verbatim_quote": "Carnivorous plants have the ability to capture and digest small animals as a source of additional nutrients, which allows them to grow in nutrient-poor habitats"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "drosera-rotundifolia-open",
+          "question_zh": "圆叶茅膏菜缺少这些质体基因后，相关功能是否转移到了核基因组，或者由其他途径补偿？",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 14971,
+          "convergent_ott": 1053599,
+          "problem_tags": [
+            "genome_reduction",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Gruzdev EV, Kadnikov VV, Beletsky AV, et al. (2019). Plastid Genomes of Carnivorous Plants Drosera rotundifolia and Nepenthes × ventrata Reveal Evolutionary Patterns Resembling Those Observed in Parasitic Plants. International journal of molecular sciences.",
+          "url": "https://doi.org/10.3390/ijms20174107"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Matusíková I, Salaj J, Moravcíková J, et al. (2005). Tentacles of in vitro-grown round-leaf sundew (Drosera rotundifolia L.) show induction of chitinase activity upon mimicking the presence of prey. Planta.",
+          "url": "https://doi.org/10.1007/s00425-005-0047-5"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 173423",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173423/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3191030",
+          "url": "https://www.gbif.org/species/3191030"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q21187: Drosera rotundifolia",
+          "url": "https://www.wikidata.org/wiki/Q21187"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/173423/4362"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosera rotundifolia 与 Dionaea muscipula 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173423/4362）。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3191030/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Drosera/Drosera_rotundifolia/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Caryophyllales",
+        "Droseraceae",
+        "Drosera",
+        "Drosera_rotundifolia"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Drosera/Drosera_rotundifolia/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "medicago-truncatula",
       "sci_name": "Medicago truncatula",
       "display_species": "Medicago truncatula",
@@ -42147,6 +43448,7 @@
     "35793": "hydractinia-symbiolongicarpus",
     "111442": "hydra-vulgaris",
     "404481": "aurelia-aurita",
+    "622399": "beroe-ovata",
     "161877": "mnemiopsis-leidyi",
     "174354": "patiria-miniata",
     "887212": "holothuria-glaberrima",
@@ -42164,10 +43466,12 @@
     "570365": "trichoplax-adhaerens",
     "101220": "dugesia-japonica",
     "191483": "schistosoma-mansoni",
+    "735030": "macrostomum-lignano",
     "684951": "sycon-ciliatum",
     "707499": "amphimedon-queenslandica",
     "1033111": "priapulus-caudatus",
     "681215": "adineta-vaga",
+    "471703": "brachionus-plicatilis",
     "7485612": "hypsibius-exemplaris",
     "33192": "halobacterium-salinarum",
     "44033": "methanocaldococcus-jannaschii",
@@ -42178,6 +43482,7 @@
     "102276": "streptomyces-coelicolor",
     "41294": "bacteroides-thetaiotaomicron",
     "1016090": "chlorobaculum-tepidum",
+    "379944": "bdellovibrio-bacteriovorus",
     "4646": "prochlorococcus-marinus",
     "563955": "deinococcus-radiodurans",
     "1089839": "geobacter-sulfurreducens",
@@ -42206,6 +43511,7 @@
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
+    "985685": "laccaria-bicolor",
     "737441": "coprinopsis-cinerea",
     "8357": "schizophyllum-commune",
     "665704": "puccinia-graminis",
@@ -42231,6 +43537,7 @@
     "799880": "selaginella-moellendorffii",
     "637444": "artemisia-annua",
     "309263": "arabidopsis-thaliana",
+    "845045": "drosera-rotundifolia",
     "1060499": "medicago-truncatula",
     "524094": "catharanthus-roseus",
     "756728": "vitis-vinifera",
@@ -42489,6 +43796,10 @@
     "Aurelia_aurita": "aurelia-aurita",
     "Aurelia-aurita": "aurelia-aurita",
     "aurelia_aurita": "aurelia-aurita",
+    "beroe-ovata": "beroe-ovata",
+    "Beroe_ovata": "beroe-ovata",
+    "Beroe-ovata": "beroe-ovata",
+    "beroe_ovata": "beroe-ovata",
     "mnemiopsis-leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis_leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis-leidyi": "mnemiopsis-leidyi",
@@ -42557,6 +43868,10 @@
     "Schistosoma_mansoni": "schistosoma-mansoni",
     "Schistosoma-mansoni": "schistosoma-mansoni",
     "schistosoma_mansoni": "schistosoma-mansoni",
+    "macrostomum-lignano": "macrostomum-lignano",
+    "Macrostomum_lignano": "macrostomum-lignano",
+    "Macrostomum-lignano": "macrostomum-lignano",
+    "macrostomum_lignano": "macrostomum-lignano",
     "sycon-ciliatum": "sycon-ciliatum",
     "Sycon_ciliatum": "sycon-ciliatum",
     "Sycon-ciliatum": "sycon-ciliatum",
@@ -42573,6 +43888,10 @@
     "Adineta_vaga": "adineta-vaga",
     "Adineta-vaga": "adineta-vaga",
     "adineta_vaga": "adineta-vaga",
+    "brachionus-plicatilis": "brachionus-plicatilis",
+    "Brachionus_plicatilis": "brachionus-plicatilis",
+    "Brachionus-plicatilis": "brachionus-plicatilis",
+    "brachionus_plicatilis": "brachionus-plicatilis",
     "hypsibius-exemplaris": "hypsibius-exemplaris",
     "Hypsibius_exemplaris": "hypsibius-exemplaris",
     "Hypsibius-exemplaris": "hypsibius-exemplaris",
@@ -42613,6 +43932,10 @@
     "Chlorobaculum_tepidum": "chlorobaculum-tepidum",
     "Chlorobaculum-tepidum": "chlorobaculum-tepidum",
     "chlorobaculum_tepidum": "chlorobaculum-tepidum",
+    "bdellovibrio-bacteriovorus": "bdellovibrio-bacteriovorus",
+    "Bdellovibrio_bacteriovorus": "bdellovibrio-bacteriovorus",
+    "Bdellovibrio-bacteriovorus": "bdellovibrio-bacteriovorus",
+    "bdellovibrio_bacteriovorus": "bdellovibrio-bacteriovorus",
     "prochlorococcus-marinus": "prochlorococcus-marinus",
     "Prochlorococcus_marinus": "prochlorococcus-marinus",
     "Prochlorococcus-marinus": "prochlorococcus-marinus",
@@ -42725,6 +44048,10 @@
     "Podospora_anserina": "podospora-anserina",
     "Podospora-anserina": "podospora-anserina",
     "podospora_anserina": "podospora-anserina",
+    "laccaria-bicolor": "laccaria-bicolor",
+    "Laccaria_bicolor": "laccaria-bicolor",
+    "Laccaria-bicolor": "laccaria-bicolor",
+    "laccaria_bicolor": "laccaria-bicolor",
     "coprinopsis-cinerea": "coprinopsis-cinerea",
     "Coprinopsis_cinerea": "coprinopsis-cinerea",
     "Coprinopsis-cinerea": "coprinopsis-cinerea",
@@ -42825,6 +44152,10 @@
     "Arabidopsis_thaliana": "arabidopsis-thaliana",
     "Arabidopsis-thaliana": "arabidopsis-thaliana",
     "arabidopsis_thaliana": "arabidopsis-thaliana",
+    "drosera-rotundifolia": "drosera-rotundifolia",
+    "Drosera_rotundifolia": "drosera-rotundifolia",
+    "Drosera-rotundifolia": "drosera-rotundifolia",
+    "drosera_rotundifolia": "drosera-rotundifolia",
     "medicago-truncatula": "medicago-truncatula",
     "Medicago_truncatula": "medicago-truncatula",
     "Medicago-truncatula": "medicago-truncatula",
@@ -43077,6 +44408,7 @@
       "hydractinia-symbiolongicarpus",
       "hydra-vulgaris",
       "aurelia-aurita",
+      "beroe-ovata",
       "mnemiopsis-leidyi",
       "patiria-miniata",
       "holothuria-glaberrima",
@@ -43094,10 +44426,12 @@
       "trichoplax-adhaerens",
       "dugesia-japonica",
       "schistosoma-mansoni",
+      "macrostomum-lignano",
       "sycon-ciliatum",
       "amphimedon-queenslandica",
       "priapulus-caudatus",
       "adineta-vaga",
+      "brachionus-plicatilis",
       "hypsibius-exemplaris",
       "halobacterium-salinarum",
       "methanocaldococcus-jannaschii",
@@ -43108,6 +44442,7 @@
       "streptomyces-coelicolor",
       "bacteroides-thetaiotaomicron",
       "chlorobaculum-tepidum",
+      "bdellovibrio-bacteriovorus",
       "prochlorococcus-marinus",
       "deinococcus-radiodurans",
       "geobacter-sulfurreducens",
@@ -43136,6 +44471,7 @@
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
+      "laccaria-bicolor",
       "coprinopsis-cinerea",
       "schizophyllum-commune",
       "puccinia-graminis",
@@ -43161,6 +44497,7 @@
       "selaginella-moellendorffii",
       "artemisia-annua",
       "arabidopsis-thaliana",
+      "drosera-rotundifolia",
       "medicago-truncatula",
       "catharanthus-roseus",
       "vitis-vinifera",

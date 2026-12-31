@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-156%20科%20159%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-161%20科%20165%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 18 大门类 73 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata`、纽形动物门 `Nemertea`和曳鳃动物门 `Priapulida`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 15 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 14 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 156 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 18 大门类 76 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata`、纽形动物门 `Nemertea`和曳鳃动物门 `Priapulida`）、植物界 27 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 16 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 15 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 161 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 156 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 161 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（156 个代表科、159 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（161 个代表科、165 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -1212,6 +1212,48 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Beroe_ovata_%28I0855%29_%2815311747649%29.jpg/960px-Beroe_ovata_%28I0855%29_%2815311747649%29.jpg" alt="Beroe ovata" width="100%" />
+      <p><strong>Beroe ovata <em>Beroe ovata</em></strong> · <code>Nuda · Beroidae</code> · <code>新兴模型</code></p>
+      <p>专门捕食其他栉水母的栉水母。</p>
+      <p><a href="species/Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=beroe-ovata">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2012-09-22_Laccaria_bicolor_%28Maire%29_P.D._Orton_270921_crop.jpg/960px-2012-09-22_Laccaria_bicolor_%28Maire%29_P.D._Orton_270921_crop.jpg" alt="双色蜡蘑 Laccaria bicolor" width="100%" />
+      <p><strong>双色蜡蘑 <em>Laccaria bicolor</em></strong> · <code>Agaricomycetes · Hydnangiaceae</code> · <code>已解经典</code></p>
+      <p>外生菌根真菌；研究真菌与植物根系的共生。</p>
+      <p><a href="species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=laccaria-bicolor">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg" alt="Bdellovibrio bacteriovorus" width="100%" />
+      <p><strong>Bdellovibrio bacteriovorus <em>Bdellovibrio bacteriovorus</em></strong> · <code>Bdellovibrionia · Bdellovibrionaceae</code> · <code>已解经典</code></p>
+      <p>捕食其他细菌的细菌。</p>
+      <p><a href="species/Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bdellovibrio-bacteriovorus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/20250705_tourbi%C3%A8re_Logn%C3%A9_Drosera_rotundifolia1.jpg/960px-20250705_tourbi%C3%A8re_Logn%C3%A9_Drosera_rotundifolia1.jpg" alt="圆叶茅膏菜 Drosera rotundifolia" width="100%" />
+      <p><strong>圆叶茅膏菜 <em>Drosera rotundifolia</em></strong> · <code>Magnoliopsida · Droseraceae</code> · <code>已解经典</code></p>
+      <p>食虫植物；研究质体基因组变化和消化酶分泌。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Drosera/Drosera_rotundifolia/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=drosera-rotundifolia">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Macrostomum_lignano.jpg/960px-Macrostomum_lignano.jpg" alt="Macrostomum lignano" width="100%" />
+      <p><strong>Macrostomum lignano <em>Macrostomum lignano</em></strong> · <code>Turbellaria · Macrostomidae</code> · <code>新兴模型</code></p>
+      <p>可再生的扁形动物；研究成体干细胞。</p>
+      <p><a href="species/Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrostomum-lignano">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brachionus_plicatilis.jpg/960px-Brachionus_plicatilis.jpg" alt="褶皱壁尾轮虫 Brachionus plicatilis" width="100%" />
+      <p><strong>褶皱壁尾轮虫 <em>Brachionus plicatilis</em></strong> · <code>Eurotatoria · Brachionidae</code> · <code>新兴模型</code></p>
+      <p>广盐性轮虫；研究休眠卵和生殖方式转换。</p>
+      <p><a href="species/Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=brachionus-plicatilis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -1228,7 +1270,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 73 科）
+├── Animalia（动物界 · 76 科）
 │   ├── Annelida
 │   │   ├── Clitellata
 │   │   │   └── Arhynchobdellida
@@ -1449,6 +1491,11 @@ species/
 │   │               └── Aurelia
 │   │                   └── Aurelia_aurita（海月水母）
 │   ├── Ctenophora
+│   │   ├── Nuda
+│   │   │   └── Beroida
+│   │   │       └── Beroidae
+│   │   │           └── Beroe
+│   │   │               └── Beroe_ovata
 │   │   └── Tentaculata
 │   │       └── Lobata
 │   │           └── Bolinopsidae
@@ -1541,11 +1588,16 @@ species/
 │   │   │       └── Dugesiidae
 │   │   │           └── Dugesia
 │   │   │               └── Dugesia_japonica（日本三角涡虫）
-│   │   └── Trematoda
-│   │       └── Diplostomida
-│   │           └── Schistosomatidae
-│   │               └── Schistosoma
-│   │                   └── Schistosoma_mansoni（曼森氏裂体吸虫）
+│   │   ├── Trematoda
+│   │   │   └── Diplostomida
+│   │   │       └── Schistosomatidae
+│   │   │           └── Schistosoma
+│   │   │               └── Schistosoma_mansoni（曼森氏裂体吸虫）
+│   │   └── Turbellaria
+│   │       └── Macrostomorpha
+│   │           └── Macrostomidae
+│   │               └── Macrostomum
+│   │                   └── Macrostomum_lignano
 │   ├── Porifera
 │   │   ├── Calcarea
 │   │   │   └── Leucosolenida
@@ -1565,10 +1617,14 @@ species/
 │   │                   └── Priapulus_caudatus
 │   ├── Rotifera
 │   │   └── Eurotatoria
-│   │       └── Bdelloidea
-│   │           └── Adinetidae
-│   │               └── Adineta
-│   │                   └── Adineta_vaga（游荡旋轮虫）
+│   │       ├── Bdelloidea
+│   │       │   └── Adinetidae
+│   │       │       └── Adineta
+│   │       │           └── Adineta_vaga（游荡旋轮虫）
+│   │       └── Ploima
+│   │           └── Brachionidae
+│   │               └── Brachionus
+│   │                   └── Brachionus_plicatilis（褶皱壁尾轮虫）
 │   └── Tardigrada
 │       └── Eutardigrada
 │           └── Parachela
@@ -1614,7 +1670,7 @@ species/
 │               └── Sulfolobaceae
 │                   └── Sulfolobus
 │                       └── Sulfolobus_acidocaldarius（嗜酸热硫化叶菌）
-├── Bacteria（细菌界 · 14 科）
+├── Bacteria（细菌界 · 15 科）
 │   ├── Actinobacteriota
 │   │   └── Actinomycetia
 │   │       └── Streptomycetales
@@ -1632,6 +1688,12 @@ species/
 │   │           └── Chlorobiaceae
 │   │               └── Chlorobaculum
 │   │                   └── Chlorobaculum_tepidum
+│   ├── Bdellovibrionota
+│   │   └── Bdellovibrionia
+│   │       └── Bdellovibrionales
+│   │           └── Bdellovibrionaceae
+│   │               └── Bdellovibrio
+│   │                   └── Bdellovibrio_bacteriovorus
 │   ├── Cyanobacteriota
 │   │   └── Cyanophyceae
 │   │       └── Synechococcales
@@ -1757,7 +1819,7 @@ species/
 │               └── Peronosporaceae
 │                   └── Phytophthora
 │                       └── Phytophthora_infestans（致病疫霉）
-├── Fungi（真菌界 · 15 科、16 种）
+├── Fungi（真菌界 · 16 科、17 种）
 │   ├── Ascomycota
 │   │   ├── Eurotiomycetes
 │   │   │   └── Eurotiales
@@ -1792,6 +1854,9 @@ species/
 │   │   │       ├── Amanitaceae
 │   │   │       │   └── Amanita
 │   │   │       │       └── Amanita_phalloides（毒鹅膏）
+│   │   │       ├── Hydnangiaceae
+│   │   │       │   └── Laccaria
+│   │   │       │       └── Laccaria_bicolor（双色蜡蘑）
 │   │   │       ├── Psathyrellaceae
 │   │   │       │   └── Coprinopsis
 │   │   │       │       └── Coprinopsis_cinerea（灰色拟鬼伞）
@@ -1928,8 +1993,10 @@ species/
 │       │   │           └── Arabidopsis_thaliana（拟南芥）
 │       │   ├── Caryophyllales
 │       │   │   └── Droseraceae
-│       │   │       └── Dionaea
-│       │   │           └── Dionaea_muscipula（捕蝇草）
+│       │   │       ├── Dionaea
+│       │   │       │   └── Dionaea_muscipula（捕蝇草）
+│       │   │       └── Drosera
+│       │   │           └── Drosera_rotundifolia（圆叶茅膏菜）
 │       │   ├── Fabales
 │       │   │   └── Fabaceae
 │       │   │       └── Medicago
@@ -2137,12 +2204,12 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 酿酒酵母 *Saccharomyces cerevisiae* | Eryk Dominikowski | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:S. cerevisiae.jpg](https://commons.wikimedia.org/wiki/File:S._cerevisiae.jpg) |
 | 秀丽隐杆线虫 *Caenorhabditis elegans* | ZEISS Microscopy | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:C. elegans, model organism in life sciences (28703152561).jpg](<https://commons.wikimedia.org/wiki/File:C._elegans,_model_organism_in_life_sciences_(28703152561).jpg>) |
 | 昆士兰海绵 *Amphimedon queenslandica* | Maja Adamska 等 | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Amphimedon queenslandica adult.png](https://commons.wikimedia.org/wiki/File:Amphimedon_queenslandica_adult.png) |
-| 淡海栉水母 *Mnemiopsis leidyi* | Robert Aguilar, Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Mnemiopsis leidyi (I0853) (14921061575).jpg](<https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi_(I0853)_(14921061575).jpg>) |
+| 淡海栉水母 *Mnemiopsis leidyi* | Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Mnemiopsis leidyi (I0853) (14921061575).jpg](<https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi_(I0853)_(14921061575).jpg>) |
 | 着色泡林虫 *Paulinella chromatophora* | Eva C.M. Nowack | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Paulinella-chromatophora-fig1ab.jpg](https://commons.wikimedia.org/wiki/File:Paulinella-chromatophora-fig1ab.jpg) |
 | 拟南芥 *Arabidopsis thaliana* | Apple2000 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Arabidopsis thaliana01.jpg](https://commons.wikimedia.org/wiki/File:Arabidopsis_thaliana01.jpg) |
 | 黑腹果蝇 *Drosophila melanogaster* | Alexis | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Drosophila melanogaster 53362116.jpg](https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg) |
 | 恶性疟原虫 *Plasmodium falciparum* | CDC / Steven Glenn | Public domain | [File:Plasmodium falciparum macrogametocyte 5942 lores.jpg](https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_macrogametocyte_5942_lores.jpg) |
-| 星状海葵 *Nematostella vectensis* | Robert Aguilar, Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Nematostella vectensis (I1425) 017 (31164408140).jpg](<https://commons.wikimedia.org/wiki/File:Nematostella_vectensis_(I1425)_017_(31164408140).jpg>) |
+| 星状海葵 *Nematostella vectensis* | Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Nematostella vectensis (I1425) 017 (31164408140).jpg](<https://commons.wikimedia.org/wiki/File:Nematostella_vectensis_(I1425)_017_(31164408140).jpg>) |
 | 玻璃海鞘 *Ciona intestinalis* | Eric A. Lazo-Wasem | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Ciona intestinalis (YPM IZ 082346).jpeg](https://commons.wikimedia.org/wiki/File:Ciona_intestinalis_(YPM_IZ_082346).jpeg) |
 | 团藻 *Volvox carteri* | Aurora M. Nedelcu | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Volvox carteri.png](https://commons.wikimedia.org/wiki/File:Volvox_carteri.png) |
 | 赫氏颗石藻 *Emiliania huxleyi* | Alison R. Taylor | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Emiliania huxleyi coccolithophore (PLoS).png](<https://commons.wikimedia.org/wiki/File:Emiliania_huxleyi_coccolithophore_(PLoS).png>) |
@@ -2241,3 +2308,9 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 黑鲫 *Carassius carassius* | Daderot | CC0 | [File:Carassius carassius - Swedish Museum of Natural History - Stockholm, Sweden - DSC00594.JPG](<https://commons.wikimedia.org/wiki/File:Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00594.JPG>) |
 | 北象海豹 *Mirounga angustirostris* | Brocken Inaglory | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Breeding colony of Mirounga angustirostris.jpg](<https://commons.wikimedia.org/wiki/File:Breeding_colony_of_Mirounga_angustirostris.jpg>) |
 | 北美林蛙 *Lithobates sylvaticus* | The Cosmonaut | [CC BY-SA 2.5 ca](https://creativecommons.org/licenses/by-sa/2.5/ca/) | [File:Lithobates sylvaticus.jpg](<https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus.jpg>) |
+| *Beroe ovata* | Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Beroe ovata (I0855) (15311747649).jpg](<https://commons.wikimedia.org/wiki/File:Beroe_ovata_(I0855)_(15311747649).jpg>) |
+| 双色蜡蘑 *Laccaria bicolor* | Alan Rockefeller, Mushroom Observer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:2012-09-22 Laccaria bicolor (Maire) P.D. Orton 270921 crop.jpg](<https://commons.wikimedia.org/wiki/File:2012-09-22_Laccaria_bicolor_(Maire)_P.D._Orton_270921_crop.jpg>) |
+| *Bdellovibrio bacteriovorus* | Eikosi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Slice from electron cryotomogram of Bdellovibrio bacteriovorus cell.jpg](<https://commons.wikimedia.org/wiki/File:Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg>) |
+| 圆叶茅膏菜 *Drosera rotundifolia* | Théo Vansteenkeste | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:20250705 tourbière Logné Drosera rotundifolia1.jpg](<https://commons.wikimedia.org/wiki/File:20250705_tourbi%C3%A8re_Logn%C3%A9_Drosera_rotundifolia1.jpg>) |
+| *Macrostomum lignano* | Dita Vizoso | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Macrostomum lignano.jpg](<https://commons.wikimedia.org/wiki/File:Macrostomum_lignano.jpg>) |
+| 褶皱壁尾轮虫 *Brachionus plicatilis* | Sofdrakou | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Brachionus plicatilis.jpg](<https://commons.wikimedia.org/wiki/File:Brachionus_plicatilis.jpg>) |

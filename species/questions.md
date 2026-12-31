@@ -11,14 +11,14 @@
 - [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（18 个物种）
 - [多细胞个体怎样形成，合作怎样维持](#multicellularity)（16 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（22 个物种）
-- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（13 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（23 个物种）
+- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（14 个物种）
 - [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（16 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（22 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（23 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（13 个物种）
-- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（17 个物种）
-- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（16 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（26 个物种）
+- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（18 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（17 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（27 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（16 个物种）
 
@@ -131,6 +131,7 @@
 | [黑鲫 · *Carassius carassius*](Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md) | 鳃的呼吸面积随氧气和温度变化；能够耐受完全无氧，并能维持无氧条件下的心脏输出。 | 只解决了问题的一部分 |
 | [北象海豹 · *Mirounga angustirostris*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md) | 血液储存大量氧气，静息屏息时血液氧含量大幅下降，仍能维持有氧代谢。 | 只解决了问题的一部分 |
 | [北美林蛙 · *Lithobates sylvaticus*](Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md) | 冬季体内大部分水分可以结冰；葡萄糖提高其耐冻能力，组织在缺氧时减少细胞凋亡。 | 只解决了问题的一部分 |
+| [褶皱壁尾轮虫 · *Brachionus plicatilis*](Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md) | 能耐受较大盐度变化的单巢轮虫，交替进行有性和无性生殖，并用休眠卵度过不利环境。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -153,6 +154,7 @@
 | [Holothuria glaberrima · *Holothuria glaberrima*](Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md) | 肠道再生早期出现大量差异表达转录本。哪些基因驱动肠道重新形成，仍未收束。 | 只解决了问题的一部分 |
 | [Stentor coeruleus · *Stentor coeruleus*](Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md) | 单个巨大细胞切除大部分后，剩余部分能重新组织成较小但比例正常的细胞。Mob1 蛋白参与这一再生过程。 | 只解决了问题的一部分 |
 | [Patiria miniata · *Patiria miniata*](Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md) | *Patiria miniata*幼虫被切成两半后能重新形成完整幼虫；再生涉及三个胚层的细胞命运重新分配。 | 只解决了问题的一部分 |
+| [Macrostomum lignano · *Macrostomum lignano*](Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md) | 可再生的自由生活扁形动物，依靠成体干细胞再生组织，已建立转基因方法。 | 只解决了问题的一部分 |
 
 <a id="sex-reproduction"></a>
 
@@ -209,6 +211,7 @@
 | [海月水母 · *Aurelia aurita*](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md) | 季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。 | 只解决了问题的一部分 |
 | [Pristionchus pacificus · *Pristionchus pacificus*](Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md) | 与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。 | 只解决了问题的一部分 |
 | [Priapulus caudatus · *Priapulus caudatus*](Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md) | 演化较慢的海底蜕皮动物，用于推断蜕皮动物祖先的身体结构和消化道发育方式。 | 只解决了问题的一部分 |
+| [Beroe ovata · *Beroe ovata*](Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md) | 专门捕食其他栉水母的栉水母，可用于研究基因丢失和基因调控变化如何改变食性与身体结构。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -257,6 +260,7 @@
 | [嗜黏蛋白阿克曼菌 · *Akkermansia muciniphila*](Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md) | 生活在肠道黏液层中的疣微菌门细菌，可以把黏蛋白作为唯一的碳源和氮源；小鼠实验显示它会影响肠道屏障和宿主代谢。 | 只解决了问题的一部分 |
 | [曼森氏裂体吸虫 · *Schistosoma mansoni*](Animalia/Platyhelminthes/Trematoda/Diplostomida/Schistosomatidae/Schistosoma/Schistosoma_mansoni/README.md) | 寄生性扁形动物，脂质代谢存在缺陷，因此依赖宿主获取所需物质；转录过程中还存在较普遍的反式剪接。 | 只解决了问题的一部分 |
 | [Xanthoria parietina · *Xanthoria parietina*](Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md) | 由真菌与绿藻组成的地衣。地衣色素 parietin保护光合系统免受强光伤害，生长在树皮和石头上的个体利用的氮源有所不同。 | 只解决了问题的一部分 |
+| [双色蜡蘑 · *Laccaria bicolor*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md) | 外生菌根真菌，分泌小型蛋白影响宿主植物的激素信号，用于研究真菌与植物根系的共生。 | 只解决了问题的一部分 |
 
 <a id="sensory-behaviour"></a>
 
@@ -282,6 +286,7 @@
 | [多形拟杆菌 · *Bacteroides thetaiotaomicron*](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | 肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。 | 只解决了问题的一部分 |
 | [Platynereis dumerilii · *Platynereis dumerilii*](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | 海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。 | 只解决了问题的一部分 |
 | [肾脏钩端螺旋体 · *Leptospira interrogans*](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md) | 生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。 | 只解决了问题的一部分 |
+| [Bdellovibrio bacteriovorus · *Bdellovibrio bacteriovorus*](Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md) | 捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>
 
@@ -317,6 +322,7 @@
 | [致病疫霉 · *Phytophthora infestans*](Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md) | 重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。 | 只解决了问题的一部分 |
 | [蝇虫霉 · *Entomophthora muscae*](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md) | 寄生于蝇类的真菌，基因组超过 1 Gb。虫霉科真菌的巨大基因组与过去 Ty3 反转录转座子的大量活动有关。 | 只解决了问题的一部分 |
 | [Paramecium tetraurelia · *Paramecium tetraurelia*](Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md) | 经历至少三次全基因组复制的纤毛虫。大核形成时会精确切除至少 45,000 段序列，DNA 切割与修复紧密相连。 | 只解决了问题的一部分 |
+| [圆叶茅膏菜 · *Drosera rotundifolia*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Drosera/Drosera_rotundifolia/README.md) | 食虫植物，质体基因组高度重排并丢失多个基因，叶片会根据猎物成分分泌消化酶。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 

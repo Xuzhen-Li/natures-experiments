@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T22:06:50Z",
+  "generated_at": "2026-12-31T22:10:07Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3459,6 +3459,66 @@
           "pinpoint": "@=1033111",
           "ozid": -1057842,
           "ott": 1033111
+        }
+      ]
+    },
+    "622399": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=622399",
+          "ozid": -814247,
+          "ott": 622399
+        }
+      ]
+    },
+    "735030": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=735030",
+          "ozid": -918600,
+          "ott": 735030
+        }
+      ]
+    },
+    "471703": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=471703",
+          "ozid": -914289,
+          "ott": 471703
+        }
+      ]
+    },
+    "379944": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=379944",
+          "ozid": -38983,
+          "ott": 379944
+        }
+      ]
+    },
+    "985685": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=985685",
+          "ozid": -613430,
+          "ott": 985685
+        }
+      ]
+    },
+    "845045": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=845045",
+          "ozid": -390383,
+          "ott": 845045
         }
       ]
     }
@@ -8743,6 +8803,54 @@
       "Priapulus caudatus",
       null,
       2000
+    ],
+    "814247": [
+      814247,
+      622399,
+      78623.95,
+      "Beroe ovata",
+      null,
+      2000
+    ],
+    "918600": [
+      918600,
+      735030,
+      86823.18,
+      "Macrostomum lignano",
+      null,
+      2000
+    ],
+    "914289": [
+      914289,
+      471703,
+      82713.94,
+      "Brachionus plicatilis",
+      null,
+      2000
+    ],
+    "38983": [
+      38983,
+      379944,
+      33300.97,
+      "Bdellovibrio bacteriovorus",
+      null,
+      500
+    ],
+    "613430": [
+      613430,
+      985685,
+      63291.95,
+      "Laccaria bicolor",
+      null,
+      1000
+    ],
+    "390383": [
+      390383,
+      845045,
+      68307.22,
+      "Drosera rotundifolia",
+      null,
+      2000
     ]
   },
   "nodes": {
@@ -12741,6 +12849,42 @@
       "id": 1057842,
       "ozid": -1057842,
       "name": "Priapulus caudatus"
+    },
+    "622399": {
+      "table": "leaf",
+      "id": 814247,
+      "ozid": -814247,
+      "name": "Beroe ovata"
+    },
+    "735030": {
+      "table": "leaf",
+      "id": 918600,
+      "ozid": -918600,
+      "name": "Macrostomum lignano"
+    },
+    "471703": {
+      "table": "leaf",
+      "id": 914289,
+      "ozid": -914289,
+      "name": "Brachionus plicatilis"
+    },
+    "379944": {
+      "table": "leaf",
+      "id": 38983,
+      "ozid": -38983,
+      "name": "Bdellovibrio bacteriovorus"
+    },
+    "985685": {
+      "table": "leaf",
+      "id": 613430,
+      "ozid": -613430,
+      "name": "Laccaria bicolor"
+    },
+    "845045": {
+      "table": "leaf",
+      "id": 390383,
+      "ozid": -390383,
+      "name": "Drosera rotundifolia"
     }
   },
   "vernacular_by_ott": [
@@ -15355,6 +15499,14 @@
     [
       1033111,
       "catus worm"
+    ],
+    [
+      985685,
+      "Bicoloured Deceiver"
+    ],
+    [
+      845045,
+      "Round-leaved Sundew"
     ]
   ],
   "vernacular_by_name": [],
@@ -19788,6 +19940,30 @@
       27073728,
       99,
       30000
+    ],
+    [
+      622399,
+      23,
+      2,
+      25000
+    ],
+    [
+      735030,
+      31928013,
+      99,
+      25000
+    ],
+    [
+      985685,
+      32383036,
+      99,
+      25000
+    ],
+    [
+      845045,
+      31930006,
+      99,
+      25000
     ]
   ],
   "reservations": [

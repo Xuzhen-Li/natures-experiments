@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:06:50Z",
+  "generated_at": "2026-12-31T22:10:07Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -23,6 +23,7 @@
         "holothuria-glaberrima",
         "apostichopus-japonicus",
         "dugesia-japonica",
+        "macrostomum-lignano",
         "stentor-coeruleus"
       ],
       "species_otts": [
@@ -39,9 +40,10 @@
         887212,
         721060,
         101220,
+        735030,
         703499
       ],
-      "count": 14
+      "count": 15
     },
     {
       "id": "cancer_resistance",
@@ -156,6 +158,7 @@
         "ramazzottius-varieornatus",
         "lithobates-sylvaticus",
         "botrylloides-leachii",
+        "brachionus-plicatilis",
         "deinococcus-radiodurans",
         "myxococcus-xanthus",
         "physcomitrium-patens",
@@ -169,6 +172,7 @@
         320817,
         4133610,
         158423,
+        471703,
         563955,
         351447,
         821359,
@@ -176,7 +180,7 @@
         1053060,
         160850
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "polyploidy",
@@ -260,6 +264,7 @@
       "species_slugs": [
         "sapria-himalayana",
         "photocorynus-spiniceps",
+        "beroe-ovata",
         "trichoplax-adhaerens",
         "schistosoma-mansoni",
         "nanoarchaeum-equitans",
@@ -268,6 +273,7 @@
         "tetrahymena-thermophila",
         "guillardia-theta",
         "cyanidioschyzon-merolae",
+        "drosera-rotundifolia",
         "entamoeba-histolytica",
         "giardia-intestinalis",
         "encephalitozoon-cuniculi"
@@ -275,6 +281,7 @@
       "species_otts": [
         1053599,
         3630306,
+        622399,
         570365,
         191483,
         395935,
@@ -283,11 +290,12 @@
         180195,
         5247740,
         85503,
+        845045,
         120250,
         694358,
         537032
       ],
-      "count": 13
+      "count": 15
     },
     {
       "id": "extreme_metabolism",
@@ -310,6 +318,7 @@
         "thermoplasma-acidophilum",
         "sulfolobus-acidocaldarius",
         "chlorobaculum-tepidum",
+        "bdellovibrio-bacteriovorus",
         "prochlorococcus-marinus",
         "geobacter-sulfurreducens",
         "gemmata-obscuriglobus",
@@ -334,6 +343,7 @@
         891210,
         98118,
         1016090,
+        379944,
         4646,
         1089839,
         686207,
@@ -342,7 +352,7 @@
         695761,
         753596
       ],
-      "count": 22
+      "count": 23
     },
     {
       "id": "hypoxia_tolerance",
@@ -412,6 +422,7 @@
         "guillardia-theta",
         "toxoplasma-gondii",
         "xanthoria-parietina",
+        "laccaria-bicolor",
         "puccinia-graminis",
         "ustilago-maydis",
         "rhizophagus-irregularis",
@@ -438,6 +449,7 @@
         5247740,
         252145,
         1001387,
+        985685,
         665704,
         285447,
         403130,
@@ -447,7 +459,7 @@
         1002450,
         1073327
       ],
-      "count": 24
+      "count": 25
     },
     {
       "id": "terrestrialization",
@@ -507,6 +519,7 @@
         "dunaliella-salina",
         "selaginella-moellendorffii",
         "artemisia-annua",
+        "drosera-rotundifolia",
         "catharanthus-roseus",
         "vitis-vinifera",
         "dictyostelium-discoideum"
@@ -529,11 +542,12 @@
         347103,
         799880,
         637444,
+        845045,
         524094,
         756728,
         160850
       ],
-      "count": 20
+      "count": 21
     },
     {
       "id": "sensory_extreme",
@@ -616,17 +630,19 @@
       "description_zh": "高盐或快速盐度变化下的渗透调节",
       "species_slugs": [
         "avicennia-marina",
+        "brachionus-plicatilis",
         "halobacterium-salinarum",
         "ectocarpus-siliculosus",
         "dunaliella-salina"
       ],
       "species_otts": [
         77591,
+        471703,
         33192,
         878345,
         347103
       ],
-      "count": 4
+      "count": 5
     },
     {
       "id": "immune_innovation",
@@ -677,8 +693,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 132,
-    "emerging_model": 25,
+    "classic_solved": 135,
+    "emerging_model": 28,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

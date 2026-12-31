@@ -397,6 +397,11 @@
           "species_id": "lithobates-sylvaticus",
           "contribution_zh": "冬季体内大部分水分可以结冰；葡萄糖提高其耐冻能力，组织在缺氧时减少细胞凋亡。",
           "status": "partial"
+        },
+        {
+          "species_id": "brachionus-plicatilis",
+          "contribution_zh": "能耐受较大盐度变化的单巢轮虫，交替进行有性和无性生殖，并用休眠卵度过不利环境。",
+          "status": "partial"
         }
       ]
     },
@@ -468,6 +473,11 @@
         {
           "species_id": "patiria-miniata",
           "contribution_zh": "*Patiria miniata*幼虫被切成两半后能重新形成完整幼虫；再生涉及三个胚层的细胞命运重新分配。",
+          "status": "partial"
+        },
+        {
+          "species_id": "macrostomum-lignano",
+          "contribution_zh": "可再生的自由生活扁形动物，依靠成体干细胞再生组织，已建立转基因方法。",
           "status": "partial"
         }
       ]
@@ -673,6 +683,11 @@
           "species_id": "priapulus-caudatus",
           "contribution_zh": "演化较慢的海底蜕皮动物，用于推断蜕皮动物祖先的身体结构和消化道发育方式。",
           "status": "partial"
+        },
+        {
+          "species_id": "beroe-ovata",
+          "contribution_zh": "专门捕食其他栉水母的栉水母，可用于研究基因丢失和基因调控变化如何改变食性与身体结构。",
+          "status": "partial"
         }
       ]
     },
@@ -837,6 +852,11 @@
           "species_id": "xanthoria-parietina",
           "contribution_zh": "由真菌与绿藻组成的地衣。地衣色素 parietin保护光合系统免受强光伤害，生长在树皮和石头上的个体利用的氮源有所不同。",
           "status": "partial"
+        },
+        {
+          "species_id": "laccaria-bicolor",
+          "contribution_zh": "外生菌根真菌，分泌小型蛋白影响宿主植物的激素信号，用于研究真菌与植物根系的共生。",
+          "status": "partial"
         }
       ]
     },
@@ -923,6 +943,11 @@
         {
           "species_id": "leptospira-interrogans",
           "contribution_zh": "生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bdellovibrio-bacteriovorus",
+          "contribution_zh": "捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。",
           "status": "partial"
         }
       ]
@@ -1060,6 +1085,11 @@
         {
           "species_id": "paramecium-tetraurelia",
           "contribution_zh": "经历至少三次全基因组复制的纤毛虫。大核形成时会精确切除至少 45,000 段序列，DNA 切割与修复紧密相连。",
+          "status": "partial"
+        },
+        {
+          "species_id": "drosera-rotundifolia",
+          "contribution_zh": "食虫植物，质体基因组高度重排并丢失多个基因，叶片会根据猎物成分分泌消化酶。",
           "status": "partial"
         }
       ]
@@ -1773,6 +1803,24 @@
       "dna-repair-extremes"
     ],
     "lithobates-sylvaticus": [
+      "dna-repair-extremes"
+    ],
+    "beroe-ovata": [
+      "development-body-plan"
+    ],
+    "laccaria-bicolor": [
+      "symbiosis"
+    ],
+    "bdellovibrio-bacteriovorus": [
+      "sensory-behaviour"
+    ],
+    "drosera-rotundifolia": [
+      "genome-size"
+    ],
+    "macrostomum-lignano": [
+      "regeneration"
+    ],
+    "brachionus-plicatilis": [
       "dna-repair-extremes"
     ]
   }
