@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-50%20科%2050%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-59%20科%2059%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -17,7 +17,7 @@
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 11 大门类 33 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera` 和栉水母门 `Ctenophora`）、植物界 9 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta` 和绿藻门 `Chlorophyta`）以及真菌界 2 科（担子菌门和子囊菌门），并有细菌界 `Bacteria`、古菌界 `Archaea` 各 1 科、`Chromista` 3 科和 `Protozoa` 1 科，共 50 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 36 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 11 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 3 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 2 科、古菌界 `Archaea` 1 科、`Chromista` 3 科和 `Protozoa` 3 科，共 59 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 50 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 59 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（50 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（59 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -444,6 +444,71 @@
       <p>对照：近缘 <strong>Paulinella micropora / Paulinella longichromatophora</strong>（OTT 7529744 / 5986960）；远缘 <strong>莱茵衣藻</strong>（OTT 33153）。</p>
       <p><a href="species/Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paulinella-chromatophora">在生命树中定位 ↗</a></p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Afric_tryp_1a_DPDxi.jpg/960px-Afric_tryp_1a_DPDxi.jpg" alt="非洲锥虫病血涂片" width="100%" />
+      <p><strong>布氏锥虫 <em>Trypanosoma brucei</em></strong> · <code>眼虫门 · 锥虫科</code> · <code>已解经典</code></p>
+      <p>线粒体 coxII 转录本有 DNA 未编码的核苷酸；亚端粒区保存 VSG 基因库。</p>
+      <p><a href="species/Protozoa/Euglenozoa/Kinetoplastea/Trypanosomatida/Trypanosomatidae/Trypanosoma/Trypanosoma_brucei/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=trypanosoma-brucei">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Salpingoeca_rosetta_Colonia_roseta.jpg/960px-Salpingoeca_rosetta_Colonia_roseta.jpg" alt="玫瑰领鞭毛虫 Salpingoeca rosetta" width="100%" />
+      <p><strong>玫瑰领鞭毛虫 <em>Salpingoeca rosetta</em></strong> · <code>领鞭毛虫 · Salpingoecidae</code> · <code>新兴模式</code></p>
+      <p>能形成玫瑰花结状群体，发育受细菌脂类调节。</p>
+      <p><a href="species/Protozoa/Choanozoa/Choanoflagellatea/Choanoflagellida/Salpingoecidae/Salpingoeca/Salpingoeca_rosetta/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=salpingoeca-rosetta">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cyanidioschyzon_merolae_10D.jpg/960px-Cyanidioschyzon_merolae_10D.jpg" alt="Cyanidioschyzon merolae" width="100%" />
+      <p><strong>温泉红藻 <em>Cyanidioschyzon merolae</em></strong> · <code>红藻门 · Cyanidiaceae</code> · <code>已解经典</code></p>
+      <p>第一个完成测序的藻类基因组，绝大多数基因没有内含子。</p>
+      <p><a href="species/Plantae/Rhodophyta/Cyanidiophyceae/Cyanidiales/Cyanidiaceae/Cyanidioschyzon/Cyanidioschyzon_merolae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=cyanidioschyzon-merolae">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg/960px-20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg" alt="银杏 Ginkgo biloba" width="100%" />
+      <p><strong>银杏 <em>Ginkgo biloba</em></strong> · <code>银杏纲 · 银杏科</code> · <code>已解经典</code></p>
+      <p>基因组扩张主要来自长末端重复序列插入；精子仍保留鞭毛。</p>
+      <p><a href="species/Plantae/Tracheophyta/Ginkgoopsida/Ginkgoales/Ginkgoaceae/Ginkgo/Ginkgo_biloba/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ginkgo-biloba">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Phycomyces_fungus.jpg/960px-Phycomyces_fungus.jpg" alt="须霉属真菌" width="100%" />
+      <p><strong>布拉克须霉 <em>Phycomyces blakesleeanus</em></strong> · <code>毛霉门 · Phycomycetaceae</code> · <code>已解经典</code></p>
+      <p>单细胞子实体能对光作出反应；基因组经历广泛重复。</p>
+      <p><a href="species/Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phycomyces-blakesleeanus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg/960px-EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg" alt="丝盘虫 Trichoplax adhaerens" width="100%" />
+      <p><strong>丝盘虫 <em>Trichoplax adhaerens</em></strong> · <code>扁盘动物门 · 丝盘虫科</code> · <code>已解经典</code></p>
+      <p>身体简单，基因组仍保留复杂动物常用的转录因子和信号通路基因。</p>
+      <p><a href="species/Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=trichoplax-adhaerens">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>本种实拍照片本轮未找到可确认到种的 Wikimedia Commons 文件，标 [待确认]。</p>
+      <p><strong>游荡旋轮虫 <em>Adineta vaga</em></strong> · <code>轮虫动物门 · Adinetidae</code> · <code>新兴模式</code></p>
+      <p>基因组结构与常规减数分裂不相容。</p>
+      <p><a href="species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=adineta-vaga">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Daphnia_pulex_%28YPM_IZ_049674%29.jpeg/960px-Daphnia_pulex_%28YPM_IZ_049674%29.jpeg" alt="蚤状溞 Daphnia pulex" width="100%" />
+      <p><strong>蚤状溞 <em>Daphnia pulex</em></strong> · <code>鳃足纲 · 溞科</code> · <code>已解经典</code></p>
+      <p>基因组约 200 Mb，却含有至少 30,907 个基因。</p>
+      <p><a href="species/Animalia/Arthropoda/Branchiopoda/Diplostraca/Daphniidae/Daphnia/Daphnia_pulex/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=daphnia-pulex">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Prochlorococcus_marinus.jpg/960px-Prochlorococcus_marinus.jpg" alt="原绿球藻 Prochlorococcus marinus" width="100%" />
+      <p><strong>原绿球藻 <em>Prochlorococcus marinus</em></strong> · <code>蓝细菌 · Prochlorococcaceae</code> · <code>已解经典</code></p>
+      <p>生命树定位使用菌株 PAC2。不同菌株的基因组大小不同。</p>
+      <p><a href="species/Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=prochlorococcus-marinus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
   <tr>
     <td colspan="2" valign="top">

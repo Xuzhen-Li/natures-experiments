@@ -1,0 +1,319 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=daphnia-pulex)
+
+# 蚤状溞 · *Daphnia pulex*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`59086` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6669` · **GBIF**：[`2234840`](https://www.gbif.org/species/2234840)  
+**遗传学问题标签**：`基因组扩增`
+**大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
+
+> 蚤状溞的基因组草案只有约 200 Mb，却含有至少 30,907 个基因。高基因数来自较高的基因重复率。许多溞属特有基因对环境挑战反应最明显。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Animalia` |
+| 门 Phylum | `Arthropoda` |
+| 纲 Class | `Branchiopoda` |
+| 目 Order | `Diplostraca` |
+| 科 Family | `Daphniidae` |
+| 属 Genus | `Daphnia` |
+| 种 Species | `Daphnia pulex` |
+
+> **分类路径**：`Animalia > Arthropoda > Branchiopoda > Diplostraca > Daphniidae > Daphnia > Daphnia pulex`（OneZoom 节点 OTT `59086`）。GBIF Backbone 路径为 Animalia / Arthropoda / Branchiopoda / Diplostraca / Daphniidae。中文名是否为通用译名，标 `[待确认]`。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Daphnia_pulex_%28YPM_IZ_049674%29.jpeg/960px-Daphnia_pulex_%28YPM_IZ_049674%29.jpeg" alt="蚤状溞 Daphnia pulex 馆藏标本" width="100%" />
+</p>
+<p align="center"><sub>蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。</sub></p>
+
+---
+
+## 自然志 · 不大的基因组，很多基因，以及对环境的响应
+
+Colbourne 等（2011）报道了微型甲壳动物 *Daphnia pulex* 的基因组草案。基因组只有 200 Mb，却含有至少 30,907 个基因。高基因数是基因重复率升高的结果，并形成串联基因簇。[S1]
+
+超过三分之一的基因在当时可用的其他蛋白质组中找不到可检测的同源物，扩增最多的基因家族是溞属谱系特有的。代谢通路中相互作用的基因家族共同扩张，说明重复基因的保留不是随机的。不同环境条件下的表达分析表明，许多旁系同源基因在重复后不久就获得了不同的表达模式。[S1]
+
+溞属特有基因，包括许多位于其他注释空白区域中的位点，是对生态挑战反应最明显的基因。[S1]
+
+NCBI Datasets 当前参考组装为 `GCF_021134715.1`，级别 Chromosome，总长 133,181,052 bp，12 条染色体。这个长度与 2011 年草案的约 200 Mb 不同，引用时要注明出处。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `59086`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+微型甲壳动物。馆藏标本可见身体轮廓。基因重复形成串联基因簇。[S1]
+
+2011 年草案约 200 Mb，至少 30,907 个基因。[S1] NCBI 参考组装 `GCF_021134715.1` 总长 133,181,052 bp，12 条染色体。[S2]
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 蚤状溞<br/>Daphnia pulex (OTT 59086)"]
+  B["远缘对照 · 西方蜜蜂<br/>Apis mellifera (OTT 461645)"]
+  C["远缘对照 · 秀丽隐杆线虫<br/>Caenorhabditis elegans (OTT 395048)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **蚤状溞** *Daphnia pulex* | `59086` | 基因组不大，基因数目却很高，许多基因会随环境改变表达 |
+| 远缘对照 | 西方蜜蜂 *Apis mellifera* | `461645` | 另一种节肢动物，适合对照基因数目与环境响应。 |
+| 远缘对照 | 秀丽隐杆线虫 *Caenorhabditis elegans* | `395048` | 基因数目较少的无脊椎动物参照。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+2011 年草案约 200 Mb，至少 30,907 个基因。[S1] NCBI 参考组装 `GCF_021134715.1` 总长 133,181,052 bp，12 条染色体。[S2]
+
+### 2. 已阐明的核心分子机制
+
+约 200 Mb 的基因组含有至少 30,907 个基因。溞属特有基因对环境挑战反应最明显。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 这些对环境敏感的特有基因，有多少真正参与了表型可塑性？
+
+### 4. 待核实事项
+
+- 中文名是否为通用译名 [待确认]
+- 物种精确起源年代 [待确认]
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Colbourne JK, Pfrender ME, Gilbert D, et al. (2011). The ecoresponsive genome of Daphnia pulex. Science. [https://doi.org/10.1126/science.1197761](https://doi.org/10.1126/science.1197761) | 来源 | 约 200 Mb，至少 30,907 个基因 |
+| `S2` | `1` | NCBI Datasets v2 genome report for Daphnia pulex (TaxID 6669). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report) | 来源 | GCF_021134715.1，133,181,052 bp，12 条染色体 |
+| `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 2234840. [https://www.gbif.org/species/2234840](https://www.gbif.org/species/2234840) | 来源 | OTT 59086 |
+
+### 图片版权与署名
+
+- 主图：[File:Daphnia_pulex_(YPM_IZ_049674).jpeg](https://commons.wikimedia.org/wiki/File:Daphnia_pulex_(YPM_IZ_049674).jpeg)。蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Daphnia pulex",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2026-12-31",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "daphnia-pulex",
+  "sci_name": "Daphnia pulex",
+  "common_zh": "蚤状溞",
+  "common_en": "Daphnia pulex",
+  "kingdom_or_clade": "Animalia / Arthropoda / Branchiopoda / Diplostraca / Daphniidae",
+  "synonyms": [],
+  "ncbi_taxid": 6669,
+  "oz_ott": 59086,
+  "oz_name": "Daphnia pulex",
+  "oz_note": "OneZoom 节点 OTT 59086（ozid -1247243）。",
+  "origin_source": "S3",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "蚤状溞",
+  "hook_title": "基因组不大，基因数目却很高，许多基因会随环境改变表达",
+  "documentary_story": "蚤状溞的基因组草案只有约 200 Mb，却含有至少 30,907 个基因。高基因数来自较高的基因重复率。许多溞属特有基因对环境挑战反应最明显。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `59086`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "daphnia-pulex-trait",
+      "name_zh": "基因组不大，基因数目却很高，许多基因会随环境改变表达",
+      "name_en": "Daphnia pulex",
+      "description_zh": "约 200 Mb 的基因组含有至少 30,907 个基因。溞属特有基因对环境挑战反应最明显。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "genome_expansion"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "微型甲壳动物。馆藏标本可见身体轮廓。基因重复形成串联基因簇。[S1]",
+    "physiology_zh": "约 200 Mb 的基因组含有至少 30,907 个基因。溞属特有基因对环境挑战反应最明显。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_021134715.1",
+    "assembly_level": "Chromosome",
+    "genome_size": {
+      "status": "measured",
+      "value": 133181052,
+      "unit": "bp",
+      "note": "2011 年草案约 200 Mb，至少 30,907 个基因。[S1] NCBI 参考组装 `GCF_021134715.1` 总长 133,181,052 bp，12 条染色体。[S2]",
+      "source_id": "S3"
+    },
+    "chromosome_number": 12,
+    "ploidy": "[待确认]",
+    "sequencing_note": "2011 年草案约 200 Mb，至少 30,907 个基因。[S1] NCBI 参考组装 `GCF_021134715.1` 总长 133,181,052 bp，12 条染色体。[S2]",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Apis mellifera",
+      "common_zh": "西方蜜蜂",
+      "oz_ott": 461645,
+      "oz_name": "Apis mellifera",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种节肢动物，适合对照基因数目与环境响应。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "另一种节肢动物，适合对照基因数目与环境响应。",
+      "why_close_zh": "另一种节肢动物，适合对照基因数目与环境响应。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Apis mellifera",
+      "common_zh": "西方蜜蜂",
+      "oz_ott": 461645,
+      "oz_name": "Apis mellifera",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种节肢动物，适合对照基因数目与环境响应。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "另一种节肢动物，适合对照基因数目与环境响应。",
+      "independence_zh": "另一种节肢动物，适合对照基因数目与环境响应。"
+    },
+    {
+      "sci_name": "Caenorhabditis elegans",
+      "common_zh": "秀丽隐杆线虫",
+      "oz_ott": 395048,
+      "oz_name": "Caenorhabditis elegans",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "基因数目较少的无脊椎动物参照。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "基因数目较少的无脊椎动物参照。",
+      "independence_zh": "基因数目较少的无脊椎动物参照。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "daphnia-pulex-solved",
+      "title_zh": "不大的基因组，很多基因，以及对环境的响应",
+      "genes_or_pathways": [],
+      "summary_zh": "约 200 Mb 的基因组含有至少 30,907 个基因。溞属特有基因对环境挑战反应最明显。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1126/science.1197761",
+      "source_id": "S1",
+      "verbatim_quote": "We describe the draft genome of the microcrustacean Daphnia pulex, which is only 200 megabases and contains at least 30,907 genes."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "daphnia-pulex-open",
+      "question_zh": "[推测] 这些对环境敏感的特有基因，有多少真正参与了表型可塑性？",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 461645,
+      "convergent_ott": 395048,
+      "problem_tags": [
+        "genome_expansion"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "genome_expansion"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Colbourne JK, Pfrender ME, Gilbert D, et al. (2011). The ecoresponsive genome of Daphnia pulex. Science.",
+      "url": "https://doi.org/10.1126/science.1197761"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report for Daphnia pulex (TaxID 6669).",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "OneZoom public API and GBIF Backbone usageKey 2234840.",
+      "url": "https://www.gbif.org/species/2234840"
+    }
+  ],
+  "pending_notes": [
+    "中文名是否为通用译名 [待确认]",
+    "物种精确起源年代 [待确认]"
+  ]
+}
+```
+
+</details>
