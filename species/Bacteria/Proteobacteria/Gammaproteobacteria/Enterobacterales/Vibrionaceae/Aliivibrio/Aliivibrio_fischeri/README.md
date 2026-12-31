@@ -1,0 +1,323 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aliivibrio-fischeri)
+
+# 费氏弧菌 · *Aliivibrio fischeri*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`79581` · **IUCN**：`[待确认]` · **NCBI TaxID**：`668` · **GBIF**：[`5908955`](https://www.gbif.org/species/5908955)  
+**遗传学问题标签**：`共生`
+**大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
+
+> 费氏弧菌是夏威夷短尾乌贼的共生伙伴。它通过群体感应调节生物发光。2003 年的研究比较了 ain 和 lux 两套群体感应系统对发光和共生定殖的作用。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Bacteria` |
+| 门 Phylum | `Proteobacteria` |
+| 纲 Class | `Gammaproteobacteria` |
+| 目 Order | `Enterobacterales` |
+| 科 Family | `Vibrionaceae` |
+| 属 Genus | `Aliivibrio` |
+| 种 Species | `Aliivibrio fischeri` |
+
+> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Vibrionaceae > Aliivibrio > Aliivibrio fischeri`（OneZoom 节点 OTT `79581`）。GBIF 接受名为 Aliivibrio fischeri，Vibrio fischeri 是异名。文献中两种名称都常见。本页目录按 Aliivibrio fischeri 存放。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Aliivibrio_fischeri.jpg/960px-Aliivibrio_fischeri.jpg" alt="发光的费氏弧菌" width="100%" />
+</p>
+<p align="center"><sub>发光的费氏弧菌（Aliivibrio fischeri）。摄影：nicholas，许可协议：CC BY 2.0。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![费氏弧菌 LuxI/LuxR 对发光的调节](../../../../../../../../figures/verified_20270101_wave5/OA34_vibrio_lux_quorum.jpg)
+
+*Schematic of LuxI/LuxR regulation of V. fischeri bioluminescence, and bulk response. Pérez PD, Hagen SJ (2010). Heterogeneous Response to a Quorum-Sensing Signal in the Luminescence of Individual Vibrio fischeri. PLoS ONE, Fig. 1. doi:10.1371/journal.pone.0015473 (PMC2982848). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 群体感应与发光器共生
+
+费氏弧菌（*Aliivibrio fischeri*，文献中常写作 *Vibrio fischeri*）是夏威夷短尾乌贼 *Euprymna scolopes* 的共生伙伴。[S1]
+
+Lupp 等（2003）写道，以酰基高丝氨酸内酯作为细胞密度信号的群体感应，参与建立和维持细菌—宿主关系的许多基因的转录调控。费氏弧菌有两种酰基高丝氨酸内酯合酶，LuxI 和 AinS。LuxI 产生的信号对发光的密度依赖性调控已被详细描述，它在发光器共生中的作用也已明确。[S1]
+
+作者通过突变体表型发现，AinS 信号是培养中诱导发光表达的主要信号，并且对启动乌贼的共生定殖很重要。两套系统依次诱导发光基因表达，并对在宿主中的持续存在起作用。[S1]
+
+Pérez 和 Hagen（2010）在单细胞水平测量了费氏弧菌对群体感应信号的发光反应。细菌释放可扩散的自诱导物，随着种群密度升高而积累，随后激活生物发光以及宿主定殖行为相关的转录调控因子。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `79581`），节点名称是 Aliivibrio fischeri，不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+海洋细菌，能生物发光。发光受群体感应调节。[S2]
+
+NCBI Datasets 对菌株 ES114 的参考基因组记录为 `GCF_000011805.1`，组装级别为 Complete Genome，总长 4,273,718 bp，3 条染色体。[S3] 本轮没有核对该菌株论文中的基因组长度。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 费氏弧菌<br/>Aliivibrio fischeri (OTT 79581)"]
+  B["近缘对照 · 大肠杆菌<br/>Escherichia coli (OTT 756477)"]
+  C["远缘对照 · 夏威夷短尾乌贼<br/>Euprymna scolopes (OTT 528814)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **费氏弧菌** *Aliivibrio fischeri* | `79581` | 夏威夷短尾乌贼发光器的共生细菌，通过群体感应调节发光 |
+| 近缘对照 | 大肠杆菌 *Escherichia coli* | `756477` | 同为变形菌门的细菌，但不是发光器共生菌。 |
+| 远缘对照 | 夏威夷短尾乌贼 *Euprymna scolopes* | `528814` | 费氏弧菌的宿主。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对菌株 ES114 的参考基因组记录为 `GCF_000011805.1`，组装级别为 Complete Genome，总长 4,273,718 bp，3 条染色体。[S3] 本轮没有核对该菌株论文中的基因组长度。
+
+### 2. 已阐明的核心分子机制
+
+ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 单细胞对自诱导物的反应并不一致，这种差异怎样影响发光器内的群体行为，2010 年论文把它作为单细胞层面的问题。
+
+### 4. 待核实事项
+
+- 费氏弧菌 IUCN 等级不适用，记为 `[待确认]`。
+- ES114 基因组论文本轮未核对，标 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Lupp C, Urbanowski M, Greenberg EP, Ruby EG (2003). The Vibrio fischeri quorum-sensing systems ain and lux sequentially induce luminescence gene expression and are important for persistence in the squid host. Molecular Microbiology. [https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x](https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x) | 来源 | ain 与 lux 系统；发光器共生 |
+| `S2` | `1` | Pérez PD, Hagen SJ (2010). Heterogeneous Response to a Quorum-Sensing Signal in the Luminescence of Individual Vibrio fischeri. PLoS ONE. [https://doi.org/10.1371/journal.pone.0015473](https://doi.org/10.1371/journal.pone.0015473) | 来源 | 群体感应与发光，CC BY 4.0 |
+| `S3` | `1` | NCBI Datasets v2 genome report [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/312309/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/312309/dataset_report) | 来源 | ES114 组装 GCF_000011805.1，4,273,718 bp |
+| `S4` | `1` | OneZoom 生命树与 GBIF 5908955 [https://www.gbif.org/species/5908955](https://www.gbif.org/species/5908955) | 来源 | OTT 79581 |
+
+### 图片版权与署名
+
+- 主图：[File:Aliivibrio_fischeri.jpg](https://commons.wikimedia.org/wiki/File:Aliivibrio_fischeri.jpg)。发光的费氏弧菌（Aliivibrio fischeri）。摄影：nicholas，许可协议：CC BY 2.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Aliivibrio fischeri",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "aliivibrio-fischeri",
+  "sci_name": "Aliivibrio fischeri",
+  "common_zh": "费氏弧菌",
+  "common_en": "Aliivibrio fischeri",
+  "kingdom_or_clade": "Bacteria / Proteobacteria / Gammaproteobacteria / Enterobacterales / Vibrionaceae",
+  "synonyms": [],
+  "ncbi_taxid": 668,
+  "oz_ott": 79581,
+  "oz_name": "Aliivibrio fischeri",
+  "oz_note": "OneZoom 节点 OTT 79581（ozid -53916）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "海水，以及夏威夷短尾乌贼的发光器",
+  "hook_title": "夏威夷短尾乌贼发光器的共生细菌，通过群体感应调节发光",
+  "documentary_story": "费氏弧菌是夏威夷短尾乌贼的共生伙伴。它通过群体感应调节生物发光。2003 年的研究比较了 ain 和 lux 两套群体感应系统对发光和共生定殖的作用。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `79581`），节点名称是 Aliivibrio fischeri，不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "aliivibrio-fischeri-trait",
+      "name_zh": "夏威夷短尾乌贼发光器的共生细菌，通过群体感应调节发光",
+      "name_en": "Aliivibrio fischeri",
+      "description_zh": "ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "symbiosis"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "海洋细菌，能生物发光。发光受群体感应调节。[S2]",
+    "physiology_zh": "ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000011805.1",
+    "assembly_level": "Complete Genome",
+    "genome_size": {
+      "status": "measured",
+      "value": 4273718,
+      "unit": "bp",
+      "note": "NCBI Datasets 对菌株 ES114 的参考基因组记录为 `GCF_000011805.1`，组装级别为 Complete Genome，总长 4,273,718 bp，3 条染色体。[S3] 本轮没有核对该菌株论文中的基因组长度。",
+      "source_id": "S3"
+    },
+    "chromosome_number": "3",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对菌株 ES114 的参考基因组记录为 `GCF_000011805.1`，组装级别为 Complete Genome，总长 4,273,718 bp，3 条染色体。[S3] 本轮没有核对该菌株论文中的基因组长度。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/668/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Escherichia coli",
+      "common_zh": "大肠杆菌",
+      "oz_ott": 756477,
+      "oz_name": "Escherichia coli",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同为变形菌门的细菌，但不是发光器共生菌。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "同为变形菌门的细菌，但不是发光器共生菌。",
+      "why_close_zh": "同为变形菌门的细菌，但不是发光器共生菌。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Euprymna scolopes",
+      "common_zh": "夏威夷短尾乌贼",
+      "oz_ott": 528814,
+      "oz_name": "Euprymna scolopes",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "费氏弧菌的宿主。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "费氏弧菌的宿主。",
+      "independence_zh": "费氏弧菌的宿主。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "aliivibrio-fischeri-solved",
+      "title_zh": "群体感应与发光器共生",
+      "genes_or_pathways": [],
+      "summary_zh": "ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x",
+      "source_id": "S1",
+      "verbatim_quote": "Vibrio fischeri, the symbiotic partner of the Hawaiian bobtail squid Euprymna scolopes, possesses two distinct acyl-HSL synthase proteins, LuxI and AinS."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "aliivibrio-fischeri-open",
+      "question_zh": "[推测] 单细胞对自诱导物的反应并不一致，这种差异怎样影响发光器内的群体行为，2010 年论文把它作为单细胞层面的问题。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 756477,
+      "convergent_ott": 528814,
+      "problem_tags": [
+        "symbiosis"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "symbiosis"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Lupp C, Urbanowski M, Greenberg EP, Ruby EG (2003). The Vibrio fischeri quorum-sensing systems ain and lux sequentially induce luminescence gene expression and are important for persistence in the squid host. Molecular Microbiology.",
+      "url": "https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Pérez PD, Hagen SJ (2010). Heterogeneous Response to a Quorum-Sensing Signal in the Luminescence of Individual Vibrio fischeri. PLoS ONE.",
+      "url": "https://doi.org/10.1371/journal.pone.0015473"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/312309/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 5908955",
+      "url": "https://www.gbif.org/species/5908955"
+    }
+  ],
+  "pending_notes": [
+    "费氏弧菌 IUCN 等级不适用，记为 `[待确认]`。",
+    "ES114 基因组论文本轮未核对，标 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>
