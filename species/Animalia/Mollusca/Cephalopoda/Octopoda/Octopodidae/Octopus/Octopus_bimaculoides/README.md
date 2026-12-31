@@ -111,7 +111,7 @@ graph LR
 ### 4. 待核实事项
 
 - AnAge 数据集中没有 Octopus bimaculoides 的记录，因此没有可引用的最大寿命或世代周期。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 头足纲及蛸科在本轮本地生命树中的精确地质节点年代仍 `[待确认]`。
+- 本页引用的 Albertin 等（2015）章鱼基因组论文没有给出头足纲或蛸科的地质节点年代。本地生命树若未标注这些节点年代，本页不另补一个年代。来源：Albertin et al. 2015, Nature, doi:10.1038/nature14668。
 
 ---
 

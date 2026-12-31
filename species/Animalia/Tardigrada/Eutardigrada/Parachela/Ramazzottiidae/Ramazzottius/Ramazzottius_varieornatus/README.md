@@ -112,7 +112,7 @@ graph LR
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 AnAge 数据集中没有 Ramazzottius varieornatus 的记录，因此没有可引用的寿命统计。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI 参考组装 GCA_001949185.1（Rvar_4.0）级别为 Scaffold，总长 55,828,384 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001949185.1/）。
-- `Ramazzottiidae` 与 `Dsup` 蛋白家族的精确起源地质年代同样 `[待确认]`。
+- 本页引用的 Hashimoto 等（2016）报道 Dsup 降低人类细胞的 X 射线 DNA 损伤，没有给出 Ramazzottiidae 或 Dsup 家族的地质起源年代。本地 OneZoom 的 Ramazzottiidae 节点也没有年代标注。来源：Hashimoto et al. 2016, Nature Communications, doi:10.1038/ncomms12808。
 
 ---
 
@@ -430,7 +430,7 @@ graph LR
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 AnAge 数据集中没有 Ramazzottius varieornatus 的记录，因此没有可引用的寿命统计。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
     "染色体级参考组装与单倍染色体数目 [待确认]",
-    "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
+    "本页引用的 Hashimoto 等（2016）报道 Dsup 降低人类细胞的 X 射线 DNA 损伤，没有给出 Ramazzottiidae 或 Dsup 家族的地质起源年代。本地 OneZoom 的 Ramazzottiidae 节点也没有年代标注。来源：Hashimoto et al. 2016, Nature Communications, doi:10.1038/ncomms12808。"
   ]
 }
 ```

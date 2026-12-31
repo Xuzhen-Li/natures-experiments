@@ -117,7 +117,7 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
 
 - AnAge 数据集中没有 Rosa canina 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3002461/iucnRedListCategory）。
-- 犬蔷薇组（*Rosa* sect. *Caninae*）五倍体不对称减数分裂系统的精确分子钟起源年代 `[待确认]`。
+- Herklotz 等（2025）的摘要说明五倍体犬蔷薇的亚基因组来自蔷薇属两个分化支系，但摘要没有给出这一不对称减数分裂系统的分子钟起源年代。来源：Herklotz et al. 2025, Nature, doi:10.1038/s41586-025-09171-z。
 
 ---
 

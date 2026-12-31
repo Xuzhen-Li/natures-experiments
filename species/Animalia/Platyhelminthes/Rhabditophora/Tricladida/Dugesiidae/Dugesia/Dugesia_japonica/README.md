@@ -127,7 +127,7 @@ NCBI Datasets 记录的基因组为 `GCA_001938525.1`，属于 reference_only �
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5892108/iucnRedListCategory）。
 - NCBI Datasets 目前只列出 Dugesia japonica 的一条组装 GCA_001938525.1（Djap assembly v1），级别 Scaffold，总长 854,187,087 bp。2018 年 1.56 Gb 草案和 2022 年 1.13 Gb 组装没有作为单独记录出现在这次查询结果中，三者对应关系仍不能由组装报告判定。来源：NCBI Datasets genome taxon report。
-- 涡虫再生能力的精确起源年代 `[待确认]`。
+- 本页引用的涡虫再生文献讨论新母细胞和再生机制，没有给出再生能力的地质起源年代。来源：Umesono et al. 2011, European Journal of Neuroscience, doi:10.1111/j.1460-9568.2011.07819.x。
 - GBIF Backbone 未给出纲名，本页纲级目录使用 OneZoom 的 `Rhabditophora`。
 - 中文名「日本三角涡虫」见中文维基百科「日本三角渦蟲」条目，学名 Dugesia japonica：https://zh.wikipedia.org/wiki/日本三角渦蟲 。本页原先列出的「多色裂虫」和「虎纹三角涡虫」没有在该条目中作为标题出现。
 

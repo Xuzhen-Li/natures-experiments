@@ -121,7 +121,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7357253/iucnRedListCategory）。
 - NRC-1 与 91-R6 两个菌株的基因组差异本页未逐项比较，标 `[待确认]`。
-- 细菌视紫红质的精确起源年代 `[待确认]`。
+- Oesterhelt 与 Stoeckenius（1971）报道了紫膜中的细菌视紫红质，Eichler（2023）回顾这一发现，两处都不是该蛋白的地质起源年代。本页引用文献没有给出细菌视紫红质的起源年代。来源：Oesterhelt & Stoeckenius 1971, doi:10.1038/newbio233149a0；Eichler 2023, doi:10.1099/mic.0.001327。
 - *Halobacterium halobium* 与 *Halobacterium salinarum* 的名称对应关系，本页按 Eichler（2023）的综述背景处理，命名史细节 `[待确认]`。
 
 ---
