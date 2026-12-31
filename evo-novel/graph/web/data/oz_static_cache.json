@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T17:47:46Z",
+  "generated_at": "2026-12-31T18:06:53Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2929,6 +2929,96 @@
           "pinpoint": "@=694358",
           "ozid": -60691,
           "ott": 694358
+        }
+      ]
+    },
+    "887212": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=887212",
+          "ozid": -836390,
+          "ott": 887212
+        }
+      ]
+    },
+    "1096310": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1096310",
+          "ozid": -1039943,
+          "ott": 1096310
+        }
+      ]
+    },
+    "155361": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=155361",
+          "ozid": -738744,
+          "ott": 155361
+        }
+      ]
+    },
+    "572462": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=572462",
+          "ozid": -737455,
+          "ott": 572462
+        }
+      ]
+    },
+    "899673": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=899673",
+          "ozid": -128347,
+          "ott": 899673
+        }
+      ]
+    },
+    "637444": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=637444",
+          "ozid": -463056,
+          "ott": 637444
+        }
+      ]
+    },
+    "524094": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=524094",
+          "ozid": -489374,
+          "ott": 524094
+        }
+      ]
+    },
+    "756728": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=756728",
+          "ozid": -283663,
+          "ott": 756728
+        }
+      ]
+    },
+    "1053060": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1053060",
+          "ozid": -806425,
+          "ott": 1053060
         }
       ]
     }
@@ -7821,6 +7911,78 @@
       "Giardia intestinalis",
       null,
       null
+    ],
+    "836390": [
+      836390,
+      887212,
+      104833.45,
+      "Holothuria glaberrima",
+      null,
+      2000
+    ],
+    "1039943": [
+      1039943,
+      1096310,
+      99228.21,
+      "Potamopyrgus antipodarum",
+      null,
+      2000
+    ],
+    "738744": [
+      738744,
+      155361,
+      65731.74,
+      "Podospora pauciseta",
+      null,
+      1000
+    ],
+    "737455": [
+      737455,
+      572462,
+      62255.0,
+      "Neurospora crassa",
+      null,
+      1000
+    ],
+    "128347": [
+      128347,
+      899673,
+      61016.29,
+      "Klebsormidium nitens",
+      null,
+      1000
+    ],
+    "463056": [
+      463056,
+      637444,
+      67728.49,
+      "Artemisia annua",
+      null,
+      2000
+    ],
+    "489374": [
+      489374,
+      524094,
+      67399.7,
+      "Catharanthus roseus",
+      null,
+      2000
+    ],
+    "283663": [
+      283663,
+      756728,
+      63913.06,
+      "Vitis vinifera",
+      null,
+      1000
+    ],
+    "806425": [
+      806425,
+      1053060,
+      35952.65,
+      "Capsaspora owczarzaki",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -11501,6 +11663,60 @@
       "id": 60691,
       "ozid": -60691,
       "name": "Giardia intestinalis"
+    },
+    "887212": {
+      "table": "leaf",
+      "id": 836390,
+      "ozid": -836390,
+      "name": "Holothuria glaberrima"
+    },
+    "1096310": {
+      "table": "leaf",
+      "id": 1039943,
+      "ozid": -1039943,
+      "name": "Potamopyrgus antipodarum"
+    },
+    "155361": {
+      "table": "leaf",
+      "id": 738744,
+      "ozid": -738744,
+      "name": "Podospora pauciseta"
+    },
+    "572462": {
+      "table": "leaf",
+      "id": 737455,
+      "ozid": -737455,
+      "name": "Neurospora crassa"
+    },
+    "899673": {
+      "table": "leaf",
+      "id": 128347,
+      "ozid": -128347,
+      "name": "Klebsormidium nitens"
+    },
+    "637444": {
+      "table": "leaf",
+      "id": 463056,
+      "ozid": -463056,
+      "name": "Artemisia annua"
+    },
+    "524094": {
+      "table": "leaf",
+      "id": 489374,
+      "ozid": -489374,
+      "name": "Catharanthus roseus"
+    },
+    "756728": {
+      "table": "leaf",
+      "id": 283663,
+      "ozid": -283663,
+      "name": "Vitis vinifera"
+    },
+    "1053060": {
+      "table": "leaf",
+      "id": 806425,
+      "ozid": -806425,
+      "name": "Capsaspora owczarzaki"
     }
   },
   "vernacular_by_ott": [
@@ -14015,6 +14231,30 @@
     [
       694358,
       "giardia parasite"
+    ],
+    [
+      887212,
+      "brown rock sea cucumber"
+    ],
+    [
+      1096310,
+      "Jenkins' Spire Snail"
+    ],
+    [
+      1096310,
+      "New-Zealand mudsnail"
+    ],
+    [
+      637444,
+      "sweet sagewort"
+    ],
+    [
+      524094,
+      "Madagascar periwinkle"
+    ],
+    [
+      756728,
+      "European Grape"
     ]
   ],
   "vernacular_by_name": [],
@@ -18274,6 +18514,42 @@
       26783626,
       99,
       25000
+    ],
+    [
+      887212,
+      13144186,
+      99,
+      25000
+    ],
+    [
+      572462,
+      26604257,
+      99,
+      25000
+    ],
+    [
+      637444,
+      1378050,
+      99,
+      25000
+    ],
+    [
+      524094,
+      27149691,
+      99,
+      40000
+    ],
+    [
+      756728,
+      26783656,
+      99,
+      25000
+    ],
+    [
+      1053060,
+      31350205,
+      99,
+      25000
     ]
   ],
   "reservations": [
@@ -18877,6 +19153,13 @@
       "for",
       "Steven M. Singer",
       "Happy 7th Anniversary!",
+      null
+    ],
+    [
+      756728,
+      "by",
+      "Dan Edgcumbe",
+      "Oxford, UK",
       null
     ]
   ],

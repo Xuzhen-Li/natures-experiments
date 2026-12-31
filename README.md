@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-100%20科%20100%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-108%20科%20108%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 14 大门类 52 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera` 和苔藓动物门 `Bryozoa`）、植物界 20 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 5 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 3 科、`Chromista` 7 科和 `Protozoa` 6 科，共 100 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 14 大门类 54 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera` 和苔藓动物门 `Bryozoa`）、植物界 24 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 6 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 3 科、`Chromista` 7 科和 `Protozoa` 7 科，共 108 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 100 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 108 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（100 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（108 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -798,6 +798,62 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2019-08-02_Catharanthus_roseus%2C_Ifaty%2C_Madagascar_1.jpg/960px-2019-08-02_Catharanthus_roseus%2C_Ifaty%2C_Madagascar_1.jpg" alt="长春花 Catharanthus roseus" width="100%" />
+      <p><strong>长春花 <em>Catharanthus roseus</em></strong> · <code>双子叶植物纲 · 夹竹桃科</code> · <code>已解经典</code></p>
+      <p>沉默 CrLHP1 会提高长春质碱积累。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=catharanthus-roseus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2011.09.16.121353_Vitis_vinifera_restaurant_Rhodt.jpg/960px-2011.09.16.121353_Vitis_vinifera_restaurant_Rhodt.jpg" alt="葡萄 Vitis vinifera" width="100%" />
+      <p><strong>葡萄 <em>Vitis vinifera</em></strong> · <code>双子叶植物纲 · 葡萄科</code> · <code>已解经典</code></p>
+      <p>酚类谱会随成熟和灰霉病感染改变。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vitis-vinifera">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Artemisia_annua_%28sweet_wormwood%29%2C_plant_in_the_garden_%28SaatPilot%29.jpg/960px-Artemisia_annua_%28sweet_wormwood%29%2C_plant_in_the_garden_%28SaatPilot%29.jpg" alt="黄花蒿 Artemisia annua" width="100%" />
+      <p><strong>黄花蒿 <em>Artemisia annua</em></strong> · <code>双子叶植物纲 · 菊科</code> · <code>已解经典</code></p>
+      <p>AaSnRK2.6 与 AaORA 共同过表达时，青蒿素积累更高。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=artemisia-annua">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Podospora_anserina.jpg/960px-Podospora_anserina.jpg" alt="Podospora anserina Podospora anserina" width="100%" />
+      <p><strong>Podospora anserina <em>Podospora anserina</em></strong> · <code>粪壳菌纲 · Podosporaceae</code> · <code>已解经典</code></p>
+      <p>缺失 CIA30 会明显延长寿命，并损害有性生殖。</p>
+      <p><a href="species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=podospora-anserina">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Holothuria_glaberrima_Selenka%2C_1867.jpg/960px-Holothuria_glaberrima_Selenka%2C_1867.jpg" alt="Holothuria glaberrima Holothuria glaberrima" width="100%" />
+      <p><strong>Holothuria glaberrima <em>Holothuria glaberrima</em></strong> · <code>海参纲 · 海参科</code> · <code>新兴模型</code></p>
+      <p>肠道再生早期出现大量差异表达转录本。</p>
+      <p><a href="species/Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=holothuria-glaberrima">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg/960px-Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg" alt="Capsaspora owczarzaki Capsaspora owczarzaki" width="100%" />
+      <p><strong>Capsaspora owczarzaki <em>Capsaspora owczarzaki</em></strong> · <code>Filasterea · Capsasporidae</code> · <code>新兴模型</code></p>
+      <p>coYki 调节多细胞聚集体的三维形状。</p>
+      <p><a href="species/Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=capsaspora-owczarzaki">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Potamopyrgus_antipodarum_001.jpg/960px-Potamopyrgus_antipodarum_001.jpg" alt="新西兰泥蜗 Potamopyrgus antipodarum" width="100%" />
+      <p><strong>新西兰泥蜗 <em>Potamopyrgus antipodarum</em></strong> · <code>腹足纲 · 泰特螺科</code> · <code>新兴模型</code></p>
+      <p>有性类型和无性类型共存。</p>
+      <p><a href="species/Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=potamopyrgus-antipodarum">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/K._nitens_NIES-2285_1.jpg/960px-K._nitens_NIES-2285_1.jpg" alt="Klebsormidium nitens Klebsormidium nitens" width="100%" />
+      <p><strong>Klebsormidium nitens <em>Klebsormidium nitens</em></strong> · <code>Klebsormidiophyceae · Klebsormidiaceae</code> · <code>新兴模型</code></p>
+      <p>强光下激活叶黄素循环和蛋白修复相关机制。</p>
+      <p><a href="species/Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=klebsormidium-nitens">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -1051,3 +1107,11 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 多室草苔虫 *Bugula neritina* | Alison M. Fortunato | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Bugula neritina (YPM IZ 088150).jpeg](<https://commons.wikimedia.org/wiki/File:Bugula_neritina_(YPM_IZ_088150).jpeg>) |
 | 粟酒裂殖酵母 *Schizosaccharomyces pombe* | Database Center for Life Science (DBCLS) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:201108 fission yeast.png](https://commons.wikimedia.org/wiki/File:201108_fission_yeast.png) |
 | 激烈火球菌 *Pyrococcus furiosus* | Servé Kengen | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png](https://commons.wikimedia.org/wiki/File:Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png) |
+| 长春花 *Catharanthus roseus* | imbeaul | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:2019-08-02 Catharanthus roseus, Ifaty, Madagascar 1.jpg](<https://commons.wikimedia.org/wiki/File:2019-08-02_Catharanthus_roseus,_Ifaty,_Madagascar_1.jpg>) |
+| 葡萄 *Vitis vinifera* | Hermann Luyken | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:2011.09.16.121353 Vitis vinifera restaurant Rhodt.jpg](https://commons.wikimedia.org/wiki/File:2011.09.16.121353_Vitis_vinifera_restaurant_Rhodt.jpg) |
+| 黄花蒿 *Artemisia annua* | Steffen Bauer SaatPilot | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Artemisia annua (sweet wormwood), plant in the garden (SaatPilot).jpg](<https://commons.wikimedia.org/wiki/File:Artemisia_annua_(sweet_wormwood),_plant_in_the_garden_(SaatPilot).jpg>) |
+| *Podospora anserina* | Pierre Gr | Public domain | [File:Podospora anserina.jpg](https://commons.wikimedia.org/wiki/File:Podospora_anserina.jpg) |
+| *Holothuria glaberrima* | C. Messing / Stefan Countryman | Public domain | [File:Holothuria glaberrima Selenka, 1867.jpg](<https://commons.wikimedia.org/wiki/File:Holothuria_glaberrima_Selenka,_1867.jpg>) |
+| *Capsaspora owczarzaki* | Núria Ros-Rocher, Alberto Pérez-Posada, Michelle M. Leger, Iñaki Ruiz-Trillo | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Capsaspora owczarzaki - Aggregative Multicellularity.jpg](https://commons.wikimedia.org/wiki/File:Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg) |
+| 新西兰泥蜗 *Potamopyrgus antipodarum* | Smithsonian Institution | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Potamopyrgus antipodarum 001.jpg](https://commons.wikimedia.org/wiki/File:Potamopyrgus_antipodarum_001.jpg) |
+| *Klebsormidium nitens* | Koichi Hori | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:K. nitens NIES-2285 1.jpg](https://commons.wikimedia.org/wiki/File:K._nitens_NIES-2285_1.jpg) |

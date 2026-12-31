@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T17:47:46Z",
+  "generated_at": "2026-12-31T18:06:53Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 100,
+  "species_count": 108,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -16895,6 +16895,215 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "holothuria-glaberrima",
+      "sci_name": "Holothuria glaberrima",
+      "display_species": "Holothuria glaberrima",
+      "common_zh": "Holothuria glaberrima",
+      "common_en": "Holothuria glaberrima",
+      "kingdom_or_clade": "Animalia / Echinodermata / Holothuroidea / Holothuriida / Holothuriidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 31192,
+      "oz_ott": 887212,
+      "oz_name": "Holothuria glaberrima",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 887212（ozid -836390）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "海参纲；肠道再生研究较多的一种海参",
+      "documentary_story": "Holothuria glaberrima 能在损伤后重新长出肠道。2021 年的转录组研究比较了再生第 1 天和第 3 天的肠道组织。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `887212`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "holothuria-glaberrima-trait",
+          "name_zh": "海参纲；肠道再生研究较多的一种海参",
+          "name_en": "Holothuria glaberrima",
+          "description_zh": "肠道再生早期存在大量差异表达转录本，转录活动增强。草稿基因组为后续遗传研究提供了参照。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "海参。肠道再生早期，肠系膜和再生肠道出现大量差异表达转录本。[S1]",
+        "physiology_zh": "肠道再生早期存在大量差异表达转录本，转录活动增强。草稿基因组为后续遗传研究提供了参照。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_009936505.3",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1209481808,
+          "unit": "bp",
+          "note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/31192/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Apostichopus japonicus",
+          "common_zh": "仿刺参",
+          "oz_ott": 721060,
+          "oz_name": "Apostichopus japonicus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为海参纲，但属于刺参科，不是海参科。仿刺参也有肠道再生研究。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为海参纲，但属于刺参科，不是海参科。仿刺参也有肠道再生研究。",
+          "why_close_zh": "同为海参纲，但属于刺参科，不是海参科。仿刺参也有肠道再生研究。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "扁形动物中研究较多的再生模型，与海参肠道再生不是同一谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "扁形动物中研究较多的再生模型，与海参肠道再生不是同一谱系。",
+          "independence_zh": "扁形动物中研究较多的再生模型，与海参肠道再生不是同一谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "holothuria-glaberrima-solved",
+          "title_zh": "肠道再生的早期转录变化",
+          "genes_or_pathways": [],
+          "summary_zh": "肠道再生早期存在大量差异表达转录本，转录活动增强。草稿基因组为后续遗传研究提供了参照。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/s41598-020-79436-2",
+          "source_id": "S1",
+          "verbatim_quote": "In holothurians or sea cucumbers, cellular processes of intestinal regeneration have been extensively studied. The molecular machinery behind this faculty, however, remains to be understood."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "holothuria-glaberrima-open",
+          "question_zh": "哪些基因真正驱动肠道重新形成，本页引用的转录组研究列出了候选，没有写成已经确定的机制。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 721060,
+          "convergent_ott": 101220,
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Quispe-Parra DJ, Medina-Feliciano JG, Cruz-González S, Ortiz-Zuazaga H, García-Arrarás JE (2021). Transcriptomic analysis of early stages of intestinal regeneration in Holothuria glaberrima. Scientific Reports.",
+          "url": "https://doi.org/10.1038/s41598-020-79436-2"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Medina-Feliciano JG, Pirro S, García-Arrarás JE, Mashanov V, Ryan JF (2021). Draft Genome of the Sea Cucumber Holothuria glaberrima, a Model for the Study of Regeneration. Frontiers in Marine Science.",
+          "url": "https://doi.org/10.3389/fmars.2021.603410"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 31192",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/31192/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2279157",
+          "url": "https://www.gbif.org/species/2279157"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "原图较小，960 像素缩略图由原图放大",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
+      ],
+      "source_file": "species/Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Echinodermata",
+        "Holothuroidea",
+        "Holothuriida",
+        "Holothuriidae",
+        "Holothuria",
+        "Holothuria_glaberrima"
+      ],
+      "github_doc_path": "species/Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "apostichopus-japonicus",
       "sci_name": "Apostichopus japonicus",
       "display_species": "Apostichopus japonicus",
@@ -17725,6 +17934,214 @@
         "Aplysia_californica"
       ],
       "github_doc_path": "species/Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "potamopyrgus-antipodarum",
+      "sci_name": "Potamopyrgus antipodarum",
+      "display_species": "Potamopyrgus antipodarum",
+      "common_zh": "新西兰泥蜗",
+      "common_en": "Potamopyrgus antipodarum",
+      "kingdom_or_clade": "Animalia / Mollusca / Gastropoda / Littorinimorpha / Tateidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 145637,
+      "oz_ott": 1096310,
+      "oz_name": "Potamopyrgus antipodarum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1096310（ozid -1039943）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "淡水螺；有性生殖和无性生殖类型共存",
+      "documentary_story": "新西兰泥蜗同时有专性有性和专性无性的类型。2025 年的基因组研究还发现了近期的全基因组加倍证据。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1096310`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "potamopyrgus-antipodarum-trait",
+          "name_zh": "淡水螺；有性生殖和无性生殖类型共存",
+          "name_en": "Potamopyrgus antipodarum",
+          "description_zh": "新西兰泥蜗有多次从专性有性到专性无性的独立转变，有性和无性类型共存。基因组分析发现近期全基因组加倍的证据。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型淡水螺，有鳃和厣。有性类型和无性类型可以共存。[S1]",
+        "physiology_zh": "新西兰泥蜗有多次从专性有性到专性无性的独立转变，有性和无性类型共存。基因组分析发现近期全基因组加倍的证据。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_058095495.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 992749941,
+          "unit": "bp",
+          "note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145637/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Crassostrea gigas",
+          "common_zh": "长牡蛎",
+          "oz_ott": 987409,
+          "oz_name": "Crassostrea gigas",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为软体动物门，但属于双壳纲，不是腹足纲。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为软体动物门，但属于双壳纲，不是腹足纲。",
+          "why_close_zh": "同为软体动物门，但属于双壳纲，不是腹足纲。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Adineta vaga",
+          "common_zh": "Adineta vaga",
+          "oz_ott": 681215,
+          "oz_name": "Adineta vaga",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "蛭态轮虫以长期无性繁殖著称，与这种螺的有性、无性共存不是同一谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "蛭态轮虫以长期无性繁殖著称，与这种螺的有性、无性共存不是同一谱系。",
+          "independence_zh": "蛭态轮虫以长期无性繁殖著称，与这种螺的有性、无性共存不是同一谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "potamopyrgus-antipodarum-solved",
+          "title_zh": "有性与无性类型共存",
+          "genes_or_pathways": [],
+          "summary_zh": "新西兰泥蜗有多次从专性有性到专性无性的独立转变，有性和无性类型共存。基因组分析发现近期全基因组加倍的证据。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1093/gbe/evaf192",
+          "source_id": "S1",
+          "verbatim_quote": "This New Zealand snail is unusual in featuring multiple separate transitions from obligately sexual to obligately asexual reproduction, leading to the coexistence of phenotypically similar sexual and asexual forms."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "potamopyrgus-antipodarum-open",
+          "question_zh": "有性生殖在这些共存种群中怎样维持，本页引用的基因组论文把它作为后续问题，没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 987409,
+          "convergent_ott": 681215,
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Jalinsky J, McElroy KE, Sharbrough J, Bankers L, et al. (2025). Whole-Genome Sequence of Potamopyrgus antipodarum—A Model System for the Maintenance of Sexual Reproduction—Reveals a Recent Whole-Genome Duplication. Genome Biology and Evolution.",
+          "url": "https://doi.org/10.1093/gbe/evaf192"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 145637",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145637/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5192470",
+          "url": "https://www.gbif.org/species/5192470"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "中文维基百科：新西兰泥蜗",
+          "url": "https://zh.wikipedia.org/wiki/新西兰泥蜗"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "原图较小，960 像素缩略图由原图放大"
+      ],
+      "source_file": "species/Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Littorinimorpha",
+        "Tateidae",
+        "Potamopyrgus",
+        "Potamopyrgus_antipodarum"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23591,6 +24008,227 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "podospora-anserina",
+      "sci_name": "Podospora anserina",
+      "display_species": "Podospora anserina",
+      "common_zh": "Podospora anserina",
+      "common_en": "Podospora anserina",
+      "kingdom_or_clade": "Fungi / Ascomycota / Sordariomycetes / Sordariales / Podosporaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Triangularia anserina",
+        "Podospora pauciseta"
+      ],
+      "ncbi_taxid": 2587412,
+      "oz_ott": 155361,
+      "oz_name": "Podospora pauciseta",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 155361（ozid -738744），节点名 Podospora pauciseta，异名包括 Podospora anserina。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "粪生子囊菌",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "丝状真菌衰老模型；线粒体复合体影响寿命",
+      "documentary_story": "Podospora anserina 是研究衰老的丝状真菌。2026 年的研究显示，缺失线粒体复合体 I 组装因子 CIA30 会明显延长寿命，同时严重损害有性生殖。",
+      "earth_context": "OneZoom 生命树收录叶节点（OTT `155361`，节点名 Podospora pauciseta），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "podospora-anserina-trait",
+          "name_zh": "丝状真菌衰老模型；线粒体复合体影响寿命",
+          "name_en": "Podospora anserina",
+          "description_zh": "缺失 Pacia30 会明显延长寿命，并严重损害有性生殖；回补后两个性状大体恢复。Mic60 亚复合体缺失突变体的长寿依赖心磷脂重塑。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状真菌，在培养皿上形成菌落。缺失 CIA30 后寿命延长，有性发育停在子囊孢子形成之前。[S1]",
+        "physiology_zh": "缺失 Pacia30 会明显延长寿命，并严重损害有性生殖；回补后两个性状大体恢复。Mic60 亚复合体缺失突变体的长寿依赖心磷脂重塑。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000226545.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 34718894,
+          "unit": "bp",
+          "note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "7",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2587412/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Neurospora crassa",
+          "common_zh": "粗糙脉孢菌",
+          "oz_ott": 572462,
+          "oz_name": "Neurospora crassa",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为粪壳菌目丝状子囊菌，但属于脉孢菌科。本页没有把它作为衰老对照来比较。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为粪壳菌目丝状子囊菌，但属于脉孢菌科。本页没有把它作为衰老对照来比较。",
+          "why_close_zh": "同为粪壳菌目丝状子囊菌，但属于脉孢菌科。本页没有把它作为衰老对照来比较。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "酵母也用于衰老研究，但不是丝状真菌。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "酵母也用于衰老研究，但不是丝状真菌。",
+          "independence_zh": "酵母也用于衰老研究，但不是丝状真菌。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "podospora-anserina-solved",
+          "title_zh": "线粒体组装因子与寿命",
+          "genes_or_pathways": [
+            "Pacia30",
+            "PaMIC60"
+          ],
+          "summary_zh": "缺失 Pacia30 会明显延长寿命，并严重损害有性生殖；回补后两个性状大体恢复。Mic60 亚复合体缺失突变体的长寿依赖心磷脂重塑。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1128/aem.01720-26",
+          "source_id": "S1",
+          "verbatim_quote": "Deletion of Pacia30 resulted in a striking dual phenotype characterized by a remarkably extended lifespan and severely impaired sexual reproduction, whereas complementation largely restored both traits."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "podospora-anserina-open",
+          "question_zh": "寿命延长和有性生殖受损怎样通过线粒体代谢连在一起，本页引用的研究给出了相关变化，没有写成单一因果链已经闭合。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 572462,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Wu J, Nwankwegu AS, Liu G, Hongsanan S, et al. (2026). Mitochondrial complex I intermediate assembly factor CIA30 is involved in the senescence and sexual reproduction of Podospora anserina. Applied and Environmental Microbiology.",
+          "url": "https://doi.org/10.1128/aem.01720-26"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Ament-Velásquez SL, Vogan AA, Wallerman O, et al. (2024). High-Quality Genome Assemblies of 4 Members of the Podospora anserina Species Complex. Genome Biology and Evolution.",
+          "url": "https://doi.org/10.1093/gbe/evae034"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Marschall LM, Warnsmann V, Meeßen AC, et al. (2022). Lifespan Extension of Podospora anserina Mic60-Subcomplex Mutants Depends on Cardiolipin Remodeling. International Journal of Molecular Sciences.",
+          "url": "https://doi.org/10.3390/ijms23094741"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2587412",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2587412/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5254074",
+          "url": "https://www.gbif.org/species/5254074"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "原图较小，960 像素缩略图由原图放大",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Sordariomycetes",
+        "Sordariales",
+        "Podosporaceae",
+        "Podospora",
+        "Podospora_anserina"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "phycomyces-blakesleeanus",
       "sci_name": "Phycomyces blakesleeanus",
       "display_species": "Phycomyces blakesleeanus",
@@ -24532,6 +25170,217 @@
         "Chara_braunii"
       ],
       "github_doc_path": "species/Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "klebsormidium-nitens",
+      "sci_name": "Klebsormidium nitens",
+      "display_species": "Klebsormidium nitens",
+      "common_zh": "Klebsormidium nitens",
+      "common_en": "Klebsormidium nitens",
+      "kingdom_or_clade": "Plantae / Charophyta / Klebsormidiophyceae / Klebsormidiales / Klebsormidiaceae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 105231,
+      "oz_ott": 899673,
+      "oz_name": "Klebsormidium nitens",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 899673（ozid -128347）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水和陆地表面",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "链型植物近缘的丝状绿藻；用于研究植物登陆",
+      "documentary_story": "Klebsormidium nitens 是可在陆地生活的早期链型藻。2022 年的研究用强光处理，观察与植物登陆早期步骤有关的转录和代谢响应。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `899673`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "klebsormidium-nitens-trait",
+          "name_zh": "链型植物近缘的丝状绿藻；用于研究植物登陆",
+          "name_en": "Klebsormidium nitens",
+          "description_zh": "强光下，K. nitens 出现快速的叶绿体逆向信号，并激活叶黄素循环以及蛋白折叠和修复机制。它缺少 TIR1/AFB，但 KnRAV 能激活若干生长素诱导基因。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状绿藻。强光下激活叶黄素循环和蛋白修复相关机制。[S1]",
+        "physiology_zh": "强光下，K. nitens 出现快速的叶绿体逆向信号，并激活叶黄素循环以及蛋白折叠和修复机制。它缺少 TIR1/AFB，但 KnRAV 能激活若干生长素诱导基因。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_000708835.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 103921766,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766 bp，注释基因 16,273 个。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766 bp，注释基因 16,273 个。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105231/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Chara braunii",
+          "common_zh": "布氏轮藻",
+          "oz_ott": 179069,
+          "oz_name": "Chara braunii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为链型植物中的轮藻类，但属于轮藻纲，不是 Klebsormidiophyceae。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为链型植物中的轮藻类，但属于轮藻纲，不是 Klebsormidiophyceae。",
+          "why_close_zh": "同为链型植物中的轮藻类，但属于轮藻纲，不是 Klebsormidiophyceae。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrium patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "陆生苔藓，用来对照已经完成登陆的植物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "陆生苔藓，用来对照已经完成登陆的植物。",
+          "independence_zh": "陆生苔藓，用来对照已经完成登陆的植物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "klebsormidium-nitens-solved",
+          "title_zh": "强光响应与登陆早期步骤",
+          "genes_or_pathways": [
+            "KnRAV",
+            "KnLBD1"
+          ],
+          "summary_zh": "强光下，K. nitens 出现快速的叶绿体逆向信号，并激活叶黄素循环以及蛋白折叠和修复机制。它缺少 TIR1/AFB，但 KnRAV 能激活若干生长素诱导基因。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.3389/fpls.2022.855243",
+          "source_id": "S1",
+          "verbatim_quote": "We have chosen the facultative terrestrial early charophyte alga Klebsormidium nitens to perform an integrative transcriptomic and metabolomic analysis under high light in order to unveil key mechanisms involved in the early steps of plants terrestralization."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "klebsormidium-nitens-open",
+          "question_zh": "这些胁迫响应中，哪些是登陆过程中真正被保留下来的，本页引用的研究把它放在演化背景中讨论，没有写成已经逐项确定。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 179069,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Serrano-Pérez E, Romero-Losada AB, Morales-Pineda M, et al. (2022). Transcriptomic and Metabolomic Response to High Light in the Charophyte Alga Klebsormidium nitens. Frontiers in Plant Science.",
+          "url": "https://doi.org/10.3389/fpls.2022.855243"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Tounosu N, Sesoko K, Hori K, Shimojima M, Ohta H (2023). Cis-regulatory elements and transcription factors related to auxin signaling in the streptophyte algae Klebsormidium nitens. Scientific Reports.",
+          "url": "https://doi.org/10.1038/s41598-023-36500-x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 105231",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105231/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2638365",
+          "url": "https://www.gbif.org/species/2638365"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
+      ],
+      "source_file": "species/Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Charophyta",
+        "Klebsormidiophyceae",
+        "Klebsormidiales",
+        "Klebsormidiaceae",
+        "Klebsormidium",
+        "Klebsormidium_nitens"
+      ],
+      "github_doc_path": "species/Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -26088,6 +26937,217 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "artemisia-annua",
+      "sci_name": "Artemisia annua",
+      "display_species": "Artemisia annua",
+      "common_zh": "黄花蒿",
+      "common_en": "Artemisia annua",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Asterales / Asteraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 35608,
+      "oz_ott": 637444,
+      "oz_name": "Artemisia annua",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 637444（ozid -463056）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "陆地草本",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "菊科蒿属；腺毛中合成青蒿素",
+      "documentary_story": "黄花蒿产生青蒿素。2026 年的研究显示，AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA，二者共同过表达时青蒿素积累更高。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `637444`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "artemisia-annua-trait",
+          "name_zh": "菊科蒿属；腺毛中合成青蒿素",
+          "name_en": "Artemisia annua",
+          "description_zh": "AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿素合成基因的激活。二者共同过表达时，青蒿素和二氢青蒿酸积累更高。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "一年生草本。青蒿素合成受 AaSnRK2.6 和转录因子 AaORA 调控。[S1]",
+        "physiology_zh": "AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿素合成基因的激活。二者共同过表达时，青蒿素和二氢青蒿酸积累更高。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_014162995.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1793396406,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35608/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为双子叶开花植物，但属于十字花科，不是菊科。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为双子叶开花植物，但属于十字花科，不是菊科。",
+          "why_close_zh": "同为双子叶开花植物，但属于十字花科，不是菊科。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Catharanthus roseus",
+          "common_zh": "长春花",
+          "oz_ott": 524094,
+          "oz_name": "Catharanthus roseus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一类药用生物碱植物，产物是单萜吲哚生物碱，不是青蒿素。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一类药用生物碱植物，产物是单萜吲哚生物碱，不是青蒿素。",
+          "independence_zh": "另一类药用生物碱植物，产物是单萜吲哚生物碱，不是青蒿素。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "artemisia-annua-solved",
+          "title_zh": "青蒿素合成的激酶调控",
+          "genes_or_pathways": [
+            "AaSnRK2.6",
+            "AaORA"
+          ],
+          "summary_zh": "AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿素合成基因的激活。二者共同过表达时，青蒿素和二氢青蒿酸积累更高。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1093/hr/uhag287",
+          "source_id": "S1",
+          "verbatim_quote": "Overexpression of AaSnRK2.6 alone or AaORA alone significantly increased artemisinin and dihydroartemisinic acid accumulation, while co-overexpression of AaSnRK2.6 and AaORA in transgenic plants produced the stronger effect."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "artemisia-annua-open",
+          "question_zh": "敲低 AaSnRK2.6 没有显著改变青蒿素水平。哪些激酶与它冗余，本页引用的研究没有确定。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 309263,
+          "convergent_ott": 524094,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Shu G, Su F, Tang Y, Li J, et al. (2026). AaSnRK2.6 interacts with AaORA to positively regulate artemisinin biosynthesis in Artemisia annua. Horticulture Research.",
+          "url": "https://doi.org/10.1093/hr/uhag287"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 35608",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35608/dataset_report"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 8373355",
+          "url": "https://www.gbif.org/species/8373355"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "中文维基百科：黄花蒿",
+          "url": "https://zh.wikipedia.org/wiki/黄花蒿"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "寿命和世代时间 [待确认]"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Asterales",
+        "Asteraceae",
+        "Artemisia",
+        "Artemisia_annua"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "arabidopsis-thaliana",
       "sci_name": "Arabidopsis thaliana",
       "display_species": "Arabidopsis thaliana",
@@ -26513,6 +27573,437 @@
         "Medicago_truncatula"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Medicago/Medicago_truncatula/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "catharanthus-roseus",
+      "sci_name": "Catharanthus roseus",
+      "display_species": "Catharanthus roseus",
+      "common_zh": "长春花",
+      "common_en": "Catharanthus roseus",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Gentianales / Apocynaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4058,
+      "oz_ott": 524094,
+      "oz_name": "Catharanthus roseus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 524094（ozid -489374）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "陆地开花植物",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "夹竹桃科植物；产生长春碱和长春新碱一类单萜吲哚生物碱",
+      "documentary_story": "长春花产生单萜吲哚生物碱。2026 年的研究显示，沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱的积累。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `524094`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "catharanthus-roseus-trait",
+          "name_zh": "夹竹桃科植物；产生长春碱和长春新碱一类单萜吲哚生物碱",
+          "name_en": "Catharanthus roseus",
+          "description_zh": "沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱积累。CrLHP1 与 CrJAZ1 有物理相互作用。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "夹竹桃科开花植物。叶片中的单萜吲哚生物碱合成受茉莉酸信号和 CrLHP1 调控。[S1]",
+        "physiology_zh": "沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱积累。CrLHP1 与 CrJAZ1 有物理相互作用。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_028651295.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 581453994,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录为 `GCA_028651295.1`，级别 Scaffold，总长 581,453,994 bp。该记录没有给出染色体数。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录为 `GCA_028651295.1`，级别 Scaffold，总长 581,453,994 bp。该记录没有给出染色体数。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4058/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Medicago truncatula",
+          "common_zh": "蒺藜苜蓿",
+          "oz_ott": 1060499,
+          "oz_name": "Medicago truncatula",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为双子叶植物，但属于豆科，不是夹竹桃科。本页没有比较它的生物碱谱。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为双子叶植物，但属于豆科，不是夹竹桃科。本页没有比较它的生物碱谱。",
+          "why_close_zh": "同为双子叶植物，但属于豆科，不是夹竹桃科。本页没有比较它的生物碱谱。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Streptomyces coelicolor",
+          "common_zh": "天蓝色链霉菌",
+          "oz_ott": 102276,
+          "oz_name": "Streptomyces coelicolor",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "链霉菌以产生多种次生代谢物著称，与长春花的植物生物碱不是同一谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "链霉菌以产生多种次生代谢物著称，与长春花的植物生物碱不是同一谱系。",
+          "independence_zh": "链霉菌以产生多种次生代谢物著称，与长春花的植物生物碱不是同一谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "catharanthus-roseus-solved",
+          "title_zh": "单萜吲哚生物碱的调控",
+          "genes_or_pathways": [
+            "CrLHP1",
+            "CrJAZ1"
+          ],
+          "summary_zh": "沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱积累。CrLHP1 与 CrJAZ1 有物理相互作用。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.3390/genes17050569",
+          "source_id": "S1",
+          "verbatim_quote": "Silencing CrLHP1 significantly upregulated JA-responsive and MIA biosynthetic genes, leading to enhanced catharanthine accumulation."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "catharanthus-roseus-open",
+          "question_zh": "CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避免这些生物碱伤害自身，本页引用的研究没有收束。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1060499,
+          "convergent_ott": 102276,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Yang B, Ma W, Cheng J, Gao X, Yu F (2026). CrLHP1-CrJAZ1 Module Regulates Monoterpenoid Indole Alkaloid Biosynthesis via JA Signaling in Catharanthus roseus. Genes.",
+          "url": "https://doi.org/10.3390/genes17050569"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Mistry V, Hong S, Kaur C, et al. (2026). Genome-wide association studies reveal genetic variants associated with antineoplastic monoterpenoid indole alkaloid accumulation in Catharanthus roseus. Frontiers in Plant Science.",
+          "url": "https://doi.org/10.3389/fpls.2026.1828182"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 4058",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4058/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3169830",
+          "url": "https://www.gbif.org/species/3169830"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "中文维基百科：长春花",
+          "url": "https://zh.wikipedia.org/wiki/长春花"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "寿命和世代时间 [待确认]"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Gentianales",
+        "Apocynaceae",
+        "Catharanthus",
+        "Catharanthus_roseus"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "vitis-vinifera",
+      "sci_name": "Vitis vinifera",
+      "display_species": "Vitis vinifera",
+      "common_zh": "葡萄",
+      "common_en": "Vitis vinifera",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Vitales / Vitaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 29760,
+      "oz_ott": 756728,
+      "oz_name": "Vitis vinifera",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 756728（ozid -283663）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "陆地藤本",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "葡萄科代表；酚类化合物参与防御，也影响葡萄酒品质",
+      "documentary_story": "葡萄的酚类化合物参与植物防御和葡萄酒品质。2026 年的研究比较了成熟过程和灰霉病感染对三个品种酚类谱的影响。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `756728`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "vitis-vinifera-trait",
+          "name_zh": "葡萄科代表；酚类化合物参与防御，也影响葡萄酒品质",
+          "name_en": "Vitis vinifera",
+          "description_zh": "葡萄酚类谱会随成熟和灰霉病感染改变。与未感染的灰皮诺相比，变化主要涉及羟基肉桂酸和甲氧基化合物，黄酮醇未受影响。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "木质藤本。酚类谱随成熟和灰霉病感染改变，变化主要涉及羟基肉桂酸和甲氧基化合物。[S1]",
+        "physiology_zh": "葡萄酚类谱会随成熟和灰霉病感染改变。与未感染的灰皮诺相比，变化主要涉及羟基肉桂酸和甲氧基化合物，黄酮醇未受影响。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_030704535.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 494873210,
+          "unit": "bp",
+          "note": "NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总长 494,873,210 bp，19 条染色体，注释基因 29,591 个。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "19",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总长 494,873,210 bp，19 条染色体，注释基因 29,591 个。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/29760/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为双子叶开花植物，但属于十字花科。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为双子叶开花植物，但属于十字花科。",
+          "why_close_zh": "同为双子叶开花植物，但属于十字花科。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Streptomyces coelicolor",
+          "common_zh": "天蓝色链霉菌",
+          "oz_ott": 102276,
+          "oz_name": "Streptomyces coelicolor",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "细菌次生代谢的经典研究对象，与葡萄酚类不是同一谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "细菌次生代谢的经典研究对象，与葡萄酚类不是同一谱系。",
+          "independence_zh": "细菌次生代谢的经典研究对象，与葡萄酚类不是同一谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "vitis-vinifera-solved",
+          "title_zh": "酚类化合物与成熟、感染",
+          "genes_or_pathways": [],
+          "summary_zh": "葡萄酚类谱会随成熟和灰霉病感染改变。与未感染的灰皮诺相比，变化主要涉及羟基肉桂酸和甲氧基化合物，黄酮醇未受影响。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1002/jsfa.70959",
+          "source_id": "S1",
+          "verbatim_quote": "Grapevine phenolic compounds play key roles in plant defense and wine quality."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "vitis-vinifera-open",
+          "question_zh": "不同品种对感染的酚类响应为何不同，以及这些化合物怎样参与防御，本页引用的研究只比较了三个品种。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 309263,
+          "convergent_ott": 102276,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Umberath K, Backmann L, Scharfenberger-Schmeer M, Wegmann-Herr P (2026). Phenolic profile of selected grape (Vitis vinifera L.) varieties in the course of ripening and Botrytis cinerea infections. Journal of the Science of Food and Agriculture.",
+          "url": "https://doi.org/10.1002/jsfa.70959"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "(2007). The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla. Nature.",
+          "url": "https://doi.org/10.1038/nature06148"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 29760",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/29760/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5372392",
+          "url": "https://www.gbif.org/species/5372392"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "中文维基百科：葡萄 (物种)",
+          "url": "https://zh.wikipedia.org/wiki/葡萄_(物种)"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "2007 年基因组论文的长度本页未摘录 [待确认]"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Vitales",
+        "Vitaceae",
+        "Vitis",
+        "Vitis_vinifera"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -27354,6 +28845,211 @@
         "Salpingoeca_rosetta"
       ],
       "github_doc_path": "species/Protozoa/Choanozoa/Choanoflagellatea/Choanoflagellida/Salpingoecidae/Salpingoeca/Salpingoeca_rosetta/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "capsaspora-owczarzaki",
+      "sci_name": "Capsaspora owczarzaki",
+      "display_species": "Capsaspora owczarzaki",
+      "common_zh": "Capsaspora owczarzaki",
+      "common_en": "Capsaspora owczarzaki",
+      "kingdom_or_clade": "Protozoa / Choanozoa / Filasterea / Ministeriida / Capsasporidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 192875,
+      "oz_ott": 1053060,
+      "oz_name": "Capsaspora owczarzaki",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1053060（ozid -806425）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "单细胞",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "动物最近的单细胞近亲之一；能形成聚集的多细胞结构",
+      "documentary_story": "Capsaspora owczarzaki 是动物的近缘单细胞生物，能形成聚集的多细胞结构。2022 年的研究显示，Hippo 通路效应因子的同源蛋白 coYki 对细胞增殖不是必需的，但会调节多细胞聚集体的三维形状。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1053060`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "capsaspora-owczarzaki-trait",
+          "name_zh": "动物最近的单细胞近亲之一；能形成聚集的多细胞结构",
+          "name_en": "Capsaspora owczarzaki",
+          "description_zh": "coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动态和多细胞聚集体的三维形状。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "dormancy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞丝足虫，能形成聚集的多细胞结构。coYki 影响聚集体的三维形状，而不表现为增殖所必需。[S1]",
+        "physiology_zh": "coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动态和多细胞聚集体的三维形状。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000151315.2",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 27967784,
+          "unit": "bp",
+          "note": "NCBI Datasets 参考记录为 `GCF_000151315.2`，级别 Scaffold，总长 27,967,784 bp，注释基因 8,793 个。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000151315.2`，级别 Scaffold，总长 27,967,784 bp，注释基因 8,793 个。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/192875/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Salpingoeca rosetta",
+          "common_zh": "玫瑰领鞭毛虫",
+          "oz_ott": 1002450,
+          "oz_name": "Salpingoeca rosetta",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "领鞭毛虫也是动物的近缘单细胞生物，并能形成群体，但不属于丝足虫。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "领鞭毛虫也是动物的近缘单细胞生物，并能形成群体，但不属于丝足虫。",
+          "why_close_zh": "领鞭毛虫也是动物的近缘单细胞生物，并能形成群体，但不属于丝足虫。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dictyostelium discoideum",
+          "common_zh": "盘基网柄菌",
+          "oz_ott": 160850,
+          "oz_name": "Dictyostelium discoideum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "盘基网柄菌通过聚集形成多细胞结构，但属于变形虫谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "盘基网柄菌通过聚集形成多细胞结构，但属于变形虫谱系。",
+          "independence_zh": "盘基网柄菌通过聚集形成多细胞结构，但属于变形虫谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "capsaspora-owczarzaki-solved",
+          "title_zh": "聚集多细胞结构与 Hippo 通路",
+          "genes_or_pathways": [
+            "coYki"
+          ],
+          "summary_zh": "coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动态和多细胞聚集体的三维形状。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.7554/eLife.77598",
+          "source_id": "S1",
+          "verbatim_quote": "coYki is dispensable for cell proliferation but regulates cytoskeletal dynamics and the three-dimensional (3D) shape of multicellular structures."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "capsaspora-owczarzaki-open",
+          "question_zh": "这些发育通路怎样参与动物多细胞性的起源，本页引用的研究只功能检验了 Hippo 通路的一个效应因子。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1002450,
+          "convergent_ott": 160850,
+          "problem_tags": [
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Phillips JE, Santos M, Konchwala M, Xing C, Pan D (2022). Genome editing in the unicellular holozoan Capsaspora owczarzaki suggests a premetazoan role for the Hippo pathway in multicellular morphogenesis. eLife.",
+          "url": "https://doi.org/10.7554/eLife.77598"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 192875",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/192875/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 165596780",
+          "url": "https://www.gbif.org/species/165596780"
+        }
+      ],
+      "pending_notes": [
+        "物种精确起源年代 [待确认]",
+        "IUCN 等级 [待确认]",
+        "原图较小，960 像素缩略图由原图放大",
+        "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
+      ],
+      "source_file": "species/Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md",
+      "taxonomy_path": [
+        "Protozoa",
+        "Choanozoa",
+        "Filasterea",
+        "Ministeriida",
+        "Capsasporidae",
+        "Capsaspora",
+        "Capsaspora_owczarzaki"
+      ],
+      "github_doc_path": "species/Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -28330,10 +30026,12 @@
     "35793": "hydractinia-symbiolongicarpus",
     "111442": "hydra-vulgaris",
     "161877": "mnemiopsis-leidyi",
+    "887212": "holothuria-glaberrima",
     "721060": "apostichopus-japonicus",
     "987409": "crassostrea-gigas",
     "528814": "euprymna-scolopes",
     "51009": "aplysia-californica",
+    "1096310": "potamopyrgus-antipodarum",
     "395048": "caenorhabditis-elegans",
     "570365": "trichoplax-adhaerens",
     "101220": "dugesia-japonica",
@@ -28359,10 +30057,12 @@
     "117339": "aspergillus-nidulans",
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
+    "155361": "podospora-anserina",
     "735973": "phycomyces-blakesleeanus",
     "199300": "anthoceros-agrestis",
     "821359": "physcomitrium-patens",
     "179069": "chara-braunii",
+    "899673": "klebsormidium-nitens",
     "33153": "chlamydomonas-reinhardtii",
     "391120": "volvox-carteri",
     "56596": "marchantia-polymorpha",
@@ -28370,12 +30070,16 @@
     "994084": "ginkgo-biloba",
     "709894": "oryza-sativa",
     "799880": "selaginella-moellendorffii",
+    "637444": "artemisia-annua",
     "309263": "arabidopsis-thaliana",
     "1060499": "medicago-truncatula",
+    "524094": "catharanthus-roseus",
+    "756728": "vitis-vinifera",
     "1075736": "pinus-taeda",
     "58528": "azolla-filiculoides",
     "120250": "entamoeba-histolytica",
     "1002450": "salpingoeca-rosetta",
+    "1053060": "capsaspora-owczarzaki",
     "494245": "trypanosoma-brucei",
     "694358": "giardia-intestinalis",
     "160850": "dictyostelium-discoideum",
@@ -28583,6 +30287,10 @@
     "Mnemiopsis_leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis-leidyi": "mnemiopsis-leidyi",
     "mnemiopsis_leidyi": "mnemiopsis-leidyi",
+    "holothuria-glaberrima": "holothuria-glaberrima",
+    "Holothuria_glaberrima": "holothuria-glaberrima",
+    "Holothuria-glaberrima": "holothuria-glaberrima",
+    "holothuria_glaberrima": "holothuria-glaberrima",
     "apostichopus-japonicus": "apostichopus-japonicus",
     "Apostichopus_japonicus": "apostichopus-japonicus",
     "Apostichopus-japonicus": "apostichopus-japonicus",
@@ -28599,6 +30307,10 @@
     "Aplysia_californica": "aplysia-californica",
     "Aplysia-californica": "aplysia-californica",
     "aplysia_californica": "aplysia-californica",
+    "potamopyrgus-antipodarum": "potamopyrgus-antipodarum",
+    "Potamopyrgus_antipodarum": "potamopyrgus-antipodarum",
+    "Potamopyrgus-antipodarum": "potamopyrgus-antipodarum",
+    "potamopyrgus_antipodarum": "potamopyrgus-antipodarum",
     "caenorhabditis-elegans": "caenorhabditis-elegans",
     "Caenorhabditis_elegans": "caenorhabditis-elegans",
     "Caenorhabditis-elegans": "caenorhabditis-elegans",
@@ -28699,6 +30411,10 @@
     "Schizosaccharomyces_pombe": "schizosaccharomyces-pombe",
     "Schizosaccharomyces-pombe": "schizosaccharomyces-pombe",
     "schizosaccharomyces_pombe": "schizosaccharomyces-pombe",
+    "podospora-anserina": "podospora-anserina",
+    "Podospora_anserina": "podospora-anserina",
+    "Podospora-anserina": "podospora-anserina",
+    "podospora_anserina": "podospora-anserina",
     "phycomyces-blakesleeanus": "phycomyces-blakesleeanus",
     "Phycomyces_blakesleeanus": "phycomyces-blakesleeanus",
     "Phycomyces-blakesleeanus": "phycomyces-blakesleeanus",
@@ -28715,6 +30431,10 @@
     "Chara_braunii": "chara-braunii",
     "Chara-braunii": "chara-braunii",
     "chara_braunii": "chara-braunii",
+    "klebsormidium-nitens": "klebsormidium-nitens",
+    "Klebsormidium_nitens": "klebsormidium-nitens",
+    "Klebsormidium-nitens": "klebsormidium-nitens",
+    "klebsormidium_nitens": "klebsormidium-nitens",
     "chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
     "Chlamydomonas_reinhardtii": "chlamydomonas-reinhardtii",
     "Chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
@@ -28743,6 +30463,10 @@
     "Selaginella_moellendorffii": "selaginella-moellendorffii",
     "Selaginella-moellendorffii": "selaginella-moellendorffii",
     "selaginella_moellendorffii": "selaginella-moellendorffii",
+    "artemisia-annua": "artemisia-annua",
+    "Artemisia_annua": "artemisia-annua",
+    "Artemisia-annua": "artemisia-annua",
+    "artemisia_annua": "artemisia-annua",
     "arabidopsis-thaliana": "arabidopsis-thaliana",
     "Arabidopsis_thaliana": "arabidopsis-thaliana",
     "Arabidopsis-thaliana": "arabidopsis-thaliana",
@@ -28751,6 +30475,14 @@
     "Medicago_truncatula": "medicago-truncatula",
     "Medicago-truncatula": "medicago-truncatula",
     "medicago_truncatula": "medicago-truncatula",
+    "catharanthus-roseus": "catharanthus-roseus",
+    "Catharanthus_roseus": "catharanthus-roseus",
+    "Catharanthus-roseus": "catharanthus-roseus",
+    "catharanthus_roseus": "catharanthus-roseus",
+    "vitis-vinifera": "vitis-vinifera",
+    "Vitis_vinifera": "vitis-vinifera",
+    "Vitis-vinifera": "vitis-vinifera",
+    "vitis_vinifera": "vitis-vinifera",
     "pinus-taeda": "pinus-taeda",
     "Pinus_taeda": "pinus-taeda",
     "Pinus-taeda": "pinus-taeda",
@@ -28767,6 +30499,10 @@
     "Salpingoeca_rosetta": "salpingoeca-rosetta",
     "Salpingoeca-rosetta": "salpingoeca-rosetta",
     "salpingoeca_rosetta": "salpingoeca-rosetta",
+    "capsaspora-owczarzaki": "capsaspora-owczarzaki",
+    "Capsaspora_owczarzaki": "capsaspora-owczarzaki",
+    "Capsaspora-owczarzaki": "capsaspora-owczarzaki",
+    "capsaspora_owczarzaki": "capsaspora-owczarzaki",
     "trypanosoma-brucei": "trypanosoma-brucei",
     "Trypanosoma_brucei": "trypanosoma-brucei",
     "Trypanosoma-brucei": "trypanosoma-brucei",
@@ -28965,10 +30701,12 @@
       "hydractinia-symbiolongicarpus",
       "hydra-vulgaris",
       "mnemiopsis-leidyi",
+      "holothuria-glaberrima",
       "apostichopus-japonicus",
       "crassostrea-gigas",
       "euprymna-scolopes",
       "aplysia-californica",
+      "potamopyrgus-antipodarum",
       "caenorhabditis-elegans",
       "trichoplax-adhaerens",
       "dugesia-japonica",
@@ -28994,10 +30732,12 @@
       "aspergillus-nidulans",
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
+      "podospora-anserina",
       "phycomyces-blakesleeanus",
       "anthoceros-agrestis",
       "physcomitrium-patens",
       "chara-braunii",
+      "klebsormidium-nitens",
       "chlamydomonas-reinhardtii",
       "volvox-carteri",
       "marchantia-polymorpha",
@@ -29005,12 +30745,16 @@
       "ginkgo-biloba",
       "oryza-sativa",
       "selaginella-moellendorffii",
+      "artemisia-annua",
       "arabidopsis-thaliana",
       "medicago-truncatula",
+      "catharanthus-roseus",
+      "vitis-vinifera",
       "pinus-taeda",
       "azolla-filiculoides",
       "entamoeba-histolytica",
       "salpingoeca-rosetta",
+      "capsaspora-owczarzaki",
       "trypanosoma-brucei",
       "giardia-intestinalis",
       "dictyostelium-discoideum",

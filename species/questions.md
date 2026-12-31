@@ -9,18 +9,18 @@
 ## 问题目录
 
 - [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（12 个物种）
-- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（11 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（12 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
 - [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（13 个物种）
-- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（10 个物种）
-- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（11 个物种）
+- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（11 个物种）
+- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（13 个物种）
 - [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（17 个物种）
-- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（10 个物种）
+- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（11 个物种）
 - [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（12 个物种）
 - [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（12 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（21 个物种）
-- [植物和脊椎动物怎样进入陆地生活](#land-transition)（11 个物种）
-- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（8 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（22 个物种）
+- [植物和脊椎动物怎样进入陆地生活](#land-transition)（12 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（11 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -62,6 +62,7 @@
 | [多头绒泡菌 · *Physarum polycephalum*](Protozoa/Mycetozoa/Myxomycetes/Physarales/Physaraceae/Physarum/Physarum_polycephalum/README.md) | 原质团是一个多核的巨大细胞，生活史还包括变形虫和鞭毛细胞。它展示单个细胞内部的集体行为，不能写成已经形成了典型的多细胞个体。 | 只解决了问题的一部分 |
 | [利氏菊海鞘 · *Botrylloides leachii*](Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md) | 群体由个员组成，个员通过共用血管网络相连。合作怎样在个员之间维持，本页没有写成已经解决。 | 只解决了问题的一部分 |
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 群体苔藓动物，摄食个员排列成两列。群体中个员怎样分工，本页没有展开。 | 只解决了问题的一部分 |
+| [Capsaspora owczarzaki · *Capsaspora owczarzaki*](Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md) | 能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -130,6 +131,7 @@
 | [共生水螅 · *Hydractinia symbiolongicarpus*](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/Hydractinia/Hydractinia_symbiolongicarpus/README.md) | 群体刺胞动物，成体具有多能干细胞 i-cell。2020 年综述把 Hydractinia 的再生能力列为它成为新兴模型的原因之一。综述以属为单位，对本种的适用范围仍待核对。 | 只解决了问题的一部分 |
 | [仿刺参 · *Apostichopus japonicus*](Animalia/Echinodermata/Holothuroidea/Synallactida/Stichopodidae/Apostichopus/Apostichopus_japonicus/README.md) | 排脏后可以再生肠道。2026 年研究显示，干扰 AjTEAD1 会抑制肠道再生，并减弱细胞增殖。 | 只解决了问题的一部分 |
 | [利氏菊海鞘 · *Botrylloides leachii*](Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md) | 去掉群体中全部成体后，功能完整的成体可以从共用血管系统形成，大约需要 10 天。启动新个员的细胞来源仍未收束。 | 只解决了问题的一部分 |
+| [Holothuria glaberrima · *Holothuria glaberrima*](Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md) | 肠道再生早期出现大量差异表达转录本。哪些基因驱动肠道重新形成，仍未收束。 | 只解决了问题的一部分 |
 
 <a id="sex-reproduction"></a>
 
@@ -150,6 +152,8 @@
 | [银杏 · *Ginkgo biloba*](Plantae/Tracheophyta/Ginkgoopsida/Ginkgoales/Ginkgoaceae/Ginkgo/Ginkgo_biloba/README.md) | 精子鞭毛在种子植物中除银杏和苏铁外都已丢失。银杏保留了相关候选基因。 | 只解决了问题的一部分 |
 | [游荡旋轮虫 · *Adineta vaga*](Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md) | 基因组结构与常规减数分裂不相容。罕见的隐蔽有性生殖仍不能排除。 | 只解决了问题的一部分 |
 | [赫氏颗石藻 · *Emiliania huxleyi*](Chromista/Haptophyta/Prymnesiophyceae/Isochrysidales/Noelaerhabdaceae/Emiliania/Emiliania_huxleyi/README.md) | 生活史包括单倍体和二倍体细胞，两个阶段的转录组有功能分化。这不是性别决定本身。 | 只解决了问题的一部分 |
+| [Podospora anserina · *Podospora anserina*](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | 缺失 CIA30 后，有性发育停在子囊孢子形成之前。 | 只解决了问题的一部分 |
+| [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 从专性有性到专性无性有多次独立转变，表型相似的有性和无性类型共存。 | 只解决了问题的一部分 |
 
 <a id="development-body-plan"></a>
 
@@ -195,6 +199,7 @@
 | [普通水螅 · *Hydra vulgaris*](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md) | 三个水螅群体四年的死亡率和繁殖率没有提供衰老的证据。摘要没有单独写出这些群体的种名，因此不能把结论直接限定为普通水螅。 | 关键环节仍待确认 |
 | [非洲鳉 · *Nothobranchius furzeri*](Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md) | 可在实验室繁殖的寿命最短的脊椎动物。野生来源品系的实验室中位寿命为 20 到 23 周。短寿命由哪些遗传变化造成，本页没有写成已经解决。 | 只解决了问题的一部分 |
 | [粟酒裂殖酵母 · *Schizosaccharomyces pombe*](Fungi/Ascomycota/Schizosaccharomycetes/Schizosaccharomycetales/Schizosaccharomycetaceae/Schizosaccharomyces/Schizosaccharomyces_pombe/README.md) | 缺失 Atp12 会缩短裂殖酵母的时序寿命，并伴随线粒体碎片化。 | 只解决了问题的一部分 |
+| [Podospora anserina · *Podospora anserina*](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | 缺失线粒体复合体 I 组装因子 CIA30 会明显延长寿命，同时严重损害有性生殖。 | 只解决了问题的一部分 |
 
 <a id="symbiosis"></a>
 
@@ -267,6 +272,7 @@
 | [水稻 · *Oryza sativa*](Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md) | 基于图谱的完成质量序列覆盖 389 Mb 基因组的 95%。另一篇 2005 年研究讨论了籼稻和粳稻基因组中的重复历史。 | 只解决了问题的一部分 |
 | [火炬松 · *Pinus taeda*](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | 2014 年论文报道草稿基因组跨越 23.2 Gbp，重复序列估计占基因组的 82%。 | 这一物种上的关键事实已经比较清楚 |
 | [长牡蛎 · *Crassostrea gigas*](Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md) | 2012 年论文报道牡蛎基因组高度多态、重复序列丰富。这不是极端基因组大小的例子，只说明重复序列仍在塑造变异。 | 只解决了问题的一部分 |
+| [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 基因组分析发现近期全基因组加倍的证据。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 
@@ -287,6 +293,7 @@
 | [角苔 · *Anthoceros agrestis*](Plantae/Anthocerotophyta/Anthocerotopsida/Anthocerotales/Anthocerotaceae/Anthoceros/Anthoceros_agrestis/README.md) | 角苔在 4 亿多年前与其他现生陆生植物分开。系统基因组分析把角苔放在苔类加藓类的姐妹群位置。这是现存谱系的参照，不是登陆过程本身的化石记录。 | 只解决了问题的一部分 |
 | [布氏轮藻 · *Chara braunii*](Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md) | 陆生植物从轮藻植物演化而来。布氏轮藻基因组与陆生植物的比较，找出了细胞壁、细胞分裂和激素等方面的共同特征。 | 只解决了问题的一部分 |
 | [火炬松 · *Pinus taeda*](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | 松纲裸子植物。本页主要记录巨大基因组，没有单独讨论登陆过程。 | 只解决了问题的一部分 |
+| [Klebsormidium nitens · *Klebsormidium nitens*](Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md) | 可在陆地生活的早期链型藻。强光下激活叶黄素循环和蛋白修复相关机制。 | 只解决了问题的一部分 |
 
 <a id="secondary-metabolism"></a>
 
@@ -304,4 +311,7 @@
 | [构巢曲霉 · *Aspergillus nidulans*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_nidulans/README.md) | 次生代谢物产生是丝状真菌的标志。构巢曲霉等曲霉的次生代谢生物合成基因和基因簇已被系统注释，产物范围从毒素到抗生素。 | 只解决了问题的一部分 |
 | [枯草芽孢杆菌 · *Bacillus subtilis*](Bacteria/Firmicutes/Bacilli/Bacillales/Bacillaceae/Bacillus/Bacillus_subtilis/README.md) | 1997 年基因组论文指出，许多基因参与合成次生代谢物，其中包括抗生素。产生菌怎样不被自身抗生素伤害，该论文摘要没有展开。 | 只解决了问题的一部分 |
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 苔藓虫素由共生细菌合成，而不是由宿主单独合成。 | 这一物种上的关键事实已经比较清楚 |
+| [长春花 · *Catharanthus roseus*](Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md) | 沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱积累。 | 只解决了问题的一部分 |
+| [葡萄 · *Vitis vinifera*](Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md) | 酚类化合物参与防御和葡萄酒品质。成熟和灰霉病感染会改变酚类谱，变化主要涉及羟基肉桂酸和甲氧基化合物。 | 只解决了问题的一部分 |
+| [黄花蒿 · *Artemisia annua*](Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md) | AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。 | 只解决了问题的一部分 |
 
