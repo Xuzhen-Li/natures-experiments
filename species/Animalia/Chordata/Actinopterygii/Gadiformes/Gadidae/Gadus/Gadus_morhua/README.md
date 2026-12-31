@@ -138,7 +138,7 @@ graph LR
 
 - Star 等人 2011 年论文摘要中的用词为 invariant chain（`Ii`），基因符号 `CD74` 与鳕鱼缺失之间的对应关系 `[待确认]`。
 - MHC II 丢失的精确分子钟年代，以及「约 1 亿年前」这一表述的原始依据 `[待确认]`（`Gadariae` 节点年代为 `81.5 Ma`）。
-- 大西洋鳕的自然最大寿命、性成熟年龄与世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 25 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Gadus_morhua）。 性成熟年龄与AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 大西洋鳕抗冻糖蛋白与过冷却等冷适应定量参数 `[待确认]`。
 - 交叉呈递是否已在鳕鱼体内获得完整的功能实验验证 `[待确认]`。
 

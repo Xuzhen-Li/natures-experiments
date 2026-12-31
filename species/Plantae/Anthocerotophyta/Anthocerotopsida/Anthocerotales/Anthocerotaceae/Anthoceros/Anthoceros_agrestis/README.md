@@ -95,7 +95,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。
+- NCBI Datasets 按学名 Anthoceros agrestis 查询，当前没有返回基因组组装，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。
 
 ---
@@ -305,7 +305,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。",
+    "NCBI Datasets 按学名 Anthoceros agrestis 查询，当前没有返回基因组组装，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。"
   ]
 }

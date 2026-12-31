@@ -107,7 +107,7 @@ Lhee 等（2019）把这次内共生放在约 9000 万到 1.4 亿年前，并与
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425552/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 宿主核基因组是否已有公开组装 `[待确认]`。
+- NCBI Datasets 按学名 Paulinella chromatophora 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。
 - GBIF 未给出纲和目，本页采用 NCBI Taxonomy 的 `Imbricatea` 和 `Euglyphida`。
 - TimeTree 的成对查询没有返回 Paulinella chromatophora 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 

@@ -133,8 +133,8 @@ flowchart LR
 
 ### 待确认事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。 自然寿命与世代时间 [待确认]。
-- 宿主基因组大小、染色体数目与倍性 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。 AnAge 数据集中没有 Moloch horridus 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- NCBI Datasets 按学名 Moloch horridus 查询，当前没有返回基因组组装，因此没有可引用的基因组大小或染色体数。倍性也不能从组装报告读出。来源：NCBI Datasets genome taxon report。
 - 中部须蜥是否完全缺乏皮肤毛细集水能力 `[待确认]`，中部须蜥在 NCBI 不同组装中的染色体数分别记为 18 与 16，两个数字都保留，不互相替换。
 - 对蚁酸及蚂蚁化学防御物质的生理耐受水平与 CITES 附录等级 `[待确认]`。
 
@@ -463,7 +463,7 @@ flowchart LR
       "negative_ott": 913382,
       "convergent_ott": 671419,
       "recommended_strategy_zh": "[推测] 联合比较基因组与舌、颌肌发育表达谱，检验跨科蚁食特化是否共用相似遗传通路。",
-      "bottleneck_zh": "本种基因组空白；世代时间 [待确认]。",
+      "bottleneck_zh": "本种基因组空白；AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
       "depends_on_source_ids": [
         "S5",
         "S10",

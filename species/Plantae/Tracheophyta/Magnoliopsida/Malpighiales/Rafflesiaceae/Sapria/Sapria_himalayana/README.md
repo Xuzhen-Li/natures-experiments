@@ -110,8 +110,8 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 喜马拉雅寄生花的染色体数目与倍性 `[待确认]`。
-- 个体生活史周期（从寄主内潜伏到开花）、最大寿命与世代时间实测值 `[待确认]`。
+- NCBI 参考组装 GCA_029783825.1 级别为 Scaffold，总长 2,060,974,854 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029783825.1/）。
+- AnAge 数据集中没有 Sapria himalayana 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 CITES 附录级别 [待确认]。
 
 ---

@@ -144,7 +144,7 @@ graph LR
 - 埃及果蝠自身的 NLRP3 与 STING `S358` 特征是否与姐妹属相同 `[待确认]`。
 - 本地生命树库中不含 `Rousettus` 属节点，目节点名称写作 `CHIROPTERA`。
 - *Myotis davidii* 的 OTT 编号与 IUCN 状态尚未单独核查，暂记 `[待确认]`。
-- 埃及果蝠的自然寿命与精确世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 22.9 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Rousettus_aegyptiacus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---
 

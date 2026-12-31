@@ -114,7 +114,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 澳洲肺鱼野生个体的自然最大寿限（77 岁以上是否还存在更高龄个体）及精确世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 85 年（样本来源：captivity；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Neoceratodus_forsteri）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 本种对应的 CITES 附录等级，仍需核验官方原表 `[待确认]`。
 - 澳洲肺鱼基因组内含子长度分布的实测上限，以及体内转录延伸速率数据 `[待确认]`。
 

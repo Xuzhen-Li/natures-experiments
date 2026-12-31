@@ -130,8 +130,8 @@ graph LR
 - 雄鱼与雌鱼血管融合、共用循环的组织学细节 `[待确认]`（本轮笔记核对到的原文用词为永久附着 / permanently fusing）。
 - sqlite 的 `vern_ott` 表中无中文俗名记录，英文通行俗名 `[待确认]`。
 - Swann 论文补充表中的标本编号与测序覆盖度 `[待确认]`。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 自然寿命与世代时间 [待确认]。
-- 公开核参考基因组何时发布 `[待确认]`（当前组装数为 0）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- NCBI Datasets 按学名 Photocorynus spiniceps 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。
 
 ---
 
@@ -553,7 +553,7 @@ graph LR
     "雄鱼与雌鱼血管融合、共用循环的组织学细节 [待确认]",
     "sqlite vern_ott 无中文俗名；英文通行俗名 [待确认]",
     "Swann 补充表中的标本编号与测序覆盖度 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 自然寿命与世代时间 [待确认]。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
     "公开核参考基因组何时发布（当前组装数为 0）[待确认]"
   ]
 }

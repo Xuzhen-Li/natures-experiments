@@ -110,7 +110,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 加州双斑蛸的野生最大寿命与实验室精确世代周期定量统计尚 `[待确认]`。
+- AnAge 数据集中没有 Octopus bimaculoides 的记录，因此没有可引用的最大寿命或世代周期。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 头足纲及蛸科在本轮本地生命树中的精确地质节点年代仍 `[待确认]`。
 
 ---

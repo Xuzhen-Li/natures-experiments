@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `51009`），叶节点不带年�
 
 腹足类软体动物。长期敏感化后出现广泛转录变化，随后这些变化可以回到基线。[S1]
 
-NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。染色体数目 `[待确认]`。
+NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
 
 ---
 
@@ -82,7 +82,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。染色体数目 `[待确认]`。
+NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
 
 ### 2. 已阐明的核心分子机制
 
@@ -95,7 +95,7 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
 ### 4. 待核实事项
 
 - 中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
-- 染色体数目 `[待确认]`。
+- NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
 - TimeTree 的成对查询没有返回 Aplysia californica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -203,12 +203,12 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
       "status": "measured",
       "value": 927296314,
       "unit": "bp",
-      "note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。染色体数目 `[待确认]`。",
+      "note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。",
       "source_id": "S3"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。染色体数目 `[待确认]`。",
+    "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6500/dataset_report",
     "sources": [
@@ -312,7 +312,7 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
   ],
   "pending_notes": [
     "中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。",
-    "染色体数目 `[待确认]`。",
+    "NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。",
     "TimeTree 的成对查询没有返回 Aplysia californica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

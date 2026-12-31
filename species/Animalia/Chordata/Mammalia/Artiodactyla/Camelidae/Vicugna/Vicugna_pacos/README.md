@@ -137,7 +137,7 @@ graph LR
 - 本地生命树库中不含 `Artiodactyla` 节点，最邻近的具名目级节点为 `Cetartiodactyla`（OTT `622916`，age `54.628458`）。
 - 关于 Caplacizumab「首个 FDA/EMA 纳米抗体药物」的说法，Kaplon 与 Reichert（2019）仅注明其列入 2018 年 EU 或 US 首次批准名单，Poullin 等（2019）则记载其在 EU 与 US 获批且 FDA 于 2019 年批准；EMA 的确切批准日期需核对原文，暂记 `[待确认]`。
 - 「跨 4.5 亿年」这一具体数字未见于上述文献摘要，仍属 `[待确认]`。
-- 羊驼的自然寿命与精确世代时间目前均为 `[待确认]`。
+- AnAge 记录的最大寿命为 25.8 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Vicugna_pacos）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---
 

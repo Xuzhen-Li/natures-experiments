@@ -97,7 +97,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
 ### 4. 待核实事项
 
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。
-- 2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。
+- NCBI 当前参考组装 GCA_932526225.2（jaNemVect1.2，Chromosome）总长 269,873,207 bp；scaffold N50 18,081,847 bp；组装报告列出染色体数 15。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_932526225.2/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - TimeTree 的成对查询没有返回 Nematostella vectensis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -321,7 +321,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
   ],
   "pending_notes": [
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。",
-    "2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。",
+    "NCBI 当前参考组装 GCA_932526225.2（jaNemVect1.2，Chromosome）总长 269,873,207 bp；scaffold N50 18,081,847 bp；组装报告列出染色体数 15。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_932526225.2/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "TimeTree 的成对查询没有返回 Nematostella vectensis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

@@ -97,7 +97,7 @@ graph LR
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- NCBI Datasets 未返回该 TaxID 的组装，参考基因组状态 `[待确认]`。
+- NCBI Datasets 按学名 Botrylloides leachii 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。
 - TimeTree 的成对查询没有返回 Botrylloides leachii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -317,7 +317,7 @@ graph LR
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "NCBI Datasets 未返回该 TaxID 的组装，参考基因组状态 `[待确认]`。",
+    "NCBI Datasets 按学名 Botrylloides leachii 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。",
     "TimeTree 的成对查询没有返回 Botrylloides leachii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

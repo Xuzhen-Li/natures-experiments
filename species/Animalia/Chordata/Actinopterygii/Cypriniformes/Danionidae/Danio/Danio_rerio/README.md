@@ -134,7 +134,7 @@ graph LR
 - Lugo-Villarino 等人 2010 年的论文摘要既未将细胞定位到脾脏，也未描述活体成像。
 - 是否存在专门研究斑马鱼脾脏 cDC 活体成像的论文 `[待确认]`。
 - 真正意义上的哺乳动物式 FDC 是否已在斑马鱼脾脏获得功能确认 `[待确认]`。
-- 斑马鱼的自然寿命与精确世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 5.5 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Danio_rerio）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---
 

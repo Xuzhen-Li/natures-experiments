@@ -97,7 +97,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。
-- ES114 基因组论文本轮未核对，标 `[待确认]`。
+- NCBI 参考组装 GCF_000011805.1（ASM1180v1）属于 Aliivibrio fischeri ES114，级别 Complete Genome，总长 4,273,718 bp，组装报告列出染色体数 3。这里给出的是组装报告，不是对 ES114 基因组论文正文的重新核对。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011805.1/）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。
 
 ---
@@ -314,7 +314,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。",
-    "ES114 基因组论文本轮未核对，标 `[待确认]`。",
+    "NCBI 参考组装 GCF_000011805.1（ASM1180v1）属于 Aliivibrio fischeri ES114，级别 Complete Genome，总长 4,273,718 bp，组装报告列出染色体数 3。这里给出的是组装报告，不是对 ES114 基因组论文正文的重新核对。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011805.1/）。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。"
   ]
 }

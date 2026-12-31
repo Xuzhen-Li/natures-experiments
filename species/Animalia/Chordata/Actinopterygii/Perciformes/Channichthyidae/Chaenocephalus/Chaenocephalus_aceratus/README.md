@@ -113,7 +113,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。
-- 自然最大寿命、性成熟年龄与平均世代时间实测值 `[待确认]`。
+- AnAge 数据集中没有 Chaenocephalus aceratus 的记录，因此没有可引用的最大寿命、性成熟年龄或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 CITES 附录级别 [待确认]。
 
 ---

@@ -118,9 +118,9 @@ graph LR
 
 - 猫鲨脾原基 `Nkx2-5`/`Tlx1` 表达或功能验证论文（本轮 PubMed 检索为 0 条）`[待确认]`。
 - 小斑猫鲨脾脏 DC/FDC 的单细胞图谱数据 `[待确认]`。
-- 野生种群的自然最大寿命、世代时间与完整地理分布 `[待确认]`。
+- AnAge 记录的最大寿命为 12 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Scyliorhinus_canicula）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。完整地理分布 [待确认]。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。
-- 本种倍性特征 `[待确认]`。
+- NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。
 
 ---
 
@@ -265,7 +265,7 @@ graph LR
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
-    "generation_time_note": "卵鞘胚胎可观察早期器官时序，但精确世代时间 [待确认]。",
+    "generation_time_note": "卵鞘胚胎可观察早期器官时序，但精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "sampling_difficulty": "moderate",
     "genetic_tools": "已有 31 条染色体级参考基因组、TCR/CD3 与 MHC IIβ 基因鉴定，以及感觉器官转录组整合。脾原基 Nkx2-5/Tlx1 功能实验与脾脏单细胞图谱 [待确认]。本体基因编辑流程 [待确认]。",
     "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验取材仍须遵守软骨鱼伦理与当地采样许可；具体许可条款 [待确认]。",
@@ -470,7 +470,7 @@ graph LR
     "猫鲨脾原基 Nkx2-5/Tlx1 表达或功能论文 [待确认]",
     "小斑猫鲨脾脏 DC/FDC 单细胞图谱 [待确认]",
     "野生自然最大寿命、世代时间与完整地理分布 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。 倍性特征 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。 NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。"
   ]
 }
 ```

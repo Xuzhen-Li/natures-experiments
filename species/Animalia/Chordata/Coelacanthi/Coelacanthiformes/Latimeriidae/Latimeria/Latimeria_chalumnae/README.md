@@ -93,7 +93,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
 ### 4. 待核实事项
 
 - 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。
-- 2013 年论文的基因组总长本轮未核对，标 `[待确认]`。
+- NCBI 当前参考组装 GCF_037176945.1（fLatCha1.pri，Chromosome）总长 2,947,609,019 bp；scaffold N50 188,107,785 bp；组装报告列出染色体数 30。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176945.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。
 
 ---
@@ -310,7 +310,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
   ],
   "pending_notes": [
     "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。",
-    "2013 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+    "NCBI 当前参考组装 GCF_037176945.1（fLatCha1.pri，Chromosome）总长 2,947,609,019 bp；scaffold N50 188,107,785 bp；组装报告列出染色体数 30。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176945.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。"
   ]
 }

@@ -115,7 +115,7 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
 
 ### 4. 待核实事项
 
-- 狗蔷薇野生灌木单株自然最大寿命与从实生苗到首次开花结实的精确世代时间 `[待确认]`。
+- AnAge 数据集中没有 Rosa canina 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3002461/iucnRedListCategory）。
 - 犬蔷薇组（*Rosa* sect. *Caninae*）五倍体不对称减数分裂系统的精确分子钟起源年代 `[待确认]`。
 

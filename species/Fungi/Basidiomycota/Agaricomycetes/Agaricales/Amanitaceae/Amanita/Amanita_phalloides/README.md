@@ -110,7 +110,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 毒鹅膏野生菌丝体自然寿命与世代周期 `[待确认]`。
+- AnAge 数据集中没有 Amanita phalloides 的记录，因此没有可引用的菌丝体寿命或世代周期。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。
 - 剧毒鹅膏组（section *Phalloidae*）的精确起源地质年代 `[待确认]`。
 

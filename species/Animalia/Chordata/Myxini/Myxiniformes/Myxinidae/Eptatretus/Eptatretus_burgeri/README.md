@@ -123,7 +123,7 @@ graph LR
 - Pancer 2005 论文摘要未写出种加词，引用时应同时注明关联序列涵盖 *E. burgeri* 与 *E. stoutii*。
 - 报道第三条盲鳗 VLR 的 Li 2013 发表期刊为 *PNAS*，其 GenBank 序列全部来自 *E. stoutii*。
 - Marlétaz 2024 *Nature* 基因组论文的实验种为褐盲鳗 *E. atami*，不可混作本种成果。
-- 蒲氏盲鳗的自然寿命与精确世代时间 `[待确认]`。
+- AnAge 数据集中没有 Eptatretus burgeri 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 本档案收录的两张配图均为同属物种替补实拍，并非蒲氏盲鳗活体。
 
 ---

@@ -113,7 +113,7 @@ graph LR
 
 - Bajoghli 2011 与 Pancer 2004 两篇论文正文中使用的实验物种是否确为 *Petromyzon marinus* `[待确认]`。
 - 海七鳃鳗体内是否存在经典 cDC 或 FDC `[待确认]`。
-- 本种的自然寿命与精确世代时间在本轮真源笔记中尚未给出定量数值 `[待确认]`。
+- AnAge 记录的最大寿命为 9 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Petromyzon_marinus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 2024 年 *Nat Commun* 单细胞研究的实验物种为 *Lampetra morii*（本地 OneZoom 叶节点未命中），其结果不得直接归为 *P. marinus* 的事实。
 
 ---
@@ -264,7 +264,7 @@ graph LR
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
-    "generation_time_note": "幼体广泛用于免疫与基因组研究；精确世代时间 [待确认]。",
+    "generation_time_note": "幼体广泛用于免疫与基因组研究；精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "sampling_difficulty": "medium",
     "genetic_tools": "拥有 2025 年染色体级参考基因组与幼体 VLRB 长读长测序流程；本体基因编辑本轮未核到 [待确认]。",
     "ethics_or_permit": "IUCN LC；部分地区作为入侵寄生种管理，采样须遵循当地渔业与实验动物规范。",

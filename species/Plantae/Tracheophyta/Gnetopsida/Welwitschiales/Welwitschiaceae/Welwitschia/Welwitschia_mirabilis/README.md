@@ -150,10 +150,10 @@ flowchart LR
 
 ### 待确认事项
 
-- 世代时间、个体倍性、细胞学染色体计数与单株种子产量级 `[待确认]`。
+- AnAge 数据集中没有 Welwitschia mirabilis 的记录，因此没有可引用的世代时间。NCBI 参考组装 GCA_051453625.1 级别为 Scaffold，组装报告没有列出染色体数，也不给出倍性。来源：AnAge 数据集；NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051453625.1/）。单株种子产量级 [待确认]。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。
 - 叶片是否能直接吸收海雾水分 `[待确认]`；CAM 与 C3 光合路径争议尚无最终定论。
-- Wan 2021 与 Han 2022 染色体级组装在 NCBI Assembly 的统一登录号，以及 2026 *Cell Reports* 性别决定论文全文细节 `[待确认]`。
+- NCBI Datasets 目前只列出 Welwitschia mirabilis 的一条组装 GCA_051453625.1（ASM5145362v1），级别 Scaffold，总长 6,274,573,688 bp。这条记录的名称不是 Wan 2021 或 Han 2022。2026 年 Cell Reports 性别决定论文全文细节 [待确认]。来源：NCBI Datasets genome taxon report。
 
 ---
 
@@ -619,7 +619,7 @@ flowchart LR
       "negative_ott": 673440,
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 依托群体遗传学绘制性别连锁区两侧的重组抑制与性别特异表达图谱。",
-      "bottleneck_zh": "2026 Cell Reports 论文全文未开放，连锁区细节仅取自摘要；世代时间 [待确认]。",
+      "bottleneck_zh": "2026 Cell Reports 论文全文未开放，连锁区细节仅取自摘要；AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
       "depends_on_source_ids": [
         "S1",
         "S8",

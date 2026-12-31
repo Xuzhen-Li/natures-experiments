@@ -88,7 +88,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文中的最小基�
 
 ### 4. 待核实事项
 
-- PAC2 公开基因组组装 [待确认]
+- NCBI Datasets 在 Prochlorococcus marinus 的 343 条组装记录中，没有 organism name 含 PAC2 的组装。物种参考组装属于菌株 MIT 9515（GCF_000015665.1，总长 1,704,176 bp），不是 PAC2。来源：NCBI Datasets genome taxon report。
 - 照片未标明菌株 [待确认]
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。
 - GBIF 与 NCBI 的门、纲、科名称不一致
@@ -324,7 +324,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文中的最小基�
     }
   ],
   "pending_notes": [
-    "PAC2 公开基因组组装 [待确认]",
+    "NCBI Datasets 在 Prochlorococcus marinus 的 343 条组装记录中，没有 organism name 含 PAC2 的组装。物种参考组装属于菌株 MIT 9515（GCF_000015665.1，总长 1,704,176 bp），不是 PAC2。来源：NCBI Datasets genome taxon report。",
     "照片未标明菌株 [待确认]",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
     "GBIF 与 NCBI 的门、纲、科名称不一致"

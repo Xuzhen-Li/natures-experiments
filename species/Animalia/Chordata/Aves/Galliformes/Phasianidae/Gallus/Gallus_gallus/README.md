@@ -140,10 +140,10 @@ graph LR
 - 斯里兰卡原鸡在 OneZoom 中的 `Gallus lafayetii` 与 GBIF 中的 `Gallus lafayettii` 拼写边界。
 - GRCg7b 为 broiler × white leghorn 家鸡杂交样本，野生红原鸡是否存在专属参考组装 `[待确认]`。
 - NCBI Datasets 中 `number_of_chromosomes` 字段为 `null`，当前染色体数暂取 `total_number_of_chromosomes=41`。
-- 鸡参考组装对应的 BioProject 编号 `[待确认]`。
+- 鸡参考组装 GCF_016699485.2（bGalGal1.mat.broiler.GRCg7b）对应 BioProject PRJNA660757。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/）。
 - 鸟类缺乏经典淋巴结这一解剖命题的一手解剖学论文 `[待确认]`。
 - 鸡脾脏基质 FDC 与 cDC 亚群在 2015–2026 年间的一手定义，以及 Wang 2026 髓系起源主张与经典基质 FDC 概念的对齐方式 `[待确认]`。
-- 本种野生自然寿命与精确世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 30 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Gallus_gallus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---
 

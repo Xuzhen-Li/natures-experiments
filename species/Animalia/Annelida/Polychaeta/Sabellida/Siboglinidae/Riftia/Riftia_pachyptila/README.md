@@ -115,8 +115,8 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- NCBI Datasets v2 尚未挂接 TaxID `6426` 的正式组装号，宿主基因组的精确总长（bp）、Scaffold N50、染色体数目与倍性仍 `[待确认]`。
-- 巨型管虫的自然最大寿命、野外生长速率与平均世代时间实测值尚 `[待确认]`。
+- NCBI Datasets 按学名 Riftia pachyptila 查询，当前没有返回基因组组装，因此没有可引用的总长、Scaffold N50 或染色体数。倍性也不能从组装报告读出。来源：NCBI Datasets genome taxon report。
+- AnAge 数据集中没有 Riftia pachyptila 的记录，因此没有可引用的最大寿命。野外生长速率与平均世代时间也没有在 AnAge 中给出。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 CITES 附录级别 [待确认]。
 
 ---

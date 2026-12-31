@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T18:46:12Z",
+  "generated_at": "2026-12-31T18:50:03Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 108,
   "species": [
@@ -1046,7 +1046,7 @@
           "negative_ott": 673440,
           "convergent_ott": null,
           "recommended_strategy_zh": "[推测] 依托群体遗传学绘制性别连锁区两侧的重组抑制与性别特异表达图谱。",
-          "bottleneck_zh": "2026 Cell Reports 论文全文未开放，连锁区细节仅取自摘要；世代时间 [待确认]。",
+          "bottleneck_zh": "2026 Cell Reports 论文全文未开放，连锁区细节仅取自摘要；AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
           "depends_on_source_ids": [
             "S1",
             "S8",
@@ -2487,7 +2487,7 @@
           "negative_ott": 913382,
           "convergent_ott": 671419,
           "recommended_strategy_zh": "[推测] 联合比较基因组与舌、颌肌发育表达谱，检验跨科蚁食特化是否共用相似遗传通路。",
-          "bottleneck_zh": "本种基因组空白；世代时间 [待确认]。",
+          "bottleneck_zh": "本种基因组空白；AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
           "depends_on_source_ids": [
             "S5",
             "S10",
@@ -6545,7 +6545,7 @@
         }
       ],
       "pending_notes": [
-        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 寿命精确统计 [待确认]。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 AnAge 数据集中没有 Ramazzottius varieornatus 的记录，因此没有可引用的寿命统计。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
         "染色体级参考组装与单倍染色体数目 [待确认]",
         "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
       ],
@@ -8295,7 +8295,7 @@
       },
       "experimental_tractability": {
         "lab_or_field": "field_and_lab",
-        "generation_time_note": "幼体广泛用于免疫与基因组研究；精确世代时间 [待确认]。",
+        "generation_time_note": "幼体广泛用于免疫与基因组研究；精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "sampling_difficulty": "medium",
         "genetic_tools": "拥有 2025 年染色体级参考基因组与幼体 VLRB 长读长测序流程；本体基因编辑本轮未核到 [待确认]。",
         "ethics_or_permit": "IUCN LC；部分地区作为入侵寄生种管理，采样须遵循当地渔业与实验动物规范。",
@@ -9031,7 +9031,7 @@
       },
       "experimental_tractability": {
         "lab_or_field": "lab",
-        "generation_time_note": "卵鞘胚胎可观察早期器官时序，但精确世代时间 [待确认]。",
+        "generation_time_note": "卵鞘胚胎可观察早期器官时序，但精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "sampling_difficulty": "moderate",
         "genetic_tools": "已有 31 条染色体级参考基因组、TCR/CD3 与 MHC IIβ 基因鉴定，以及感觉器官转录组整合。脾原基 Nkx2-5/Tlx1 功能实验与脾脏单细胞图谱 [待确认]。本体基因编辑流程 [待确认]。",
         "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验取材仍须遵守软骨鱼伦理与当地采样许可；具体许可条款 [待确认]。",
@@ -9236,7 +9236,7 @@
         "猫鲨脾原基 Nkx2-5/Tlx1 表达或功能论文 [待确认]",
         "小斑猫鲨脾脏 DC/FDC 单细胞图谱 [待确认]",
         "野生自然最大寿命、世代时间与完整地理分布 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。 倍性特征 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。 NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。"
       ],
       "source_file": "species/Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md",
       "taxonomy_path": [
@@ -9548,7 +9548,7 @@
         "象鲨脾脏 DC/FDC 专职鉴定 [待确认]",
         "2022–2026 年脾脏或辅助 T 细胞专题一手论文 [待确认]",
         "当前参考组装染色体数、污染警告对免疫基因注释的影响 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 自然寿命与世代时间 [待确认]；倍性特征 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 自然寿命与世代时间 [待确认]；NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。"
       ],
       "source_file": "species/Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/Callorhinchus/Callorhinchus_milii/README.md",
       "taxonomy_path": [
@@ -9680,7 +9680,7 @@
       },
       "experimental_tractability": {
         "lab_or_field": "lab",
-        "generation_time_note": "实验室爪蟾可做早期胚胎敲低；精确世代时间 [待确认]。",
+        "generation_time_note": "实验室爪蟾可做早期胚胎敲低；精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "sampling_difficulty": "easy",
         "genetic_tools": "已有染色体级参考基因组、早期胚胎 Rpsa 敲低与脾原基基因表达读出。热带爪蟾 XL 细胞鉴定 [待确认]。",
         "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验须遵守两栖类伦理与当地许可；具体条款 [待确认]。",
@@ -9920,7 +9920,7 @@
         "热带爪蟾脾是否具有与 Xenopus laevis 相同的 XL 细胞 [待确认]",
         "人类 ICA 以 TLX1 编码突变为主因的证据 [待确认]；任务草稿 JCI 2016 本轮真源包未核到",
         "本种再生机制作为独立遗传学问题的一手文献 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。 自然寿命与世代时间 [待确认]。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。 自然寿命与AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。"
       ],
       "source_file": "species/Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md",
       "taxonomy_path": [
@@ -10762,7 +10762,7 @@
         "雄鱼与雌鱼血管融合、共用循环的组织学细节 [待确认]",
         "sqlite vern_ott 无中文俗名；英文通行俗名 [待确认]",
         "Swann 补充表中的标本编号与测序覆盖度 [待确认]",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 自然寿命与世代时间 [待确认]。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
         "公开核参考基因组何时发布（当前组装数为 0）[待确认]"
       ],
       "source_file": "species/Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md",
@@ -13902,7 +13902,7 @@
         "本轮 NCBI Assembly 对本种组装数为 0；论文组装何时进入 NCBI [待确认]",
         "GBIF 纲级为空；本地 OneZoom 缺属、目节点",
         "sqlite vern_ott 无中文俗名",
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 自然寿命与世代时间 [待确认]。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "Roth 2020 Table 1 未含 H. erectus；本种 MHC II 基因座位的逐条清单 [待确认]"
       ],
       "source_file": "species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md",
@@ -14537,7 +14537,7 @@
         }
       ],
       "pending_notes": [
-        "2016 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_000517525.1（Limulus_polyphemus-2.1.2，Scaffold）总长 1,828,256,766 bp；scaffold N50 254,089 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000517525.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。",
         "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。"
       ],
@@ -14957,7 +14957,7 @@
       ],
       "pending_notes": [
         "中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。",
-        "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "主图许可为 CC BY-SA 3.0，原图较小。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。"
       ],
@@ -15594,7 +15594,7 @@
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "NCBI Datasets 未返回该 TaxID 的组装，参考基因组状态 `[待确认]`。",
+        "NCBI Datasets 按学名 Botrylloides leachii 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。",
         "TimeTree 的成对查询没有返回 Botrylloides leachii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md",
@@ -15802,7 +15802,7 @@
       ],
       "pending_notes": [
         "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。",
-        "2013 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_037176945.1（fLatCha1.pri，Chromosome）总长 2,947,609,019 bp；scaffold N50 188,107,785 bp；组装报告列出染色体数 30。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176945.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。"
       ],
       "source_file": "species/Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md",
@@ -16224,7 +16224,7 @@
       ],
       "pending_notes": [
         "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。",
-        "2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCA_932526225.2（jaNemVect1.2，Chromosome）总长 269,873,207 bp；scaffold N50 18,081,847 bp；组装报告列出染色体数 15。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_932526225.2/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "TimeTree 的成对查询没有返回 Nematostella vectensis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/Nematostella_vectensis/README.md",
@@ -16645,7 +16645,7 @@
       "pending_notes": [
         "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。",
-        "参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。",
+        "NCBI Taxonomy 把 TaxID 6085 解析为 Hydra vulgaris，TaxID 6087，等级 species。6085 是并入 6087 的旧编号，不是另一个等级。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6085）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。"
       ],
       "source_file": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md",
@@ -17810,12 +17810,12 @@
           "status": "measured",
           "value": 927296314,
           "unit": "bp",
-          "note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。染色体数目 `[待确认]`。",
+          "note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。",
           "source_id": "S3"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。染色体数目 `[待确认]`。",
+        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6500/dataset_report",
         "sources": [
@@ -17920,7 +17920,7 @@
       ],
       "pending_notes": [
         "中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。",
-        "染色体数目 `[待确认]`。",
+        "NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。",
         "TimeTree 的成对查询没有返回 Aplysia californica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md",
@@ -18242,7 +18242,7 @@
       },
       "experimental_tractability": {
         "lab_or_field": "lab",
-        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "generation_time_note": "可在实验室培养。精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "sampling_difficulty": "easy",
         "genetic_tools": "突变体分离与定位，以及 RNA 干扰。[S1][S4]",
         "ethics_or_permit": "线虫，IUCN 等级 [待确认]。",
@@ -20524,7 +20524,7 @@
         }
       ],
       "pending_notes": [
-        "PAC2 公开基因组组装 [待确认]",
+        "NCBI Datasets 在 Prochlorococcus marinus 的 343 条组装记录中，没有 organism name 含 PAC2 的组装。物种参考组装属于菌株 MIT 9515（GCF_000015665.1，总长 1,704,176 bp），不是 PAC2。来源：NCBI Datasets genome taxon report。",
         "照片未标明菌株 [待确认]",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
         "GBIF 与 NCBI 的门、纲、科名称不一致"
@@ -21691,7 +21691,7 @@
       ],
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。",
-        "ES114 基因组论文本轮未核对，标 `[待确认]`。",
+        "NCBI 参考组装 GCF_000011805.1（ASM1180v1）属于 Aliivibrio fischeri ES114，级别 Complete Genome，总长 4,273,718 bp，组装报告列出染色体数 3。这里给出的是组装报告，不是对 ES114 基因组论文正文的重新核对。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011805.1/）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。"
       ],
       "source_file": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md",
@@ -23543,7 +23543,7 @@
         }
       ],
       "pending_notes": [
-        "2005 年基因组论文的基因组总长本轮未从正文核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_000011425.1（ASM1142v1，Chromosome）总长 29,828,291 bp；scaffold N50 3,704,807 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。"
       ],
@@ -24632,7 +24632,7 @@
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。",
+        "NCBI Datasets 按学名 Anthoceros agrestis 查询，当前没有返回基因组组装，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。"
       ],
       "source_file": "species/Plantae/Anthocerotophyta/Anthocerotopsida/Anthocerotales/Anthocerotaceae/Anthoceros/Anthoceros_agrestis/README.md",
@@ -25156,7 +25156,7 @@
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "2018 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCA_003427395.1（Cbr_1.0，Scaffold）总长 1,751,211,849 bp；scaffold N50 2,261,426 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003427395.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "TimeTree 的成对查询没有返回 Chara braunii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md",
@@ -25809,7 +25809,7 @@
       ],
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
-        "参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。",
+        "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
         "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。"
       ],
@@ -26920,7 +26920,7 @@
       ],
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5836522/iucnRedListCategory）。",
-        "2011 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_000143415.4（v1.0，Scaffold）总长 212,315,224 bp；scaffold N50 1,749,879 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143415.4/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Selaginella moellendorffii 与 Selaginella effusa 的最近共同祖先中位分化时间为 96 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/88036/1353963）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Lycopodiopsida/Selaginellales/Selaginellaceae/Selaginella/Selaginella_moellendorffii/README.md",
@@ -27032,7 +27032,7 @@
       },
       "experimental_tractability": {
         "lab_or_field": "lab",
-        "generation_time_note": "精确世代时间 [待确认]。",
+        "generation_time_note": "精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "sampling_difficulty": "moderate",
         "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
         "ethics_or_permit": "IUCN 等级 [待确认]。",
@@ -27132,7 +27132,7 @@
       "pending_notes": [
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。",
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。",
-        "寿命和世代时间 [待确认]"
+        "AnAge 数据集中没有 Artemisia annua 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md",
       "taxonomy_path": [
@@ -27559,7 +27559,7 @@
       ],
       "pending_notes": [
         "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。",
-        "2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_003473485.1（MtrunA17r5.0-ANR，Chromosome）总长 429,612,362 bp；scaffold N50 56,236,587 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003473485.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Medicago/Medicago_truncatula/README.md",
@@ -27671,7 +27671,7 @@
       },
       "experimental_tractability": {
         "lab_or_field": "lab",
-        "generation_time_note": "精确世代时间 [待确认]。",
+        "generation_time_note": "精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
         "sampling_difficulty": "moderate",
         "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
         "ethics_or_permit": "IUCN 等级 [待确认]。",
@@ -27777,7 +27777,7 @@
       "pending_notes": [
         "TimeTree 的成对查询没有返回 Catharanthus roseus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。",
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3169830/iucnRedListCategory）。",
-        "寿命和世代时间 [待确认]"
+        "AnAge 数据集中没有 Catharanthus roseus 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md",
       "taxonomy_path": [
@@ -27991,7 +27991,7 @@
       "pending_notes": [
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。",
         "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。",
-        "2007 年基因组论文的长度本页未摘录 [待确认]"
+        "NCBI 当前参考组装 GCF_030704535.1（ASM3070453v1，Complete Genome）总长 494,873,210 bp；scaffold N50 26,899,771 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md",
       "taxonomy_path": [
@@ -28394,7 +28394,7 @@
       ],
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。",
-        "NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。",
+        "NCBI 当前只列出 Azolla filiculoides 的一条组装 GCA_910574055.2，名称 Azfil_double-filtered_wild-strain，级别 Scaffold，总长 4,794,733 bp。组装报告没有说明这是否为完整核基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910574055.2/）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Polypodiopsida/Salviniales/Salviniaceae/Azolla/Azolla_filiculoides/README.md",
@@ -28492,12 +28492,12 @@
           "status": "measured",
           "value": 20835395,
           "unit": "bp",
-          "note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。染色体数目 `[待确认]`。",
+          "note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。",
           "source_id": "S3"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。染色体数目 `[待确认]`。",
+        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5759/dataset_report",
         "sources": [
@@ -28601,7 +28601,7 @@
         }
       ],
       "pending_notes": [
-        "染色体数目 `[待确认]`。",
+        "NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。",
         "TimeTree 的成对查询没有返回 Entamoeba histolytica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Protozoa/Amoebozoa/Lobosa/Amoebida/Entamoebidae/Entamoeba/Entamoeba_histolytica/README.md",
@@ -28830,7 +28830,7 @@
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "NCBI 参考组装名称与种名不一致 [待确认]",
+        "NCBI 参考组装 GCF_000188695.1 的组装名是 Proterospongia_sp_ATCC50818，organism name 记为 Salpingoeca rosetta，级别 Scaffold，总长 55,440,309 bp。名称不一致来自组装记录本身。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000188695.1/）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。",
         "GBIF 物种记录的纲和目名称不一致"
       ],
@@ -29958,7 +29958,7 @@
       ],
       "pending_notes": [
         "NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。",
-        "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。",
         "TimeTree 的成对查询没有返回 Physarum polycephalum 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],

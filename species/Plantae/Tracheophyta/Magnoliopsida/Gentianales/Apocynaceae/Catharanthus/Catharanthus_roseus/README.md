@@ -98,7 +98,7 @@ CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避�
 
 - TimeTree 的成对查询没有返回 Catharanthus roseus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3169830/iucnRedListCategory）。
-- 寿命和世代时间 [待确认]
+- AnAge 数据集中没有 Catharanthus roseus 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 
 ---
 
@@ -220,7 +220,7 @@ CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避�
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
-    "generation_time_note": "精确世代时间 [待确认]。",
+    "generation_time_note": "精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "sampling_difficulty": "moderate",
     "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
     "ethics_or_permit": "IUCN 等级 [待确认]。",
@@ -325,7 +325,7 @@ CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避�
   "pending_notes": [
     "TimeTree 的成对查询没有返回 Catharanthus roseus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3169830/iucnRedListCategory）。",
-    "寿命和世代时间 [待确认]"
+    "AnAge 数据集中没有 Catharanthus roseus 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。"
   ]
 }
 ```
