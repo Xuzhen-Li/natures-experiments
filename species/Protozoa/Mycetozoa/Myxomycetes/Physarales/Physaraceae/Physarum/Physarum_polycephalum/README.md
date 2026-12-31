@@ -61,7 +61,7 @@ OneZoom 生命树收录该物种叶节点（OTT `422679`），叶节点不带年
 
 黏菌。生活史包括变形虫、鞭毛细胞和原质团。[S1]
 
-NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Scaffold，总长 205,175,886 bp，组装名 Physarum_polycephalum-10.0。该记录的物种名称写作 Badhamia polycephala。2015 年论文摘要没有给出基因组总长。
+NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Scaffold，总长 205,175,886 bp，组装名 Physarum_polycephalum-10.0。[S3]该记录的物种名称写作 Badhamia polycephala。2015 年论文摘要没有给出基因组总长。
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Scaffold，总长 205,175,886 bp，组装名 Physarum_polycephalum-10.0。该记录的物种名称写作 Badhamia polycephala。2015 年论文摘要没有给出基因组总长。
+NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Scaffold，总长 205,175,886 bp，组装名 Physarum_polycephalum-10.0。[S3]该记录的物种名称写作 Badhamia polycephala。2015 年论文摘要没有给出基因组总长。
 
 ### 2. 已阐明的核心分子机制
 

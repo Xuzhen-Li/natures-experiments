@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `511973`），叶节点不带年
 
 剑尾类螯肢动物，具有侧复眼和中眼。[S1]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。[S3]2016 年论文摘要没有给出基因组总长。
 
 ---
 
@@ -82,7 +82,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。[S3]2016 年论文摘要没有给出基因组总长。
 
 ### 2. 已阐明的核心分子机制
 
