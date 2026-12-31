@@ -33,6 +33,10 @@
 
 紫外照射对原绿球藻 PCC9511 细胞周期的影响。Kolowrat C, et al. (2010). Ultraviolet stress delays chromosome replication in light/dark synchronized cells of the marine cyanobacterium Prochlorococcus marinus PCC9511. BMC microbiology, Fig. 1. [doi:10.1186/1471-2180-10-204](https://doi.org/10.1186/1471-2180-10-204) ([PMC2921402](https://pmc.ncbi.nlm.nih.gov/articles/PMC2921402/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
 
+![原绿球藻适应高光和低光的两个菌株的基因组大小与基因数量比较。图中数值不是 PAC2 的数据。](../../../../../../../../figures/schematics_20261231/prochlorococcus_genome_divergence_v2.png)
+
+*原绿球藻适应高光和低光的两个菌株的基因组大小与基因数量比较。图中数值不是 PAC2 的数据。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 很小的光合细菌，以及菌株之间的基因组差异
@@ -119,6 +123,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文里的最小基�
 
 - 主图：[File:Prochlorococcus_marinus.jpg](https://commons.wikimedia.org/wiki/File:Prochlorococcus_marinus.jpg)。Prochlorococcus marinus 透射电镜照片，带绿色叠加着色。文件说明没有写明菌株，因此不能把它当作 PAC2 的照片。作者：Luke Thompson（Chisholm Lab）与 Nikki Watson（Whitehead, MIT），许可协议：CC0。
 - 论文配图：Kolowrat C, et al. (2010). [Ultraviolet stress delays chromosome replication in light/dark synchronized cells of the marine cyanobacterium Prochlorococcus marinus PCC9511](https://doi.org/10.1186/1471-2180-10-204), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
+- 示意图：本库原创示意图 `prochlorococcus_genome_divergence_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

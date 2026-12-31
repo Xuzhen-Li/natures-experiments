@@ -33,6 +33,10 @@
 
 布拉克须霉孢囊梗的发育阶段。Ortega JK, et al. (2015). Cell Wall Loosening in the Fungus, Phycomyces blakesleeanus. Plants (Basel, Switzerland), Fig. 1. [doi:10.3390/plants4010063](https://doi.org/10.3390/plants4010063) ([PMC4844331](https://pmc.ncbi.nlm.nih.gov/articles/PMC4844331/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![布拉克须霉对光有反应的单细胞子实体，以及基因组复制和信号转导基因家族的扩张。](../../../../../../../../figures/schematics_20261231/phycomyces_light_v2.png)
+
+*布拉克须霉对光有反应的单细胞子实体，以及基因组复制和信号转导基因家族的扩张。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 单细胞子实体怎样感受光
@@ -117,6 +121,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 
 - 主图：[File:Phycomyces blakesleeanus1.jpg](https://commons.wikimedia.org/wiki/File:Phycomyces_blakesleeanus1.jpg)。Phycomyces blakesleeanus 的有丝分裂孢子囊。文件说明写出了种名。摄影：Nhu Nguyen，许可协议：CC BY-SA 3.0。
 - 论文配图：Ortega JK, et al. (2015). [Cell Wall Loosening in the Fungus, Phycomyces blakesleeanus](https://doi.org/10.3390/plants4010063), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `phycomyces_light_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

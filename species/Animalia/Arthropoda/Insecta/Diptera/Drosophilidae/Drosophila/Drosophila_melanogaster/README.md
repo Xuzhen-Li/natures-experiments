@@ -33,6 +33,10 @@
 
 *The Segment Polarity Pattern and the Behavior of Different Cells. Ingolia NT (2004). Topology and Robustness in the Drosophila Segment Polarity Network. PLoS Biology, Fig. 1. doi:10.1371/journal.pbio.0020123 (PMC423129). Licence: CC BY 4.0; reproduced unchanged.*
 
+![黑腹果蝇体节形成的三个空间层次：整个卵、两个体节组成的重复单位，以及单个体节。](../../../../../../../../figures/schematics_20261231/drosophila_segmentation_v2.png)
+
+*黑腹果蝇体节形成的三个空间层次：整个卵、两个体节组成的重复单位，以及单个体节。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 体节怎样被划出来
@@ -119,6 +123,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001215.4`，Chromosome 级别�
 ### 图片版权与署名
 
 - 主图：[File:Drosophila_melanogaster_53362116.jpg](https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg)。黑腹果蝇（Drosophila melanogaster）。摄影：Alexis，许可协议：CC BY 4.0。
+- 示意图：本库原创示意图 `drosophila_segmentation_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

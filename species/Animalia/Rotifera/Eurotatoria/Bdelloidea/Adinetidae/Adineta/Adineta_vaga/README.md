@@ -37,6 +37,10 @@ Adineta vaga 不同个体之间的遗传交换。Vakhrusheva OA, et al. (2020). 
 
 Adineta vaga 中部分 Penelope 反转录转座子的结构。Arkhipova IR, et al. (2013). Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families. Mobile DNA, Fig. 2. [doi:10.1186/1759-8753-4-19](https://doi.org/10.1186/1759-8753-4-19) ([PMC3846280](https://pmc.ncbi.nlm.nih.gov/articles/PMC3846280/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S5]
 
+![游荡旋轮虫所属的蛭态轮虫尚未观察到雄性和减数分裂。其基因组在基因尺度上为四倍体，等位区域发生了重排。](../../../../../../../../figures/schematics_20261231/adineta_ameiotic_genome_v2.png)
+
+*游荡旋轮虫所属的蛭态轮虫尚未观察到雄性和减数分裂。其基因组在基因尺度上为四倍体，等位区域发生了重排。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 长期无性，以及与减数分裂不相容的基因组
@@ -118,6 +122,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 - 主图：[PMC12650600 Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12650600/)。游荡旋轮虫 Adineta vaga 的群体及其放大形态（右上）。Wang W, et al. (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology, Fig. 2. doi:10.3390/biology14111507 (PMC12650600). Licence: CC BY 4.0; reproduced unchanged.
 - 论文配图：Vakhrusheva OA, et al. (2020). [Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga](https://doi.org/10.1038/s41467-020-19614-y), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 - 论文配图：Arkhipova IR, et al. (2013). [Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families](https://doi.org/10.1186/1759-8753-4-19), Fig. 2. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
+- 示意图：本库原创示意图 `adineta_ameiotic_genome_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
