@@ -33,6 +33,10 @@
 
 *Life cycle of Physarum polycephalum. Schaap P, Barrantes I, Minx P, et al. (2015). The Physarum polycephalum Genome Reveals Extensive Use of Prokaryotic Two-Component and Metazoan-Type Tyrosine Kinase Signaling. Genome Biology and Evolution, Fig. 1. doi:10.1093/gbe/evv237 (PMC4758236). Licence: CC BY 4.0; reproduced unchanged.*
 
+![光裂合酶基因的系统发育位置](../../../../../../../../figures/verified_20270101_wave14i/PMC2258281.jpg)
+
+光裂合酶基因的系统发育位置。Glöckner G, et al. (2008). A first glimpse at the transcriptome of Physarum polycephalum. BMC genomics, Fig. 2. [doi:10.1186/1471-2164-9-6](https://doi.org/10.1186/1471-2164-9-6) ([PMC2258281](https://pmc.ncbi.nlm.nih.gov/articles/PMC2258281/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 没有神经系统的原质团
@@ -110,10 +114,12 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
 | `S1` | `1` | Schaap P, Barrantes I, Minx P, et al. (2015). The Physarum polycephalum Genome Reveals Extensive Use of Prokaryotic Two-Component and Metazoan-Type Tyrosine Kinase Signaling. Genome Biology and Evolution. [https://doi.org/10.1093/gbe/evv237](https://doi.org/10.1093/gbe/evv237) | 来源 | 生活史与基因组；约 31,000 个基因位点；CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 5791 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5791/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5791/dataset_report) | 来源 | GCA_000413255.3，205,175,886 bp；记录名 Badhamia polycephala |
 | `S4` | `1` | OneZoom 生命树与 GBIF 3214606 [https://www.gbif.org/species/3214606](https://www.gbif.org/species/3214606) | 来源 | OTT 422679 |
+| `S5` | `1` | Glöckner G, et al. (2008). A first glimpse at the transcriptome of Physarum polycephalum. BMC genomics. [https://doi.org/10.1186/1471-2164-9-6](https://doi.org/10.1186/1471-2164-9-6) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Physarum_polycephalum_plasmodium.jpg](https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg)。多头绒泡菌（Physarum polycephalum）的原质团。摄影：frankenstoen，许可协议：CC BY 2.5。
+- 论文配图：Glöckner G, et al. (2008). [A first glimpse at the transcriptome of Physarum polycephalum](https://doi.org/10.1186/1471-2164-9-6), Fig. 2. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -304,6 +310,12 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 3214606",
       "url": "https://www.gbif.org/species/3214606"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Glöckner G, et al. (2008). A first glimpse at the transcriptome of Physarum polycephalum. BMC genomics.",
+      "url": "https://doi.org/10.1186/1471-2164-9-6"
     }
   ],
   "pending_notes": [

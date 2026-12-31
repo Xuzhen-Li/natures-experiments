@@ -33,6 +33,10 @@
 
 *Guillardia theta 不同培养阶段的类似状态转换现象。Cheregi O, et al. (2015). Presence of state transitions in the cryptophyte alga Guillardia theta. Journal of experimental botany, Fig. 6. doi:10.1093/jxb/erv362 (PMC4588893). Licence: CC BY 3.0; reproduced unchanged.*
 
+![宿主细胞调控类核体和叶绿体分裂的演化示意图](../../../../../../../../figures/verified_20270101_wave14i/PMC5443833.jpg)
+
+宿主细胞调控类核体和叶绿体分裂的演化示意图。Onuma R, et al. (2017). Regulation of chloroplast and nucleomorph replication by the cell cycle in the cryptophyte Guillardia theta. Scientific reports, Fig. 6. [doi:10.1038/s41598-017-02668-2](https://doi.org/10.1038/s41598-017-02668-2) ([PMC5443833](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443833/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 次级内共生留下的类核体
@@ -110,10 +114,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guill
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 55529 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/55529/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/55529/dataset_report) | 来源 | GCF_000315625.1，87,145,349 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 3202534 [https://www.gbif.org/species/3202534](https://www.gbif.org/species/3202534) | 来源 | OTT 5247740；GBIF ACCEPTED |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/55529/45157](https://timetree.org/pairwise/55529/45157) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Onuma R, et al. (2017). Regulation of chloroplast and nucleomorph replication by the cell cycle in the cryptophyte Guillardia theta. Scientific reports. [https://doi.org/10.1038/s41598-017-02668-2](https://doi.org/10.1038/s41598-017-02668-2) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:41598_2017_2668_Fig2d_HTML.jpg](https://commons.wikimedia.org/wiki/File:41598_2017_2668_Fig2d_HTML.jpg)。Guillardia theta 细胞周期各阶段的 DAPI 染色图像。作者：Ryo Onuma, Neha Mishra, Shin-ya Miyagishima，许可协议：CC BY-SA 4.0。
+- 论文配图：Onuma R, et al. (2017). [Regulation of chloroplast and nucleomorph replication by the cell cycle in the cryptophyte Guillardia theta](https://doi.org/10.1038/s41598-017-02668-2), Fig. 6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -319,6 +325,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guill
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/55529/45157"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Onuma R, et al. (2017). Regulation of chloroplast and nucleomorph replication by the cell cycle in the cryptophyte Guillardia theta. Scientific reports.",
+      "url": "https://doi.org/10.1038/s41598-017-02668-2"
     }
   ],
   "pending_notes": [

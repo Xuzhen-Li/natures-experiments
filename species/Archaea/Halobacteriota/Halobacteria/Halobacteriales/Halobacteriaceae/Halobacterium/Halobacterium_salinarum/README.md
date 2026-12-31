@@ -41,6 +41,10 @@
 
 *Bacteriorhodopsin, a light-driven proton pump.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+![嗜盐古菌 Halobacterium salinarum 的推测氧化磷酸化途径](../../../../../../../../figures/verified_20270101_wave14i/PMC2674319.jpg)
+
+嗜盐古菌 Halobacterium salinarum 的推测氧化磷酸化途径。Gonzalez O, et al. (2009). Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum. PLoS computational biology, Fig. 1. [doi:10.1371/journal.pcbi.1000332](https://doi.org/10.1371/journal.pcbi.1000332) ([PMC2674319](https://pmc.ncbi.nlm.nih.gov/articles/PMC2674319/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S8]
+
 ---
 
 ## 自然志 · 在饱和盐水里用光泵出质子
@@ -137,11 +141,13 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
 | `S5` | `1` | Favreau C, Tribondeau A, Marugan M, et al. (2023), *Frontiers in Microbiology*, [doi:10.3389/fmicb.2022.1075274](https://doi.org/10.3389/fmicb.2022.1075274)（PMC9976938，CC BY 4.0） | 同行评议论文 | 石盐卤水包裹体中的早期分子适应 |
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 2242）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2242/dataset_report) | 基因组数据库 | 参考组装 `GCF_004799605.1`（`ASM479960v1`，菌株 91-R6，`2,429,680 bp`，`2,597` 个基因，PRJNA530823） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `7357253`](https://www.gbif.org/species/7357253) | 分类与系统树数据库 | OTT `33192`（leaf `60063`）；GBIF 分类路径 Archaea > Halobacteriota > Halobacteria > Halobacteriales > Halobacteriaceae |
+| `S8` | `1` | Gonzalez O, et al. (2009). Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum. PLoS computational biology. [https://doi.org/10.1371/journal.pcbi.1000332](https://doi.org/10.1371/journal.pcbi.1000332) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Rod and sphere forms of Halobacterium salinarum NRC-1 right.png](https://commons.wikimedia.org/wiki/File:Rod_and_sphere_forms_of_Halobacterium_salinarum_NRC-1_right.png)，作者：Helga Stan-Lotter、Sergiu Fendrihan，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 论文配图：Stan-Lotter 与 Fendrihan（2015）Life Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；Favreau 等（2023）Frontiers in Microbiology Fig. 6，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。均原样转载，未改动。
+- 论文配图：Gonzalez O, et al. (2009). [Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum](https://doi.org/10.1371/journal.pcbi.1000332), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -431,6 +437,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
       "tier": 1,
       "citation": "OneZoom public API (leaf 60063, OTT 33192) and GBIF Backbone usageKey 7357253.",
       "url": "https://www.gbif.org/species/7357253"
+    },
+    {
+      "id": "S8",
+      "tier": 1,
+      "citation": "Gonzalez O, et al. (2009). Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum. PLoS computational biology.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1000332"
     }
   ],
   "pending_notes": [

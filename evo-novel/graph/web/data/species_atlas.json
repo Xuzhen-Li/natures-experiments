@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:46:31Z",
+  "generated_at": "2026-12-31T21:47:34Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 151,
   "species": [
@@ -6542,6 +6542,12 @@
           "tier": 1,
           "citation": "Local OneZoom oz.sqlite (leaf 1077874, OTT 320817; Ramazzottiidae node 7485642; Tardigrada node 111438) & GBIF Backbone usageKey 2253920.",
           "url": "https://www.gbif.org/species/2253920"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Neves RC, et al. (2020). Thermotolerance experiments on active and desiccated states of Ramazzottius varieornatus emphasize that tardigrades are sensitive to high temperatures. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-019-56965-z"
         }
       ],
       "pending_notes": [
@@ -18426,6 +18432,12 @@
           "tier": 1,
           "citation": "OneZoom public API (leaf 814287, OTT 161877) and GBIF Backbone usageKey 2501248.",
           "url": "https://www.gbif.org/species/2501248"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Pang K, et al. (2010). Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi. EvoDevo.",
+          "url": "https://doi.org/10.1186/2041-9139-1-10"
         }
       ],
       "pending_notes": [
@@ -19298,6 +19310,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/10224/7668"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Andrade López JM, et al. (2023). Molecular characterization of nervous system organization in the hemichordate acorn worm Saccoglossus kowalevskii. PLoS biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.3002242"
         }
       ],
       "pending_notes": [
@@ -22776,6 +22794,12 @@
           "tier": 1,
           "citation": "OneZoom public API (leaf 60063, OTT 33192) and GBIF Backbone usageKey 7357253.",
           "url": "https://www.gbif.org/species/7357253"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "Gonzalez O, et al. (2009). Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum. PLoS computational biology.",
+          "url": "https://doi.org/10.1371/journal.pcbi.1000332"
         }
       ],
       "pending_notes": [
@@ -28292,6 +28316,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/55529/45157"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Onuma R, et al. (2017). Regulation of chloroplast and nucleomorph replication by the cell cycle in the cryptophyte Guillardia theta. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-017-02668-2"
         }
       ],
       "pending_notes": [
@@ -34311,6 +34341,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2639377",
           "url": "https://www.gbif.org/species/2639377"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Matt GY, et al. (2018). Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs. G3 (Bethesda, Md.).",
+          "url": "https://doi.org/10.1534/g3.117.300253"
         }
       ],
       "pending_notes": [
@@ -38826,6 +38862,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 8635830",
           "url": "https://www.gbif.org/species/8635830"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Jedelský PL, et al. (2011). The minimal proteome in the reduced mitochondrion of the parasitic protist Giardia intestinalis. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0017285"
         }
       ],
       "pending_notes": [
@@ -39555,6 +39597,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 3214606",
           "url": "https://www.gbif.org/species/3214606"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Glöckner G, et al. (2008). A first glimpse at the transcriptome of Physarum polycephalum. BMC genomics.",
+          "url": "https://doi.org/10.1186/1471-2164-9-6"
         }
       ],
       "pending_notes": [

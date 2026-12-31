@@ -33,6 +33,10 @@
 
 *Phenotype and schematic cross-section of a V. carteri spheroid. von der Heyde B, von der Heyde EL, Hallmann A (2023). Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies. Genes, Fig. 1. doi:10.3390/genes14071389 (PMC10379329). Licence: CC BY 4.0; reproduced unchanged.*
 
+![团藻的细胞类型和营养生长生命周期](../../../../../../../../figures/verified_20270101_wave14i/PMC5919742.jpg)
+
+团藻的细胞类型和营养生长生命周期。Matt GY, et al. (2018). Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs. G3 (Bethesda, Md.), Fig. 1. [doi:10.1534/g3.117.300253](https://doi.org/10.1534/g3.117.300253) ([PMC5919742](https://pmc.ncbi.nlm.nih.gov/articles/PMC5919742/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 两种细胞，以及体细胞中的生殖抑制
@@ -110,10 +114,12 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
 | `S3` | `1` | von der Heyde B, von der Heyde EL, Hallmann A (2023). Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies. Genes. [https://doi.org/10.3390/genes14071389](https://doi.org/10.3390/genes14071389) | 来源 | 球体中体细胞和生殖细胞的图像，CC BY 4.0 |
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 3068 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report) | 来源 | forma nagariensis 参考组装 GCF_000143455.1，137,684,403 bp |
 | `S5` | `1` | OneZoom 生命树与 GBIF 2639377 [https://www.gbif.org/species/2639377](https://www.gbif.org/species/2639377) | 来源 | OTT 391120 |
+| `S6` | `1` | Matt GY, et al. (2018). Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs. G3 (Bethesda, Md.). [https://doi.org/10.1534/g3.117.300253](https://doi.org/10.1534/g3.117.300253) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg](https://commons.wikimedia.org/wiki/File:Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg)。团藻（Volvox carteri）的绘图，图版题为 Merrillosphaera carteri，Commons 说明将其等同于 Volvox carteri。这是 Shaw 1922 年的图版，不是照片。作者：Walter Robert Shaw。许可协议：Public domain。原图 1925 × 3021 像素。
+- 论文配图：Matt GY, et al. (2018). [Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs](https://doi.org/10.1534/g3.117.300253), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -316,6 +322,12 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2639377",
       "url": "https://www.gbif.org/species/2639377"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Matt GY, et al. (2018). Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs. G3 (Bethesda, Md.).",
+      "url": "https://doi.org/10.1534/g3.117.300253"
     }
   ],
   "pending_notes": [
