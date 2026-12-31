@@ -33,10 +33,6 @@
 
 银杏长末端重复反转录转座子的演化。Guan R, et al. (2016). Draft genome of the living fossil Ginkgo biloba. GigaScience, Fig. 2. [doi:10.1186/s13742-016-0154-1](https://doi.org/10.1186/s13742-016-0154-1) ([PMC5118899](https://pmc.ncbi.nlm.nih.gov/articles/PMC5118899/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
-![银杏（Ginkgo biloba）的基因组主要通过长末端重复序列插入而扩大。](../../../../../../../../figures/schematics_20261231/ginkgo_genome_sperm.png)
-
-*银杏（Ginkgo biloba）的基因组主要通过长末端重复序列插入而扩大。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
-
 ---
 
 ## 自然志 · 很大的基因组，以及仍然带鞭毛的精子
@@ -120,7 +116,6 @@ graph LR
 
 - 主图：[File:20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg](https://commons.wikimedia.org/wiki/File:20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg)。银杏（Ginkgo biloba），波兰卡托维兹 Panewniki 方济各会修道院花园。摄影：Abraham，许可协议：CC BY 4.0。
 - 论文配图：Guan R, et al. (2016). [Draft genome of the living fossil Ginkgo biloba](https://doi.org/10.1186/s13742-016-0154-1), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
-- 示意图：本库原创示意图 `ginkgo_genome_sperm.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
