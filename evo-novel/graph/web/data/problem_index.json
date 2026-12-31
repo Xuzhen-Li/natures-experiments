@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T19:14:52Z",
+  "generated_at": "2026-12-31T20:03:49Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -198,6 +198,7 @@
         "tetrahymena-thermophila",
         "ginkgo-biloba",
         "pinus-taeda",
+        "euglena-gracilis",
         "trypanosoma-brucei"
       ],
       "species_otts": [
@@ -210,9 +211,10 @@
         180195,
         994084,
         1075736,
+        1073327,
         494245
       ],
-      "count": 10
+      "count": 11
     },
     {
       "id": "genome_reduction",
@@ -223,25 +225,29 @@
         "sapria-himalayana",
         "photocorynus-spiniceps",
         "trichoplax-adhaerens",
+        "nanoarchaeum-equitans",
         "prochlorococcus-marinus",
         "paulinella-chromatophora",
         "tetrahymena-thermophila",
         "cyanidioschyzon-merolae",
         "entamoeba-histolytica",
-        "giardia-intestinalis"
+        "giardia-intestinalis",
+        "encephalitozoon-cuniculi"
       ],
       "species_otts": [
         1053599,
         3630306,
         570365,
+        395935,
         4646,
         247676,
         180195,
         85503,
         120250,
-        694358
+        694358,
+        537032
       ],
-      "count": 9
+      "count": 11
     },
     {
       "id": "extreme_metabolism",
@@ -258,7 +264,9 @@
         "calypte-anna",
         "apis-mellifera",
         "halobacterium-salinarum",
+        "methanocaldococcus-jannaschii",
         "pyrococcus-furiosus",
+        "nanoarchaeum-equitans",
         "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
         "escherichia-coli",
@@ -275,14 +283,16 @@
         810756,
         461645,
         33192,
+        44033,
         1043510,
+        395935,
         98118,
         4646,
         756477,
         695761,
         753596
       ],
-      "count": 15
+      "count": 17
     },
     {
       "id": "hypoxia_tolerance",
@@ -332,12 +342,15 @@
         "bugula-neritina",
         "exaiptasia-diaphana",
         "euprymna-scolopes",
+        "nanoarchaeum-equitans",
         "aliivibrio-fischeri",
         "paulinella-chromatophora",
         "toxoplasma-gondii",
+        "rhizophagus-irregularis",
         "medicago-truncatula",
         "azolla-filiculoides",
-        "salpingoeca-rosetta"
+        "salpingoeca-rosetta",
+        "euglena-gracilis"
       ],
       "species_otts": [
         954033,
@@ -346,14 +359,17 @@
         100737,
         135923,
         528814,
+        395935,
         79581,
         247676,
         252145,
+        403130,
         1060499,
         58528,
-        1002450
+        1002450,
+        1073327
       ],
-      "count": 12
+      "count": 15
     },
     {
       "id": "terrestrialization",
@@ -364,6 +380,7 @@
         "neoceratodus-forsteri",
         "avicennia-marina",
         "latimeria-chalumnae",
+        "spizellomyces-punctatus",
         "anthoceros-agrestis",
         "physcomitrium-patens",
         "chara-braunii",
@@ -375,6 +392,7 @@
         773500,
         77591,
         773491,
+        708156,
         199300,
         821359,
         179069,
@@ -382,7 +400,7 @@
         56596,
         799880
       ],
-      "count": 9
+      "count": 10
     },
     {
       "id": "secondary_metabolism",
@@ -462,16 +480,20 @@
         "octopus-bimaculoides",
         "dionaea-muscipula",
         "drosophila-melanogaster",
-        "ciona-intestinalis"
+        "lingula-anatina",
+        "ciona-intestinalis",
+        "saccoglossus-kowalevskii"
       ],
       "species_otts": [
         768674,
         609510,
         14971,
         505714,
-        744224
+        1027439,
+        744224,
+        570370
       ],
-      "count": 5
+      "count": 7
     },
     {
       "id": "salinity_tolerance",
@@ -539,8 +561,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 84,
-    "emerging_model": 22,
+    "classic_solved": 91,
+    "emerging_model": 23,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

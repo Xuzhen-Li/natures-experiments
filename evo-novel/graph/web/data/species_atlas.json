@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T19:14:52Z",
+  "generated_at": "2026-12-31T20:03:49Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 108,
+  "species_count": 116,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -14555,6 +14555,219 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "lingula-anatina",
+      "sci_name": "Lingula anatina",
+      "display_species": "Lingula anatina",
+      "common_zh": "鸭嘴海豆芽",
+      "common_en": "Lingula anatina",
+      "kingdom_or_clade": "Animalia / Brachiopoda / Lingulata / Lingulida / Lingulidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7574,
+      "oz_ott": 1027439,
+      "oz_name": "Lingula anatina",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1027439（ozid -941986）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "腕足动物；具有磷酸钙外壳和触手冠",
+      "documentary_story": "鸭嘴海豆芽是腕足动物，外壳由磷酸钙构成。2015 年的基因组研究认为，它的磷酸盐生物矿化独立于脊椎动物硬组织起源。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1027439`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "lingula-anatina-trait",
+          "name_zh": "腕足动物；具有磷酸钙外壳和触手冠",
+          "name_en": "Lingula anatina",
+          "description_zh": "基因组、转录组和蛋白质组分析表明，鸭嘴海豆芽缺少参与骨骼形成的基因，支持其磷酸盐生物矿化独立起源。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "成体壳长约 4–5 cm。外壳由磷酸钙构成，触手冠内有主腕神经、副腕神经和下腕神经。[S1][S2]",
+        "physiology_zh": "基因组、转录组和蛋白质组分析表明，鸭嘴海豆芽缺少参与骨骼形成的基因，支持其磷酸盐生物矿化独立起源。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_051362555.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 329283289,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_051362555.1`，记录名为 Lingula anatina，级别 Chromosome，总长 329,283,289 bp，记录的染色体数为 10。[S3] 2015 年论文报道的基因组为 425 Mb。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 10,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_051362555.1`，记录名为 Lingula anatina，级别 Chromosome，总长 329,283,289 bp，记录的染色体数为 10。[S3] 2015 年论文报道的基因组为 425 Mb。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7574/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Crassostrea gigas",
+          "common_zh": "长牡蛎",
+          "oz_ott": 987409,
+          "oz_name": "Crassostrea gigas",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "软体动物，同样形成外壳；2015 年研究发现 Lingula 与软体动物共享一些外壳形成基因。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "软体动物，同样形成外壳；2015 年研究发现 Lingula 与软体动物共享一些外壳形成基因。",
+          "why_close_zh": "软体动物，同样形成外壳；2015 年研究发现 Lingula 与软体动物共享一些外壳形成基因。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Branchiostoma floridae",
+          "common_zh": "佛罗里达文昌鱼",
+          "oz_ott": 176532,
+          "oz_name": "Branchiostoma floridae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "脊索动物中的文昌鱼，可用于比较腕足动物与另一两侧对称动物谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "脊索动物中的文昌鱼，可用于比较腕足动物与另一两侧对称动物谱系。",
+          "independence_zh": "脊索动物中的文昌鱼，可用于比较腕足动物与另一两侧对称动物谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "lingula-anatina-solved",
+          "title_zh": "磷酸钙外壳与触手冠",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组、转录组和蛋白质组分析表明，鸭嘴海豆芽缺少参与骨骼形成的基因，支持其磷酸盐生物矿化独立起源。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/ncomms9301",
+          "source_id": "S1",
+          "verbatim_quote": "Here we decode the 425-Mb genome of Lingula anatina to gain insights into brachiopod evolution."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "lingula-anatina-open",
+          "question_zh": "哪些调控变化使不同谱系分别形成磷酸盐硬组织，以及触手冠在冠轮动物中的具体演化过程，本页引用的研究没有完全解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 987409,
+          "convergent_ott": 176532,
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Luo YJ, Takeuchi T, Koyanagi R, et al. (2015). The Lingula genome provides insights into brachiopod evolution and the origin of phosphate biomineralization. Nature communications.",
+          "url": "https://doi.org/10.1038/ncomms9301"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Temereva EN, Tsitrin EB (2015). Modern Data on the Innervation of the Lophophore in Lingula anatina (Brachiopoda) Support the Monophyly of the Lophophorates. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0123040"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7574",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7574/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5183826",
+          "url": "https://www.gbif.org/species/5183826"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q13919752: Lingula anatina",
+          "url": "https://www.wikidata.org/wiki/Q13919752"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5183826/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Brachiopoda",
+        "Lingulata",
+        "Lingulida",
+        "Lingulidae",
+        "Lingula",
+        "Lingula_anatina"
+      ],
+      "github_doc_path": "species/Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "bugula-neritina",
       "sci_name": "Bugula neritina",
       "display_species": "Bugula neritina",
@@ -17312,6 +17525,223 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "saccoglossus-kowalevskii",
+      "sci_name": "Saccoglossus kowalevskii",
+      "display_species": "Saccoglossus kowalevskii",
+      "common_zh": "Saccoglossus kowalevskii",
+      "common_en": "Saccoglossus kowalevskii",
+      "kingdom_or_clade": "Animalia / Hemichordata / Enteropneusta / Enteropneusta_incertae_sedis / Harrimaniidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 10224,
+      "oz_ott": 570370,
+      "oz_name": "Saccoglossus kowalevskii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 570370（ozid -829045）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "半索动物门的橡子虫；用于研究后口动物起源和胚胎体轴",
+      "documentary_story": "Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "saccoglossus-kowalevskii-trait",
+          "name_zh": "半索动物门的橡子虫；用于研究后口动物起源和胚胎体轴",
+          "name_en": "Saccoglossus kowalevskii",
+          "description_zh": "早期胚胎中的经典 Wnt 信号抑制前端命运，并促进中轴外胚层命运。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "海洋橡子虫。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]",
+        "physiology_zh": "早期胚胎中的经典 Wnt 信号抑制前端命运，并促进中轴外胚层命运。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_978046115.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 895420700,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 22,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10224/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Strongylocentrotus purpuratus",
+          "common_zh": "紫海胆",
+          "oz_ott": 564702,
+          "oz_name": "Strongylocentrotus purpuratus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "棘皮动物，与半索动物同属后口动物，可用于比较两种动物的发育。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "棘皮动物，与半索动物同属后口动物，可用于比较两种动物的发育。",
+          "why_close_zh": "棘皮动物，与半索动物同属后口动物，可用于比较两种动物的发育。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Branchiostoma floridae",
+          "common_zh": "佛罗里达文昌鱼",
+          "oz_ott": 176532,
+          "oz_name": "Branchiostoma floridae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "脊索动物中的文昌鱼，其基因组与半索动物有广泛的保守共线性。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "脊索动物中的文昌鱼，其基因组与半索动物有广泛的保守共线性。",
+          "independence_zh": "脊索动物中的文昌鱼，其基因组与半索动物有广泛的保守共线性。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "saccoglossus-kowalevskii-solved",
+          "title_zh": "橡子虫与后口动物的早期演化",
+          "genes_or_pathways": [
+            "Wnt",
+            "Frizzled",
+            "Hox"
+          ],
+          "summary_zh": "早期胚胎中的经典 Wnt 信号抑制前端命运，并促进中轴外胚层命运。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature16150",
+          "source_id": "S1",
+          "verbatim_quote": "Here we report the draft genome sequences of two acorn worms, Saccoglossus kowalevskii and Ptychodera flava."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "saccoglossus-kowalevskii-open",
+          "question_zh": "最末端的胚胎细胞为什么在早期不受经典 Wnt 信号变化的影响，以及后口动物祖先的咽部结构如何分化，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 564702,
+          "convergent_ott": 176532,
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Simakov O, Kawashima T, Marlétaz F, et al. (2015). Hemichordate genomes and deuterostome origins. Nature.",
+          "url": "https://doi.org/10.1038/nature16150"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Darras S, Fritzenwanker JH, Uhlinger KR, et al. (2018). Anteroposterior axis patterning by early canonical Wnt signaling during hemichordate development. PLoS biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.2003698"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 10224",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10224/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2254481",
+          "url": "https://www.gbif.org/species/2254481"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "WoRMS: Saccoglossus kowalevskii (Agassiz, 1873), AphiaID 137600",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2254481/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Hemichordata",
+        "Enteropneusta",
+        "Enteropneusta_incertae_sedis",
+        "Harrimaniidae",
+        "Saccoglossus",
+        "Saccoglossus_kowalevskii"
+      ],
+      "github_doc_path": "species/Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "crassostrea-gigas",
       "sci_name": "Crassostrea gigas",
       "display_species": "Crassostrea gigas",
@@ -19690,6 +20120,227 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "methanocaldococcus-jannaschii",
+      "sci_name": "Methanocaldococcus jannaschii",
+      "display_species": "Methanocaldococcus jannaschii",
+      "common_zh": "詹氏甲烷球菌",
+      "common_en": "Methanocaldococcus jannaschii",
+      "kingdom_or_clade": "Archaea / Methanobacteriota / Methanococci / Methanococcales / Methanocaldococcaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Methanococcus jannaschii"
+      ],
+      "ncbi_taxid": 2190,
+      "oz_ott": 44033,
+      "oz_name": "Methanocaldococcus jannaschii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 44033（ozid -59995）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "深海热液喷口",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌",
+      "documentary_story": "詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "自养，通过利用氢气产生甲烷获得能量。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "methanocaldococcus-jannaschii-trait",
+          "name_zh": "深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌",
+          "name_en": "Methanocaldococcus jannaschii",
+          "description_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "来自深海热液喷口的超嗜热自养古菌，通过利用氢气产生甲烷获得能量。[S2]",
+        "physiology_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000091665.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1739927,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Methanocaldococcus jannaschii DSM 2661，级别 Complete Genome，总长 1,739,927 bp，记录的染色体数为 3。[S3] 1996 年论文将主基因组 1.66 Mb 与两个染色体外元件分开报道。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 3,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Methanocaldococcus jannaschii DSM 2661，级别 Complete Genome，总长 1,739,927 bp，记录的染色体数为 3。[S3] 1996 年论文将主基因组 1.66 Mb 与两个染色体外元件分开报道。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2190/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "2019 年建立了基因敲除、修饰和亲和标签融合方法。[S2]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Pyrococcus furiosus",
+          "common_zh": "激烈火球菌",
+          "oz_ott": 1043510,
+          "oz_name": "Pyrococcus furiosus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "GBIF 将两种古菌都归入 Methanobacteriota，但属于不同的纲；可比较不同高温古菌的代谢。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "GBIF 将两种古菌都归入 Methanobacteriota，但属于不同的纲；可比较不同高温古菌的代谢。",
+          "why_close_zh": "GBIF 将两种古菌都归入 Methanobacteriota，但属于不同的纲；可比较不同高温古菌的代谢。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Sulfolobus acidocaldarius",
+          "common_zh": "嗜酸热硫化叶菌",
+          "oz_ott": 98118,
+          "oz_name": "Sulfolobus acidocaldarius",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "好氧的嗜热嗜酸古菌，与产甲烷的詹氏甲烷球菌代谢方式不同。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "好氧的嗜热嗜酸古菌，与产甲烷的詹氏甲烷球菌代谢方式不同。",
+          "independence_zh": "好氧的嗜热嗜酸古菌，与产甲烷的詹氏甲烷球菌代谢方式不同。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "methanocaldococcus-jannaschii-solved",
+          "title_zh": "深海热液喷口中的产甲烷古菌",
+          "genes_or_pathways": [],
+          "summary_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.273.5278.1058",
+          "source_id": "S1",
+          "verbatim_quote": "A total of 1738 predicted protein-coding genes were identified; however, only a minority of these (38 percent) could be assigned a putative cellular role with high confidence."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "methanocaldococcus-jannaschii-open",
+          "question_zh": "这种早期分化的谱系如何在高温下维持产甲烷代谢和蛋白质稳定性，本页引用的研究只解释了其中一部分。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1043510,
+          "convergent_ott": 98118,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Bult CJ, White O, Olsen GJ, et al. (1996). Complete genome sequence of the methanogenic archaeon, Methanococcus jannaschii. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.273.5278.1058"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Susanti D, Frazier MC, Mukhopadhyay B (2019). A Genetic System for Methanocaldococcus jannaschii: An Evolutionary Deeply Rooted Hyperthermophilic Methanarchaeon. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2019.01256"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2190",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2190/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 1000159",
+          "url": "https://www.gbif.org/species/1000159"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Cha HJ, He C, Glover DJ, Xu K, Clark DS (2024). STORM Super-Resolution Visualization of Self-Assembled γPFD Chaperone Ultrastructures in Methanocaldococcus jannaschii. Nano letters.",
+          "url": "https://doi.org/10.1021/acs.nanolett.4c01043"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Wikidata Q6823580: Methanocaldococcus jannaschii",
+          "url": "https://www.wikidata.org/wiki/Q6823580"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000159/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md",
+      "taxonomy_path": [
+        "Archaea",
+        "Methanobacteriota",
+        "Methanococci",
+        "Methanococcales",
+        "Methanocaldococcaceae",
+        "Methanocaldococcus",
+        "Methanocaldococcus_jannaschii"
+      ],
+      "github_doc_path": "species/Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "pyrococcus-furiosus",
       "sci_name": "Pyrococcus furiosus",
       "display_species": "Pyrococcus furiosus",
@@ -19895,6 +20546,225 @@
         "Pyrococcus_furiosus"
       ],
       "github_doc_path": "species/Archaea/Methanobacteriota/Thermococci/Thermococcales/Thermococcaceae/Pyrococcus/Pyrococcus_furiosus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "nanoarchaeum-equitans",
+      "sci_name": "Nanoarchaeum equitans",
+      "display_species": "Nanoarchaeum equitans",
+      "common_zh": "骑行纳古菌",
+      "common_en": "Nanoarchaeum equitans",
+      "kingdom_or_clade": "Archaea / Nanoarchaeota / Nanoarchaeia / Nanoarchaeales / Nanoarchaeaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 160232,
+      "oz_ott": 395935,
+      "oz_name": "Nanoarchaeum equitans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 395935（ozid -59624）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "高温海洋环境，与 Ignicoccus 共同生活",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "超嗜热纳古菌；基因组极小，依赖另一种古菌生活",
+      "documentary_story": "骑行纳古菌是必须与另一种古菌 Ignicoccus 共同培养的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "专性共生于 Ignicoccus；2003 年研究认为这种关系是寄生。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "nanoarchaeum-equitans-trait",
+          "name_zh": "超嗜热纳古菌；基因组极小，依赖另一种古菌生活",
+          "name_en": "Nanoarchaeum equitans",
+          "description_zh": "基因组缺少多种生物合成途径；骑行纳古菌与宿主古菌之间可以形成直接的细胞质接触。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction",
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "寄居在宿主古菌表面的超嗜热古菌，细胞质可与宿主内膜系统直接接触。[S2]",
+        "physiology_zh": "基因组缺少多种生物合成途径；骑行纳古菌与宿主古菌之间可以形成直接的细胞质接触。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": "GCF_000008085.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 490885,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoarchaeum equitans Kin4-M，级别 Complete Genome，总长 490,885 bp，记录的染色体数为 1。[S3] 2003 年论文报道的基因组长度为 490,885 bp，与 NCBI 记录一致。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoarchaeum equitans Kin4-M，级别 Complete Genome，总长 490,885 bp，记录的染色体数为 1。[S3] 2003 年论文报道的基因组长度为 490,885 bp，与 NCBI 记录一致。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/160232/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Sulfolobus acidocaldarius",
+          "common_zh": "嗜酸热硫化叶菌",
+          "oz_ott": 98118,
+          "oz_name": "Sulfolobus acidocaldarius",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种嗜热古菌，GBIF 将其归入不同的门，可用来比较依赖宿主和独立生活的古菌。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种嗜热古菌，GBIF 将其归入不同的门，可用来比较依赖宿主和独立生活的古菌。",
+          "why_close_zh": "另一种嗜热古菌，GBIF 将其归入不同的门，可用来比较依赖宿主和独立生活的古菌。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Giardia intestinalis",
+          "common_zh": "蓝氏贾第鞭毛虫",
+          "oz_ott": 694358,
+          "oz_name": "Giardia intestinalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "真核寄生生物，可用于比较不同生物中寄生生活与基因组或细胞结构的变化。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "真核寄生生物，可用于比较不同生物中寄生生活与基因组或细胞结构的变化。",
+          "independence_zh": "真核寄生生物，可用于比较不同生物中寄生生活与基因组或细胞结构的变化。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "nanoarchaeum-equitans-solved",
+          "title_zh": "依赖宿主古菌的极小基因组",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组缺少多种生物合成途径；骑行纳古菌与宿主古菌之间可以形成直接的细胞质接触。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1735403100",
+          "source_id": "S1",
+          "verbatim_quote": "The N. equitans genome (490,885 base pairs) encodes the machinery for information processing and repair, but lacks genes for lipid, cofactor, amino acid, or nucleotide biosyntheses."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "nanoarchaeum-equitans-open",
+          "question_zh": "不同营养物质具体通过哪些分子途径从宿主进入骑行纳古菌，以及这种依赖关系何时形成，本页引用的两项研究没有完全解释。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 98118,
+          "convergent_ott": 694358,
+          "problem_tags": [
+            "genome_reduction",
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction",
+        "symbiosis",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Waters E, Hohn MJ, Ahel I, et al. (2003). The genome of Nanoarchaeum equitans: insights into early archaeal evolution and derived parasitism. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1735403100"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Heimerl T, Flechsler J, Pickl C, et al. (2017). A Complex Endomembrane System in the Archaeon Ignicoccus hospitalis Tapped by Nanoarchaeum equitans. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2017.01072"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 160232",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/160232/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 10801319",
+          "url": "https://www.gbif.org/species/10801319"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q221936: Nanoarchaeum equitans",
+          "url": "https://www.wikidata.org/wiki/Q221936"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10801319/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md",
+      "taxonomy_path": [
+        "Archaea",
+        "Nanoarchaeota",
+        "Nanoarchaeia",
+        "Nanoarchaeales",
+        "Nanoarchaeaceae",
+        "Nanoarchaeum",
+        "Nanoarchaeum_equitans"
+      ],
+      "github_doc_path": "species/Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -24226,6 +25096,426 @@
         "Podospora_anserina"
       ],
       "github_doc_path": "species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "spizellomyces-punctatus",
+      "sci_name": "Spizellomyces punctatus",
+      "display_species": "Spizellomyces punctatus",
+      "common_zh": "Spizellomyces punctatus",
+      "common_en": "Spizellomyces punctatus",
+      "kingdom_or_clade": "Fungi / Chytridiomycota / Chytridiomycetes / Spizellomycetales / Spizellomycetaceae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 109760,
+      "oz_ott": 708156,
+      "oz_name": "Spizellomyces punctatus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 708156（ozid -546601）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "土壤壶菌；游动孢子能游动，也能依靠肌动蛋白爬行",
+      "documentary_story": "Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "spizellomyces-punctatus-trait",
+          "name_zh": "土壤壶菌；游动孢子能游动，也能依靠肌动蛋白爬行",
+          "name_en": "Spizellomyces punctatus",
+          "description_zh": "转基因株系的荧光显微观察显示，游动孢子依靠肌动蛋白迁移；形成细胞壁后，肌动蛋白重新组织。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "游动孢子带有运动纤毛。随后形成孢囊并长出假根，细胞核在共享的细胞质中分裂，最后分隔形成新的游动孢子。[S1]",
+        "physiology_zh": "转基因株系的荧光显微观察显示，游动孢子依靠肌动蛋白迁移；形成细胞壁后，肌动蛋白重新组织。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000182565.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 24131112,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spizellomyces punctatus DAOM BR117，级别 Scaffold，总长 24,131,112 bp，该记录没有给出染色体数。[S3] 2016 年的基因组公告报道了该种的基因组序列。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spizellomyces punctatus DAOM BR117，级别 Scaffold，总长 24,131,112 bp，该记录没有给出染色体数。[S3] 2016 年的基因组公告报道了该种的基因组序列。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/109760/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "2020 年已建立农杆菌介导的转基因株系。[S1]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为真菌，酿酒酵母属于子囊菌门，可用于比较不同真菌谱系的细胞结构。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为真菌，酿酒酵母属于子囊菌门，可用于比较不同真菌谱系的细胞结构。",
+          "why_close_zh": "同为真菌，酿酒酵母属于子囊菌门，可用于比较不同真菌谱系的细胞结构。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Trypanosoma brucei",
+          "common_zh": "布氏锥虫",
+          "oz_ott": 494245,
+          "oz_name": "Trypanosoma brucei",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "单细胞原生生物，有能运动的细胞阶段；本页没有比较二者的运动机制。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "单细胞原生生物，有能运动的细胞阶段；本页没有比较二者的运动机制。",
+          "independence_zh": "单细胞原生生物，有能运动的细胞阶段；本页没有比较二者的运动机制。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "spizellomyces-punctatus-solved",
+          "title_zh": "从爬行的游动孢子到有细胞壁的真菌",
+          "genes_or_pathways": [],
+          "summary_zh": "转基因株系的荧光显微观察显示，游动孢子依靠肌动蛋白迁移；形成细胞壁后，肌动蛋白重新组织。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.7554/elife.52741",
+          "source_id": "S1",
+          "verbatim_quote": "The zoospores, akin to animal cells, crawl using actin-mediated cell migration."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "spizellomyces-punctatus-open",
+          "question_zh": "从迁移状态转变为形成细胞壁的孢囊时，哪些基因决定肌动蛋白的重新组织，本页引用的研究没有给出完整答案。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 356221,
+          "convergent_ott": 494245,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Medina EM, Robinson KA, Bellingham-Johnstun K, et al. (2020). Genetic transformation of Spizellomyces punctatus, a resource for studying chytrid biology and evolutionary cell biology. eLife.",
+          "url": "https://doi.org/10.7554/elife.52741"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Russ C, Lang BF, Chen Z, et al. (2016). Genome Sequence of Spizellomyces punctatus. Genome announcements.",
+          "url": "https://doi.org/10.1128/genomea.00849-16"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 109760",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/109760/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2627404",
+          "url": "https://www.gbif.org/species/2627404"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2627404/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Chytridiomycota",
+        "Chytridiomycetes",
+        "Spizellomycetales",
+        "Spizellomycetaceae",
+        "Spizellomyces",
+        "Spizellomyces_punctatus"
+      ],
+      "github_doc_path": "species/Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "rhizophagus-irregularis",
+      "sci_name": "Rhizophagus irregularis",
+      "display_species": "Rhizophagus irregularis",
+      "common_zh": "Rhizophagus irregularis",
+      "common_en": "Rhizophagus irregularis",
+      "kingdom_or_clade": "Fungi / Glomeromycota / Glomeromycetes / Glomerales / Glomeraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 588596,
+      "oz_ott": 403130,
+      "oz_name": "Rhizophagus irregularis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 403130（ozid -548490）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤和植物根系",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "丛枝菌根真菌；多核菌丝，依赖植物宿主生活",
+      "documentary_story": "Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "专性活体营养真菌，与植物根系形成丛枝菌根。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "rhizophagus-irregularis-trait",
+          "name_zh": "丛枝菌根真菌；多核菌丝，依赖植物宿主生活",
+          "name_en": "Rhizophagus irregularis",
+          "description_zh": "2013 年的基因组分析显示，该种基因组多态性低，并缺少若干相关基因；共生组织表达菌根诱导的分泌蛋白。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "多核菌丝和大型多核孢子；在植物根系中形成丛枝菌根。[S1]",
+        "physiology_zh": "2013 年的基因组分析显示，该种基因组多态性低，并缺少若干相关基因；共生组织表达菌根诱导的分泌蛋白。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_026210795.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 146773001,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizophagus irregularis，级别 Chromosome，总长 146,773,001 bp，记录的染色体数为 32。[S3] 2013 年论文报道的单倍体基因组为 153 Mb。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 32,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizophagus irregularis，级别 Chromosome，总长 146,773,001 bp，记录的染色体数为 32。[S3] 2013 年论文报道的单倍体基因组为 153 Mb。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/588596/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Phycomyces blakesleeanus",
+          "common_zh": "布拉克须霉",
+          "oz_ott": 735973,
+          "oz_name": "Phycomyces blakesleeanus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种真菌。2013 年研究发现 Rhizophagus irregularis 与 Mucoromycotina 接近，可用于比较不同的真菌生活方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种真菌。2013 年研究发现 Rhizophagus irregularis 与 Mucoromycotina 接近，可用于比较不同的真菌生活方式。",
+          "why_close_zh": "另一种真菌。2013 年研究发现 Rhizophagus irregularis 与 Mucoromycotina 接近，可用于比较不同的真菌生活方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Medicago truncatula",
+          "common_zh": "蒺藜苜蓿",
+          "oz_ott": 1060499,
+          "oz_name": "Medicago truncatula",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "豆科植物，能在根瘤中与根瘤菌共生，可用于比较另一种植物共生系统。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "豆科植物，能在根瘤中与根瘤菌共生，可用于比较另一种植物共生系统。",
+          "independence_zh": "豆科植物，能在根瘤中与根瘤菌共生，可用于比较另一种植物共生系统。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "rhizophagus-irregularis-solved",
+          "title_zh": "与植物根系共生的多核真菌",
+          "genes_or_pathways": [],
+          "summary_zh": "2013 年的基因组分析显示，该种基因组多态性低，并缺少若干相关基因；共生组织表达菌根诱导的分泌蛋白。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1313452110",
+          "source_id": "S1",
+          "verbatim_quote": "Here we introduce the 153-Mb haploid genome of Rhizophagus irregularis and its repertoire of 28,232 genes."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "rhizophagus-irregularis-open",
+          "question_zh": "其对宿主的专性依赖怎样逐步形成，以及扩增的交配相关基因是否参与实际的有性生殖，仍需实验检验。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 735973,
+          "convergent_ott": 1060499,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Tisserant E, Malbreil M, Kuo A, et al. (2013). Genome of an arbuscular mycorrhizal fungus provides insight into the oldest plant symbiosis. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1313452110"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Manley BF, Lotharukpong JS, Barrera-Redondo J, et al. (2023). A highly contiguous genome assembly reveals sources of genomic novelty in the symbiotic fungus Rhizophagus irregularis. G3 (Bethesda, Md.).",
+          "url": "https://doi.org/10.1093/g3journal/jkad077"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 588596",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/588596/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 7764042",
+          "url": "https://www.gbif.org/species/7764042"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Keymer A, Pimprikar P, Wewer V, et al. (2017). Lipid transfer from plants to arbuscular mycorrhiza fungi. eLife.",
+          "url": "https://doi.org/10.7554/elife.29107"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7764042/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Glomeromycota",
+        "Glomeromycetes",
+        "Glomerales",
+        "Glomeraceae",
+        "Rhizophagus",
+        "Rhizophagus_irregularis"
+      ],
+      "github_doc_path": "species/Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -29053,6 +30343,222 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "euglena-gracilis",
+      "sci_name": "Euglena gracilis",
+      "display_species": "Euglena gracilis",
+      "common_zh": "细小裸藻",
+      "common_en": "Euglena gracilis",
+      "kingdom_or_clade": "Protozoa / Euglenozoa / Euglenoidea / Euglenida / Euglenaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3039,
+      "oz_ott": 1073327,
+      "oz_name": "Euglena gracilis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1073327（ozid -62741）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "淡水单细胞眼虫；能进行光合作用，代谢方式灵活",
+      "documentary_story": "细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "能进行光合作用，代谢方式灵活。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "euglena-gracilis-trait",
+          "name_zh": "淡水单细胞眼虫；能进行光合作用，代谢方式灵活",
+          "name_en": "Euglena gracilis",
+          "description_zh": "光照和黑暗之间，蛋白质丰度的变化主要发生在转录之后。核基因组含有来自多个光合谱系的基因。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_expansion",
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "淡水中的单细胞光合眼虫，能产生副淀粉（paramylon）。[S1][S2]",
+        "physiology_zh": "光照和黑暗之间，蛋白质丰度的变化主要发生在转录之后。核基因组含有来自多个光合谱系的基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_039621445.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2374839547,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_039621445.1`，记录名为 Euglena gracilis，级别 Chromosome，总长 2,374,839,547 bp，记录的染色体数为 46。[S3] 2019 年论文估计核基因组约 500 Mb。[S1] 2024 年论文报道的组装为 2.37 Gb。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 46,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_039621445.1`，记录名为 Euglena gracilis，级别 Chromosome，总长 2,374,839,547 bp，记录的染色体数为 46。[S3] 2019 年论文估计核基因组约 500 Mb。[S1] 2024 年论文报道的组装为 2.37 Gb。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3039/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Trypanosoma brucei",
+          "common_zh": "布氏锥虫",
+          "oz_ott": 494245,
+          "oz_name": "Trypanosoma brucei",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属眼虫门，但布氏锥虫是寄生生物。2019 年研究指出两者的转录后调控有相似之处。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同属眼虫门，但布氏锥虫是寄生生物。2019 年研究指出两者的转录后调控有相似之处。",
+          "why_close_zh": "同属眼虫门，但布氏锥虫是寄生生物。2019 年研究指出两者的转录后调控有相似之处。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Thalassiosira pseudonana",
+          "common_zh": "假微型海链藻",
+          "oz_ott": 753596,
+          "oz_name": "Thalassiosira pseudonana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种通过内共生获得质体的单细胞光合生物，可用于比较不同次级质体的来源。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种通过内共生获得质体的单细胞光合生物，可用于比较不同次级质体的来源。",
+          "independence_zh": "另一种通过内共生获得质体的单细胞光合生物，可用于比较不同次级质体的来源。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "euglena-gracilis-solved",
+          "title_zh": "光合眼虫与来源多样的基因",
+          "genes_or_pathways": [],
+          "summary_zh": "光照和黑暗之间，蛋白质丰度的变化主要发生在转录之后。核基因组含有来自多个光合谱系的基因。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/s12915-019-0626-8",
+          "source_id": "S1",
+          "verbatim_quote": "Our data provide evidence that a range of photosynthetic eukaryotes contributed to the Euglena nuclear genome"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "euglena-gracilis-open",
+          "question_zh": "不同来源的基因在什么时间进入眼虫谱系，以及 2019 年估计的基因组大小与 2024 年组装结果为何差异如此大，本页引用的摘要没有给出解释。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 494245,
+          "convergent_ott": 753596,
+          "problem_tags": [
+            "genome_expansion",
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_expansion",
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ebenezer TE, Zoltner M, Burrell A, et al. (2019). Transcriptome, proteome and draft genome of Euglena gracilis. BMC biology.",
+          "url": "https://doi.org/10.1186/s12915-019-0626-8"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Chen Z, Dong Y, Duan S, et al. (2024). A chromosome-level genome assembly for the paramylon-producing microalga Euglena gracilis. Scientific data.",
+          "url": "https://doi.org/10.1038/s41597-024-03404-y"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 3039",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3039/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 7465722",
+          "url": "https://www.gbif.org/species/7465722"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q309852: Euglena gracilis",
+          "url": "https://www.wikidata.org/wiki/Q309852"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7465722/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md",
+      "taxonomy_path": [
+        "Protozoa",
+        "Euglenozoa",
+        "Euglenoidea",
+        "Euglenida",
+        "Euglenaceae",
+        "Euglena",
+        "Euglena_gracilis"
+      ],
+      "github_doc_path": "species/Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "trypanosoma-brucei",
       "sci_name": "Trypanosoma brucei",
       "display_species": "Trypanosoma brucei",
@@ -29467,6 +30973,225 @@
         "Giardia_intestinalis"
       ],
       "github_doc_path": "species/Protozoa/Metamonada/Trepomonadea/Distomatida/Hexamitidae/Giardia/Giardia_intestinalis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "encephalitozoon-cuniculi",
+      "sci_name": "Encephalitozoon cuniculi",
+      "display_species": "Encephalitozoon cuniculi",
+      "common_zh": "Encephalitozoon cuniculi",
+      "common_en": "Encephalitozoon cuniculi",
+      "kingdom_or_clade": "Protozoa / Microsporidia / Microsporea / Dissociodihaplophasida / Nosematidae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Nosema cuniculi"
+      ],
+      "ncbi_taxid": 6035,
+      "oz_ott": 537032,
+      "oz_name": "Encephalitozoon cuniculi",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 537032（ozid -545822）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "动物细胞内",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "专性胞内寄生的微孢子虫；基因组紧凑，保留线粒体小体",
+      "documentary_story": "Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `537032`），叶节点不带年代。[S4] TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "专性胞内寄生生物。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "encephalitozoon-cuniculi-trait",
+          "name_zh": "专性胞内寄生的微孢子虫；基因组紧凑，保留线粒体小体",
+          "name_en": "Encephalitozoon cuniculi",
+          "description_zh": "线粒体小体逐步生长，并通过依赖动力蛋白的过程分裂，可能借助与纺锤体极体的连接保持有序遗传。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞胞内寄生生物，有线粒体小体；线粒体小体与微孢子虫的纺锤体极体相连。[S1][S2]",
+        "physiology_zh": "线粒体小体逐步生长，并通过依赖动力蛋白的过程分裂，可能借助与纺锤体极体的连接保持有序遗传。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000091225.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2497519,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encephalitozoon cuniculi GB-M1，级别 Chromosome，总长 2,497,519 bp，记录的染色体数为 11。[S3] 2001 年论文写的是约 2.9 Mb。[S1] 当前 NCBI 组装总长不同，本页分别保留两个来源的数据。",
+          "source_id": "S3"
+        },
+        "chromosome_number": 11,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encephalitozoon cuniculi GB-M1，级别 Chromosome，总长 2,497,519 bp，记录的染色体数为 11。[S3] 2001 年论文写的是约 2.9 Mb。[S1] 当前 NCBI 组装总长不同，本页分别保留两个来源的数据。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6035/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "酿酒酵母代表真菌，可用于比较保留典型线粒体的真菌与微孢子虫。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "酿酒酵母代表真菌，可用于比较保留典型线粒体的真菌与微孢子虫。",
+          "why_close_zh": "酿酒酵母代表真菌，可用于比较保留典型线粒体的真菌与微孢子虫。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Giardia intestinalis",
+          "common_zh": "蓝氏贾第鞭毛虫",
+          "oz_ott": 694358,
+          "oz_name": "Giardia intestinalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种寄生原生生物，可用于比较不同寄生谱系中的细胞结构变化。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种寄生原生生物，可用于比较不同寄生谱系中的细胞结构变化。",
+          "independence_zh": "另一种寄生原生生物，可用于比较不同寄生谱系中的细胞结构变化。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "encephalitozoon-cuniculi-solved",
+          "title_zh": "紧凑的寄生基因组与退化的线粒体",
+          "genes_or_pathways": [
+            "Drp-1",
+            "Vps-1"
+          ],
+          "summary_zh": "线粒体小体逐步生长，并通过依赖动力蛋白的过程分裂，可能借助与纺锤体极体的连接保持有序遗传。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/35106579",
+          "source_id": "S1",
+          "verbatim_quote": "Phylogenetic analysis lends substantial credit to the fungal affiliation of microsporidia."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "encephalitozoon-cuniculi-open",
+          "question_zh": "线粒体小体在寄生生活中仍保留哪些必需功能，以及宿主细胞向微孢子虫提供了哪些代谢物，本页引用的研究没有完整回答。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 356221,
+          "convergent_ott": 694358,
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Katinka MD, Duprat S, Cornillot E, et al. (2001). Genome sequence and gene compaction of the eukaryote parasite Encephalitozoon cuniculi. Nature.",
+          "url": "https://doi.org/10.1038/35106579"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Hacker C, Sendra K, Keisham P, et al. (2024). Biogenesis, inheritance, and 3D ultrastructure of the microsporidian mitosome. Life science alliance.",
+          "url": "https://doi.org/10.26508/lsa.202201635"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6035",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6035/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 7348798",
+          "url": "https://www.gbif.org/species/7348798"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Taxonomy: Encephalitozoon cuniculi, TaxID 6035",
+          "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6035"
+        }
+      ],
+      "pending_notes": [
+        "TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。",
+        "本页检查的 Wikimedia Commons 文件主要展示受感染家兔的症状，未作为主图。上方主图和卡片使用显示该微孢子虫本身的已核验论文配图。"
+      ],
+      "source_file": "species/Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md",
+      "taxonomy_path": [
+        "Protozoa",
+        "Microsporidia",
+        "Microsporea",
+        "Dissociodihaplophasida",
+        "Nosematidae",
+        "Nosema",
+        "Encephalitozoon_cuniculi"
+      ],
+      "github_doc_path": "species/Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -30015,6 +31740,7 @@
     "59086": "daphnia-pulex",
     "505714": "drosophila-melanogaster",
     "511973": "limulus-polyphemus",
+    "1027439": "lingula-anatina",
     "100737": "bugula-neritina",
     "513643": "nothobranchius-furzeri",
     "984726": "ambystoma-mexicanum",
@@ -30028,6 +31754,7 @@
     "161877": "mnemiopsis-leidyi",
     "887212": "holothuria-glaberrima",
     "721060": "apostichopus-japonicus",
+    "570370": "saccoglossus-kowalevskii",
     "987409": "crassostrea-gigas",
     "528814": "euprymna-scolopes",
     "51009": "aplysia-californica",
@@ -30038,7 +31765,9 @@
     "707499": "amphimedon-queenslandica",
     "681215": "adineta-vaga",
     "33192": "halobacterium-salinarum",
+    "44033": "methanocaldococcus-jannaschii",
     "1043510": "pyrococcus-furiosus",
+    "395935": "nanoarchaeum-equitans",
     "98118": "sulfolobus-acidocaldarius",
     "102276": "streptomyces-coelicolor",
     "4646": "prochlorococcus-marinus",
@@ -30058,6 +31787,8 @@
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
+    "708156": "spizellomyces-punctatus",
+    "403130": "rhizophagus-irregularis",
     "735973": "phycomyces-blakesleeanus",
     "199300": "anthoceros-agrestis",
     "821359": "physcomitrium-patens",
@@ -30080,8 +31811,10 @@
     "120250": "entamoeba-histolytica",
     "1002450": "salpingoeca-rosetta",
     "1053060": "capsaspora-owczarzaki",
+    "1073327": "euglena-gracilis",
     "494245": "trypanosoma-brucei",
     "694358": "giardia-intestinalis",
+    "537032": "encephalitozoon-cuniculi",
     "160850": "dictyostelium-discoideum",
     "422679": "physarum-polycephalum"
   },
@@ -30243,6 +31976,10 @@
     "Limulus_polyphemus": "limulus-polyphemus",
     "Limulus-polyphemus": "limulus-polyphemus",
     "limulus_polyphemus": "limulus-polyphemus",
+    "lingula-anatina": "lingula-anatina",
+    "Lingula_anatina": "lingula-anatina",
+    "Lingula-anatina": "lingula-anatina",
+    "lingula_anatina": "lingula-anatina",
     "bugula-neritina": "bugula-neritina",
     "Bugula_neritina": "bugula-neritina",
     "Bugula-neritina": "bugula-neritina",
@@ -30295,6 +32032,10 @@
     "Apostichopus_japonicus": "apostichopus-japonicus",
     "Apostichopus-japonicus": "apostichopus-japonicus",
     "apostichopus_japonicus": "apostichopus-japonicus",
+    "saccoglossus-kowalevskii": "saccoglossus-kowalevskii",
+    "Saccoglossus_kowalevskii": "saccoglossus-kowalevskii",
+    "Saccoglossus-kowalevskii": "saccoglossus-kowalevskii",
+    "saccoglossus_kowalevskii": "saccoglossus-kowalevskii",
     "crassostrea-gigas": "crassostrea-gigas",
     "Crassostrea_gigas": "crassostrea-gigas",
     "Crassostrea-gigas": "crassostrea-gigas",
@@ -30335,10 +32076,18 @@
     "Halobacterium_salinarum": "halobacterium-salinarum",
     "Halobacterium-salinarum": "halobacterium-salinarum",
     "halobacterium_salinarum": "halobacterium-salinarum",
+    "methanocaldococcus-jannaschii": "methanocaldococcus-jannaschii",
+    "Methanocaldococcus_jannaschii": "methanocaldococcus-jannaschii",
+    "Methanocaldococcus-jannaschii": "methanocaldococcus-jannaschii",
+    "methanocaldococcus_jannaschii": "methanocaldococcus-jannaschii",
     "pyrococcus-furiosus": "pyrococcus-furiosus",
     "Pyrococcus_furiosus": "pyrococcus-furiosus",
     "Pyrococcus-furiosus": "pyrococcus-furiosus",
     "pyrococcus_furiosus": "pyrococcus-furiosus",
+    "nanoarchaeum-equitans": "nanoarchaeum-equitans",
+    "Nanoarchaeum_equitans": "nanoarchaeum-equitans",
+    "Nanoarchaeum-equitans": "nanoarchaeum-equitans",
+    "nanoarchaeum_equitans": "nanoarchaeum-equitans",
     "sulfolobus-acidocaldarius": "sulfolobus-acidocaldarius",
     "Sulfolobus_acidocaldarius": "sulfolobus-acidocaldarius",
     "Sulfolobus-acidocaldarius": "sulfolobus-acidocaldarius",
@@ -30415,6 +32164,14 @@
     "Podospora_anserina": "podospora-anserina",
     "Podospora-anserina": "podospora-anserina",
     "podospora_anserina": "podospora-anserina",
+    "spizellomyces-punctatus": "spizellomyces-punctatus",
+    "Spizellomyces_punctatus": "spizellomyces-punctatus",
+    "Spizellomyces-punctatus": "spizellomyces-punctatus",
+    "spizellomyces_punctatus": "spizellomyces-punctatus",
+    "rhizophagus-irregularis": "rhizophagus-irregularis",
+    "Rhizophagus_irregularis": "rhizophagus-irregularis",
+    "Rhizophagus-irregularis": "rhizophagus-irregularis",
+    "rhizophagus_irregularis": "rhizophagus-irregularis",
     "phycomyces-blakesleeanus": "phycomyces-blakesleeanus",
     "Phycomyces_blakesleeanus": "phycomyces-blakesleeanus",
     "Phycomyces-blakesleeanus": "phycomyces-blakesleeanus",
@@ -30503,6 +32260,10 @@
     "Capsaspora_owczarzaki": "capsaspora-owczarzaki",
     "Capsaspora-owczarzaki": "capsaspora-owczarzaki",
     "capsaspora_owczarzaki": "capsaspora-owczarzaki",
+    "euglena-gracilis": "euglena-gracilis",
+    "Euglena_gracilis": "euglena-gracilis",
+    "Euglena-gracilis": "euglena-gracilis",
+    "euglena_gracilis": "euglena-gracilis",
     "trypanosoma-brucei": "trypanosoma-brucei",
     "Trypanosoma_brucei": "trypanosoma-brucei",
     "Trypanosoma-brucei": "trypanosoma-brucei",
@@ -30511,6 +32272,10 @@
     "Giardia_intestinalis": "giardia-intestinalis",
     "Giardia-intestinalis": "giardia-intestinalis",
     "giardia_intestinalis": "giardia-intestinalis",
+    "encephalitozoon-cuniculi": "encephalitozoon-cuniculi",
+    "Encephalitozoon_cuniculi": "encephalitozoon-cuniculi",
+    "Encephalitozoon-cuniculi": "encephalitozoon-cuniculi",
+    "encephalitozoon_cuniculi": "encephalitozoon-cuniculi",
     "dictyostelium-discoideum": "dictyostelium-discoideum",
     "Dictyostelium_discoideum": "dictyostelium-discoideum",
     "Dictyostelium-discoideum": "dictyostelium-discoideum",
@@ -30690,6 +32455,7 @@
       "daphnia-pulex",
       "drosophila-melanogaster",
       "limulus-polyphemus",
+      "lingula-anatina",
       "bugula-neritina",
       "nothobranchius-furzeri",
       "ambystoma-mexicanum",
@@ -30703,6 +32469,7 @@
       "mnemiopsis-leidyi",
       "holothuria-glaberrima",
       "apostichopus-japonicus",
+      "saccoglossus-kowalevskii",
       "crassostrea-gigas",
       "euprymna-scolopes",
       "aplysia-californica",
@@ -30713,7 +32480,9 @@
       "amphimedon-queenslandica",
       "adineta-vaga",
       "halobacterium-salinarum",
+      "methanocaldococcus-jannaschii",
       "pyrococcus-furiosus",
+      "nanoarchaeum-equitans",
       "sulfolobus-acidocaldarius",
       "streptomyces-coelicolor",
       "prochlorococcus-marinus",
@@ -30733,6 +32502,8 @@
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
+      "spizellomyces-punctatus",
+      "rhizophagus-irregularis",
       "phycomyces-blakesleeanus",
       "anthoceros-agrestis",
       "physcomitrium-patens",
@@ -30755,8 +32526,10 @@
       "entamoeba-histolytica",
       "salpingoeca-rosetta",
       "capsaspora-owczarzaki",
+      "euglena-gracilis",
       "trypanosoma-brucei",
       "giardia-intestinalis",
+      "encephalitozoon-cuniculi",
       "dictyostelium-discoideum",
       "physarum-polycephalum"
     ]

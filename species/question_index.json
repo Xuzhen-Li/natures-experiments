@@ -66,6 +66,16 @@
           "species_id": "entamoeba-histolytica",
           "contribution_zh": "基因组显示大多数线粒体代谢通路被缩减或消除。残余细胞器还执行哪些功能，本页没有逐项收束。",
           "status": "partial"
+        },
+        {
+          "species_id": "encephalitozoon-cuniculi",
+          "contribution_zh": "微孢子虫保留了线粒体退化而来的线粒体小体。2001 年的研究推测其存在，2024 年的研究描述了其生长和分裂。系统发育分析支持微孢子虫与真菌有亲缘关系。",
+          "status": "partial"
+        },
+        {
+          "species_id": "euglena-gracilis",
+          "contribution_zh": "光合眼虫，核基因组中有来自多个光合谱系的基因，支持其质体获得过程涉及多个来源的假说。这不是初级质体起源本身。",
+          "status": "partial"
         }
       ]
     },
@@ -132,6 +142,11 @@
         {
           "species_id": "capsaspora-owczarzaki",
           "contribution_zh": "能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。",
+          "status": "partial"
+        },
+        {
+          "species_id": "spizellomyces-punctatus",
+          "contribution_zh": "多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。",
           "status": "partial"
         }
       ]
@@ -302,6 +317,11 @@
           "species_id": "pyrococcus-furiosus",
           "contribution_zh": "超嗜热古菌。本页引用的是基因组可塑性比较，没有专门的 DNA 修复实验。",
           "status": "pending"
+        },
+        {
+          "species_id": "methanocaldococcus-jannaschii",
+          "contribution_zh": "来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。",
+          "status": "partial"
         }
       ]
     },
@@ -528,6 +548,16 @@
           "species_id": "crassostrea-gigas",
           "contribution_zh": "贝壳形成比当时的理解更复杂，有细胞及其外泌体的广泛参与。",
           "status": "partial"
+        },
+        {
+          "species_id": "saccoglossus-kowalevskii",
+          "contribution_zh": "半索动物、棘皮动物和脊索动物同属后口动物。该种的胚胎实验表明，经典 Wnt 信号抑制前端命运并促进中轴命运，但最末端的命运不受同样影响。",
+          "status": "partial"
+        },
+        {
+          "species_id": "lingula-anatina",
+          "contribution_zh": "腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。",
+          "status": "partial"
         }
       ]
     },
@@ -657,6 +687,11 @@
           "species_id": "bugula-neritina",
           "contribution_zh": "共生细菌 Candidatus Endobugula sertula 合成苔藓虫素，使幼虫不易被捕食者取食。",
           "status": "clear"
+        },
+        {
+          "species_id": "rhizophagus-irregularis",
+          "contribution_zh": "模式丛枝菌根真菌，必须依赖活的宿主植物。染色体级基因组显示，营养运输相关基因既有古老来源，也有该谱系特有的新基因。",
+          "status": "partial"
         }
       ]
     },
@@ -840,6 +875,11 @@
         {
           "species_id": "potamopyrgus-antipodarum",
           "contribution_zh": "基因组分析发现近期全基因组加倍的证据。",
+          "status": "partial"
+        },
+        {
+          "species_id": "nanoarchaeum-equitans",
+          "contribution_zh": "基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。",
           "status": "partial"
         }
       ]
@@ -1366,6 +1406,30 @@
     ],
     "klebsormidium-nitens": [
       "land-transition"
+    ],
+    "spizellomyces-punctatus": [
+      "multicellularity"
+    ],
+    "rhizophagus-irregularis": [
+      "symbiosis"
+    ],
+    "nanoarchaeum-equitans": [
+      "genome-size"
+    ],
+    "methanocaldococcus-jannaschii": [
+      "dna-repair-extremes"
+    ],
+    "encephalitozoon-cuniculi": [
+      "eukaryote-organelles"
+    ],
+    "euglena-gracilis": [
+      "eukaryote-organelles"
+    ],
+    "saccoglossus-kowalevskii": [
+      "development-body-plan"
+    ],
+    "lingula-anatina": [
+      "development-body-plan"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T19:14:52Z",
+  "generated_at": "2026-12-31T20:03:49Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3019,6 +3019,76 @@
           "pinpoint": "@=1053060",
           "ozid": -806425,
           "ott": 1053060
+        }
+      ]
+    },
+    "1027439": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1027439",
+          "ozid": -941986,
+          "ott": 1027439
+        }
+      ]
+    },
+    "570370": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=570370",
+          "ozid": -829045,
+          "ott": 570370
+        }
+      ]
+    },
+    "44033": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=44033",
+          "ozid": -59995,
+          "ott": 44033
+        }
+      ]
+    },
+    "395935": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=395935",
+          "ozid": -59624,
+          "ott": 395935
+        }
+      ]
+    },
+    "708156": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=708156",
+          "ozid": -546601,
+          "ott": 708156
+        }
+      ]
+    },
+    "403130": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=403130",
+          "ozid": -548490,
+          "ott": 403130
+        }
+      ]
+    },
+    "1073327": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1073327",
+          "ozid": -62741,
+          "ott": 1073327
         }
       ]
     }
@@ -7983,6 +8053,54 @@
       "Capsaspora owczarzaki",
       null,
       1000
+    ],
+    "829045": [
+      829045,
+      570370,
+      87986.51,
+      "Saccoglossus kowalevskii",
+      null,
+      2000
+    ],
+    "59995": [
+      59995,
+      44033,
+      1926.11,
+      "Methanocaldococcus jannaschii",
+      null,
+      500
+    ],
+    "59624": [
+      59624,
+      395935,
+      2002.81,
+      "Nanoarchaeum equitans",
+      null,
+      500
+    ],
+    "546601": [
+      546601,
+      708156,
+      70069.2,
+      "Spizellomyces punctatus",
+      null,
+      2000
+    ],
+    "548490": [
+      548490,
+      403130,
+      68902.84,
+      "Rhizophagus irregularis",
+      null,
+      2000
+    ],
+    "62741": [
+      62741,
+      1073327,
+      40660.59,
+      "Euglena gracilis",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -11717,6 +11835,48 @@
       "id": 806425,
       "ozid": -806425,
       "name": "Capsaspora owczarzaki"
+    },
+    "1027439": {
+      "table": "leaf",
+      "id": 941986,
+      "ozid": -941986,
+      "name": "Lingula anatina"
+    },
+    "570370": {
+      "table": "leaf",
+      "id": 829045,
+      "ozid": -829045,
+      "name": "Saccoglossus kowalevskii"
+    },
+    "44033": {
+      "table": "leaf",
+      "id": 59995,
+      "ozid": -59995,
+      "name": "Methanocaldococcus jannaschii"
+    },
+    "395935": {
+      "table": "leaf",
+      "id": 59624,
+      "ozid": -59624,
+      "name": "Nanoarchaeum equitans"
+    },
+    "708156": {
+      "table": "leaf",
+      "id": 546601,
+      "ozid": -546601,
+      "name": "Spizellomyces punctatus"
+    },
+    "403130": {
+      "table": "leaf",
+      "id": 548490,
+      "ozid": -548490,
+      "name": "Rhizophagus irregularis"
+    },
+    "1073327": {
+      "table": "leaf",
+      "id": 62741,
+      "ozid": -62741,
+      "name": "Euglena gracilis"
     }
   },
   "vernacular_by_ott": [
@@ -14255,6 +14415,10 @@
     [
       756728,
       "European Grape"
+    ],
+    [
+      570370,
+      "Acorn worm"
     ]
   ],
   "vernacular_by_name": [],
@@ -18548,6 +18712,18 @@
     [
       1053060,
       31350205,
+      99,
+      25000
+    ],
+    [
+      395935,
+      26844939,
+      99,
+      25000
+    ],
+    [
+      403130,
+      32446604,
       99,
       25000
     ]
