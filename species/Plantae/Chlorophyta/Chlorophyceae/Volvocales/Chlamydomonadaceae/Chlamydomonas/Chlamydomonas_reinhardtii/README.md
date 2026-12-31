@@ -33,6 +33,10 @@
 
 *The anatomy of the Chlamydomonas cell.* Marshall WF (2024). Chlamydomonas as a model system to study cilia and flagella using genetics, biochemistry, and microscopy. Frontiers in Cell and Developmental Biology 12, Fig. 1. [doi:10.3389/fcell.2024.1412641](https://doi.org/10.3389/fcell.2024.1412641) (PMC11169674). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![莱茵衣藻（Chlamydomonas reinhardtii）的细胞结构，以及鞭毛的起源和在陆生植物中的丢失。](../../../../../../../../figures/schematics_20261231/chlamydomonas_cell_flagella.png)
+
+*莱茵衣藻（Chlamydomonas reinhardtii）的细胞结构，以及鞭毛的起源和在陆生植物中的丢失。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 保留鞭毛的单细胞绿藻
@@ -128,6 +132,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000002595.2`（`Chlamydomonas_rei
 
 - 主图：[File:Chlamydomonas2-1.jpg](https://commons.wikimedia.org/wiki/File:Chlamydomonas2-1.jpg)，作者：Dartmouth Electron Microscope Facility, Dartmouth College，许可协议：公有领域（Public domain）。
 - 论文配图：Marshall（2024）Frontiers in Cell and Developmental Biology Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 示意图：本库原创示意图 `chlamydomonas_cell_flagella.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

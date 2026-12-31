@@ -33,6 +33,10 @@
 
 *Schematic figure showing the process of organellogenesis in Paulinella, starting from a free-living cyanobacterium to the permanent chromatophore.* Lhee D, Ha JS, Kim S et al. (2019). Evolutionary dynamics of the chromatophore genome in three photosynthetic Paulinella species. Scientific Reports 9, Fig. 3. [doi:10.1038/s41598-019-38621-8](https://doi.org/10.1038/s41598-019-38621-8) (PMC6384880). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![Paulinella chromatophora 的色素体来自一次独立的初级内共生，其基因组已经大幅缩减。](../../../../../../../../figures/schematics_20261231/paulinella_chromatophore.png)
+
+*Paulinella chromatophora 的色素体来自一次独立的初级内共生，其基因组已经大幅缩减。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 一次更近的初级内共生，以及正在缩减的色素体基因组
@@ -126,6 +130,7 @@ Lhee 等（2019）把这次内共生定在约 9000 万到 1.4 亿年前，拿它
 
 - 主图：[File:Paulinella-chromatophora-fig1ab.jpg](https://commons.wikimedia.org/wiki/File:Paulinella-chromatophora-fig1ab.jpg)，作者：Eva C.M. Nowack，许可协议：[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。
 - 论文配图：Lhee 等（2019）Scientific Reports Fig. 3，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 示意图：本库原创示意图 `paulinella_chromatophore.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
