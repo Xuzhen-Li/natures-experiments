@@ -117,7 +117,7 @@ graph LR
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。
-- 蜂王与夏、冬季工蜂的精确平均寿命对比统计及世代周期定量值尚 `[待确认]`，有待补查标准蜂群种群生态学实测表。
+- AnAge 记录的最大寿命为 8 年（样本来源：unknown；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Apis_mellifera）。 蜂王与夏、冬季工蜂的寿命对比，AnAge 没有分列。AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 蜜蜂科与 `csd` 性别决定系统的精确起源地质年代同样 `[待确认]`。
 
 ---

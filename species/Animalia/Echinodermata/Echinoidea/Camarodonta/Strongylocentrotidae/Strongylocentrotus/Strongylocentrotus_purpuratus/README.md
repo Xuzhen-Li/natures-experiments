@@ -114,11 +114,11 @@ graph LR
 ### 4. 待核实事项
 
 - Rast 2006 的 `203 NLR` 与 `218 SRCR` 精确计数 `[待确认]`。
-- 当前参考组装染色体条数 `[待确认]`。
-- 是否存在染色体级更新组装（当前该 TaxID 下仅见 Scaffold 记录）`[待确认]`。
+- NCBI 参考组装 GCF_000002235.5（Spur_5.0）级别为 Scaffold，总长 921,840,143 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/）。
+- NCBI Datasets 目前只列出 Strongylocentrotus purpuratus 的 Spur_5.0，登录号 GCA_000002235.4 与 GCF_000002235.5，级别都是 Scaffold。当前没有染色体级更新组装。来源：NCBI Datasets genome taxon report。
 - 紫海胆是否存在经典树突状细胞或脾脏同源器官 `[待确认]`。
 - 本地 OneZoom 无 IUCN 记录。
-- 本种自然寿命与精确世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 50 年（样本来源：unknown；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Strongylocentrotus_purpuratus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 2024/2026 *S. intermedius* 与 2025 *L. pictus* 论文结果不得写入本种事实。
 
 ---

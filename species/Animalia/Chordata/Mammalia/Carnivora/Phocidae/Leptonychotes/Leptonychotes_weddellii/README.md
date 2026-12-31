@@ -122,7 +122,7 @@ graph LR
 - Qvist 等（1986）中关于动脉血红蛋白从 `15.1` 升至 `22.4 g/100 ml` 的数值仍 `[待确认]`（已查摘要未收录这组数字）。
 - Ilardo 相关文献中「无 EPO 依赖红系前体增殖」的表述仍 `[待确认]`（已查摘要引句未写出该说法）。
 - Noh 等（2022）论文对应的具体基因组组装 accession `[待确认]`。
-- 韦德尔氏海豹的自然最大寿命、潜水极限深度与世代时间 `[待确认]`。
+- AnAge 有 Leptonychotes weddellii 的条目，但最大寿命一栏为空。世代时间也没有给出。潜水极限深度 [待确认]。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Leptonychotes_weddellii）。
 - 韦德尔氏海豹脾脏边缘区 / DC 的微解剖结构 `[待确认]`。
 
 ---

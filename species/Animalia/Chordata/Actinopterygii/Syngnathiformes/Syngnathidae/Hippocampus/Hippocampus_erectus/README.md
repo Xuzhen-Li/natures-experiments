@@ -144,10 +144,10 @@ graph LR
 - 海马 Tlx1 蛋白自身的残基编号 `[待确认]`（功能实验使用的是斑马鱼位点编号 `A208T`）。
 - 原文 Results 与 Methods 各有一处写作 T 被 A 替换，与图注、PCR 及 CRISPR 中的 A→T 方向冲突，两套原文表述均予以保留。
 - 海马活体的演化因果方向尚未定论，原论文明确写为 cannot be resolved。
-- 本轮 NCBI Assembly 中本种的公开组装数为 0，论文已报道的组装何时入库 `[待确认]`。
+- NCBI Datasets 按学名 Hippocampus erectus 查询，当前没有返回基因组组装。论文是否另有组装、何时入库，组装报告本身没有说明。来源：NCBI Datasets genome taxon report。
 - GBIF 记录的纲级字段为空，本地 OneZoom 亦缺少属级与目级节点。
 - sqlite 的 `vern_ott` 表中未收录中文俗名。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 自然寿命与世代时间 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - Roth 等人 2020 年论文的 Table 1 未包含 *H. erectus*，本种 MHC II 基因座位的逐条清单 `[待确认]`。
 
 ---
@@ -588,7 +588,7 @@ graph LR
     "本轮 NCBI Assembly 对本种组装数为 0；论文组装何时进入 NCBI [待确认]",
     "GBIF 纲级为空；本地 OneZoom 缺属、目节点",
     "sqlite vern_ott 无中文俗名",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 自然寿命与世代时间 [待确认]。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "Roth 2020 Table 1 未含 H. erectus；本种 MHC II 基因座位的逐条清单 [待确认]"
   ]
 }

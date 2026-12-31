@@ -142,8 +142,8 @@ flowchart LR
 
 ### 待确认事项
 
-- TimeTree 的成对查询没有返回 Turritopsis dohrnii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 自然寿命与世代时间 [待确认]。
-- 本种染色体数目 `[待确认]`；中文俗名「灯塔水母」在国际分类数据库的规范登记 `[待确认]`。
+- TimeTree 的成对查询没有返回 Turritopsis dohrnii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 AnAge 数据集中没有 Turritopsis dohrnii 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- NCBI 参考组装 GCA_027922465.2 级别为 Contig，总长 435,923,997 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027922465.2/）。中文俗名「灯塔水母」在国际分类数据库的规范登记 [待确认]。
 - 最近姐妹种 *T. lata* 的逆转表型与基因组 `[待确认]`；*T. rubra* 阴性对照地位的学术争议 `[待确认]`。
 - 2026 *Cell* 化学遗传学论文全文细节、本种 CRISPR/转基因可行性及采集保护法规 `[待确认]`。
 

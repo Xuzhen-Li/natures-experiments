@@ -111,7 +111,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 绿叶海天牛核基因组染色体数目与倍性 `[待确认]`。
+- NCBI 参考组装 GCA_003991915.1（ElyChl2.0）级别为 Scaffold，总长 557,480,303 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003991915.1/）。
 - TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 CITES 附录级别 [待确认]。
 - 成体中偶见藻类核基因 PCR 阳性信号是否源自染色体外 DNA 的定量核实 `[待确认]`。
 

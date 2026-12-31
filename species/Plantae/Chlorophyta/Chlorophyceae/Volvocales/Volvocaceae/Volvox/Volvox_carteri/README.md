@@ -95,7 +95,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。
-- 参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。
+- NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。
 - 主图分辨率较低，更清晰的本种实拍 `[待确认]`。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。
 
@@ -320,7 +320,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
-    "参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。",
+    "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
     "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。"
   ]

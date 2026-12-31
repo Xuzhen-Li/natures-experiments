@@ -102,7 +102,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 白骨壤野外成树的最大自然寿命与平均世代时间实测值 `[待确认]`。
+- AnAge 数据集中没有 Avicennia marina 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 两套染色体级组装分别锚定 31 条与 32 条染色体骨架的核型精确核对（`2n` 实测值与倍性史）`[待确认]`。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 CITES 附录级别 [待确认]。
 

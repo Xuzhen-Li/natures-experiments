@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `120250`），叶节点不带年
 
 阿米巴。滋养体可伸出伪足。基因组显示大多数线粒体代谢通路被缩减或消除。[S1]
 
-NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。染色体数目 `[待确认]`。
+NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。染色体数目 `[待确认]`。
+NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。
 
 ### 2. 已阐明的核心分子机制
 
@@ -96,7 +96,7 @@ NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaf
 
 ### 4. 待核实事项
 
-- 染色体数目 `[待确认]`。
+- NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。
 - TimeTree 的成对查询没有返回 Entamoeba histolytica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -204,12 +204,12 @@ NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaf
       "status": "measured",
       "value": 20835395,
       "unit": "bp",
-      "note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。染色体数目 `[待确认]`。",
+      "note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。",
       "source_id": "S3"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。染色体数目 `[待确认]`。",
+    "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaffold，总长 20,835,395 bp。NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5759/dataset_report",
     "sources": [
@@ -312,7 +312,7 @@ NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaf
     }
   ],
   "pending_notes": [
-    "染色体数目 `[待确认]`。",
+    "NCBI 参考组装 GCF_000208925.1（JCVI-ESG2-1.0）级别为 Scaffold，总长 20,835,395 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/）。",
     "TimeTree 的成对查询没有返回 Entamoeba histolytica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

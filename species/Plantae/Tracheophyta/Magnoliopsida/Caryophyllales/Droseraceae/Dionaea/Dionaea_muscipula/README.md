@@ -113,8 +113,8 @@ graph LR
 
 ### 4. 待核实事项
 
-- 捕蝇草野生植株自然寿命与从种子到首次开花的精确世代时间 `[待确认]`。
-- 染色体级最终锚定与精确单倍体染色体计数说明 `[待确认]`（当前 2025 年组装 `GCA_054771495.1` 为 `Scaffold` 级，Scaffold N50 达 `144.51 Mb`）。
+- AnAge 数据集中没有 Dionaea muscipula 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- NCBI 组装 GCA_054771495.1（Diomu_v2.1）级别为 Scaffold，总长 2,551,530,139 bp，scaffold N50 144,508,999 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054771495.1/）。
 - 茅膏菜科早期 WGD 与捕蝇草单种属精确地质起源年代 `[待确认]`。
 
 ---

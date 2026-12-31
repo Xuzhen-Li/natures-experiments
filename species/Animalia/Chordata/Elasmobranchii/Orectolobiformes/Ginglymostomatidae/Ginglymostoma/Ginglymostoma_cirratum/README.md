@@ -125,7 +125,7 @@ graph LR
 - 本种体内是否完全缺乏骨髓与淋巴结的直接组织学文献 `[待确认]`。
 - 脾滤泡中展示完整抗原的具体 APC 细胞身份，以及相关 CR/Fc 受体同源物 `[待确认]`。
 - 本地生命树中 `Ginglymostomatidae` 节点的 age 原值 `0.0` 是否属于占位数值 `[待确认]`。
-- 护士鲨的自然寿命与精确世代时间 `[待确认]`。
+- AnAge 记录的最大寿命为 25 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Ginglymostoma_cirratum）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - Neely & Flajnik 2015 关于 `CXCL13` 启动白髓形成的结论源自小鼠，护士鲨中是否存在同源机制 `[待确认]`。
 
 ---

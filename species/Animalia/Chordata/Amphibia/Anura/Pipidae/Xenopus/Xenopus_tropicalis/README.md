@@ -121,7 +121,7 @@ graph LR
 - 热带爪蟾脾脏是否具有与 *X. laevis* 相同的 XL 细胞 `[待确认]`。
 - 人类 ICA 以 `TLX1` 编码突变为主因的一手证据 `[待确认]`；任务草稿中提及的 *JCI* 2016 文献在本轮真源包中未核到。
 - 本种再生机制作为独立遗传学问题的一手文献 `[待确认]`（标签按任务写入，机制不作外推）。
-- 野生种群的自然最大寿命、世代时间与完整地理分布 `[待确认]`。
+- AnAge 数据集中没有 Xenopus tropicalis 的记录，因此没有可引用的最大寿命或世代时间。完整地理分布 [待确认]。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。
 
 ---
@@ -271,7 +271,7 @@ graph LR
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
-    "generation_time_note": "实验室爪蟾可做早期胚胎敲低；精确世代时间 [待确认]。",
+    "generation_time_note": "实验室爪蟾可做早期胚胎敲低；精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "sampling_difficulty": "easy",
     "genetic_tools": "已有染色体级参考基因组、早期胚胎 Rpsa 敲低与脾原基基因表达读出。热带爪蟾 XL 细胞鉴定 [待确认]。",
     "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验须遵守两栖类伦理与当地许可；具体条款 [待确认]。",
@@ -511,7 +511,7 @@ graph LR
     "热带爪蟾脾是否具有与 Xenopus laevis 相同的 XL 细胞 [待确认]",
     "人类 ICA 以 TLX1 编码突变为主因的证据 [待确认]；任务草稿 JCI 2016 本轮真源包未核到",
     "本种再生机制作为独立遗传学问题的一手文献 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。 自然寿命与世代时间 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。 自然寿命与AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。"
   ]
 }
 ```

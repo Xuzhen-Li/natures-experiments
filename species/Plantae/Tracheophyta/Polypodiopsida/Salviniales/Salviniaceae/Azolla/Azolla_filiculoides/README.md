@@ -95,7 +95,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。
-- NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。
+- NCBI 当前只列出 Azolla filiculoides 的一条组装 GCA_910574055.2，名称 Azfil_double-filtered_wild-strain，级别 Scaffold，总长 4,794,733 bp。组装报告没有说明这是否为完整核基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910574055.2/）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。
 
 ---
@@ -305,7 +305,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。",
-    "NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。",
+    "NCBI 当前只列出 Azolla filiculoides 的一条组装 GCA_910574055.2，名称 Azfil_double-filtered_wild-strain，级别 Scaffold，总长 4,794,733 bp。组装报告没有说明这是否为完整核基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910574055.2/）。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。"
   ]
 }

@@ -97,7 +97,7 @@ NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 2018 年论文的基因组总长本轮未核对，标 `[待确认]`。
+- NCBI 当前参考组装 GCA_003427395.1（Cbr_1.0，Scaffold）总长 1,751,211,849 bp；scaffold N50 2,261,426 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003427395.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - TimeTree 的成对查询没有返回 Chara braunii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -314,7 +314,7 @@ NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "2018 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+    "NCBI 当前参考组装 GCA_003427395.1（Cbr_1.0，Scaffold）总长 1,751,211,849 bp；scaffold N50 2,261,426 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003427395.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "TimeTree 的成对查询没有返回 Chara braunii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

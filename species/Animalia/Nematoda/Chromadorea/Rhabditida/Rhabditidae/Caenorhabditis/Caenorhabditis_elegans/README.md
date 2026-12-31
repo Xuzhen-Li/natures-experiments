@@ -115,7 +115,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。
 - 两个数字都保留：1998 年论文写作超过 19,000 个基因，NCBI 注释为 46,926 个基因。两者都注明各自来源，不互相替换。
-- 寿命数值本页未核对 `[待确认]`。
+- AnAge 记录的最大寿命为 0.16 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Caenorhabditis_elegans）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。
 
 ---
@@ -243,7 +243,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
-    "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+    "generation_time_note": "可在实验室培养。精确AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "sampling_difficulty": "easy",
     "genetic_tools": "突变体分离与定位，以及 RNA 干扰。[S1][S4]",
     "ethics_or_permit": "线虫，IUCN 等级 [待确认]。",

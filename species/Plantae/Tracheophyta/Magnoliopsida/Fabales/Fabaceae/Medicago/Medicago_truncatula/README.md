@@ -97,7 +97,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
 ### 4. 待核实事项
 
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。
-- 2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。
+- NCBI 当前参考组装 GCF_003473485.1（MtrunA17r5.0-ANR，Chromosome）总长 429,612,362 bp；scaffold N50 56,236,587 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003473485.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。
 
 ---
@@ -314,7 +314,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
   ],
   "pending_notes": [
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。",
-    "2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。",
+    "NCBI 当前参考组装 GCF_003473485.1（MtrunA17r5.0-ANR，Chromosome）总长 429,612,362 bp；scaffold N50 56,236,587 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003473485.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。"
   ]
 }

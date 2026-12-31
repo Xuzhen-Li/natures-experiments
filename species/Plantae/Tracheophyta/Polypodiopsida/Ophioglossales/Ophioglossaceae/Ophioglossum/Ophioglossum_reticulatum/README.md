@@ -113,8 +113,8 @@ graph LR
 ### 4. 待核实事项
 
 - 网脉瓶尔小草不同多倍体细胞型（如 `2n = 1,260`、`1,440`、`1,520`）各自精确的 1C/2C 基因组 DNA 总量（pg / Gb）`[待确认]`。
-- 野外单株地下根茎的自然寿命，以及从孢子萌发、地下菌根配子体发育到孢子体首次产孢的精确世代时间 `[待确认]`。
-- 核参考基因组测序计划的推进状态，以及着丝粒与端粒重复序列的组成特征 `[待确认]`（目前 NCBI Datasets 整科组装数为 0）。
+- AnAge 数据集中没有 Ophioglossum reticulatum 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- NCBI Datasets 按学名 Ophioglossum reticulatum 查询，当前没有返回基因组组装。着丝粒与端粒重复序列的组成特征 [待确认]。来源：NCBI Datasets genome taxon report。
 
 ---
 

@@ -110,8 +110,8 @@ graph LR
 
 ### 4. 待核实事项
 
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 寿命精确统计 [待确认]。
-- 染色体级参考组装与精确单倍染色体数目仍 `[待确认]`，当前参考组装 `GCA_001949185.1` 为高连续性 Scaffold 级。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 AnAge 数据集中没有 Ramazzottius varieornatus 的记录，因此没有可引用的寿命统计。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- NCBI 参考组装 GCA_001949185.1（Rvar_4.0）级别为 Scaffold，总长 55,828,384 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001949185.1/）。
 - `Ramazzottiidae` 与 `Dsup` 蛋白家族的精确起源地质年代同样 `[待确认]`。
 
 ---
@@ -428,7 +428,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 寿命精确统计 [待确认]。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 AnAge 数据集中没有 Ramazzottius varieornatus 的记录，因此没有可引用的寿命统计。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
     "染色体级参考组装与单倍染色体数目 [待确认]",
     "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
   ]

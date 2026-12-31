@@ -116,7 +116,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 安氏蜂鸟野生个体的最大寿命与世代时间精确统计值 `[待确认]`。
+- AnAge 记录的最大寿命为 8.5 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Calypte_anna）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
