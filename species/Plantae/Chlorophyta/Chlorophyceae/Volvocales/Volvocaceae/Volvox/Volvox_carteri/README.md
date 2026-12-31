@@ -21,9 +21,9 @@
 > **分类路径**：`Plantae > Chlorophyta > Chlorophyceae > Volvocales > Volvocaceae > Volvox > Volvox carteri`（OneZoom 节点 OTT `391120`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Chlorophyta / Chlorophyceae / Volvocales / Volvocaceae。NCBI 参考基因组记录属于 forma Volvox carteri f. nagariensis，TaxID 3068，不是物种 TaxID 3067。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Volvox_carteri.png/960px-Volvox_carteri.png" alt="团藻 Volvox carteri" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg/960px-Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg" alt="团藻 Volvox carteri" width="100%" />
 </p>
-<p align="center"><sub>团藻（Volvox carteri）。照片由 Aurora M. Nedelcu 提供，来自 Volvocales Information Project，经 PLoS Biology 文章转载。许可协议：CC BY 3.0。原图较小，这里使用原始文件。</sub></p>
+<p align="center"><sub>团藻（Volvox carteri）的绘图，图版题为 Merrillosphaera carteri，Commons 说明将其等同于 Volvox carteri。这是 Shaw 1922 年的图版，不是照片。作者：Walter Robert Shaw。许可协议：Public domain。原图 1925 × 3021 像素。</sub></p>
 
 ## 已核验配图
 
@@ -96,7 +96,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。
 - NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。
-- 主图分辨率较低，更清晰的本种实拍 `[待确认]`。
+- 原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。
 
 ---
@@ -113,7 +113,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
 
 ### 图片版权与署名
 
-- 主图：[File:Volvox_carteri.png](https://commons.wikimedia.org/wiki/File:Volvox_carteri.png)。团藻（Volvox carteri）。照片由 Aurora M. Nedelcu 提供，来自 Volvocales Information Project，经 PLoS Biology 文章转载。许可协议：CC BY 3.0。原图较小，这里使用原始文件。
+- 主图：[File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg](https://commons.wikimedia.org/wiki/File:Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg)。团藻（Volvox carteri）的绘图，图版题为 Merrillosphaera carteri，Commons 说明将其等同于 Volvox carteri。这是 Shaw 1922 年的图版，不是照片。作者：Walter Robert Shaw。许可协议：Public domain。原图 1925 × 3021 像素。
 
 ---
 
@@ -321,7 +321,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
     "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
-    "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
+    "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。"
   ]
 }

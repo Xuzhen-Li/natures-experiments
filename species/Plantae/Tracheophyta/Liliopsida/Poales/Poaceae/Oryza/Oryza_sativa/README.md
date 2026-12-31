@@ -97,7 +97,7 @@ graph LR
 ### 4. 待核实事项
 
 - 2005 年两篇基因组论文的基因数口径不同，不能互相替换。
-- NCBI 参考记录分类编号 39947 与物种 TaxID 4530 的关系 `[待确认]`。
+- NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，其物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。
 
 ---
@@ -321,7 +321,7 @@ graph LR
   ],
   "pending_notes": [
     "2005 年两篇基因组论文的基因数口径不同，不能互相替换。",
-    "NCBI 参考记录分类编号 39947 与物种 TaxID 4530 的关系 `[待确认]`。",
+    "NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，其物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。"
   ]
 }

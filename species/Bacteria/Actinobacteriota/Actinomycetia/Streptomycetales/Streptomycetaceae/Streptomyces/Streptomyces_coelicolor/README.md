@@ -97,7 +97,7 @@ A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 
 ### 4. 待核实事项
 
 - GBIF 将 Streptomyces coelicolor 作为 Streptomyces albidoflavus 的异名，这一处理与文献通用名的关系在本页注明，但仍标 `[待确认]` 以便后续统一。
-- 主图原图较小，960px 缩略图是否由原图放大，标 `[待确认]`。
+- 主图 File:Streptomyces coelicolor.jpg 原图为 437 × 616 像素，页面使用的 960px 地址是由这张原图放大的。Commons 上标明 Streptomyces coelicolor 的其他文件是蛋白结构图和基因组三联体图，不是培养物照片；另两张 gif 只有 250 × 250 像素。没有更大的、标明本种且许可可用的照片。
 - 几个数字都保留：2002 年论文的线性染色体为 8,667,507 bp；NCBI `GCF_008931305.1` 为 8,667,664 bp；NCBI `GCF_000203835.1` 为 9,054,847 bp。本页不把它们合并成一个数字。
 - TimeTree 的成对查询没有返回 Streptomyces coelicolor 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
@@ -315,7 +315,7 @@ A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 
   ],
   "pending_notes": [
     "GBIF 将 Streptomyces coelicolor 作为 Streptomyces albidoflavus 的异名，这一处理与文献通用名的关系在本页注明，但仍标 `[待确认]` 以便后续统一。",
-    "主图原图较小，960px 缩略图是否由原图放大，标 `[待确认]`。",
+    "主图 File:Streptomyces coelicolor.jpg 原图为 437 × 616 像素，页面使用的 960px 地址是由这张原图放大的。Commons 上标明 Streptomyces coelicolor 的其他文件是蛋白结构图和基因组三联体图，不是培养物照片；另两张 gif 只有 250 × 250 像素。没有更大的、标明本种且许可可用的照片。",
     "几个数字都保留：2002 年论文的线性染色体为 8,667,507 bp；NCBI `GCF_008931305.1` 为 8,667,664 bp；NCBI `GCF_000203835.1` 为 9,054,847 bp。本页不把它们合并成一个数字。",
     "TimeTree 的成对查询没有返回 Streptomyces coelicolor 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
