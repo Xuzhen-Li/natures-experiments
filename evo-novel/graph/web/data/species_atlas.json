@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T20:47:23Z",
+  "generated_at": "2026-12-31T21:20:04Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 124,
+  "species_count": 130,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -14133,6 +14133,217 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "strigamia-maritima",
+      "sci_name": "Strigamia maritima",
+      "display_species": "Strigamia maritima",
+      "common_zh": "Strigamia maritima",
+      "common_en": "Strigamia maritima",
+      "kingdom_or_clade": "Animalia / Arthropoda / Chilopoda / Geophilomorpha / Linotaeniidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 126957,
+      "oz_ott": 274999,
+      "oz_name": "Strigamia maritima",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 274999（ozid -1174912）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "多足类蜈蚣；独立于昆虫适应陆地生活",
+      "documentary_story": "Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "strigamia-maritima-trait",
+          "name_zh": "多足类蜈蚣；独立于昆虫适应陆地生活",
+          "name_en": "Strigamia maritima",
+          "description_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身体分节，具有许多带足的体节；没有视觉。[S1]",
+        "physiology_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_000239455.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 176210797,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strigamia maritima，级别 Scaffold，总长 176,210,797 bp，该记录没有给出染色体数。[S3] 2014 年发表了对该种基因组的分析，这是当时第一个多足类基因组。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strigamia maritima，级别 Scaffold，总长 176,210,797 bp，该记录没有给出染色体数。[S3] 2014 年发表了对该种基因组的分析，这是当时第一个多足类基因组。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/126957/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "黑腹果蝇属于昆虫，代表另一条进入陆地生活的节肢动物谱系。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "黑腹果蝇属于昆虫，代表另一条进入陆地生活的节肢动物谱系。",
+          "why_close_zh": "黑腹果蝇属于昆虫，代表另一条进入陆地生活的节肢动物谱系。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Branchiostoma floridae",
+          "common_zh": "佛罗里达文昌鱼",
+          "oz_ott": 176532,
+          "oz_name": "Branchiostoma floridae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "佛罗里达文昌鱼与该种之间保留了大规模同线性，可用于比较祖先连锁群。[S1]",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "佛罗里达文昌鱼与该种之间保留了大规模同线性，可用于比较祖先连锁群。[S1]",
+          "independence_zh": "佛罗里达文昌鱼与该种之间保留了大规模同线性，可用于比较祖先连锁群。[S1]"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "strigamia-maritima-solved",
+          "title_zh": "独立适应陆地生活的多足类动物",
+          "genes_or_pathways": [
+            "Dscam",
+            "eve1",
+            "Delta"
+          ],
+          "summary_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1371/journal.pbio.1002005",
+          "source_id": "S1",
+          "verbatim_quote": "The insect olfactory receptor gene family is absent from S. maritima, and olfaction in air is likely effected by expansion of other receptor gene families."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "strigamia-maritima-open",
+          "question_zh": "哪些受体具体负责该种在空气中的嗅觉，以及这些受体何时在多足类谱系中扩张，仍需进一步验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 505714,
+          "convergent_ott": 176532,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Chipman AD, Ferrier DE, Brena C, et al. (2014). The first myriapod genome sequence reveals conservative arthropod gene content and genome organisation in the centipede Strigamia maritima. PLoS biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.1002005"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Brena C, Akam M (2013). An analysis of segmentation dynamics throughout embryogenesis in the centipede Strigamia maritima. BMC biology.",
+          "url": "https://doi.org/10.1186/1741-7007-11-112"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 126957",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/126957/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2232987",
+          "url": "https://www.gbif.org/species/2232987"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2232987/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Chilopoda",
+        "Geophilomorpha",
+        "Linotaeniidae",
+        "Strigamia",
+        "Strigamia_maritima"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "drosophila-melanogaster",
       "sci_name": "Drosophila melanogaster",
       "display_species": "Drosophila melanogaster",
@@ -16875,6 +17086,222 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "aurelia-aurita",
+      "sci_name": "Aurelia aurita",
+      "display_species": "Aurelia aurita",
+      "common_zh": "海月水母",
+      "common_en": "Aurelia aurita",
+      "kingdom_or_clade": "Animalia / Cnidaria / Scyphozoa / Semaeostomeae / Ulmaridae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6145,
+      "oz_ott": 404481,
+      "oz_name": "Aurelia aurita",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 404481（ozid -815824）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "钵水母；季节性温度变化诱导水螅体转变为水母",
+      "documentary_story": "海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "固着的水螅体进行无性繁殖，成熟水母体进行有性生殖。[S1][S2]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "aurelia-aurita-trait",
+          "name_zh": "钵水母；季节性温度变化诱导水螅体转变为水母",
+          "name_en": "Aurelia aurita",
+          "description_zh": "视黄酸信号与响应温度变化的分泌蛋白共同调控水螅体向水母体的转变。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "生活周期包括浮浪幼虫、水螅体、横裂体、碟状幼体和成熟水母。[S2]",
+        "physiology_zh": "视黄酸信号与响应温度变化的分泌蛋白共同调控水螅体向水母体的转变。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_004194415.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 376932402,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurelia aurita，级别 Scaffold，总长 376,932,402 bp，该记录没有给出染色体数。[S3] 2015 年研究从头组装了红海 Aurelia 品系的转录组，用于分析生活周期。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurelia aurita，级别 Scaffold，总长 376,932,402 bp，该记录没有给出染色体数。[S3] 2015 年研究从头组装了红海 Aurelia 品系的转录组，用于分析生活周期。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6145/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Nematostella vectensis",
+          "common_zh": "星状海葵",
+          "oz_ott": 938118,
+          "oz_name": "Nematostella vectensis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为刺胞动物，星状海葵属于珊瑚纲，可用于比较不同刺胞动物的发育。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为刺胞动物，星状海葵属于珊瑚纲，可用于比较不同刺胞动物的发育。",
+          "why_close_zh": "同为刺胞动物，星状海葵属于珊瑚纲，可用于比较不同刺胞动物的发育。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "昆虫的发育也包含变态过程，可用于比较不同动物谱系的生活史转换。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "昆虫的发育也包含变态过程，可用于比较不同动物谱系的生活史转换。",
+          "independence_zh": "昆虫的发育也包含变态过程，可用于比较不同动物谱系的生活史转换。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "aurelia-aurita-solved",
+          "title_zh": "从固着的水螅体到自由游动的水母",
+          "genes_or_pathways": [
+            "Wnt",
+            "CL390"
+          ],
+          "summary_zh": "视黄酸信号与响应温度变化的分泌蛋白共同调控水螅体向水母体的转变。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2013.12.003",
+          "source_id": "S1",
+          "verbatim_quote": "We show in the moon jelly Aurelia aurita that the molecular machinery controlling transition of the sessile polyp into a free-swimming jellyfish consists of two parts."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "aurelia-aurita-open",
+          "question_zh": "不同地区的 Aurelia 种群是否使用相同的温度响应机制，仍需进一步比较。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 938118,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Fuchs B, Wang W, Graspeuntner S, et al. (2014). Regulation of polyp-to-jellyfish transition in Aurelia aurita. Current biology : CB.",
+          "url": "https://doi.org/10.1016/j.cub.2013.12.003"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Brekhman V, Malik A, Haas B, Sher N, Lotan T (2015). Transcriptome profiling of the dynamic life cycle of the scypohozoan jellyfish Aurelia aurita. BMC genomics.",
+          "url": "https://doi.org/10.1186/s12864-015-1320-z"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6145",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6145/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2264442",
+          "url": "https://www.gbif.org/species/2264442"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q26864: Aurelia aurita",
+          "url": "https://www.wikidata.org/wiki/Q26864"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2264442/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Scyphozoa",
+        "Semaeostomeae",
+        "Ulmaridae",
+        "Aurelia",
+        "Aurelia_aurita"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "mnemiopsis-leidyi",
       "sci_name": "Mnemiopsis leidyi",
       "display_species": "Mnemiopsis leidyi",
@@ -17949,6 +18376,226 @@
         "Crassostrea_gigas"
       ],
       "github_doc_path": "species/Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "arctica-islandica",
+      "sci_name": "Arctica islandica",
+      "display_species": "Arctica islandica",
+      "common_zh": "北极蛤",
+      "common_en": "Arctica islandica",
+      "kingdom_or_clade": "Animalia / Mollusca / Bivalvia / Venerida / Arcticidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 59239,
+      "oz_ott": 1023549,
+      "oz_name": "Arctica islandica",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1023549（ozid -983383）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋沉积物",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "寿命可超过 400 年的海洋双壳类；耐受低氧",
+      "documentary_story": "北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "arctica-islandica-trait",
+          "name_zh": "寿命可超过 400 年的海洋双壳类；耐受低氧",
+          "name_en": "Arctica islandica",
+          "description_zh": "与寿命较短的硬壳蛤相比，北极蛤产生的活性氧较少，并能更有效地抵抗氧化应激引起的细胞死亡。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity",
+            "hypoxia_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "海洋双壳类，可埋入沉积物，并长时间耐受低氧和无氧环境。[S2]",
+        "physiology_zh": "与寿命较短的硬壳蛤相比，北极蛤产生的活性氧较少，并能更有效地抵抗氧化应激引起的细胞死亡。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_060511605.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1721918861,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arctica islandica，级别 Chromosome，总长 1,721,918,861 bp，记录的染色体数为 19。[S3] 2012 年研究建立了北极蛤转录组，用于分析低氧和应激相关基因。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 19,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arctica islandica，级别 Chromosome，总长 1,721,918,861 bp，记录的染色体数为 19。[S3] 2012 年研究建立了北极蛤转录组，用于分析低氧和应激相关基因。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/59239/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Crassostrea gigas",
+          "common_zh": "长牡蛎",
+          "oz_ott": 987409,
+          "oz_name": "Crassostrea gigas",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为海洋双壳类，可用于比较贝类的寿命和环境耐受。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为海洋双壳类，可用于比较贝类的寿命和环境耐受。",
+          "why_close_zh": "同为海洋双壳类，可用于比较贝类的寿命和环境耐受。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "远缘的长寿哺乳动物，可用于比较不同动物维持长寿的机制。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "远缘的长寿哺乳动物，可用于比较不同动物维持长寿的机制。",
+          "independence_zh": "远缘的长寿哺乳动物，可用于比较不同动物维持长寿的机制。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "arctica-islandica-solved",
+          "title_zh": "长寿、氧化应激与低氧耐受",
+          "genes_or_pathways": [
+            "HIF-α",
+            "SOD",
+            "Catalase"
+          ],
+          "summary_zh": "与寿命较短的硬壳蛤相比，北极蛤产生的活性氧较少，并能更有效地抵抗氧化应激引起的细胞死亡。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1093/gerona/glr044",
+          "source_id": "S1",
+          "verbatim_quote": "Our data support the premise that extreme longevity in A islandica is associated with an attenuated cellular reactive oxygen species production."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "arctica-islandica-open",
+          "question_zh": "不同种群之间的寿命差异有多少取决于遗传因素，又有多少取决于环境条件，本页引用的研究没有分开测定。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 987409,
+          "convergent_ott": 1048195,
+          "problem_tags": [
+            "longevity",
+            "hypoxia_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "longevity",
+        "hypoxia_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ungvari Z, Ridgway I, Philipp EE, et al. (2011). Extreme longevity is associated with increased resistance to oxidative stress in Arctica islandica, the longest-living non-colonial animal. The journals of gerontology. Series A, Biological sciences and medical sciences.",
+          "url": "https://doi.org/10.1093/gerona/glr044"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Philipp EE, Wessels W, Gruber H, et al. (2012). Gene expression and physiological changes of different populations of the long-lived bivalve Arctica islandica under low oxygen conditions. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0044621"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 59239",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/59239/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5189341",
+          "url": "https://www.gbif.org/species/5189341"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q856177: Arctica islandica",
+          "url": "https://www.wikidata.org/wiki/Q856177"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5189341/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Bivalvia",
+        "Venerida",
+        "Arcticidae",
+        "Arctica",
+        "Arctica_islandica"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23217,6 +23864,222 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "thermotoga-maritima",
+      "sci_name": "Thermotoga maritima",
+      "display_species": "Thermotoga maritima",
+      "common_zh": "海栖热袍菌",
+      "common_en": "Thermotoga maritima",
+      "kingdom_or_clade": "Bacteria / Thermotogota / Thermotogae / Thermotogales / Thermotogaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 2336,
+      "oz_ott": 1044370,
+      "oz_name": "Thermotoga maritima",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1044370（ozid -2864）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "高温环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "高温厌氧发酵细菌；许多基因与古菌基因相似",
+      "documentary_story": "海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "厌氧发酵，具有多条降解糖和植物多糖的途径。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "thermotoga-maritima-trait",
+          "name_zh": "高温厌氧发酵细菌；许多基因与古菌基因相似",
+          "name_en": "Thermotoga maritima",
+          "description_zh": "基因组证据支持嗜热细菌与古菌之间发生过水平基因转移。[S1] Rnf 复合体能够建立钠离子梯度，供 ATP 合酶合成 ATP。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "厌氧、发酵的嗜热细菌。[S2]",
+        "physiology_zh": "基因组证据支持嗜热细菌与古菌之间发生过水平基因转移。[S1] Rnf 复合体能够建立钠离子梯度，供 ATP 合酶合成 ATP。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000230655.2",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1869644,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000230655.2`，记录名为 Thermotoga maritima MSB8，级别 Complete Genome，总长 1,869,644 bp，记录的染色体数为 1。[S3] 1999 年报道的基因组为 1,860,725 bp，与当前 NCBI 组装的大小不同。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000230655.2`，记录名为 Thermotoga maritima MSB8，级别 Complete Genome，总长 1,869,644 bp，记录的染色体数为 1。[S3] 1999 年报道的基因组为 1,860,725 bp，与当前 NCBI 组装的大小不同。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2336/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种细菌，属于不同的细菌门，可用于比较不同细菌谱系的代谢。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种细菌，属于不同的细菌门，可用于比较不同细菌谱系的代谢。",
+          "why_close_zh": "另一种细菌，属于不同的细菌门，可用于比较不同细菌谱系的代谢。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Thermoplasma acidophilum",
+          "common_zh": "Thermoplasma acidophilum",
+          "oz_ott": 891210,
+          "oz_name": "Thermoplasma acidophilum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "极端环境中的古菌，其基因组也显示了与生活在同一环境中的其他古菌之间的水平基因转移。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "极端环境中的古菌，其基因组也显示了与生活在同一环境中的其他古菌之间的水平基因转移。",
+          "independence_zh": "极端环境中的古菌，其基因组也显示了与生活在同一环境中的其他古菌之间的水平基因转移。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "thermotoga-maritima-solved",
+          "title_zh": "嗜热细菌与古菌之间的基因交流",
+          "genes_or_pathways": [
+            "Rnf"
+          ],
+          "summary_zh": "基因组证据支持嗜热细菌与古菌之间发生过水平基因转移。[S1] Rnf 复合体能够建立钠离子梯度，供 ATP 合酶合成 ATP。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/20601",
+          "source_id": "S1",
+          "verbatim_quote": "Conservation of gene order between T. maritima and Archaea in many of the clustered regions suggests that lateral gene transfer may have occurred between thermophilic Eubacteria and Archaea."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "thermotoga-maritima-open",
+          "question_zh": "获得的古菌样基因中，哪些对适应高温环境最为重要，需要分别进行功能验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 891210,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Nelson KE, Clayton RA, Gill SR, et al. (1999). Evidence for lateral gene transfer between Archaea and bacteria from genome sequence of Thermotoga maritima. Nature.",
+          "url": "https://doi.org/10.1038/20601"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Kuhns M, Trifunović D, Huber H, Müller V (2020). The Rnf complex is a Na+ coupled respiratory enzyme in a fermenting bacterium, Thermotoga maritima. Communications biology.",
+          "url": "https://doi.org/10.1038/s42003-020-01158-y"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2336",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2336/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3228949",
+          "url": "https://www.gbif.org/species/3228949"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q7783261: Thermotoga maritima",
+          "url": "https://www.wikidata.org/wiki/Q7783261"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228949/iucnRedListCategory）。",
+        "本种实拍照片尚未找到可核实的文件。[待确认] 本页上方使用已核验的论文代谢模型图。"
+      ],
+      "source_file": "species/Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Thermotogota",
+        "Thermotogae",
+        "Thermotogales",
+        "Thermotogaceae",
+        "Thermotoga",
+        "Thermotoga_maritima"
+      ],
+      "github_doc_path": "species/Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "paulinella-chromatophora",
       "sci_name": "Paulinella chromatophora",
       "display_species": "Paulinella chromatophora",
@@ -23767,6 +24630,216 @@
         "Tetrahymena_thermophila"
       ],
       "github_doc_path": "species/Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "guillardia-theta",
+      "sci_name": "Guillardia theta",
+      "display_species": "Guillardia theta",
+      "common_zh": "Guillardia theta",
+      "common_en": "Guillardia theta",
+      "kingdom_or_clade": "Chromista / Cryptophyta / Cryptophyceae / Pyrenomonadales / Geminigeraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 55529,
+      "oz_ott": 5247740,
+      "oz_name": "Guillardia theta",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 5247740（ozid -112542）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "水生环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "隐藻；保留内共生体缩小的细胞核",
+      "documentary_story": "Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "光合藻类。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "guillardia-theta-trait",
+          "name_zh": "隐藻；保留内共生体缩小的细胞核",
+          "name_en": "Guillardia theta",
+          "description_zh": "质体和类核体不再向细胞核转移基因，因此类核体仍保留少量必需基因。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "具有次级质体，并保留内共生体的类核体。[S1]",
+        "physiology_zh": "质体和类核体不再向细胞核转移基因，因此类核体仍保留少量必需基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000315625.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 87145349,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guillardia theta CCMP2712，级别 Scaffold，总长 87,145,349 bp，该记录没有给出染色体数。[S3] 2012 年报道的核基因组含有超过 21,000 个蛋白质基因。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guillardia theta CCMP2712，级别 Scaffold，总长 87,145,349 bp，该记录没有给出染色体数。[S3] 2012 年报道的核基因组含有超过 21,000 个蛋白质基因。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/55529/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Paulinella chromatophora",
+          "common_zh": "着色泡林虫",
+          "oz_ott": 247676,
+          "oz_name": "Paulinella chromatophora",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种通过内共生获得光合能力的生物，可作为比较内共生体与宿主整合的参照。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种通过内共生获得光合能力的生物，可作为比较内共生体与宿主整合的参照。",
+          "why_close_zh": "另一种通过内共生获得光合能力的生物，可作为比较内共生体与宿主整合的参照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Cyanidioschyzon merolae",
+          "common_zh": "温泉红藻",
+          "oz_ott": 85503,
+          "oz_name": "Cyanidioschyzon merolae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "红藻具有原始质体，可用于比较原始质体和次级质体。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "红藻具有原始质体，可用于比较原始质体和次级质体。",
+          "independence_zh": "红藻具有原始质体，可用于比较原始质体和次级质体。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "guillardia-theta-solved",
+          "title_zh": "次级内共生留下的类核体",
+          "genes_or_pathways": [],
+          "summary_zh": "质体和类核体不再向细胞核转移基因，因此类核体仍保留少量必需基因。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature11681",
+          "source_id": "S1",
+          "verbatim_quote": "Mitochondrion-to-nucleus gene transfer still occurs in both organisms but plastid-to-nucleus and nucleomorph-to-nucleus transfers do not, which explains why a small residue of essential genes remains locked in each nucleomorph."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "guillardia-theta-open",
+          "question_zh": "宿主细胞核与类核体之间如何协调基因表达和细胞分裂，仍是值得研究的问题。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 247676,
+          "convergent_ott": 85503,
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "genome_reduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Curtis BA, Tanifuji G, Burki F, et al. (2012). Algal genomes reveal evolutionary mosaicism and the fate of nucleomorphs. Nature.",
+          "url": "https://doi.org/10.1038/nature11681"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Cheregi O, Kotabová E, Prášil O, et al. (2015). Presence of state transitions in the cryptophyte alga Guillardia theta. Journal of experimental botany.",
+          "url": "https://doi.org/10.1093/jxb/erv362"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 55529",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/55529/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3202534",
+          "url": "https://www.gbif.org/species/3202534"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3202534/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Cryptophyta",
+        "Cryptophyceae",
+        "Pyrenomonadales",
+        "Geminigeraceae",
+        "Guillardia",
+        "Guillardia_theta"
+      ],
+      "github_doc_path": "species/Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -25951,6 +27024,224 @@
         "Podospora_anserina"
       ],
       "github_doc_path": "species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "puccinia-graminis",
+      "sci_name": "Puccinia graminis",
+      "display_species": "Puccinia graminis",
+      "common_zh": "禾柄锈菌",
+      "common_en": "Puccinia graminis",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Pucciniomycetes / Pucciniales / Pucciniaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Puccinia graminis f. sp. tritici"
+      ],
+      "ncbi_taxid": 5297,
+      "oz_ott": 665704,
+      "oz_name": "Puccinia graminis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 665704（ozid -559912）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "TimeTree 查询 Puccinia graminis 与 Ustilago maydis 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "小麦等宿主植物",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "引起小麦秆锈病的双核真菌；可通过核交换产生新谱系",
+      "documentary_story": "禾柄锈菌的小麦专化型引起小麦秆锈病。2019 年的基因组研究表明，Ug99 谱系可能通过双核真菌之间的体细胞杂交和核交换形成。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `665704`），叶节点不带年代。[S4] TimeTree 查询 Puccinia graminis 与 Ustilago maydis 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "植物病原真菌。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "puccinia-graminis-trait",
+          "name_zh": "引起小麦秆锈病的双核真菌；可通过核交换产生新谱系",
+          "name_en": "Puccinia graminis",
+          "description_zh": "体细胞杂交和核交换可能产生了 Ug99 谱系。[S1] AvrSr35 与宿主 Sr35 相互作用，触发免疫反应。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "双核真菌，细胞中含有两个不同的单倍体细胞核；小麦专化型感染小麦并引起秆锈病。[S1]",
+        "physiology_zh": "体细胞杂交和核交换可能产生了 Ug99 谱系。[S1] AvrSr35 与宿主 Sr35 相互作用，触发免疫反应。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000149925.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 88644628,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000149925.1`，记录名为 Puccinia graminis f. sp. tritici CRL 75-36-700-3，级别 Scaffold，总长 88,644,628 bp，该记录没有给出染色体数。[S3] 2019 年研究通过分辨单倍型的基因组组装和 DNA 邻近性分析追溯 Ug99 的来源。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000149925.1`，记录名为 Puccinia graminis f. sp. tritici CRL 75-36-700-3，级别 Scaffold，总长 88,644,628 bp，该记录没有给出染色体数。[S3] 2019 年研究通过分辨单倍型的基因组组装和 DNA 邻近性分析追溯 Ug99 的来源。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5297/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ustilago maydis",
+          "common_zh": "玉米黑粉菌",
+          "oz_ott": 285447,
+          "oz_name": "Ustilago maydis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为担子菌门的活体营养植物病原真菌，属于不同的纲，可用于比较寄生方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为担子菌门的活体营养植物病原真菌，属于不同的纲，可用于比较寄生方式。",
+          "why_close_zh": "同为担子菌门的活体营养植物病原真菌，属于不同的纲，可用于比较寄生方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Phytophthora infestans",
+          "common_zh": "致病疫霉",
+          "oz_ott": 775725,
+          "oz_name": "Phytophthora infestans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "形态类似真菌的卵菌，也通过分泌效应因子与植物宿主相互作用。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "形态类似真菌的卵菌，也通过分泌效应因子与植物宿主相互作用。",
+          "independence_zh": "形态类似真菌的卵菌，也通过分泌效应因子与植物宿主相互作用。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "puccinia-graminis-solved",
+          "title_zh": "交换细胞核形成的小麦秆锈菌谱系",
+          "genes_or_pathways": [
+            "AvrSr35",
+            "AvrSr50"
+          ],
+          "summary_zh": "体细胞杂交和核交换可能产生了 Ug99 谱系。[S1] AvrSr35 与宿主 Sr35 相互作用，触发免疫反应。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/s41467-019-12927-7",
+          "source_id": "S1",
+          "verbatim_quote": "Here, we provide genomics-based evidence supporting that Ug99 arose by somatic hybridisation and nuclear exchange between dikaryons."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "puccinia-graminis-open",
+          "question_zh": "自然条件下双核真菌之间的核交换有多频繁，以及其他锈菌谱系是否以同样方式形成，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 285447,
+          "convergent_ott": 775725,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Li F, Upadhyaya NM, Sperschneider J, et al. (2019). Emergence of the Ug99 lineage of the wheat stem rust pathogen through somatic hybridisation. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-019-12927-7"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Salcedo A, Rutter W, Wang S, et al. (2017). Variation in the AvrSr35 gene determines Sr35 resistance against wheat stem rust race Ug99. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.aao7294"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5297",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5297/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2514501",
+          "url": "https://www.gbif.org/species/2514501"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q1342327: Puccinia graminis",
+          "url": "https://www.wikidata.org/wiki/Q1342327"
+        }
+      ],
+      "pending_notes": [
+        "TimeTree 查询 Puccinia graminis 与 Ustilago maydis 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2514501/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/Puccinia/Puccinia_graminis/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Pucciniomycetes",
+        "Pucciniales",
+        "Pucciniaceae",
+        "Puccinia",
+        "Puccinia_graminis"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/Puccinia/Puccinia_graminis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -33453,6 +34744,7 @@
     "906301": "vicugna-pacos",
     "630161": "hippocampus-erectus",
     "59086": "daphnia-pulex",
+    "274999": "strigamia-maritima",
     "505714": "drosophila-melanogaster",
     "511973": "limulus-polyphemus",
     "1027439": "lingula-anatina",
@@ -33466,11 +34758,13 @@
     "938118": "nematostella-vectensis",
     "35793": "hydractinia-symbiolongicarpus",
     "111442": "hydra-vulgaris",
+    "404481": "aurelia-aurita",
     "161877": "mnemiopsis-leidyi",
     "887212": "holothuria-glaberrima",
     "721060": "apostichopus-japonicus",
     "570370": "saccoglossus-kowalevskii",
     "987409": "crassostrea-gigas",
+    "1023549": "arctica-islandica",
     "528814": "euprymna-scolopes",
     "51009": "aplysia-californica",
     "1096310": "potamopyrgus-antipodarum",
@@ -33494,8 +34788,10 @@
     "351447": "myxococcus-xanthus",
     "756477": "escherichia-coli",
     "79581": "aliivibrio-fischeri",
+    "1044370": "thermotoga-maritima",
     "247676": "paulinella-chromatophora",
     "180195": "tetrahymena-thermophila",
+    "5247740": "guillardia-theta",
     "695761": "emiliania-huxleyi",
     "201128": "plasmodium-falciparum",
     "252145": "toxoplasma-gondii",
@@ -33506,6 +34802,7 @@
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
+    "665704": "puccinia-graminis",
     "48333": "cryptococcus-neoformans",
     "285447": "ustilago-maydis",
     "708156": "spizellomyces-punctatus",
@@ -33691,6 +34988,10 @@
     "Daphnia_pulex": "daphnia-pulex",
     "Daphnia-pulex": "daphnia-pulex",
     "daphnia_pulex": "daphnia-pulex",
+    "strigamia-maritima": "strigamia-maritima",
+    "Strigamia_maritima": "strigamia-maritima",
+    "Strigamia-maritima": "strigamia-maritima",
+    "strigamia_maritima": "strigamia-maritima",
     "drosophila-melanogaster": "drosophila-melanogaster",
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
@@ -33743,6 +35044,10 @@
     "Hydra_vulgaris": "hydra-vulgaris",
     "Hydra-vulgaris": "hydra-vulgaris",
     "hydra_vulgaris": "hydra-vulgaris",
+    "aurelia-aurita": "aurelia-aurita",
+    "Aurelia_aurita": "aurelia-aurita",
+    "Aurelia-aurita": "aurelia-aurita",
+    "aurelia_aurita": "aurelia-aurita",
     "mnemiopsis-leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis_leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis-leidyi": "mnemiopsis-leidyi",
@@ -33763,6 +35068,10 @@
     "Crassostrea_gigas": "crassostrea-gigas",
     "Crassostrea-gigas": "crassostrea-gigas",
     "crassostrea_gigas": "crassostrea-gigas",
+    "arctica-islandica": "arctica-islandica",
+    "Arctica_islandica": "arctica-islandica",
+    "Arctica-islandica": "arctica-islandica",
+    "arctica_islandica": "arctica-islandica",
     "euprymna-scolopes": "euprymna-scolopes",
     "Euprymna_scolopes": "euprymna-scolopes",
     "Euprymna-scolopes": "euprymna-scolopes",
@@ -33855,6 +35164,10 @@
     "Aliivibrio_fischeri": "aliivibrio-fischeri",
     "Aliivibrio-fischeri": "aliivibrio-fischeri",
     "aliivibrio_fischeri": "aliivibrio-fischeri",
+    "thermotoga-maritima": "thermotoga-maritima",
+    "Thermotoga_maritima": "thermotoga-maritima",
+    "Thermotoga-maritima": "thermotoga-maritima",
+    "thermotoga_maritima": "thermotoga-maritima",
     "paulinella-chromatophora": "paulinella-chromatophora",
     "Paulinella_chromatophora": "paulinella-chromatophora",
     "Paulinella-chromatophora": "paulinella-chromatophora",
@@ -33863,6 +35176,10 @@
     "Tetrahymena_thermophila": "tetrahymena-thermophila",
     "Tetrahymena-thermophila": "tetrahymena-thermophila",
     "tetrahymena_thermophila": "tetrahymena-thermophila",
+    "guillardia-theta": "guillardia-theta",
+    "Guillardia_theta": "guillardia-theta",
+    "Guillardia-theta": "guillardia-theta",
+    "guillardia_theta": "guillardia-theta",
     "emiliania-huxleyi": "emiliania-huxleyi",
     "Emiliania_huxleyi": "emiliania-huxleyi",
     "Emiliania-huxleyi": "emiliania-huxleyi",
@@ -33903,6 +35220,10 @@
     "Podospora_anserina": "podospora-anserina",
     "Podospora-anserina": "podospora-anserina",
     "podospora_anserina": "podospora-anserina",
+    "puccinia-graminis": "puccinia-graminis",
+    "Puccinia_graminis": "puccinia-graminis",
+    "Puccinia-graminis": "puccinia-graminis",
+    "puccinia_graminis": "puccinia-graminis",
     "cryptococcus-neoformans": "cryptococcus-neoformans",
     "Cryptococcus_neoformans": "cryptococcus-neoformans",
     "Cryptococcus-neoformans": "cryptococcus-neoformans",
@@ -34208,6 +35529,7 @@
       "vicugna-pacos",
       "hippocampus-erectus",
       "daphnia-pulex",
+      "strigamia-maritima",
       "drosophila-melanogaster",
       "limulus-polyphemus",
       "lingula-anatina",
@@ -34221,11 +35543,13 @@
       "nematostella-vectensis",
       "hydractinia-symbiolongicarpus",
       "hydra-vulgaris",
+      "aurelia-aurita",
       "mnemiopsis-leidyi",
       "holothuria-glaberrima",
       "apostichopus-japonicus",
       "saccoglossus-kowalevskii",
       "crassostrea-gigas",
+      "arctica-islandica",
       "euprymna-scolopes",
       "aplysia-californica",
       "potamopyrgus-antipodarum",
@@ -34249,8 +35573,10 @@
       "myxococcus-xanthus",
       "escherichia-coli",
       "aliivibrio-fischeri",
+      "thermotoga-maritima",
       "paulinella-chromatophora",
       "tetrahymena-thermophila",
+      "guillardia-theta",
       "emiliania-huxleyi",
       "plasmodium-falciparum",
       "toxoplasma-gondii",
@@ -34261,6 +35587,7 @@
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
+      "puccinia-graminis",
       "cryptococcus-neoformans",
       "ustilago-maydis",
       "spizellomyces-punctatus",

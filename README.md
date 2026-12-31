@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-124%20科%20124%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-130%20科%20130%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 57 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 25 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 10 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 8 科、古菌界 `Archaea` 6 科、`Chromista` 8 科和 `Protozoa` 10 科，共 124 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 60 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 25 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 11 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 9 科、古菌界 `Archaea` 6 科、`Chromista` 9 科和 `Protozoa` 10 科，共 130 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 124 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 130 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（124 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（130 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -966,6 +966,48 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/21_Underwater_world_-_jellyfish_in_Valencia_Aquarium%2C_Spain_-_moon_jellyfish_%28Aurelia_aurita%29.jpg/960px-21_Underwater_world_-_jellyfish_in_Valencia_Aquarium%2C_Spain_-_moon_jellyfish_%28Aurelia_aurita%29.jpg" alt="海月水母 Aurelia aurita" width="100%" />
+      <p><strong>海月水母 <em>Aurelia aurita</em></strong> · <code>Scyphozoa · Ulmaridae</code> · <code>已解经典</code></p>
+      <p>钵水母；季节性温度变化诱导水螅体转变为水母。</p>
+      <p><a href="species/Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aurelia-aurita">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Arctica_islandica_valves.jpg/960px-Arctica_islandica_valves.jpg" alt="北极蛤 Arctica islandica" width="100%" />
+      <p><strong>北极蛤 <em>Arctica islandica</em></strong> · <code>Bivalvia · Arcticidae</code> · <code>已解经典</code></p>
+      <p>寿命可超过 400 年的海洋双壳类；耐受低氧。</p>
+      <p><a href="species/Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=arctica-islandica">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="figures/verified_20270101_wave13c/PMC7414866_fig10.jpg" alt="海栖热袍菌的葡萄糖代谢模型" width="100%" />
+      <p><strong>海栖热袍菌 <em>Thermotoga maritima</em></strong> · <code>Thermotogae · Thermotogaceae</code> · <code>已解经典</code></p>
+      <p>高温厌氧发酵细菌；许多基因与古菌基因相似。</p>
+      <p><a href="species/Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thermotoga-maritima">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/41598_2017_2668_Fig2d_HTML.jpg" alt="Guillardia theta" width="100%" />
+      <p><strong>Guillardia theta <em>Guillardia theta</em></strong> · <code>Cryptophyceae · Geminigeraceae</code> · <code>已解经典</code></p>
+      <p>隐藻；保留内共生体缩小的细胞核。</p>
+      <p><a href="species/Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=guillardia-theta">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Puccinia_graminis_106744000.jpg/960px-Puccinia_graminis_106744000.jpg" alt="禾柄锈菌 Puccinia graminis" width="100%" />
+      <p><strong>禾柄锈菌 <em>Puccinia graminis</em></strong> · <code>Pucciniomycetes · Pucciniaceae</code> · <code>已解经典</code></p>
+      <p>引起小麦秆锈病的双核真菌；可通过核交换产生新谱系。</p>
+      <p><a href="species/Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/Puccinia/Puccinia_graminis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=puccinia-graminis">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Strigamia_maritima_male.jpg/960px-Strigamia_maritima_male.jpg" alt="Strigamia maritima" width="100%" />
+      <p><strong>Strigamia maritima <em>Strigamia maritima</em></strong> · <code>Chilopoda · Linotaeniidae</code> · <code>已解经典</code></p>
+      <p>多足类蜈蚣；独立于昆虫适应陆地生活。</p>
+      <p><a href="species/Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strigamia-maritima">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -982,7 +1024,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 57 科）
+├── Animalia（动物界 · 60 科）
 │   ├── Annelida
 │   │   └── Polychaeta
 │   │       └── Sabellida
@@ -995,6 +1037,11 @@ species/
 │   │   │       └── Daphniidae
 │   │   │           └── Daphnia
 │   │   │               └── Daphnia_pulex（蚤状溞）
+│   │   ├── Chilopoda
+│   │   │   └── Geophilomorpha
+│   │   │       └── Linotaeniidae
+│   │   │           └── Strigamia
+│   │   │               └── Strigamia_maritima
 │   │   ├── Insecta
 │   │   │   ├── Diptera
 │   │   │   │   └── Drosophilidae
@@ -1150,17 +1197,22 @@ species/
 │   │   │       └── Edwardsiidae
 │   │   │           └── Nematostella
 │   │   │               └── Nematostella_vectensis（星状海葵）
-│   │   └── Hydrozoa
-│   │       └── Anthoathecata
-│   │           ├── Hydractiniidae
-│   │           │   └── Hydractinia
-│   │           │       └── Hydractinia_symbiolongicarpus（共生水螅）
-│   │           ├── Hydridae
-│   │           │   └── Hydra
-│   │           │       └── Hydra_vulgaris（普通水螅）
-│   │           └── Oceaniidae
-│   │               └── Turritopsis
-│   │                   └── Turritopsis_dohrnii（灯塔水母）
+│   │   ├── Hydrozoa
+│   │   │   └── Anthoathecata
+│   │   │       ├── Hydractiniidae
+│   │   │       │   └── Hydractinia
+│   │   │       │       └── Hydractinia_symbiolongicarpus（共生水螅）
+│   │   │       ├── Hydridae
+│   │   │       │   └── Hydra
+│   │   │       │       └── Hydra_vulgaris（普通水螅）
+│   │   │       └── Oceaniidae
+│   │   │           └── Turritopsis
+│   │   │               └── Turritopsis_dohrnii（灯塔水母）
+│   │   └── Scyphozoa
+│   │       └── Semaeostomeae
+│   │           └── Ulmaridae
+│   │               └── Aurelia
+│   │                   └── Aurelia_aurita（海月水母）
 │   ├── Ctenophora
 │   │   └── Tentaculata
 │   │       └── Lobata
@@ -1190,10 +1242,14 @@ species/
 │   │                   └── Saccoglossus_kowalevskii
 │   ├── Mollusca
 │   │   ├── Bivalvia
-│   │   │   └── Ostreida
-│   │   │       └── Ostreidae
-│   │   │           └── Crassostrea
-│   │   │               └── Crassostrea_gigas（长牡蛎）
+│   │   │   ├── Ostreida
+│   │   │   │   └── Ostreidae
+│   │   │   │       └── Crassostrea
+│   │   │   │           └── Crassostrea_gigas（长牡蛎）
+│   │   │   └── Venerida
+│   │   │       └── Arcticidae
+│   │   │           └── Arctica
+│   │   │               └── Arctica_islandica（北极蛤）
 │   │   ├── Cephalopoda
 │   │   │   ├── Octopoda
 │   │   │   │   └── Octopodidae
@@ -1294,7 +1350,7 @@ species/
 │               └── Sulfolobaceae
 │                   └── Sulfolobus
 │                       └── Sulfolobus_acidocaldarius（嗜酸热硫化叶菌）
-├── Bacteria（细菌界 · 8 科）
+├── Bacteria（细菌界 · 9 科）
 │   ├── Actinobacteriota
 │   │   └── Actinomycetia
 │   │       └── Streptomycetales
@@ -1331,16 +1387,22 @@ species/
 │   │           └── Myxococcaceae
 │   │               └── Myxococcus
 │   │                   └── Myxococcus_xanthus（黄色粘球菌）
-│   └── Proteobacteria
-│       └── Gammaproteobacteria
-│           └── Enterobacterales
-│               ├── Enterobacteriaceae
-│               │   └── Escherichia
-│               │       └── Escherichia_coli（大肠杆菌）
-│               └── Vibrionaceae
-│                   └── Aliivibrio
-│                       └── Aliivibrio_fischeri（费氏弧菌）
-├── Chromista（8 科）
+│   ├── Proteobacteria
+│   │   └── Gammaproteobacteria
+│   │       └── Enterobacterales
+│   │           ├── Enterobacteriaceae
+│   │           │   └── Escherichia
+│   │           │       └── Escherichia_coli（大肠杆菌）
+│   │           └── Vibrionaceae
+│   │               └── Aliivibrio
+│   │                   └── Aliivibrio_fischeri（费氏弧菌）
+│   └── Thermotogota
+│       └── Thermotogae
+│           └── Thermotogales
+│               └── Thermotogaceae
+│                   └── Thermotoga
+│                       └── Thermotoga_maritima（海栖热袍菌）
+├── Chromista（9 科）
 │   ├── Cercozoa
 │   │   └── Imbricatea
 │   │       └── Euglyphida
@@ -1353,6 +1415,12 @@ species/
 │   │           └── Tetrahymenidae
 │   │               └── Tetrahymena
 │   │                   └── Tetrahymena_thermophila（嗜热四膜虫）
+│   ├── Cryptophyta
+│   │   └── Cryptophyceae
+│   │       └── Pyrenomonadales
+│   │           └── Geminigeraceae
+│   │               └── Guillardia
+│   │                   └── Guillardia_theta
 │   ├── Haptophyta
 │   │   └── Prymnesiophyceae
 │   │       └── Isochrysidales
@@ -1387,7 +1455,7 @@ species/
 │               └── Peronosporaceae
 │                   └── Phytophthora
 │                       └── Phytophthora_infestans（致病疫霉）
-├── Fungi（真菌界 · 10 科）
+├── Fungi（真菌界 · 11 科）
 │   ├── Ascomycota
 │   │   ├── Eurotiomycetes
 │   │   │   └── Eurotiales
@@ -1415,6 +1483,11 @@ species/
 │   │   │       └── Amanitaceae
 │   │   │           └── Amanita
 │   │   │               └── Amanita_phalloides（毒鹅膏）
+│   │   ├── Pucciniomycetes
+│   │   │   └── Pucciniales
+│   │   │       └── Pucciniaceae
+│   │   │           └── Puccinia
+│   │   │               └── Puccinia_graminis（禾柄锈菌）
 │   │   ├── Tremellomycetes
 │   │   │   └── Tremellales
 │   │   │       └── Cryptococcaceae
@@ -1802,3 +1875,9 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 致病疫霉 *Phytophthora infestans* | Howard F. Schwartz, Colorado State University, United States | [CC BY 3.0 us](https://creativecommons.org/licenses/by/3.0/us/) | [File:Late blight on potato leaf 2.jpg](<https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg>) |
 | *Cyanophora paradoxa* | Wolfgang Bettighofer at www.protisten.de | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Woelfib cyanphoraparadoxa teilungsfigur 1 0632002 img 54414492 ude 20131024233254 small.jpg](<https://commons.wikimedia.org/wiki/File:Woelfib_cyanphoraparadoxa_teilungsfigur_1_0632002_img_54414492_ude_20131024233254_small.jpg>) |
 | *Notospermus geniculatus* | Keisotyo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Lineus geniculatus misakihmms01.JPG](<https://commons.wikimedia.org/wiki/File:Lineus_geniculatus_misakihmms01.JPG>) |
+| 海月水母 *Aurelia aurita* | Marek Ślusarczyk | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:21 Underwater world - jellyfish in Valencia Aquarium, Spain - moon jellyfish (Aurelia aurita).jpg](<https://commons.wikimedia.org/wiki/File:21_Underwater_world_-_jellyfish_in_Valencia_Aquarium,_Spain_-_moon_jellyfish_(Aurelia_aurita).jpg>) |
+| 北极蛤 *Arctica islandica* | Hans Hillewaert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Arctica islandica valves.jpg](<https://commons.wikimedia.org/wiki/File:Arctica_islandica_valves.jpg>) |
+| 海栖热袍菌 *Thermotoga maritima* | Kuhns M, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC7414866 Figure 10](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7414866/>) |
+| *Guillardia theta* | Ryo Onuma, Neha Mishra, Shin-ya Miyagishima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:41598 2017 2668 Fig2d HTML.jpg](<https://commons.wikimedia.org/wiki/File:41598_2017_2668_Fig2d_HTML.jpg>) |
+| 禾柄锈菌 *Puccinia graminis* | bjoerns | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Puccinia graminis 106744000.jpg](<https://commons.wikimedia.org/wiki/File:Puccinia_graminis_106744000.jpg>) |
+| *Strigamia maritima* | Carlo Brena, Jack Green and Michael Akam | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Strigamia maritima male.jpg](<https://commons.wikimedia.org/wiki/File:Strigamia_maritima_male.jpg>) |

@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T20:47:23Z",
+  "generated_at": "2026-12-31T21:20:04Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -104,6 +104,7 @@
         "ramazzottius-varieornatus",
         "nothobranchius-furzeri",
         "hydra-vulgaris",
+        "arctica-islandica",
         "caenorhabditis-elegans",
         "schizosaccharomyces-pombe",
         "podospora-anserina",
@@ -118,12 +119,13 @@
         320817,
         513643,
         111442,
+        1023549,
         395048,
         990004,
         155361,
         994084
       ],
-      "count": 12
+      "count": 13
     },
     {
       "id": "dormancy",
@@ -235,6 +237,7 @@
         "prochlorococcus-marinus",
         "paulinella-chromatophora",
         "tetrahymena-thermophila",
+        "guillardia-theta",
         "cyanidioschyzon-merolae",
         "entamoeba-histolytica",
         "giardia-intestinalis",
@@ -248,12 +251,13 @@
         4646,
         247676,
         180195,
+        5247740,
         85503,
         120250,
         694358,
         537032
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "extreme_metabolism",
@@ -277,6 +281,7 @@
         "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
         "escherichia-coli",
+        "thermotoga-maritima",
         "emiliania-huxleyi",
         "thalassiosira-pseudonana"
       ],
@@ -297,10 +302,11 @@
         98118,
         4646,
         756477,
+        1044370,
         695761,
         753596
       ],
-      "count": 18
+      "count": 19
     },
     {
       "id": "hypoxia_tolerance",
@@ -311,15 +317,17 @@
         "heterocephalus-glaber",
         "chaenocephalus-aceratus",
         "riftia-pachyptila",
-        "leptonychotes-weddellii"
+        "leptonychotes-weddellii",
+        "arctica-islandica"
       ],
       "species_otts": [
         1048195,
         708977,
         954033,
-        175259
+        175259,
+        1023549
       ],
-      "count": 4
+      "count": 5
     },
     {
       "id": "cold_tolerance",
@@ -354,7 +362,9 @@
         "bacteroides-thetaiotaomicron",
         "aliivibrio-fischeri",
         "paulinella-chromatophora",
+        "guillardia-theta",
         "toxoplasma-gondii",
+        "puccinia-graminis",
         "ustilago-maydis",
         "rhizophagus-irregularis",
         "cyanophora-paradoxa",
@@ -374,7 +384,9 @@
         41294,
         79581,
         247676,
+        5247740,
         252145,
+        665704,
         285447,
         403130,
         878960,
@@ -383,7 +395,7 @@
         1002450,
         1073327
       ],
-      "count": 18
+      "count": 20
     },
     {
       "id": "terrestrialization",
@@ -393,6 +405,7 @@
       "species_slugs": [
         "neoceratodus-forsteri",
         "avicennia-marina",
+        "strigamia-maritima",
         "latimeria-chalumnae",
         "spizellomyces-punctatus",
         "anthoceros-agrestis",
@@ -405,6 +418,7 @@
       "species_otts": [
         773500,
         77591,
+        274999,
         773491,
         708156,
         199300,
@@ -414,7 +428,7 @@
         56596,
         799880
       ],
-      "count": 10
+      "count": 11
     },
     {
       "id": "secondary_metabolism",
@@ -463,6 +477,7 @@
         "octopus-bimaculoides",
         "dionaea-muscipula",
         "limulus-polyphemus",
+        "aurelia-aurita",
         "aplysia-californica",
         "halobacterium-salinarum",
         "bacteroides-thetaiotaomicron",
@@ -479,6 +494,7 @@
         609510,
         14971,
         511973,
+        404481,
         51009,
         33192,
         41294,
@@ -488,7 +504,7 @@
         120245,
         422679
       ],
-      "count": 14
+      "count": 15
     },
     {
       "id": "appendage_innovation",
@@ -581,7 +597,7 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 98,
+    "classic_solved": 104,
     "emerging_model": 24,
     "understudied_experiment": 2
   },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T20:47:23Z",
+  "generated_at": "2026-12-31T21:20:04Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3169,6 +3169,66 @@
           "pinpoint": "@=120245",
           "ozid": -543526,
           "ott": 120245
+        }
+      ]
+    },
+    "274999": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=274999",
+          "ozid": -1174912,
+          "ott": 274999
+        }
+      ]
+    },
+    "404481": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=404481",
+          "ozid": -815824,
+          "ott": 404481
+        }
+      ]
+    },
+    "1023549": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1023549",
+          "ozid": -983383,
+          "ott": 1023549
+        }
+      ]
+    },
+    "1044370": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1044370",
+          "ozid": -2864,
+          "ott": 1044370
+        }
+      ]
+    },
+    "5247740": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=5247740",
+          "ozid": -112542,
+          "ott": 5247740
+        }
+      ]
+    },
+    "665704": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=665704",
+          "ozid": -559912,
+          "ott": 665704
         }
       ]
     }
@@ -8237,6 +8297,54 @@
       "Acanthamoeba castellanii",
       null,
       1000
+    ],
+    "1174912": [
+      1174912,
+      274999,
+      124679.2,
+      "Strigamia maritima",
+      null,
+      4000
+    ],
+    "815824": [
+      815824,
+      404481,
+      87585.84,
+      "Aurelia aurita",
+      null,
+      2000
+    ],
+    "983383": [
+      983383,
+      1023549,
+      103903.75,
+      "Arctica islandica",
+      null,
+      2000
+    ],
+    "2864": [
+      2864,
+      1044370,
+      35293.85,
+      "Thermotoga maritima",
+      null,
+      1000
+    ],
+    "112542": [
+      112542,
+      5247740,
+      35259.4,
+      "Guillardia theta",
+      null,
+      1000
+    ],
+    "559912": [
+      559912,
+      665704,
+      55475.65,
+      "Puccinia graminis",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -12061,6 +12169,42 @@
       "id": 543526,
       "ozid": -543526,
       "name": "Acanthamoeba castellanii"
+    },
+    "274999": {
+      "table": "leaf",
+      "id": 1174912,
+      "ozid": -1174912,
+      "name": "Strigamia maritima"
+    },
+    "404481": {
+      "table": "leaf",
+      "id": 815824,
+      "ozid": -815824,
+      "name": "Aurelia aurita"
+    },
+    "1023549": {
+      "table": "leaf",
+      "id": 983383,
+      "ozid": -983383,
+      "name": "Arctica islandica"
+    },
+    "1044370": {
+      "table": "leaf",
+      "id": 2864,
+      "ozid": -2864,
+      "name": "Thermotoga maritima"
+    },
+    "5247740": {
+      "table": "leaf",
+      "id": 112542,
+      "ozid": -112542,
+      "name": "Guillardia theta"
+    },
+    "665704": {
+      "table": "leaf",
+      "id": 559912,
+      "ozid": -559912,
+      "name": "Puccinia graminis"
     }
   },
   "vernacular_by_ott": [
@@ -14611,6 +14755,18 @@
     [
       285447,
       "corn smut"
+    ],
+    [
+      404481,
+      "moon jelly"
+    ],
+    [
+      1023549,
+      "Icelandic cyprine"
+    ],
+    [
+      665704,
+      "wheat rust"
     ]
   ],
   "vernacular_by_name": [],
@@ -18940,6 +19096,24 @@
     [
       285447,
       31931034,
+      99,
+      25000
+    ],
+    [
+      404481,
+      31464358,
+      99,
+      40000
+    ],
+    [
+      1023549,
+      32380333,
+      99,
+      25000
+    ],
+    [
+      665704,
+      27176594,
       99,
       25000
     ]
