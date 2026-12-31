@@ -33,6 +33,10 @@
 
 脂肪组织中不同形态的布氏锥虫。Trindade S, et al. (2016). Trypanosoma brucei Parasites Occupy and Functionally Adapt to the Adipose Tissue in Mice. Cell host & microbe, Fig. 4. [doi:10.1016/j.chom.2016.05.002](https://doi.org/10.1016/j.chom.2016.05.002) ([PMC4906371](https://pmc.ncbi.nlm.nih.gov/articles/PMC4906371/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![布氏锥虫表达位点中 VSG 基因的染色体分布](../../../../../../../../figures/verified_20270101_wave14x/PMC2567434.jpg)
+
+布氏锥虫表达位点中 VSG 基因的染色体分布。Hertz-Fowler C, et al. (2008). Telomeric expression sites are highly conserved in Trypanosoma brucei. PloS one, Fig. 1. [doi:10.1371/journal.pone.0003527](https://doi.org/10.1371/journal.pone.0003527) ([PMC2567434](https://pmc.ncbi.nlm.nih.gov/articles/PMC2567434/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · RNA 编辑，以及亚端粒区的表面抗原基因库
@@ -109,11 +113,13 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
 | `S3` | `1` | NCBI Datasets v2 genome report for Trypanosoma brucei (TaxID 5691). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5691/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5691/dataset_report) | 来源 | GCF_000002445.2，26,075,494 bp，11 条染色体 |
 | `S4` | `1` | OneZoom public API and GBIF Backbone usageKey 7822322. [https://www.gbif.org/species/7822322](https://www.gbif.org/species/7822322) | 来源 | OTT 494245 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5691/5693](https://timetree.org/pairwise/5691/5693) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Hertz-Fowler C, et al. (2008). Telomeric expression sites are highly conserved in Trypanosoma brucei. PloS one. [https://doi.org/10.1371/journal.pone.0003527](https://doi.org/10.1371/journal.pone.0003527) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:11820 lores.jpg](https://commons.wikimedia.org/wiki/File:11820_lores.jpg)。吉姆萨染色血涂片中的 Trypanosoma brucei。文件说明写出了种名。摄影：Blaine Mathison，许可协议：公有领域。
 - 论文配图：Trindade S, et al. (2016). [Trypanosoma brucei Parasites Occupy and Functionally Adapt to the Adipose Tissue in Mice](https://doi.org/10.1016/j.chom.2016.05.002), Fig. 4. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 论文配图：Hertz-Fowler C, et al. (2008). [Telomeric expression sites are highly conserved in Trypanosoma brucei](https://doi.org/10.1371/journal.pone.0003527), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -316,6 +322,12 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/5691/5693"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Hertz-Fowler C, et al. (2008). Telomeric expression sites are highly conserved in Trypanosoma brucei. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0003527"
     }
   ],
   "pending_notes": [

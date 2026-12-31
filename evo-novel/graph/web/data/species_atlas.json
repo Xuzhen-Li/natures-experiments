@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:05:48Z",
+  "generated_at": "2026-12-31T22:06:50Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 159,
   "species": [
@@ -31891,6 +31891,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/162425/746128"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Ni M, et al. (2007). A novel regulator couples sporogenesis and trehalose biogenesis in Aspergillus nidulans. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0000970"
         }
       ],
       "pending_notes": [
@@ -39350,6 +39356,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/29760/96939"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Martin DM, et al. (2010). Functional annotation, genome organization and phylogeny of the grapevine (Vitis vinifera) terpene synthase gene family based on genome assembly, FLcDNA cloning, and enzyme assays. BMC plant biology.",
+          "url": "https://doi.org/10.1186/1471-2229-10-226"
         }
       ],
       "pending_notes": [
@@ -39558,6 +39570,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/3352/151558"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Kovach A, et al. (2010). The Pinus taeda genome is characterized by diverse and highly diverged repetitive sequences. BMC genomics.",
+          "url": "https://doi.org/10.1186/1471-2164-11-420"
         }
       ],
       "pending_notes": [
@@ -41085,6 +41103,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/5691/5693"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Hertz-Fowler C, et al. (2008). Telomeric expression sites are highly conserved in Trypanosoma brucei. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0003527"
         }
       ],
       "pending_notes": [

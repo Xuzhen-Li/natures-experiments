@@ -33,6 +33,10 @@
 
 *Crucial parts of the phenylpropanoid and flavonoid pathway in grape polyphenol synthesis. Umberath K, Backmann L, Scharfenberger-Schmeer M, Wegmann-Herr P (2026). Phenolic profile of selected grape (Vitis vinifera L.) varieties in the course of ripening and Botrytis cinerea infections. Journal of the Science of Food and Agriculture, Fig. 1. doi:10.1002/jsfa.70959 (PMC13743394). Licence: CC BY 4.0; reproduced unchanged.*
 
+![葡萄第 18 号染色体上一段萜烯合酶基因簇](../../../../../../../../figures/verified_20270101_wave14x/PMC3017849.jpg)
+
+葡萄第 18 号染色体上一段萜烯合酶基因簇。Martin DM, et al. (2010). Functional annotation, genome organization and phylogeny of the grapevine (Vitis vinifera) terpene synthase gene family based on genome assembly, FLcDNA cloning, and enzyme assays. BMC plant biology, Fig. 2. [doi:10.1186/1471-2229-10-226](https://doi.org/10.1186/1471-2229-10-226) ([PMC3017849](https://pmc.ncbi.nlm.nih.gov/articles/PMC3017849/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 酚类化合物与成熟、感染
@@ -114,10 +118,12 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
 | `S4` | `1` | OneZoom 生命树与 GBIF 5372392 [https://www.gbif.org/species/5372392](https://www.gbif.org/species/5372392) | 来源 | OTT 756728；GBIF 接受名 |
 | `S5` | `1` | 中文维基百科：葡萄 (物种) [https://zh.wikipedia.org/wiki/葡萄_(物种)](https://zh.wikipedia.org/wiki/葡萄_(物种)) | 来源 | 中文名称呼为葡萄 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/29760/96939](https://timetree.org/pairwise/29760/96939) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Martin DM, et al. (2010). Functional annotation, genome organization and phylogeny of the grapevine (Vitis vinifera) terpene synthase gene family based on genome assembly, FLcDNA cloning, and enzyme assays. BMC plant biology. [https://doi.org/10.1186/1471-2229-10-226](https://doi.org/10.1186/1471-2229-10-226) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:2011.09.16.121353_Vitis_vinifera_restaurant_Rhodt.jpg](https://commons.wikimedia.org/wiki/File:2011.09.16.121353_Vitis_vinifera_restaurant_Rhodt.jpg)。德国 Rhodt unter Rietburg 一处餐馆旁的 Vitis vinifera。文件说明写出了种名。摄影：Hermann Luyken，许可协议：CC0。
+- 论文配图：Martin DM, et al. (2010). [Functional annotation, genome organization and phylogeny of the grapevine (Vitis vinifera) terpene synthase gene family based on genome assembly, FLcDNA cloning, and enzyme assays](https://doi.org/10.1186/1471-2229-10-226), Fig. 2. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -326,6 +332,12 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/29760/96939"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Martin DM, et al. (2010). Functional annotation, genome organization and phylogeny of the grapevine (Vitis vinifera) terpene synthase gene family based on genome assembly, FLcDNA cloning, and enzyme assays. BMC plant biology.",
+      "url": "https://doi.org/10.1186/1471-2229-10-226"
     }
   ],
   "pending_notes": [
