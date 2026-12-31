@@ -6,7 +6,7 @@
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> 天蓝色链霉菌是土壤中丝状细菌的代表，这类细菌产生人类和兽医使用的多数天然抗生素。2002 年的基因组论文报道了它的线性染色体，长度为 8,667,507 bp，预测基因中包括超过 20 个已知或预测的次生代谢基因簇。
+> 天蓝色链霉菌是土里拉丝的细菌代表，人用和兽医用的多数天然抗生素都靠这路菌出货。2002 年那篇基因组论文报出它的线性染色体长 8,667,507 bp，预测基因里塞着超过 20 个已知或预测的次生代谢基因簇。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Streptomyces` |
 | 种 Species | `Streptomyces coelicolor` |
 
-> **分类路径**：`Bacteria > Actinobacteriota > Actinomycetia > Streptomycetales > Streptomycetaceae > Streptomyces > Streptomyces coelicolor`（OneZoom 节点 OTT `102276`）。GBIF 记录 usageKey 3223691 将 Streptomyces coelicolor 记为 SYNONYM，接受名为 Streptomyces albidoflavus。本页按文献中通用的 Streptomyces coelicolor 建档，并在此注明这一分类处理。OneZoom 节点 OTT 102276 的名称是 Streptomyces coelicolor。
+> **分类路径**：`Bacteria > Actinobacteriota > Actinomycetia > Streptomycetales > Streptomycetaceae > Streptomyces > Streptomyces coelicolor`（OneZoom 节点 OTT `102276`）。GBIF 记录 usageKey 3223691 把 Streptomyces coelicolor 记成 SYNONYM，接受名写的是 Streptomyces albidoflavus。这页先按文献里通用的 Streptomyces coelicolor 建档，顺手把这层分类处理挑明；OneZoom 节点 OTT 102276 的名字就是 Streptomyces coelicolor。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Streptomyces_coelicolor.jpg/960px-Streptomyces_coelicolor.jpg" alt="天蓝色链霉菌 Streptomyces coelicolor" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图出自开放获取论文，走 CC BY 协议，来源和许可压在图底了，原文件没动。
 
 ![天蓝色链霉菌在补盐条件下的代谢物](../../../../../../../../figures/verified_20270101_wave5/OA31_streptomyces_salt_metabolites.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 线性染色体上的次生代谢基因簇
 
-天蓝色链霉菌（*Streptomyces coelicolor*）是土壤中丝状细菌的代表。Bentley 等（2002）写道，这类细菌产生人类和兽医使用的多数天然抗生素。[S1]
+天蓝色链霉菌（*Streptomyces coelicolor*）属于土里长丝的细菌。Bentley 等（2002）说，人用和兽医用的多数天然抗生素，老底子都在这类菌身上。[S1]
 
-该研究报道了菌株 A3(2) 的 8,667,507 bp 线性染色体，并称它含有当时在细菌中发现的最多基因。7,825 个预测基因中，包括超过 20 个编码已知或预测次生代谢物的基因簇。[S1]
+他们端出菌株 A3(2) 那条 8,667,507 bp 的线性染色体，当时在细菌里算基因最多的。7,825 个预测基因里，带出超过 20 个已知或预测的次生代谢基因簇。[S1]
 
-基因组中调控基因的比例很高，其中主要是可能参与外界刺激和胁迫响应的基因。还有许多重复的基因组合，可能代表在菌落发育不同阶段起作用的“组织特异性”同工型。作者认为，这对细菌来说是独特的情况。[S1]
+调控基因占得挺重，多半跟外界刺激和胁迫响应沾边。还有一堆重复的基因组合，看着像菌落发育不同阶段干活的“组织特异性”同工型，作者觉得这在细菌里挺少见。[S1]
 
-Otani 等（2026）分析了补盐条件下天蓝色链霉菌培养上清的代谢组，图中标出了 undecylprodigiosin、streptorubin 和 coelimycin P1 等代谢物。[S2]
+Otani 等（2026）测了补盐条件下培养上清的代谢组，图里标出 undecylprodigiosin、streptorubin 和 coelimycin P1 这几样代谢物。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `102276`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂了它的叶节点（OTT `102276`），不过节点没带年代。这物种到底哪会儿冒出来的，标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-丝状土壤细菌。基因组是线性染色体。次生代谢基因簇编码已知或预测的次生代谢物。[S1]
+丝状土壤菌，基因组走线性染色体，次生代谢基因簇负责编已知或预测的次生代谢物。[S1]
 
-2002 年论文给出的线性染色体是 8,667,507 bp。[S1] NCBI Datasets 对 TaxID 100226 列出多条组装。其中 `GCF_008931305.1` 为 Complete Genome，总长 8,667,664 bp，名称指向菌株 A3(2)；`GCF_000203835.1` 总长 9,054,847 bp。本页不把这些组装合并成一个数字。
+2002 年论文报的线性染色体是 8,667,507 bp。[S1] NCBI Datasets 对 TaxID 100226 列了好几条组装，其中 `GCF_008931305.1` 是 Complete Genome，全长 8,667,664 bp，名下是菌株 A3(2)；`GCF_000203835.1` 全长 9,054,847 bp，这页不硬凑成一个数。
 
 ---
 
@@ -84,15 +84,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-2002 年论文给出的线性染色体是 8,667,507 bp。[S1] NCBI Datasets 对 TaxID 100226 列出多条组装。其中 `GCF_008931305.1` 为 Complete Genome，总长 8,667,664 bp，名称指向菌株 A3(2)；`GCF_000203835.1` 总长 9,054,847 bp。本页不把这些组装合并成一个数字。
+2002 年论文报的线性染色体是 8,667,507 bp。[S1] NCBI Datasets 对 TaxID 100226 列了好几条组装，其中 `GCF_008931305.1` 是 Complete Genome，全长 8,667,664 bp，名下是菌株 A3(2)；`GCF_000203835.1` 全长 9,054,847 bp，这页不硬凑成一个数。
 
 ### 2. 已阐明的核心分子机制
 
-A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 个已知或预测的次生代谢基因簇。
+A3(2) 线性染色体长 8,667,507 bp，7,825 个预测基因里挂着超过 20 个已知或预测的次生代谢基因簇。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 这些次生代谢基因簇在自然环境中何时表达、产物怎样避免伤害产生菌自身，本页引用的基因组论文没有给出完整答案。
+[推测] 野外环境里这些次生代谢基因簇啥时候开闸、产物怎么不反伤自家，这页引的基因组论文没给齐。
 
 ### 4. 待核实事项
 

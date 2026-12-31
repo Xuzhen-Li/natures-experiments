@@ -6,7 +6,7 @@
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
-> 夏威夷短尾乌贼与发光细菌费氏弧菌的共生，是研究动物—细菌共生如何建立的模型。幼体从卵中孵出时尚未被定殖。
+> 夏威夷短尾乌贼跟发光细菌费氏弧菌凑成一对，是盯住动物怎么和细菌建交的现成材料。刚破壳时，小家伙身上还没被定殖。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Euprymna` |
 | 种 Species | `Euprymna scolopes` |
 
-> **分类路径**：`Animalia > Mollusca > Cephalopoda > Sepiida > Sepiolidae > Euprymna > Euprymna scolopes`（OneZoom 节点 OTT `528814`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Cephalopoda / Sepiida / Sepiolidae。本库此前的头足类档案是加州双斑蛸。
+> **分类路径**：`Animalia > Mollusca > Cephalopoda > Sepiida > Sepiolidae > Euprymna > Euprymna scolopes`（OneZoom 节点 OTT `528814`）。GBIF Backbone 记的是 ACCEPTED，路线走 Animalia / Mollusca / Cephalopoda / Sepiida / Sepiolidae。这库以前存过的头足类档是加州双斑蛸。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Euprymna_scolopes.jpg/960px-Euprymna_scolopes.jpg" alt="夏威夷短尾乌贼 Euprymna scolopes" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图出自开放获取论文，走 CC BY 协议，来源和许可压在图底了，原文件没动。
 
 ![夏威夷短尾乌贼被费氏弧菌定殖的测定](../../../../../../../../figures/verified_20270101_wave5/OA38_euprymna_colonization.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 孵化后才建立的发光器共生
 
-夏威夷短尾乌贼（*Euprymna scolopes*）是头足类。Donnelly 等（2023）写道，多数动物会与细菌建立对正常生理很重要的长期共生。夏威夷短尾乌贼与发光细菌 *Vibrio fischeri* 之间的共生，是研究动物—细菌共生最初如何形成的重要模型。[S1]
+夏威夷短尾乌贼（*Euprymna scolopes*）归在头足类。Donnelly 等（2023）说，多数动物都会拉着细菌搞长期共生，正常生理全靠这套班底；它跟发光细菌 *Vibrio fischeri* 搭伙，刚好能拿来看动物和细菌最初怎么对上暗号。[S1]
 
-该文写道，*E. scolopes* 从卵中孵出时尚未被定殖。因此可以观察共生的起始。[S1]
+那篇文写到，*E. scolopes* 刚出卵时还没被定殖，所以研究者能从头盯住共生怎么起头。[S1]
 
-Lupp 等（2003）同样把费氏弧菌称为夏威夷短尾乌贼的共生伙伴，并研究了群体感应系统对发光和共生定殖的作用。[S2]
+Lupp 等（2003）也认费氏弧菌是它的共生搭档，还顺手查了群体感应系统对发光跟定殖的份量。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `528814`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂了它的叶节点（OTT `528814`），节点没带年代。物种精确起源时间标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-小型乌贼，具有发光器。发光器可被费氏弧菌定殖。[S1]
+小个头乌贼，长着发光器，能被费氏弧菌定殖。[S1]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级别为 Chromosome，总长 5,899,119,343 bp，46 条染色体。[S3]
+NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome 级别，全长 5,899,119,343 bp，46 条染色体。[S3]
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级别为 Chromosome，总长 5,899,119,343 bp，46 条染色体。[S3]
+NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome 级别，全长 5,899,119,343 bp，46 条染色体。[S3]
 
 ### 2. 已阐明的核心分子机制
 
-幼体孵化时尚未被定殖，随后可与费氏弧菌建立共生。这一系统用于研究动物—细菌共生的起始。
+幼体刚破壳时还没被定殖，之后能跟费氏弧菌结成共生，这套配对专拿来盯动物和细菌怎么起头搭伙。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 孵化后宿主怎样从周围海水中选择费氏弧菌并排除其他细菌，本页引用的摘要没有给出完整机制。
+[推测] 破壳之后，宿主到底怎么从海水里挑出费氏弧菌、把别的菌挡在门外，这页引的摘要没交出整套机制。
 
 ### 4. 待核实事项
 

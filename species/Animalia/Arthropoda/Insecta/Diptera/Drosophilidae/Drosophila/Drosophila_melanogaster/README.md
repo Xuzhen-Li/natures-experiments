@@ -6,7 +6,7 @@
 **遗传学问题标签**：`附肢创新`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> 黑腹果蝇是研究动物发育的经典材料。1980 年的突变筛选找到改变幼虫体节图式的基因，并指出分节至少涉及三个空间层次。1978 年的研究说明双胸基因复合体控制胸部和腹部发育。
+> 黑腹果蝇是啃动物发育最顺手的老材料。1980 年那轮突变筛查翻出了改幼虫体节图式的基因，还点出分节至少套着三层空间尺度。再往前看，1978 年的工作已经摸清，双胸基因复合体管着胸部和腹部发育。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Drosophila` |
 | 种 Species | `Drosophila melanogaster` |
 
-> **分类路径**：`Animalia > Arthropoda > Insecta > Diptera > Drosophilidae > Drosophila > Drosophila melanogaster`（OneZoom 节点 OTT `505714`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Arthropoda / Insecta / Diptera / Drosophilidae。
+> **分类路径**：`Animalia > Arthropoda > Insecta > Diptera > Drosophilidae > Drosophila > Drosophila melanogaster`（OneZoom 节点 OTT `505714`）。GBIF Backbone 记的状态是 ACCEPTED，路线为 Animalia / Arthropoda / Insecta / Diptera / Drosophilidae。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Drosophila_melanogaster_53362116.jpg/960px-Drosophila_melanogaster_53362116.jpg" alt="黑腹果蝇 Drosophila melanogaster" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图出自开放获取论文，CC BY 协议，来源和许可写图底了，原文件没动。
 
 ![果蝇体节极性图式](../../../../../../../../figures/verified_20270101/OA23_ingolia2004_fig1_drosophila_segment_polarity.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 体节怎样被划出来
 
-黑腹果蝇（*Drosophila melanogaster*）是研究许多高等真核生物共有的发育和细胞过程的模式系统。[S2]
+黑腹果蝇（*Drosophila melanogaster*）是测发育和细胞过程的常客，不少高等真核生物都跟它共用这套底子。[S2]
 
-Nüsslein-Volhard 和 Wieschaus（1980）在胚胎致死突变的系统筛选中，找到 15 个突变后会改变幼虫体节图式的座位。作者认为这些座位可能代表果蝇中这类基因的大部分。突变胚胎的表型表明，分节过程至少涉及三个空间组织层次：作为发育单位的整个卵、长度为两个体节的重复单位，以及单个的体节。[S1]
+Nüsslein-Volhard 和 Wieschaus（1980）做过一轮胚胎致死突变筛查，揪出 15 个座位，一突变就会改幼虫体节图式。他们估摸这批座位大概占了果蝇里同类基因的大头。看突变胚胎长成啥样，分节至少牵扯三层空间尺度：整颗卵算一个发育单位，两节长的重复算一个，单节又算一个。[S1]
 
-Lewis（1978）研究双胸基因复合体。该复合体至少含有八个基因，这些基因看来编码控制胸部和腹部发育水平的物质。其中至少四个基因的阻遏状态受顺式调控元件控制，另一个座位 *Polycomb* 看来编码该复合体的阻遏物。[S3]
+Lewis（1978）盯的是双胸基因复合体。里头至少有八个基因，看着像在编管胸腹发育水平的蛋白或因子。至少四个基因的阻遏状态受顺式调控元件管着，另外 *Polycomb* 这个座位多半在编这复合体的阻遏物。[S3]
 
-Adams 等（2000）测定了黑腹果蝇基因组中几乎全部约 120 Mb 的常染色质部分。基因组编码约 13,600 个基因。[S2]
+Adams 等（2000）测出了黑腹果蝇基因组里几乎全部常染色质，大概 120 Mb，算下来约 13,600 个基因。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `505714`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂了它的叶节点（OTT `505714`），不过节点不带年代。这物种到底哪会儿冒出来的，标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-昆虫，身体分节。幼虫体节图式可被胚胎致死突变改变。双胸基因复合体与胸部和腹部的发育水平有关。[S1][S3]
+昆虫，身体一节一节排着。胚胎致死突变能改幼虫体节图式，双胸基因复合体也跟胸腹发育水平挂着钩。[S1][S3]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]
+NCBI Datasets 档里的参考基因组是 `GCF_000001215.4`，Chromosome 级别，全长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测的是约 120 Mb 常染色质，跟整套组装长度不是一回事。[S2]
 
 ---
 
@@ -84,20 +84,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]
+NCBI Datasets 档里的参考基因组是 `GCF_000001215.4`，Chromosome 级别，全长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测的是约 120 Mb 常染色质，跟整套组装长度对不上。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-胚胎分节至少涉及整个卵、两个体节长的重复单位和单个体节三个层次。双胸基因复合体控制胸部和腹部发育的水平。
+胚胎分节至少跑在整颗卵、双体节重复和单节这三层上。双胸基因复合体则管着胸腹发育水平。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 这些分节层次怎样在不同昆虫中被改写，还需要和短胚带昆虫的分节过程对照。
+[推测] 这几层分节在不同昆虫里怎么被改写，还得拿短胚带昆虫的分节过程来对。
 
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5073713/iucnRedListCategory）。
-- 2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。
+- 2000 年论文的约 120 Mb 常染色质跟 NCBI 参考组装 143,706,478 bp 口径不同。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosophila melanogaster 与 Drosophila orphnopeza 的最近共同祖先中位分化时间为 45 MYA，区间 38.8 - 51.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7227/48323）。
 
 ---
