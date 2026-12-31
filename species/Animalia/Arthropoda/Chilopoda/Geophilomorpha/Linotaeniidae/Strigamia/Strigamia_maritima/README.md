@@ -33,6 +33,10 @@
 
 *滨海蜈蚣与佛罗里达文昌鱼之间保守的大规模同线性。Chipman AD, et al. (2014). The first myriapod genome sequence reveals conservative arthropod gene content and genome organisation in the centipede Strigamia maritima. PLoS biology, Fig. 3. doi:10.1371/journal.pbio.1002005 (PMC4244043). Licence: CC BY 4.0; reproduced unchanged.*
 
+![海生地蜈蚣的染色体核型](../../../../../../../../figures/verified_20270101_wave14t/PMC4769173.jpg)
+
+海生地蜈蚣的染色体核型。Green JE, et al. (2016). XX/XY System of Sex Determination in the Geophilomorph Centipede Strigamia maritima. PloS one, Fig. 1. [doi:10.1371/journal.pone.0150292](https://doi.org/10.1371/journal.pone.0150292) ([PMC4769173](https://pmc.ncbi.nlm.nih.gov/articles/PMC4769173/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 独立适应陆地生活的多足类动物
@@ -110,10 +114,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 126957 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/126957/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/126957/dataset_report) | 来源 | GCA_000239455.1，176,210,797 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2232987 [https://www.gbif.org/species/2232987](https://www.gbif.org/species/2232987) | 来源 | OTT 274999；GBIF ACCEPTED |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/126957/7227](https://timetree.org/pairwise/126957/7227) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Green JE, et al. (2016). XX/XY System of Sex Determination in the Geophilomorph Centipede Strigamia maritima. PloS one. [https://doi.org/10.1371/journal.pone.0150292](https://doi.org/10.1371/journal.pone.0150292) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Strigamia_maritima_male.jpg](https://commons.wikimedia.org/wiki/File:Strigamia_maritima_male.jpg)。活体雄性 Strigamia maritima，有 47 对足；比例尺 1 mm。作者：Carlo Brena, Jack Green and Michael Akam，许可协议：CC BY 2.0。
+- 论文配图：Green JE, et al. (2016). [XX/XY System of Sex Determination in the Geophilomorph Centipede Strigamia maritima](https://doi.org/10.1371/journal.pone.0150292), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -320,6 +326,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/126957/7227"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Green JE, et al. (2016). XX/XY System of Sex Determination in the Geophilomorph Centipede Strigamia maritima. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0150292"
     }
   ],
   "pending_notes": [

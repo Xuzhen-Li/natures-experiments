@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:01:17Z",
+  "generated_at": "2026-12-31T22:02:28Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 159,
   "species": [
@@ -14949,6 +14949,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/6669/743457"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Shaw JR, et al. (2007). Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins. BMC genomics.",
+          "url": "https://doi.org/10.1186/1471-2164-8-477"
         }
       ],
       "pending_notes": [
@@ -15166,6 +15172,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/126957/7227"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Green JE, et al. (2016). XX/XY System of Sex Determination in the Geophilomorph Centipede Strigamia maritima. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0150292"
         }
       ],
       "pending_notes": [
@@ -16709,6 +16721,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/105023/1143688"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Reichwald K, et al. (2009). High tandem repeat content in the genome of the short-lived annual fish Nothobranchius furzeri: a new vertebrate model for aging research. Genome biology.",
+          "url": "https://doi.org/10.1186/gb-2009-10-2-r16"
         }
       ],
       "pending_notes": [
@@ -17383,6 +17401,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/7719/51511"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Satou Y, et al. (2019). A Nearly Complete Genome of Ciona intestinalis Type A (C. robusta) Reveals the Contribution of Inversion to Chromosomal Evolution in the Genus Ciona. Genome biology and evolution.",
+          "url": "https://doi.org/10.1093/gbe/evz228"
         }
       ],
       "pending_notes": [
@@ -18916,6 +18940,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/13093/35630"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Klompen AML, et al. (2022). Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus. Toxicon: X.",
+          "url": "https://doi.org/10.1016/j.toxcx.2022.100113"
         }
       ],
       "pending_notes": [
@@ -20053,6 +20083,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/31192/307972"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "San Miguel-Ruiz JE, et al. (2007). Common cellular events occur during wound healing and organ regeneration in the sea cucumber Holothuria glaberrima. BMC developmental biology.",
+          "url": "https://doi.org/10.1186/1471-213x-7-115"
         }
       ],
       "pending_notes": [
@@ -21372,6 +21408,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 5191261",
           "url": "https://www.gbif.org/species/5191261"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Kempsell AT, et al. (2014). Behavioral aging is associated with reduced sensory neuron excitability in Aplysia californica. Frontiers in aging neuroscience.",
+          "url": "https://doi.org/10.3389/fnagi.2014.00084"
         }
       ],
       "pending_notes": [

@@ -33,6 +33,10 @@
 
 *Colony, life cycle and laboratory culture of Hydractinia. Frank U, Nicotra ML, Schnitzler CE (2020). The colonial cnidarian Hydractinia. EvoDevo, Fig. 1. doi:10.1186/s13227-020-00151-0 (PMC7098123). Licence: CC BY 4.0; reproduced unchanged.*
 
+![群居刺胞动物 Hydractinia symbiolongicarpus 不同类型的水螅体](../../../../../../../../figures/verified_20270101_wave14t/PMC8917316.jpg)
+
+群居刺胞动物 Hydractinia symbiolongicarpus 不同类型的水螅体。Klompen AML, et al. (2022). Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus. Toxicon: X, Fig. 1. [doi:10.1016/j.toxcx.2022.100113](https://doi.org/10.1016/j.toxcx.2022.100113) ([PMC8917316](https://pmc.ncbi.nlm.nih.gov/articles/PMC8917316/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 群体刺胞动物，以及再生能力
@@ -112,10 +116,12 @@ graph LR
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 13093 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13093/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13093/dataset_report) | 来源 | GCF_029227915.1，480,922,349 bp，15 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2265895 [https://www.gbif.org/species/2265895](https://www.gbif.org/species/2265895) | 来源 | OTT 35793 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/13093/35630](https://timetree.org/pairwise/13093/35630) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Klompen AML, et al. (2022). Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus. Toxicon: X. [https://doi.org/10.1016/j.toxcx.2022.100113](https://doi.org/10.1016/j.toxcx.2022.100113) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Hydractinia_symbiolongicarpus_(YPM_IZ_080456).jpeg](https://commons.wikimedia.org/wiki/File:Hydractinia_symbiolongicarpus_(YPM_IZ_080456).jpeg)。耶鲁皮博迪博物馆保存的 Hydractinia symbiolongicarpus 标本，保存于 70% 酒精。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+- 论文配图：Klompen AML, et al. (2022). [Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus](https://doi.org/10.1016/j.toxcx.2022.100113), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -318,6 +324,12 @@ graph LR
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/13093/35630"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Klompen AML, et al. (2022). Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus. Toxicon: X.",
+      "url": "https://doi.org/10.1016/j.toxcx.2022.100113"
     }
   ],
   "pending_notes": [
