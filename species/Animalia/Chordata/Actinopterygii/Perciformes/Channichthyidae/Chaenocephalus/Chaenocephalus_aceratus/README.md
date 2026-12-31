@@ -114,7 +114,7 @@ flowchart LR
 
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。
 - 自然最大寿命、性成熟年龄与平均世代时间实测值 `[待确认]`。
-- 南极鳄冰鱼的种级精确起源年代与 CITES 附录状态 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 CITES 附录级别 [待确认]。
 
 ---
 
@@ -159,7 +159,7 @@ flowchart LR
   "origin_ma": 77.0,
   "origin_kind": "text",
   "origin_source": "S1",
-  "origin_quote": "Phylogenomic analysis revealed that Antarctic fish of the teleost suborder Notothenioidei, including icefishes, diverged from the stickleback lineage about 77 million years ago",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。",
   "earth_periods": [
     "neogene",
     "paleogene",
@@ -423,7 +423,7 @@ flowchart LR
   "pending_notes": [
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。",
     "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
-    "南极鳄冰鱼种级精确起源年代与 CITES 附录等级 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 CITES 附录级别 [待确认]。"
   ]
 }
 ```

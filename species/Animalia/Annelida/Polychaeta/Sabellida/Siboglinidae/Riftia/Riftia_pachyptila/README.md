@@ -117,7 +117,7 @@ flowchart LR
 
 - NCBI Datasets v2 尚未挂接 TaxID `6426` 的正式组装号，宿主基因组的精确总长（bp）、Scaffold N50、染色体数目与倍性仍 `[待确认]`。
 - 巨型管虫的自然最大寿命、野外生长速率与平均世代时间实测值尚 `[待确认]`。
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329590/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 CITES 附录级别 [待确认]。
 
 ---
 
@@ -163,7 +163,7 @@ flowchart LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S5",
-  "origin_quote": "Phylogenetic analyses combining fifteen mitochondrial genes and the nuclear 18S rRNA gene recovered Lamellibrachia as sister to the remaining Vestimentifera and Riftia pachyptila as separate from the other vent-endemic taxa.",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -437,7 +437,7 @@ flowchart LR
   "pending_notes": [
     "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
     "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
-    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329590/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 CITES 附录级别 [待确认]。"
   ]
 }
 ```

@@ -88,7 +88,7 @@ graph LR
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - GBIF 纲名记录不一致
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。
 
 ---
 
@@ -136,7 +136,7 @@ graph LR
   "oz_name": "Cyanidioschyzon merolae",
   "oz_note": "OneZoom 节点 OTT 85503（ozid -112672）。",
   "origin_source": "S3",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -311,7 +311,7 @@ graph LR
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "GBIF 纲名记录不一致",
-    "物种精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。"
   ]
 }
 ```

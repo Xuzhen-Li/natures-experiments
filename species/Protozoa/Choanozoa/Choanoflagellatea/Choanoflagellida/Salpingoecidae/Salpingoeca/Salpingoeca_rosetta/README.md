@@ -90,7 +90,7 @@ NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongi
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - NCBI 参考组装名称与种名不一致 [待确认]
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。
 - GBIF 物种记录的纲和目名称不一致
 
 ---
@@ -141,7 +141,7 @@ NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongi
   "oz_name": "Salpingoeca rosetta",
   "oz_note": "OneZoom 节点 OTT 1002450（ozid -806611）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -330,7 +330,7 @@ NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongi
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "NCBI 参考组装名称与种名不一致 [待确认]",
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。",
     "GBIF 物种记录的纲和目名称不一致"
   ]
 }

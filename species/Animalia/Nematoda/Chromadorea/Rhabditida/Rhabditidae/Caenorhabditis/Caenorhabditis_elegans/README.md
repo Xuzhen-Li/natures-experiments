@@ -116,7 +116,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。
 - 两个数字都保留：1998 年论文写作超过 19,000 个基因，NCBI 注释为 46,926 个基因。两者都注明各自来源，不互相替换。
 - 寿命数值本页未核对 `[待确认]`。
-- 物种本身的精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。
 
 ---
 
@@ -169,7 +169,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
   "oz_name": "Caenorhabditis elegans",
   "oz_note": "OneZoom 生命树叶节点 OTT 395048（leaf 1072309）；叶节点无年代标注。",
   "origin_source": "S7",
-  "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -387,7 +387,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。",
     "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
     "寿命数值 [待确认]",
-    "物种本身精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。"
   ]
 }
 ```

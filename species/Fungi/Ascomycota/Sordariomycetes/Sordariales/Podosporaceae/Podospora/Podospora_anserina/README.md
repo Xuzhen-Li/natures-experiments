@@ -96,7 +96,7 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- TimeTree 的成对查询没有返回 Podospora anserina 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5254074/iucnRedListCategory）。
 - 原图较小，960 像素缩略图由原图放大
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
@@ -327,7 +327,7 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "TimeTree 的成对查询没有返回 Podospora anserina 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5254074/iucnRedListCategory）。",
     "原图较小，960 像素缩略图由原图放大",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"

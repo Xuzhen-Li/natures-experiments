@@ -175,7 +175,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
   "oz_name": "Tetrahymena thermophila",
   "oz_note": "OneZoom 生命树叶节点 OTT 180195（leaf 90965）；叶节点无年代标注。",
   "origin_source": "S7",
-  "origin_quote": "OneZoom leaf node for Tetrahymena thermophila has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetrahymena thermophila 与 Tetrahymena pyriformis 的最近共同祖先中位分化时间为 5.0 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5911/5908）。",
   "earth_periods": [
     "quaternary"
   ],

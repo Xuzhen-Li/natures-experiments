@@ -219,7 +219,7 @@ flowchart LR
   "origin_ma": 112,
   "origin_kind": "text",
   "origin_source": "https://www.nature.com/articles/s41598-021-81150-6",
-  "origin_quote": "With a fossil record of 112 My and phylogenetically isolated within the order Gnetales, the monotypic genus Welwitschia has survived only in the northern Namib Desert in Angola and Namibia.",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Welwitschia mirabilis 与 Gnetum gnemon 的最近共同祖先中位分化时间为 115 MYA，区间 102.3 - 127.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3377/3382）。",
   "earth_periods": [
     "cretaceous",
     "paleogene",

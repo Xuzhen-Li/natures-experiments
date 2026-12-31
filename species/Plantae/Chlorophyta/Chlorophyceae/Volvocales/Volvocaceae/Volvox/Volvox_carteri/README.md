@@ -97,7 +97,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。
 - 参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。
 - 主图分辨率较低，更清晰的本种实拍 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。
 
 ---
 
@@ -147,7 +147,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
   "oz_name": "Volvox carteri",
   "oz_note": "OneZoom 节点 OTT 391120（ozid -125892）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -322,7 +322,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
     "参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。",
     "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。"
   ]
 }
 ```

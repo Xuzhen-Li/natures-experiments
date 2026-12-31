@@ -98,7 +98,7 @@ graph LR
 
 - 2005 年两篇基因组论文的基因数口径不同，不能互相替换。
 - NCBI 参考记录分类编号 39947 与物种 TaxID 4530 的关系 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。
 
 ---
 
@@ -148,7 +148,7 @@ graph LR
   "oz_name": "Oryza sativa",
   "oz_note": "OneZoom 节点 OTT 709894（ozid -225349）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -322,7 +322,7 @@ graph LR
   "pending_notes": [
     "2005 年两篇基因组论文的基因数口径不同，不能互相替换。",
     "NCBI 参考记录分类编号 39947 与物种 TaxID 4530 的关系 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。"
   ]
 }
 ```

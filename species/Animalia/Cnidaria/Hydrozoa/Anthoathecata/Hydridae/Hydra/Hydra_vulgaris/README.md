@@ -97,7 +97,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
 - 1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。
 - 参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。
 
 ---
 
@@ -146,7 +146,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
   "oz_name": "Hydra vulgaris",
   "oz_note": "OneZoom 节点 OTT 111442（ozid -816596）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -318,7 +318,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
     "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。",
     "参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。"
   ]
 }
 ```

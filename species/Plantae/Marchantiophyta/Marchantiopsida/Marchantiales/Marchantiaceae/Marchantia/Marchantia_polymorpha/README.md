@@ -107,7 +107,7 @@ MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2688570/iucnRedListCategory）。
 - 两套记录都保留：2017 年基因组论文的组装，与 NCBI `GCA_037833965.1`（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。
-- 物种本身的精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Marchantia polymorpha 与 Marchantia inflexa 的最近共同祖先中位分化时间为 131 MYA，区间 79.8 - 181.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3197/71450）。
 - 油体特化代谢物的分子机制本页未展开 `[待确认]`。
 
 ---
@@ -158,7 +158,7 @@ MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的�
   "oz_name": "Marchantia polymorpha",
   "oz_note": "OneZoom 生命树叶节点 OTT 56596（leaf 131242）；叶节点无年代标注。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Marchantia polymorpha 与 Marchantia inflexa 的最近共同祖先中位分化时间为 131 MYA，区间 79.8 - 181.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3197/71450）。",
   "earth_periods": [
     "quaternary",
     "devonian"
@@ -370,7 +370,7 @@ MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的�
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2688570/iucnRedListCategory）。",
     "两套记录都保留：2017 年基因组论文的组装，与 NCBI GCA_037833965.1（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。",
-    "物种本身精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Marchantia polymorpha 与 Marchantia inflexa 的最近共同祖先中位分化时间为 131 MYA，区间 79.8 - 181.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3197/71450）。",
     "油体机制本页未展开 [待确认]"
   ]
 }

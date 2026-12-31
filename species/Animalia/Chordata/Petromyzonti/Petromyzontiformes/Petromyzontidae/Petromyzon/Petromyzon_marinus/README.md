@@ -167,7 +167,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S13",
-  "origin_quote": "Petromyzontiformes node 1067466 age 150.0 Ma and CYCLOSTOMATA node 5424564 age 482.0 Ma in local oz.sqlite; species-level origin of Petromyzon marinus [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Petromyzon marinus 与 Lampetra fluviatilis 的最近共同祖先中位分化时间为 16.0 MYA，区间 9.1 - 22.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7757/7748）。",
   "earth_periods": [
     "ordovician",
     "jurassic",

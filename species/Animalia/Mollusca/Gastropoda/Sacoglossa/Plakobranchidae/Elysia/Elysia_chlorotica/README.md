@@ -112,7 +112,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - 绿叶海天牛核基因组染色体数目与倍性 `[待确认]`。
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192082/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。
+- TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 CITES 附录级别 [待确认]。
 - 成体中偶见藻类核基因 PCR 阳性信号是否源自染色体外 DNA 的定量核实 `[待确认]`。
 
 ---
@@ -382,7 +382,7 @@ flowchart LR
   ],
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
-    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192082/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。",
+    "TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 CITES 附录级别 [待确认]。",
     "成体样本中偶见藻类核基因片段是否源自染色体外暂留 DNA [待确认]"
   ]
 }

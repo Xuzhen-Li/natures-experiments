@@ -96,7 +96,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
 
 - 中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。
 - 主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。
 
 ---
 
@@ -145,7 +145,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
   "oz_name": "Apostichopus japonicus",
   "oz_note": "OneZoom 节点 OTT 721060（ozid -836653）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,7 +313,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
   "pending_notes": [
     "中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。",
     "主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。"
   ]
 }
 ```

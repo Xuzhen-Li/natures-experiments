@@ -162,7 +162,7 @@ flowchart LR
   "origin_ma": 277.0,
   "origin_kind": "oz_node",
   "origin_source": "S6",
-  "origin_quote": "Dipnoi node 29500 age 277.0 Ma; Sarcopterygii node 458402 age 420.0 Ma in local oz.sqlite; Neoceratodus limb-like fins static ~100 Myr.",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Neoceratodus forsteri 与 Protopterus annectens 的最近共同祖先中位分化时间为 224 MYA，区间 136.6 - 312.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7892/7888）。",
   "earth_periods": [
     "devonian",
     "permian",

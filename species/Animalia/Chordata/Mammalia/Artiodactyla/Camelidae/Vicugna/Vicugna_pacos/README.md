@@ -190,7 +190,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S10",
-  "origin_quote": "Vicugna node 906305 age 8.551263 Ma, Camelidae node 510775 age 18.09879 Ma, Cetartiodactyla node 622916 age 54.628458 Ma and Mammalia node 244265 age 180.0 Ma in local oz.sqlite; species-level origin of Vicugna pacos [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vicugna pacos 与 Vicugna vicugna 的最近共同祖先中位分化时间为 4.78 MYA，区间 3.3 - 6.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/30538/9843）。",
   "earth_periods": [
     "jurassic",
     "paleogene",

@@ -97,7 +97,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
 - 中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。
 - 2015 年论文的基因组总长本轮未核对，标 `[待确认]`。
 - 主图许可为 CC BY-SA 3.0，原图较小。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。
 
 ---
 
@@ -146,7 +146,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
   "oz_name": "Nothobranchius furzeri",
   "oz_note": "OneZoom 节点 OTT 513643（ozid -868804）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
     "中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。",
     "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
     "主图许可为 CC BY-SA 3.0，原图较小。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。"
   ]
 }
 ```

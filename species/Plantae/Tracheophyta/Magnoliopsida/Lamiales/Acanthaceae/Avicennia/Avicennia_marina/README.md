@@ -104,7 +104,7 @@ flowchart LR
 
 - 白骨壤野外成树的最大自然寿命与平均世代时间实测值 `[待确认]`。
 - 两套染色体级组装分别锚定 31 条与 32 条染色体骨架的核型精确核对（`2n` 实测值与倍性史）`[待确认]`。
-- 白骨壤的种级精确起源年代与 CITES 附录状态 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 CITES 附录级别 [待确认]。
 
 ---
 
@@ -149,7 +149,7 @@ flowchart LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S3",
-  "origin_quote": "The gray mangrove [Avicennia marina (Forsk.) Vierh.] is the most widely distributed mangrove species, ranging throughout the Indo-West Pacific.",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -399,7 +399,7 @@ flowchart LR
   "pending_notes": [
     "自然野生群体最大寿命与平均世代时间实测值 [待确认]",
     "两套染色体级组装 31 vs 32 条骨架对应的精确二倍体核型与古多倍化史 [待确认]",
-    "种级精确起源年代与 CITES 附录等级 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 CITES 附录级别 [待确认]。"
   ]
 }
 ```

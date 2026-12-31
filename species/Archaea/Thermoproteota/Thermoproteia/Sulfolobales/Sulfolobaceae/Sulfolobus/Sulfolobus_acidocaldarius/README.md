@@ -99,7 +99,7 @@ NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GC
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。
 - 主图许可为 CC BY-SA 3.0，不是 CC BY。
 - 本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。
 
 ---
 
@@ -148,7 +148,7 @@ NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GC
   "oz_name": "Sulfolobus acidocaldarius",
   "oz_note": "OneZoom 节点 OTT 98118（ozid -60602）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -317,7 +317,7 @@ NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GC
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。",
     "主图许可为 CC BY-SA 3.0，不是 CC BY。",
     "本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。"
   ]
 }
 ```

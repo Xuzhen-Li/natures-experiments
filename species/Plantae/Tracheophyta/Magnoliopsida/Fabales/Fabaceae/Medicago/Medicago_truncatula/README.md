@@ -98,7 +98,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
 
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。
 - 2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。
 
 ---
 
@@ -147,7 +147,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
   "oz_name": "Medicago truncatula",
   "oz_note": "OneZoom 节点 OTT 1060499（ozid -383909）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
   "pending_notes": [
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。",
     "2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。"
   ]
 }
 ```

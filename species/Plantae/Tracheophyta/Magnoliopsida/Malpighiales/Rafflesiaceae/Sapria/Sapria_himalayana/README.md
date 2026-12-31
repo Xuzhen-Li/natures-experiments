@@ -112,7 +112,7 @@ flowchart LR
 
 - 喜马拉雅寄生花的染色体数目与倍性 `[待确认]`。
 - 个体生活史周期（从寄主内潜伏到开花）、最大寿命与世代时间实测值 `[待确认]`。
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7279689/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 CITES 附录级别 [待确认]。
 
 ---
 
@@ -158,7 +158,7 @@ flowchart LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S3",
-  "origin_quote": "We present results of phylogenetic analyses of mitochondrial, nuclear, and plastid data showing that Rafflesiaceae are derived from within Euphorbiaceae, the spurge family.",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -439,7 +439,7 @@ flowchart LR
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
     "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
-    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7279689/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 CITES 附录级别 [待确认]。"
   ]
 }
 ```

@@ -91,7 +91,7 @@ NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `G
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5423960/iucnRedListCategory）。
 - 本轮没有找到合适的 CC BY 机制配图，颗石形成过程的示意图留给后续示意图任务。
 - 2013 年论文在 Europe PMC 的许可记录为 cc by-nc-sa，因此没有转载该文插图。
-- 物种精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Emiliania huxleyi 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -309,7 +309,7 @@ NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `G
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5423960/iucnRedListCategory）。",
     "本轮没有找到合适的 CC BY 机制配图，颗石形成过程的示意图留给后续示意图任务。",
     "2013 年论文在 Europe PMC 的许可记录为 cc by-nc-sa，因此没有转载该文插图。",
-    "物种精确起源年代 `[待确认]`。"
+    "TimeTree 的成对查询没有返回 Emiliania huxleyi 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```

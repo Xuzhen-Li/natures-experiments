@@ -86,7 +86,7 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。
 
 ---
 
@@ -135,7 +135,7 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
   "oz_name": "Trypanosoma brucei",
   "oz_note": "OneZoom 节点 OTT 494245（ozid -61584）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -301,7 +301,7 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。"
   ]
 }
 ```

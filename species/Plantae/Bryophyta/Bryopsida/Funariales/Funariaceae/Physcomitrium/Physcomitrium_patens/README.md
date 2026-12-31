@@ -115,7 +115,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。
 - 两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 `GCF_059467195.1` 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。
-- 小立碗藓本身的确切起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。
 - OneZoom 仍使用异名 *Physcomitrella patens*。
 
 ---
@@ -171,7 +171,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
   "oz_name": "Physcomitrella patens",
   "oz_note": "OneZoom 生命树叶节点 OTT 821359（leaf 142232），节点名称为异名 Physcomitrella patens；叶节点无年代标注。",
   "origin_source": "S7",
-  "origin_quote": "OneZoom leaf node is named Physcomitrella patens and has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。",
   "earth_periods": [
     "quaternary",
     "devonian"
@@ -444,7 +444,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。",
     "两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 GCF_059467195.1 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。",
-    "物种本身精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。",
     "OneZoom 仍使用异名 Physcomitrella patens"
   ]
 }

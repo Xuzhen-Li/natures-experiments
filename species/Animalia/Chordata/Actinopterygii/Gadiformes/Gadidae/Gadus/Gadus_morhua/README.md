@@ -191,7 +191,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S9",
-  "origin_quote": "Gadiformes node 114162 has no age annotation in local oz.sqlite; nearest dated ancestor Gadariae node 5553758 age 81.5 Ma; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gadus morhua 与 Gadus chalcogrammus 的最近共同祖先中位分化时间为 4.00 MYA，区间 2.4 - 5.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8049/1042646）。",
   "earth_periods": [
     "quaternary",
     "neogene",

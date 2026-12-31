@@ -98,7 +98,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
 
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。
 - 2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Nematostella vectensis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -322,7 +322,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
   "pending_notes": [
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。",
     "2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "TimeTree 的成对查询没有返回 Nematostella vectensis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```

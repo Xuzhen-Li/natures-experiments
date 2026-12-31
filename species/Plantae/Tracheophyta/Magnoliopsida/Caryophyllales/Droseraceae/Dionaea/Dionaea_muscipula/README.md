@@ -161,7 +161,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S6",
-  "origin_quote": "Droseraceae node 14966 and Caryophyllales node 216628 have no age annotation in local oz.sqlite; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dionaea muscipula 与 Drosera capensis 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4362/4366）。",
   "earth_periods": [
     "quaternary",
     "neogene",

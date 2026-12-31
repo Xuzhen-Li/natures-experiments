@@ -121,7 +121,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 裸鼹鼠种级精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。
 - 野外自然种群最大寿命与平均世代时间实测值 `[待确认]`。
 - 2025 年参考组装 `GCF_053883595.1` 对应的染色体锚定数目 `[待确认]`。
 - CITES 附录等级 `[待确认]`。
@@ -171,7 +171,7 @@ flowchart LR
   "origin_ma": 26.86,
   "origin_kind": "oz_node",
   "origin_source": "S7",
-  "origin_quote": "Bathyergidae node 692682 age 26.855142 Ma in local oz.sqlite; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。",
   "earth_periods": [
     "neogene",
     "paleogene",
@@ -471,7 +471,7 @@ flowchart LR
     }
   ],
   "pending_notes": [
-    "裸鼹鼠种级精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。",
     "野外自然种群最大寿命与平均世代时间实测值 [待确认]",
     "2025 年 RefSeq 参考组装 GCF_053883595.1 对应的染色体锚定数 [待确认]",
     "CITES 附录等级 [待确认]"

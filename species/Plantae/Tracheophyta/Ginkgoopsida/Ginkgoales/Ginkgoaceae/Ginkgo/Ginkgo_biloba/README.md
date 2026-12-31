@@ -88,7 +88,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。
 - NCBI 当前参考记录长度与 2021 年论文不一致，原因 [待确认]
 
 ---
@@ -137,7 +137,7 @@ graph LR
   "oz_name": "Ginkgo biloba",
   "oz_note": "OneZoom 节点 OTT 994084（ozid -172531）。",
   "origin_source": "S3",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,7 +313,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。",
     "NCBI 当前参考记录长度与 2021 年论文不一致，原因 [待确认]"
   ]
 }

@@ -100,7 +100,7 @@ NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`�
 
 - 学名 Giardia intestinalis、Giardia lamblia 与 GBIF 接受名 Giardia duodenalis 的对应关系已注明，分类路径在 GBIF 与 NCBI 之间不一致。
 - 中文维基百科条目「兰氏贾第鞭毛虫」的正文写作「蓝氏贾第鞭毛虫」，学名写作 Giardia lamblia：https://zh.wikipedia.org/wiki/兰氏贾第鞭毛虫 。本页标题用「蓝氏贾第鞭毛虫」，与该条正文一致。
-- 物种精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Giardia intestinalis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -320,7 +320,7 @@ NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`�
   "pending_notes": [
     "学名 Giardia intestinalis、Giardia lamblia 与 GBIF 接受名 Giardia duodenalis 的对应关系已注明，分类路径在 GBIF 与 NCBI 之间不一致。",
     "中文维基百科条目「兰氏贾第鞭毛虫」的正文写作「蓝氏贾第鞭毛虫」，学名写作 Giardia lamblia：https://zh.wikipedia.org/wiki/兰氏贾第鞭毛虫 。本页标题用「蓝氏贾第鞭毛虫」，与该条正文一致。",
-    "物种精确起源年代 `[待确认]`。"
+    "TimeTree 的成对查询没有返回 Giardia intestinalis 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```

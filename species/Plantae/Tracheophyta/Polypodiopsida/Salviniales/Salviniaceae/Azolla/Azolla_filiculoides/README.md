@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。
 - NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。
 
 ---
 
@@ -144,7 +144,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
   "oz_name": "Azolla filiculoides",
   "oz_note": "OneZoom 节点 OTT 58528（ozid -160820）。",
   "origin_source": "S3",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -306,7 +306,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。",
     "NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。"
   ]
 }
 ```

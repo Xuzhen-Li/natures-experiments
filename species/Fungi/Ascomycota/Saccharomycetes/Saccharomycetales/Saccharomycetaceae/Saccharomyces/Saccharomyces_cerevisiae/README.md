@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000146045.2`（`R64`，株系 S28
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。
 - 两个数字都保留：1996 年论文写作 5,885 个潜在蛋白编码基因，NCBI 注释为 6,477 个基因。两者都注明各自来源，不互相替换。
 - 全基因组加倍的具体年代 `[待确认]`。
-- 物种本身的精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。
 
 ---
 
@@ -162,7 +162,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000146045.2`（`R64`，株系 S28
   "oz_name": "Saccharomyces cerevisiae",
   "oz_note": "OneZoom 生命树叶节点 OTT 356221（leaf 626903）；叶节点无年代标注。",
   "origin_source": "S6",
-  "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -361,7 +361,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000146045.2`（`R64`，株系 S28
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。",
     "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
     "全基因组加倍的具体年代 [待确认]",
-    "物种本身精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。"
   ]
 }
 ```

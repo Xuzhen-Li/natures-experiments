@@ -96,7 +96,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。
 - 寿命和世代时间 [待确认]
 
@@ -147,7 +147,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
   "oz_name": "Artemisia annua",
   "oz_note": "OneZoom 节点 OTT 637444（ozid -463056）。",
   "origin_source": "S5",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -316,7 +316,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。",
     "寿命和世代时间 [待确认]"
   ]

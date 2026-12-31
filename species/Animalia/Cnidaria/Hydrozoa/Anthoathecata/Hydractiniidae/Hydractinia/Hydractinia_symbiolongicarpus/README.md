@@ -97,7 +97,7 @@ graph LR
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 2020 年综述以属为单位讨论再生，对本种的适用范围 `[待确认]`。
 - 两个数字都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。
 
 ---
 
@@ -146,7 +146,7 @@ graph LR
   "oz_name": "Hydractinia symbiolongicarpus",
   "oz_note": "OneZoom 节点 OTT 35793（ozid -817456）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ graph LR
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "2020 年综述以属为单位讨论再生，对本种的适用范围 `[待确认]`。",
     "两个数字都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。"
   ]
 }
 ```

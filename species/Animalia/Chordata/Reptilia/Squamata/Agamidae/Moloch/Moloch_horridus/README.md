@@ -133,7 +133,7 @@ flowchart LR
 
 ### 待确认事项
 
-- 澳洲棘蜥自身的起源年代、最大自然寿命、世代时间、窝卵数与孵化期 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。 自然寿命与世代时间 [待确认]。
 - 宿主基因组大小、染色体数目与倍性 `[待确认]`。
 - 中部须蜥是否完全缺乏皮肤毛细集水能力 `[待确认]`，中部须蜥在 NCBI 不同组装中的染色体数分别记为 18 与 16，两个数字都保留，不互相替换。
 - 对蚁酸及蚂蚁化学防御物质的生理耐受水平与 CITES 附录等级 `[待确认]`。
@@ -206,7 +206,7 @@ flowchart LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": null,
-  "origin_quote": null,
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。",
   "earth_periods": [
     "neogene",
     "quaternary",
@@ -891,7 +891,7 @@ flowchart LR
     }
   ],
   "pending_notes": [
-    "物种自身起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。",
     "飞蜥科 90 Ma / 澳洲亚科 43.0 Ma 与早期 30 Ma 分歧估算的差异 [待确认]",
     "最大自然寿命、世代时间、窝卵数与孵化期 [待确认]",
     "宿主基因组大小、染色体数目与倍性 [待确认]",

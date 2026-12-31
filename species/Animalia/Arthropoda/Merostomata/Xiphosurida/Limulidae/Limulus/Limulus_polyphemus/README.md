@@ -95,7 +95,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
 ### 4. 待核实事项
 
 - 2016 年论文的基因组总长本轮未核对，标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。
 
 ---
@@ -144,7 +144,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
   "oz_name": "Limulus polyphemus",
   "oz_note": "OneZoom 节点 OTT 511973（ozid -1078490）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -305,7 +305,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
   ],
   "pending_notes": [
     "2016 年论文的基因组总长本轮未核对，标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。",
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。"
   ]
 }

@@ -98,7 +98,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。
 - ES114 基因组论文本轮未核对，标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。
 
 ---
 
@@ -147,7 +147,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
   "oz_name": "Aliivibrio fischeri",
   "oz_note": "OneZoom 节点 OTT 79581（ozid -53916）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。",
     "ES114 基因组论文本轮未核对，标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。"
   ]
 }
 ```

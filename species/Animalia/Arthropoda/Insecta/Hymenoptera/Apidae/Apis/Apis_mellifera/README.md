@@ -164,7 +164,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S6",
-  "origin_quote": "Hymenoptera node 753726 and Insecta node 1062253 have no age annotation in local oz.sqlite; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apis mellifera 与 Apis laboriosa 的最近共同祖先中位分化时间为 16.2 MYA，区间 15.2 - 17.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7460/183418）。",
   "earth_periods": [
     "quaternary",
     "neogene",

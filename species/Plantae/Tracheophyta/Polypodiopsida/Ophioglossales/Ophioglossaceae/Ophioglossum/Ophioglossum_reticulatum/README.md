@@ -162,7 +162,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S8",
-  "origin_quote": "Ophioglossales node 687388 and Polypodiopsida node 166292 have no age annotation in local oz.sqlite; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ophioglossum reticulatum 与 Ophioglossum falcatum 的最近共同祖先中位分化时间为 82 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/58522/1008361）。",
   "earth_periods": [
     "quaternary",
     "neogene",

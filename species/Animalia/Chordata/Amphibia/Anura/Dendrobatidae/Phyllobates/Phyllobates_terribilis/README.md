@@ -117,7 +117,7 @@ flowchart LR
 
 - 2024 年参考组装 `GCF_046119375.1` 的精确染色体数目与倍性 `[待确认]`。
 - 野生个体的自然最大寿命、平均世代时间，以及野外 BTX 的确切节肢动物食源种类 `[待确认]`。
-- CITES 附录等级（需核对原表）与物种级精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录级别 [待确认]。
 
 ---
 
@@ -163,7 +163,7 @@ flowchart LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S6",
-  "origin_quote": "Amphibia node 544595 age 310.0 Ma in local oz.sqlite; Dendrobatidae and species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -425,7 +425,7 @@ flowchart LR
   "pending_notes": [
     "2024 年 RefSeq 参考组装 GCF_046119375.1 对应的染色体精确锚定数 [待确认]",
     "野外最大自然寿命、平均世代时间与 BTX 确切野外节肢动物食源 [待确认]",
-    "CITES 附录等级与种级精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录级别 [待确认]。"
   ]
 }
 ```

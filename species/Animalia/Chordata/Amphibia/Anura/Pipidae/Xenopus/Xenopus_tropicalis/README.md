@@ -122,7 +122,7 @@ graph LR
 - 人类 ICA 以 `TLX1` 编码突变为主因的一手证据 `[待确认]`；任务草稿中提及的 *JCI* 2016 文献在本轮真源包中未核到。
 - 本种再生机制作为独立遗传学问题的一手文献 `[待确认]`（标签按任务写入，机制不作外推）。
 - 野生种群的自然最大寿命、世代时间与完整地理分布 `[待确认]`。
-- 物种级精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。
 
 ---
 
@@ -175,7 +175,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S11",
-  "origin_quote": "Amphibia node 544595 age 310.0; Anura node 991547 and Pipidae node 465087 age null; Xenopus genus node MISS; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。",
   "earth_periods": [
     "carboniferous",
     "quaternary"
@@ -511,7 +511,7 @@ graph LR
     "热带爪蟾脾是否具有与 Xenopus laevis 相同的 XL 细胞 [待确认]",
     "人类 ICA 以 TLX1 编码突变为主因的证据 [待确认]；任务草稿 JCI 2016 本轮真源包未核到",
     "本种再生机制作为独立遗传学问题的一手文献 [待确认]",
-    "野生自然最大寿命、世代时间、完整地理分布与种级起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。 自然寿命与世代时间 [待确认]。"
   ]
 }
 ```

@@ -97,7 +97,7 @@ NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaf
 ### 4. 待核实事项
 
 - 染色体数目 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Entamoeba histolytica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -313,7 +313,7 @@ NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaf
   ],
   "pending_notes": [
     "染色体数目 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "TimeTree 的成对查询没有返回 Entamoeba histolytica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```
