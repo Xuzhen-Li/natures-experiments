@@ -8,19 +8,19 @@
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（17 个物种）
-- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（15 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（18 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（16 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（19 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（22 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（13 个物种）
 - [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（16 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（21 个物种）
-- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（12 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（22 个物种）
+- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（13 个物种）
 - [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（17 个物种）
 - [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（16 个物种）
 - [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（26 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
-- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（15 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（16 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -47,6 +47,7 @@
 | [Cyanophora paradoxa · *Cyanophora paradoxa*](Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md) | 灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。 | 只解决了问题的一部分 |
 | [Guillardia theta · *Guillardia theta*](Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md) | 隐藻保留了被吞入的真核藻类的缩小细胞核，即类核体，可用于研究次级内共生中内共生体的残余基因组为什么没有完全消失。 | 只解决了问题的一部分 |
 | [隐球出芽菌 · *Gemmata obscuriglobus*](Bacteria/Planctomycetota/Planctomycetia/Gemmatales/Gemmataceae/Gemmata/Gemmata_obscuriglobus/README.md) | 属于浮霉菌门的细菌，拟核由两层膜包裹，并以出芽方式分裂。它可用于比较细菌内部分区与真核细胞核。 | 只解决了问题的一部分 |
+| [杜氏盐藻 · *Dunaliella salina*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Dunaliellaceae/Dunaliella/Dunaliella_salina/README.md) | 耐盐的单细胞绿藻，能积累大量 β-胡萝卜素；线粒体和质体基因组含有大量非编码 DNA。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -71,6 +72,7 @@
 | [Spizellomyces punctatus · *Spizellomyces punctatus*](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md) | 多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。 | 只解决了问题的一部分 |
 | [Porphyra umbilicalis · *Porphyra umbilicalis*](Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md) | 多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。 | 只解决了问题的一部分 |
 | [灰色拟鬼伞 · *Coprinopsis cinerea*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md) | 研究真菌多细胞发育的模式蘑菇，两周可完成生命周期。染色体重组频率与不同类型基因的分布有关。 | 只解决了问题的一部分 |
+| [Sycon ciliatum · *Sycon ciliatum*](Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md) | 钙质海绵；发育基因的表达可用于比较海绵与其他动物的身体轴线，也能用于研究碳酸钙骨针的形成。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -126,6 +128,9 @@
 | [Geobacter sulfurreducens · *Geobacter sulfurreducens*](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md) | 能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。 | 只解决了问题的一部分 |
 | [Hypsibius exemplaris · *Hypsibius exemplaris*](Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md) | 可在实验室培养的透明缓步动物。干燥时细胞和线粒体会缩小，细胞外围出现特殊结构，复水后逐渐恢复。 | 只解决了问题的一部分 |
 | [Chlorobaculum tepidum · *Chlorobaculum tepidum*](Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md) | 厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。 | 只解决了问题的一部分 |
+| [黑鲫 · *Carassius carassius*](Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md) | 鳃的呼吸面积随氧气和温度变化；能够耐受完全无氧，并能维持无氧条件下的心脏输出。 | 只解决了问题的一部分 |
+| [北象海豹 · *Mirounga angustirostris*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md) | 血液储存大量氧气，静息屏息时血液氧含量大幅下降，仍能维持有氧代谢。 | 只解决了问题的一部分 |
+| [北美林蛙 · *Lithobates sylvaticus*](Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md) | 冬季体内大部分水分可以结冰；葡萄糖提高其耐冻能力，组织在缺氧时减少细胞凋亡。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -203,6 +208,7 @@
 | [鸭嘴海豆芽 · *Lingula anatina*](Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md) | 腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。 | 只解决了问题的一部分 |
 | [海月水母 · *Aurelia aurita*](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md) | 季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。 | 只解决了问题的一部分 |
 | [Pristionchus pacificus · *Pristionchus pacificus*](Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md) | 与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。 | 只解决了问题的一部分 |
+| [Priapulus caudatus · *Priapulus caudatus*](Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md) | 演化较慢的海底蜕皮动物，用于推断蜕皮动物祖先的身体结构和消化道发育方式。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -224,6 +230,7 @@
 | [粟酒裂殖酵母 · *Schizosaccharomyces pombe*](Fungi/Ascomycota/Schizosaccharomycetes/Schizosaccharomycetales/Schizosaccharomycetaceae/Schizosaccharomyces/Schizosaccharomyces_pombe/README.md) | 缺失 Atp12 会缩短裂殖酵母的时序寿命，并伴随线粒体碎片化。 | 只解决了问题的一部分 |
 | [Podospora anserina · *Podospora anserina*](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | 缺失线粒体复合体 I 组装因子 CIA30 会明显延长寿命，同时严重损害有性生殖。 | 只解决了问题的一部分 |
 | [北极蛤 · *Arctica islandica*](Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md) | 极长寿的双壳类，不同种群的最大寿命相差很大，同时具有较强的低氧耐受能力。 | 只解决了问题的一部分 |
+| [非洲象 · *Loxodonta africana*](Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/Loxodonta/Loxodonta_africana/README.md) | 体型巨大但癌症发生率低于预期；TP53 及其反转录基因参与增强细胞对 DNA 损伤的反应。 | 只解决了问题的一部分 |
 
 <a id="symbiosis"></a>
 
@@ -357,4 +364,5 @@
 | [Penicillium rubens · *Penicillium rubens*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md) | 生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。 | 只解决了问题的一部分 |
 | [Hirudo medicinalis · *Hirudo medicinalis*](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md) | 吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。 | 只解决了问题的一部分 |
 | [二斑叶螨 · *Tetranychus urticae*](Animalia/Arthropoda/Arachnida/Trombidiformes/Tetranychidae/Tetranychus/Tetranychus_urticae/README.md) | 可取食 1,100 多种植物的植食性螨。与消化和解毒有关的基因家族扩张，部分新基因来自水平基因转移。 | 只解决了问题的一部分 |
+| [Lineus longissimus · *Lineus longissimus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md) | 表皮黏液中含有作用于电压门控钠通道的肽类毒素；其神经肽还用于比较螺旋卵裂动物的信号系统。 | 只解决了问题的一部分 |
 
