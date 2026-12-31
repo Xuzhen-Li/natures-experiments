@@ -6,7 +6,7 @@
 **遗传学问题标签**：`登陆` · `次生代谢`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition) · [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> 江南卷柏是石松类植物。2011 年的研究报道了它的基因组，这是第一个被报道的非种子维管植物基因组。比较显示，次生代谢基因在石松类和被子植物谱系中都发生了广泛扩增。
+> 江南卷柏算石松类里的一支。2011 年那篇研究报道了它的基因组，这是第一个被报道的非种子维管植物基因组；拿去比对，次生代谢基因在石松类和被子植物两头都扩得挺猛。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Selaginella` |
 | 种 Species | `Selaginella moellendorffii` |
 
-> **分类路径**：`Plantae > Tracheophyta > Lycopodiopsida > Selaginellales > Selaginellaceae > Selaginella > Selaginella moellendorffii`（OneZoom 节点 OTT `799880`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Tracheophyta / Lycopodiopsida / Selaginellales / Selaginellaceae。本库此前没有石松纲档案。
+> **分类路径**：`Plantae > Tracheophyta > Lycopodiopsida > Selaginellales > Selaginellaceae > Selaginella > Selaginella moellendorffii`（OneZoom 节点 OTT `799880`）。GBIF Backbone 记的是 ACCEPTED，路线走 Plantae / Tracheophyta / Lycopodiopsida / Selaginellales / Selaginellaceae。这库前面没存过石松纲的档。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Selaginella_moellendorffii_Hieron._%28AM_AK363570-3%29.jpg/960px-Selaginella_moellendorffii_Hieron._%28AM_AK363570-3%29.jpg" alt="江南卷柏 Selaginella moellendorffii" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图出自开放获取论文，走 CC BY 协议，来源和许可压在图底了，原文件没动。
 
 ![江南卷柏的根托和根的二叉分枝](../../../../../../../../figures/verified_20270101_wave5/OA36_selaginella_rhizophore.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 石松类的基因组，以及次生代谢基因的扩增
 
-江南卷柏（*Selaginella moellendorffii*）属于石松类。Banks 等（2011）写道，维管植物约在 4.1 亿年前出现，随后分成几个谱系，其中只有两个延续至今：真叶植物（蕨类和种子植物）和石松类。[S1]
+江南卷柏（*Selaginella moellendorffii*）归在石松类。Banks 等（2011）说，维管植物大概 4.1 亿年前冒出来，分了几支，活到现在的就剩两路：真叶植物（蕨类和种子植物）跟石松类。[S1]
 
-该研究报道了江南卷柏的基因组序列，这是第一个被报道的非种子维管植物基因组。通过比较演化上不同类群的基因组成，作者发现，从配子体占优势到孢子体占优势的生活史转变，所需的新基因远少于从非种子维管植物到开花植物的转变。次生代谢基因则在石松类和被子植物谱系中都发生了广泛而且平行的扩增。[S1]
+那篇论文报出它的基因组序列，头一个非种子维管植物基因组。拿不同演化支的基因凑一块比，作者发现生活史从配子体占主切到孢子体占主，要的新基因比从非种子维管植物跨到开花植物少得多；次生代谢基因倒是两头都扩得挺宽，在石松类和被子植物里平行扩增。[S1]
 
-江南卷柏在转录后基因调控上有所不同，包括小 RNA 对重复元件的调控、缺少反式作用小干扰 RNA 途径，以及细胞器基因的广泛 RNA 编辑。[S1]
+转录后调控上它也走得不太一样，小 RNA 管重复元件，缺反式作用小干扰 RNA 通路，细胞器基因的 RNA 编辑还铺得挺广。[S1]
 
-Fang 等（2019）描述了卷柏的根托和根的二叉分枝，并报道生长素不能诱导江南卷柏的根分枝。[S2]
+Fang 等（2019）写了卷柏的根托和根的二叉分枝，还报出生长素催不动江南卷柏的根分枝。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `799880`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。维管植物出现的时间在论文中写作约 4.1 亿年前，这不是本种的起源年代。
+OneZoom 生命树挂了它的叶节点（OTT `799880`），节点没带年代。这物种具体在何时出现，标 `[待确认]`，论文里约 4.1 亿年前是维管植物出现的时间，别当成本种的年代。
 
 ---
 
 ## 身体构造与关键表型
 
-石松类维管植物。有根托，根可二叉分枝。[S2]
+石松类维管植物，长根托，根能二叉分枝。[S2]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级别为 Scaffold，总长 212,315,224 bp。[S3] 2011 年论文摘要没有给出基因组总长。
+NCBI Datasets 给它的参考基因组记录是 `GCF_000143415.4`，Scaffold 级别，全长 212,315,224 bp。[S3] 2011 年论文摘要没给基因组总长。
 
 ---
 
@@ -84,15 +84,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级别为 Scaffold，总长 212,315,224 bp。[S3] 2011 年论文摘要没有给出基因组总长。
+NCBI Datasets 给它的参考基因组记录是 `GCF_000143415.4`，Scaffold 级别，全长 212,315,224 bp。[S3] 2011 年论文摘要没给基因组总长。
 
 ### 2. 已阐明的核心分子机制
 
-江南卷柏基因组是第一个被报道的非种子维管植物基因组。次生代谢基因在石松类和被子植物中平行扩增。
+江南卷柏基因组是头一个报出来的非种子维管植物基因组，次生代谢基因在石松类和被子植物里平行扩增。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 石松类和被子植物次生代谢基因的平行扩增，是否对应相似的代谢产物，本页引用的基因组摘要没有列出具体产物。
+[推测] 石松类和被子植物次生代谢基因平行扩增，到底对应的是不是差不多的代谢物，这页引的基因组摘要没摊出具体名单。
 
 ### 4. 待核实事项
 

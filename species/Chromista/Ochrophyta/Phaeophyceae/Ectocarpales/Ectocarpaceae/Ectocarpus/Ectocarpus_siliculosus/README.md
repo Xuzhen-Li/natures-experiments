@@ -6,7 +6,7 @@
 **遗传学问题标签**：`耐盐`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
-> 长囊水云是褐藻的模式物种。2010 年的基因组论文写道，褐藻是少数演化出复杂多细胞性的真核谱系之一，并报道了该种 214 Mbp 的基因组序列。
+> 长囊水云是褐藻的模式物种。2010 年那篇基因组论文讲到，褐藻是少数演化出复杂多细胞性的真核谱系之一，顺手给出了它 214 Mbp 的基因组。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Ectocarpus` |
 | 种 Species | `Ectocarpus siliculosus` |
 
-> **分类路径**：`Chromista > Ochrophyta > Phaeophyceae > Ectocarpales > Ectocarpaceae > Ectocarpus > Ectocarpus siliculosus`（OneZoom 节点 OTT `878345`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Ochrophyta / Phaeophyceae / Ectocarpales / Ectocarpaceae。
+> **分类路径**：`Chromista > Ochrophyta > Phaeophyceae > Ectocarpales > Ectocarpaceae > Ectocarpus > Ectocarpus siliculosus`（OneZoom 节点 OTT `878345`）。GBIF Backbone 把它记作 ACCEPTED，走 Chromista / Ochrophyta / Phaeophyceae / Ectocarpales / Ectocarpaceae 这一串。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ectocarpus_siliculosus.jpg/960px-Ectocarpus_siliculosus.jpg" alt="长囊水云 Ectocarpus siliculosus" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这几张图挑自开放获取论文，走 CC BY 协议。出处和许可压在图底，原文件没动半点。
 
 ![无菌培养和有菌培养的水云形态](../../../../../../../../figures/verified_20270101_wave6/OA41_ectocarpus_morphology.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 独立起源的褐藻多细胞性
 
-长囊水云（*Ectocarpus siliculosus*）是褐藻。Cock 等（2010）写道，褐藻与绿色植物的亲缘关系很远，演化历史也很不相同。这些海藻是岩岸生态系统中的优势种类。[S1]
+长囊水云（*Ectocarpus siliculosus*）属于褐藻。Cock 等（2010）提过，褐藻跟绿色植物亲缘关系很远，演化历史也很不相同。这些海藻是岩岸生态系统中的优势种类。[S1]
 
-作者写道，褐藻是少数演化出复杂多细胞性的真核谱系之一。该研究报道了丝状褐藻 *Ectocarpus siliculosus* 的 214 Mbp 基因组序列，并称它是褐藻的模式生物，与 kelp 类亲缘较近。[S1]
+论文里说，褐藻在真核生物里算极少数能演化出复杂多细胞性的支系。团队测定了丝状褐藻 *Ectocarpus siliculosus* 的 214 Mbp 基因组，把它当成褐藻模式生物，跟 kelp 类亲缘还挺近。[S1]
 
-基因组特征包括扩展的捕光和色素合成基因，以及卤素代谢等新的代谢过程。作者认为，这些特征有助于解释它怎样应对变化很大的潮间带环境。[S1]
+翻开基因组能看到几个实打实的特点：捕光和色素合成基因发生了扩增，还出现了卤素代谢等新的代谢过程。作者认为，这些特征有助于解释它怎样应对变化很大的潮间带环境。[S1]
 
-Tapia 等（2016）报道，在无菌条件下培养时，丝状褐藻模式种 *Ectocarpus* sp. 失去分枝形态，长成小球状。从单藻培养中分离的附着细菌里，有六株能恢复无菌水云的形态和繁殖特征。[S2] 该文写的是 *Ectocarpus* sp.，没有在摘要中限定为 *Ectocarpus siliculosus*，种级对应标 `[待确认]`。
+Tapia 等（2016）报道，丝状褐藻模式种 *Ectocarpus* sp. 在无菌条件下培养时失去分枝形态，最后长成小球状。从单藻培养里分离的附着细菌中，有六株能恢复无菌水云的形态和繁殖特征。[S2] 文章写的是 *Ectocarpus* sp.，摘要没锁死到 *Ectocarpus siliculosus*，种级对应先标 `[待确认]`。
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `878345`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂着它的叶节点（OTT `878345`），没标年代。这物种具体何时出现，标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-丝状褐藻。褐藻是独立演化出复杂多细胞性的真核谱系之一。[S1]
+丝状褐藻。褐藻是少数演化出复杂多细胞性的真核谱系之一。[S1]
 
-2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。
+2010 年论文报的是 214 Mbp。[S1] NCBI Datasets 录的记录是 `GCA_964200065.2`，Contig 级别，200,168,972 bp，组装名 PHAEEsilM_V1.2。两套数字统计口径不同，别直接对换。
 
 ---
 
@@ -84,15 +84,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。
+2010 年论文给的数字是 214 Mbp。[S1] NCBI Datasets 里的记录是 `GCA_964200065.2`，Contig 级别，200,168,972 bp，叫 PHAEEsilM_V1.2。两套数字口径不同，不能拿来顶替。
 
 ### 2. 已阐明的核心分子机制
 
-褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。
+褐藻是极少数演化出复杂多细胞性的真核谱系。2010 年论文报的长囊水云基因组是 214 Mbp。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 褐藻复杂多细胞性具体依赖哪些基因，以及微生物怎样参与维持分枝形态，本页引用的文献只给出部分线索。
+[推测] 褐藻的复杂多细胞性到底靠哪几组基因，还有微生物怎么帮着留住分枝，这页引用的文献只提供了部分信息。
 
 ### 4. 待核实事项
 

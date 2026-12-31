@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 大肠杆菌是研究基因调控的经典细菌。1961 年 Jacob 和 Monod 讨论了蛋白质合成的遗传调控机制。1997 年的研究报道了大肠杆菌 K-12 的完整基因组序列。
+> 大肠杆菌是聊基因调控绕不开的细菌。Jacob 和 Monod 在 1961 年分析了蛋白质合成的遗传调控机制，1997 年那篇论文又把大肠杆菌 K-12 的全套基因组序列发表了。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Escherichia` |
 | 种 Species | `Escherichia coli` |
 
-> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Enterobacteriaceae > Escherichia > Escherichia coli`（OneZoom 节点 OTT `756477`）。GBIF Backbone 的一条物种记录 usageKey 6110934 将 Escherichia coli 记为 DOUBTFUL，门为 Proteobacteria。另一条记录 usageKey 232209463 记为 ACCEPTED，门同为 Proteobacteria，目为 Enterobacteriales。本页目录的目采用 Enterobacterales，并在此注明与该条记录的差异。本页目录按物种存放。OneZoom 物种节点 OTT 474506 没有 ozid，生命树定位使用菌株 K-12 W3110，OTT 756477。
+> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Enterobacteriaceae > Escherichia > Escherichia coli`（OneZoom 节点 OTT `756477`）。GBIF Backbone 里有条物种记录 usageKey 6110934 把 Escherichia coli 标成 DOUBTFUL，门是 Proteobacteria；另有一条 usageKey 232209463 记为 ACCEPTED，门同为 Proteobacteria，目写 Enterobacteriales。这页目录按物种存，目用 Enterobacterales，跟那条记录不一致，这里一并标明；OneZoom 物种节点 OTT 474506 没 ozid，生命树定位走的是菌株 K-12 W3110，OTT 756477。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Escherichia_coli_%28MCC%29.jpg/960px-Escherichia_coli_%28MCC%29.jpg" alt="麦康凯琼脂上的大肠杆菌" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图出自开放获取论文，走 CC BY 协议，来源和许可压在图底了，原文件没动。
 
 ![大肠杆菌乳糖操纵子上的 RNA 聚合酶占用](../../../../../../../../figures/verified_20270101/OA30_stracy2016_fig1_ecoli_lac_rnap.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 乳糖操纵子，以及 K-12 基因组
 
-大肠杆菌（*Escherichia coli*）是革兰氏阴性细菌。Jacob 和 Monod（1961）讨论了蛋白质合成的遗传调控机制，乳糖操纵子后来成为这一类调控的经典例子。[S1]
+大肠杆菌（*Escherichia coli*）属于革兰氏阴性菌。Jacob 和 Monod（1961）把蛋白质合成的遗传调控机制阐明后，乳糖操纵子就成了这类调控的活教材。[S1]
 
-Blattner 等（1997）报道了大肠杆菌 K-12 的完整基因组序列，长度为 4,639,221 bp。注释的 4,288 个蛋白编码基因中，38% 没有指定功能。与另外五个已测序微生物比较，可以看到普遍存在的基因家族，也可以看到分布较窄的基因家族。大肠杆菌内部也有许多相似基因组成的家族。最大的旁系同源蛋白家族含有 80 个 ABC 转运蛋白。[S2]
+Blattner 等（1997）报出大肠杆菌 K-12 的完整基因组，长 4,639,221 bp。标出来的 4,288 个蛋白编码基因里，38% 还没挂上明确功能。拿它跟另外五个测过序的微生物比较，既能看到普遍存在的基因家族，也能看到分布较窄的基因家族；它自身内部也有许多相似基因组成的家族，最大的旁系同源家族塞着 80 个 ABC 转运蛋白。[S2]
 
-该基因组整体上按局部复制方向组织：鸟嘌呤、可能与复制和重组有关的寡核苷酸，以及大多数基因，都按这个方向排列。基因组还含有插入序列、噬菌体残余，以及许多组成异常的片段，表明基因组可以通过水平转移发生改变。[S2]
+整条基因组大致顺着局部复制方向排，鸟嘌呤、疑似跟复制和重组沾边的寡核苷酸，还有大多数基因都在这个朝向上。里头还混着插入序列、噬菌体残余，以及不少组成跳脱的片段，说明水平转移一直在改它的底子。[S2]
 
-Sendy 等（2016）测量了 MG1655 染色体上乳糖操纵子区域的 RNA 聚合酶占用，用来观察乳糖操纵子的转录通量。[S3]
+Sendy 等（2016）量了 MG1655 染色体上乳糖操纵子那块的 RNA 聚合酶占用，拿来看转录通量。[S3]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 可以定位菌株 K-12 W3110（OTT `756477`），该节点不带年代。物种节点 OTT `474506` 没有可定位的 ozid。物种或菌株的精确起源年代标 `[待确认]`。
+OneZoom 能定到菌株 K-12 W3110（OTT `756477`），不过节点没带年代。物种节点 OTT `474506` 没可定位的 ozid，物种或菌株具体的起源时间标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-杆状细菌。乳糖操纵子的表达受调控。不同 K-12 菌株的基因组长度并不相同。[S2][S4]
+杆状菌，乳糖操纵子的表达受调控，不同 K-12 菌株的基因组长度也各不相同。[S2][S4]
 
 1997 年论文给出的 K-12 基因组是 4,639,221 bp，该序列属于 MG1655，不是 W3110。[S2] NCBI 对菌株 W3110（TaxID 316407）列出多条组装。其中 `GCF_000010245.2`（ASM1024v1）为 Complete Genome，总长 4,646,332 bp。[S4] 另有长度不同的 W3110 组装，本页不把它们合并成一个数字。
 
@@ -88,18 +88,18 @@ graph LR
 
 ### 2. 已阐明的核心分子机制
 
-K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残余和水平转移留下的片段。乳糖操纵子是基因调控研究的经典系统。
+K-12 基因组序列长 4,639,221 bp，塞着插入序列、噬菌体残余和水平转移留下的片段，乳糖操纵子也是基因调控研究的老牌系统。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 不同 K-12 菌株之间的基因组长度差异，有多少来自插入序列和噬菌体片段，还需要逐条组装对照。
+[推测] 不同 K-12 菌株之间那点基因组长度差，到底有多少是插入序列和噬菌体片段造成的，还需要逐条比较组装。
 
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/232209463/iucnRedListCategory）。
-- GBIF 有一条记录将本种标为 DOUBTFUL。
-- OneZoom 物种节点没有 ozid，定位使用菌株 W3110。
-- 1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。
+- GBIF 有条记录把本种标成 DOUBTFUL。
+- OneZoom 物种节点没 ozid，定位走的是菌株 W3110。
+- 1997 年基因组数字归 MG1655，不能写成 W3110 的长度。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。
 
 ---

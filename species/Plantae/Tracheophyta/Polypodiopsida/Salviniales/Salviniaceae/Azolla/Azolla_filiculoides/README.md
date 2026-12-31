@@ -6,7 +6,7 @@
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
-> 细叶满江红属于满江红属。满江红与丝状蓝细菌 Nostoc azollae 构成一种模式共生。漂浮的群体能利用光能固定二氧化碳和氮气。
+> 满江红属里有个细叶满江红。满江红与丝状蓝细菌 Nostoc azollae 形成一种模式共生。漂浮在水面的群体能利用光能固定二氧化碳和氮气。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Azolla` |
 | 种 Species | `Azolla filiculoides` |
 
-> **分类路径**：`Plantae > Tracheophyta > Polypodiopsida > Salviniales > Salviniaceae > Azolla > Azolla filiculoides`（OneZoom 节点 OTT `58528`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Tracheophyta / Polypodiopsida / Salviniales / Salviniaceae。本库已有蕨类纲的网脉瓶尔小草，但没有满江红。
+> **分类路径**：`Plantae > Tracheophyta > Polypodiopsida > Salviniales > Salviniaceae > Azolla > Azolla filiculoides`（OneZoom 节点 OTT `58528`）。GBIF Backbone 认它为 ACCEPTED，走 Plantae / Tracheophyta / Polypodiopsida / Salviniales / Salviniaceae 这条线。这库里以前有蕨类纲的网脉瓶尔小草，满江红还是头一回见。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Azolla_filiculoides_111586158.jpg/960px-Azolla_filiculoides_111586158.jpg" alt="细叶满江红 Azolla filiculoides" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这几张图出自开放获取论文，走 CC BY 协议。出处和许可就在图下，原文件没动过。
 
 ![细叶满江红茎尖中的念珠藻群体](../../../../../../../../figures/verified_20270101_wave5/OA39_azolla_nostoc_apex.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 蕨类与念珠藻的共生
 
-细叶满江红（*Azolla filiculoides*）是水生蕨类。Dijkhuizen 等（2021）写道，满江红属水蕨与丝状蓝细菌 *Nostoc azollae* 构成一种模式共生。这种共生使植物能够占据水面，并具有对更可持续作物有吸引力的性状：漂浮的群体利用光能，以较高速率固定二氧化碳和氮气。[S1]
+细叶满江红（*Azolla filiculoides*）是水生蕨类。Dijkhuizen 等（2021）提到，满江红属水蕨和丝状蓝细菌 *Nostoc azollae* 搭成了一套模式共生。靠这层配合，植物能占满水面，并具有对发展更可持续的作物很有吸引力的性状：漂在水上的群体利用光能，以较高速率固定二氧化碳和氮气。[S1]
 
-它们的有性生殖是异型孢子。蕨类从营养生长转向产生孢子的阶段，其调控在很大程度上还不清楚。[S1]
+有性生殖走的是异型孢子。不过这蕨类从长叶子切到出孢子，中间怎么调控转换，现在还说不清。[S1]
 
-该文图 1 显示，细叶满江红孢子体的茎尖含有顶端的 *Nostoc azollae* 群体、毛状体和孢子果原基。[S1]
+那篇论文的图 1 清楚地显示，细叶满江红孢子体茎尖里装着顶端的 *Nostoc azollae* 群体、毛状体，还有孢子果原基。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `58528`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂着它的叶节点（OTT `58528`），没带年代。这物种具体何时出现，标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-漂浮的水生蕨类。茎尖含有共生蓝细菌 *Nostoc azollae* 的群体。[S1]
+漂在水面上的蕨类。茎尖里带着共生蓝细菌 *Nostoc azollae* 的群体。[S1]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级别为 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于通常的蕨类核基因组，它是否代表完整核基因组标 `[待确认]`。本页不把它写成核基因组大小。
+NCBI Datasets 录的参考基因组是 `GCA_910574055.2`，Scaffold 级别，4,794,733 bp，叫 Azfil_double-filtered_wild-strain。[S2] 这数字比一般蕨类核基因组小得多，算不算完整核基因组，标 `[待确认]`。这页不把它当核基因组大小写。
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级别为 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于通常的蕨类核基因组，它是否代表完整核基因组标 `[待确认]`。本页不把它写成核基因组大小。
+NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别，4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 比常见蕨类核基因组小太多，到底算不算完整核基因组，标 `[待确认]`。这页不把它写成核基因组大小。
 
 ### 2. 已阐明的核心分子机制
 
-满江红与 Nostoc azollae 构成共生，漂浮群体能固定二氧化碳和氮气。茎尖含有顶端的共生蓝细菌群体。
+满江红跟 Nostoc azollae 形成共生，漂浮群体能固碳也能固氮。茎尖里有顶端的共生蓝细菌群体。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 宿主怎样在世代之间传递共生蓝细菌，本页引用的论文没有在摘要中给出完整过程。
+[推测] 宿主怎么一代代把共生蓝细菌传下去，这篇引用的论文摘要里没交待全。
 
 ### 4. 待核实事项
 

@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
 
-> 赫氏颗石藻是形成碳酸钙颗石的海洋浮游植物。2013 年的研究报道了第一个定鞭藻参考基因组，并比较了另外 13 个分离株，提出该种具有泛基因组。
+> 赫氏颗石藻是披着碳酸钙颗石的海里浮游植物。2013 年那篇论文报道了第一个定鞭藻参考基因组，并比较了另外 13 个分离株做对比，提出该种有泛基因组。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Emiliania` |
 | 种 Species | `Emiliania huxleyi` |
 
-> **分类路径**：`Chromista > Haptophyta > Prymnesiophyceae > Isochrysidales > Noelaerhabdaceae > Emiliania > Emiliania huxleyi`（OneZoom 节点 OTT `695761`）。GBIF Backbone 将本种记为 ACCEPTED，界为 Chromista，路径为 Haptophyta / Prymnesiophyceae / Isochrysidales / Noelaerhabdaceae。本库此前没有定鞭藻门档案。NCBI 参考基因组记录属于菌株 CCMP1516，TaxID 280463。
+> **分类路径**：`Chromista > Haptophyta > Prymnesiophyceae > Isochrysidales > Noelaerhabdaceae > Emiliania > Emiliania huxleyi`（OneZoom 节点 OTT `695761`）。GBIF Backbone 记的是 ACCEPTED，界写 Chromista，路线走 Haptophyta / Prymnesiophyceae / Isochrysidales / Noelaerhabdaceae。这库前面没存过定鞭藻门档案。NCBI 参考基因组记录挂在菌株 CCMP1516 名下，TaxID 280463。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Emiliania_huxleyi_coccolithophore_%28PLoS%29.png/960px-Emiliania_huxleyi_coccolithophore_%28PLoS%29.png" alt="赫氏颗石藻 Emiliania huxleyi 扫描电镜" width="100%" />
@@ -29,27 +29,27 @@
 
 ## 自然志 · 颗石，以及菌株之间的泛基因组
 
-赫氏颗石藻（*Emiliania huxleyi*）是颗石藻。Read 等（2013）写道，颗石藻影响全球气候已超过 2 亿年，在一些系统中可占全部碳固定的 20%。它们形成的藻华可以覆盖数十万平方公里，并因碳酸钙外壳而能从太空看见。[S1]
+赫氏颗石藻（*Emiliania huxleyi*）就是颗石藻。Read 等（2013）说，颗石藻影响全球气候超过 2 亿年了，个别海区里能占掉全部碳固定的 20%。它们一爆藻华能铺开几十万平方公里，白亮亮的碳酸钙壳子从太空都能拍到。[S1]
 
-颗石藻既以有机物和方解石的形式把碳输出到海底，也在钙化过程中释放二氧化碳。因此它们对碳循环的影响是复杂的，既可以推动二氧化碳产生，也可以推动吸收、封存和向深海输出。[S1]
+这种藻类对碳循环的影响比较复杂。它既用有机物和方解石往海底沉碳，又在钙化时往外冒二氧化碳，所以能推高二氧化碳，也能吸碳、封存、往深海送。[S1]
 
-该研究报道了菌株 CCMP1516 的第一个定鞭藻参考基因组，以及另外 13 个分离株的序列。分析揭示了一个泛基因组，即核心基因加上在菌株之间可变分布的基因，并认为这可能得到该基因组中一套不典型的重复序列的支持。[S1]
+同一篇研究又报道了菌株 CCMP1516 的参考基因组，这是头一份定鞭藻参考基因组，另外还拼了 13 个分离株。对下来是个泛基因组，核心基因加上各菌株分布不同的可变基因，多半还得到基因组里一套不典型重复序列的支持。[S1]
 
-von Dassow 等（2009）比较了赫氏颗石藻单倍体和二倍体细胞的转录组，说明生活史的这两个阶段在功能上有分化。[S2]
+von Dassow 等（2009）把赫氏颗石藻单倍体和二倍体细胞的转录组放在一起看，生活史这两个阶段的功能确实不同。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `695761`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂了它的叶节点（OTT `695761`），不过节点上没带年代。这物种具体在何时出现，标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-单细胞海洋浮游植物，细胞外有碳酸钙颗石。生活史包括单倍体和二倍体细胞。[S1][S2]
+单细胞海洋浮游植物，壳子是碳酸钙颗石，生活史里单倍体和二倍体细胞都在跑。[S1][S2]
 
-NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `GCF_000372725.1`，组装级别为 Scaffold，总长 167,675,649 bp。[S3] 2013 年论文的参考基因组也是 CCMP1516。物种 TaxID 2903 与该菌株记录不是同一等级。
+NCBI Datasets 给菌株 CCMP1516（TaxID 280463）的参考基因组记录是 `GCF_000372725.1`，Scaffold 级别，全长 167,675,649 bp。[S3] 2013 年论文认的参考基因组也是 CCMP1516，跟物种 TaxID 2903 不是同一档。
 
 ---
 
@@ -76,21 +76,21 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `GCF_000372725.1`，组装级别为 Scaffold，总长 167,675,649 bp。[S3] 2013 年论文的参考基因组也是 CCMP1516。物种 TaxID 2903 与该菌株记录不是同一等级。
+NCBI Datasets 给菌株 CCMP1516（TaxID 280463）的参考基因组记录是 `GCF_000372725.1`，Scaffold 级别，全长 167,675,649 bp。[S3] 2013 年论文认的参考基因组也是 CCMP1516，跟物种 TaxID 2903 不在同一个层级。
 
 ### 2. 已阐明的核心分子机制
 
-参考基因组来自菌株 CCMP1516。不同分离株之间存在核心基因加可变基因组成的泛基因组。单倍体和二倍体细胞的转录组有功能分化。
+参考基因组出自菌株 CCMP1516，各分离株凑出核心基因加可变基因的泛基因组，单倍体和二倍体细胞的转录组也分了工。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 泛基因组中那些只出现在部分菌株的基因，怎样对应不同海域的分布，还需要把菌株基因组成和生态分布放在一起看。
+[推测] 泛基因组里那些只冒头于部分菌株的基因，到底怎么跟各片海域的分布对上号，还得把基因组成跟生态分布合起来看。
 
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5423960/iucnRedListCategory）。
-- 本轮没有找到合适的 CC BY 机制配图，颗石形成过程的示意图留给后续示意图任务。
-- 2013 年论文在 Europe PMC 的许可记录为 cc by-nc-sa，因此没有转载该文插图。
+- 这轮没找到合适的 CC BY 机制图，颗石怎么长出来的示意图留给后面再画。
+- 2013 年论文在 Europe PMC 标的是 cc by-nc-sa，所以没搬它的插图。
 - TimeTree 的成对查询没有返回 Emiliania huxleyi 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
