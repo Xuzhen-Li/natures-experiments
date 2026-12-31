@@ -1,0 +1,314 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=limulus-polyphemus)
+
+# 美洲鲎 · *Limulus polyphemus*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`511973` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6850` · **GBIF**：[`1010610`](https://www.gbif.org/species/1010610)  
+**遗传学问题标签**：`感觉极端`
+**大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
+
+> 美洲鲎是现存四种鲎中研究最多的一种。2016 年的基因组研究写道，它的视觉系统的结构和功能长期是理解节肢动物视觉系统演化的重要研究对象。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Animalia` |
+| 门 Phylum | `Arthropoda` |
+| 纲 Class | `Merostomata` |
+| 目 Order | `Xiphosurida` |
+| 科 Family | `Limulidae` |
+| 属 Genus | `Limulus` |
+| 种 Species | `Limulus polyphemus` |
+
+> **分类路径**：`Animalia > Arthropoda > Merostomata > Xiphosurida > Limulidae > Limulus > Limulus polyphemus`（OneZoom 节点 OTT `511973`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Arthropoda / Merostomata / Xiphosurida / Limulidae。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Atlantic_horseshoe_crab_%28Limulus_polyphemus%29_%281%29.jpg/960px-Atlantic_horseshoe_crab_%28Limulus_polyphemus%29_%281%29.jpg" alt="美洲鲎 Limulus polyphemus" width="100%" />
+</p>
+<p align="center"><sub>水族箱中的美洲鲎（Limulus polyphemus）。摄影：domdomegg，许可协议：CC BY 4.0。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![鲎的视觉器官和神经系统](../../../../../../../../figures/verified_20270101_wave6/OA48_limulus_visual_system.jpg)
+
+*Eyes and nervous system of the horseshoe crab. Battelle BA, Ryan JF, Kempler KE, et al. (2016). Opsin Repertoire and Expression Patterns in Horseshoe Crabs: Evidence from the Genome of Limulus polyphemus. Genome Biology and Evolution, Fig. 1. doi:10.1093/gbe/evw100 (PMC4898813). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 复眼、中眼，以及视蛋白
+
+美洲鲎（*Limulus polyphemus*）是剑尾类螯肢动物。Battelle 等（2016）写道，鲎是螯肢动物中与蛛形纲姐妹的剑尾类，对理解真螯肢动物最近共同祖先以及节肢动物的演化和多样化很重要。[S1]
+
+美洲鲎是现存四种鲎中研究最多的一种。它的视觉系统的结构和功能长期是理解节肢动物视觉系统演化的重要研究对象。视蛋白是视觉色素的蛋白组分，研究鲎的视蛋白基因，对理解螯肢动物以及更广的节肢动物中视蛋白的演化和多样化也很重要。[S1]
+
+该研究测序并组装了美洲鲎的核基因组，并用这些数据注释视蛋白的全部组成。[S1]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `511973`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+剑尾类螯肢动物，具有侧复眼和中眼。[S1]
+
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 美洲鲎<br/>Limulus polyphemus (OTT 511973)"]
+  B["近缘对照 · 黑腹果蝇<br/>Drosophila melanogaster (OTT 505714)"]
+  C["远缘对照 · 西方蜜蜂<br/>Apis mellifera (OTT 461645)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **美洲鲎** *Limulus polyphemus* | `511973` | 美洲鲎；视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象 |
+| 近缘对照 | 黑腹果蝇 *Drosophila melanogaster* | `505714` | 同为节肢动物，但属于昆虫，视觉系统的研究传统不同。 |
+| 远缘对照 | 西方蜜蜂 *Apis mellifera* | `461645` | 另一种视觉和感觉行为研究较多的节肢动物。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。
+
+### 2. 已阐明的核心分子机制
+
+美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 各类视蛋白怎样分工，以及鲎的视觉与蛛形纲视觉怎样对应，本页没有写成已经解决。
+
+### 4. 待核实事项
+
+- 2016 年论文的基因组总长本轮未核对，标 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+- IUCN 等级本轮未核对，记为 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Battelle BA, Ryan JF, Kempler KE, et al. (2016). Opsin Repertoire and Expression Patterns in Horseshoe Crabs: Evidence from the Genome of Limulus polyphemus. Genome Biology and Evolution. [https://doi.org/10.1093/gbe/evw100](https://doi.org/10.1093/gbe/evw100) | 来源 | 视蛋白组成与视觉系统；CC BY 4.0 |
+| `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6850 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report) | 来源 | GCF_000517525.1，1,828,256,766 bp |
+| `S4` | `1` | OneZoom 生命树与 GBIF 1010610 [https://www.gbif.org/species/1010610](https://www.gbif.org/species/1010610) | 来源 | OTT 511973 |
+
+### 图片版权与署名
+
+- 主图：[File:Atlantic_horseshoe_crab_(Limulus_polyphemus)_(1).jpg](https://commons.wikimedia.org/wiki/File:Atlantic_horseshoe_crab_(Limulus_polyphemus)_(1).jpg)。水族箱中的美洲鲎（Limulus polyphemus）。摄影：domdomegg，许可协议：CC BY 4.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Limulus polyphemus",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "limulus-polyphemus",
+  "sci_name": "Limulus polyphemus",
+  "common_zh": "美洲鲎",
+  "common_en": "Limulus polyphemus",
+  "kingdom_or_clade": "Animalia / Arthropoda / Merostomata / Xiphosurida / Limulidae",
+  "synonyms": [],
+  "ncbi_taxid": 6850,
+  "oz_ott": 511973,
+  "oz_name": "Limulus polyphemus",
+  "oz_note": "OneZoom 节点 OTT 511973（ozid -1078490）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "大西洋沿岸海域",
+  "hook_title": "美洲鲎；视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象",
+  "documentary_story": "美洲鲎是现存四种鲎中研究最多的一种。2016 年的基因组研究写道，它的视觉系统的结构和功能长期是理解节肢动物视觉系统演化的重要研究对象。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `511973`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "limulus-polyphemus-trait",
+      "name_zh": "美洲鲎；视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象",
+      "name_en": "Limulus polyphemus",
+      "description_zh": "美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "sensory_extreme"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "剑尾类螯肢动物，具有侧复眼和中眼。[S1]",
+    "physiology_zh": "美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000517525.1",
+    "assembly_level": "Scaffold",
+    "genome_size": {
+      "status": "measured",
+      "value": 1828256766,
+      "unit": "bp",
+      "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。",
+      "source_id": "S3"
+    },
+    "chromosome_number": "[待确认]",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Drosophila melanogaster",
+      "common_zh": "黑腹果蝇",
+      "oz_ott": 505714,
+      "oz_name": "Drosophila melanogaster",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同为节肢动物，但属于昆虫，视觉系统的研究传统不同。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "同为节肢动物，但属于昆虫，视觉系统的研究传统不同。",
+      "why_close_zh": "同为节肢动物，但属于昆虫，视觉系统的研究传统不同。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Apis mellifera",
+      "common_zh": "西方蜜蜂",
+      "oz_ott": 461645,
+      "oz_name": "Apis mellifera",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种视觉和感觉行为研究较多的节肢动物。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "另一种视觉和感觉行为研究较多的节肢动物。",
+      "independence_zh": "另一种视觉和感觉行为研究较多的节肢动物。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "limulus-polyphemus-solved",
+      "title_zh": "复眼、中眼，以及视蛋白",
+      "genes_or_pathways": [],
+      "summary_zh": "美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1093/gbe/evw100",
+      "source_id": "S1",
+      "verbatim_quote": "Limulus polyphemus is the most investigated of the four extant species of horseshoe crabs, and the structure and function of its visual system have long been a major focus of studies critical for understanding the evolution of visual systems in arthropods."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "limulus-polyphemus-open",
+      "question_zh": "[推测] 各类视蛋白怎样分工，以及鲎的视觉与蛛形纲视觉怎样对应，本页没有写成已经解决。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 505714,
+      "convergent_ott": 461645,
+      "problem_tags": [
+        "sensory_extreme"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "sensory_extreme"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Battelle BA, Ryan JF, Kempler KE, et al. (2016). Opsin Repertoire and Expression Patterns in Horseshoe Crabs: Evidence from the Genome of Limulus polyphemus. Genome Biology and Evolution.",
+      "url": "https://doi.org/10.1093/gbe/evw100"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 6850",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 1010610",
+      "url": "https://www.gbif.org/species/1010610"
+    }
+  ],
+  "pending_notes": [
+    "2016 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。",
+    "IUCN 等级本轮未核对，记为 `[待确认]`。"
+  ]
+}
+```
+
+</details>

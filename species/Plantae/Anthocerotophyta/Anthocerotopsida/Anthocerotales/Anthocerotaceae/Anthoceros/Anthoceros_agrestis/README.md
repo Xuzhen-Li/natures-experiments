@@ -1,0 +1,314 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=anthoceros-agrestis)
+
+# 角苔 · *Anthoceros agrestis*
+
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`199300` · **IUCN**：`[待确认]` · **NCBI TaxID**：`41834` · **GBIF**：[`2689592`](https://www.gbif.org/species/2689592)  
+**遗传学问题标签**：`登陆`
+**大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
+
+> 角苔是苔藓植物中的一支。2020 年的基因组论文写道，角苔在 4 亿多年前与其他现生陆生植物分开，并具有独特的孢子体结构、蓝细菌共生和基于蛋白核的碳浓缩机制。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Plantae` |
+| 门 Phylum | `Anthocerotophyta` |
+| 纲 Class | `Anthocerotopsida` |
+| 目 Order | `Anthocerotales` |
+| 科 Family | `Anthocerotaceae` |
+| 属 Genus | `Anthoceros` |
+| 种 Species | `Anthoceros agrestis` |
+
+> **分类路径**：`Plantae > Anthocerotophyta > Anthocerotopsida > Anthocerotales > Anthocerotaceae > Anthoceros > Anthoceros agrestis`（OneZoom 节点 OTT `199300`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae。中文名“角苔”是类群名，是否专指本种，标 `[待确认]`。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG/960px-Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG" alt="角苔 Anthoceros agrestis" width="100%" />
+</p>
+<p align="center"><sub>角苔（Anthoceros agrestis）。摄影：HermannSchachner，许可协议：CC0。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![角苔基因组概览](../../../../../../../../figures/verified_20270101_wave6/OA46_anthoceros_genome.jpg)
+
+*Genome overview of Anthoceros agrestis. Li FW, Nishiyama T, Waller M, et al. (2020). Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants, Fig. 1. doi:10.1038/s41477-020-0618-2 (PMC8075897). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 角苔基因组，以及陆生植物的起源
+
+角苔（*Anthoceros agrestis*）属于角苔类。Li 等（2020）写道，角苔是苔藓植物的一支，在 4 亿多年前与其他现生陆生植物分开。它有独特的生物学特征，包括独特的孢子体结构、蓝细菌共生，以及基于蛋白核的碳浓缩机制。[S1]
+
+该研究提供了三个高质量的角苔基因组。系统基因组分析以较高支持把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少富含重复序列的着丝粒，也没有全基因组加倍，转录因子 repertoire 有限。[S1]
+
+若干参与被子植物分生组织和气孔功能的基因在角苔中保守，并在孢子体发育期间上调。作者认为，这提示在遗传水平上可能存在同源。研究还鉴定了可能参与蓝细菌共生的候选基因，并发现衣藻碳浓缩机制基因 LCIB 的同源基因。[S1]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `199300`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。论文所说的 4 亿多年前是角苔谱系与其他现生陆生植物分开的时间，不是本种的起源年代。
+
+---
+
+## 身体构造与关键表型
+
+角苔类陆生植物。孢子体结构独特，并可与蓝细菌共生。[S1]
+
+NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组组装记录。2020 年论文报道了三个高质量角苔基因组，摘要没有给出本种基因组总长。基因组大小标 `[待确认]`。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 角苔<br/>Anthoceros agrestis (OTT 199300)"]
+  B["近缘对照 · 地钱<br/>Marchantia polymorpha (OTT 56596)"]
+  C["远缘对照 · 小立碗藓<br/>Physcomitrium patens (OTT 821359)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **角苔** *Anthoceros agrestis* | `199300` | 角苔；角苔在 4 亿多年前与其他现生陆生植物分开，并有独特的孢子体结构 |
+| 近缘对照 | 地钱 *Marchantia polymorpha* | `56596` | 苔类，与藓类一起构成角苔的姐妹群。 |
+| 远缘对照 | 小立碗藓 *Physcomitrium patens* | `821359` | 藓类模式植物，同为早期陆生植物谱系。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组组装记录。2020 年论文报道了三个高质量角苔基因组，摘要没有给出本种基因组总长。基因组大小标 `[待确认]`。
+
+### 2. 已阐明的核心分子机制
+
+系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 角苔、苔类和藓类哪一支更接近最早的陆生植物，以及孢子体结构怎样演化，本页没有写成已经解决。
+
+### 4. 待核实事项
+
+- 中文名“角苔”是否专指本种 `[待确认]`。
+- NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Li FW, Nishiyama T, Waller M, et al. (2020). Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants. [https://doi.org/10.1038/s41477-020-0618-2](https://doi.org/10.1038/s41477-020-0618-2) | 来源 | 三个角苔基因组；角苔是苔类加藓类的姐妹群；CC BY 4.0 |
+| `S3` | `1` | NCBI Datasets v2 genome report, TaxID 41834 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report) | 来源 | 本轮未返回组装记录 |
+| `S4` | `1` | OneZoom 生命树与 GBIF 2689592 [https://www.gbif.org/species/2689592](https://www.gbif.org/species/2689592) | 来源 | OTT 199300 |
+
+### 图片版权与署名
+
+- 主图：[File:Anthoceros_agrestis_(a,_150910-484827)_6274.JPG](https://commons.wikimedia.org/wiki/File:Anthoceros_agrestis_(a,_150910-484827)_6274.JPG)。角苔（Anthoceros agrestis）。摄影：HermannSchachner，许可协议：CC0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Anthoceros agrestis",
+  "intake_type": "emerging_model",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "anthoceros-agrestis",
+  "sci_name": "Anthoceros agrestis",
+  "common_zh": "角苔",
+  "common_en": "Anthoceros agrestis",
+  "kingdom_or_clade": "Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae",
+  "synonyms": [],
+  "ncbi_taxid": 41834,
+  "oz_ott": 199300,
+  "oz_name": "Anthoceros agrestis",
+  "oz_note": "OneZoom 节点 OTT 199300（ozid -157437）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "陆生角苔",
+  "hook_title": "角苔；角苔在 4 亿多年前与其他现生陆生植物分开，并有独特的孢子体结构",
+  "documentary_story": "角苔是苔藓植物中的一支。2020 年的基因组论文写道，角苔在 4 亿多年前与其他现生陆生植物分开，并具有独特的孢子体结构、蓝细菌共生和基于蛋白核的碳浓缩机制。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `199300`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。论文所说的 4 亿多年前是角苔谱系与其他现生陆生植物分开的时间，不是本种的起源年代。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "anthoceros-agrestis-trait",
+      "name_zh": "角苔；角苔在 4 亿多年前与其他现生陆生植物分开，并有独特的孢子体结构",
+      "name_en": "Anthoceros agrestis",
+      "description_zh": "系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "terrestrialization"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "角苔类陆生植物。孢子体结构独特，并可与蓝细菌共生。[S1]",
+    "physiology_zh": "系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": false,
+    "assembly_accession": null,
+    "assembly_level": null,
+    "genome_size": {
+      "status": "pending",
+      "value": null,
+      "unit": "bp",
+      "note": "基因组大小 [待确认]",
+      "source_id": "S3"
+    },
+    "chromosome_number": "[待确认]",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组组装记录。2020 年论文报道了三个高质量角苔基因组，摘要没有给出本种基因组总长。基因组大小标 `[待确认]`。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Marchantia polymorpha",
+      "common_zh": "地钱",
+      "oz_ott": 56596,
+      "oz_name": "Marchantia polymorpha",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "苔类，与藓类一起构成角苔的姐妹群。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "苔类，与藓类一起构成角苔的姐妹群。",
+      "why_close_zh": "苔类，与藓类一起构成角苔的姐妹群。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Physcomitrium patens",
+      "common_zh": "小立碗藓",
+      "oz_ott": 821359,
+      "oz_name": "Physcomitrium patens",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "藓类模式植物，同为早期陆生植物谱系。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "藓类模式植物，同为早期陆生植物谱系。",
+      "independence_zh": "藓类模式植物，同为早期陆生植物谱系。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "anthoceros-agrestis-solved",
+      "title_zh": "角苔基因组，以及陆生植物的起源",
+      "genes_or_pathways": [],
+      "summary_zh": "系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1038/s41477-020-0618-2",
+      "source_id": "S1",
+      "verbatim_quote": "Hornworts comprise a bryophyte lineage that diverged from other extant land plants >400 million years ago."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "anthoceros-agrestis-open",
+      "question_zh": "[推测] 角苔、苔类和藓类哪一支更接近最早的陆生植物，以及孢子体结构怎样演化，本页没有写成已经解决。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 56596,
+      "convergent_ott": 821359,
+      "problem_tags": [
+        "terrestrialization"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "terrestrialization"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Li FW, Nishiyama T, Waller M, et al. (2020). Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants.",
+      "url": "https://doi.org/10.1038/s41477-020-0618-2"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 41834",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 2689592",
+      "url": "https://www.gbif.org/species/2689592"
+    }
+  ],
+  "pending_notes": [
+    "中文名“角苔”是否专指本种 `[待确认]`。",
+    "NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>
