@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T21:34:21Z",
+  "generated_at": "2026-12-31T21:41:52Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3369,6 +3369,46 @@
           "pinpoint": "@=167668",
           "ozid": -547671,
           "ott": 167668
+        }
+      ]
+    },
+    "106112": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=106112",
+          "ozid": -1108497,
+          "ott": 106112
+        }
+      ]
+    },
+    "1016090": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1016090",
+          "ozid": -34002,
+          "ott": 1016090
+        }
+      ]
+    },
+    "1001387": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1001387",
+          "ozid": -696918,
+          "ott": 1001387
+        }
+      ]
+    },
+    "737441": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=737441",
+          "ozid": -614279,
+          "ott": 737441
         }
       ]
     }
@@ -8597,6 +8637,30 @@
       "Entomophthora muscae",
       null,
       2000
+    ],
+    "34002": [
+      34002,
+      1016090,
+      32996.34,
+      "Chlorobaculum tepidum",
+      null,
+      500
+    ],
+    "696918": [
+      696918,
+      1001387,
+      78526.8,
+      "Xanthoria parietina",
+      null,
+      2000
+    ],
+    "614279": [
+      614279,
+      737441,
+      52868.01,
+      "Coprinopsis cinerea",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -12541,6 +12605,30 @@
       "id": 547671,
       "ozid": -547671,
       "name": "Entomophthora muscae"
+    },
+    "106112": {
+      "table": "leaf",
+      "id": 1108497,
+      "ozid": -1108497,
+      "name": "Tetranychus urticae"
+    },
+    "1016090": {
+      "table": "leaf",
+      "id": 34002,
+      "ozid": -34002,
+      "name": "Chlorobaculum tepidum"
+    },
+    "1001387": {
+      "table": "leaf",
+      "id": 696918,
+      "ozid": -696918,
+      "name": "Xanthoria parietina"
+    },
+    "737441": {
+      "table": "leaf",
+      "id": 614279,
+      "ozid": -614279,
+      "name": "Coprinopsis cinerea"
     }
   },
   "vernacular_by_ott": [
@@ -15127,6 +15215,14 @@
     [
       8357,
       "Common Porecrust"
+    ],
+    [
+      1001387,
+      "Maritime Sunburst Lichen"
+    ],
+    [
+      737441,
+      "Grey Inkcap"
     ]
   ],
   "vernacular_by_name": [],
@@ -19524,6 +19620,18 @@
       1994548,
       99,
       40000
+    ],
+    [
+      1001387,
+      26783618,
+      99,
+      25000
+    ],
+    [
+      737441,
+      27722000,
+      99,
+      25000
     ]
   ],
   "reservations": [

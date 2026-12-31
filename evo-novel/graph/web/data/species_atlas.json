@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:34:21Z",
+  "generated_at": "2026-12-31T21:41:52Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 144,
+  "species_count": 151,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -14353,6 +14353,228 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "tetranychus-urticae",
+      "sci_name": "Tetranychus urticae",
+      "display_species": "Tetranychus urticae",
+      "common_zh": "二斑叶螨",
+      "common_en": "Tetranychus urticae",
+      "kingdom_or_clade": "Animalia / Arthropoda / Arachnida / Trombidiformes / Tetranychidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 32264,
+      "oz_ott": 106112,
+      "oz_name": "Tetranychus urticae",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 106112（ozid -1108497）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetranychus urticae 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 560 MYA，区间 537.3 - 581.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/32264/7227）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "寄主植物",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "蛛形纲螨类；取食多种植物，具有扩张的解毒基因家族",
+      "documentary_story": "二斑叶螨是广泛分布的农业害螨，能取食 1,100 多种植物，也容易产生对农药的抗性。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `106112`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetranychus urticae 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 560 MYA，区间 537.3 - 581.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/32264/7227）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "取食 1,100 多种植物。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "tetranychus-urticae-trait",
+          "name_zh": "蛛形纲螨类；取食多种植物，具有扩张的解毒基因家族",
+          "name_en": "Tetranychus urticae",
+          "description_zh": "消化和解毒相关基因家族发生扩张，其中许多基因在更换寄主植物时发生响应。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "植食性螨，能够产丝；中肠不同区段参与消化植物物质。[S1][S2]",
+        "physiology_zh": "消化和解毒相关基因家族发生扩张，其中许多基因在更换寄主植物时发生响应。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_039701765.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 89256200,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_039701765.1`，记录名为 Tetranychus urticae，级别 Chromosome，总长 89,256,200 bp，记录的染色体数为 3。[S3] 2011 年报道的基因组大小为 90 Mb。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 3,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_039701765.1`，记录名为 Tetranychus urticae，级别 Chromosome，总长 89,256,200 bp，记录的染色体数为 3。[S3] 2011 年报道的基因组大小为 90 Mb。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/32264/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Limulus polyphemus",
+          "common_zh": "美洲鲎",
+          "oz_ott": 511973,
+          "oz_name": "Limulus polyphemus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为螯肢动物的海洋物种，可用于比较螯肢动物的陆地植食性适应。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为螯肢动物的海洋物种，可用于比较螯肢动物的陆地植食性适应。",
+          "why_close_zh": "同为螯肢动物的海洋物种，可用于比较螯肢动物的陆地植食性适应。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Folsomia candida",
+          "common_zh": "Folsomia candida",
+          "oz_ott": 861693,
+          "oz_name": "Folsomia candida",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种通过水平基因转移获得大量基因的陆生节肢动物，可用于比较水平转移基因的作用。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种通过水平基因转移获得大量基因的陆生节肢动物，可用于比较水平转移基因的作用。",
+          "independence_zh": "另一种通过水平基因转移获得大量基因的陆生节肢动物，可用于比较水平转移基因的作用。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "tetranychus-urticae-solved",
+          "title_zh": "叶螨怎样取食多种植物",
+          "genes_or_pathways": [
+            "Hox",
+            "ABC transporters"
+          ],
+          "summary_zh": "消化和解毒相关基因家族发生扩张，其中许多基因在更换寄主植物时发生响应。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature10640",
+          "source_id": "S1",
+          "verbatim_quote": "The spider mite Tetranychus urticae is a cosmopolitan"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "tetranychus-urticae-open",
+          "question_zh": "不同水平转移基因和扩张的解毒基因分别使二斑叶螨能够取食哪些植物，仍需分别验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 511973,
+          "convergent_ott": 861693,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Grbić M, Van Leeuwen T, Clark RM, et al. (2011). The genome of Tetranychus urticae reveals herbivorous pest adaptations. Nature.",
+          "url": "https://doi.org/10.1038/nature10640"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Bensoussan N, Zhurov V, Yamakawa S, et al. (2018). The Digestive System of the Two-Spotted Spider Mite, Tetranychus urticae Koch, in the Context of the Mite-Plant Interaction. Frontiers in plant science.",
+          "url": "https://doi.org/10.3389/fpls.2018.01206"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 32264",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/32264/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2130185",
+          "url": "https://www.gbif.org/species/2130185"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q1335549: Tetranychus urticae",
+          "url": "https://www.wikidata.org/wiki/Q1335549"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/32264/7227"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetranychus urticae 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 560 MYA，区间 537.3 - 581.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/32264/7227）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2130185/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Arachnida/Trombidiformes/Tetranychidae/Tetranychus/Tetranychus_urticae/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Arachnida",
+        "Trombidiformes",
+        "Tetranychidae",
+        "Tetranychus",
+        "Tetranychus_urticae"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Arachnida/Trombidiformes/Tetranychidae/Tetranychus/Tetranychus_urticae/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "daphnia-pulex",
       "sci_name": "Daphnia pulex",
       "display_species": "Daphnia pulex",
@@ -20149,6 +20371,222 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "pristionchus-pacificus",
+      "sci_name": "Pristionchus pacificus",
+      "display_species": "Pristionchus pacificus",
+      "common_zh": "Pristionchus pacificus",
+      "common_en": "Pristionchus pacificus",
+      "kingdom_or_clade": "Animalia / Nematoda / Chromadorea / Rhabditida / Diplogastridae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 54126,
+      "oz_ott": 197875,
+      "oz_name": "Pristionchus pacificus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 197875（ozid -1072053）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pristionchus pacificus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 186 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/54126/6239）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "与甲虫相伴",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "线虫；口型受培养环境影响，可用于研究发育可塑性",
+      "documentary_story": "Pristionchus pacificus 是一种与甲虫相伴生活的线虫，常用于研究环境怎样影响发育。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `197875`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pristionchus pacificus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 186 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/54126/6239）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "分泌物中有纤维素酶活性；基因组有较多解毒和降解酶基因，这与它和甲虫相伴生活的方式相符。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "pristionchus-pacificus-trait",
+          "name_zh": "线虫；口型受培养环境影响，可用于研究发育可塑性",
+          "name_en": "Pristionchus pacificus",
+          "description_zh": "培养条件能够可逆地改变口型比例，且这种影响涉及已知的口型调控途径。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "与甲虫相伴生活的线虫；成虫口型随培养条件而变化。[S1][S2]",
+        "physiology_zh": "培养条件能够可逆地改变口型比例，且这种影响涉及已知的口型调控途径。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_000180635.4",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 158478356,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_000180635.4`，记录名为 Pristionchus pacificus，级别 Chromosome，总长 158,478,356 bp，记录的染色体数为 6。[S3] 2008 年发表的基因组草图为 169 Mb，预测有 23,500 个蛋白质编码基因。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 6,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_000180635.4`，记录名为 Pristionchus pacificus，级别 Chromosome，总长 158,478,356 bp，记录的染色体数为 6。[S3] 2008 年发表的基因组草图为 169 Mb，预测有 23,500 个蛋白质编码基因。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/54126/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Caenorhabditis elegans",
+          "common_zh": "秀丽隐杆线虫",
+          "oz_ott": 395048,
+          "oz_name": "Caenorhabditis elegans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为线虫，生活方式与 Pristionchus pacificus 不同，可用于比较线虫基因组与生活方式的关系。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为线虫，生活方式与 Pristionchus pacificus 不同，可用于比较线虫基因组与生活方式的关系。",
+          "why_close_zh": "同为线虫，生活方式与 Pristionchus pacificus 不同，可用于比较线虫基因组与生活方式的关系。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "自由生活的扁形动物，可用于比较其他无脊椎动物在不同环境中的表型变化。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "自由生活的扁形动物，可用于比较其他无脊椎动物在不同环境中的表型变化。",
+          "independence_zh": "自由生活的扁形动物，可用于比较其他无脊椎动物在不同环境中的表型变化。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "pristionchus-pacificus-solved",
+          "title_zh": "培养环境怎样改变线虫的口型",
+          "genes_or_pathways": [
+            "P450",
+            "ABC transporters"
+          ],
+          "summary_zh": "培养条件能够可逆地改变口型比例，且这种影响涉及已知的口型调控途径。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/ng.227",
+          "source_id": "S1",
+          "verbatim_quote": "Here we present a draft genome sequence of the nematode Pristionchus pacificus"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "pristionchus-pacificus-open",
+          "question_zh": "自然环境中的哪些信号会启动口型变化，以及这些信号怎样传递到发育基因，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 395048,
+          "convergent_ott": 101220,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Dieterich C, Clifton SW, Schuster LN, et al. (2008). The Pristionchus pacificus genome provides a unique perspective on nematode lifestyle and parasitism. Nature genetics.",
+          "url": "https://doi.org/10.1038/ng.227"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Werner MS, Sieriebriennikov B, Loschko T, et al. (2017). Environmental influence on Pristionchus pacificus mouth form through different culture methods. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-017-07455-7"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 54126",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/54126/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 7026027",
+          "url": "https://www.gbif.org/species/7026027"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/54126/6239"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pristionchus pacificus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 186 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/54126/6239）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7026027/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Nematoda",
+        "Chromadorea",
+        "Rhabditida",
+        "Diplogastridae",
+        "Pristionchus",
+        "Pristionchus_pacificus"
+      ],
+      "github_doc_path": "species/Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "caenorhabditis-elegans",
       "sci_name": "Caenorhabditis elegans",
       "display_species": "Caenorhabditis elegans",
@@ -21825,6 +22263,219 @@
         "Adineta_vaga"
       ],
       "github_doc_path": "species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "hypsibius-exemplaris",
+      "sci_name": "Hypsibius exemplaris",
+      "display_species": "Hypsibius exemplaris",
+      "common_zh": "Hypsibius exemplaris",
+      "common_en": "Hypsibius exemplaris",
+      "kingdom_or_clade": "Animalia / Tardigrada / Eutardigrada / Parachela / Hypsibiidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 2072580,
+      "oz_ott": 7485612,
+      "oz_name": "Hypsibius exemplaris",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 7485612（ozid -1078004）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 853 MYA，区间 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "本页资料来自实验室培养个体",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "缓步动物；身体透明，可用于观察脱水和复水过程",
+      "documentary_story": "Hypsibius exemplaris 是一种可在实验室培养的缓步动物，成体和胚胎都透明。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `7485612`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 853 MYA，区间 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "hypsibius-exemplaris-trait",
+          "name_zh": "缓步动物；身体透明，可用于观察脱水和复水过程",
+          "name_en": "Hypsibius exemplaris",
+          "description_zh": "干燥时细胞和线粒体缩小，并出现与分泌细胞有关的特殊细胞外结构；复水后这些变化消失。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "微型缓步动物，成体和胚胎透明；干燥时收缩成桶状。[S1][S2]",
+        "physiology_zh": "干燥时细胞和线粒体缩小，并出现与分泌细胞有关的特殊细胞外结构；复水后这些变化消失。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_002082055.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 104154999,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_002082055.1`，记录名为 Hypsibius exemplaris，级别 Scaffold，总长 104,154,999 bp，该记录没有给出染色体数。[S3] 实验室可用显微注射、RNA 干扰和转录组等方法研究该种。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_002082055.1`，记录名为 Hypsibius exemplaris，级别 Scaffold，总长 104,154,999 bp，该记录没有给出染色体数。[S3] 实验室可用显微注射、RNA 干扰和转录组等方法研究该种。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2072580/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ramazzottius varieornatus",
+          "common_zh": "横纲水熊虫",
+          "oz_ott": 320817,
+          "oz_name": "Ramazzottius varieornatus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种用于研究耐脱水的缓步动物，可用于比较不同缓步动物的干燥耐受机制。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种用于研究耐脱水的缓步动物，可用于比较不同缓步动物的干燥耐受机制。",
+          "why_close_zh": "另一种用于研究耐脱水的缓步动物，可用于比较不同缓步动物的干燥耐受机制。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Caenorhabditis elegans",
+          "common_zh": "秀丽隐杆线虫",
+          "oz_ott": 395048,
+          "oz_name": "Caenorhabditis elegans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "常用的蜕皮动物模型，可用于比较身体透明动物的发育。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "常用的蜕皮动物模型，可用于比较身体透明动物的发育。",
+          "independence_zh": "常用的蜕皮动物模型，可用于比较身体透明动物的发育。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "hypsibius-exemplaris-solved",
+          "title_zh": "缓步动物干燥后，细胞内部发生了什么",
+          "genes_or_pathways": [],
+          "summary_zh": "干燥时细胞和线粒体缩小，并出现与分泌细胞有关的特殊细胞外结构；复水后这些变化消失。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/s41598-020-61165-1",
+          "source_id": "S1",
+          "verbatim_quote": "Tardigrades can cope with adverse environmental conditions by turning into anhydrobiotes"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "hypsibius-exemplaris-open",
+          "question_zh": "干燥时细胞外结构由哪些分子组成，以及它是否直接保护细胞，仍需实验验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 320817,
+          "convergent_ott": 395048,
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Richaud M, Le Goff E, Cazevielle C, et al. (2020). Ultrastructural analysis of the dehydrated tardigrade Hypsibius exemplaris unveils an anhydrobiotic-specific architecture. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-020-61165-1"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Goldstein B (2018). The Emergence of the Tardigrade Hypsibius exemplaris as a Model System. Cold Spring Harbor protocols.",
+          "url": "https://doi.org/10.1101/pdb.emo102301"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2072580",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2072580/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 9800250",
+          "url": "https://www.gbif.org/species/9800250"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/2072580/6239"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 853 MYA，区间 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9800250/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Tardigrada",
+        "Eutardigrada",
+        "Parachela",
+        "Hypsibiidae",
+        "Hypsibius",
+        "Hypsibius_exemplaris"
+      ],
+      "github_doc_path": "species/Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23647,6 +24298,234 @@
         "Bacteroides_thetaiotaomicron"
       ],
       "github_doc_path": "species/Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "chlorobaculum-tepidum",
+      "sci_name": "Chlorobaculum tepidum",
+      "display_species": "Chlorobaculum tepidum",
+      "common_zh": "Chlorobaculum tepidum",
+      "common_en": "Chlorobaculum tepidum",
+      "kingdom_or_clade": "Bacteria / Bacteroidota / Chlorobia / Chlorobiales / Chlorobiaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Chlorobium tepidum"
+      ],
+      "ncbi_taxid": 1097,
+      "oz_ott": 1016090,
+      "oz_name": "Chlorobaculum tepidum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1016090（ozid -34002）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlorobaculum tepidum 与 Prochlorococcus marinus 的最近共同祖先中位分化时间为 1909 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1097/1219）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "本页资料来自实验室菌株",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "绿色硫细菌；进行不产氧光合作用并氧化硫化物",
+      "documentary_story": "Chlorobaculum tepidum 是一种厌氧光合细菌，旧名为 Chlorobium tepidum。它进行不产氧的光合作用。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1016090`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlorobaculum tepidum 与 Prochlorococcus marinus 的最近共同祖先中位分化时间为 1909 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1097/1219）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "厌氧条件下进行不产氧光合作用，并氧化硫化物。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "chlorobaculum-tepidum-trait",
+          "name_zh": "绿色硫细菌；进行不产氧光合作用并氧化硫化物",
+          "name_en": "Chlorobaculum tepidum",
+          "description_zh": "通过还原性三羧酸循环同化碳；表面含蛋白质和多糖的细胞外硫小球是硫化物氧化过程中的产物。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "厌氧光合细菌；氧化硫化物后在细胞外形成单质硫小球。[S1][S2]",
+        "physiology_zh": "通过还原性三羧酸循环同化碳；表面含蛋白质和多糖的细胞外硫小球是硫化物氧化过程中的产物。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000006985.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2154946,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000006985.1`，记录名为 Chlorobaculum tepidum TLS，级别 Complete Genome，总长 2,154,946 bp，记录的染色体数为 1。[S3] 2002 年报道的基因组是一条 2,154,946 bp 的环状染色体。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000006985.1`，记录名为 Chlorobaculum tepidum TLS，级别 Complete Genome，总长 2,154,946 bp，记录的染色体数为 1。[S3] 2002 年报道的基因组是一条 2,154,946 bp 的环状染色体。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1097/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Prochlorococcus marinus",
+          "common_zh": "原绿球藻",
+          "oz_ott": 4646,
+          "oz_name": "Prochlorococcus marinus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。",
+          "why_close_zh": "进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Prochlorococcus marinus",
+          "common_zh": "原绿球藻",
+          "oz_ott": 4646,
+          "oz_name": "Prochlorococcus marinus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。",
+          "independence_zh": "进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。"
+        },
+        {
+          "sci_name": "Riftia pachyptila",
+          "common_zh": "巨型管虫",
+          "oz_ott": 954033,
+          "oz_name": "Riftia pachyptila",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与氧化硫化物的细菌共生的动物，可作为比较硫氧化代谢的参照。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与氧化硫化物的细菌共生的动物，可作为比较硫氧化代谢的参照。",
+          "independence_zh": "与氧化硫化物的细菌共生的动物，可作为比较硫氧化代谢的参照。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "chlorobaculum-tepidum-solved",
+          "title_zh": "绿色硫细菌怎样利用光和硫化物",
+          "genes_or_pathways": [],
+          "summary_zh": "通过还原性三羧酸循环同化碳；表面含蛋白质和多糖的细胞外硫小球是硫化物氧化过程中的产物。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.132181499",
+          "source_id": "S1",
+          "verbatim_quote": "The complete genome of the green-sulfur eubacterium Chlorobium tepidum TLS"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "chlorobaculum-tepidum-open",
+          "question_zh": "硫小球表面的蛋白质和多糖怎样帮助细菌进一步氧化硫，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 4646,
+          "convergent_ott": 954033,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Eisen JA, Nelson KE, Paulsen IT, et al. (2002). The complete genome sequence of Chlorobium tepidum TLS, a photosynthetic, anaerobic, green-sulfur bacterium. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.132181499"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Marnocha CL, Sabanayagam CR, Modla S, et al. (2019). Insights Into the Mineralogy and Surface Chemistry of Extracellular Biogenic S0 Globules Produced by Chlorobaculum tepidum. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2019.00271"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 1097",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1097/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3225915",
+          "url": "https://www.gbif.org/species/3225915"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/1097/1219"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlorobaculum tepidum 与 Prochlorococcus marinus 的最近共同祖先中位分化时间为 1909 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1097/1219）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3225915/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Bacteroidota",
+        "Chlorobia",
+        "Chlorobiales",
+        "Chlorobiaceae",
+        "Chlorobaculum",
+        "Chlorobaculum_tepidum"
+      ],
+      "github_doc_path": "species/Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -26971,6 +27850,223 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "paramecium-tetraurelia",
+      "sci_name": "Paramecium tetraurelia",
+      "display_species": "Paramecium tetraurelia",
+      "common_zh": "Paramecium tetraurelia",
+      "common_en": "Paramecium tetraurelia",
+      "kingdom_or_clade": "Chromista / Ciliophora / Oligohymenophorea / Peniculida / Parameciidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5888,
+      "oz_ott": 568130,
+      "oz_name": "Paramecium tetraurelia",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 568130（ozid -91617）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Paramecium tetraurelia 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 605 MYA，区间 525.9 - 683.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5888/5911）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "本页资料来自实验室研究",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "纤毛虫；多次全基因组复制，大核发育时大规模重排 DNA",
+      "documentary_story": "Paramecium tetraurelia 是一种单细胞纤毛虫，近 40,000 个基因中的大多数来自至少三次连续的全基因组复制。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `568130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Paramecium tetraurelia 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 605 MYA，区间 525.9 - 683.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5888/5911）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "paramecium-tetraurelia-trait",
+          "name_zh": "纤毛虫；多次全基因组复制，大核发育时大规模重排 DNA",
+          "name_en": "Paramecium tetraurelia",
+          "description_zh": "Ku 与 PiggyMac 共同作用，使程序化 DNA 切割与断端修复紧密配合。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "具有生殖系细胞核和体细胞核的单细胞纤毛虫。[S2]",
+        "physiology_zh": "Ku 与 PiggyMac 共同作用，使程序化 DNA 切割与断端修复紧密配合。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000165425.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 72094543,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000165425.1`，记录名为 Paramecium tetraurelia，级别 Scaffold，总长 72,094,543 bp，该记录没有给出染色体数。[S3] 2006 年的分析认为，该种近 40,000 个基因中的大多数起源于至少三次连续的全基因组复制。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000165425.1`，记录名为 Paramecium tetraurelia，级别 Scaffold，总长 72,094,543 bp，该记录没有给出染色体数。[S3] 2006 年的分析认为，该种近 40,000 个基因中的大多数起源于至少三次连续的全基因组复制。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5888/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Tetrahymena thermophila",
+          "common_zh": "嗜热四膜虫",
+          "oz_ott": 180195,
+          "oz_name": "Tetrahymena thermophila",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种具有两种细胞核的纤毛虫，可用于比较体细胞核发育时的基因组重排。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种具有两种细胞核的纤毛虫，可用于比较体细胞核发育时的基因组重排。",
+          "why_close_zh": "另一种具有两种细胞核的纤毛虫，可用于比较体细胞核发育时的基因组重排。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "可用于比较不同真核生物全基因组复制后的基因保留情况。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "可用于比较不同真核生物全基因组复制后的基因保留情况。",
+          "independence_zh": "可用于比较不同真核生物全基因组复制后的基因保留情况。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "paramecium-tetraurelia-solved",
+          "title_zh": "纤毛虫怎样保留重复基因并重排体细胞核",
+          "genes_or_pathways": [
+            "PGM",
+            "KU70",
+            "KU80"
+          ],
+          "summary_zh": "Ku 与 PiggyMac 共同作用，使程序化 DNA 切割与断端修复紧密配合。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature05230",
+          "source_id": "S1",
+          "verbatim_quote": "The duplication of entire genomes has long been recognized as having great potential for evolutionary novelties"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "paramecium-tetraurelia-open",
+          "question_zh": "细胞怎样准确选定需要切除的数万段序列，同时保留周围的功能序列，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 180195,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Aury JM, Jaillon O, Duret L, et al. (2006). Global trends of whole-genome duplications revealed by the ciliate Paramecium tetraurelia. Nature.",
+          "url": "https://doi.org/10.1038/nature05230"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Marmignon A, Bischerour J, Silve A, et al. (2014). Ku-mediated coupling of DNA cleavage and repair during programmed genome rearrangements in the ciliate Paramecium tetraurelia. PLoS genetics.",
+          "url": "https://doi.org/10.1371/journal.pgen.1004552"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5888",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5888/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 7415807",
+          "url": "https://www.gbif.org/species/7415807"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5888/5911"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Paramecium tetraurelia 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 605 MYA，区间 525.9 - 683.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5888/5911）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7415807/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Ciliophora",
+        "Oligohymenophorea",
+        "Peniculida",
+        "Parameciidae",
+        "Paramecium",
+        "Paramecium_tetraurelia"
+      ],
+      "github_doc_path": "species/Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "guillardia-theta",
       "sci_name": "Guillardia theta",
       "display_species": "Guillardia theta",
@@ -28932,6 +30028,235 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "xanthoria-parietina",
+      "sci_name": "Xanthoria parietina",
+      "display_species": "Xanthoria parietina",
+      "common_zh": "Xanthoria parietina",
+      "common_en": "Xanthoria parietina",
+      "kingdom_or_clade": "Fungi / Ascomycota / Lecanoromycetes / Teloschistales / Teloschistaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 107463,
+      "oz_ott": 1001387,
+      "oz_name": "Xanthoria parietina",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1001387（ozid -696918）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xanthoria parietina 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 299 MYA，区间 272.6 - 326.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/107463/162425）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "树皮和石头",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "真菌与绿藻共生的地衣；色素保护光合系统",
+      "documentary_story": "Xanthoria parietina 是真菌与绿藻 Trebouxia 共生形成的地衣，可生长在树皮或石头上。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1001387`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xanthoria parietina 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 299 MYA，区间 272.6 - 326.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/107463/162425）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "与进行光合作用的绿藻共生；氮的来源随生长基底而变化。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "xanthoria-parietina-trait",
+          "name_zh": "真菌与绿藻共生的地衣；色素保护光合系统",
+          "name_en": "Xanthoria parietina",
+          "description_zh": "皮层色素 parietin 吸收蓝光，减少强光对地衣光合系统的损伤。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "真菌与绿藻共同构成地衣体；皮层含有保护光合系统的 parietin。[S1][S2]",
+        "physiology_zh": "皮层色素 parietin 吸收蓝光，减少强光对地衣光合系统的损伤。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_964656405.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 30403552,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_964656405.1`，记录名为 Xanthoria parietina，级别 Chromosome，总长 30,403,552 bp，记录的染色体数为 16。[S3] ",
+          "source_id": "S3"
+        },
+        "chromosome_number": 16,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_964656405.1`，记录名为 Xanthoria parietina，级别 Chromosome，总长 30,403,552 bp，记录的染色体数为 16。[S3] ",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/107463/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Rhizophagus irregularis",
+          "common_zh": "Rhizophagus irregularis",
+          "oz_ott": 403130,
+          "oz_name": "Rhizophagus irregularis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。",
+          "why_close_zh": "与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Rhizophagus irregularis",
+          "common_zh": "Rhizophagus irregularis",
+          "oz_ott": 403130,
+          "oz_name": "Rhizophagus irregularis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。",
+          "independence_zh": "与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。"
+        },
+        {
+          "sci_name": "Aspergillus nidulans",
+          "common_zh": "构巢曲霉",
+          "oz_ott": 117339,
+          "oz_name": "Aspergillus nidulans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "不形成地衣的子囊菌，可作为比较地衣真菌共生生活的参照。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "不形成地衣的子囊菌，可作为比较地衣真菌共生生活的参照。",
+          "independence_zh": "不形成地衣的子囊菌，可作为比较地衣真菌共生生活的参照。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "xanthoria-parietina-solved",
+          "title_zh": "地衣怎样保护共生藻，又从哪里获得氮",
+          "genes_or_pathways": [],
+          "summary_zh": "皮层色素 parietin 吸收蓝光，减少强光对地衣光合系统的损伤。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1007/bf00333715",
+          "source_id": "S1",
+          "verbatim_quote": "Parietin therefore protects the photosynthetic apparatus of Xanthoria parietina against damage by high light levels."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "xanthoria-parietina-open",
+          "question_zh": "真菌和绿藻之间具体交换哪些含氮物质，以及不同生长基底如何改变这种交换，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 403130,
+          "convergent_ott": 117339,
+          "problem_tags": [
+            "symbiosis",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Solhaug KA, Gauslaa Y (1996). Parietin, a photoprotective secondary product of the lichen Xanthoria parietina. Oecologia.",
+          "url": "https://doi.org/10.1007/bf00333715"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Beck A, Mayr C (2012). Nitrogen and carbon isotope variability in the green-algal lichen Xanthoria parietina and their implications on mycobiont-photobiont interactions. Ecology and evolution.",
+          "url": "https://doi.org/10.1002/ece3.417"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 107463",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/107463/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 8197849",
+          "url": "https://www.gbif.org/species/8197849"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/107463/162425"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xanthoria parietina 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 299 MYA，区间 272.6 - 326.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/107463/162425）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8197849/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Lecanoromycetes",
+        "Teloschistales",
+        "Teloschistaceae",
+        "Xanthoria",
+        "Xanthoria_parietina"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "saccharomyces-cerevisiae",
       "sci_name": "Saccharomyces cerevisiae",
       "display_species": "Saccharomyces cerevisiae",
@@ -29597,6 +30922,227 @@
         "Podospora_anserina"
       ],
       "github_doc_path": "species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "coprinopsis-cinerea",
+      "sci_name": "Coprinopsis cinerea",
+      "display_species": "Coprinopsis cinerea",
+      "common_zh": "灰色拟鬼伞",
+      "common_en": "Coprinopsis cinerea",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Agaricomycetes / Agaricales / Psathyrellaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5346,
+      "oz_ott": 737441,
+      "oz_name": "Coprinopsis cinerea",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 737441（ozid -614279）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Coprinopsis cinerea 与 Schizophyllum commune 的最近共同祖先中位分化时间为 191 MYA，区间 112.0 - 270.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5346/5334）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "本页资料主要来自实验室培养",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "形成蘑菇的担子菌；用于研究多细胞发育和减数分裂",
+      "documentary_story": "灰色拟鬼伞是研究真菌多细胞发育的经典蘑菇，在成分明确的培养基上两周就能完成生命周期。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `737441`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Coprinopsis cinerea 与 Schizophyllum commune 的最近共同祖先中位分化时间为 191 MYA，区间 112.0 - 270.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5346/5334）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "coprinopsis-cinerea-trait",
+          "name_zh": "形成蘑菇的担子菌；用于研究多细胞发育和减数分裂",
+          "name_en": "Coprinopsis cinerea",
+          "description_zh": "局部基因重复使灰色拟鬼伞的部分基因家族扩张；FunK1 家族的若干成员在有性形态发生过程中差异表达。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "形成蘑菇状子实体的担子菌，子实体可在实验室同步发育。[S1][S2]",
+        "physiology_zh": "局部基因重复使灰色拟鬼伞的部分基因家族扩张；FunK1 家族的若干成员在有性形态发生过程中差异表达。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000182895.1",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 36150142,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000182895.1`，记录名为 Coprinopsis cinerea okayama7#130，级别 Contig，总长 36,150,142 bp，记录的染色体数为 13。[S3] 2010 年报道的基因组为 37 Mb，组装成 13 条染色体。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 13,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000182895.1`，记录名为 Coprinopsis cinerea okayama7#130，级别 Contig，总长 36,150,142 bp，记录的染色体数为 13。[S3] 2010 年报道的基因组为 37 Mb，组装成 13 条染色体。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5346/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Schizophyllum commune",
+          "common_zh": "裂褶菌",
+          "oz_ott": 8357,
+          "oz_name": "Schizophyllum commune",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为伞菌类蘑菇，可用于比较不同蘑菇的交配和子实体发育。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为伞菌类蘑菇，可用于比较不同蘑菇的交配和子实体发育。",
+          "why_close_zh": "同为伞菌类蘑菇，可用于比较不同蘑菇的交配和子实体发育。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "单细胞子囊菌，可与形成蘑菇的担子菌比较多细胞发育。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "单细胞子囊菌，可与形成蘑菇的担子菌比较多细胞发育。",
+          "independence_zh": "单细胞子囊菌，可与形成蘑菇的担子菌比较多细胞发育。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "coprinopsis-cinerea-solved",
+          "title_zh": "蘑菇怎样从菌丝发育成子实体",
+          "genes_or_pathways": [
+            "FunK1"
+          ],
+          "summary_zh": "局部基因重复使灰色拟鬼伞的部分基因家族扩张；FunK1 家族的若干成员在有性形态发生过程中差异表达。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1003391107",
+          "source_id": "S1",
+          "verbatim_quote": "The mushroom Coprinopsis cinerea is a classic experimental model for multicellular development in fungi"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "coprinopsis-cinerea-open",
+          "question_zh": "子实体发育过程中被筛出的候选转录因子，哪些是形成菌盖和菌柄所必需的，仍需逐一验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 8357,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_expansion"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Stajich JE, Wilke SK, Ahrén D, et al. (2010). Insights into evolution of multicellular fungi from the assembled chromosomes of the mushroom Coprinopsis cinerea (Coprinus cinereus). Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1003391107"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Muraguchi H, Umezawa K, Niikura M, et al. (2015). Strand-Specific RNA-Seq Analyses of Fruiting Body Development in Coprinopsis cinerea. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0141586"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5346",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5346/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5242754",
+          "url": "https://www.gbif.org/species/5242754"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q5168926: Coprinopsis cinerea",
+          "url": "https://www.wikidata.org/wiki/Q5168926"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5346/5334"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Coprinopsis cinerea 与 Schizophyllum commune 的最近共同祖先中位分化时间为 191 MYA，区间 112.0 - 270.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5346/5334）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5242754/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Agaricomycetes",
+        "Agaricales",
+        "Psathyrellaceae",
+        "Coprinopsis",
+        "Coprinopsis_cinerea"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -38034,6 +39580,7 @@
     "630161": "hippocampus-erectus",
     "954042": "hirudo-medicinalis",
     "305770": "platynereis-dumerilii",
+    "106112": "tetranychus-urticae",
     "59086": "daphnia-pulex",
     "274999": "strigamia-maritima",
     "861693": "folsomia-candida",
@@ -38061,6 +39608,7 @@
     "528814": "euprymna-scolopes",
     "51009": "aplysia-californica",
     "1096310": "potamopyrgus-antipodarum",
+    "197875": "pristionchus-pacificus",
     "395048": "caenorhabditis-elegans",
     "317572": "notospermus-geniculatus",
     "570365": "trichoplax-adhaerens",
@@ -38068,6 +39616,7 @@
     "191483": "schistosoma-mansoni",
     "707499": "amphimedon-queenslandica",
     "681215": "adineta-vaga",
+    "7485612": "hypsibius-exemplaris",
     "33192": "halobacterium-salinarum",
     "44033": "methanocaldococcus-jannaschii",
     "1043510": "pyrococcus-furiosus",
@@ -38076,6 +39625,7 @@
     "98118": "sulfolobus-acidocaldarius",
     "102276": "streptomyces-coelicolor",
     "41294": "bacteroides-thetaiotaomicron",
+    "1016090": "chlorobaculum-tepidum",
     "4646": "prochlorococcus-marinus",
     "563955": "deinococcus-radiodurans",
     "1089839": "geobacter-sulfurreducens",
@@ -38090,6 +39640,7 @@
     "247676": "paulinella-chromatophora",
     "703499": "stentor-coeruleus",
     "180195": "tetrahymena-thermophila",
+    "568130": "paramecium-tetraurelia",
     "5247740": "guillardia-theta",
     "695761": "emiliania-huxleyi",
     "201128": "plasmodium-falciparum",
@@ -38099,9 +39650,11 @@
     "775725": "phytophthora-infestans",
     "117339": "aspergillus-nidulans",
     "1034308": "penicillium-rubens",
+    "1001387": "xanthoria-parietina",
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
+    "737441": "coprinopsis-cinerea",
     "8357": "schizophyllum-commune",
     "665704": "puccinia-graminis",
     "48333": "cryptococcus-neoformans",
@@ -38295,6 +39848,10 @@
     "Platynereis_dumerilii": "platynereis-dumerilii",
     "Platynereis-dumerilii": "platynereis-dumerilii",
     "platynereis_dumerilii": "platynereis-dumerilii",
+    "tetranychus-urticae": "tetranychus-urticae",
+    "Tetranychus_urticae": "tetranychus-urticae",
+    "Tetranychus-urticae": "tetranychus-urticae",
+    "tetranychus_urticae": "tetranychus-urticae",
     "daphnia-pulex": "daphnia-pulex",
     "Daphnia_pulex": "daphnia-pulex",
     "Daphnia-pulex": "daphnia-pulex",
@@ -38403,6 +39960,10 @@
     "Potamopyrgus_antipodarum": "potamopyrgus-antipodarum",
     "Potamopyrgus-antipodarum": "potamopyrgus-antipodarum",
     "potamopyrgus_antipodarum": "potamopyrgus-antipodarum",
+    "pristionchus-pacificus": "pristionchus-pacificus",
+    "Pristionchus_pacificus": "pristionchus-pacificus",
+    "Pristionchus-pacificus": "pristionchus-pacificus",
+    "pristionchus_pacificus": "pristionchus-pacificus",
     "caenorhabditis-elegans": "caenorhabditis-elegans",
     "Caenorhabditis_elegans": "caenorhabditis-elegans",
     "Caenorhabditis-elegans": "caenorhabditis-elegans",
@@ -38431,6 +39992,10 @@
     "Adineta_vaga": "adineta-vaga",
     "Adineta-vaga": "adineta-vaga",
     "adineta_vaga": "adineta-vaga",
+    "hypsibius-exemplaris": "hypsibius-exemplaris",
+    "Hypsibius_exemplaris": "hypsibius-exemplaris",
+    "Hypsibius-exemplaris": "hypsibius-exemplaris",
+    "hypsibius_exemplaris": "hypsibius-exemplaris",
     "halobacterium-salinarum": "halobacterium-salinarum",
     "Halobacterium_salinarum": "halobacterium-salinarum",
     "Halobacterium-salinarum": "halobacterium-salinarum",
@@ -38463,6 +40028,10 @@
     "Bacteroides_thetaiotaomicron": "bacteroides-thetaiotaomicron",
     "Bacteroides-thetaiotaomicron": "bacteroides-thetaiotaomicron",
     "bacteroides_thetaiotaomicron": "bacteroides-thetaiotaomicron",
+    "chlorobaculum-tepidum": "chlorobaculum-tepidum",
+    "Chlorobaculum_tepidum": "chlorobaculum-tepidum",
+    "Chlorobaculum-tepidum": "chlorobaculum-tepidum",
+    "chlorobaculum_tepidum": "chlorobaculum-tepidum",
     "prochlorococcus-marinus": "prochlorococcus-marinus",
     "Prochlorococcus_marinus": "prochlorococcus-marinus",
     "Prochlorococcus-marinus": "prochlorococcus-marinus",
@@ -38519,6 +40088,10 @@
     "Tetrahymena_thermophila": "tetrahymena-thermophila",
     "Tetrahymena-thermophila": "tetrahymena-thermophila",
     "tetrahymena_thermophila": "tetrahymena-thermophila",
+    "paramecium-tetraurelia": "paramecium-tetraurelia",
+    "Paramecium_tetraurelia": "paramecium-tetraurelia",
+    "Paramecium-tetraurelia": "paramecium-tetraurelia",
+    "paramecium_tetraurelia": "paramecium-tetraurelia",
     "guillardia-theta": "guillardia-theta",
     "Guillardia_theta": "guillardia-theta",
     "Guillardia-theta": "guillardia-theta",
@@ -38555,6 +40128,10 @@
     "Penicillium_rubens": "penicillium-rubens",
     "Penicillium-rubens": "penicillium-rubens",
     "penicillium_rubens": "penicillium-rubens",
+    "xanthoria-parietina": "xanthoria-parietina",
+    "Xanthoria_parietina": "xanthoria-parietina",
+    "Xanthoria-parietina": "xanthoria-parietina",
+    "xanthoria_parietina": "xanthoria-parietina",
     "saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces_cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
@@ -38567,6 +40144,10 @@
     "Podospora_anserina": "podospora-anserina",
     "Podospora-anserina": "podospora-anserina",
     "podospora_anserina": "podospora-anserina",
+    "coprinopsis-cinerea": "coprinopsis-cinerea",
+    "Coprinopsis_cinerea": "coprinopsis-cinerea",
+    "Coprinopsis-cinerea": "coprinopsis-cinerea",
+    "coprinopsis_cinerea": "coprinopsis-cinerea",
     "schizophyllum-commune": "schizophyllum-commune",
     "Schizophyllum_commune": "schizophyllum-commune",
     "Schizophyllum-commune": "schizophyllum-commune",
@@ -38889,6 +40470,7 @@
       "hippocampus-erectus",
       "hirudo-medicinalis",
       "platynereis-dumerilii",
+      "tetranychus-urticae",
       "daphnia-pulex",
       "strigamia-maritima",
       "folsomia-candida",
@@ -38916,6 +40498,7 @@
       "euprymna-scolopes",
       "aplysia-californica",
       "potamopyrgus-antipodarum",
+      "pristionchus-pacificus",
       "caenorhabditis-elegans",
       "notospermus-geniculatus",
       "trichoplax-adhaerens",
@@ -38923,6 +40506,7 @@
       "schistosoma-mansoni",
       "amphimedon-queenslandica",
       "adineta-vaga",
+      "hypsibius-exemplaris",
       "halobacterium-salinarum",
       "methanocaldococcus-jannaschii",
       "pyrococcus-furiosus",
@@ -38931,6 +40515,7 @@
       "sulfolobus-acidocaldarius",
       "streptomyces-coelicolor",
       "bacteroides-thetaiotaomicron",
+      "chlorobaculum-tepidum",
       "prochlorococcus-marinus",
       "deinococcus-radiodurans",
       "geobacter-sulfurreducens",
@@ -38945,6 +40530,7 @@
       "paulinella-chromatophora",
       "stentor-coeruleus",
       "tetrahymena-thermophila",
+      "paramecium-tetraurelia",
       "guillardia-theta",
       "emiliania-huxleyi",
       "plasmodium-falciparum",
@@ -38954,9 +40540,11 @@
       "phytophthora-infestans",
       "aspergillus-nidulans",
       "penicillium-rubens",
+      "xanthoria-parietina",
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
+      "coprinopsis-cinerea",
       "schizophyllum-commune",
       "puccinia-graminis",
       "cryptococcus-neoformans",

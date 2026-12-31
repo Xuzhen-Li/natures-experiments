@@ -168,6 +168,11 @@
           "species_id": "porphyra-umbilicalis",
           "contribution_zh": "多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。",
           "status": "partial"
+        },
+        {
+          "species_id": "coprinopsis-cinerea",
+          "contribution_zh": "研究真菌多细胞发育的模式蘑菇，两周可完成生命周期。染色体重组频率与不同类型基因的分布有关。",
+          "status": "partial"
         }
       ]
     },
@@ -356,6 +361,16 @@
         {
           "species_id": "geobacter-sulfurreducens",
           "contribution_zh": "能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。",
+          "status": "partial"
+        },
+        {
+          "species_id": "hypsibius-exemplaris",
+          "contribution_zh": "可在实验室培养的透明缓步动物。干燥时细胞和线粒体会缩小，细胞外围出现特殊结构，复水后逐渐恢复。",
+          "status": "partial"
+        },
+        {
+          "species_id": "chlorobaculum-tepidum",
+          "contribution_zh": "厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。",
           "status": "partial"
         }
       ]
@@ -623,6 +638,11 @@
           "species_id": "aurelia-aurita",
           "contribution_zh": "季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。",
           "status": "partial"
+        },
+        {
+          "species_id": "pristionchus-pacificus",
+          "contribution_zh": "与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。",
+          "status": "partial"
         }
       ]
     },
@@ -776,6 +796,11 @@
         {
           "species_id": "schistosoma-mansoni",
           "contribution_zh": "寄生性扁形动物，脂质代谢存在缺陷，因此依赖宿主获取所需物质；转录过程中还存在较普遍的反式剪接。",
+          "status": "partial"
+        },
+        {
+          "species_id": "xanthoria-parietina",
+          "contribution_zh": "由真菌与绿藻组成的地衣。地衣色素 parietin保护光合系统免受强光伤害，生长在树皮和石头上的个体利用的氮源有所不同。",
           "status": "partial"
         }
       ]
@@ -996,6 +1021,11 @@
           "species_id": "entomophthora-muscae",
           "contribution_zh": "寄生于蝇类的真菌，基因组超过 1 Gb。虫霉科真菌的巨大基因组与过去 Ty3 反转录转座子的大量活动有关。",
           "status": "partial"
+        },
+        {
+          "species_id": "paramecium-tetraurelia",
+          "contribution_zh": "经历至少三次全基因组复制的纤毛虫。大核形成时会精确切除至少 45,000 段序列，DNA 切割与修复紧密相连。",
+          "status": "partial"
         }
       ]
     },
@@ -1149,6 +1179,11 @@
         {
           "species_id": "hirudo-medicinalis",
           "contribution_zh": "吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。",
+          "status": "partial"
+        },
+        {
+          "species_id": "tetranychus-urticae",
+          "contribution_zh": "可取食 1,100 多种植物的植食性螨。与消化和解毒有关的基因家族扩张，部分新基因来自水平基因转移。",
           "status": "partial"
         }
       ]
@@ -1654,6 +1689,27 @@
     ],
     "leptospira-interrogans": [
       "sensory-behaviour"
+    ],
+    "pristionchus-pacificus": [
+      "development-body-plan"
+    ],
+    "xanthoria-parietina": [
+      "symbiosis"
+    ],
+    "tetranychus-urticae": [
+      "secondary-metabolism"
+    ],
+    "hypsibius-exemplaris": [
+      "dna-repair-extremes"
+    ],
+    "paramecium-tetraurelia": [
+      "genome-size"
+    ],
+    "coprinopsis-cinerea": [
+      "multicellularity"
+    ],
+    "chlorobaculum-tepidum": [
+      "dna-repair-extremes"
     ]
   }
 }
