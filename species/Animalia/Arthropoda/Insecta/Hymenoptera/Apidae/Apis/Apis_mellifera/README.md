@@ -32,6 +32,10 @@
 
 *A female western honey bee (Apis mellifera), side view, with pollen in the pollen basket on the hind leg.* Photo: USGS Bee Inventory and Monitoring Lab. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apis_mellifera,_f,_side_corbicula_pollen_%2853389589185%29.jpg). Licence: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); reproduced unchanged.
 
+![同一份二倍体基因组的西方蜜蜂，因幼虫期食物不同而发育为蜂王或工蜂。](../../../../../../../../figures/schematics_20261231/Apis_mellifera_queen_worker.png)
+
+*Queen and worker fates from one diploid genome in the honey bee Apis mellifera.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 同一份基因组写出的两种命运
