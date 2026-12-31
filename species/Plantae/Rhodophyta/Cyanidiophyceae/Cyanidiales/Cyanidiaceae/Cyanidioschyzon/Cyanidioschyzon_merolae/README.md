@@ -1,0 +1,319 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=cyanidioschyzon-merolae)
+
+# 温泉红藻 · *Cyanidioschyzon merolae*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`85503` · **IUCN**：`[待确认]` · **NCBI TaxID**：`45157` · **GBIF**：[`179155952`](https://www.gbif.org/species/179155952)  
+**遗传学问题标签**：`基因组缩减`
+**大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
+
+> Cyanidioschyzon merolae 10D 的基因组为 16,520,305 bp，分布在 20 条染色体上，共鉴定 5,331 个基因。除 26 个基因外，其余基因没有内含子。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Plantae` |
+| 门 Phylum | `Rhodophyta` |
+| 纲 Class | `Cyanidiophyceae` |
+| 目 Order | `Cyanidiales` |
+| 科 Family | `Cyanidiaceae` |
+| 属 Genus | `Cyanidioschyzon` |
+| 种 Species | `Cyanidioschyzon merolae` |
+
+> **分类路径**：`Plantae > Rhodophyta > Cyanidiophyceae > Cyanidiales > Cyanidiaceae > Cyanidioschyzon > Cyanidioschyzon merolae`（OneZoom 节点 OTT `85503`）。GBIF 物种检索记录的纲名不一致：有的记为 Cyanidiophyceae，有的记为 Bangiophyceae。本页目录采用 Cyanidiophyceae，并在此注明差异。中文名「温泉红藻」是否为通用译名，标 `[待确认]`。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cyanidioschyzon_merolae_10D.jpg/960px-Cyanidioschyzon_merolae_10D.jpg" alt="Cyanidioschyzon merolae 10D 显微照片" width="100%" />
+</p>
+<p align="center"><sub>Cyanidioschyzon merolae 10D，有丝分裂期。显微镜：Olympus BX51。作者：NEON，许可协议：CC BY-SA 3.0。</sub></p>
+
+---
+
+## 自然志 · 一个很小的红藻基因组
+
+Matsuzaki 等（2004）报道了单细胞红藻 *Cyanidioschyzon merolae* 10D 的基因组，称之为第一个完整的藻类基因组。序列长 16,520,305 bp，分布在 20 条染色体上。作者鉴定出 5,331 个基因，其中至少 86.3% 有表达。[S1]
+
+这个基因组的特点包括：除 26 个基因外都没有内含子；只有三套维持核仁的核糖体 DNA 单元；两个动力蛋白基因只参与线粒体和质体的分裂。作者还指出，这种红藻与绿色植物的卡尔文循环酶具有保守的镶嵌起源，支持初级质体内共生只发生一次的假说。[S1]
+
+NCBI Datasets 的参考组装为 `GCF_000091205.1`，级别为 Complete Genome，总长 16,546,747 bp，20 条染色体。这个总长与 2004 年论文的 16,520,305 bp 不完全相同，引用时要注明出处。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `85503`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+单细胞红藻。线粒体和质体的分裂与两个动力蛋白基因有关。[S1]
+
+2004 年论文报道 16,520,305 bp、20 条染色体、5,331 个基因。[S1] NCBI 参考组装 `GCF_000091205.1` 总长 16,546,747 bp，20 条染色体。[S2]
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 温泉红藻<br/>Cyanidioschyzon merolae (OTT 85503)"]
+  B["远缘对照 · 莱茵衣藻<br/>Chlamydomonas reinhardtii (OTT 33153)"]
+  C["远缘对照 · 着色泡林虫<br/>Paulinella chromatophora (OTT 247676)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **温泉红藻** *Cyanidioschyzon merolae* | `85503` | 极小型单细胞红藻，是第一个完成测序的藻类基因组 |
+| 远缘对照 | 莱茵衣藻 *Chlamydomonas reinhardtii* | `33153` | 绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。 |
+| 远缘对照 | 着色泡林虫 *Paulinella chromatophora* | `247676` | 另一次更近的初级内共生，适合对照质体起源。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+2004 年论文报道 16,520,305 bp、20 条染色体、5,331 个基因。[S1] NCBI 参考组装 `GCF_000091205.1` 总长 16,546,747 bp，20 条染色体。[S2]
+
+### 2. 已阐明的核心分子机制
+
+第一个完整的藻类基因组：16,520,305 bp，20 条染色体，5,331 个基因，绝大多数基因没有内含子。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 极少的内含子和很少的核糖体 DNA 单元，是祖先状态还是后来的缩减？
+
+### 4. 待核实事项
+
+- 中文名是否为通用译名 [待确认]
+- GBIF 纲名记录不一致
+- 物种精确起源年代 [待确认]
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Matsuzaki M, Misumi O, Shin-i T, et al. (2004). Genome sequence of the ultrasmall unicellular red alga Cyanidioschyzon merolae 10D. Nature. [https://doi.org/10.1038/nature02398](https://doi.org/10.1038/nature02398) | 来源 | 16,520,305 bp，20 条染色体，5,331 个基因 |
+| `S2` | `1` | NCBI Datasets v2 genome report for Cyanidioschyzon merolae (TaxID 45157). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report) | 来源 | GCF_000091205.1，16,546,747 bp |
+| `S3` | `1` | OneZoom public API and GBIF usageKey 179155952. [https://www.gbif.org/species/179155952](https://www.gbif.org/species/179155952) | 来源 | OTT 85503 |
+
+### 图片版权与署名
+
+- 主图：[File:Cyanidioschyzon_merolae_10D.jpg](https://commons.wikimedia.org/wiki/File:Cyanidioschyzon_merolae_10D.jpg)。Cyanidioschyzon merolae 10D，有丝分裂期。显微镜：Olympus BX51。作者：NEON，许可协议：CC BY-SA 3.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Cyanidioschyzon merolae",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2026-12-31",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "cyanidioschyzon-merolae",
+  "sci_name": "Cyanidioschyzon merolae",
+  "common_zh": "温泉红藻",
+  "common_en": "Cyanidioschyzon merolae",
+  "kingdom_or_clade": "Plantae / Rhodophyta / Cyanidiophyceae / Cyanidiales / Cyanidiaceae",
+  "synonyms": [],
+  "ncbi_taxid": 45157,
+  "oz_ott": 85503,
+  "oz_name": "Cyanidioschyzon merolae",
+  "oz_note": "OneZoom 节点 OTT 85503（ozid -112672）。",
+  "origin_source": "S3",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "温泉红藻",
+  "hook_title": "极小型单细胞红藻，是第一个完成测序的藻类基因组",
+  "documentary_story": "Cyanidioschyzon merolae 10D 的基因组为 16,520,305 bp，分布在 20 条染色体上，共鉴定 5,331 个基因。除 26 个基因外，其余基因没有内含子。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `85503`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "cyanidioschyzon-merolae-trait",
+      "name_zh": "极小型单细胞红藻，是第一个完成测序的藻类基因组",
+      "name_en": "Cyanidioschyzon merolae",
+      "description_zh": "第一个完整的藻类基因组：16,520,305 bp，20 条染色体，5,331 个基因，绝大多数基因没有内含子。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "genome_reduction"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "单细胞红藻。线粒体和质体的分裂与两个动力蛋白基因有关。[S1]",
+    "physiology_zh": "第一个完整的藻类基因组：16,520,305 bp，20 条染色体，5,331 个基因，绝大多数基因没有内含子。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000091205.1",
+    "assembly_level": "Complete Genome",
+    "genome_size": {
+      "status": "measured",
+      "value": 16546747,
+      "unit": "bp",
+      "note": "2004 年论文报道 16,520,305 bp、20 条染色体、5,331 个基因。[S1] NCBI 参考组装 `GCF_000091205.1` 总长 16,546,747 bp，20 条染色体。[S2]",
+      "source_id": "S3"
+    },
+    "chromosome_number": 20,
+    "ploidy": "[待确认]",
+    "sequencing_note": "2004 年论文报道 16,520,305 bp、20 条染色体、5,331 个基因。[S1] NCBI 参考组装 `GCF_000091205.1` 总长 16,546,747 bp，20 条染色体。[S2]",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Chlamydomonas reinhardtii",
+      "common_zh": "莱茵衣藻",
+      "oz_ott": 33153,
+      "oz_name": "Chlamydomonas reinhardtii",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。",
+      "why_close_zh": "绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Chlamydomonas reinhardtii",
+      "common_zh": "莱茵衣藻",
+      "oz_ott": 33153,
+      "oz_name": "Chlamydomonas reinhardtii",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。",
+      "independence_zh": "绿色谱系的单细胞藻，适合对照红藻与绿藻的质体。"
+    },
+    {
+      "sci_name": "Paulinella chromatophora",
+      "common_zh": "着色泡林虫",
+      "oz_ott": 247676,
+      "oz_name": "Paulinella chromatophora",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一次更近的初级内共生，适合对照质体起源。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "另一次更近的初级内共生，适合对照质体起源。",
+      "independence_zh": "另一次更近的初级内共生，适合对照质体起源。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "cyanidioschyzon-merolae-solved",
+      "title_zh": "一个很小的红藻基因组",
+      "genes_or_pathways": [],
+      "summary_zh": "第一个完整的藻类基因组：16,520,305 bp，20 条染色体，5,331 个基因，绝大多数基因没有内含子。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1038/nature02398",
+      "source_id": "S1",
+      "verbatim_quote": "Here we report the 16,520,305-base-pair sequence of the 20 chromosomes of the unicellular red alga Cyanidioschyzon merolae 10D as the first complete algal genome."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "cyanidioschyzon-merolae-open",
+      "question_zh": "[推测] 极少的内含子和很少的核糖体 DNA 单元，是祖先状态还是后来的缩减？",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 33153,
+      "convergent_ott": 247676,
+      "problem_tags": [
+        "genome_reduction"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "genome_reduction"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Matsuzaki M, Misumi O, Shin-i T, et al. (2004). Genome sequence of the ultrasmall unicellular red alga Cyanidioschyzon merolae 10D. Nature.",
+      "url": "https://doi.org/10.1038/nature02398"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report for Cyanidioschyzon merolae (TaxID 45157).",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "OneZoom public API and GBIF usageKey 179155952.",
+      "url": "https://www.gbif.org/species/179155952"
+    }
+  ],
+  "pending_notes": [
+    "中文名是否为通用译名 [待确认]",
+    "GBIF 纲名记录不一致",
+    "物种精确起源年代 [待确认]"
+  ]
+}
+```
+
+</details>
