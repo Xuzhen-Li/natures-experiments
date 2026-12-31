@@ -1,0 +1,326 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hydra-vulgaris)
+
+# 普通水螅 · *Hydra vulgaris*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`111442` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6085` · **GBIF**：[`5185782`](https://www.gbif.org/species/5185782)  
+**遗传学问题标签**：`再生` · `长寿`
+**大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration) · [有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
+
+> 水螅是刺胞动物中的淡水单体动物。1998 年的研究分析了三个水螅群体四年的死亡率和繁殖率，没有找到衰老的证据。2025 年的比较研究显示，水螅属内多数物种能稳健地全身再生，但 Oligactis 支系的足部再生明显减弱。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Animalia` |
+| 门 Phylum | `Cnidaria` |
+| 纲 Class | `Hydrozoa` |
+| 目 Order | `Anthoathecata` |
+| 科 Family | `Hydridae` |
+| 属 Genus | `Hydra` |
+| 种 Species | `Hydra vulgaris` |
+
+> **分类路径**：`Animalia > Cnidaria > Hydrozoa > Anthoathecata > Hydridae > Hydra > Hydra vulgaris`（OneZoom 节点 OTT `111442`）。GBIF Backbone 将本种记为 ACCEPTED。Hydra magnipapillata 在 GBIF 中是 Hydra vulgaris 的异名。本库此前的水螅纲档案是灯塔水母。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hydra_vulgaris.jpg/960px-Hydra_vulgaris.jpg" alt="普通水螅 Hydra vulgaris" width="100%" />
+</p>
+<p align="center"><sub>普通水螅（Hydra vulgaris）。摄影：Samantha Makrocka，许可协议：CC BY 4.0。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![水螅属足部再生能力的比较](../../../../../../../../figures/verified_20270101_wave5/OA33_hydra_foot_regeneration.jpg)
+
+*Robust foot regeneration rates were lost in the Oligactis clade. Campos SE, Naziri S, Crane J, et al. (2025). Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra. Nature Communications, Fig. 1. doi:10.1038/s41467-025-66299-2 (PMC12748876). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 很少衰老的迹象，以及并不相同的足部再生
+
+普通水螅（*Hydra vulgaris*）属于水螅。Martínez（1998）写道，水螅是刺胞动物中的淡水单体动物，而刺胞动物是最早分化的后生动物类群之一。[S1]
+
+该研究指出，衰老是随时间增加死亡概率的退化过程，在仔细研究过的后生动物中都有发现。关于水螅能否通过不断更新身体组织而逃避衰老，此前有争论，但缺少已发表数据。作者分析了三个水螅群体四年的死亡率和繁殖率。结果没有提供水螅衰老的证据：死亡率一直很低，繁殖率也没有明显下降。作者写道，水螅可能确实逃避了衰老，并可能具有潜在的永生性。[S1] 摘要没有单独写出这些群体的种名，因此不能把结论直接限定为普通水螅，标 `[待确认]`。
+
+Campos 等（2025）比较了水螅属内的再生。多数物种能稳健地全身再生，但 *Hydra oligactis* 及其所在支系的足部再生明显减弱。该文比较了再生过程中的基因转录，并讨论 Wnt 信号。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `111442`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+淡水单体刺胞动物，身体有触手和足部。足部再生能力在水螅属的不同物种之间不同。[S2]
+
+NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`，组装级别为 Complete Genome，总长 834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录中的分类编号为 6087。另有组装 HydraT2T_AEP，总长 911,675,201 bp。本页不把两条组装合并。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 普通水螅<br/>Hydra vulgaris (OTT 111442)"]
+  B["近缘对照 · 灯塔水母<br/>Turritopsis dohrnii (OTT 566397)"]
+  C["远缘对照 · 星状海葵<br/>Nematostella vectensis (OTT 938118)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **普通水螅** *Hydra vulgaris* | `111442` | 四年观察中死亡率保持很低，繁殖率也没有明显下降；足部再生能力在水螅属内并不相同 |
+| 近缘对照 | 灯塔水母 *Turritopsis dohrnii* | `566397` | 同为水螅纲，并以生活史逆转为特点。 |
+| 远缘对照 | 星状海葵 *Nematostella vectensis* | `938118` | 同为刺胞动物，但属于珊瑚纲。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`，组装级别为 Complete Genome，总长 834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录中的分类编号为 6087。另有组装 HydraT2T_AEP，总长 911,675,201 bp。本页不把两条组装合并。
+
+### 2. 已阐明的核心分子机制
+
+四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 不断更新组织怎样使死亡率长期保持很低，1998 年论文没有给出分子机制。
+
+### 4. 待核实事项
+
+- 1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。
+- 普通水螅 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Martínez DE (1998). Mortality patterns suggest lack of senescence in hydra. Experimental Gerontology. [https://doi.org/10.1016/s0531-5565(97)00113-7](https://doi.org/10.1016/s0531-5565(97)00113-7) | 来源 | 四年观察没有衰老证据 |
+| `S2` | `1` | Campos SE, Naziri S, Crane J, et al. (2025). Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra. Nature Communications. [https://doi.org/10.1038/s41467-025-66299-2](https://doi.org/10.1038/s41467-025-66299-2) | 来源 | 水螅属足部再生比较，CC BY 4.0 |
+| `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6085 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report) | 来源 | 参考组装 GCF_037890685.1，834,212,037 bp |
+| `S4` | `1` | OneZoom 生命树与 GBIF 5185782 [https://www.gbif.org/species/5185782](https://www.gbif.org/species/5185782) | 来源 | OTT 111442 |
+
+### 图片版权与署名
+
+- 主图：[File:Hydra_vulgaris.jpg](https://commons.wikimedia.org/wiki/File:Hydra_vulgaris.jpg)。普通水螅（Hydra vulgaris）。摄影：Samantha Makrocka，许可协议：CC BY 4.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Hydra vulgaris",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "hydra-vulgaris",
+  "sci_name": "Hydra vulgaris",
+  "common_zh": "普通水螅",
+  "common_en": "Hydra vulgaris",
+  "kingdom_or_clade": "Animalia / Cnidaria / Hydrozoa / Anthoathecata / Hydridae",
+  "synonyms": [],
+  "ncbi_taxid": 6085,
+  "oz_ott": 111442,
+  "oz_name": "Hydra vulgaris",
+  "oz_note": "OneZoom 节点 OTT 111442（ozid -816596）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "淡水",
+  "hook_title": "四年观察中死亡率保持很低，繁殖率也没有明显下降；足部再生能力在水螅属内并不相同",
+  "documentary_story": "水螅是刺胞动物中的淡水单体动物。1998 年的研究分析了三个水螅群体四年的死亡率和繁殖率，没有找到衰老的证据。2025 年的比较研究显示，水螅属内多数物种能稳健地全身再生，但 Oligactis 支系的足部再生明显减弱。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `111442`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "hydra-vulgaris-trait",
+      "name_zh": "四年观察中死亡率保持很低，繁殖率也没有明显下降；足部再生能力在水螅属内并不相同",
+      "name_en": "Hydra vulgaris",
+      "description_zh": "四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "regeneration",
+        "longevity"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "淡水单体刺胞动物，身体有触手和足部。足部再生能力在水螅属的不同物种之间不同。[S2]",
+    "physiology_zh": "四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_037890685.1",
+    "assembly_level": "Complete Genome",
+    "genome_size": {
+      "status": "measured",
+      "value": 834212037,
+      "unit": "bp",
+      "note": "NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`，组装级别为 Complete Genome，总长 834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录中的分类编号为 6087。另有组装 HydraT2T_AEP，总长 911,675,201 bp。本页不把两条组装合并。",
+      "source_id": "S3"
+    },
+    "chromosome_number": "15",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`，组装级别为 Complete Genome，总长 834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录中的分类编号为 6087。另有组装 HydraT2T_AEP，总长 911,675,201 bp。本页不把两条组装合并。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Turritopsis dohrnii",
+      "common_zh": "灯塔水母",
+      "oz_ott": 566397,
+      "oz_name": "Turritopsis dohrnii",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同为水螅纲，并以生活史逆转为特点。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "同为水螅纲，并以生活史逆转为特点。",
+      "why_close_zh": "同为水螅纲，并以生活史逆转为特点。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Nematostella vectensis",
+      "common_zh": "星状海葵",
+      "oz_ott": 938118,
+      "oz_name": "Nematostella vectensis",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同为刺胞动物，但属于珊瑚纲。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "同为刺胞动物，但属于珊瑚纲。",
+      "independence_zh": "同为刺胞动物，但属于珊瑚纲。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "hydra-vulgaris-solved",
+      "title_zh": "很少衰老的迹象，以及并不相同的足部再生",
+      "genes_or_pathways": [],
+      "summary_zh": "四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1016/s0531-5565(97)00113-7",
+      "source_id": "S1",
+      "verbatim_quote": "The results provide no evidence for aging in hydra: mortality rates have remained extremely low and there are no apparent signs of decline in reproductive rates."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "hydra-vulgaris-open",
+      "question_zh": "[推测] 不断更新组织怎样使死亡率长期保持很低，1998 年论文没有给出分子机制。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 566397,
+      "convergent_ott": 938118,
+      "problem_tags": [
+        "regeneration",
+        "longevity"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "regeneration",
+    "longevity"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Martínez DE (1998). Mortality patterns suggest lack of senescence in hydra. Experimental Gerontology.",
+      "url": "https://doi.org/10.1016/s0531-5565(97)00113-7"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Campos SE, Naziri S, Crane J, et al. (2025). Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra. Nature Communications.",
+      "url": "https://doi.org/10.1038/s41467-025-66299-2"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 6085",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 5185782",
+      "url": "https://www.gbif.org/species/5185782"
+    }
+  ],
+  "pending_notes": [
+    "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
+    "普通水螅 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>
