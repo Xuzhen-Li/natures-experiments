@@ -57,7 +57,7 @@ OneZoom 生命树挂着它的叶节点（OTT `58528`），没带年代。这物�
 
 漂在水面上的蕨类。茎尖里带着共生蓝细菌 *Nostoc azollae* 的群体。[S1]
 
-NCBI Datasets 录的参考基因组是 `GCA_910574055.2`，Scaffold 级别，4,794,733 bp，叫 Azfil_double-filtered_wild-strain。[S2] 这数字比一般蕨类核基因组小得多，算不算完整核基因组，标 `[待确认]`。这页不把它当核基因组大小写。
+NCBI Datasets 记录的参考基因组为 `GCA_910574055.2`，级别 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于一般蕨类的核基因组，是否代表完整的核基因组，标 `[待确认]`。本页不将其作为核基因组大小。
 
 ---
 
