@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:29:32Z",
+  "generated_at": "2026-12-31T21:32:02Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 138,
   "species": [
@@ -21355,11 +21355,16 @@
           "tier": 1,
           "citation": "OneZoom public API and GBIF Backbone usageKey 1000794.",
           "url": "https://www.gbif.org/species/1000794"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Wang W, He Z, Wang Q, Yang Y (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology.",
+          "url": "https://doi.org/10.3390/biology14111507"
         }
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。",
         "TimeTree 的成对查询没有返回 Adineta vaga 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md",

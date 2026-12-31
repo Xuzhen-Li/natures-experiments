@@ -20,7 +20,10 @@
 
 > **分类路径**：`Animalia > Rotifera > Eurotatoria > Bdelloidea > Adinetidae > Adineta > Adineta vaga`（OneZoom 节点 OTT `681215`）。GBIF Backbone 路径为 Animalia / Rotifera / Eurotatoria / Bdelloidea / Adinetidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
-Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
+<p align="center">
+  <img src="../../../../../../../../figures/verified_20270101_adineta/PMC12650600_photo.jpg" alt="游荡旋轮虫 Adineta vaga" width="100%" />
+</p>
+<p align="center"><sub>游荡旋轮虫 Adineta vaga 的群体及其放大形态（右上）。Wang W, et al. (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology, Fig. 2. doi:10.3390/biology14111507 (PMC12650600). Licence: CC BY 4.0; reproduced unchanged. [S4]</sub></p>
 
 ---
 
@@ -92,7 +95,6 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
 - TimeTree 的成对查询没有返回 Adineta vaga 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -104,10 +106,11 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 | `S1` | `1` | Flot JF, Hespeels B, Li X, et al. (2013). Genomic evidence for ameiotic evolution in the bdelloid rotifer Adineta vaga. Nature. [https://doi.org/10.1038/nature12326](https://doi.org/10.1038/nature12326) | 来源 | 基因组结构与常规减数分裂不相容 |
 | `S2` | `1` | NCBI Datasets v2 genome report for Adineta vaga (TaxID 104782). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/104782/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/104782/dataset_report) | 来源 | GCA_021613535.1，100,824,805 bp，6 条染色体 |
 | `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 1000794. [https://www.gbif.org/species/1000794](https://www.gbif.org/species/1000794) | 来源 | OTT 681215 |
+| `S4` | `1` | Wang W, He Z, Wang Q, Yang Y (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology. [https://doi.org/10.3390/biology14111507](https://doi.org/10.3390/biology14111507) | 来源 | 主图来源 |
 
 ### 图片版权与署名
 
-- 主图：Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
+- 主图：[PMC12650600 Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12650600/)。游荡旋轮虫 Adineta vaga 的群体及其放大形态（右上）。Wang W, et al. (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology, Fig. 2. doi:10.3390/biology14111507 (PMC12650600). Licence: CC BY 4.0; reproduced unchanged.
 - 论文配图：Vakhrusheva OA, et al. (2020). [Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga](https://doi.org/10.1038/s41467-020-19614-y), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
@@ -312,11 +315,16 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
       "tier": 1,
       "citation": "OneZoom public API and GBIF Backbone usageKey 1000794.",
       "url": "https://www.gbif.org/species/1000794"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "Wang W, He Z, Wang Q, Yang Y (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology.",
+      "url": "https://doi.org/10.3390/biology14111507"
     }
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。",
     "TimeTree 的成对查询没有返回 Adineta vaga 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
