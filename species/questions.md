@@ -1,0 +1,235 @@
+# 按大生物学问题浏览
+
+[返回仓库首页](../README.md) · [七级分类总索引](README.md)
+
+这里按问题归类，不按分类阶元。同一个物种可以属于几个问题。每个物种后面注明它实际提供了什么，以及哪里仍然只是部分证据、仍有争论，或仍待确认。问题是从现有 50 份物种档案里归纳出来的，不是事先套用的模板。
+
+遗传学问题的 19 个标签仍保留在各物种档案中。下面这些是更大的生物学问题，一个大问题可以包含多个遗传学标签。
+
+## 问题目录
+
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（6 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（2 个物种）
+- [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（17 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（10 个物种）
+- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（4 个物种）
+- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（8 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（8 个物种）
+- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（7 个物种）
+- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（5 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（8 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（10 个物种）
+- [植物和脊椎动物怎样进入陆地生活](#land-transition)（6 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（3 个物种）
+
+<a id="eukaryote-organelles"></a>
+
+## 真核生物、线粒体与质体从哪里来
+
+真核细胞的能量和光合细胞器来自内共生，但这类事件发生过几次、后来又怎样丢失或被重新获得，仍要靠现存物种分开检验。本库目前没有专门讲线粒体起源的档案。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [着色泡林虫 · *Paulinella chromatophora*](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md) | 色素体来自一次独立、而且更近的初级内共生，同时基因组已经大幅缩减。它说明初级质体并不只起源于一次。 | 这一物种上的关键事实已经比较清楚 |
+| [喜马拉雅寄生花 · *Sapria himalayana*](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md) | 丢掉了根、茎、叶和全部叶绿体基因组，并有来自寄主的基因。它记录的是质体基因组丢失，不是质体起源本身。 | 只解决了问题的一部分 |
+| [绿叶海天牛 · *Elysia chlorotica*](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md) | 吞下藻类后把叶绿体留在细胞里，不靠生殖系水平基因转移也能光合存活一段时间。这是后天保留叶绿体，不能当成一次新的内共生起源。 | 不宜把它算作这个问题已经解决 |
+| [假微型海链藻 · *Thalassiosira pseudonana*](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md) | 本页写明，硅藻的质体来自二次内共生。它说明质体可以经二次内共生进入新的谱系，但没有单独解决这类事件发生过几次。 | 只解决了问题的一部分 |
+| [莱茵衣藻 · *Chlamydomonas reinhardtii*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | 单细胞绿藻，保留初级质体所在的绿色谱系背景，并保留与植物和动物共同祖先相关的鞭毛。它是参照，不是内共生事件的直接证据。 | 只解决了问题的一部分 |
+| [嗜热四膜虫 · *Tetrahymena thermophila*](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | 基因组研究指出没有找到可靠的质体来源基因。这是一条阴性线索，不能单独证明纤毛虫从未有过质体。 | 只解决了问题的一部分 |
+
+<a id="multicellularity"></a>
+
+## 多细胞个体怎样形成，合作怎样维持
+
+单细胞怎样变成稳定的多细胞个体，以及聚在一起的细胞为什么不各自占便宜，是两个相关但不同的问题。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [昆士兰海绵 · *Amphimedon queenslandica*](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md) | 海绵基因组已经包含与动物多细胞性相关的基因工具箱。基因存在不等于这些基因当初就是为多细胞而出现的。 | 只解决了问题的一部分 |
+| [盘基网柄菌 · *Dictyostelium discoideum*](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | 食物耗尽后，成千上万个细胞聚成子实体，合作与欺骗可以同时出现。它展示的是可逆的群体多细胞，不是动物身体的起源。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="adaptive-immunity"></a>
+
+## 适应性免疫怎样出现，又怎样被拆掉
+
+有颌类的 RAG/Ig/TCR/MHC 和无颌类的 VLR 是不是同一套系统的前后阶段，脾脏在其中扮演什么角色，以及有些物种丢掉这条通路后怎样继续存活，都还没有收束成一个答案。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [佛罗里达文昌鱼 · *Branchiostoma floridae*](Animalia/Chordata/Leptocardii/Amphioxiformes/Branchiostomatidae/Branchiostoma/Branchiostoma_floridae/README.md) | 无真正脾脏的头索动物留下 RAG1/2 的转座子前体 ProtoRAG。染色体基因组是 B. floridae，部分功能实验主材料是同属 B. belcheri，不能把两者的结果混成一个物种。 | 只解决了问题的一部分 |
+| [海七鳃鳗 · *Petromyzon marinus*](Animalia/Chordata/Petromyzonti/Petromyzontiformes/Petromyzontidae/Petromyzon/Petromyzon_marinus/README.md) | 无真正脾脏与 RAG/Ig/TCR/MHC，靠 VLR 平行演化出 B 样与两类 T 样淋巴细胞。这是另一套适应性免疫，不是有颌类系统的直接祖先状态已被证明。 | 这一物种上的关键事实已经比较清楚 |
+| [蒲氏盲鳗 · *Eptatretus burgeri*](Animalia/Chordata/Myxini/Myxiniformes/Myxinidae/Eptatretus/Eptatretus_burgeri/README.md) | 圆口类对照：本种单细胞只装配一种 VLR。2024 年基因组与 2013 年第三条 VLR 的结果分属姐妹种，引用时要分开。 | 只解决了问题的一部分 |
+| [护士鲨 · *Ginglymostoma cirratum*](Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md) | 现存最早具备真正独立脾脏白髓、胸腺和 RAG/Ig/TCR/MHC 的类群之一。脾滤泡有生发中心样结构，但真正的 FDC 迄今仅见于鸟类与哺乳动物。 | 只解决了问题的一部分 |
+| [小斑猫鲨 · *Scyliorhinus canicula*](Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md) | 脾脏约在胚胎发育第 4 个月出现。脾原基的 Nkx2-5/Tlx1 调控和脾脏 DC/FDC 图谱仍待确认。 | 关键环节仍待确认 |
+| [澳洲象鲨 · *Callorhinchus milii*](Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/Callorhinchus/Callorhinchus_milii/README.md) | 缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II。辅助 T 细胞模块并不是所有软骨鱼都以同一套基因存在。 | 只解决了问题的一部分 |
+| [斑马鱼 · *Danio rerio*](Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md) | tlx1 突变造成先天无脾，说明 tlx1 参与鱼类脾脏发育。人类孤立性先天无脾与这一模型能否直接对读，页面仍标待确认。 | 只解决了问题的一部分 |
+| [热带爪蟾 · *Xenopus tropicalis*](Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md) | 敲低 rpsa 会破坏 pre-rRNA 加工并复现脾脏缺失，是人类孤立性先天无脾症的活体模型。部分脾脏细胞实证来自姊妹种非洲爪蟾。 | 只解决了问题的一部分 |
+| [原鸡 · *Gallus gallus*](Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md) | 法氏囊把抗体产生的场所从胸腺叙事中拆开。鸡的 FDC 是否属于髓系起源，与经典基质定义仍待对齐。 | 解释仍有争论 |
+| [大西洋鳕 · *Gadus morhua*](Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md) | 天然丢失 MHC II、CD4 与不变链，仍能靠扩增的 MHC I、胞内 TLR 和 TI-2 IgM 应答存活。代偿是否就是交叉呈递，仍缺少直接功能证据。 | 只解决了问题的一部分 |
+| [棘刺光角鮟鱇 · *Photocorynus spiniceps*](Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md) | 永久附着的深海角鮟鱇中，rag1 和 rag2 已假基因化。公开核参考基因组组装数为 0，机制细节仍受数据限制。 | 只解决了问题的一部分 |
+| [线纹海马 · *Hippocampus erectus*](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) | 雄性育儿袋妊娠，受检海马没有明确脾脏。无脾的功能验证做在斑马鱼同源位点，不是海马活体敲入。 | 只解决了问题的一部分 |
+| [紫海胆 · *Strongylocentrotus purpuratus*](Animalia/Echinodermata/Echinoidea/Camarodonta/Strongylocentrotidae/Strongylocentrotus/Strongylocentrotus_purpuratus/README.md) | 后口动物无脊椎对照：依靠先天免疫，Toll 样受体扩到 222 个，未见 V(D)J 重组。它说明复杂免疫识别不必走适应性免疫这条路。 | 只解决了问题的一部分 |
+| [羊驼 · *Vicugna pacos*](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | 单一 IgH 座位同时产生普通 IgG 和无轻链的重链抗体。无轻链抗体的血清发现来自单峰驼，不能写成羊驼本种的首次发现。 | 只解决了问题的一部分 |
+| [埃及果蝠 · *Rousettus aegyptiacus*](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) | 马尔堡病毒的自然储存宿主，基因组扩展了若干免疫相关基因家族。部分常被引用的炎症小体和 STING 实验并不以本种为材料。 | 只解决了问题的一部分 |
+| [韦德尔氏海豹 · *Leptonychotes weddellii*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md) | 巨大的收缩性脾脏主要作为红髓储血库，安静时扣押大量红细胞。它说明脾脏也可以是血液储存器官，对适应性免疫起源只是旁证。 | 只解决了问题的一部分 |
+| [昆士兰海绵 · *Amphimedon queenslandica*](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md) | 海绵没有淋巴细胞式的适应性免疫。它被放在这里，是作为动物免疫工具箱出现之前的参照，而不是适应性免疫的答案。 | 只解决了问题的一部分 |
+
+<a id="dna-repair-extremes"></a>
+
+## DNA 损伤、干燥、高盐和寒冷中怎样活下来
+
+极端环境造成的损伤并不只有一种。修复 DNA、保护蛋白质、防止失水和防止结冰，各自贡献多少，往往还没有在同一套实验里分开。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [耐辐射奇球菌 · *Deinococcus radiodurans*](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md) | 基因组被打断成片段后仍能重新拼接。蛋白质保护与 DNA 修复一起支撑耐辐射和耐干燥，但两层机制各自的贡献仍待定量比较。 | 只解决了问题的一部分 |
+| [横纲水熊虫 · *Ramazzottius varieornatus*](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md) | 脱水后进入隐生，并能耐受辐射与极干。保护与染色质保护蛋白 Dsup 有关，而不是主要靠大量获得细菌基因。 | 只解决了问题的一部分 |
+| [盐生盐杆菌 · *Halobacterium salinarum*](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md) | 在接近饱和的盐水中生活，并用光驱动的细菌视紫红质把质子泵出细胞。它解决的是高盐和光能利用，不是 DNA 修复本身。 | 只解决了问题的一部分 |
+| [南极鳄冰鱼 · *Chaenocephalus aceratus*](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md) | 丢掉功能性血红蛋白和成熟红细胞，依靠抗冻糖蛋白和寒冷海水中的溶解氧存活。这是极寒与血液系统的极端改写。 | 这一物种上的关键事实已经比较清楚 |
+| [澳洲棘蜥（魔蜥） · *Moloch horridus*](Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md) | 用全身皮肤把雨水引到嘴边。这是取水方式的适应，不是分子修复机制已经阐明。 | 只解决了问题的一部分 |
+| [白骨壤 · *Avicennia marina*](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md) | 在海水淹没的滩涂上，用叶面盐腺把盐排出。它回答的是盐胁迫下的生存，不是陆地植物起源。 | 只解决了问题的一部分 |
+| [小立碗藓 · *Physcomitrium patens*](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md) | 能够耐受干燥，并且转入的 DNA 大多通过同源重组整合。同源重组在这里首先是基因打靶的实验优势，不宜直接写成耐旱机制。 | 只解决了问题的一部分 |
+| [百岁兰 · *Welwitschia mirabilis*](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | 在纳米布荒漠长期存活，并维持很高的 CHH 甲基化。干旱胁迫下怎样动态压住转座子，页面仍列为开放问题。 | 关键环节仍待确认 |
+| [裸鼹鼠 · *Heterocephalus glaber*](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md) | 断氧较长时间后仍能改用果糖保护脑组织。这是缺氧耐受，和它的长寿、抗肿瘤问题相关但不是同一件事。 | 只解决了问题的一部分 |
+| [韦德尔氏海豹 · *Leptonychotes weddellii*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md) | 南极深潜时依靠脾脏储存和释放红细胞。这是潜水缺氧下的血液调度，不是 DNA 修复。 | 只解决了问题的一部分 |
+
+<a id="regeneration"></a>
+
+## 失去的身体部分怎样重新长出来，衰老能不能退回去
+
+再生可以是伤口修复，也可以是整个生活史阶段的倒退。哪些细胞保留了重新形成身体的能力，以及这种能力为什么在多数动物中丢失，仍不清楚。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [日本三角涡虫 · *Dugesia japonica*](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md) | 切下的片段可以重新长出头和尾，再生依赖成体多能干细胞新母细胞。前后极性怎样被重新指定，仍有开放问题。 | 只解决了问题的一部分 |
+| [灯塔水母 · *Turritopsis dohrnii*](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md) | 受伤或衰老后，成熟水母体可以退回幼年水螅体。这是生活史逆转，不能直接等同于哺乳动物的组织再生。 | 这一物种上的关键事实已经比较清楚 |
+| [淡海栉水母 · *Mnemiopsis leidyi*](Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md) | 胁迫后重新喂食，成熟个体可以退回早期阶段。它与灯塔水母的逆转相似，但是否共用同一套细胞机制，本库没有给出结论。 | 只解决了问题的一部分 |
+| [热带爪蟾 · *Xenopus tropicalis*](Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md) | 页面把再生是否构成独立机制标为待确认。它在本库中的主要贡献是脾脏发育模型。 | 关键环节仍待确认 |
+
+<a id="sex-reproduction"></a>
+
+## 性别、重组和繁殖方式怎样改变遗传的传递
+
+有性生殖、单亲遗传、奇数多倍体和雄性怀孕，都在改写后代得到哪一套基因组。这些改变怎样稳定下来，常常只有部分机制被看清。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [狗蔷薇 · *Rosa canina*](Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md) | 永久五倍体把染色体分成可配对的部分和主要来自母系的单价体，从而绕开奇数多倍体通常不育的限制。 | 这一物种上的关键事实已经比较清楚 |
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 同一套基因组因幼虫食物和甲基化差异分化为蜂王和工蜂；性别决定另有单基因座位。蜂王与工蜂的寿命差异是发育结果，不是单独的长寿基因已被找到。 | 只解决了问题的一部分 |
+| [嗜热四膜虫 · *Tetrahymena thermophila*](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | 小核留作有性生殖时的遗传储备，大核负责日常表达，并在发育中删除大量序列。删除为什么如此大量，仍有不同解释。 | 只解决了问题的一部分 |
+| [线纹海马 · *Hippocampus erectus*](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) | 亲代抚育转移到雄性育儿袋。雄性怀孕与无脾在部分海龙科支系上共同出现，但谁先发生仍不能由现有数据定论。 | 解释仍有争论 |
+| [棘刺光角鮟鱇 · *Photocorynus spiniceps*](Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md) | 雄鱼永久附着在雌鱼身上。血管是否完全共用循环，页面仍标待确认。 | 关键环节仍待确认 |
+| [地钱 · *Marchantia polymorpha*](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md) | 胞芽杯中产生无性繁殖的胞芽。它补充的是无性繁殖方式，不是有性生殖的起源。 | 只解决了问题的一部分 |
+| [盘基网柄菌 · *Dictyostelium discoideum*](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | 聚集形成的子实体可以包含不同克隆，合作与欺骗同时出现。这是社会行为中的繁殖代价，不是减数分裂本身。 | 只解决了问题的一部分 |
+| [酿酒酵母 · *Saccharomyces cerevisiae*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md) | 基因组保留古老全基因组加倍留下的重复基因。加倍之后哪些重复被保留，是基因组演化问题，也影响后来的基因功能分工。 | 只解决了问题的一部分 |
+
+<a id="development-body-plan"></a>
+
+## 身体构型怎样建成，又怎样被拉长、简化或改道
+
+颈、鳍、附肢、神经索和固定的细胞谱系，都是发育程序的结果。比较基因组找到的候选基因，往往还没有闭合到发育因果。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [秀丽隐杆线虫 · *Caenorhabditis elegans*](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md) | 胚胎细胞谱系高度不变，并且双链 RNA 能引起特异的基因干扰。它使发育谱系可以被逐个细胞追踪。 | 这一物种上的关键事实已经比较清楚 |
+| [长颈鹿 · *Giraffa camelopardalis*](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md) | 长颈伴随高血压。FGFRL1 的替换与血压和骨密度有关，但单靠它不足以解释颈椎伸长，HOX/NOTCH/FGF 仍是比较基因组线索。 | 关键环节仍待确认 |
+| [澳洲肺鱼 · *Neoceratodus forsteri*](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md) | 肺鱼是陆生四足动物现存最近的鱼类近亲。澳洲肺鱼的肉质鳍保留了接近泥盆纪肉鳍鱼的构型。它是亲缘和形态参照，不是登陆过程本身的化石记录。 | 只解决了问题的一部分 |
+| [斑马鱼 · *Danio rerio*](Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md) | tlx1 在脾原基中表达，敲除后先天无脾。这是器官发育的因果证据，范围限于脾脏。 | 只解决了问题的一部分 |
+| [小斑猫鲨 · *Scyliorhinus canicula*](Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md) | 透明卵鞘使免疫器官的出现顺序可以被追踪。脾原基的分子调控仍待确认。 | 关键环节仍待确认 |
+| [加州双斑蛸 · *Octopus bimaculoides*](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | 没有全基因组加倍，却扩增了原钙黏蛋白，并有大量神经 mRNA 编辑，形成很大的神经系统和可变色皮肤。大脑变大的发育因果并未因此全部解决。 | 只解决了问题的一部分 |
+| [捕蝇草 · *Dionaea muscipula*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md) | 捕虫叶由叶片改造而来，并征用了部分原本在根部表达的基因。这是器官身份改变的例子。 | 只解决了问题的一部分 |
+| [莱茵衣藻 · *Chlamydomonas reinhardtii*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | 保留来自植物和动物共同祖先的鞭毛，是细胞运动结构的参照。 | 只解决了问题的一部分 |
+
+<a id="ageing"></a>
+
+## 有些个体为什么老得慢，或者几乎不按通常的方式衰老
+
+长寿、抗肿瘤和逆转生活史经常被放在一起说，但它们不是同一个机制。多数物种只提供了相关现象或候选基因。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [百岁兰 · *Welwitschia mirabilis*](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | 茎端分生组织停止之后，基部分生组织仍可长期工作，个体可以活过很长时间。这种持续生长靠什么维持，仍是开放问题。 | 关键环节仍待确认 |
+| [裸鼹鼠 · *Heterocephalus glaber*](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md) | 体型接近小鼠，寿命却超过三十年，并且很少发生肿瘤。抗肿瘤与长寿的因果链条还没有被单一机制收束。 | 只解决了问题的一部分 |
+| [秀丽隐杆线虫 · *Caenorhabditis elegans*](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md) | 是寿命遗传学研究中的经典动物。本页标签包含长寿，但本库这一页的叙述重点是不变的细胞谱系和 RNA 干扰。 | 只解决了问题的一部分 |
+| [灯塔水母 · *Turritopsis dohrnii*](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md) | 成熟阶段可以退回幼年阶段。这是生活史逆转，不宜写成已经找到了阻止衰老的通用办法。 | 只解决了问题的一部分 |
+| [澳洲肺鱼 · *Neoceratodus forsteri*](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md) | 野生个体经鳞片测年可超过七十岁。长寿是自然史记录，分子原因本页没有给出定论。 | 只解决了问题的一部分 |
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 蜂王比工蜂活得久，而这种分化取决于幼虫期食物和表观调控。它说明寿命可以随发育命运改变。 | 只解决了问题的一部分 |
+| [横纲水熊虫 · *Ramazzottius varieornatus*](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md) | 隐生期间代谢极低，个体可以度过不利时期。这是休眠存活，不是通常意义上的缓慢衰老。 | 只解决了问题的一部分 |
+
+<a id="symbiosis"></a>
+
+## 两个物种怎样合成一套代谢，甚至合成一个细胞器
+
+共生可以从营养交换走到细胞器。宿主怎样获得对方的基因或细胞器，以及这种关系在什么时候变得不可逆，要按具体案例判断。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [巨型管虫 · *Riftia pachyptila*](Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md) | 成体没有口、消化道和肛门，依靠营养体中的硫氧化细菌获得营养。共生菌怎样被消化或维持，页面有细胞学描述，演化起点仍可继续追问。 | 只解决了问题的一部分 |
+| [着色泡林虫 · *Paulinella chromatophora*](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md) | 色素体来自独立的初级内共生，并且已经是细胞的一部分。这是共生走向细胞器的近期案例。 | 这一物种上的关键事实已经比较清楚 |
+| [喜马拉雅寄生花 · *Sapria himalayana*](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md) | 寄生植物潜伏在寄主体内，失去自身的光合器官，并有来自寄主的基因。基因转移的方向和功能仍要按具体基因看。 | 只解决了问题的一部分 |
+| [绿叶海天牛 · *Elysia chlorotica*](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md) | 保留藻类叶绿体并维持光合。这不是稳定遗传的细胞器，水平基因转移是否为这种保留所必需，学界有过争论。 | 解释仍有争论 |
+| [毒鹅膏 · *Amanita phalloides*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md) | 与树木形成共生关系的毒蘑菇，但本页的核心是核糖体合成的鹅膏蕈碱，不是共生机制本身。 | 只解决了问题的一部分 |
+
+<a id="sensory-behaviour"></a>
+
+## 没有典型感官或神经系统时，刺激怎样被感知和响应
+
+感觉可以来自受体蛋白的改用、离子通道，也可以来自光驱动的膜蛋白。行为上的选择，例如合作与欺骗，又是另一层问题。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [安氏蜂鸟 · *Calypte anna*](Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md) | 鸟类祖先丢失了经典甜味受体亚基之后，蜂鸟改造鲜味受体来感知糖。这是受体功能改用的例子。 | 这一物种上的关键事实已经比较清楚 |
+| [捕蝇草 · *Dionaea muscipula*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md) | 没有神经元，却能用触发毛上的离子通道产生电信号，并在连续刺激后合上捕虫夹。 | 这一物种上的关键事实已经比较清楚 |
+| [莱茵衣藻 · *Chlamydomonas reinhardtii*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | 单细胞绿藻具有鞭毛，是研究鞭毛和趋光运动的常用材料。本页把它作为细胞感觉和运动的参照。 | 只解决了问题的一部分 |
+| [盐生盐杆菌 · *Halobacterium salinarum*](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md) | 细菌视紫红质吸收光并把质子泵出细胞。它是光能转换，不宜直接写成视觉。 | 只解决了问题的一部分 |
+| [加州双斑蛸 · *Octopus bimaculoides*](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | 皮肤可以迅速变色，神经系统很大。变色的神经控制与伪装行为相关，但本页没有把行为实验写成已经闭合的机制。 | 只解决了问题的一部分 |
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 社会分工使同一基因组产生不同的劳动角色。这是行为分化，机制涉及食物和表观调控。 | 只解决了问题的一部分 |
+| [长颈鹿 · *Giraffa camelopardalis*](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md) | 睡眠短而碎片化。这是体型带来的行为限制，还是节律基因变化的结果，页面仍列为推测。 | 关键环节仍待确认 |
+| [澳洲棘蜥（魔蜥） · *Moloch horridus*](Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md) | 皮肤输水是一种取水行为与结构的结合。感觉机制不是本页的结论。 | 只解决了问题的一部分 |
+
+<a id="genome-size"></a>
+
+## 基因组为什么会变得极大、极小，或多出许多套染色体
+
+基因组大小、染色体数目和基因数目并不是一回事。多倍体、重复序列扩张和基因组缩减，各自的原因不同。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [网脉瓶尔小草 · *Ophioglossum reticulatum*](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md) | 染色体数目在真核生物中极高。整科仍缺少核参考基因组，因此基因数目和重复序列的组成还不能被完整描述。 | 关键环节仍待确认 |
+| [澳洲肺鱼 · *Neoceratodus forsteri*](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md) | 基因组约为人类的 14 倍，大部分是重复序列，转座元件仍在扩张。外形保守与基因组扩张同时存在。 | 只解决了问题的一部分 |
+| [百岁兰 · *Welwitschia mirabilis*](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | 经历过一次独立的古代全基因组加倍，姐妹群没有同样的加倍。近期还有 LTR 逆转座子活动。 | 只解决了问题的一部分 |
+| [狗蔷薇 · *Rosa canina*](Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md) | 五套染色体通过不对称的遗传方式传递。这是多倍体繁殖问题，也是基因组组成问题。 | 只解决了问题的一部分 |
+| [酿酒酵母 · *Saccharomyces cerevisiae*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md) | 第一个完成测序的真核生物基因组，并保留古老全基因组加倍留下的重复基因。 | 这一物种上的关键事实已经比较清楚 |
+| [金色箭毒蛙 · *Phyllobates terribilis*](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md) | 参考基因组超过 10 Gb。巨大基因组与毒素防御之间有没有因果联系，本页没有这样断言。 | 只解决了问题的一部分 |
+| [喜马拉雅寄生花 · *Sapria himalayana*](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md) | 寄生生活伴随叶绿体基因组的全部丢失。这是细胞器基因组缩减。 | 只解决了问题的一部分 |
+| [着色泡林虫 · *Paulinella chromatophora*](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md) | 色素体基因组已经大幅缩减。核基因组目前没有公开组装，页面将核基因组标为待确认。 | 只解决了问题的一部分 |
+| [嗜热四膜虫 · *Tetrahymena thermophila*](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | 大核基因组经过删除和断裂，形成许多小染色体。这是发育中的基因组重塑，不是物种基因组整体变小的同义词。 | 只解决了问题的一部分 |
+| [加州双斑蛸 · *Octopus bimaculoides*](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | 没有全基因组加倍，基因家族扩增仍可发生。它提醒人们不要把形态复杂直接等同于全基因组加倍。 | 只解决了问题的一部分 |
+
+<a id="land-transition"></a>
+
+## 植物和脊椎动物怎样进入陆地生活
+
+登陆不是一次形态变化。支撑、干燥、繁殖和基因组调控都要改。现存物种只能提供旁支参照，不能代替化石过程。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [小立碗藓 · *Physcomitrium patens*](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md) | 苔藓生活史以单倍体配子体为主，基因组记录了植物从水生走向陆地时的变化。它是早期陆生植物谱系的模式材料。 | 只解决了问题的一部分 |
+| [地钱 · *Marchantia polymorpha*](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md) | 苔类模式植物，多数调控通路的遗传冗余较低，便于拆开陆地植物的调控网络。 | 只解决了问题的一部分 |
+| [澳洲肺鱼 · *Neoceratodus forsteri*](Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md) | 作为四足动物最近的鱼类近亲，提供登陆之前肉鳍鱼一侧的现存参照。 | 只解决了问题的一部分 |
+| [百岁兰 · *Welwitschia mirabilis*](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | 种子植物中适应荒漠的一支。它说明登陆之后的干旱适应，而不是最初的登陆。 | 只解决了问题的一部分 |
+| [白骨壤 · *Avicennia marina*](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Acanthaceae/Avicennia/Avicennia_marina/README.md) | 红树适应潮间带高盐。这是再次面对海水环境，不是最早的陆地化。 | 只解决了问题的一部分 |
+| [莱茵衣藻 · *Chlamydomonas reinhardtii*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | 水生绿藻，保留与陆生植物共同祖先相关的细胞特征，可作为陆地化之前的参照。 | 只解决了问题的一部分 |
+
+<a id="secondary-metabolism"></a>
+
+## 毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害
+
+有的毒素由生物自身合成，有的来自食物。合成途径和抗性机制经常被分开研究，抗性本身也可能仍有争论。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [毒鹅膏 · *Amanita phalloides*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md) | 鹅膏蕈碱由核糖体直接合成，是双环八肽。这是真菌自身合成毒素的清楚例子。 | 这一物种上的关键事实已经比较清楚 |
+| [金色箭毒蛙 · *Phyllobates terribilis*](Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md) | 箭毒蛙毒素来自食物，圈养子代检不出这种毒素，但对它的抗性是先天的。抗性来自钠通道改变还是毒素结合蛋白，目前没有定论。 | 解释仍有争论 |
+| [盘基网柄菌 · *Dictyostelium discoideum*](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | 标签包含次生代谢，但本页叙述重点是聚集、合作与欺骗。次生代谢不是这一页已经展开的结论。 | 只解决了问题的一部分 |
+

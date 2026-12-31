@@ -4,6 +4,7 @@
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1005914` · **IUCN**：`LC` · **NCBI TaxID**：`7955` · **GBIF**：[`9797255`](https://www.gbif.org/species/9797255)  
 **遗传学问题标签**：`免疫与脾脏创新`
+**大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity) · [身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
 > 斑马鱼是研究硬骨鱼脾脏发育与活体免疫的公认模式种，`tlx1` 突变会导致先天无脾。它的成体造血场所位于全肾髓，脾脏已绘出免疫细胞单细胞图谱，也已分离出黑色素巨噬细胞中心。分类归属上，NCBI 当前将其归入 `Danionidae`，GBIF Backbone 则仍放在 `Cyprinidae`。
 

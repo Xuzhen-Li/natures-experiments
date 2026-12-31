@@ -4,6 +4,7 @@
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`227494` · **IUCN**：`LC` · **NCBI TaxID**：`7757` · **GBIF**：[`8236498`](https://www.gbif.org/species/8236498)  
 **遗传学问题标签**：`免疫与脾脏创新`
+**大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
 > 海七鳃鳗既没有真正的脾脏，也缺乏 `RAG`/`Ig`/`TCR`/`MHC` 成套受体，却凭借肠道盲道（typhlosole，前脾造血组织）、鳃尖类胸腺（thymoid）以及 `VLRA`/`VLRB`/`VLRC` 三条受体谱系，平行演化出与人类同构的 B 样细胞及两类 T 样淋巴细胞分工。
 
