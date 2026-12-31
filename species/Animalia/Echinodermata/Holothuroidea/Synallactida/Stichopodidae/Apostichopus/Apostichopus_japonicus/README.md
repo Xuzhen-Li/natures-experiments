@@ -18,7 +18,7 @@
 | 属 Genus | `Apostichopus` |
 | 种 Species | `Apostichopus japonicus` |
 
-> **分类路径**：`Animalia > Echinodermata > Holothuroidea > Synallactida > Stichopodidae > Apostichopus > Apostichopus japonicus`（OneZoom 节点 OTT `721060`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Echinodermata / Holothuroidea / Synallactida / Stichopodidae。中文名「仿刺参」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Echinodermata > Holothuroidea > Synallactida > Stichopodidae > Apostichopus > Apostichopus japonicus`（OneZoom 节点 OTT `721060`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Echinodermata / Holothuroidea / Synallactida / Stichopodidae。中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Dalian_sea_cucumber.jpg/960px-Dalian_sea_cucumber.jpg" alt="仿刺参 Apostichopus japonicus" width="100%" />
@@ -94,7 +94,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
 
 ### 4. 待核实事项
 
-- 中文名「仿刺参」是否为通用译名 `[待确认]`。
+- 中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。
 - 主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。
 - 物种精确起源年代 `[待确认]`。
 
@@ -311,7 +311,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
     }
   ],
   "pending_notes": [
-    "中文名「仿刺参」是否为通用译名 `[待确认]`。",
+    "中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。",
     "主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。",
     "物种精确起源年代 `[待确认]`。"
   ]

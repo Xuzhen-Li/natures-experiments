@@ -18,7 +18,7 @@
 | 属 Genus | `Bugula` |
 | 种 Species | `Bugula neritina` |
 
-> **分类路径**：`Animalia > Bryozoa > Gymnolaemata > Cheilostomatida > Bugulidae > Bugula > Bugula neritina`（OneZoom 节点 OTT `100737`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Bryozoa / Gymnolaemata / Cheilostomatida / Bugulidae。中文名「多室草苔虫」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Bryozoa > Gymnolaemata > Cheilostomatida > Bugulidae > Bugula > Bugula neritina`（OneZoom 节点 OTT `100737`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Bryozoa / Gymnolaemata / Cheilostomatida / Bugulidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Bugula_neritina_%28YPM_IZ_088150%29.jpeg/960px-Bugula_neritina_%28YPM_IZ_088150%29.jpeg" alt="多室草苔虫 Bugula neritina" width="100%" />
@@ -96,7 +96,7 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
 
 ### 4. 待核实事项
 
-- 中文名「多室草苔虫」是否为通用译名 `[待确认]`。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 主图是保存标本玻片，不是活体照片。
 - 物种精确起源年代 `[待确认]`。
 
@@ -316,7 +316,7 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
     }
   ],
   "pending_notes": [
-    "中文名「多室草苔虫」是否为通用译名 `[待确认]`。",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "主图是保存标本玻片，不是活体照片。",
     "物种精确起源年代 `[待确认]`。"
   ]

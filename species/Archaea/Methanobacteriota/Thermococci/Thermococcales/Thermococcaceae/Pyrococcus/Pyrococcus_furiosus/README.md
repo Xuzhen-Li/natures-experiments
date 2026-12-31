@@ -18,7 +18,7 @@
 | 属 Genus | `Pyrococcus` |
 | 种 Species | `Pyrococcus furiosus` |
 
-> **分类路径**：`Archaea > Methanobacteriota > Thermococci > Thermococcales > Thermococcaceae > Pyrococcus > Pyrococcus furiosus`（OneZoom 节点 OTT `1043510`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Archaea / Methanobacteriota / Thermococci / Thermococcales / Thermococcaceae。中文名「激烈火球菌」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Archaea > Methanobacteriota > Thermococci > Thermococcales > Thermococcaceae > Pyrococcus > Pyrococcus furiosus`（OneZoom 节点 OTT `1043510`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Archaea / Methanobacteriota / Thermococci / Thermococcales / Thermococcaceae。中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png/960px-Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png" alt="激烈火球菌 Pyrococcus furiosus" width="100%" />
@@ -96,7 +96,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
 
 ### 4. 待核实事项
 
-- 中文名「激烈火球菌」是否为通用译名 `[待确认]`。
+- 中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。
 - 把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。
 - 物种精确起源年代 `[待确认]`。
 
@@ -313,7 +313,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
     }
   ],
   "pending_notes": [
-    "中文名「激烈火球菌」是否为通用译名 `[待确认]`。",
+    "中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。",
     "把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。",
     "物种精确起源年代 `[待确认]`。"
   ]

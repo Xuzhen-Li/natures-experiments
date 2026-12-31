@@ -220,7 +220,7 @@ flowchart LR
     },
     "chromosome_number": 31,
     "ploidy": "[待确认]",
-    "sequencing_note": "已公开两套独立染色体级参考基因组（GCA_019155195.1 / PRJNA392013 与 GCA_013168755.1 / PRJNA629068），注释 45,032 个蛋白编码基因，并配套阿拉伯湾重测序局域适应数据；31 vs 32 条染色体骨架核型差异 [待确认]。",
+    "sequencing_note": "已公开两套独立染色体级参考基因组（GCA_019155195.1 / PRJNA392013 与 GCA_013168755.1 / PRJNA629068），注释 45,032 个蛋白编码基因，并配套阿拉伯湾重测序局域适应数据；两套染色体骨架数都保留：一套记为 31 条，一套记为 32 条。本页不把它们合成一个数字。。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/82927/dataset_report",
     "sources": ["S3", "S4"]

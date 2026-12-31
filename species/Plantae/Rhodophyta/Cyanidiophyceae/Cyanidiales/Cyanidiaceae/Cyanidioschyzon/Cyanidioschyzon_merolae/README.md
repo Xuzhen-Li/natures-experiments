@@ -18,7 +18,7 @@
 | 属 Genus | `Cyanidioschyzon` |
 | 种 Species | `Cyanidioschyzon merolae` |
 
-> **分类路径**：`Plantae > Rhodophyta > Cyanidiophyceae > Cyanidiales > Cyanidiaceae > Cyanidioschyzon > Cyanidioschyzon merolae`（OneZoom 节点 OTT `85503`）。GBIF 物种检索记录的纲名不一致：有的记为 Cyanidiophyceae，有的记为 Bangiophyceae。本页目录采用 Cyanidiophyceae，并在此注明差异。中文名「温泉红藻」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Plantae > Rhodophyta > Cyanidiophyceae > Cyanidiales > Cyanidiaceae > Cyanidioschyzon > Cyanidioschyzon merolae`（OneZoom 节点 OTT `85503`）。GBIF 物种检索记录的纲名不一致：有的记为 Cyanidiophyceae，有的记为 Bangiophyceae。本页目录采用 Cyanidiophyceae，并在此注明差异。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cyanidioschyzon_merolae_10D.jpg/960px-Cyanidioschyzon_merolae_10D.jpg" alt="Cyanidioschyzon merolae 10D 显微照片" width="100%" />
@@ -86,7 +86,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 中文名是否为通用译名 [待确认]
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - GBIF 纲名记录不一致
 - 物种精确起源年代 [待确认]
 
@@ -309,7 +309,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "中文名是否为通用译名 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "GBIF 纲名记录不一致",
     "物种精确起源年代 [待确认]"
   ]

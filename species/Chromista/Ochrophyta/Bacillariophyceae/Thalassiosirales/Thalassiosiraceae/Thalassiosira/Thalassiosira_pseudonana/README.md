@@ -18,7 +18,7 @@
 | 属 Genus | `Thalassiosira` |
 | 种 Species | `Thalassiosira pseudonana` |
 
-> **分类路径**：`Chromista > Ochrophyta > Bacillariophyceae > Thalassiosirales > Thalassiosiraceae > Thalassiosira > Thalassiosira pseudonana`（OneZoom 生命树叶节点 OTT `753596`；本库首份硅藻深度档案）。中文名「假微型海链藻」的通用程度本页未核对，标 `[待确认]`。
+> **分类路径**：`Chromista > Ochrophyta > Bacillariophyceae > Thalassiosirales > Thalassiosiraceae > Thalassiosira > Thalassiosira pseudonana`（OneZoom 生命树叶节点 OTT `753596`；本库首份硅藻深度档案）。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Thalassiosira_pseudonana.png/960px-Thalassiosira_pseudonana.png" alt="假微型海链藻 Thalassiosira pseudonana 扫描电镜照片" width="100%" />
@@ -106,8 +106,8 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
 ### 4. 待核实事项
 
 - 该物种没有 IUCN 评估记录可引用，状态记为 `[待确认]`。
-- 中文名「假微型海链藻」是否为通用译名 `[待确认]`。
-- 2004 年论文的 24 条二倍体染色体与 NCBI 参考组装记录的 23 条染色体，差异原因 `[待确认]`。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
+- 两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 参考组装记录 23 条染色体。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种本身的精确起源年代 `[待确认]`。
 
 ---
@@ -235,7 +235,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
     },
     "chromosome_number": 23,
     "ploidy": "diploid nuclear genome reported in 2004",
-    "sequencing_note": "BioProject PRJNA191。2004 年论文报道约 34 Mb 草案和 24 条二倍体染色体，与 NCBI 记录的 23 条不一致，差异原因 [待确认]。",
+    "sequencing_note": "BioProject PRJNA191。2004 年论文报道约 34 Mb 草案和 24 条二倍体染色体，与 NCBI 记录的 23 条不一致。两个数字都保留，并分别注明来源，不互相替换。。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35128/dataset_report",
     "sources": [
@@ -370,8 +370,8 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
   ],
   "pending_notes": [
     "IUCN 评估状态 [待确认]",
-    "中文名是否为通用译名 [待确认]",
-    "2004 年论文 24 条二倍体染色体与 NCBI 记录 23 条染色体的差异 [待确认]",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
+    "两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 记录 23 条染色体。两者都注明各自来源，不互相替换。",
     "物种本身精确起源年代 [待确认]"
   ]
 }

@@ -98,7 +98,7 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
 
 - NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。
 - 2015 年论文的基因组总长本轮未核对，标 `[待确认]`。
-- 中文名“多头绒泡菌”是否为通用译名 `[待确认]`。
+- 中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。
 - 物种精确起源年代 `[待确认]`。
 
 ---
@@ -309,7 +309,7 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
   "pending_notes": [
     "NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。",
     "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
-    "中文名“多头绒泡菌”是否为通用译名 `[待确认]`。",
+    "中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。",
     "物种精确起源年代 `[待确认]`。"
   ]
 }

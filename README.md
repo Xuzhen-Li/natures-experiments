@@ -447,7 +447,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Afric_tryp_1a_DPDxi.jpg/960px-Afric_tryp_1a_DPDxi.jpg" alt="非洲锥虫病血涂片" width="100%" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/11820_lores.jpg/960px-11820_lores.jpg" alt="非洲锥虫病血涂片" width="100%" />
       <p><strong>布氏锥虫 <em>Trypanosoma brucei</em></strong> · <code>眼虫门 · 锥虫科</code> · <code>已解经典</code></p>
       <p>线粒体 coxII 转录本有 DNA 未编码的核苷酸；亚端粒区保存 VSG 基因库。</p>
       <p><a href="species/Protozoa/Euglenozoa/Kinetoplastea/Trypanosomatida/Trypanosomatidae/Trypanosoma/Trypanosoma_brucei/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=trypanosoma-brucei">在生命树中定位 ↗</a></p>
@@ -475,7 +475,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Phycomyces_fungus.jpg/960px-Phycomyces_fungus.jpg" alt="须霉属真菌" width="100%" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Phycomyces_blakesleeanus1.jpg/960px-Phycomyces_blakesleeanus1.jpg" alt="须霉属真菌" width="100%" />
       <p><strong>布拉克须霉 <em>Phycomyces blakesleeanus</em></strong> · <code>毛霉门 · Phycomycetaceae</code> · <code>已解经典</code></p>
       <p>单细胞子实体能对光作出反应；基因组经历广泛重复。</p>
       <p><a href="species/Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phycomyces-blakesleeanus">在生命树中定位 ↗</a></p>

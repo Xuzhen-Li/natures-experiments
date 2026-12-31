@@ -18,7 +18,7 @@
 | 属 Genus | `Daphnia` |
 | 种 Species | `Daphnia pulex` |
 
-> **分类路径**：`Animalia > Arthropoda > Branchiopoda > Diplostraca > Daphniidae > Daphnia > Daphnia pulex`（OneZoom 节点 OTT `59086`）。GBIF Backbone 路径为 Animalia / Arthropoda / Branchiopoda / Diplostraca / Daphniidae。中文名是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Arthropoda > Branchiopoda > Diplostraca > Daphniidae > Daphnia > Daphnia pulex`（OneZoom 节点 OTT `59086`）。GBIF Backbone 路径为 Animalia / Arthropoda / Branchiopoda / Diplostraca / Daphniidae。中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Daphnia_pulex_%28YPM_IZ_049674%29.jpeg/960px-Daphnia_pulex_%28YPM_IZ_049674%29.jpeg" alt="蚤状溞 Daphnia pulex 馆藏标本" width="100%" />
@@ -88,7 +88,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 中文名是否为通用译名 [待确认]
+- 中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。
 - 物种精确起源年代 [待确认]
 
 ---
@@ -310,7 +310,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "中文名是否为通用译名 [待确认]",
+    "中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。",
     "物种精确起源年代 [待确认]"
   ]
 }

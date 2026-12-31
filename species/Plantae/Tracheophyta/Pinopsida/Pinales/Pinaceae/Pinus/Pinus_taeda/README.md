@@ -18,7 +18,7 @@
 | 属 Genus | `Pinus` |
 | 种 Species | `Pinus taeda` |
 
-> **分类路径**：`Plantae > Tracheophyta > Pinopsida > Pinales > Pinaceae > Pinus > Pinus taeda`（OneZoom 节点 OTT `1075736`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Tracheophyta / Pinopsida / Pinales / Pinaceae。中文名「火炬松」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Plantae > Tracheophyta > Pinopsida > Pinales > Pinaceae > Pinus > Pinus taeda`（OneZoom 节点 OTT `1075736`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Tracheophyta / Pinopsida / Pinales / Pinaceae。中文名「火炬松」见中文维基百科「火炬松」条目，学名 Pinus taeda：https://zh.wikipedia.org/wiki/火炬松 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Loblolly_Pine_%285746273275%29.jpg/960px-Loblolly_Pine_%285746273275%29.jpg" alt="火炬松 Pinus taeda" width="100%" />
@@ -94,8 +94,8 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
 
 ### 4. 待核实事项
 
-- 中文名「火炬松」是否为通用译名 `[待确认]`。
-- 论文跨越长度 23.2 Gbp 与 NCBI 组装 22,103,635,615 bp 的差异原因 `[待确认]`。
+- 中文名「火炬松」见中文维基百科「火炬松」条目，学名 Pinus taeda：https://zh.wikipedia.org/wiki/火炬松 。
+- 两个数字都保留：论文跨越长度为 23.2 Gbp，NCBI 组装 `GCA_000404065.3` 总长 22,103,635,615 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种精确起源年代 `[待确认]`。
 
 ---
@@ -304,8 +304,8 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
     }
   ],
   "pending_notes": [
-    "中文名「火炬松」是否为通用译名 `[待确认]`。",
-    "论文跨越长度 23.2 Gbp 与 NCBI 组装 22,103,635,615 bp 的差异原因 `[待确认]`。",
+    "中文名「火炬松」见中文维基百科「火炬松」条目，学名 Pinus taeda：https://zh.wikipedia.org/wiki/火炬松 。",
+    "两个数字都保留：论文跨越长度为 23.2 Gbp，NCBI 组装 `GCA_000404065.3` 总长 22,103,635,615 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
     "物种精确起源年代 `[待确认]`。"
   ]
 }

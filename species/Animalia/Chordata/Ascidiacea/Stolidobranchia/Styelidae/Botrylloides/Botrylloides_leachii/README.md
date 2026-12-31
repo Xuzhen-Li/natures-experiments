@@ -18,7 +18,7 @@
 | 属 Genus | `Botrylloides` |
 | 种 Species | `Botrylloides leachii` |
 
-> **分类路径**：`Animalia > Chordata > Ascidiacea > Stolidobranchia > Styelidae > Botrylloides > Botrylloides leachii`（OneZoom 节点 OTT `158423`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Chordata / Ascidiacea / Stolidobranchia / Styelidae。中文名「利氏菊海鞘」是否为通用译名，标 `[待确认]`。
+> **分类路径**：`Animalia > Chordata > Ascidiacea > Stolidobranchia > Styelidae > Botrylloides > Botrylloides leachii`（OneZoom 节点 OTT `158423`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Chordata / Ascidiacea / Stolidobranchia / Styelidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Botrylloidesleachi.jpg/960px-Botrylloidesleachi.jpg" alt="利氏菊海鞘 Botrylloides leachii" width="100%" />
@@ -96,7 +96,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 中文名「利氏菊海鞘」是否为通用译名 `[待确认]`。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - NCBI Datasets 未返回该 TaxID 的组装，参考基因组状态 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -316,7 +316,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "中文名「利氏菊海鞘」是否为通用译名 `[待确认]`。",
+    "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "NCBI Datasets 未返回该 TaxID 的组装，参考基因组状态 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

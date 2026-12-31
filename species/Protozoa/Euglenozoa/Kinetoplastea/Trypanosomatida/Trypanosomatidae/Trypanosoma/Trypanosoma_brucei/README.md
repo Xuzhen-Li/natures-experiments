@@ -21,9 +21,9 @@
 > **分类路径**：`Protozoa > Euglenozoa > Kinetoplastea > Trypanosomatida > Trypanosomatidae > Trypanosoma > Trypanosoma brucei`（OneZoom 节点 OTT `494245`）。GBIF Backbone 将界记为 Protozoa，路径为 Euglenozoa / Kinetoplastea / Trypanosomatida / Trypanosomatidae。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Afric_tryp_1a_DPDxi.jpg/960px-Afric_tryp_1a_DPDxi.jpg" alt="非洲锥虫病血涂片中的锥虫" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/11820_lores.jpg/960px-11820_lores.jpg" alt="非洲锥虫病血涂片中的锥虫" width="100%" />
 </p>
-<p align="center"><sub>非洲锥虫病患者薄血涂片，吉姆萨染色，可见锥鞭毛体。图注没有单独写出布氏锥虫的种名。来源：美国疾病控制与预防中心，许可协议：公有领域。</sub></p>
+<p align="center"><sub>吉姆萨染色血涂片中的 Trypanosoma brucei。文件说明写出了种名。摄影：Blaine Mathison，许可协议：公有领域。</sub></p>
 
 ---
 
@@ -87,7 +87,6 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- 主图图注没有单独写出布氏锥虫种名 [待确认]
 
 ---
 
@@ -102,7 +101,7 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
 
 ### 图片版权与署名
 
-- 主图：[File:Afric_tryp_1a_DPDxi.jpg](https://commons.wikimedia.org/wiki/File:Afric_tryp_1a_DPDxi.jpg)。非洲锥虫病患者薄血涂片，吉姆萨染色，可见锥鞭毛体。图注没有单独写出布氏锥虫的种名。来源：美国疾病控制与预防中心，许可协议：公有领域。
+- 主图：[File:11820 lores.jpg](https://commons.wikimedia.org/wiki/File:11820_lores.jpg)。吉姆萨染色血涂片中的 Trypanosoma brucei。文件说明写出了种名。摄影：Blaine Mathison，许可协议：公有领域。
 
 ---
 
@@ -302,9 +301,8 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
-    "主图图注没有单独写出布氏锥虫种名 [待确认]"
-  ]
+    "物种精确起源年代 [待确认]"
+      ]
 }
 ```
 
