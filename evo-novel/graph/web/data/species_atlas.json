@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T15:00:50Z",
+  "generated_at": "2026-12-31T15:39:21Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 42,
+  "species_count": 50,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -13919,6 +13919,497 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "mnemiopsis-leidyi",
+      "sci_name": "Mnemiopsis leidyi",
+      "display_species": "Mnemiopsis leidyi",
+      "common_zh": "淡海栉水母",
+      "common_en": "sea walnut",
+      "kingdom_or_clade": "Animalia / Ctenophora / Tentaculata / Lobata / Bolinopsidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 27923,
+      "oz_ott": 161877,
+      "oz_name": "Mnemiopsis leidyi",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 161877（leaf 814287）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "ediacaran"
+      ],
+      "habitat_biome": "海洋栉水母",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "胁迫后重新喂食，成熟瓣水母可以退回早期球栉水母阶段",
+      "documentary_story": "系统基因组分析提示栉水母而不是海绵是其他动物的姐妹谱系。[S1] 胁迫后重新喂食可以从成熟瓣水母退回早期球栉水母。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 161877），叶节点不带年代。物种本身的精确起源时间仍 [待确认]。[S5]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "生活史包括球栉水母阶段和瓣水母阶段。[S2]",
+        "migration_or_dormancy": "逆向发育：胁迫后重新喂食可退回早期阶段。[S2]",
+        "diet_or_nutrition": "捕食性栉水母。具体食谱本页未核对。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "mnemiopsis_reverse",
+          "name_zh": "逆向发育",
+          "name_en": "reverse development",
+          "description_zh": "胁迫后重新喂食，可以从成熟瓣水母退回早期球栉水母阶段。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S2",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "透明栉水母，有栉板带。生活史包括球栉水母和瓣水母阶段。[S2]",
+        "physiology_zh": "缺少许多两侧对称动物中胚层细胞类型相关基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_048537945.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 208176570,
+          "unit": "bp",
+          "note": "NCBI 组装 crg_Mlei_v2，13 条染色体，注释 19,625 个基因，发布于 2025-03-10。2025 年论文报道 247.97 Mb，差异 [待确认]。",
+          "source_id": "S4"
+        },
+        "chromosome_number": 13,
+        "ploidy": "[待确认]",
+        "sequencing_note": "BioProject PRJNA1174117。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/27923/dataset_report",
+        "sources": [
+          "S4",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室观察生活史。精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "生活史和逆向发育可以在实验室观察。遗传操作 [待确认]。",
+        "ethics_or_permit": "栉水母，IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Bolinopsis infundibulum",
+          "common_zh": "兜水母",
+          "oz_ott": 626461,
+          "oz_name": "Bolinopsis infundibulum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同目栉水母。",
+          "source_id": "S5",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较瓣水母体制。",
+          "why_close_zh": "同目对照。"
+        },
+        {
+          "sci_name": "Pleurobrachia bachei",
+          "common_zh": "侧腕水母",
+          "oz_ott": 742126,
+          "oz_name": "Pleurobrachia bachei",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一支栉水母。",
+          "source_id": "S5",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较栉水母内部差异。",
+          "why_close_zh": "栉水母对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Amphimedon queenslandica",
+          "common_zh": "昆士兰海绵",
+          "oz_ott": 707499,
+          "oz_name": "Amphimedon queenslandica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "海绵。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "shared_trait_zh": "都涉及早期动物分支问题。",
+          "independence_zh": "对照姐妹群位置的争论。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "mnemiopsis-reverse",
+          "title_zh": "逆向发育",
+          "genes_or_pathways": [
+            "reverse development"
+          ],
+          "summary_zh": "胁迫后重新喂食，成熟瓣水母退回早期球栉水母。",
+          "evidence_type": "laboratory observation",
+          "doi_or_url": "https://doi.org/10.1073/pnas.2411499121",
+          "source_id": "S2",
+          "verbatim_quote": "the ctenophore Mnemiopsis leidyi is capable of reversal from mature lobate to early cydippid when fed following a period of stress"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "mnemiopsis-sister",
+          "question_zh": "[推测] 栉水母与海绵谁是其他动物的姐妹群？",
+          "why_tractable_zh": "需要更多类群和更稳健的系统基因组模型。",
+          "negative_ott": 626461,
+          "convergent_ott": 707499,
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ryan JF, Pang K, Schnitzler CE, et al. (2013). The genome of the ctenophore Mnemiopsis leidyi and its implications for cell type evolution. Science.",
+          "url": "https://doi.org/10.1126/science.1242592"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Soto-Angel JJ, Burkhardt P (2024). Reverse development in the ctenophore Mnemiopsis leidyi. PNAS.",
+          "url": "https://doi.org/10.1073/pnas.2411499121"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Koutsouveli V, Torres-Oliva M, Bayer T, et al. (2025). The Chromosome-level Genome of the Ctenophore Mnemiopsis leidyi A. Agassiz, 1865 Reveals a Unique Immune Gene Repertoire. Genome Biology and Evolution.",
+          "url": "https://doi.org/10.1093/gbe/evaf006"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Mnemiopsis leidyi (TaxID 27923): GCA_048537945.1 (crg_Mlei_v2, 208,176,570 bp, 13 chromosomes, 19,625 genes, PRJNA1174117).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/27923/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 814287, OTT 161877) and GBIF Backbone usageKey 2501248.",
+          "url": "https://www.gbif.org/species/2501248"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "NCBI 组装长度与 2025 年论文 247.97 Mb 的差异 [待确认]",
+        "物种本身精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Ctenophora",
+        "Tentaculata",
+        "Lobata",
+        "Bolinopsidae",
+        "Mnemiopsis",
+        "Mnemiopsis_leidyi"
+      ],
+      "github_doc_path": "species/Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "caenorhabditis-elegans",
+      "sci_name": "Caenorhabditis elegans",
+      "display_species": "Caenorhabditis elegans",
+      "common_zh": "秀丽隐杆线虫",
+      "common_en": "Caenorhabditis elegans",
+      "kingdom_or_clade": "Animalia / Nematoda / Chromadorea / Rhabditida / Rhabditidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6239,
+      "oz_ott": 395048,
+      "oz_name": "Caenorhabditis elegans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 395048（leaf 1072309）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "自由生活线虫，实验室培养",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "胚胎细胞谱系高度不变，双链 RNA 引起特异的基因干扰",
+      "documentary_story": "胚胎发生期间生成 671 个细胞，雌雄同体中 113 个发生程序性死亡。[S2] 双链 RNA 比单链更能引起特异干扰。[S4]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 395048），叶节点不带年代。物种本身的精确起源时间仍 [待确认]。[S7]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "雌雄同体和雄性。胚胎生成 671 个细胞。[S2]",
+        "migration_or_dormancy": "dauer 滞育本页未核对细节。[待确认]",
+        "diet_or_nutrition": "自由生活，实验室中以细菌为食。具体食性文献本页未逐项核对。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "elegans_lineage",
+          "name_zh": "不变的胚胎细胞谱系",
+          "name_en": "invariant embryonic cell lineage",
+          "description_zh": "胚胎生成 671 个细胞，雌雄同体中 113 个程序性死亡。",
+          "value": "671 cells",
+          "unit": "cells",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型透明线虫。",
+        "physiology_zh": "双链 RNA 引起特异基因干扰。[S4]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000002985.6",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 100272607,
+          "unit": "bp",
+          "note": "NCBI 参考组装 WBcel235，株系 Bristol N2，6 条染色体，注释 46,926 个基因，发布于 2013-02-07。",
+          "source_id": "S6"
+        },
+        "chromosome_number": 6,
+        "ploidy": "diploid",
+        "sequencing_note": "BioProject PRJNA13758。1998 年论文为 97 Mb 和超过 19,000 个基因。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6239/dataset_report",
+        "sources": [
+          "S6",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "突变体分离与定位，以及 RNA 干扰。[S1][S4]",
+        "ethics_or_permit": "线虫，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Caenorhabditis briggsae",
+          "common_zh": "布氏隐杆线虫",
+          "oz_ott": 395053,
+          "oz_name": "Caenorhabditis briggsae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属线虫。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较细胞谱系和基因组。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Pristionchus pacificus",
+          "common_zh": "太平洋杆线虫",
+          "oz_ott": 197875,
+          "oz_name": "Pristionchus pacificus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一支线虫模式种。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较线虫发育。",
+          "why_close_zh": "线虫对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "昆虫模式动物。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同为模式动物。",
+          "independence_zh": "比较发育遗传学。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "elegans-rnai",
+          "title_zh": "双链 RNA 干扰",
+          "genes_or_pathways": [
+            "RNA interference"
+          ],
+          "summary_zh": "双链 RNA 比单链更能引起特异干扰。",
+          "evidence_type": "injection assay",
+          "doi_or_url": "https://doi.org/10.1038/35888",
+          "source_id": "S4",
+          "verbatim_quote": "double-stranded RNA was substantially more effective at producing interference than was either strand individually"
+        },
+        {
+          "mechanism_id": "elegans-lineage",
+          "title_zh": "不变的胚胎谱系",
+          "genes_or_pathways": [
+            "programmed cell death"
+          ],
+          "summary_zh": "胚胎生成 671 个细胞。",
+          "evidence_type": "lineage tracing",
+          "doi_or_url": "https://doi.org/10.1016/0012-1606(83)90201-4",
+          "source_id": "S2",
+          "verbatim_quote": "During embryogenesis 671 cells are generated; in the hermaphrodite 113 of these (in the male 111) undergo programmed death"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "elegans-fate",
+          "question_zh": "[推测] 细胞命运如何在不变谱系之外被决定？",
+          "why_tractable_zh": "把谱系记录和信号通路突变对照。",
+          "negative_ott": 395053,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Brenner S (1974). The genetics of Caenorhabditis elegans. Genetics.",
+          "url": "https://doi.org/10.1093/genetics/77.1.71"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Sulston JE, Schierenberg E, White JG, Thomson JN (1983). The embryonic cell lineage of the nematode Caenorhabditis elegans. Developmental Biology.",
+          "url": "https://doi.org/10.1016/0012-1606(83)90201-4"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "C. elegans Sequencing Consortium (1998). Genome sequence of the nematode C. elegans: a platform for investigating biology. Science.",
+          "url": "https://doi.org/10.1126/science.282.5396.2012"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Fire A, Xu S, Montgomery MK, et al. (1998). Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans. Nature.",
+          "url": "https://doi.org/10.1038/35888"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Johnsen HL, Horvitz HR (2016). Both the apoptotic suicide pathway and phagocytosis are required for a programmed cell death in Caenorhabditis elegans. BMC Biology.",
+          "url": "https://doi.org/10.1186/s12915-016-0262-5"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Caenorhabditis elegans (TaxID 6239): GCF_000002985.6 (WBcel235, 100,272,607 bp, 46,926 genes, PRJNA13758).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6239/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 1072309, OTT 395048) and GBIF Backbone usageKey 2283683.",
+          "url": "https://www.gbif.org/species/2283683"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "基因注释口径差异 [待确认]",
+        "寿命数值 [待确认]",
+        "物种本身精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Nematoda",
+        "Chromadorea",
+        "Rhabditida",
+        "Rhabditidae",
+        "Caenorhabditis",
+        "Caenorhabditis_elegans"
+      ],
+      "github_doc_path": "species/Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "dugesia-japonica",
       "sci_name": "Dugesia japonica",
       "display_species": "Dugesia japonica",
@@ -14235,6 +14726,236 @@
         "Dugesia_japonica"
       ],
       "github_doc_path": "species/Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "amphimedon-queenslandica",
+      "sci_name": "Amphimedon queenslandica",
+      "display_species": "Amphimedon queenslandica",
+      "common_zh": "昆士兰海绵",
+      "common_en": "Amphimedon queenslandica",
+      "kingdom_or_clade": "Animalia / Porifera / Demospongiae / Haplosclerida / Niphatidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 400682,
+      "oz_ott": 707499,
+      "oz_name": "Amphimedon queenslandica",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 707499（leaf 809257）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "ediacaran"
+      ],
+      "habitat_biome": "大堡礁海洋寻常海绵",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "海绵基因组已包含与动物多细胞性相关的基因工具箱",
+      "documentary_story": "海绵与其他后生动物的分化超过 6 亿年。基因组在内容、结构和组织上与其他动物基因组相似。[S1] 部分突触亚模块基因在成体领细胞和变态期间共表达。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 707499），叶节点不带年代。海绵与其他后生动物分化超过 6 亿年。[S1]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "滤食性海绵。滤食速率本页未核对。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "amphimedon_toolkit",
+          "name_zh": "动物基因工具箱",
+          "name_en": "metazoan gene toolkit",
+          "description_zh": "基因组包含细胞周期、发育、黏附、先天免疫和同种异体识别相关基因。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "附着生活的寻常海绵，表面有出水孔，没有神经系统。[S2]",
+        "physiology_zh": "部分突触亚模块基因在领细胞中共表达。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000090795.2",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 164242647,
+          "unit": "bp",
+          "note": "NCBI 参考组装 v1.1，Scaffold，注释 25,955 个基因，发布于 2010-05-28。没有染色体数目。",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "BioProject PRJNA39517。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/400682/dataset_report",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "field and lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "基因组和表达数据已发表。遗传操作工具 [待确认]。",
+        "ethics_or_permit": "海绵，IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ephydatia muelleri",
+          "common_zh": "淡水海绵",
+          "oz_ott": 588770,
+          "oz_name": "Ephydatia muelleri",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一支寻常海绵。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较海绵发育。",
+          "why_close_zh": "寻常海绵对照。"
+        },
+        {
+          "sci_name": "Sycon ciliatum",
+          "common_zh": "钙质海绵",
+          "oz_ott": 684951,
+          "oz_name": "Sycon ciliatum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "钙质海绵。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较不同海绵纲。",
+          "why_close_zh": "海绵对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Trichoplax adhaerens",
+          "common_zh": "丝盘虫",
+          "oz_ott": 570365,
+          "oz_name": "Trichoplax adhaerens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "扁盘动物。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "shared_trait_zh": "体制简单的早期动物。",
+          "independence_zh": "对照早期动物体制。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "amphimedon-toolkit",
+          "title_zh": "动物早期基因工具箱",
+          "genes_or_pathways": [
+            "innate immunity",
+            "cell adhesion"
+          ],
+          "summary_zh": "海绵基因组包含与动物多细胞性相关的基因工具箱。",
+          "evidence_type": "comparative genomics",
+          "doi_or_url": "https://doi.org/10.1038/nature09201",
+          "source_id": "S1",
+          "verbatim_quote": "it is remarkably similar to other animal genomes in content, structure and organization"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "amphimedon-choanocyte",
+          "question_zh": "[推测] 领细胞中共表达的突触亚模块是否承担感觉功能？",
+          "why_tractable_zh": "需要功能实验，而不能只靠共表达。",
+          "negative_ott": 588770,
+          "convergent_ott": 570365,
+          "problem_tags": [
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Srivastava M, Simakov O, Chapman J, et al. (2010). The Amphimedon queenslandica genome and the evolution of animal complexity. Nature.",
+          "url": "https://doi.org/10.1038/nature09201"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wong E, Mölter J, Anggono V, et al. (2019). Co-expression of synaptic genes in the sponge Amphimedon queenslandica uncovers ancient neural submodules. Scientific Reports.",
+          "url": "https://doi.org/10.1038/s41598-019-51282-x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Amphimedon queenslandica (TaxID 400682): GCF_000090795.2 (v1.1, 164,242,647 bp, 25,955 genes, PRJNA39517).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/400682/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 809257, OTT 707499) and GBIF Backbone usageKey 2245332.",
+          "url": "https://www.gbif.org/species/2245332"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "中文名是否为通用译名 [待确认]",
+        "遗传操作工具 [待确认]",
+        "物种本身精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Porifera",
+        "Demospongiae",
+        "Haplosclerida",
+        "Niphatidae",
+        "Amphimedon",
+        "Amphimedon_queenslandica"
+      ],
+      "github_doc_path": "species/Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -14864,6 +15585,250 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "paulinella-chromatophora",
+      "sci_name": "Paulinella chromatophora",
+      "display_species": "Paulinella chromatophora",
+      "common_zh": "着色泡林虫",
+      "common_en": "Paulinella chromatophora",
+      "kingdom_or_clade": "Chromista / Cercozoa / Imbricatea / Euglyphida / Paulinellideae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 39717,
+      "oz_ott": 247676,
+      "oz_name": "Paulinella chromatophora",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 247676（leaf 64244）；叶节点无年代标注。GBIF 未给出纲和目。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "cretaceous"
+      ],
+      "habitat_biome": "有壳的丝状伪足变形虫",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "色素体来自一次独立且更近的初级内共生，基因组已经大幅缩减",
+      "documentary_story": "色素体来自独立的、更近的初级内共生。[S1] 色素体基因组 1.02 Mb，867 个蛋白编码基因，相对自由生活近缘蓝细菌只保留 26% 的基因。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 247676），叶节点不带年代。Paulinella 的质体初级内共生约在 9000 万到 1.4 亿年前。[S2]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "含光合色素体。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "paulinella_endosymbiosis",
+          "name_zh": "独立的初级内共生",
+          "name_en": "independent primary endosymbiosis",
+          "description_zh": "色素体来自一次独立的、更近的初级内共生。",
+          "value": "90-140",
+          "unit": "Mya",
+          "quant_status": "estimated",
+          "source_id": "S2",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        },
+        {
+          "trait_id": "paulinella_reduction",
+          "name_zh": "色素体基因组缩减",
+          "name_en": "chromatophore genome reduction",
+          "description_zh": "1.02 Mb，867 个蛋白编码基因，保留 26% 的基因。",
+          "value": "26%",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction",
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "有壳的变形虫，内部有绿色色素体，伸出丝状伪足。",
+        "physiology_zh": "色素体基因组保留完整的光合作用基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 对 TaxID 39717 没有返回核基因组组装。色素体基因组为 1.02 Mb。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "宿主核基因组组装 [待确认]。色素体为单一环状染色体。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/39717/dataset_report",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "培养和遗传操作难度 [待确认]。",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Paulinella micropora",
+          "common_zh": "Paulinella micropora",
+          "oz_ott": 7529744,
+          "oz_name": "Paulinella micropora",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属光合种。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较色素体基因组缩减。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Paulinella longichromatophora",
+          "common_zh": "Paulinella longichromatophora",
+          "oz_ott": 5986960,
+          "oz_name": "Paulinella longichromatophora",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属光合种。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较色素体基因组。",
+          "why_close_zh": "同属对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Chlamydomonas reinhardtii",
+          "common_zh": "莱茵衣藻",
+          "oz_ott": 33153,
+          "oz_name": "Chlamydomonas reinhardtii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "经典质体谱系中的绿藻。",
+          "source_id": "S2",
+          "has_full_dossier": false,
+          "shared_trait_zh": "都有光合质体或色素体。",
+          "independence_zh": "对照两次时间尺度不同的初级内共生。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "paulinella-reduction",
+          "title_zh": "色素体基因组缩减",
+          "genes_or_pathways": [
+            "chromatophore genome"
+          ],
+          "summary_zh": "1.02 Mb，867 个蛋白编码基因，保留 26%。",
+          "evidence_type": "genome sequencing",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2008.02.051",
+          "source_id": "S1",
+          "verbatim_quote": "The single, circular chromosome of 1.02 Mb encodes 867 protein-coding genes"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "paulinella-integration",
+          "question_zh": "[推测] 色素体与宿主之间如何分工代谢和输入蛋白？",
+          "why_tractable_zh": "需要宿主核基因组和蛋白定位数据。",
+          "negative_ott": 7529744,
+          "convergent_ott": 33153,
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "genome_reduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Nowack EC, Melkonian M, Glöckner G (2008). Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes. Current Biology.",
+          "url": "https://doi.org/10.1016/j.cub.2008.02.051"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lhee D, Ha JS, Kim S, et al. (2019). Evolutionary dynamics of the chromatophore genome in three photosynthetic Paulinella species. Scientific Reports.",
+          "url": "https://doi.org/10.1038/s41598-019-38621-8"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Paulinella chromatophora (TaxID 39717): no reference assembly returned.",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/39717/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 64244, OTT 247676) and GBIF Backbone usageKey 5425552.",
+          "url": "https://www.gbif.org/species/5425552"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "中文名是否为通用译名 [待确认]",
+        "宿主核基因组是否已有公开组装 [待确认]",
+        "GBIF 未给出纲和目",
+        "物种本身精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Cercozoa",
+        "Imbricatea",
+        "Euglyphida",
+        "Paulinellideae",
+        "Paulinella",
+        "Paulinella_chromatophora"
+      ],
+      "github_doc_path": "species/Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "tetrahymena-thermophila",
       "sci_name": "Tetrahymena thermophila",
       "display_species": "Tetrahymena thermophila",
@@ -15170,6 +16135,499 @@
         "Tetrahymena_thermophila"
       ],
       "github_doc_path": "species/Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "thalassiosira-pseudonana",
+      "sci_name": "Thalassiosira pseudonana",
+      "display_species": "Thalassiosira pseudonana",
+      "common_zh": "假微型海链藻",
+      "common_en": "Thalassiosira pseudonana",
+      "kingdom_or_clade": "Chromista / Ochrophyta / Bacillariophyceae / Thalassiosirales / Thalassiosiraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 35128,
+      "oz_ott": 753596,
+      "oz_name": "Thalassiosira pseudonana",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 753596（leaf 105806）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋硅藻，实验室培养株 CCMP1335 用于参考基因组",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "有硅质细胞壁的硅藻，基因组中鉴定出硅酸转运和硅质壁形成相关基因",
+      "documentary_story": "假微型海链藻是海洋单细胞硅藻，质体来自二次内共生。[S1] 2004 年的基因组草案约 34 Mb，并鉴定了硅酸转运和硅质细胞壁形成相关基因，以及一套完整的尿素循环。[S1] dAnk 敲除株的壳面形态对硅供应敏感。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 753596），叶节点不带年代。物种本身的精确起源时间仍 [待确认]。[S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮核对的文献没有给出可直接引用的生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠或迁移的专门数据。[待确认]",
+        "diet_or_nutrition": "光合自养硅藻；基因组显示可利用多种含氮化合物，并有完整尿素循环。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "thalassiosira_silica_wall",
+          "name_zh": "硅质细胞壁",
+          "name_en": "silica cell wall",
+          "description_zh": "基因组中鉴定出硅酸转运和硅质细胞壁形成相关的新基因。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "thalassiosira_urea_cycle",
+          "name_zh": "完整尿素循环",
+          "name_en": "complete urea cycle",
+          "description_zh": "基因组论文报道一套完整的尿素循环，以及多种含氮化合物的利用。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞硅藻，具有硅质细胞壁。扫描电镜照片显示圆盘状壳面和放射状孔纹。",
+        "physiology_zh": "质体来自二次内共生。基因组包含硅酸转运、硅质壁形成和高亲和力铁摄取相关基因。[S1]",
+        "cost_zh": "硅质壁的形成代价本页未核对实验数据，[待确认]。",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000149405.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 32437365,
+          "unit": "bp",
+          "note": "NCBI 参考组装 ASM14940v2，株系 CCMP1335，记录 23 条染色体，注释 11,771 个基因，发布于 2009-01-16。",
+          "source_id": "S3"
+        },
+        "chromosome_number": 23,
+        "ploidy": "diploid nuclear genome reported in 2004",
+        "sequencing_note": "BioProject PRJNA191。2004 年论文报道约 34 Mb 草案和 24 条二倍体染色体，与 NCBI 记录的 23 条不一致，差异原因 [待确认]。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35128/dataset_report",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "已有基因组和 dAnk 基因敲除研究。[S1][S2]",
+        "ethics_or_permit": "硅藻，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Thalassiosira oceanica",
+          "common_zh": "大洋海链藻",
+          "oz_ott": 39773,
+          "oz_name": "Thalassiosira oceanica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属硅藻。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较同属物种的硅质壳和营养生理。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Phaeodactylum tricornutum",
+          "common_zh": "三角褐指藻",
+          "oz_ott": 529438,
+          "oz_name": "Phaeodactylum tricornutum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一支硅藻模式种。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较不同硅藻的细胞壁和基因组。",
+          "why_close_zh": "硅藻对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Chlamydomonas reinhardtii",
+          "common_zh": "莱茵衣藻",
+          "oz_ott": 33153,
+          "oz_name": "Chlamydomonas reinhardtii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "绿藻模式种。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同为光合单细胞藻类，但没有硅质细胞壁。",
+          "independence_zh": "用于对照硅藻特有的硅代谢。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "thalassiosira-silica",
+          "title_zh": "硅酸转运与硅质壁相关基因",
+          "genes_or_pathways": [
+            "silicic acid transport",
+            "silica cell wall"
+          ],
+          "summary_zh": "基因组中鉴定出硅酸转运和硅质细胞壁形成相关的新基因，以及完整尿素循环。",
+          "evidence_type": "genome sequencing",
+          "doi_or_url": "https://doi.org/10.1126/science.1101156",
+          "source_id": "S1",
+          "verbatim_quote": "We identified novel genes for silicic acid transport and formation of silica-based cell walls"
+        },
+        {
+          "mechanism_id": "thalassiosira-dank",
+          "title_zh": "dAnk 与壳面孔纹",
+          "genes_or_pathways": [
+            "dAnk"
+          ],
+          "summary_zh": "dAnk 敲除株的壳面形态对硅供应敏感。",
+          "evidence_type": "gene knockout and microscopy",
+          "doi_or_url": "https://doi.org/10.1038/s42003-026-10583-4",
+          "source_id": "S2",
+          "verbatim_quote": "the phenotype of some mutants is variable, ranging from large gaps in the silica to pore-less silica coverage"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "thalassiosira-dank-si",
+          "question_zh": "[推测] dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化？",
+          "why_tractable_zh": "比较不同硅供应下敲除株的壳面和硅沉积。",
+          "negative_ott": 39773,
+          "convergent_ott": 33153,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Armbrust EV, Berges JA, Bowler C, et al. (2004). The genome of the diatom Thalassiosira pseudonana: ecology, evolution, and metabolism. Science.",
+          "url": "https://doi.org/10.1126/science.1101156"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Aram L, Varsano N, Brontvein O, et al. (2026). The morphogenetic activity of dAnk genes in the diatom Thalassiosira pseudonana is sensitive to Si availability. Communications Biology.",
+          "url": "https://doi.org/10.1038/s42003-026-10583-4"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Thalassiosira pseudonana (TaxID 35128): GCF_000149405.2 (ASM14940v2, 32,437,365 bp, 11,771 genes, PRJNA191).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35128/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 105806, OTT 753596) and GBIF Backbone usageKey 3193414.",
+          "url": "https://www.gbif.org/species/3193414"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "中文名是否为通用译名 [待确认]",
+        "2004 年论文 24 条二倍体染色体与 NCBI 记录 23 条染色体的差异 [待确认]",
+        "物种本身精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Ochrophyta",
+        "Bacillariophyceae",
+        "Thalassiosirales",
+        "Thalassiosiraceae",
+        "Thalassiosira",
+        "Thalassiosira_pseudonana"
+      ],
+      "github_doc_path": "species/Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "saccharomyces-cerevisiae",
+      "sci_name": "Saccharomyces cerevisiae",
+      "display_species": "Saccharomyces cerevisiae",
+      "common_zh": "酿酒酵母",
+      "common_en": "baker's yeast",
+      "kingdom_or_clade": "Fungi / Ascomycota / Saccharomycetes / Saccharomycetales / Saccharomycetaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4932,
+      "oz_ott": 356221,
+      "oz_name": "Saccharomyces cerevisiae",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 356221（leaf 626903）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "酵母，实验室培养和发酵",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "第一个完成基因组测序的真核生物，基因组保留古老全基因组加倍留下的重复基因",
+      "documentary_story": "1996 年完成酿酒酵母基因组测序，序列 12,068 kb，16 条染色体。[S1] 重复基因排列支持古老全基因组加倍，保留的蛋白对占全部酵母蛋白的 13%。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 356221），叶节点不带年代。全基因组加倍的具体年代 [待确认]。[S2]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "出芽繁殖。",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "异养真菌。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "yeast_wgd",
+          "name_zh": "古老全基因组加倍",
+          "name_en": "ancient whole-genome duplication",
+          "description_zh": "来自这次加倍的蛋白对占全部酵母蛋白的 13%。",
+          "value": "13%",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞真菌，出芽繁殖。主图为平板菌落。",
+        "physiology_zh": "基因组保留全基因组加倍后的重复基因。[S2]",
+        "cost_zh": "多数重复基因后来被删除。[S2]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000146045.2",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 12071326,
+          "unit": "bp",
+          "note": "NCBI 参考组装 R64，株系 S288C，16 条染色体，注释 6,477 个基因，发布于 2014-12-17。",
+          "source_id": "S5"
+        },
+        "chromosome_number": 16,
+        "ploidy": "degenerate tetraploid",
+        "sequencing_note": "BioProject PRJNA43747。1996 年论文为 12,068 kb 和 5,885 个潜在蛋白编码基因。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4932/dataset_report",
+        "sources": [
+          "S5",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "经典真核遗传模式生物。[S1]",
+        "ethics_or_permit": "酵母，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Saccharomyces paradoxus",
+          "common_zh": "奇异酵母",
+          "oz_ott": 1019879,
+          "oz_name": "Saccharomyces paradoxus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属酵母。",
+          "source_id": "S6",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较重复基因保留。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Kluyveromyces lactis",
+          "common_zh": "乳酸克鲁维酵母",
+          "oz_ott": 538138,
+          "oz_name": "Kluyveromyces lactis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "加倍之前已分化的谱系。",
+          "source_id": "S2",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合作为加倍前分化谱系的对照。",
+          "why_close_zh": "近缘对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Schizosaccharomyces pombe",
+          "common_zh": "粟酒裂殖酵母",
+          "oz_ott": 990004,
+          "oz_name": "Schizosaccharomyces pombe",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "裂殖酵母。",
+          "source_id": "S6",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同为酵母。",
+          "independence_zh": "比较不同酵母类群的基因组组织。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "yeast-wgd",
+          "title_zh": "古老全基因组加倍",
+          "genes_or_pathways": [
+            "whole-genome duplication"
+          ],
+          "summary_zh": "退化四倍体，保留的蛋白对占 13%。",
+          "evidence_type": "comparative genomics",
+          "doi_or_url": "https://doi.org/10.1038/42711",
+          "source_id": "S2",
+          "verbatim_quote": "this species is a degenerate tetraploid resulting from a whole-genome duplication that occurred after the divergence of Saccharomyces from Kluyveromyces"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "yeast-ohnolog-fate",
+          "question_zh": "[推测] 保留下来的重复基因对哪些已经分工？",
+          "why_tractable_zh": "逐对比较表达和突变表型。",
+          "negative_ott": 538138,
+          "convergent_ott": 990004,
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Goffeau A, Barrell BG, Bussey H, et al. (1996). Life with 6000 genes. Science.",
+          "url": "https://doi.org/10.1126/science.274.5287.546"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wolfe KH, Shields DC (1997). Molecular evidence for an ancient duplication of the entire yeast genome. Nature.",
+          "url": "https://doi.org/10.1038/42711"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Oliver SG, van der Aart QJ, Agostoni-Carbone ML, et al. (1992). The complete DNA sequence of yeast chromosome III. Nature.",
+          "url": "https://doi.org/10.1038/357038a0"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Wolfe KH (2015). Origin of the Yeast Whole-Genome Duplication. PLOS Biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.1002221"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Saccharomyces cerevisiae (TaxID 4932): GCF_000146045.2 (R64, 12,071,326 bp, 6,477 genes, PRJNA43747).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4932/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 626903, OTT 356221) and GBIF Backbone usageKey 7440012.",
+          "url": "https://www.gbif.org/species/7440012"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "基因计数口径差异 [待确认]",
+        "全基因组加倍的具体年代 [待确认]",
+        "物种本身精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Saccharomycetes",
+        "Saccharomycetales",
+        "Saccharomycetaceae",
+        "Saccharomyces",
+        "Saccharomyces_cerevisiae"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -15486,6 +16944,487 @@
         "Physcomitrium_patens"
       ],
       "github_doc_path": "species/Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "chlamydomonas-reinhardtii",
+      "sci_name": "Chlamydomonas reinhardtii",
+      "display_species": "Chlamydomonas reinhardtii",
+      "common_zh": "莱茵衣藻",
+      "common_en": "Chlamydomonas reinhardtii",
+      "kingdom_or_clade": "Plantae / Chlorophyta / Chlorophyceae / Volvocales / Chlamydomonadaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3055,
+      "oz_ott": 33153,
+      "oz_name": "Chlamydomonas reinhardtii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 33153（leaf 125835）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水单细胞绿藻，实验室培养",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "单细胞绿藻，保留来自植物和动物共同祖先的鞭毛",
+      "documentary_story": "莱茵衣藻所在谱系与陆生植物的分化超过 10 亿年。[S1] 它用于研究叶绿体光合作用和真核鞭毛。鞭毛在陆生植物中丢失。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 33153），叶节点不带年代。与陆生植物的分化超过 10 亿年。[S1] 物种本身的精确起源时间仍 [待确认]。[S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "可以按单倍体或二倍体生长，并做四分体分析。[S2]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "光合自养绿藻。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "chlamydomonas_flagella",
+          "name_zh": "保留真核鞭毛",
+          "name_en": "eukaryotic flagella retained",
+          "description_zh": "鞭毛来自植物和动物的共同祖先，后来在陆生植物中丢失。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞，有两根鞭毛、眼点、细胞核和叶绿体。[S2]",
+        "physiology_zh": "叶绿体光合作用；鞭毛可以脱落并同步再生。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000002595.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 111098438,
+          "unit": "bp",
+          "note": "NCBI 参考组装 v5.5，株系 CC-503 cw92 mt+，17 条染色体，注释 17,742 个基因，发布于 2018-01-26。",
+          "source_id": "S3"
+        },
+        "chromosome_number": 17,
+        "ploidy": "haploid",
+        "sequencing_note": "BioProject PRJNA12260。2007 年论文写约 120 Mb。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3055/dataset_report",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "单倍体和二倍体生长、四分体分析、鞭毛分离和同步再生。[S2]",
+        "ethics_or_permit": "绿藻，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Volvox carteri",
+          "common_zh": "团藻",
+          "oz_ott": 391120,
+          "oz_name": "Volvox carteri",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "团藻目多细胞绿藻。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较单细胞与多细胞绿藻。",
+          "why_close_zh": "团藻目对照。"
+        },
+        {
+          "sci_name": "Chlamydomonas moewusii",
+          "common_zh": "莫氏衣藻",
+          "oz_ott": 745293,
+          "oz_name": "Chlamydomonas moewusii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属近缘。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较衣藻属内差异。",
+          "why_close_zh": "同属对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "陆生植物模式种。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同为植物谱系，但陆生植物丢失了鞭毛。",
+          "independence_zh": "对照鞭毛丢失。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "chlamydomonas-flagella",
+          "title_zh": "鞭毛的祖先来源",
+          "genes_or_pathways": [
+            "flagella",
+            "cilia"
+          ],
+          "summary_zh": "鞭毛来自植物和动物的共同祖先，在陆生植物中丢失。",
+          "evidence_type": "comparative genomics",
+          "doi_or_url": "https://doi.org/10.1126/science.1143609",
+          "source_id": "S1",
+          "verbatim_quote": "eukaryotic flagella (cilia), which were inherited from the common ancestor of plants and animals, but lost in land plants"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "chlamydomonas-uncharacterized",
+          "question_zh": "[推测] 与叶绿体或鞭毛相关的未定性蛋白还有多少已经完成功能验证？",
+          "why_tractable_zh": "把突变体表型和分离鞭毛的蛋白组成对照。",
+          "negative_ott": 391120,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Merchant SS, Prochnik SE, Vallon O, et al. (2007). The Chlamydomonas genome reveals the evolution of key animal and plant functions. Science.",
+          "url": "https://doi.org/10.1126/science.1143609"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Marshall WF (2024). Chlamydomonas as a model system to study cilia and flagella using genetics, biochemistry, and microscopy. Frontiers in Cell and Developmental Biology.",
+          "url": "https://doi.org/10.3389/fcell.2024.1412641"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Chlamydomonas reinhardtii (TaxID 3055): GCF_000002595.2 (v5.5, 111,098,438 bp, 17,742 genes, PRJNA12260).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3055/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 125835, OTT 33153) and GBIF Backbone usageKey 5271221.",
+          "url": "https://www.gbif.org/species/5271221"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "2007 年约 120 Mb 与 NCBI 参考组装的差异 [待确认]",
+        "物种本身精确起源年代 [待确认]",
+        "眼点趋光通路 [待确认]"
+      ],
+      "source_file": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Chlorophyta",
+        "Chlorophyceae",
+        "Volvocales",
+        "Chlamydomonadaceae",
+        "Chlamydomonas",
+        "Chlamydomonas_reinhardtii"
+      ],
+      "github_doc_path": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "marchantia-polymorpha",
+      "sci_name": "Marchantia polymorpha",
+      "display_species": "Marchantia polymorpha",
+      "common_zh": "地钱",
+      "common_en": "common liverwort",
+      "kingdom_or_clade": "Plantae / Marchantiophyta / Marchantiopsida / Marchantiales / Marchantiaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3197,
+      "oz_ott": 56596,
+      "oz_name": "Marchantia polymorpha",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 56596（leaf 131242）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "devonian"
+      ],
+      "habitat_biome": "陆生苔类，实验室培养",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "苔类模式植物，多数调控通路遗传冗余较低，胞芽杯中产生无性繁殖的胞芽",
+      "documentary_story": "地钱属于基部陆生植物谱系。与其他已测序陆生植物相比，它在多数调控通路上遗传冗余较低。[S1] 胞芽杯中的胞芽用于无性繁殖，MpGMFR 为胞芽和胞芽杯形成所必需。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 56596），叶节点不带年代。物种本身的精确起源时间仍 [待确认]。[S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "世代交替；胞芽杯中的胞芽用于无性繁殖。[S2]",
+        "migration_or_dormancy": "耐干燥孢子的传播与世代交替有关。[S1]",
+        "diet_or_nutrition": "光合自养植物。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "marchantia_low_redundancy",
+          "name_zh": "调控通路遗传冗余较低",
+          "name_en": "low genetic redundancy in regulatory pathways",
+          "description_zh": "与其他已测序陆生植物相比，多数调控通路遗传冗余较低。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        },
+        {
+          "trait_id": "marchantia_gemmae",
+          "name_zh": "胞芽杯无性繁殖",
+          "name_en": "asexual reproduction by gemmae",
+          "description_zh": "MpGMFR 为胞芽和胞芽杯形成所必需。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S2",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "匍匐叶状体，表面有胞芽杯。胞芽用于无性繁殖。[S2]",
+        "physiology_zh": "多数调控通路遗传冗余较低。[S1]",
+        "cost_zh": "低遗传冗余的代价本页未核对，[待确认]。",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_037833965.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 241484302,
+          "unit": "bp",
+          "note": "NCBI 组装 MpTak2_v7.1，亚种 ruderalis，雌株 Tak-2，9 条染色体，注释 18,391 个基因，发布于 2024-03-27。",
+          "source_id": "S3"
+        },
+        "chromosome_number": 9,
+        "ploidy": "haploid",
+        "sequencing_note": "BioProject PRJDB16711。GenBank 组装。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3197/dataset_report",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "已有基因组编辑和人工 microRNA。[S2]",
+        "ethics_or_permit": "苔类，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Conocephalum conicum",
+          "common_zh": "蛇苔",
+          "oz_ott": 199292,
+          "oz_name": "Conocephalum conicum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同目苔类。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较叶状体和繁殖结构。",
+          "why_close_zh": "同目对照。"
+        },
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrium patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "苔藓模式种。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "适合比较苔类与苔藓。",
+          "why_close_zh": "早期陆生植物对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "开花植物模式种。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同为陆生植物。",
+          "independence_zh": "比较调控通路遗传冗余。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "marchantia-redundancy",
+          "title_zh": "调控通路遗传冗余较低",
+          "genes_or_pathways": [
+            "auxin signaling"
+          ],
+          "summary_zh": "多数调控通路遗传冗余较低。",
+          "evidence_type": "comparative genomics",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2017.09.030",
+          "source_id": "S1",
+          "verbatim_quote": "Compared with other sequenced land plants, M. polymorpha exhibits low genetic redundancy in most regulatory pathways"
+        },
+        {
+          "mechanism_id": "marchantia-gemmifer",
+          "title_zh": "GEMMIFER 启动胞芽形成",
+          "genes_or_pathways": [
+            "MpGMFR"
+          ],
+          "summary_zh": "抑制 MpGMFR 使胞芽和胞芽杯不能形成。",
+          "evidence_type": "genome editing",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2026.03.083",
+          "source_id": "S2",
+          "verbatim_quote": "Suppression of MpGMFR function using genome editing and artificial microRNA (amiRNA) results in the loss of gemma and gemma cup formation."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "marchantia-redundancy-origin",
+          "question_zh": "[推测] 低遗传冗余是祖先状态的保留，还是后来的简化？",
+          "why_tractable_zh": "比较更多苔类、苔藓和轮藻的调控基因拷贝数。",
+          "negative_ott": 821359,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Bowman JL, Kohchi T, Yamato KT, et al. (2017). Insights into Land Plant Evolution Garnered from the Marchantia polymorpha Genome. Cell.",
+          "url": "https://doi.org/10.1016/j.cell.2017.09.030"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Takahashi G, Yamaya S, Romani F, et al. (2026). Initiation of asexual reproduction by the AP2/ERF gene GEMMIFER in Marchantia polymorpha. Current Biology.",
+          "url": "https://doi.org/10.1016/j.cub.2026.03.083"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Marchantia polymorpha (TaxID 3197): GCA_037833965.1 (MpTak2_v7.1, 241,484,302 bp, 18,391 genes, PRJDB16711).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3197/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 131242, OTT 56596) and GBIF Backbone usageKey 2688570.",
+          "url": "https://www.gbif.org/species/2688570"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "2017 年基因组与 GCA_037833965.1 的差异 [待确认]",
+        "物种本身精确起源年代 [待确认]",
+        "油体机制本页未展开 [待确认]"
+      ],
+      "source_file": "species/Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Marchantiophyta",
+        "Marchantiopsida",
+        "Marchantiales",
+        "Marchantiaceae",
+        "Marchantia",
+        "Marchantia_polymorpha"
+      ],
+      "github_doc_path": "species/Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -15828,11 +17767,19 @@
     "813034": "rousettus-aegyptiacus",
     "906301": "vicugna-pacos",
     "630161": "hippocampus-erectus",
+    "161877": "mnemiopsis-leidyi",
+    "395048": "caenorhabditis-elegans",
     "101220": "dugesia-japonica",
+    "707499": "amphimedon-queenslandica",
     "33192": "halobacterium-salinarum",
     "563955": "deinococcus-radiodurans",
+    "247676": "paulinella-chromatophora",
     "180195": "tetrahymena-thermophila",
+    "753596": "thalassiosira-pseudonana",
+    "356221": "saccharomyces-cerevisiae",
     "821359": "physcomitrium-patens",
+    "33153": "chlamydomonas-reinhardtii",
+    "56596": "marchantia-polymorpha",
     "160850": "dictyostelium-discoideum"
   },
   "by_slug": {
@@ -15981,10 +17928,22 @@
     "Hippocampus_erectus": "hippocampus-erectus",
     "Hippocampus-erectus": "hippocampus-erectus",
     "hippocampus_erectus": "hippocampus-erectus",
+    "mnemiopsis-leidyi": "mnemiopsis-leidyi",
+    "Mnemiopsis_leidyi": "mnemiopsis-leidyi",
+    "Mnemiopsis-leidyi": "mnemiopsis-leidyi",
+    "mnemiopsis_leidyi": "mnemiopsis-leidyi",
+    "caenorhabditis-elegans": "caenorhabditis-elegans",
+    "Caenorhabditis_elegans": "caenorhabditis-elegans",
+    "Caenorhabditis-elegans": "caenorhabditis-elegans",
+    "caenorhabditis_elegans": "caenorhabditis-elegans",
     "dugesia-japonica": "dugesia-japonica",
     "Dugesia_japonica": "dugesia-japonica",
     "Dugesia-japonica": "dugesia-japonica",
     "dugesia_japonica": "dugesia-japonica",
+    "amphimedon-queenslandica": "amphimedon-queenslandica",
+    "Amphimedon_queenslandica": "amphimedon-queenslandica",
+    "Amphimedon-queenslandica": "amphimedon-queenslandica",
+    "amphimedon_queenslandica": "amphimedon-queenslandica",
     "halobacterium-salinarum": "halobacterium-salinarum",
     "Halobacterium_salinarum": "halobacterium-salinarum",
     "Halobacterium-salinarum": "halobacterium-salinarum",
@@ -15993,14 +17952,34 @@
     "Deinococcus_radiodurans": "deinococcus-radiodurans",
     "Deinococcus-radiodurans": "deinococcus-radiodurans",
     "deinococcus_radiodurans": "deinococcus-radiodurans",
+    "paulinella-chromatophora": "paulinella-chromatophora",
+    "Paulinella_chromatophora": "paulinella-chromatophora",
+    "Paulinella-chromatophora": "paulinella-chromatophora",
+    "paulinella_chromatophora": "paulinella-chromatophora",
     "tetrahymena-thermophila": "tetrahymena-thermophila",
     "Tetrahymena_thermophila": "tetrahymena-thermophila",
     "Tetrahymena-thermophila": "tetrahymena-thermophila",
     "tetrahymena_thermophila": "tetrahymena-thermophila",
+    "thalassiosira-pseudonana": "thalassiosira-pseudonana",
+    "Thalassiosira_pseudonana": "thalassiosira-pseudonana",
+    "Thalassiosira-pseudonana": "thalassiosira-pseudonana",
+    "thalassiosira_pseudonana": "thalassiosira-pseudonana",
+    "saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
+    "Saccharomyces_cerevisiae": "saccharomyces-cerevisiae",
+    "Saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
+    "saccharomyces_cerevisiae": "saccharomyces-cerevisiae",
     "physcomitrium-patens": "physcomitrium-patens",
     "Physcomitrium_patens": "physcomitrium-patens",
     "Physcomitrium-patens": "physcomitrium-patens",
     "physcomitrium_patens": "physcomitrium-patens",
+    "chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
+    "Chlamydomonas_reinhardtii": "chlamydomonas-reinhardtii",
+    "Chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
+    "chlamydomonas_reinhardtii": "chlamydomonas-reinhardtii",
+    "marchantia-polymorpha": "marchantia-polymorpha",
+    "Marchantia_polymorpha": "marchantia-polymorpha",
+    "Marchantia-polymorpha": "marchantia-polymorpha",
+    "marchantia_polymorpha": "marchantia-polymorpha",
     "dictyostelium-discoideum": "dictyostelium-discoideum",
     "Dictyostelium_discoideum": "dictyostelium-discoideum",
     "Dictyostelium-discoideum": "dictyostelium-discoideum",
@@ -16023,7 +18002,9 @@
     "cryogenian": [],
     "ediacaran": [
       "strongylocentrotus-purpuratus",
-      "eptatretus-burgeri"
+      "eptatretus-burgeri",
+      "mnemiopsis-leidyi",
+      "amphimedon-queenslandica"
     ],
     "cambrian": [
       "turritopsis-dohrnii",
@@ -16045,7 +18026,8 @@
       "neoceratodus-forsteri",
       "scyliorhinus-canicula",
       "danio-rerio",
-      "physcomitrium-patens"
+      "physcomitrium-patens",
+      "marchantia-polymorpha"
     ],
     "carboniferous": [
       "ophioglossum-reticulatum",
@@ -16083,7 +18065,8 @@
       "photocorynus-spiniceps",
       "eptatretus-burgeri",
       "gallus-gallus",
-      "hippocampus-erectus"
+      "hippocampus-erectus",
+      "paulinella-chromatophora"
     ],
     "paleogene": [
       "welwitschia-mirabilis",
@@ -16169,11 +18152,19 @@
       "rousettus-aegyptiacus",
       "vicugna-pacos",
       "hippocampus-erectus",
+      "mnemiopsis-leidyi",
+      "caenorhabditis-elegans",
       "dugesia-japonica",
+      "amphimedon-queenslandica",
       "halobacterium-salinarum",
       "deinococcus-radiodurans",
+      "paulinella-chromatophora",
       "tetrahymena-thermophila",
+      "thalassiosira-pseudonana",
+      "saccharomyces-cerevisiae",
       "physcomitrium-patens",
+      "chlamydomonas-reinhardtii",
+      "marchantia-polymorpha",
       "dictyostelium-discoideum"
     ]
   },

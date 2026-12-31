@@ -124,6 +124,12 @@
         - [Oceaniidae](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/)
           - [Turritopsis](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/)
             - [Turritopsis dohrnii](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md)
+  - [Ctenophora](Animalia/Ctenophora/)
+    - [Tentaculata](Animalia/Ctenophora/Tentaculata/)
+      - [Lobata](Animalia/Ctenophora/Tentaculata/Lobata/)
+        - [Bolinopsidae](Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/)
+          - [Mnemiopsis](Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/)
+            - [Mnemiopsis leidyi](Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md)
   - [Echinodermata](Animalia/Echinodermata/)
     - [Echinoidea](Animalia/Echinodermata/Echinoidea/)
       - [Camarodonta](Animalia/Echinodermata/Echinoidea/Camarodonta/)
@@ -141,12 +147,24 @@
         - [Plakobranchidae](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/)
           - [Elysia](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/)
             - [Elysia chlorotica](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md)
+  - [Nematoda](Animalia/Nematoda/)
+    - [Chromadorea](Animalia/Nematoda/Chromadorea/)
+      - [Rhabditida](Animalia/Nematoda/Chromadorea/Rhabditida/)
+        - [Rhabditidae](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/)
+          - [Caenorhabditis](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/)
+            - [Caenorhabditis elegans](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md)
   - [Platyhelminthes](Animalia/Platyhelminthes/)
     - [Rhabditophora](Animalia/Platyhelminthes/Rhabditophora/)
       - [Tricladida](Animalia/Platyhelminthes/Rhabditophora/Tricladida/)
         - [Dugesiidae](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/)
           - [Dugesia](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/)
             - [Dugesia japonica](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md)
+  - [Porifera](Animalia/Porifera/)
+    - [Demospongiae](Animalia/Porifera/Demospongiae/)
+      - [Haplosclerida](Animalia/Porifera/Demospongiae/Haplosclerida/)
+        - [Niphatidae](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/)
+          - [Amphimedon](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/)
+            - [Amphimedon queenslandica](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md)
   - [Tardigrada](Animalia/Tardigrada/)
     - [Eutardigrada](Animalia/Tardigrada/Eutardigrada/)
       - [Parachela](Animalia/Tardigrada/Eutardigrada/Parachela/)
@@ -168,13 +186,31 @@
           - [Deinococcus](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/)
             - [Deinococcus radiodurans](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md)
 - [Chromista](Chromista/)
+  - [Cercozoa](Chromista/Cercozoa/)
+    - [Imbricatea](Chromista/Cercozoa/Imbricatea/)
+      - [Euglyphida](Chromista/Cercozoa/Imbricatea/Euglyphida/)
+        - [Paulinellideae](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/)
+          - [Paulinella](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/)
+            - [Paulinella chromatophora](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md)
   - [Ciliophora](Chromista/Ciliophora/)
     - [Oligohymenophorea](Chromista/Ciliophora/Oligohymenophorea/)
       - [Hymenostomatida](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/)
         - [Tetrahymenidae](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/)
           - [Tetrahymena](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/)
             - [Tetrahymena thermophila](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md)
+  - [Ochrophyta](Chromista/Ochrophyta/)
+    - [Bacillariophyceae](Chromista/Ochrophyta/Bacillariophyceae/)
+      - [Thalassiosirales](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/)
+        - [Thalassiosiraceae](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/)
+          - [Thalassiosira](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/)
+            - [Thalassiosira pseudonana](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md)
 - [Fungi](Fungi/)
+  - [Ascomycota](Fungi/Ascomycota/)
+    - [Saccharomycetes](Fungi/Ascomycota/Saccharomycetes/)
+      - [Saccharomycetales](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/)
+        - [Saccharomycetaceae](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/)
+          - [Saccharomyces](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/)
+            - [Saccharomyces cerevisiae](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md)
   - [Basidiomycota](Fungi/Basidiomycota/)
     - [Agaricomycetes](Fungi/Basidiomycota/Agaricomycetes/)
       - [Agaricales](Fungi/Basidiomycota/Agaricomycetes/Agaricales/)
@@ -188,6 +224,18 @@
         - [Funariaceae](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/)
           - [Physcomitrium](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/)
             - [Physcomitrium patens](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md)
+  - [Chlorophyta](Plantae/Chlorophyta/)
+    - [Chlorophyceae](Plantae/Chlorophyta/Chlorophyceae/)
+      - [Volvocales](Plantae/Chlorophyta/Chlorophyceae/Volvocales/)
+        - [Chlamydomonadaceae](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/)
+          - [Chlamydomonas](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/)
+            - [Chlamydomonas reinhardtii](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md)
+  - [Marchantiophyta](Plantae/Marchantiophyta/)
+    - [Marchantiopsida](Plantae/Marchantiophyta/Marchantiopsida/)
+      - [Marchantiales](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/)
+        - [Marchantiaceae](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/)
+          - [Marchantia](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/)
+            - [Marchantia polymorpha](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md)
   - [Tracheophyta](Plantae/Tracheophyta/)
     - [Gnetopsida](Plantae/Tracheophyta/Gnetopsida/)
       - [Welwitschiales](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/)
@@ -264,9 +312,17 @@
 | 埃及果蝠 | *Rousettus aegyptiacus* | 813034 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus) |
 | 羊驼 | *Vicugna pacos* | 906301 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos) |
 | 线纹海马 | *Hippocampus erectus* | 630161 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus) |
+| 淡海栉水母 | *Mnemiopsis leidyi* | 161877 | 已解经典 (`classic_solved`) | `regeneration` | [阅读档案](Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=mnemiopsis-leidyi) |
+| 秀丽隐杆线虫 | *Caenorhabditis elegans* | 395048 | 已解经典 (`classic_solved`) | `longevity` | [阅读档案](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=caenorhabditis-elegans) |
 | 日本三角涡虫 | *Dugesia japonica* | 101220 | 已解经典 (`classic_solved`) | `regeneration` | [阅读档案](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dugesia-japonica) |
+| 昆士兰海绵 | *Amphimedon queenslandica* | 707499 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=amphimedon-queenslandica) |
 | 盐生盐杆菌 | *Halobacterium salinarum* | 33192 | 已解经典 (`classic_solved`) | `salinity_tolerance`, `extreme_metabolism`, `sensory_extreme` | [阅读档案](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=halobacterium-salinarum) |
 | 耐辐射奇球菌 | *Deinococcus radiodurans* | 563955 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `dormancy` | [阅读档案](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=deinococcus-radiodurans) |
+| 着色泡林虫 | *Paulinella chromatophora* | 247676 | 新兴模型 (`emerging_model`) | `symbiosis`, `genome_reduction` | [阅读档案](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paulinella-chromatophora) |
 | 嗜热四膜虫 | *Tetrahymena thermophila* | 180195 | 已解经典 (`classic_solved`) | `genome_reduction`, `genome_expansion` | [阅读档案](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=tetrahymena-thermophila) |
+| 假微型海链藻 | *Thalassiosira pseudonana* | 753596 | 已解经典 (`classic_solved`) | `extreme_metabolism` | [阅读档案](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thalassiosira-pseudonana) |
+| 酿酒酵母 | *Saccharomyces cerevisiae* | 356221 | 已解经典 (`classic_solved`) | `polyploidy` | [阅读档案](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=saccharomyces-cerevisiae) |
 | 小立碗藓 | *Physcomitrium patens* | 821359 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `terrestrialization`, `dormancy` | [阅读档案](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=physcomitrium-patens) |
+| 莱茵衣藻 | *Chlamydomonas reinhardtii* | 33153 | 已解经典 (`classic_solved`) | `sensory_extreme` | [阅读档案](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chlamydomonas-reinhardtii) |
+| 地钱 | *Marchantia polymorpha* | 56596 | 已解经典 (`classic_solved`) | `terrestrialization` | [阅读档案](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=marchantia-polymorpha) |
 | 盘基网柄菌 | *Dictyostelium discoideum* | 160850 | 已解经典 (`classic_solved`) | `secondary_metabolism`, `dormancy` | [阅读档案](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dictyostelium-discoideum) |
