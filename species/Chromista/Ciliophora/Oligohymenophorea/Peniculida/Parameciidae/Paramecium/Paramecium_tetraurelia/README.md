@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paramecium-tetraurelia)
 
-# Paramecium tetraurelia · *Paramecium tetraurelia*
+# *Paramecium tetraurelia*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`568130` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`5888` · **GBIF**：[`7415807`](https://www.gbif.org/species/7415807)  
 **遗传学问题标签**：`多倍体`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Paramecium tetraurelia** *Paramecium tetraurelia* | `568130` | 纤毛虫；多次全基因组复制，大核发育时大规模重排 DNA |
+| 焦点种 | **Paramecium tetraurelia** | `568130` | 纤毛虫；多次全基因组复制，大核发育时大规模重排 DNA |
 | 近缘对照 | 嗜热四膜虫 *Tetrahymena thermophila* | `180195` | 另一种具有两种细胞核的纤毛虫，可用于比较体细胞核发育时的基因组重排。 |
 | 远缘对照 | 酿酒酵母 *Saccharomyces cerevisiae* | `356221` | 可用于比较不同真核生物全基因组复制后的基因保留情况。 |
 

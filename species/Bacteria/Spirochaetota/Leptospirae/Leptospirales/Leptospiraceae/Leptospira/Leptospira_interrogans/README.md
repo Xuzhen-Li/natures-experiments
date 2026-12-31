@@ -1,12 +1,12 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptospira-interrogans)
 
-# 肾脏钩端螺旋体 · *Leptospira interrogans*
+# 问号钩端螺旋体 · *Leptospira interrogans*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`979379` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`173` · **GBIF**：[`8796208`](https://www.gbif.org/species/8796208)  
 **遗传学问题标签**：`极端感官或生物电`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
-> 肾脏钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]
+> 问号钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,10 +18,10 @@
 | 属 Genus | `Leptospira` |
 | 种 Species | `Leptospira interrogans` |
 
-> **分类路径**：`Bacteria > Spirochaetota > Leptospirae > Leptospirales > Leptospiraceae > Leptospira > Leptospira interrogans`（OneZoom 节点 OTT `979379`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Bacteria / Spirochaetota / Leptospirae / Leptospirales / Leptospiraceae。中文名「肾脏钩端螺旋体」见 Wikidata Q143779。[S5]
+> **分类路径**：`Bacteria > Spirochaetota > Leptospirae > Leptospirales > Leptospiraceae > Leptospira > Leptospira interrogans`（OneZoom 节点 OTT `979379`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Bacteria / Spirochaetota / Leptospirae / Leptospirales / Leptospiraceae。中文名「问号钩端螺旋体」见 Wikidata Q143779。[S5]
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Leptospira_interrogans_strain_RGA_01.png/960px-Leptospira_interrogans_strain_RGA_01.png" alt="肾脏钩端螺旋体 Leptospira interrogans" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Leptospira_interrogans_strain_RGA_01.png/960px-Leptospira_interrogans_strain_RGA_01.png" alt="问号钩端螺旋体 Leptospira interrogans" width="100%" />
 </p>
 <p align="center"><sub>Leptospira interrogans RGA 菌株的电子显微照片。作者：CDC/NCID/HIP/Janice Carr，许可协议：公有领域。</sub></p>
 
@@ -29,15 +29,15 @@
 
 以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
 
-![肾脏钩端螺旋体中预测的小 RNA](../../../../../../../../figures/verified_20270101_wave14c/PMC5243855.jpg)
+![问号钩端螺旋体中预测的小 RNA](../../../../../../../../figures/verified_20270101_wave14c/PMC5243855.jpg)
 
-*肾脏钩端螺旋体中预测的小 RNA。Zhukova A, et al. (2017). Genome-Wide Transcriptional Start Site Mapping and sRNA Identification in the Pathogen Leptospira interrogans. Frontiers in cellular and infection microbiology, Fig. 4. doi:10.3389/fcimb.2017.00010 (PMC5243855). Licence: CC BY 4.0; reproduced unchanged.*
+*问号钩端螺旋体中预测的小 RNA。Zhukova A, et al. (2017). Genome-Wide Transcriptional Start Site Mapping and sRNA Identification in the Pathogen Leptospira interrogans. Frontiers in cellular and infection microbiology, Fig. 4. doi:10.3389/fcimb.2017.00010 (PMC5243855). Licence: CC BY 4.0; reproduced unchanged.*
 
 ---
 
 ## 自然志 · 环境中的螺旋体怎样变成病原体
 
-致病性钩端螺旋体通常通过受污染的水或土壤从动物传播给人。[S2] 与严格寄生的梅毒螺旋体和伯氏疏螺旋体不同，肾脏钩端螺旋体是兼性寄生菌，生理相关基因与这两种细菌有很大差异。[S1]
+致病性钩端螺旋体通常通过受污染的水或土壤从动物传播给人。[S2] 与严格寄生的梅毒螺旋体和伯氏疏螺旋体不同，问号钩端螺旋体是兼性寄生菌，生理相关基因与这两种细菌有很大差异。[S1]
 
 Ren 等（2003）测定了 Lai 菌株的基因组，包括一条 4.33 Mb 的大染色体和一条 359 kb 的小染色体，共预测 4,768 个基因。研究分析了趋化、运动和脂多糖合成相关基因，并发现了一些可能与黏附和入侵宿主有关的基因。[S1]
 
@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `979379`），叶节点不带年
 
 螺旋状细菌，具有趋化和运动相关基因。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]
+NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者不能直接当作同一菌株的数据来比较。[S1][S3]
 
 ---
 
@@ -63,7 +63,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Lepto
 
 ```mermaid
 graph LR
-  A["焦点种 · 肾脏钩端螺旋体<br/>Leptospira interrogans (OTT 979379)"]
+  A["焦点种 · 问号钩端螺旋体<br/>Leptospira interrogans (OTT 979379)"]
   B["远缘对照 · 大肠杆菌<br/>Escherichia coli (OTT 756477)"]
   C["远缘对照 · 曼森氏裂体吸虫<br/>Schistosoma mansoni (OTT 191483)"]
   A ---|比较| B
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **肾脏钩端螺旋体** *Leptospira interrogans* | `979379` | 螺旋体门；能在环境中生活，也能感染宿主 |
+| 焦点种 | **问号钩端螺旋体** *Leptospira interrogans* | `979379` | 螺旋体门；能在环境中生活，也能感染宿主 |
 | 远缘对照 | 大肠杆菌 *Escherichia coli* | `756477` | 杆状细菌，可用于比较细菌的运动和趋化系统。 |
 | 远缘对照 | 曼森氏裂体吸虫 *Schistosoma mansoni* | `191483` | 专性寄生的扁形动物，可用于比较兼性寄生与专性寄生生物。 |
 
@@ -82,7 +82,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]
+NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者不能直接当作同一菌株的数据来比较。[S1][S3]
 
 ### 2. 已阐明的核心分子机制
 
@@ -107,7 +107,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Lepto
 | `S2` | `1` | Zhukova A, Fernandes LG, Hugon P, et al. (2017). Genome-Wide Transcriptional Start Site Mapping and sRNA Identification in the Pathogen Leptospira interrogans. Frontiers in cellular and infection microbiology. [https://doi.org/10.3389/fcimb.2017.00010](https://doi.org/10.3389/fcimb.2017.00010) | 来源 | 补充研究 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 173 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173/dataset_report) | 来源 | GCF_002073495.2，4,630,763 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 8796208 [https://www.gbif.org/species/8796208](https://www.gbif.org/species/8796208) | 来源 | OTT 979379；GBIF ACCEPTED |
-| `S5` | `1` | Wikidata Q143779: Leptospira interrogans [https://www.wikidata.org/wiki/Q143779](https://www.wikidata.org/wiki/Q143779) | 来源 | 中文名肾脏钩端螺旋体 |
+| `S5` | `1` | Wikidata Q143779: Leptospira interrogans [https://www.wikidata.org/wiki/Q143779](https://www.wikidata.org/wiki/Q143779) | 来源 | 中文名问号钩端螺旋体 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/173/562](https://timetree.org/pairwise/173/562) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
@@ -137,7 +137,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Lepto
   "convergent_search_note": null,
   "species_id": "leptospira-interrogans",
   "sci_name": "Leptospira interrogans",
-  "common_zh": "肾脏钩端螺旋体",
+  "common_zh": "问号钩端螺旋体",
   "common_en": "Leptospira interrogans",
   "kingdom_or_clade": "Bacteria / Spirochaetota / Leptospirae / Leptospirales / Leptospiraceae",
   "synonyms": [],
@@ -152,7 +152,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Lepto
   ],
   "habitat_biome": "水、土壤及动物宿主",
   "hook_title": "螺旋体门；能在环境中生活，也能感染宿主",
-  "documentary_story": "肾脏钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]",
+  "documentary_story": "问号钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]",
   "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `979379`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptospira interrogans 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173/562）。",
   "life_history": {
     "lifespan": {
@@ -204,12 +204,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Lepto
       "status": "measured",
       "value": 4630763,
       "unit": "bp",
-      "note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]",
+      "note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者不能直接当作同一菌株的数据来比较。[S1][S3]",
       "source_id": "S3"
     },
     "chromosome_number": 2,
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]",
+    "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者不能直接当作同一菌株的数据来比较。[S1][S3]",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173/dataset_report",
     "sources": [

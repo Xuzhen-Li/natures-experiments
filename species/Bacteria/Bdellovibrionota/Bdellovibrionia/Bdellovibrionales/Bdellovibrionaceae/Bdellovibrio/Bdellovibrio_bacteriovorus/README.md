@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bdellovibrio-bacteriovorus)
 
-# Bdellovibrio bacteriovorus · *Bdellovibrio bacteriovorus*
+# *Bdellovibrio bacteriovorus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`379944` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`959` · **GBIF**：[`3220689`](https://www.gbif.org/species/3220689)  
 **遗传学问题标签**：`极端代谢`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Bdellovibrio bacteriovorus** *Bdellovibrio bacteriovorus* | `379944` | 捕食其他细菌的细菌 |
+| 焦点种 | **Bdellovibrio bacteriovorus** | `379944` | 捕食其他细菌的细菌 |
 | 近缘对照 | 大肠杆菌 *Escherichia coli* | `756477` | 一种革兰氏阴性细菌，也被用作 Bdellovibrio 捕食实验中的猎物。 |
 | 远缘对照 | 黄色粘球菌 *Myxococcus xanthus* | `351447` | 远离 Bdellovibrio 的另一个细菌类群，可用于比较细菌的生活方式和基因组。 |
 

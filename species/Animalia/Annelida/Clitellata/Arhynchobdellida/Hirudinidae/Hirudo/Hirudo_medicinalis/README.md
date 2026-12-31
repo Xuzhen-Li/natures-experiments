@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hirudo-medicinalis)
 
-# Hirudo medicinalis · *Hirudo medicinalis*
+# *Hirudo medicinalis*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`954042` · **IUCN**：`NT` · **NCBI TaxID**：`6421` · **GBIF**：[`2308887`](https://www.gbif.org/species/2308887)  
 **遗传学问题标签**：`次生代谢`
@@ -72,8 +72,8 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Hirudo medicinalis** *Hirudo medicinalis* | `954042` | 吸血环节动物；唾液中的水蛭素抑制凝血酶 |
-| 近缘对照 | Platynereis dumerilii *Platynereis dumerilii* | `305770` | 同为环节动物，但生活在海洋中，可用于比较不同食性环节动物的分泌蛋白。 |
+| 焦点种 | **Hirudo medicinalis** | `954042` | 吸血环节动物；唾液中的水蛭素抑制凝血酶 |
+| 近缘对照 | *Platynereis dumerilii* | `305770` | 同为环节动物，但生活在海洋中，可用于比较不同食性环节动物的分泌蛋白。 |
 | 远缘对照 | 曼森氏裂体吸虫 *Schistosoma mansoni* | `191483` | 以宿主血液或组织为生的寄生扁形动物，可用于比较寄生动物与宿主的相互作用。 |
 
 ---

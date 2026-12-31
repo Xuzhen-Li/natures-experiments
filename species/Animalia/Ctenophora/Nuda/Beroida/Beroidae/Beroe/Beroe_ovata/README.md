@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=beroe-ovata)
 
-# Beroe ovata · *Beroe ovata*
+# *Beroe ovata*
 
 **研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`622399` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`10201` · **GBIF**：[`5233152`](https://www.gbif.org/species/5233152)  
 **遗传学问题标签**：`基因组缩小 / 丢失`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Beroe ovata** *Beroe ovata* | `622399` | 专门捕食其他栉水母的栉水母 |
+| 焦点种 | **Beroe ovata** | `622399` | 专门捕食其他栉水母的栉水母 |
 | 近缘对照 | 淡海栉水母 *Mnemiopsis leidyi* | `161877` | 另一种栉水母，食性较广，可用于比较食性与基因丢失的关系。 |
 | 远缘对照 | 海月水母 *Aurelia aurita* | `404481` | 属于刺胞动物的凝胶状海洋动物，可用于比较不同门类浮游动物的身体结构。 |
 

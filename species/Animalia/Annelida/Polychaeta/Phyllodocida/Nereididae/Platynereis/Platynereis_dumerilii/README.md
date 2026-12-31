@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=platynereis-dumerilii)
 
-# Platynereis dumerilii · *Platynereis dumerilii*
+# *Platynereis dumerilii*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`305770` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`6359` · **GBIF**：[`2315901`](https://www.gbif.org/species/2315901)  
 **遗传学问题标签**：`极端感官或生物电` · `再生`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Platynereis dumerilii** *Platynereis dumerilii* | `305770` | 海洋多毛类；月相和进食状态共同调节性成熟 |
+| 焦点种 | **Platynereis dumerilii** | `305770` | 海洋多毛类；月相和进食状态共同调节性成熟 |
 | 近缘对照 | 巨型管虫 *Riftia pachyptila* | `954033` | 同为环节动物，生活在深海热液环境，可用于比较不同生活环境中的环节动物。 |
 | 远缘对照 | 黑腹果蝇 *Drosophila melanogaster* | `505714` | 节肢动物，可用于比较不同动物谱系的感觉和发育调控。 |
 

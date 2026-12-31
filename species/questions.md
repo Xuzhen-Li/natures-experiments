@@ -131,7 +131,7 @@
 | [黑鲫 · *Carassius carassius*](Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md) | 鳃的呼吸面积随氧气和温度变化；能够耐受完全无氧，并能维持无氧条件下的心脏输出。 | 只解决了问题的一部分 |
 | [北象海豹 · *Mirounga angustirostris*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md) | 血液储存大量氧气，静息屏息时血液氧含量大幅下降，仍能维持有氧代谢。 | 只解决了问题的一部分 |
 | [北美林蛙 · *Lithobates sylvaticus*](Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md) | 冬季体内大部分水分可以结冰；葡萄糖提高其耐冻能力，组织在缺氧时减少细胞凋亡。 | 只解决了问题的一部分 |
-| [褶皱壁尾轮虫 · *Brachionus plicatilis*](Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md) | 能耐受较大盐度变化的单巢轮虫，交替进行有性和无性生殖，并用休眠卵度过不利环境。 | 只解决了问题的一部分 |
+| [褶皱臂尾轮虫 · *Brachionus plicatilis*](Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md) | 能耐受较大盐度变化的单巢轮虫，交替进行有性和无性生殖，并用休眠卵度过不利环境。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -285,7 +285,7 @@
 | [Acanthamoeba castellanii · *Acanthamoeba castellanii*](Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md) | 单细胞、自由生活的阿米巴已具有完整的酪氨酸激酶信号系统，以及多种预测的模式识别受体，为多细胞生物信号系统的起源提供了参照。 | 只解决了问题的一部分 |
 | [多形拟杆菌 · *Bacteroides thetaiotaomicron*](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | 肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。 | 只解决了问题的一部分 |
 | [Platynereis dumerilii · *Platynereis dumerilii*](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | 海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。 | 只解决了问题的一部分 |
-| [肾脏钩端螺旋体 · *Leptospira interrogans*](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md) | 生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。 | 只解决了问题的一部分 |
+| [问号钩端螺旋体 · *Leptospira interrogans*](Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md) | 生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。 | 只解决了问题的一部分 |
 | [Bdellovibrio bacteriovorus · *Bdellovibrio bacteriovorus*](Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md) | 捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>

@@ -19922,7 +19922,7 @@
         "Xuzhen Li"
       ],
       "hook_title": "幼虫可从切成两半的片段再生",
-      "documentary_story": "Patiria miniata 是一种海星。它的羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]",
+      "documentary_story": "Patiria miniata 是一种海星。它的双羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]",
       "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `174354`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。",
       "life_history": {
         "lifespan": {
@@ -24673,7 +24673,7 @@
       "species_id": "brachionus-plicatilis",
       "sci_name": "Brachionus plicatilis",
       "display_species": "Brachionus plicatilis",
-      "common_zh": "褶皱壁尾轮虫",
+      "common_zh": "褶皱臂尾轮虫",
       "common_en": "Brachionus plicatilis",
       "kingdom_or_clade": "Animalia / Rotifera / Eurotatoria / Ploima / Brachionidae",
       "intake_type": "emerging_model",
@@ -24699,7 +24699,7 @@
         "Xuzhen Li"
       ],
       "hook_title": "广盐性轮虫；研究休眠卵和生殖方式转换",
-      "documentary_story": "褶皱壁尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]",
+      "documentary_story": "褶皱臂尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]",
       "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `471703`），叶节点不带年代。[S4] TimeTree 查询 Brachionus plicatilis 与 Adineta vaga 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
       "life_history": {
         "lifespan": {
@@ -29303,7 +29303,7 @@
       "species_id": "leptospira-interrogans",
       "sci_name": "Leptospira interrogans",
       "display_species": "Leptospira interrogans",
-      "common_zh": "肾脏钩端螺旋体",
+      "common_zh": "问号钩端螺旋体",
       "common_en": "Leptospira interrogans",
       "kingdom_or_clade": "Bacteria / Spirochaetota / Leptospirae / Leptospirales / Leptospiraceae",
       "intake_type": "classic_solved",
@@ -29329,7 +29329,7 @@
         "Xuzhen Li"
       ],
       "hook_title": "螺旋体门；能在环境中生活，也能感染宿主",
-      "documentary_story": "肾脏钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]",
+      "documentary_story": "问号钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]",
       "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `979379`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptospira interrogans 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173/562）。",
       "life_history": {
         "lifespan": {
@@ -29381,12 +29381,12 @@
           "status": "measured",
           "value": 4630763,
           "unit": "bp",
-          "note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者不能直接当作同一菌株的数据来比较。[S1][S3]",
           "source_id": "S3"
         },
         "chromosome_number": 2,
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者不能直接当作同一菌株的数据来比较。[S1][S3]",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173/dataset_report",
         "sources": [
@@ -34413,7 +34413,7 @@
         }
       ],
       "anatomy_physiology": {
-        "anatomy_zh": "形成菌丝体和蘑菇状子实体的真菌。[S1][S2]",
+        "anatomy_zh": "裂褶菌形成菌丝体和蘑菇状子实体。[S1][S2]",
         "physiology_zh": "fst4 是形成蘑菇所必需的转录因子，fst3 则影响蘑菇的数量和大小。[S1]",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
@@ -38287,7 +38287,7 @@
       "authors": [
         "Xuzhen Li"
       ],
-      "hook_title": "高潮间带的多细胞红藻；细胞骨架动力蛋白很少",
+      "hook_title": "高潮间带的多细胞红藻；细胞骨架运动蛋白很少",
       "documentary_story": "Porphyra umbilicalis 是一种可供食用的多细胞红藻，生长在环境条件严酷的高潮间带。[S1]",
       "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `726207`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Porphyra umbilicalis 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1163 MYA，区间 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。",
       "life_history": {
@@ -38312,9 +38312,9 @@
       "extreme_traits": [
         {
           "trait_id": "porphyra-umbilicalis-trait",
-          "name_zh": "高潮间带的多细胞红藻；细胞骨架动力蛋白很少",
+          "name_zh": "高潮间带的多细胞红藻；细胞骨架运动蛋白很少",
           "name_en": "Porphyra umbilicalis",
-          "description_zh": "这种红藻只有少数驱动蛋白作为细胞骨架动力蛋白，没有动力蛋白 dynein，并具有合成细胞壁多糖和光保护相关的机制。[S1]",
+          "description_zh": "这种红藻只有少数驱动蛋白（kinesin）作为细胞骨架运动蛋白，没有动力蛋白（dynein），并具有合成细胞壁多糖和光保护相关的机制。[S1]",
           "value": null,
           "unit": null,
           "quant_status": "described",
@@ -38325,8 +38325,8 @@
         }
       ],
       "anatomy_physiology": {
-        "anatomy_zh": "多细胞叶状体；缺少动力蛋白 dynein 和肌球蛋白。[S1]",
-        "physiology_zh": "这种红藻只有少数驱动蛋白作为细胞骨架动力蛋白，没有动力蛋白 dynein，并具有合成细胞壁多糖和光保护相关的机制。[S1]",
+        "anatomy_zh": "多细胞叶状体；缺少动力蛋白（dynein）和肌球蛋白。[S1]",
+        "physiology_zh": "这种红藻只有少数驱动蛋白（kinesin）作为细胞骨架运动蛋白，没有动力蛋白（dynein），并具有合成细胞壁多糖和光保护相关的机制。[S1]",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
           "S1"
@@ -38340,12 +38340,12 @@
           "status": "measured",
           "value": 87698808,
           "unit": "bp",
-          "note": "NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 数值与当前 NCBI 组装记录略有差异。",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 两处记录的基因组大小一致。",
           "source_id": "S3"
         },
         "chromosome_number": null,
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 数值与当前 NCBI 组装记录略有差异。",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 两处记录的基因组大小一致。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2786/dataset_report",
         "sources": [
@@ -38400,7 +38400,7 @@
           "mechanism_id": "porphyra-umbilicalis-solved",
           "title_zh": "红藻怎样形成多细胞藻体",
           "genes_or_pathways": [],
-          "summary_zh": "这种红藻只有少数驱动蛋白作为细胞骨架动力蛋白，没有动力蛋白 dynein，并具有合成细胞壁多糖和光保护相关的机制。[S1]",
+          "summary_zh": "这种红藻只有少数驱动蛋白（kinesin）作为细胞骨架运动蛋白，没有动力蛋白（dynein），并具有合成细胞壁多糖和光保护相关的机制。[S1]",
           "evidence_type": "published study",
           "doi_or_url": "https://doi.org/10.1073/pnas.1703088114",
           "source_id": "S1",

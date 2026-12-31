@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hypsibius-exemplaris)
 
-# Hypsibius exemplaris · *Hypsibius exemplaris*
+# *Hypsibius exemplaris*
 
 **研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`7485612` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`2072580` · **GBIF**：[`9800250`](https://www.gbif.org/species/9800250)  
 **遗传学问题标签**：`耐脱水 / 复苏`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Hypsibius exemplaris** *Hypsibius exemplaris* | `7485612` | 缓步动物；身体透明，可用于观察脱水和复水过程 |
+| 焦点种 | **Hypsibius exemplaris** | `7485612` | 缓步动物；身体透明，可用于观察脱水和复水过程 |
 | 近缘对照 | 横纲水熊虫 *Ramazzottius varieornatus* | `320817` | 另一种用于研究耐脱水的缓步动物，可用于比较不同缓步动物的干燥耐受机制。 |
 | 远缘对照 | 秀丽隐杆线虫 *Caenorhabditis elegans* | `395048` | 常用的蜕皮动物模型，可用于比较身体透明动物的发育。 |
 

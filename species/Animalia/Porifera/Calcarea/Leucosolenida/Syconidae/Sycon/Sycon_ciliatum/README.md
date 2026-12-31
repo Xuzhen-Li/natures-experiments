@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sycon-ciliatum)
 
-# Sycon ciliatum · *Sycon ciliatum*
+# *Sycon ciliatum*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`684951` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`27933` · **GBIF**：[`2237814`](https://www.gbif.org/species/2237814)  
 **遗传学问题标签**：`附肢或角的创新`
@@ -72,9 +72,9 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Sycon ciliatum** *Sycon ciliatum* | `684951` | 钙质海绵；用于研究身体轴线和碳酸钙骨针的形成 |
+| 焦点种 | **Sycon ciliatum** | `684951` | 钙质海绵；用于研究身体轴线和碳酸钙骨针的形成 |
 | 近缘对照 | 昆士兰海绵 *Amphimedon queenslandica* | `707499` | 另一种海绵，属于寻常海绵，可用于比较不同海绵的发育和骨骼。 |
-| 远缘对照 | Capsaspora owczarzaki *Capsaspora owczarzaki* | `1053060` | 与动物关系较近的单细胞生物，可用于研究多细胞动物形成之前的基因。 |
+| 远缘对照 | *Capsaspora owczarzaki* | `1053060` | 与动物关系较近的单细胞生物，可用于研究多细胞动物形成之前的基因。 |
 
 ---
 

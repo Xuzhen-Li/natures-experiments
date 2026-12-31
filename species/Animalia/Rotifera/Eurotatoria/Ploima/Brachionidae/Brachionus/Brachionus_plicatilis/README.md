@@ -1,12 +1,12 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=brachionus-plicatilis)
 
-# 褶皱壁尾轮虫 · *Brachionus plicatilis*
+# 褶皱臂尾轮虫 · *Brachionus plicatilis*
 
 **研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`471703` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`10195` · **GBIF**：[`4984146`](https://www.gbif.org/species/4984146)  
 **遗传学问题标签**：`休眠 / 滞育` · `极端盐度耐受`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> 褶皱壁尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]
+> 褶皱臂尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,20 +18,20 @@
 | 属 Genus | `Brachionus` |
 | 种 Species | `Brachionus plicatilis` |
 
-> **分类路径**：`Animalia > Rotifera > Eurotatoria > Ploima > Brachionidae > Brachionus > Brachionus plicatilis`（OneZoom 节点 OTT `471703`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Rotifera / Eurotatoria / Ploima / Brachionidae。中文名「褶皱壁尾轮虫」见 Wikidata Q2488359。[S5]
+> **分类路径**：`Animalia > Rotifera > Eurotatoria > Ploima > Brachionidae > Brachionus > Brachionus plicatilis`（OneZoom 节点 OTT `471703`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Rotifera / Eurotatoria / Ploima / Brachionidae。中文名「褶皱臂尾轮虫」见 Wikidata Q2488359。[S5]
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brachionus_plicatilis.jpg/960px-Brachionus_plicatilis.jpg" alt="褶皱壁尾轮虫 Brachionus plicatilis" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brachionus_plicatilis.jpg/960px-Brachionus_plicatilis.jpg" alt="褶皱臂尾轮虫 Brachionus plicatilis" width="100%" />
 </p>
-<p align="center"><sub>褶皱壁尾轮虫。作者：Sofdrakou，许可协议：CC BY-SA 4.0。</sub></p>
+<p align="center"><sub>褶皱臂尾轮虫。作者：Sofdrakou，许可协议：CC BY-SA 4.0。</sub></p>
 
 ## 已核验配图
 
 以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
 
-![褶皱壁尾轮虫的无性生殖、有性生殖与休眠卵形成](../../../../../../../../figures/verified_20270101_wave14z/PMC2667189.jpg)
+![褶皱臂尾轮虫的无性生殖、有性生殖与休眠卵形成](../../../../../../../../figures/verified_20270101_wave14z/PMC2667189.jpg)
 
-*褶皱壁尾轮虫的无性生殖、有性生殖与休眠卵形成。Denekamp NY, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics, Fig. 1. doi:10.1186/1471-2164-10-108 (PMC2667189). Licence: CC BY 2.0; reproduced unchanged.*
+*褶皱臂尾轮虫的无性生殖、有性生殖与休眠卵形成。Denekamp NY, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics, Fig. 1. doi:10.1186/1471-2164-10-108 (PMC2667189). Licence: CC BY 2.0; reproduced unchanged.*
 
 ---
 
@@ -65,7 +65,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_010279815.1`，记录名为 Brach
 
 ```mermaid
 graph LR
-  A["焦点种 · 褶皱壁尾轮虫<br/>Brachionus plicatilis (OTT 471703)"]
+  A["焦点种 · 褶皱臂尾轮虫<br/>Brachionus plicatilis (OTT 471703)"]
   B["近缘对照 · 游荡旋轮虫<br/>Adineta vaga (OTT 681215)"]
   C["远缘对照 · 蚤状溞<br/>Daphnia pulex (OTT 59086)"]
   A ---|比较| B
@@ -74,7 +74,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **褶皱壁尾轮虫** *Brachionus plicatilis* | `471703` | 广盐性轮虫；研究休眠卵和生殖方式转换 |
+| 焦点种 | **褶皱臂尾轮虫** *Brachionus plicatilis* | `471703` | 广盐性轮虫；研究休眠卵和生殖方式转换 |
 | 近缘对照 | 游荡旋轮虫 *Adineta vaga* | `681215` | 另一种轮虫，可用于比较轮虫的休眠、生殖和环境耐受方式。 |
 | 远缘对照 | 蚤状溞 *Daphnia pulex* | `59086` | 同样具有孤雌生殖的水生动物，可用于比较不同类群的生殖周期。 |
 
@@ -109,12 +109,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_010279815.1`，记录名为 Brach
 | `S2` | `1` | Suga K, Welch DM, Tanaka Y, Sakakura Y, Hagiwara A (2007). Analysis of expressed sequence tags of the cyclically parthenogenetic rotifer Brachionus plicatilis. PloS one. [https://doi.org/10.1371/journal.pone.0000671](https://doi.org/10.1371/journal.pone.0000671) | 来源 | 补充研究 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 10195 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10195/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10195/dataset_report) | 来源 | GCA_010279815.1，106,939,251 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 4984146 [https://www.gbif.org/species/4984146](https://www.gbif.org/species/4984146) | 来源 | OTT 471703；GBIF ACCEPTED |
-| `S5` | `1` | Wikidata Q2488359: Brachionus plicatilis [https://www.wikidata.org/wiki/Q2488359](https://www.wikidata.org/wiki/Q2488359) | 来源 | 中文名褶皱壁尾轮虫 |
+| `S5` | `1` | Wikidata Q2488359: Brachionus plicatilis [https://www.wikidata.org/wiki/Q2488359](https://www.wikidata.org/wiki/Q2488359) | 来源 | 中文名褶皱臂尾轮虫 |
 
 ### 图片版权与署名
 
-- 主图：[File:Brachionus_plicatilis.jpg](https://commons.wikimedia.org/wiki/File:Brachionus_plicatilis.jpg)。褶皱壁尾轮虫。作者：Sofdrakou，许可协议：CC BY-SA 4.0。
-- 论文配图：褶皱壁尾轮虫的无性生殖、有性生殖与休眠卵形成。Denekamp NY, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics, Fig. 1. doi:10.1186/1471-2164-10-108 (PMC2667189). Licence: CC BY 2.0; reproduced unchanged.
+- 主图：[File:Brachionus_plicatilis.jpg](https://commons.wikimedia.org/wiki/File:Brachionus_plicatilis.jpg)。褶皱臂尾轮虫。作者：Sofdrakou，许可协议：CC BY-SA 4.0。
+- 论文配图：褶皱臂尾轮虫的无性生殖、有性生殖与休眠卵形成。Denekamp NY, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics, Fig. 1. doi:10.1186/1471-2164-10-108 (PMC2667189). Licence: CC BY 2.0; reproduced unchanged.
 
 ---
 
@@ -139,7 +139,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_010279815.1`，记录名为 Brach
   "convergent_search_note": null,
   "species_id": "brachionus-plicatilis",
   "sci_name": "Brachionus plicatilis",
-  "common_zh": "褶皱壁尾轮虫",
+  "common_zh": "褶皱臂尾轮虫",
   "common_en": "Brachionus plicatilis",
   "kingdom_or_clade": "Animalia / Rotifera / Eurotatoria / Ploima / Brachionidae",
   "synonyms": [],
@@ -154,7 +154,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_010279815.1`，记录名为 Brach
   ],
   "habitat_biome": "水环境 [S1]",
   "hook_title": "广盐性轮虫；研究休眠卵和生殖方式转换",
-  "documentary_story": "褶皱壁尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]",
+  "documentary_story": "褶皱臂尾轮虫（*Brachionus plicatilis*）是一种广盐性的单巢轮虫，能产生休眠卵，以度过不利于种群生长的时期。[S1]",
   "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `471703`），叶节点不带年代。[S4] TimeTree 查询 Brachionus plicatilis 与 Adineta vaga 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
   "life_history": {
     "lifespan": {

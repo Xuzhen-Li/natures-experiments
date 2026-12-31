@@ -52,6 +52,6 @@ Priapulus caudatus、秀丽隐杆线虫和果蝇的内胚层分化比较。Mart�
 
 ## Lithobates sylvaticus
 
-![北美林蛙研究中涉及的促凋亡和抗凋亡蛋白之间的关系](PMC4811176.jpg)
+![北美林蛙（Lithobates sylvaticus）肝脏在缺氧和恢复供氧时 Bcl 家族蛋白的变化](PMC4811176_fig2.jpg)
 
-北美林蛙研究中涉及的促凋亡和抗凋亡蛋白之间的关系。Gerber VE, et al. (2016). Anti-apoptotic response during anoxia and recovery in a freeze-tolerant wood frog (Rana sylvatica). PeerJ, Fig. 1. doi:10.7717/peerj.1834 (PMC4811176). Licence: CC BY 4.0; reproduced unchanged.
+北美林蛙（Lithobates sylvaticus）肝脏在缺氧和恢复供氧时 Bcl 家族蛋白的变化。Gerber VE, et al. (2016). Anti-apoptotic response during anoxia and recovery in a freeze-tolerant wood frog (Rana sylvatica). PeerJ, Fig. 2. doi:10.7717/peerj.1834 (PMC4811176). Licence: CC BY 4.0; reproduced unchanged.

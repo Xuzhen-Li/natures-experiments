@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=geobacter-sulfurreducens)
 
-# Geobacter sulfurreducens · *Geobacter sulfurreducens*
+# *Geobacter sulfurreducens*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1089839` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`35554` · **GBIF**：[`3220519`](https://www.gbif.org/species/3220519)  
 **遗传学问题标签**：`极端代谢`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Geobacter sulfurreducens** *Geobacter sulfurreducens* | `1089839` | 脱硫杆菌门；通过导电菌毛和细胞色素向细胞外传递电子 |
+| 焦点种 | **Geobacter sulfurreducens** | `1089839` | 脱硫杆菌门；通过导电菌毛和细胞色素向细胞外传递电子 |
 | 远缘对照 | 大肠杆菌 *Escherichia coli* | `756477` | 另一种细菌，可用于比较细胞外电子传递和呼吸方式。 |
 | 远缘对照 | 巨型管虫 *Riftia pachyptila* | `954033` | 与化能合成细菌共生的动物，可用于比较不同环境中利用无机物氧化还原反应的代谢。 |
 
