@@ -141,7 +141,7 @@ flowchart LR
 
 ### 待确认事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。 AnAge 数据集中没有 Moloch horridus 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。[S29] AnAge 数据集中没有 Moloch horridus 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI Datasets 按学名 Moloch horridus 查询，当前没有返回基因组组装，因此没有可引用的基因组大小或染色体数。倍性也不能从组装报告读出。来源：NCBI Datasets genome taxon report。
 - 本页引用的来源没有说明中部须蜥是否完全缺乏皮肤毛细集水能力。中部须蜥在 NCBI 不同组装中的染色体数分别记为 18 与 16，两个数字都保留，不互相替换。
 - 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 本页引用的来源没有给出对蚁酸及蚂蚁化学防御物质的生理耐受水平。
@@ -180,6 +180,7 @@ flowchart LR
 | S26 | 2 | [AnAge 物种页（*M. horridus*）](https://genomics.senescence.info/species/entry.php?species=Moloch_horridus) | 数据库字段 | `AnAge entry not found` |
 | S27 | 2 | 仓库地球史数据 `earth_state.json`（第四纪 / 古近纪 / 白垩纪） | 数据库字段 | `"id": "quaternary"` |
 | S28 | 1 | [NCBI Datasets 基因组报告（德州角蜥与阿拉伯沙蜥）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Phrynosoma%20cornutum/dataset_report) | 数据库字段 | `{}` |
+| S29 | 1 | [TimeTree](https://timetree.org/pairwise/52198/103695) · Kumar et al. 2022, [doi:10.1093/molbev/msac174](https://doi.org/10.1093/molbev/msac174) | 数据库字段 | 谱系分化估计 |
 
 ### 图片署名与许可
 
@@ -897,6 +898,18 @@ flowchart LR
       "used_for": [
         "genome_profile",
         "distant_convergent_peers"
+      ]
+    },
+    {
+      "source_id": "S29",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "doi_or_url": "https://timetree.org/pairwise/52198/103695",
+      "accessed_on": "2027-01-01",
+      "read_scope": "database_field",
+      "verbatim_quote": "",
+      "used_for": [
+        "earth_context"
       ]
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:02:28Z",
+  "generated_at": "2026-12-31T22:03:24Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 159,
   "species": [
@@ -601,6 +601,18 @@
           "verbatim_quote": "\"combinedName\":\"Giraffa camelopardalis\"",
           "used_for": [
             "sci_name"
+          ]
+        },
+        {
+          "source_id": "S18",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "doi_or_url": "https://timetree.org/pairwise/9894/439328",
+          "accessed_on": "2027-01-01",
+          "read_scope": "database_field",
+          "verbatim_quote": "",
+          "used_for": [
+            "earth_context"
           ]
         }
       ],
@@ -2911,6 +2923,18 @@
           "used_for": [
             "genome_profile",
             "distant_convergent_peers"
+          ]
+        },
+        {
+          "source_id": "S29",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "doi_or_url": "https://timetree.org/pairwise/52198/103695",
+          "accessed_on": "2027-01-01",
+          "read_scope": "database_field",
+          "verbatim_quote": "",
+          "used_for": [
+            "earth_context"
           ]
         }
       ],

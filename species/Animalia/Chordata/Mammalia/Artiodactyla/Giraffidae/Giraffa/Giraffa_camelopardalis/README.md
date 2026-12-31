@@ -48,7 +48,7 @@
 
 ## 演化时间坐标
 
-在生命树上，长颈鹿科冠群的分化节点估测位于约 **650 万年前**（本地树节点值 `6.48 Ma`），正值新近纪。彼时全球草原与开阔疏林持续扩张，非洲大陆轮廓已接近现代，为长颈鹿偏爱的稀疏林地生境提供了空间；现存种群则一路延续至今（第四纪）。另有分子钟研究依据同义替换速率推算，长颈鹿与霍加狓早在约 **1150 万年前**便已分家。两套估算源于不同算法，此处并列留存。长颈鹿物种本身的起源年代仍没有单独估计。TimeTree 给出的是它与 Giraffa tippelskirchi 的谱系分化，中位 1.16 MYA，区间 0.9 - 1.4 MYA，不是物种年龄。
+在生命树上，长颈鹿科冠群的分化节点估测位于约 **650 万年前**（本地树节点值 `6.48 Ma`），正值新近纪。彼时全球草原与开阔疏林持续扩张，非洲大陆轮廓已接近现代，为长颈鹿偏爱的稀疏林地生境提供了空间；现存种群则一路延续至今（第四纪）。另有分子钟研究依据同义替换速率推算，长颈鹿与霍加狓早在约 **1150 万年前**便已分家。两套估算源于不同算法，此处并列留存。长颈鹿物种本身的起源年代仍没有单独估计。TimeTree 给出的是它与 Giraffa tippelskirchi 的谱系分化，中位 1.16 MYA，区间 0.9 - 1.4 MYA，不是物种年龄。[S18]
 
 ---
 
@@ -144,7 +144,7 @@ flowchart LR
 
 ### 待确认事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Giraffa camelopardalis 与 Giraffa tippelskirchi 的最近共同祖先中位分化时间为 1.16 MYA，区间 0.9 - 1.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9894/439328）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Giraffa camelopardalis 与 Giraffa tippelskirchi 的最近共同祖先中位分化时间为 1.16 MYA，区间 0.9 - 1.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9894/439328）。[S18]
 - AnAge 记录的最大寿命为 39.5 年（样本来源：captivity；数据质量：high）。AnAge 不提供世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis）。本页引用的来源没有给出原测血压绝对值（mmHg）、静息心率与具体睡眠小时数。
 - CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 本页引用的来源没有给出分类学上「四种说」与现行单种亚种体系的对应关系，也没有给出鸵鸟高血压机制与霍加狓有毒食谱的重叠度。
 
@@ -171,6 +171,7 @@ flowchart LR
 | S15 | 1 | [PubMed 摘要（PMID 33731352）](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33731352&retmode=xml) | 摘要 | `The suite of adaptations associated with the extreme stature of the giraffe has long interested biologists and physiologists.` |
 | S16 | 2 | 仓库地球史数据 `earth_state.json`（新近纪） | 数据库字段 | 新近纪草原与开阔生境扩张 |
 | S17 | 2 | [ITIS（TSN 625036）](https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName?srchKey=Giraffa%20camelopardalis) | 数据库字段 | `"combinedName":"Giraffa camelopardalis"` |
+| S18 | 1 | [TimeTree](https://timetree.org/pairwise/9894/439328) · Kumar et al. 2022, [doi:10.1093/molbev/msac174](https://doi.org/10.1093/molbev/msac174) | 数据库字段 | 谱系分化估计 |
 
 ### 图片署名与许可
 
@@ -782,6 +783,18 @@ flowchart LR
       "verbatim_quote": "\"combinedName\":\"Giraffa camelopardalis\"",
       "used_for": [
         "sci_name"
+      ]
+    },
+    {
+      "source_id": "S18",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "doi_or_url": "https://timetree.org/pairwise/9894/439328",
+      "accessed_on": "2027-01-01",
+      "read_scope": "database_field",
+      "verbatim_quote": "",
+      "used_for": [
+        "earth_context"
       ]
     }
   ],
