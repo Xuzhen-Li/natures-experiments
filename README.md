@@ -870,86 +870,556 @@
 
 ```text
 species/
-├── Animalia（动物界 · 33 科）
-│   ├── Annelida（环节动物门）
-│   │   └── Polychaeta / Sabellida / Siboglinidae / Riftia / Riftia_pachyptila（巨型管虫）
-│   ├── Arthropoda（节肢动物门）
-│   │   └── Insecta / Hymenoptera / Apidae / Apis / Apis_mellifera（西方蜜蜂）
-│   ├── Chordata（脊索动物门）
-│   │   ├── Actinopterygii / Cypriniformes / Danionidae / Danio / Danio_rerio（斑马鱼）
-│   │   ├── Actinopterygii / Gadiformes / Gadidae / Gadus / Gadus_morhua（大西洋鳕）
-│   │   ├── Actinopterygii / Lophiiformes / Linophrynidae / Photocorynus / Photocorynus_spiniceps（棘刺光角鮟鱇）
-│   │   ├── Actinopterygii / Perciformes / Channichthyidae / Chaenocephalus / Chaenocephalus_aceratus（南极鳄冰鱼）
-│   │   ├── Actinopterygii / Syngnathiformes / Syngnathidae / Hippocampus / Hippocampus_erectus（线纹海马）
-│   │   ├── Amphibia / Anura / Dendrobatidae / Phyllobates / Phyllobates_terribilis（金色箭毒蛙）
-│   │   ├── Amphibia / Anura / Pipidae / Xenopus / Xenopus_tropicalis（热带爪蟾）
-│   │   ├── Aves / Apodiformes / Trochilidae / Calypte / Calypte_anna（安氏蜂鸟）
-│   │   ├── Aves / Galliformes / Phasianidae / Gallus / Gallus_gallus（原鸡）
-│   │   ├── Dipneusti / Ceratodontiformes / Neoceratodontidae / Neoceratodus / Neoceratodus_forsteri（澳洲肺鱼）
-│   │   ├── Elasmobranchii / Carcharhiniformes / Scyliorhinidae / Scyliorhinus / Scyliorhinus_canicula（小斑猫鲨）
-│   │   ├── Elasmobranchii / Orectolobiformes / Ginglymostomatidae / Ginglymostoma / Ginglymostoma_cirratum（护士鲨）
-│   │   ├── Holocephali / Chimaeriformes / Callorhinchidae / Callorhinchus / Callorhinchus_milii（澳洲象鲨）
-│   │   ├── Leptocardii / Amphioxiformes / Branchiostomatidae / Branchiostoma / Branchiostoma_floridae（佛罗里达文昌鱼）
-│   │   ├── Mammalia / Artiodactyla / Camelidae / Vicugna / Vicugna_pacos（羊驼）
-│   │   ├── Mammalia / Artiodactyla / Giraffidae / Giraffa / Giraffa_camelopardalis（长颈鹿）
-│   │   ├── Mammalia / Carnivora / Phocidae / Leptonychotes / Leptonychotes_weddellii（韦德尔氏海豹）
-│   │   ├── Mammalia / Chiroptera / Pteropodidae / Rousettus / Rousettus_aegyptiacus（埃及果蝠）
-│   │   ├── Mammalia / Rodentia / Bathyergidae / Heterocephalus / Heterocephalus_glaber（裸鼹鼠）
-│   │   ├── Myxini / Myxiniformes / Myxinidae / Eptatretus / Eptatretus_burgeri（蒲氏盲鳗）
-│   │   ├── Petromyzonti / Petromyzontiformes / Petromyzontidae / Petromyzon / Petromyzon_marinus（海七鳃鳗）
-│   │   └── Reptilia / Squamata / Agamidae / Moloch / Moloch_horridus（澳洲棘蜥）
-│   ├── Cnidaria（刺胞动物门）
-│   │   └── Hydrozoa / Anthoathecata / Oceaniidae / Turritopsis / Turritopsis_dohrnii（灯塔水母）
-│   ├── Echinodermata（棘皮动物门）
-│   │   └── Echinoidea / Camarodonta / Strongylocentrotidae / Strongylocentrotus / Strongylocentrotus_purpuratus（紫海胆）
-│   ├── Mollusca（软体动物门）
-│   │   ├── Cephalopoda / Octopoda / Octopodidae / Octopus / Octopus_bimaculoides（加州双斑蛸）
-│   │   └── Gastropoda / Sacoglossa / Plakobranchidae / Elysia / Elysia_chlorotica（绿叶海天牛）
-│   ├── Ctenophora（栉水母门）
-│   │   └── Tentaculata / Lobata / Bolinopsidae / Mnemiopsis / Mnemiopsis_leidyi（淡海栉水母）
-│   ├── Nematoda（线虫门）
-│   │   └── Chromadorea / Rhabditida / Rhabditidae / Caenorhabditis / Caenorhabditis_elegans（秀丽隐杆线虫）
-│   ├── Platyhelminthes（扁形动物门）
-│   │   └── Rhabditophora / Tricladida / Dugesiidae / Dugesia / Dugesia_japonica（日本三角涡虫）
-│   ├── Porifera（海绵动物门）
-│   │   └── Demospongiae / Haplosclerida / Niphatidae / Amphimedon / Amphimedon_queenslandica（昆士兰海绵）
-│   └── Tardigrada（缓步动物门）
-│       └── Eutardigrada / Parachela / Ramazzottiidae / Ramazzottius / Ramazzottius_varieornatus（横纲水熊虫）
-├── Archaea（古菌界 · 1 科）
-│   └── Halobacteriota（盐杆菌门）
-│       └── Halobacteria / Halobacteriales / Halobacteriaceae / Halobacterium / Halobacterium_salinarum（盐生盐杆菌）
-├── Bacteria（细菌界 · 1 科）
-│   └── Deinococcota（奇球菌门）
-│       └── Deinococci / Deinococcales / Deinococcaceae / Deinococcus / Deinococcus_radiodurans（耐辐射奇球菌）
-├── Chromista（3 科）
-│   ├── Cercozoa（丝足虫门）
-│   │   └── Imbricatea / Euglyphida / Paulinellideae / Paulinella / Paulinella_chromatophora（着色泡林虫）
-│   ├── Ciliophora（纤毛虫门）
-│   │   └── Oligohymenophorea / Hymenostomatida / Tetrahymenidae / Tetrahymena / Tetrahymena_thermophila（嗜热四膜虫）
-│   └── Ochrophyta（不等鞭毛门）
-│       └── Bacillariophyceae / Thalassiosirales / Thalassiosiraceae / Thalassiosira / Thalassiosira_pseudonana（假微型海链藻）
-├── Fungi（真菌界 · 2 科）
-│   ├── Ascomycota（子囊菌门）
-│   │   └── Saccharomycetes / Saccharomycetales / Saccharomycetaceae / Saccharomyces / Saccharomyces_cerevisiae（酿酒酵母）
-│   └── Basidiomycota（担子菌门）
-│       └── Agaricomycetes / Agaricales / Amanitaceae / Amanita / Amanita_phalloides（毒鹅膏）
-├── Protozoa（1 科）
-│   └── Mycetozoa（黏菌门）
-│       └── Dictyosteliomycetes / Dictyosteliales / Dictyosteliaceae / Dictyostelium / Dictyostelium_discoideum（盘基网柄菌）
-├── Plantae（植物界 · 9 科）
-│   ├── Bryophyta（苔藓植物门）
-│   │   └── Bryopsida / Funariales / Funariaceae / Physcomitrium / Physcomitrium_patens（小立碗藓）
-│   ├── Chlorophyta（绿藻门）
-│   │   └── Chlorophyceae / Volvocales / Chlamydomonadaceae / Chlamydomonas / Chlamydomonas_reinhardtii（莱茵衣藻）
-│   ├── Marchantiophyta（苔类植物门）
-│   │   └── Marchantiopsida / Marchantiales / Marchantiaceae / Marchantia / Marchantia_polymorpha（地钱）
-│   └── Tracheophyta（维管植物门）
-    │   ├── Gnetopsida / Welwitschiales / Welwitschiaceae / Welwitschia / Welwitschia_mirabilis（百岁兰）
-    │   ├── Magnoliopsida / Caryophyllales / Droseraceae / Dionaea / Dionaea_muscipula（捕蝇草）
-    │   ├── Magnoliopsida / Lamiales / Acanthaceae / Avicennia / Avicennia_marina（白骨壤）
-    │   ├── Magnoliopsida / Malpighiales / Rafflesiaceae / Sapria / Sapria_himalayana（喜马拉雅寄生花）
-    │   ├── Magnoliopsida / Rosales / Rosaceae / Rosa / Rosa_canina（狗蔷薇）
-    │   └── Polypodiopsida / Ophioglossales / Ophioglossaceae / Ophioglossum / Ophioglossum_reticulatum（网脉瓶尔小草）
+├── Animalia（动物界 · 54 科）
+│   ├── Annelida
+│   │   └── Polychaeta
+│   │       └── Sabellida
+│   │           └── Siboglinidae
+│   │               └── Riftia
+│   │                   └── Riftia_pachyptila（巨型管虫）
+│   ├── Arthropoda
+│   │   ├── Branchiopoda
+│   │   │   └── Diplostraca
+│   │   │       └── Daphniidae
+│   │   │           └── Daphnia
+│   │   │               └── Daphnia_pulex（蚤状溞）
+│   │   ├── Insecta
+│   │   │   ├── Diptera
+│   │   │   │   └── Drosophilidae
+│   │   │   │       └── Drosophila
+│   │   │   │           └── Drosophila_melanogaster（黑腹果蝇）
+│   │   │   └── Hymenoptera
+│   │   │       └── Apidae
+│   │   │           └── Apis
+│   │   │               └── Apis_mellifera（西方蜜蜂）
+│   │   └── Merostomata
+│   │       └── Xiphosurida
+│   │           └── Limulidae
+│   │               └── Limulus
+│   │                   └── Limulus_polyphemus（美洲鲎）
+│   ├── Bryozoa
+│   │   └── Gymnolaemata
+│   │       └── Cheilostomatida
+│   │           └── Bugulidae
+│   │               └── Bugula
+│   │                   └── Bugula_neritina（多室草苔虫）
+│   ├── Chordata
+│   │   ├── Actinopterygii
+│   │   │   ├── Cypriniformes
+│   │   │   │   └── Danionidae
+│   │   │   │       └── Danio
+│   │   │   │           └── Danio_rerio（斑马鱼）
+│   │   │   ├── Cyprinodontiformes
+│   │   │   │   └── Nothobranchiidae
+│   │   │   │       └── Nothobranchius
+│   │   │   │           └── Nothobranchius_furzeri（非洲鳉）
+│   │   │   ├── Gadiformes
+│   │   │   │   └── Gadidae
+│   │   │   │       └── Gadus
+│   │   │   │           └── Gadus_morhua（大西洋鳕）
+│   │   │   ├── Lophiiformes
+│   │   │   │   └── Linophrynidae
+│   │   │   │       └── Photocorynus
+│   │   │   │           └── Photocorynus_spiniceps（棘刺光角鮟鱇）
+│   │   │   ├── Perciformes
+│   │   │   │   └── Channichthyidae
+│   │   │   │       └── Chaenocephalus
+│   │   │   │           └── Chaenocephalus_aceratus（南极鳄冰鱼）
+│   │   │   └── Syngnathiformes
+│   │   │       └── Syngnathidae
+│   │   │           └── Hippocampus
+│   │   │               └── Hippocampus_erectus（线纹海马）
+│   │   ├── Amphibia
+│   │   │   ├── Anura
+│   │   │   │   ├── Dendrobatidae
+│   │   │   │   │   └── Phyllobates
+│   │   │   │   │       └── Phyllobates_terribilis（金色箭毒蛙）
+│   │   │   │   └── Pipidae
+│   │   │   │       └── Xenopus
+│   │   │   │           └── Xenopus_tropicalis（热带爪蟾）
+│   │   │   └── Caudata
+│   │   │       └── Ambystomatidae
+│   │   │           └── Ambystoma
+│   │   │               └── Ambystoma_mexicanum（墨西哥钝口螈）
+│   │   ├── Ascidiacea
+│   │   │   ├── Phlebobranchia
+│   │   │   │   └── Cionidae
+│   │   │   │       └── Ciona
+│   │   │   │           └── Ciona_intestinalis（玻璃海鞘）
+│   │   │   └── Stolidobranchia
+│   │   │       └── Styelidae
+│   │   │           └── Botrylloides
+│   │   │               └── Botrylloides_leachii（利氏菊海鞘）
+│   │   ├── Aves
+│   │   │   ├── Apodiformes
+│   │   │   │   └── Trochilidae
+│   │   │   │       └── Calypte
+│   │   │   │           └── Calypte_anna（安氏蜂鸟）
+│   │   │   └── Galliformes
+│   │   │       └── Phasianidae
+│   │   │           └── Gallus
+│   │   │               └── Gallus_gallus（原鸡）
+│   │   ├── Coelacanthi
+│   │   │   └── Coelacanthiformes
+│   │   │       └── Latimeriidae
+│   │   │           └── Latimeria
+│   │   │               └── Latimeria_chalumnae（西印度洋矛尾鱼）
+│   │   ├── Dipneusti
+│   │   │   └── Ceratodontiformes
+│   │   │       └── Neoceratodontidae
+│   │   │           └── Neoceratodus
+│   │   │               └── Neoceratodus_forsteri（澳洲肺鱼）
+│   │   ├── Elasmobranchii
+│   │   │   ├── Carcharhiniformes
+│   │   │   │   └── Scyliorhinidae
+│   │   │   │       └── Scyliorhinus
+│   │   │   │           └── Scyliorhinus_canicula（小斑猫鲨）
+│   │   │   └── Orectolobiformes
+│   │   │       └── Ginglymostomatidae
+│   │   │           └── Ginglymostoma
+│   │   │               └── Ginglymostoma_cirratum（护士鲨）
+│   │   ├── Holocephali
+│   │   │   └── Chimaeriformes
+│   │   │       └── Callorhinchidae
+│   │   │           └── Callorhinchus
+│   │   │               └── Callorhinchus_milii（澳洲象鲨）
+│   │   ├── Leptocardii
+│   │   │   └── Amphioxiformes
+│   │   │       └── Branchiostomatidae
+│   │   │           └── Branchiostoma
+│   │   │               └── Branchiostoma_floridae（佛罗里达文昌鱼）
+│   │   ├── Mammalia
+│   │   │   ├── Artiodactyla
+│   │   │   │   ├── Camelidae
+│   │   │   │   │   └── Vicugna
+│   │   │   │   │       └── Vicugna_pacos（羊驼）
+│   │   │   │   └── Giraffidae
+│   │   │   │       └── Giraffa
+│   │   │   │           └── Giraffa_camelopardalis（长颈鹿）
+│   │   │   ├── Carnivora
+│   │   │   │   └── Phocidae
+│   │   │   │       └── Leptonychotes
+│   │   │   │           └── Leptonychotes_weddellii（韦德尔氏海豹）
+│   │   │   ├── Chiroptera
+│   │   │   │   └── Pteropodidae
+│   │   │   │       └── Rousettus
+│   │   │   │           └── Rousettus_aegyptiacus（埃及果蝠）
+│   │   │   └── Rodentia
+│   │   │       └── Bathyergidae
+│   │   │           └── Heterocephalus
+│   │   │               └── Heterocephalus_glaber（裸鼹鼠）
+│   │   ├── Myxini
+│   │   │   └── Myxiniformes
+│   │   │       └── Myxinidae
+│   │   │           └── Eptatretus
+│   │   │               └── Eptatretus_burgeri（蒲氏盲鳗）
+│   │   ├── Petromyzonti
+│   │   │   └── Petromyzontiformes
+│   │   │       └── Petromyzontidae
+│   │   │           └── Petromyzon
+│   │   │               └── Petromyzon_marinus（海七鳃鳗）
+│   │   └── Reptilia
+│   │       └── Squamata
+│   │           └── Agamidae
+│   │               └── Moloch
+│   │                   └── Moloch_horridus（澳洲棘蜥（魔蜥））
+│   ├── Cnidaria
+│   │   ├── Anthozoa
+│   │   │   └── Actiniaria
+│   │   │       ├── Aiptasiidae
+│   │   │       │   └── Exaiptasia
+│   │   │       │       └── Exaiptasia_diaphana（透明艾普塔海葵）
+│   │   │       └── Edwardsiidae
+│   │   │           └── Nematostella
+│   │   │               └── Nematostella_vectensis（星状海葵）
+│   │   └── Hydrozoa
+│   │       └── Anthoathecata
+│   │           ├── Hydractiniidae
+│   │           │   └── Hydractinia
+│   │           │       └── Hydractinia_symbiolongicarpus（共生水螅）
+│   │           ├── Hydridae
+│   │           │   └── Hydra
+│   │           │       └── Hydra_vulgaris（普通水螅）
+│   │           └── Oceaniidae
+│   │               └── Turritopsis
+│   │                   └── Turritopsis_dohrnii（灯塔水母）
+│   ├── Ctenophora
+│   │   └── Tentaculata
+│   │       └── Lobata
+│   │           └── Bolinopsidae
+│   │               └── Mnemiopsis
+│   │                   └── Mnemiopsis_leidyi（淡海栉水母）
+│   ├── Echinodermata
+│   │   ├── Echinoidea
+│   │   │   └── Camarodonta
+│   │   │       └── Strongylocentrotidae
+│   │   │           └── Strongylocentrotus
+│   │   │               └── Strongylocentrotus_purpuratus（紫海胆）
+│   │   └── Holothuroidea
+│   │       ├── Holothuriida
+│   │       │   └── Holothuriidae
+│   │       │       └── Holothuria
+│   │       │           └── Holothuria_glaberrima（Holothuria glaberrima）
+│   │       └── Synallactida
+│   │           └── Stichopodidae
+│   │               └── Apostichopus
+│   │                   └── Apostichopus_japonicus（仿刺参）
+│   ├── Mollusca
+│   │   ├── Bivalvia
+│   │   │   └── Ostreida
+│   │   │       └── Ostreidae
+│   │   │           └── Crassostrea
+│   │   │               └── Crassostrea_gigas（长牡蛎）
+│   │   ├── Cephalopoda
+│   │   │   ├── Octopoda
+│   │   │   │   └── Octopodidae
+│   │   │   │       └── Octopus
+│   │   │   │           └── Octopus_bimaculoides（加州双斑蛸）
+│   │   │   └── Sepiida
+│   │   │       └── Sepiolidae
+│   │   │           └── Euprymna
+│   │   │               └── Euprymna_scolopes（夏威夷短尾乌贼）
+│   │   └── Gastropoda
+│   │       ├── Aplysiida
+│   │       │   └── Aplysiidae
+│   │       │       └── Aplysia
+│   │       │           └── Aplysia_californica（加州海兔）
+│   │       ├── Littorinimorpha
+│   │       │   └── Tateidae
+│   │       │       └── Potamopyrgus
+│   │       │           └── Potamopyrgus_antipodarum（新西兰泥蜗）
+│   │       └── Sacoglossa
+│   │           └── Plakobranchidae
+│   │               └── Elysia
+│   │                   └── Elysia_chlorotica（绿叶海天牛）
+│   ├── Nematoda
+│   │   └── Chromadorea
+│   │       └── Rhabditida
+│   │           └── Rhabditidae
+│   │               └── Caenorhabditis
+│   │                   └── Caenorhabditis_elegans（秀丽隐杆线虫）
+│   ├── Placozoa
+│   │   └── Uniplacotomia
+│   │       └── Trichoplacea
+│   │           └── Trichoplacidae
+│   │               └── Trichoplax
+│   │                   └── Trichoplax_adhaerens（丝盘虫）
+│   ├── Platyhelminthes
+│   │   └── Rhabditophora
+│   │       └── Tricladida
+│   │           └── Dugesiidae
+│   │               └── Dugesia
+│   │                   └── Dugesia_japonica（日本三角涡虫）
+│   ├── Porifera
+│   │   └── Demospongiae
+│   │       └── Haplosclerida
+│   │           └── Niphatidae
+│   │               └── Amphimedon
+│   │                   └── Amphimedon_queenslandica（昆士兰海绵）
+│   ├── Rotifera
+│   │   └── Eurotatoria
+│   │       └── Bdelloidea
+│   │           └── Adinetidae
+│   │               └── Adineta
+│   │                   └── Adineta_vaga（游荡旋轮虫）
+│   └── Tardigrada
+│       └── Eutardigrada
+│           └── Parachela
+│               └── Ramazzottiidae
+│                   └── Ramazzottius
+│                       └── Ramazzottius_varieornatus（横纲水熊虫）
+├── Archaea（古菌界 · 3 科）
+│   ├── Halobacteriota
+│   │   └── Halobacteria
+│   │       └── Halobacteriales
+│   │           └── Halobacteriaceae
+│   │               └── Halobacterium
+│   │                   └── Halobacterium_salinarum（盐生盐杆菌）
+│   ├── Methanobacteriota
+│   │   └── Thermococci
+│   │       └── Thermococcales
+│   │           └── Thermococcaceae
+│   │               └── Pyrococcus
+│   │                   └── Pyrococcus_furiosus（激烈火球菌）
+│   └── Thermoproteota
+│       └── Thermoproteia
+│           └── Sulfolobales
+│               └── Sulfolobaceae
+│                   └── Sulfolobus
+│                       └── Sulfolobus_acidocaldarius（嗜酸热硫化叶菌）
+├── Bacteria（细菌界 · 7 科）
+│   ├── Actinobacteriota
+│   │   └── Actinomycetia
+│   │       └── Streptomycetales
+│   │           └── Streptomycetaceae
+│   │               └── Streptomyces
+│   │                   └── Streptomyces_coelicolor（天蓝色链霉菌）
+│   ├── Cyanobacteriota
+│   │   └── Cyanophyceae
+│   │       └── Synechococcales
+│   │           └── Prochlorococcaceae
+│   │               └── Prochlorococcus
+│   │                   └── Prochlorococcus_marinus（原绿球藻）
+│   ├── Deinococcota
+│   │   └── Deinococci
+│   │       └── Deinococcales
+│   │           └── Deinococcaceae
+│   │               └── Deinococcus
+│   │                   └── Deinococcus_radiodurans（耐辐射奇球菌）
+│   ├── Firmicutes
+│   │   └── Bacilli
+│   │       └── Bacillales
+│   │           └── Bacillaceae
+│   │               └── Bacillus
+│   │                   └── Bacillus_subtilis（枯草芽孢杆菌）
+│   ├── Myxococcota
+│   │   └── Myxococcia
+│   │       └── Myxococcales
+│   │           └── Myxococcaceae
+│   │               └── Myxococcus
+│   │                   └── Myxococcus_xanthus（黄色粘球菌）
+│   └── Proteobacteria
+│       └── Gammaproteobacteria
+│           └── Enterobacterales
+│               ├── Enterobacteriaceae
+│               │   └── Escherichia
+│               │       └── Escherichia_coli（大肠杆菌）
+│               └── Vibrionaceae
+│                   └── Aliivibrio
+│                       └── Aliivibrio_fischeri（费氏弧菌）
+├── Chromista（7 科）
+│   ├── Cercozoa
+│   │   └── Imbricatea
+│   │       └── Euglyphida
+│   │           └── Paulinellideae
+│   │               └── Paulinella
+│   │                   └── Paulinella_chromatophora（着色泡林虫）
+│   ├── Ciliophora
+│   │   └── Oligohymenophorea
+│   │       └── Hymenostomatida
+│   │           └── Tetrahymenidae
+│   │               └── Tetrahymena
+│   │                   └── Tetrahymena_thermophila（嗜热四膜虫）
+│   ├── Haptophyta
+│   │   └── Prymnesiophyceae
+│   │       └── Isochrysidales
+│   │           └── Noelaerhabdaceae
+│   │               └── Emiliania
+│   │                   └── Emiliania_huxleyi（赫氏颗石藻）
+│   ├── Myzozoa
+│   │   ├── Aconoidasida
+│   │   │   └── Haemospororida
+│   │   │       └── Plasmodiidae
+│   │   │           └── Plasmodium
+│   │   │               └── Plasmodium_falciparum（恶性疟原虫）
+│   │   └── Conoidasida
+│   │       └── Eucoccidiorida
+│   │           └── Sarcocystidae
+│   │               └── Toxoplasma
+│   │                   └── Toxoplasma_gondii（刚地弓形虫）
+│   └── Ochrophyta
+│       ├── Bacillariophyceae
+│       │   └── Thalassiosirales
+│       │       └── Thalassiosiraceae
+│       │           └── Thalassiosira
+│       │               └── Thalassiosira_pseudonana（假微型海链藻）
+│       └── Phaeophyceae
+│           └── Ectocarpales
+│               └── Ectocarpaceae
+│                   └── Ectocarpus
+│                       └── Ectocarpus_siliculosus（长囊水云）
+├── Fungi（真菌界 · 6 科）
+│   ├── Ascomycota
+│   │   ├── Eurotiomycetes
+│   │   │   └── Eurotiales
+│   │   │       └── Aspergillaceae
+│   │   │           └── Aspergillus
+│   │   │               └── Aspergillus_nidulans（构巢曲霉）
+│   │   ├── Saccharomycetes
+│   │   │   └── Saccharomycetales
+│   │   │       └── Saccharomycetaceae
+│   │   │           └── Saccharomyces
+│   │   │               └── Saccharomyces_cerevisiae（酿酒酵母）
+│   │   ├── Schizosaccharomycetes
+│   │   │   └── Schizosaccharomycetales
+│   │   │       └── Schizosaccharomycetaceae
+│   │   │           └── Schizosaccharomyces
+│   │   │               └── Schizosaccharomyces_pombe（粟酒裂殖酵母）
+│   │   └── Sordariomycetes
+│   │       └── Sordariales
+│   │           └── Podosporaceae
+│   │               └── Podospora
+│   │                   └── Podospora_anserina（Podospora anserina）
+│   ├── Basidiomycota
+│   │   └── Agaricomycetes
+│   │       └── Agaricales
+│   │           └── Amanitaceae
+│   │               └── Amanita
+│   │                   └── Amanita_phalloides（毒鹅膏）
+│   └── Mucoromycota
+│       └── Mucoromycetes
+│           └── Mucorales
+│               └── Phycomycetaceae
+│                   └── Phycomyces
+│                       └── Phycomyces_blakesleeanus（布拉克须霉）
+├── Plantae（植物界 · 24 科）
+│   ├── Anthocerotophyta
+│   │   └── Anthocerotopsida
+│   │       └── Anthocerotales
+│   │           └── Anthocerotaceae
+│   │               └── Anthoceros
+│   │                   └── Anthoceros_agrestis（角苔）
+│   ├── Bryophyta
+│   │   └── Bryopsida
+│   │       └── Funariales
+│   │           └── Funariaceae
+│   │               └── Physcomitrium
+│   │                   └── Physcomitrium_patens（小立碗藓）
+│   ├── Charophyta
+│   │   ├── Charophyceae
+│   │   │   └── Charales
+│   │   │       └── Characeae
+│   │   │           └── Chara
+│   │   │               └── Chara_braunii（布氏轮藻）
+│   │   └── Klebsormidiophyceae
+│   │       └── Klebsormidiales
+│   │           └── Klebsormidiaceae
+│   │               └── Klebsormidium
+│   │                   └── Klebsormidium_nitens（Klebsormidium nitens）
+│   ├── Chlorophyta
+│   │   └── Chlorophyceae
+│   │       └── Volvocales
+│   │           ├── Chlamydomonadaceae
+│   │           │   └── Chlamydomonas
+│   │           │       └── Chlamydomonas_reinhardtii（莱茵衣藻）
+│   │           └── Volvocaceae
+│   │               └── Volvox
+│   │                   └── Volvox_carteri（团藻）
+│   ├── Marchantiophyta
+│   │   └── Marchantiopsida
+│   │       └── Marchantiales
+│   │           └── Marchantiaceae
+│   │               └── Marchantia
+│   │                   └── Marchantia_polymorpha（地钱）
+│   ├── Rhodophyta
+│   │   └── Cyanidiophyceae
+│   │       └── Cyanidiales
+│   │           └── Cyanidiaceae
+│   │               └── Cyanidioschyzon
+│   │                   └── Cyanidioschyzon_merolae（温泉红藻）
+│   └── Tracheophyta
+│       ├── Ginkgoopsida
+│       │   └── Ginkgoales
+│       │       └── Ginkgoaceae
+│       │           └── Ginkgo
+│       │               └── Ginkgo_biloba（银杏）
+│       ├── Gnetopsida
+│       │   └── Welwitschiales
+│       │       └── Welwitschiaceae
+│       │           └── Welwitschia
+│       │               └── Welwitschia_mirabilis（百岁兰）
+│       ├── Liliopsida
+│       │   └── Poales
+│       │       └── Poaceae
+│       │           └── Oryza
+│       │               └── Oryza_sativa（水稻）
+│       ├── Lycopodiopsida
+│       │   └── Selaginellales
+│       │       └── Selaginellaceae
+│       │           └── Selaginella
+│       │               └── Selaginella_moellendorffii（江南卷柏）
+│       ├── Magnoliopsida
+│       │   ├── Asterales
+│       │   │   └── Asteraceae
+│       │   │       └── Artemisia
+│       │   │           └── Artemisia_annua（黄花蒿）
+│       │   ├── Brassicales
+│       │   │   └── Brassicaceae
+│       │   │       └── Arabidopsis
+│       │   │           └── Arabidopsis_thaliana（拟南芥）
+│       │   ├── Caryophyllales
+│       │   │   └── Droseraceae
+│       │   │       └── Dionaea
+│       │   │           └── Dionaea_muscipula（捕蝇草）
+│       │   ├── Fabales
+│       │   │   └── Fabaceae
+│       │   │       └── Medicago
+│       │   │           └── Medicago_truncatula（蒺藜苜蓿）
+│       │   ├── Gentianales
+│       │   │   └── Apocynaceae
+│       │   │       └── Catharanthus
+│       │   │           └── Catharanthus_roseus（长春花）
+│       │   ├── Lamiales
+│       │   │   └── Acanthaceae
+│       │   │       └── Avicennia
+│       │   │           └── Avicennia_marina（白骨壤）
+│       │   ├── Malpighiales
+│       │   │   └── Rafflesiaceae
+│       │   │       └── Sapria
+│       │   │           └── Sapria_himalayana（喜马拉雅寄生花）
+│       │   ├── Rosales
+│       │   │   └── Rosaceae
+│       │   │       └── Rosa
+│       │   │           └── Rosa_canina（狗蔷薇）
+│       │   └── Vitales
+│       │       └── Vitaceae
+│       │           └── Vitis
+│       │               └── Vitis_vinifera（葡萄）
+│       ├── Pinopsida
+│       │   └── Pinales
+│       │       └── Pinaceae
+│       │           └── Pinus
+│       │               └── Pinus_taeda（火炬松）
+│       └── Polypodiopsida
+│           ├── Ophioglossales
+│           │   └── Ophioglossaceae
+│           │       └── Ophioglossum
+│           │           └── Ophioglossum_reticulatum（网脉瓶尔小草）
+│           └── Salviniales
+│               └── Salviniaceae
+│                   └── Azolla
+│                       └── Azolla_filiculoides（细叶满江红）
+└── Protozoa（7 科）
+    ├── Amoebozoa
+    │   └── Lobosa
+    │       └── Amoebida
+    │           └── Entamoebidae
+    │               └── Entamoeba
+    │                   └── Entamoeba_histolytica（溶组织内阿米巴）
+    ├── Choanozoa
+    │   ├── Choanoflagellatea
+    │   │   └── Choanoflagellida
+    │   │       └── Salpingoecidae
+    │   │           └── Salpingoeca
+    │   │               └── Salpingoeca_rosetta（玫瑰领鞭毛虫）
+    │   └── Filasterea
+    │       └── Ministeriida
+    │           └── Capsasporidae
+    │               └── Capsaspora
+    │                   └── Capsaspora_owczarzaki（Capsaspora owczarzaki）
+    ├── Euglenozoa
+    │   └── Kinetoplastea
+    │       └── Trypanosomatida
+    │           └── Trypanosomatidae
+    │               └── Trypanosoma
+    │                   └── Trypanosoma_brucei（布氏锥虫）
+    ├── Metamonada
+    │   └── Trepomonadea
+    │       └── Distomatida
+    │           └── Hexamitidae
+    │               └── Giardia
+    │                   └── Giardia_intestinalis（蓝氏贾第鞭毛虫）
+    └── Mycetozoa
+        ├── Dictyosteliomycetes
+        │   └── Dictyosteliales
+        │       └── Dictyosteliaceae
+        │           └── Dictyostelium
+        │               └── Dictyostelium_discoideum（盘基网柄菌）
+        └── Myxomycetes
+            └── Physarales
+                └── Physaraceae
+                    └── Physarum
+                        └── Physarum_polycephalum（多头绒泡菌）
 ```
 
 每份物种档案末尾都附有一段折叠的 41 键结构化元数据，并与互动网页保持同步。无论是直接在 GitHub 浏览图文页面，还是在网页端按生命树、地球史与遗传学问题检索，两端展示的内容均来源于同一份档案。
