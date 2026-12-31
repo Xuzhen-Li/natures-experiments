@@ -136,11 +136,11 @@ graph LR
 
 ### 4. 待核实事项
 
-- Star 等人 2011 年论文摘要中的用词为 invariant chain（`Ii`），基因符号 `CD74` 与鳕鱼缺失之间的对应关系 `[待确认]`。
+- Star 等（2011）摘要和正文使用的名称是 invariant chain（Ii），写明大西洋鳕丢失 MHC II、CD4 和 Ii。该文正文没有使用基因符号 CD74，因此不能从这篇论文直接读出 CD74 这一符号与鳕鱼缺失的对应。来源：Star et al. 2011, Nature, doi:10.1038/nature10342。
 - Malmstrøm 等（2016）的摘要写明 MHC II 在整个鳕形目缺失，并在其共同祖先一次丢失，但摘要没有给出这次丢失的分子钟年代，也没有出现「约 1 亿年前」。本地生命树 Gadariae 节点年代为 81.5 Ma，这是节点年代，不是丢失事件的分子钟估计。来源：Malmstrøm et al. 2016, Nature Genetics, doi:10.1038/ng.3645。
 - AnAge 记录的最大寿命为 25 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Gadus_morhua）。 性成熟年龄与AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
-- 大西洋鳕抗冻糖蛋白与过冷却等冷适应定量参数 `[待确认]`。
-- 交叉呈递是否已在鳕鱼体内获得完整的功能实验验证 `[待确认]`。
+- Star 等（2011）摘要写明大西洋鳕是冷适应真骨鱼，并提到血红蛋白基因簇中的复杂温度适应证据。摘要没有给出抗冻糖蛋白含量或过冷却温度等定量参数。来源：Star et al. 2011, Nature, doi:10.1038/nature10342。
+- Bjørnestad 等（2023）报道所测 MHC I 变体定位于内体溶酶体。本页引用的来源没有给出鳕鱼体内交叉呈递的完整功能实验验证。来源：Bjørnestad et al. 2023, Frontiers in Cell and Developmental Biology, doi:10.3389/fcell.2023.1050323。
 
 ---
 

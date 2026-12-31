@@ -117,8 +117,8 @@ graph LR
 
 ### 4. 待核实事项
 
-- *E. burgeri* 本种是否完全缺乏独立脾脏，仍需核对本种组织学文献 `[待确认]`。
-- 盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺结构 `[待确认]`。
+- Tanaka 等（1981）比较了 Eptatretus burgeri 和 Entosphenus reissneri 幼体的肠道造血巢，并写明盲鳗肠道造血与前肠动脉侧支静脉的建立无关，因此不宜把盲鳗肠道造血组织称为原始脾或肠脾。该文没有使用「完全缺乏独立脾脏」这一表述。Forster 等（2001）的实验种是 Eptatretus stouti，其摘要是血液和细胞外液体积测量。来源：Tanaka et al. 1981, Journal of Morphology, doi:10.1002/jmor.1051700106；Forster et al. 2001, doi:10.1086/323032。
+- Bajoghli 等（2011）在七鳃鳗幼体鳃丝顶端鉴定了称为 thymoid 的胸腺样结构。该文摘要讨论的是七鳃鳗，没有报道盲鳗的同类结构。本页引用的来源没有说明盲鳗是否存在与七鳃鳗 thymoid 同构的类胸腺结构。来源：Bajoghli et al. 2011, Nature, doi:10.1038/nature09655。
 - Yu 2024 报告的 19 个接触簇、生殖系单倍体数目 26，以及当前 RefSeq 中的 `total_number_of_chromosomes=26` 属于三套不同口径，阅读和引用时须分别注明。
 - Pancer 2005 论文摘要未写出种加词，引用时应同时注明关联序列涵盖 *E. burgeri* 与 *E. stoutii*。
 - 报道第三条盲鳗 VLR 的 Li 2013 发表期刊为 *PNAS*，其 GenBank 序列全部来自 *E. stoutii*。

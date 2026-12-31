@@ -134,14 +134,14 @@ graph LR
 
 ### 4. 待核实事项
 
-- Crossref 记录 Glick, Chang 与 Jaap 1956 年论文 “The Bursa of Fabricius and Antibody Production”，Poultry Science 35(1):224-225，DOI 10.3382/ps.0350224。PubMed 按该 DOI 检索没有返回记录，因此没有 PMID。原文逐字摘要本轮没有取得，标 `[待确认]`。来源：Crossref（https://api.crossref.org/works/10.3382/ps.0350224）。
-- 法氏囊功能发现年份的文献口径差异：Oláh 2013 记为 1954 年，Ribatti 2006 记为 1956 年 `[待确认]`。
-- 字母 `B` 作为 B 细胞命名来源的原始逐字表述 `[待确认]`。
+- Crossref 记录 Glick, Chang 与 Jaap 1956 年论文 “The Bursa of Fabricius and Antibody Production”，Poultry Science 35(1):224-225，DOI 10.3382/ps.0350224。PubMed 按该 DOI 检索没有返回记录，因此没有 PMID。Europe PMC 按该 DOI 检索也没有返回摘要，原文逐字摘要没有取得。来源：Crossref（https://api.crossref.org/works/10.3382/ps.0350224）。
+- 两篇回顾的年份写法不同。Oláh 与 Nagy（2013）摘要写 “In 1954 the discovery of bursal function”。Ribatti 等（2006）摘要写 “In 1956, Bruce Glick and Timothy Chang reported that the bursa of Fabricius plays an important role in antibody production”。两处原文年份都保留，不互相替换。来源：Oláh & Nagy 2013, doi:10.1016/j.dci.2013.03.007；Ribatti et al. 2006, doi:10.1111/j.1365-2249.2006.03131.x。
+- Cooper 等（1966）摘要把法氏囊和胸腺写成鸡的中枢淋巴器官，并区分胸腺依赖和法氏囊相关的细胞系统。该摘要没有写出字母 B 来自 bursa 的逐字命名句。原始逐字表述没有取得。来源：Cooper et al. 1966, Journal of Experimental Medicine, doi:10.1084/jem.123.1.75。
 - 斯里兰卡原鸡在 OneZoom 中的 `Gallus lafayetii` 与 GBIF 中的 `Gallus lafayettii` 拼写边界。
 - GRCg7b（GCF_016699485.2）的 BioSample 记录为 broiler 母本与 white leghorn 父本的杂交。NCBI 另有红原鸡组装：GCF_000002315.6（GRCg6a，breed 记为 Red Jungle Fowl）和 GCA_059054405.1（RJF_Ggm_1，organism 记为 Gallus gallus murghi，breed 记为 Indian Red Junglefowl）。这些是红原鸡组装，但当前参考组装仍是 GRCg7b。来源：NCBI Datasets genome taxon report。
 - NCBI Datasets 中 `number_of_chromosomes` 字段为 `null`，当前染色体数暂取 `total_number_of_chromosomes=41`。
 - 鸡参考组装 GCF_016699485.2（bGalGal1.mat.broiler.GRCg7b）对应 BioProject PRJNA660757。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/）。
-- 鸟类缺乏经典淋巴结这一解剖命题的一手解剖学论文 `[待确认]`。
+- 本页引用的鸡免疫文献讨论法氏囊、B 细胞和树突状细胞，没有一篇是专门论证鸟类缺乏经典淋巴结的一手解剖学论文。这一解剖命题在本页没有对应的一手解剖学出处。
 - 本页已记录：功能性 FDC 可从鸡盲肠扁桃体分离，禽类 FDC 与 BSDC 相似；Wang 等（2026）摘要主张鸡 FDC 为髓系起源。这两套说法如何对齐，现有摘要没有给出统一结论。来源：Wang et al. 2026, Nature Communications, doi:10.1038/s41467-026-72642-y。
 - AnAge 记录的最大寿命为 30 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Gallus_gallus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 

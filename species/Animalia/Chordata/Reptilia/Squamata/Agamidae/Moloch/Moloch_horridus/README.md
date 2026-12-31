@@ -135,8 +135,8 @@ flowchart LR
 
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Moloch horridus 与 Pogona vitticeps 的最近共同祖先中位分化时间为 36 MYA，区间 26.6 - 45.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/52198/103695）。 AnAge 数据集中没有 Moloch horridus 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI Datasets 按学名 Moloch horridus 查询，当前没有返回基因组组装，因此没有可引用的基因组大小或染色体数。倍性也不能从组装报告读出。来源：NCBI Datasets genome taxon report。
-- 中部须蜥是否完全缺乏皮肤毛细集水能力 `[待确认]`，中部须蜥在 NCBI 不同组装中的染色体数分别记为 18 与 16，两个数字都保留，不互相替换。
-- 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 对蚁酸及蚂蚁化学防御物质的生理耐受水平 [待确认]。
+- 本页引用的来源没有说明中部须蜥是否完全缺乏皮肤毛细集水能力。中部须蜥在 NCBI 不同组装中的染色体数分别记为 18 与 16，两个数字都保留，不互相替换。
+- 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 本页引用的来源没有给出对蚁酸及蚂蚁化学防御物质的生理耐受水平。
 
 ---
 

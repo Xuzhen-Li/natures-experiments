@@ -116,9 +116,9 @@ graph LR
 
 ### 4. 待核实事项
 
-- 猫鲨脾原基 `Nkx2-5`/`Tlx1` 表达或功能验证论文（本轮 PubMed 检索为 0 条）`[待确认]`。
-- 小斑猫鲨脾脏 DC/FDC 的单细胞图谱数据 `[待确认]`。
-- AnAge 记录的最大寿命为 12 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Scyliorhinus_canicula）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。完整地理分布 [待确认]。
+- 本页引用的小斑猫鲨文献包括淋巴器官发育、TCR/CD3、MHC IIβ 和抗原特异 IgM，没有脾原基 Nkx2-5 或 Tlx1 的表达或功能验证论文。此前 PubMed 检索为 0 条。来源：本页来源表 S1–S5。
+- 本页引用的小斑猫鲨来源没有脾脏 DC 或 FDC 的单细胞图谱。来源：本页来源表 S1–S5。
+- AnAge 记录的最大寿命为 12 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Scyliorhinus_canicula）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。本页引用的来源没有给出完整地理分布。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。
 - NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。
 

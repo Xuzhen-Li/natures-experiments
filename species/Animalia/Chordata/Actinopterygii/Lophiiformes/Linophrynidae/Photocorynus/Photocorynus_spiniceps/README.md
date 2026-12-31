@@ -127,9 +127,9 @@ graph LR
 
 ### 4. 待核实事项
 
-- 雄鱼与雌鱼血管融合、共用循环的组织学细节 `[待确认]`（本轮笔记核对到的原文用词为永久附着 / permanently fusing）。
-- sqlite 的 `vern_ott` 表中无中文俗名记录，英文通行俗名 `[待确认]`。
-- Swann 论文补充表中的标本编号与测序覆盖度 `[待确认]`。
+- Swann 等（2020）摘要把雄鱼对雌鱼的永久附着写成一种自然界其他地方未知的解剖连接，用词是 permanent attachment。Brownstein 等（2024）摘要写雄鱼暂时附着或永久融合到雌鱼。这两篇摘要都没有给出血管融合或共用循环的组织学细节。来源：Swann et al. 2020, Science, doi:10.1126/science.aaz9445；Brownstein et al. 2024, Current Biology, doi:10.1016/j.cub.2024.04.066。
+- GBIF 的 Photocorynus spiniceps 俗名记录中，Catalogue of Life 给出中文名「棘頭光棒鮟鱇」，另有日文名和俄文名。这份俗名列表没有英文俗名。来源：GBIF vernacular names（https://api.gbif.org/v1/species/2414346/vernacularNames）。
+- Swann 等（2020）摘要没有给出标本编号或测序覆盖度。本轮没有取得该文补充表，因此不写入标本编号和覆盖度。来源：Swann et al. 2020, Science, doi:10.1126/science.aaz9445。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI Datasets 按学名 Photocorynus spiniceps 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。
 

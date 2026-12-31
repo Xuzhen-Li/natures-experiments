@@ -98,7 +98,7 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。
 - 主图走的是 CC BY-SA 3.0，不是 CC BY。
-- 这页聊的是高温强酸，不是 DNA 修复实验本身，跟“DNA 损伤中怎样活下来”直接对上的实验证据标 `[待确认]`。
+- 本页引用的 Sulfolobus acidocaldarius 来源是基因组和 S 层糖蛋白，不是 DNA 修复实验。本页没有与「DNA 损伤中怎样活下来」直接对应的实验证据。来源：Chen et al. 2005, doi:10.1128/JB.187.14.4992-4999.2005。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。
 
 ---

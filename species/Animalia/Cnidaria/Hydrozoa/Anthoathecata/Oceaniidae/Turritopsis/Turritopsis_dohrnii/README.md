@@ -143,9 +143,9 @@ flowchart LR
 ### 待确认事项
 
 - TimeTree 的成对查询没有返回 Turritopsis dohrnii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 AnAge 数据集中没有 Turritopsis dohrnii 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- NCBI 参考组装 GCA_027922465.2 级别为 Contig，总长 435,923,997 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027922465.2/）。中文俗名「灯塔水母」在国际分类数据库的规范登记 [待确认]。
+- NCBI 参考组装 GCA_027922465.2 级别为 Contig，总长 435,923,997 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027922465.2/）。GBIF 的 Turritopsis dohrnii 俗名记录包括 Immortal Jellyfish、Benjamin Button Jellyfish 以及西班牙文、葡萄牙文、法文和日文名，没有中文俗名「灯塔水母」。来源：GBIF vernacular names（https://api.gbif.org/v1/species/2266021/vernacularNames）。
 - 本页没有引用给出 Turritopsis lata 逆转表型或基因组数据的文献，也没有引用裁定 Turritopsis rubra 阴性对照地位的文献。这两点目前没有可写入的核对结果。
-- 2026 *Cell* 化学遗传学论文全文细节、本种 CRISPR/转基因可行性及采集保护法规 `[待确认]`。
+- Grigorenko 等（2026）摘要写明实验对象是 Turritopsis dohrnii，化学遗传学显示抑制 RAS 通路、尤其是 PI3K/AKT 轴，可直接触发逆转过程。该文没有开放全文，摘要没有给出剂量。摘要也没有讨论本种 CRISPR 或转基因可行性，以及采集保护法规。来源：Grigorenko et al. 2026, Cell, doi:10.1016/j.cell.2026.10.048，PMID 43166466。
 
 ---
 

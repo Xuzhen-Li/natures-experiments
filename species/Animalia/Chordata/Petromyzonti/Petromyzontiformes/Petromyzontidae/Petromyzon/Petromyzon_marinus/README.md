@@ -111,8 +111,8 @@ graph LR
 
 ### 4. 待核实事项
 
-- Bajoghli 2011 与 Pancer 2004 两篇论文正文中使用的实验物种是否确为 *Petromyzon marinus* `[待确认]`。
-- 海七鳃鳗体内是否存在经典 cDC 或 FDC `[待确认]`。
+- Pancer 等（2004）的题目是海七鳃鳗（sea lamprey）可变淋巴细胞受体的体细胞多样化，题目指向海七鳃鳗，摘要本身没有写出双名。Bajoghli 等（2011）摘要写的是七鳃鳗幼体，没有写出 Petromyzon marinus。Hirano 等（2013）的方法部分写明材料是 Petromyzon marinus 和 Lampetra planeri。来源：Pancer et al. 2004, doi:10.1038/nature02740；Bajoghli et al. 2011, doi:10.1038/nature09655；Hirano et al. 2013, doi:10.1038/nature12467。
+- 本页引用的海七鳃鳗文献讨论 VLR、thymoid 和吞噬细胞，没有报道经典 cDC 或 FDC。Huang 等（2024）的单细胞材料是 Lampetra morii，不是海七鳃鳗，摘要也没有报道经典 DC。来源：本页来源表；Huang et al. 2024, doi:10.1038/s41467-024-51763-2。
 - AnAge 记录的最大寿命为 9 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Petromyzon_marinus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 2024 年 *Nat Commun* 单细胞研究的实验物种为 *Lampetra morii*（本地 OneZoom 叶节点未命中），其结果不得直接归为 *P. marinus* 的事实。
 

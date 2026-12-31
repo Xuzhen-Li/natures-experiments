@@ -119,11 +119,11 @@ graph LR
 
 ### 4. 待核实事项
 
-- Qvist 等（1986）中关于动脉血红蛋白从 `15.1` 升至 `22.4 g/100 ml` 的数值仍 `[待确认]`（已查摘要未收录这组数字）。
-- Ilardo 相关文献中「无 EPO 依赖红系前体增殖」的表述仍 `[待确认]`（已查摘要引句未写出该说法）。
+- Qvist 等（1986）摘要写明，自由潜水的韦德尔氏海豹每次潜水中动脉血红蛋白浓度从 15.1 ± 1.10 升至 22.4 ± 1.41 g/100 ml（潜水短于 17 分钟），长于 17 分钟的潜水升至 25.4 ± 0.79 g/100 ml。作者推测脾收缩可能注入红细胞，并声明没有直接证据。来源：Qvist et al. 1986, Journal of Applied Physiology, doi:10.1152/jappl.1986.61.4.1560。
+- Ilardo 等（2021）的题目是 “An Erythropoietin-Independent Mechanism of Erythrocytic Precursor Proliferation Underlies Hypoxia Tolerance in Sea Nomads”。摘要写明，小鼠模型中甲状腺激素刺激红细胞生成是 EPO 非依赖的，研究对象是巴瑶族，不是韦德尔氏海豹。来源：Ilardo et al. 2021, Frontiers in Physiology, doi:10.3389/fphys.2021.760851。
 - Noh 等（2022）全文写明 LepWed1.0 组装的 GenBank 登录号是 GCA_000349705.1，RefSeq 登录号是 GCF_000349705.1。来源：Noh et al. 2022, Communications Biology, doi:10.1038/s42003-022-03089-2。
-- AnAge 有 Leptonychotes weddellii 的条目，但最大寿命一栏为空。世代时间也没有给出。潜水极限深度 [待确认]。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Leptonychotes_weddellii）。
-- 韦德尔氏海豹脾脏边缘区 / DC 的微解剖结构 `[待确认]`。
+- AnAge 有 Leptonychotes weddellii 的条目，但最大寿命一栏为空。世代时间也没有给出。本页引用的来源没有给出潜水极限深度。Qvist 等（1986）摘要记录到一次 27 分钟潜水，这是该次观察的潜水时长，不是极限深度。来源：Qvist et al. 1986, doi:10.1152/jappl.1986.61.4.1560。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Leptonychotes_weddellii）。
+- 本页引用的韦德尔氏海豹文献讨论脾脏大小、血红蛋白和基因组，没有描述脾脏边缘区或树突状细胞的微解剖结构。来源：本页来源表 S1–S6。
 
 ---
 

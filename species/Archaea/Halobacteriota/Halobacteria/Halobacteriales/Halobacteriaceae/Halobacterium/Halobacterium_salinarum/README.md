@@ -122,7 +122,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7357253/iucnRedListCategory）。
 - 本页已记录 NRC-1 基因组 2,571,010 bp（Ng et al. 2000, doi:10.1073/pnas.190337797），NCBI 参考组装 91-R6 为 GCF_004799605.1，总长 2,429,680 bp。两者总长不同。逐基因差异本页没有逐项比较，这里只记录总长差异。
 - Oesterhelt 与 Stoeckenius（1971）报道了紫膜中的细菌视紫红质，Eichler（2023）回顾这一发现，两处都不是该蛋白的地质起源年代。本页引用文献没有给出细菌视紫红质的起源年代。来源：Oesterhelt & Stoeckenius 1971, doi:10.1038/newbio233149a0；Eichler 2023, doi:10.1099/mic.0.001327。
-- *Halobacterium halobium* 与 *Halobacterium salinarum* 的名称对应关系，本页按 Eichler（2023）的综述背景处理，命名史细节 `[待确认]`。
+- Eichler（2023）写明，曾被归为 Hbt. salinarium、Hbt. cutirubrum 或 Hbt. halobium 的相近分离株，后来都被界定为 Hbt. salinarum。Oesterhelt 与 Stoeckenius（1971）原文使用的名称是 Halobacterium halobium。来源：Eichler 2023, Microbiology, doi:10.1099/mic.0.001327；Oesterhelt & Stoeckenius 1971, doi:10.1038/newbio233149a0。
 
 ---
 

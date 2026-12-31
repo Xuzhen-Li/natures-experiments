@@ -89,7 +89,7 @@ graph LR
 ### 4. 待核实事项
 
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。
-- NCBI 当前参考记录长度跟 2021 年论文对不上，原因 [待确认]
+- Liu 等（2021）报道银杏基因组 9.87 Gb。NCBI Datasets 当前只列出一条银杏组装 GCA_024626585.2（ASM2462658v2），提交者是 Iridian Genomes，级别 Scaffold，总长 2,638,010,630 bp。这是另一条组装，不是 2021 年论文的 9.87 Gb 组装。组装报告没有说明这条组装为什么短于论文报道的长度。来源：Liu et al. 2021, doi:10.1038/s41477-021-00933-x；NCBI Datasets genome taxon report。
 
 ---
 

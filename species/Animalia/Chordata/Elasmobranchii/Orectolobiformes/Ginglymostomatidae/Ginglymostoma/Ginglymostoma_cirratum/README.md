@@ -122,11 +122,11 @@ graph LR
 ### 4. 待核实事项
 
 - NCBI 组装 GCA_024137785.1（ASM2413778v1）由 Texas A&M University 提交，BioProject PRJNA732133，级别 Scaffold。组装报告本身不给出对应论文。本轮 Europe PMC 检索没有返回专门报道该组装号的基因组论文。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_024137785.1/）。
-- 本种体内是否完全缺乏骨髓与淋巴结的直接组织学文献 `[待确认]`。
-- 脾滤泡中展示完整抗原的具体 APC 细胞身份，以及相关 CR/Fc 受体同源物 `[待确认]`。
-- 本地生命树中 `Ginglymostomatidae` 节点的 age 原值 `0.0` 是否属于占位数值 `[待确认]`。
+- 本页引用的护士鲨文献描述脾脏白髓、生发中心样滤泡和胰腺作为次级淋巴器官，没有一篇是证明本种完全缺乏骨髓与淋巴结的直接组织学文献。来源：Rumfelt et al. 2002, doi:10.1046/j.1365-3083.2002.01116.x；Hill et al. 2025, doi:10.1093/jimmun/vkaf091。
+- Matz 等（2023）在护士鲨脾脏鉴定了生发中心样滤泡和髓系抗原呈递细胞，并写明真正的 FDC 迄今仅见于哺乳动物和鸟类。Rumfelt 等（2002）描述中央 T 区含 MHC-II 阳性 DC 网络。这两处都没有给出滤泡中展示完整抗原的单一 APC 身份，也没有列出相关 CR/Fc 受体同源物。来源：Matz et al. 2023, doi:10.1016/j.celrep.2023.112664；Rumfelt et al. 2002, doi:10.1046/j.1365-3083.2002.01116.x。
+- 本页记录本地生命树中 Ginglymostomatidae 节点的 age 原值是 0.0。该数值本身没有附带说明它是不是占位值，因此不把它解释成一个分化年代。
 - AnAge 记录的最大寿命为 25 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Ginglymostoma_cirratum）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
-- Neely & Flajnik 2015 关于 `CXCL13` 启动白髓形成的结论源自小鼠，护士鲨中是否存在同源机制 `[待确认]`。
+- Neely 与 Flajnik（2015）关于 CXCL13 启动脾白髓形成的结论来自小鼠。本页引用的来源没有检验护士鲨是否存在同源机制。来源：Neely & Flajnik 2015, Journal of Immunology, doi:10.4049/jimmunol.1401905。
 
 ---
 

@@ -95,7 +95,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。
-- 顶质体具体怎么来的，这页没单查原始文献，标 `[待确认]`。
+- 本页引用的恶性疟原虫来源是核基因组、var 基因和红内期转录组，没有讨论顶质体起源的原始文献。本页不写顶质体的具体来源。来源：本页来源表 S1–S3。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。
 
 ---

@@ -94,7 +94,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
 
 ### 4. 待核实事项
 
-- 1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。
+- Martínez（1998）摘要和 PubMed 记录都只写 hydra，没有写明实验群体是 Hydra vulgaris。因此不能把该文的四年观察直接限定为本种。来源：Martínez 1998, Experimental Gerontology, doi:10.1016/s0531-5565(97)00113-7，PMID 9615920。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。
 - NCBI Taxonomy 把 TaxID 6085 解析为 Hydra vulgaris，TaxID 6087，等级 species。6085 是并入 6087 的旧编号，不是另一个等级。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6085）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。

@@ -116,7 +116,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - NCBI 参考组装 GCF_046119375.1 级别为 Scaffold，总长 10,565,289,555 bp，scaffold N50 657,084,709 bp。组装报告没有列出染色体数，也不能据此判断倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_046119375.1/）。
-- AnAge 数据集中没有 Phyllobates terribilis 的最大寿命记录。世代时间也没有在 AnAge 中给出。野外 BTX 的确切节肢动物食源种类 [待确认]。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- AnAge 数据集中没有 Phyllobates terribilis 的最大寿命记录。世代时间也没有在 AnAge 中给出。本页引用的来源没有给出野外 BTX 的确切节肢动物食源种类。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---

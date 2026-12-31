@@ -96,7 +96,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。
+- Tapia 等（2016）的题目和摘要都把实验材料写作 Ectocarpus sp.，没有写明是 Ectocarpus siliculosus。因此不能把该文结果直接限定为本种。来源：Tapia et al. 2016, Frontiers in Microbiology, doi:10.3389/fmicb.2016.00197。
 - 两个数字都保留：2010 年论文写作 214 Mbp，NCBI 组装为 200,168,972 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 主图是历史图版，不是现代照片。
 - TimeTree 的成对查询没有返回 Ectocarpus siliculosus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
