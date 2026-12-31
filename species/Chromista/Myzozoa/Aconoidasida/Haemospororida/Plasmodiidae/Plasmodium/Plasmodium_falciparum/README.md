@@ -205,7 +205,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
       "value": 23292622,
       "unit": "bp",
       "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000002765.6`，组装级别为 Complete Genome，总长 23,292,622 bp，14 条染色体，记录名称指向菌株 3D7。[S4] 2002 年论文写的核基因组是 23 Mb、14 条染色体。[S1]",
-      "source_id": "S3"
+      "source_id": "S4"
     },
     "chromosome_number": "14",
     "ploidy": "[待确认]",
@@ -213,7 +213,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

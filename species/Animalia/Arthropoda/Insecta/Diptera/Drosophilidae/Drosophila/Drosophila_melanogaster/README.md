@@ -208,7 +208,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001215.4`，Chromosome 级别�
       "value": 143706478,
       "unit": "bp",
       "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]",
-      "source_id": "S3"
+      "source_id": "S4"
     },
     "chromosome_number": "7",
     "ploidy": "[待确认]",
@@ -216,7 +216,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001215.4`，Chromosome 级别�
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7227/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

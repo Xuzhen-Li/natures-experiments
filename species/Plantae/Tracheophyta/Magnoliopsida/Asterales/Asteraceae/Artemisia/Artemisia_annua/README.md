@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `637444`），叶节点不带年
 
 一年生草本。青蒿素合成受 AaSnRK2.6 和转录因子 AaORA 调控。[S1]
 
-NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。
+NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。
+NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。
 
 ### 2. 已阐明的核心分子机制
 
@@ -205,16 +205,16 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
       "status": "measured",
       "value": 1793396406,
       "unit": "bp",
-      "note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。",
-      "source_id": "S3"
+      "note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。",
+      "source_id": "S2"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。",
+    "sequencing_note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35608/dataset_report",
     "sources": [
-      "S3"
+      "S2"
     ]
   },
   "experimental_tractability": {

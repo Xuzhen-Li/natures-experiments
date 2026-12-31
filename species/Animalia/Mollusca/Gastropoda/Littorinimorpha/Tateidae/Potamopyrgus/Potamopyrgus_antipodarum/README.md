@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `1096310`），叶节点不带�
 
 小型淡水螺，有鳃和厣。有性类型和无性类型可以共存。[S1]
 
-Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。
+Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。
+Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。
 
 ### 2. 已阐明的核心分子机制
 
@@ -205,12 +205,12 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
       "status": "measured",
       "value": 992749941,
       "unit": "bp",
-      "note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。",
+      "note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。",
       "source_id": "S3"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
-    "sequencing_note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。",
+    "sequencing_note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145637/dataset_report",
     "sources": [

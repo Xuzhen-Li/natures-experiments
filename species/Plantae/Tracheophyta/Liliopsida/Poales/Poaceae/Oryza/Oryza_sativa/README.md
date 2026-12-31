@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `709894`），叶节点不带年
 
 单子叶禾本科植物。花序由小穗组成。[S3]
 
-2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。
+2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。[S4]两个数字口径不同，不能互相替换。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。
+2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。[S4]两个数字口径不同，不能互相替换。
 
 ### 2. 已阐明的核心分子机制
 
@@ -206,16 +206,16 @@ graph LR
       "status": "measured",
       "value": 385710679,
       "unit": "bp",
-      "note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。",
-      "source_id": "S3"
+      "note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。[S4]两个数字口径不同，不能互相替换。",
+      "source_id": "S4"
     },
     "chromosome_number": "12",
     "ploidy": "[待确认]",
-    "sequencing_note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。",
+    "sequencing_note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。[S4]两个数字口径不同，不能互相替换。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4530/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

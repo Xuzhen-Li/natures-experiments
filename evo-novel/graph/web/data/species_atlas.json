@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:57:02Z",
+  "generated_at": "2026-12-31T21:57:48Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 159,
   "species": [
@@ -15326,7 +15326,7 @@
           "value": 143706478,
           "unit": "bp",
           "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]",
-          "source_id": "S3"
+          "source_id": "S4"
         },
         "chromosome_number": "7",
         "ploidy": "[待确认]",
@@ -15334,7 +15334,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7227/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -17056,7 +17056,7 @@
           "value": 140258035,
           "unit": "bp",
           "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_018327825.1`，组装级别为 Chromosome，总长 140,258,035 bp，14 条染色体。[S4] 2002 年论文给出的是约 16,000 个蛋白编码基因，摘要没有给出基因组总长。",
-          "source_id": "S3"
+          "source_id": "S4"
         },
         "chromosome_number": "14",
         "ploidy": "[待确认]",
@@ -17064,7 +17064,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7719/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -18357,7 +18357,7 @@
           "value": 269873207,
           "unit": "bp",
           "note": "NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级别为 Chromosome，总长 269,873,207 bp，15 条染色体。[S4] 2007 年论文是基因组草图分析，本轮没有从摘要中摘出可与该组装直接对照的总长。",
-          "source_id": "S3"
+          "source_id": "S4"
         },
         "chromosome_number": "15",
         "ploidy": "[待确认]",
@@ -18365,7 +18365,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45351/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -19683,12 +19683,12 @@
           "status": "measured",
           "value": 1209481808,
           "unit": "bp",
-          "note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。",
+          "note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。",
           "source_id": "S3"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
-        "sequencing_note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。",
+        "sequencing_note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/31192/dataset_report",
         "sources": [
@@ -21180,12 +21180,12 @@
           "status": "measured",
           "value": 992749941,
           "unit": "bp",
-          "note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。",
+          "note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。",
           "source_id": "S3"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
-        "sequencing_note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。两者并列保留。",
+        "sequencing_note": "Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145637/dataset_report",
         "sources": [
@@ -30219,7 +30219,7 @@
           "value": 23292622,
           "unit": "bp",
           "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000002765.6`，组装级别为 Complete Genome，总长 23,292,622 bp，14 条染色体，记录名称指向菌株 3D7。[S4] 2002 年论文写的核基因组是 23 Mb、14 条染色体。[S1]",
-          "source_id": "S3"
+          "source_id": "S4"
         },
         "chromosome_number": "14",
         "ploidy": "[待确认]",
@@ -30227,7 +30227,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -32439,16 +32439,16 @@
           "status": "measured",
           "value": 34718894,
           "unit": "bp",
-          "note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。",
-          "source_id": "S3"
+          "note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。[S4]Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。[S2]",
+          "source_id": "S4"
         },
         "chromosome_number": "7",
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。",
+        "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。[S4]Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。[S2]",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2587412/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -36056,7 +36056,7 @@
           "value": 137684403,
           "unit": "bp",
           "note": "NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。",
-          "source_id": "S3"
+          "source_id": "S4"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
@@ -36064,7 +36064,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3067/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -37399,16 +37399,16 @@
           "status": "measured",
           "value": 385710679,
           "unit": "bp",
-          "note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。",
-          "source_id": "S3"
+          "note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。[S4]两个数字口径不同，不能互相替换。",
+          "source_id": "S4"
         },
         "chromosome_number": "12",
         "ploidy": "[待确认]",
-        "sequencing_note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。",
+        "sequencing_note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。[S4]两个数字口径不同，不能互相替换。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4530/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -37824,16 +37824,16 @@
           "status": "measured",
           "value": 1793396406,
           "unit": "bp",
-          "note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。",
-          "source_id": "S3"
+          "note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。",
+          "source_id": "S2"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。该记录没有给出染色体数。",
+        "sequencing_note": "NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35608/dataset_report",
         "sources": [
-          "S3"
+          "S2"
         ]
       },
       "experimental_tractability": {
@@ -38036,7 +38036,7 @@
           "value": 119146348,
           "unit": "bp",
           "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级别为 Chromosome，总长 119,146,348 bp，5 条染色体。[S4] 2000 年论文估计基因组为 125 Mb，测序覆盖其中 115.4 Mb。[S1] 两个数字口径不同，不能互相替换。",
-          "source_id": "S3"
+          "source_id": "S4"
         },
         "chromosome_number": "5",
         "ploidy": "[待确认]",
@@ -38044,7 +38044,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3702/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
@@ -39097,7 +39097,7 @@
           "value": 4794733,
           "unit": "bp",
           "note": "NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级别为 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于通常的蕨类核基因组，它是否代表完整核基因组标 `[待确认]`。本页不把它写成核基因组大小。",
-          "source_id": "S3"
+          "source_id": "S2"
         },
         "chromosome_number": "[待确认]",
         "ploidy": "[待确认]",
@@ -39105,7 +39105,7 @@
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/84609/dataset_report",
         "sources": [
-          "S3"
+          "S2"
         ]
       },
       "experimental_tractability": {
@@ -39728,16 +39728,16 @@
           "status": "measured",
           "value": 55440309,
           "unit": "bp",
-          "note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
-          "source_id": "S3"
+          "note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。[S4]组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
+          "source_id": "S4"
         },
         "chromosome_number": null,
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
+        "sequencing_note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。[S4]组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/946362/dataset_report",
         "sources": [
-          "S3"
+          "S4"
         ]
       },
       "experimental_tractability": {
