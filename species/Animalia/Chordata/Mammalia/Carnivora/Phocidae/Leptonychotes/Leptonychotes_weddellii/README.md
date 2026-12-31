@@ -29,6 +29,14 @@
 
 ---
 
+## 已核验配图
+
+![韦德尔氏海豹与绵羊脑和肝脏的基因表达及脂质含量](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC8854659.jpg)
+
+韦德尔氏海豹与绵羊脑和肝脏的基因表达及脂质含量。Noh HJ, et al. (2022). The Antarctic Weddell seal genome reveals evidence of selection on cardiovascular phenotype and lipid handling. Communications biology, Fig. 4. [doi:10.1038/s42003-022-03089-2](https://doi.org/10.1038/s42003-022-03089-2) ([PMC8854659](https://pmc.ncbi.nlm.nih.gov/articles/PMC8854659/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 把脾脏当成氧气背包的南极深潜者
 
 韦德尔氏海豹栖息在南极海冰边缘，是典型的深潜哺乳动物。它圆头短吻、被毛灰白斑驳，能够在冰层之下长时间屏息。对多数陆生哺乳动物而言，脾脏首要承担滤血与免疫职能；而在韦德尔氏海豹体内，它还是一座随时可以开闸的红细胞仓库。1986 年的潜水生理学研究注意到，这种海豹尸检时的脾脏重量占到体重的 `0.89%`，作者推测潜水反射中的交感神经输出延伸「**可能导致韦德尔氏海豹非常巨大的脾脏发生深刻收缩**」，同时也坦陈「**我们没有直接证据**」。[S1] 十年后的 1996 年，同一方向的研究给出了更明确的量化估算：安静状态下，海豹体内约有 `20.1` 升红细胞处于扣押状态，推测储存于脾脏之中，待注射肾上腺素或潜水时再集中释放入血。[S2]
@@ -145,6 +153,7 @@ graph LR
 
 - 主图：[File:Fish8743_(27968121936).jpg](https://commons.wikimedia.org/wiki/File:Fish8743_(27968121936).jpg)，NOAA Photo Library；文件描述摄影师 Amy Van Cise，许可协议：Public domain（公有领域）。
 - 冰面生态：[File:2024_Leptonychotes_weddellii_-_Weddellrobbe_-_by_2eight_-_9SC3673.jpg](https://commons.wikimedia.org/wiki/File:2024_Leptonychotes_weddellii_-_Weddellrobbe_-_by_2eight_-_9SC3673.jpg)，摄影：Stefan Brending (2eight)，许可协议：[CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)。
+- 论文配图：Noh HJ, et al. (2022). [The Antarctic Weddell seal genome reveals evidence of selection on cardiovascular phenotype and lipid handling](https://doi.org/10.1038/s42003-022-03089-2), Fig. 4. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

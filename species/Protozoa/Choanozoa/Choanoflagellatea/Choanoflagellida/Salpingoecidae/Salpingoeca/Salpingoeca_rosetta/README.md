@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![玫瑰领鞭毛虫作为多细胞性起源的研究模型](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC7314544.jpg)
+
+玫瑰领鞭毛虫作为多细胞性起源的研究模型。Booth DS, et al. (2020). Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta. eLife, Fig. 1. [doi:10.7554/elife.56193](https://doi.org/10.7554/elife.56193) ([PMC7314544](https://pmc.ncbi.nlm.nih.gov/articles/PMC7314544/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 从单体到玫瑰花结，以及细菌发出的发育信号
 
 玫瑰领鞭毛虫（*Salpingoeca rosetta*）是领鞭毛虫。Dayel 等（2011）指出，领鞭毛虫是动物现存最近的亲戚，拿它们跟动物比，能摸清动物祖先细胞生物学的底子。[S1]
@@ -108,6 +116,7 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
 ### 图片版权与署名
 
 - 主图：[File:Salpingoeca_rosetta_Colonia_roseta.jpg](https://commons.wikimedia.org/wiki/File:Salpingoeca_rosetta_Colonia_roseta.jpg)。Salpingoeca rosetta 培养物中的不同细胞形态，包括玫瑰花结状群体。作者：Mark J. Dayel、Rosanna A. Alegado、Stephen R. Fairclough 等，许可协议：CC BY 4.0。
+- 论文配图：Booth DS, et al. (2020). [Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta](https://doi.org/10.7554/elife.56193), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

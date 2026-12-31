@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![澳洲棘蜥鳞片之间的毛细通道](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC5627102.jpg)
+
+澳洲棘蜥鳞片之间的毛细通道。Comanns P, et al. (2017). Adsorption and movement of water by skin of the Australian thorny devil (Agamidae: Moloch horridus). Royal Society open science, Fig. 2. [doi:10.1098/rsos.170591](https://doi.org/10.1098/rsos.170591) ([PMC5627102](https://pmc.ncbi.nlm.nih.gov/articles/PMC5627102/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 穿在身上的毛细集水网
 
 在澳洲内陆炽热的沙地上，澳洲棘蜥顶着满身尖刺，四肢短小、身躯宽扁，迈出的每一步都格外迟缓。它专一以蚂蚁为食，高度特化的口舌结构能够高速舔食细小的猎物，但这种取食特化也附带了明显的局限：它几乎无法像普通蜥蜴那样直接低头饮水。
@@ -179,6 +187,8 @@ flowchart LR
 |------|--------|--------|----------|----------------|
 | 封面全身 | [Thornydevil.jpg](https://commons.wikimedia.org/wiki/File:Thornydevil.jpg) | Bäras | CC BY-SA 3.0 | [960px](https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Thornydevil.jpg/960px-Thornydevil.jpg) |
 | 生境实拍 | [Thorny Devil, Newhaven Wildlife Sanctuary.jpg](https://commons.wikimedia.org/wiki/File:Thorny_Devil,_Newhaven_Wildlife_Sanctuary.jpg) | B 897 | CC0 | [960px](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Thorny_Devil%2C_Newhaven_Wildlife_Sanctuary.jpg/960px-Thorny_Devil%2C_Newhaven_Wildlife_Sanctuary.jpg) |
+
+- 论文配图：Comanns P, et al. (2017). [Adsorption and movement of water by skin of the Australian thorny devil (Agamidae: Moloch horridus)](https://doi.org/10.1098/rsos.170591), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

@@ -24,6 +24,14 @@ Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种
 
 ---
 
+## 已核验配图
+
+![Adineta vaga 不同个体之间的遗传交换](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC7749112.jpg)
+
+Adineta vaga 不同个体之间的遗传交换。Vakhrusheva OA, et al. (2020). Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga. Nature communications, Fig. 5. [doi:10.1038/s41467-020-19614-y](https://doi.org/10.1038/s41467-020-19614-y) ([PMC7749112](https://pmc.ncbi.nlm.nih.gov/articles/PMC7749112/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 长期无性，以及与减数分裂不相容的基因组
 
 Flot 等（2013）指出，丢掉有性生殖通常被当成后生动物的死胡同，可蛭态轮虫好像已经无性繁殖了几百万年。这种小动物里从未见过雄性生殖器官，也没有减数分裂。卵母细胞靠有丝分裂长出来，染色体不减半，也看不出配对迹象。不过现有证据还排不除罕见、隐蔽的有性生殖。[S1]
@@ -100,6 +108,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 ### 图片版权与署名
 
 - 主图：Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
+- 论文配图：Vakhrusheva OA, et al. (2020). [Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga](https://doi.org/10.1038/s41467-020-19614-y), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![蚤状溞细胞色素 P450 基因的分类](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC2678163.jpg)
+
+蚤状溞细胞色素 P450 基因的分类。Baldwin WS, et al. (2009). The cytochrome P450 (CYP) gene superfamily in Daphnia pulex. BMC genomics, Fig. 1. [doi:10.1186/1471-2164-10-169](https://doi.org/10.1186/1471-2164-10-169) ([PMC2678163](https://pmc.ncbi.nlm.nih.gov/articles/PMC2678163/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 不大的基因组，很多基因，以及对环境的响应
 
 Colbourne 等（2011）发了微型甲壳动物 *Daphnia pulex* 的基因组草案。基因组才 200 Mb，却带至少 30,907 个基因。基因多是基因重复率高造成的，还拼出串联基因簇。[S1]
@@ -104,6 +112,7 @@ graph LR
 ### 图片版权与署名
 
 - 主图：[File:Daphnia_pulex_(YPM_IZ_049674).jpeg](https://commons.wikimedia.org/wiki/File:Daphnia_pulex_(YPM_IZ_049674).jpeg)。蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+- 论文配图：Baldwin WS, et al. (2009). [The cytochrome P450 (CYP) gene superfamily in Daphnia pulex](https://doi.org/10.1186/1471-2164-10-169), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 

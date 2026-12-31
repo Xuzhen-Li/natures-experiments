@@ -26,6 +26,14 @@
 
 ---
 
+## 已核验配图
+
+![阿拉伯半岛白骨壤的地理分布与适应性变异](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC8022769.jpg)
+
+阿拉伯半岛白骨壤的地理分布与适应性变异。Friis G, et al. (2021). A high-quality genome assembly and annotation of the gray mangrove, Avicennia marina. G3 (Bethesda, Md.), Fig. 1. [doi:10.1093/g3journal/jkaa025](https://doi.org/10.1093/g3journal/jkaa025) ([PMC8022769](https://pmc.ncbi.nlm.nih.gov/articles/PMC8022769/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 站在海水里把盐「汗」出来的海岸树
 
 对绝大多数陆生开花植物而言，海水浇灌几乎意味着立刻枯死：高浓度钠离子会迅速抽走细胞水分，并破坏光合系统。但分布横跨印度洋至西太平洋海岸、从干热少雨的阿拉伯湾一路延伸到南半球温带滩涂的**白骨壤**，却能在高盐潮间带稳定成林。退潮之后，淤泥里会露出一排排密集的呼吸根用于通气；凑近观察叶片上表皮，指尖常能摸到一层细密发亮的盐粒。
@@ -122,6 +130,7 @@ flowchart LR
 
 - 主图：[File:Mature_mangrove_tree_(Avicennia_marina)_at_edge_of_Lake_Be_Malae.jpg](https://commons.wikimedia.org/wiki/File:Mature_mangrove_tree_(Avicennia_marina)_at_edge_of_Lake_Be_Malae.jpg)，摄影：Colin Trainor，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)。
 - 枝叶特写：[File:Avicennia_marina_kz17.jpg](https://commons.wikimedia.org/wiki/File:Avicennia_marina_kz17.jpg)，摄影：Krzysztof Ziarnek, Kenraiz，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。
+- 论文配图：Friis G, et al. (2021). [A high-quality genome assembly and annotation of the gray mangrove, Avicennia marina](https://doi.org/10.1093/g3journal/jkaa025), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

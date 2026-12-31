@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![羊驼染色体级基因组的特征](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC6598621.jpg)
+
+羊驼染色体级基因组的特征。Richardson MF, et al. (2019). Chromosome-Level Alpaca Reference Genome VicPac3.1 Improves Genomic Insight Into the Biology of New World Camelids. Frontiers in genetics, Fig. 2. [doi:10.3389/fgene.2019.00586](https://doi.org/10.3389/fgene.2019.00586) ([PMC6598621](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598621/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 同一条 IgH 座位做出有轻链和没轻链的抗体，并与护士鲨单域受体相遇
 
 羊驼是南美骆驼科的家养动物。在免疫学与抗体工程的视野里，它代表了一种跳出常规框架的分子结构：典型抗体需要重链与轻链配对才能搭出抗原结合面，骆驼科动物却能额外分泌完全缺乏轻链的重链抗体。追溯这段发现史时，实验物种必须区分清楚。1993 年，Hamers-Casterman 等人在单峰驼 *Camelus dromedarius*（OTT `510752`）的血清中，检出大量相对分子质量约 100 kDa 的 IgG 样分子；它们仅由两条重链组成同源二聚体，不含轻链，却依然维持着丰富的抗原结合库。作者在文中指出，这类重链 IgG 是整个骆驼科的共同特征，但该项开创性发现的原始实验对象是单峰驼，不能误记为首次在羊驼血清中检出。[S1]
@@ -161,6 +169,7 @@ graph LR
 
 - 主图：[File:20191229_alpaca.jpg](https://commons.wikimedia.org/wiki/File:20191229_alpaca.jpg)，摄影：Gouwenaar，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 配图：[File:A_friendly_alpaca_-_geograph.org.uk_-_5449866.jpg](https://commons.wikimedia.org/wiki/File:A_friendly_alpaca_-_geograph.org.uk_-_5449866.jpg)，摄影：Marathon，许可协议：[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)。
+- 论文配图：Richardson MF, et al. (2019). [Chromosome-Level Alpaca Reference Genome VicPac3.1 Improves Genomic Insight Into the Biology of New World Camelids](https://doi.org/10.3389/fgene.2019.00586), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![丝盘虫分泌细胞中的神经肽样分子表达](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC5612019.jpg)
+
+丝盘虫分泌细胞中的神经肽样分子表达。Senatore A, et al. (2017). Neuropeptidergic integration of behavior in Trichoplax adhaerens, an animal without synapses. The Journal of experimental biology, Fig. 4. [doi:10.1242/jeb.162396](https://doi.org/10.1242/jeb.162396) ([PMC5612019](https://pmc.ncbi.nlm.nih.gov/articles/PMC5612019/)). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 简单的身体，并不简单的基因组
 
 丝盘虫（*Trichoplax adhaerens*）属于扁盘动物。Srivastava 等（2008）说，扁盘动物或许是结构最简单的自由生活动物，可能算一种原始的后生动物形态，但人们对它的生物学还知道得少。[S1]
@@ -108,6 +116,7 @@ graph LR
 ### 图片版权与署名
 
 - 主图：[File:EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg](https://commons.wikimedia.org/wiki/File:EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg)。Trichoplax adhaerens 的历史插图，不是现代活体照片。依据 F. E. Schultze 1891 年的图。许可协议：公有领域。
+- 论文配图：Senatore A, et al. (2017). [Neuropeptidergic integration of behavior in Trichoplax adhaerens, an animal without synapses](https://doi.org/10.1242/jeb.162396), Fig. 4. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
 
 ---
 

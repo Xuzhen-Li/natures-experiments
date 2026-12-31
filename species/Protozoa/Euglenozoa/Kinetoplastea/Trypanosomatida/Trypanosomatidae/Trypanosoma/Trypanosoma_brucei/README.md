@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![脂肪组织中不同形态的布氏锥虫](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC4906371.jpg)
+
+脂肪组织中不同形态的布氏锥虫。Trindade S, et al. (2016). Trypanosoma brucei Parasites Occupy and Functionally Adapt to the Adipose Tissue in Mice. Cell host & microbe, Fig. 4. [doi:10.1016/j.chom.2016.05.002](https://doi.org/10.1016/j.chom.2016.05.002) ([PMC4906371](https://pmc.ncbi.nlm.nih.gov/articles/PMC4906371/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · RNA 编辑，以及亚端粒区的表面抗原基因库
 
 布氏锥虫（*Trypanosoma brucei*）是非洲锥虫。Benne 等（1986）盯上它线粒体里的细胞色素氧化酶亚基 II（*coxII*）基因，发现在第 170 位氨基酸那儿有个移码。这个基因在好几种锥虫里都高度保守，说明多半仍有功能。[S1]
@@ -102,6 +110,7 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
 ### 图片版权与署名
 
 - 主图：[File:11820 lores.jpg](https://commons.wikimedia.org/wiki/File:11820_lores.jpg)。吉姆萨染色血涂片中的 Trypanosoma brucei。文件说明写出了种名。摄影：Blaine Mathison，许可协议：公有领域。
+- 论文配图：Trindade S, et al. (2016). [Trypanosoma brucei Parasites Occupy and Functionally Adapt to the Adipose Tissue in Mice](https://doi.org/10.1016/j.chom.2016.05.002), Fig. 4. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

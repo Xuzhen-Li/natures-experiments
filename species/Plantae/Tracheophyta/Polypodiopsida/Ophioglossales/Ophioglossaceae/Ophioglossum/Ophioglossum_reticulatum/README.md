@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![（A）成熟的网脉瓶尔小草及其孢子穗；（B）表面消毒组织上长出的细菌菌落](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC6604999.jpg)
+
+（A）成熟的网脉瓶尔小草及其孢子穗；（B）表面消毒组织上长出的细菌菌落。Mukherjee A, et al. (2017). Endophytic bacteria with plant growth promoting abilities from Ophioglossum reticulatum L. AIMS microbiology, Fig. 1. [doi:10.3934/microbiol.2017.3.596](https://doi.org/10.3934/microbiol.2017.3.596) ([PMC6604999](https://pmc.ncbi.nlm.nih.gov/articles/PMC6604999/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 巴掌小草的细胞核里，装着地球最拥挤的染色体库
 
 在热带与亚热带潮湿的草坡或林下腐殖土里，**网脉瓶尔小草（*Ophioglossum reticulatum*）**很容易被人一脚踩过。它通常只有几厘米到十几厘米高，外形极其简朴：地上只长出一片带着细密网状叶脉的心形绿叶，叶柄基部竖起一根细长的孢子穗，形似吐信的蛇舌，瓶尔小草科的英文俗名 adder's-tongue fern 正是由此而来。可一旦把它的分生组织放到显微镜下，反差便立刻显现出来。人类体细胞只有 46 条染色体，这株不起眼的小蕨细胞核里却密密麻麻排着上千条染色体。经典细胞学计数已达到 `2n = 1,260` 至 `1,440`，近年群体遗传学文献还记录过 `2n = 1,520` 的极端多倍体细胞型，稳居已知真核生物染色体数目的首位。
@@ -135,6 +143,7 @@ graph LR
 
 - 主图：[File:Ophioglossum_reticulatum_1.jpg](https://commons.wikimedia.org/wiki/File:Ophioglossum_reticulatum_1.jpg)，摄影：Andrés González，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 单叶生态图：[File:Ophioglossum_reticulatum-fern-yercaud-salem-India.JPG](https://commons.wikimedia.org/wiki/File:Ophioglossum_reticulatum-fern-yercaud-salem-India.JPG)，摄影：Yercaud-elango，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文配图：Mukherjee A, et al. (2017). [Endophytic bacteria with plant growth promoting abilities from Ophioglossum reticulatum L](https://doi.org/10.3934/microbiol.2017.3.596), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

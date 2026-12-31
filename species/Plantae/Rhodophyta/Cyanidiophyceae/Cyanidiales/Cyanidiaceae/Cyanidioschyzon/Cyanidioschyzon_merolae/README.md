@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![温泉红藻完整基因组的整体结构](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC1955436.jpg)
+
+温泉红藻完整基因组的整体结构。Nozaki H, et al. (2007). A 100%-complete sequence reveals unusually simple genomic features in the hot-spring red alga Cyanidioschyzon merolae. BMC biology, Fig. 1. [doi:10.1186/1741-7007-5-28](https://doi.org/10.1186/1741-7007-5-28) ([PMC1955436](https://pmc.ncbi.nlm.nih.gov/articles/PMC1955436/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 一个很小的红藻基因组
 
 Matsuzaki 等（2004）发了单细胞红藻 *Cyanidioschyzon merolae* 10D 的基因组，把它叫作第一个完整的藻类基因组。序列长 16,520,305 bp，排在 20 条染色体上。作者找到 5,331 个基因，至少 86.3% 有表达。[S1]
@@ -103,6 +111,7 @@ graph LR
 ### 图片版权与署名
 
 - 主图：[File:Cyanidioschyzon_merolae_10D.jpg](https://commons.wikimedia.org/wiki/File:Cyanidioschyzon_merolae_10D.jpg)。Cyanidioschyzon merolae 10D，有丝分裂期。显微镜：Olympus BX51。作者：NEON，许可协议：CC BY-SA 3.0。
+- 论文配图：Nozaki H, et al. (2007). [A 100%-complete sequence reveals unusually simple genomic features in the hot-spring red alga Cyanidioschyzon merolae](https://doi.org/10.1186/1741-7007-5-28), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 

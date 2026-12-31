@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![布拉克须霉孢囊梗的发育阶段](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC4844331.jpg)
+
+布拉克须霉孢囊梗的发育阶段。Ortega JK, et al. (2015). Cell Wall Loosening in the Fungus, Phycomyces blakesleeanus. Plants (Basel, Switzerland), Fig. 1. [doi:10.3390/plants4010063](https://doi.org/10.3390/plants4010063) ([PMC4844331](https://pmc.ncbi.nlm.nih.gov/articles/PMC4844331/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 单细胞子实体怎样感受光
 
 Corrochano 等（2016）说，*Phycomyces blakesleeanus* 的子实体是单个细胞，能回应光等环境线索，但当时还不清楚怎么运作。搞清这些反应，能帮人看单个真核细胞怎么接信号。[S1]
@@ -105,6 +113,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 ### 图片版权与署名
 
 - 主图：[File:Phycomyces blakesleeanus1.jpg](https://commons.wikimedia.org/wiki/File:Phycomyces_blakesleeanus1.jpg)。Phycomyces blakesleeanus 的有丝分裂孢子囊。文件说明写出了种名。摄影：Nhu Nguyen，许可协议：CC BY-SA 3.0。
+- 论文配图：Ortega JK, et al. (2015). [Cell Wall Loosening in the Fungus, Phycomyces blakesleeanus](https://doi.org/10.3390/plants4010063), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

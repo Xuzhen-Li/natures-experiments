@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![蒲氏盲鳗及其基因组特征](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC10927551.jpg)
+
+蒲氏盲鳗及其基因组特征。Yu D, et al. (2024). Hagfish genome elucidates vertebrate whole-genome duplication events and their evolutionary consequences. Nature ecology & evolution, Fig. 1. [doi:10.1038/s41559-023-02299-z](https://doi.org/10.1038/s41559-023-02299-z) ([PMC10927551](https://pmc.ncbi.nlm.nih.gov/articles/PMC10927551/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 无颌、用 VLR，肠道造血巢不宜叫原始脾
 
 蒲氏盲鳗又称近岸盲鳗（Inshore hagfish），隶属于现存无颌脊椎动物圆口类的盲鳗一支，在本地数据库中对应的 IUCN 评估等级为近危（`NT`）。它与海七鳃鳗分别代表圆口类的两大分支，共同构成无颌脊椎动物借助可变淋巴细胞受体（VLR）演化出平行适应性免疫的两个现生锚点。
@@ -150,6 +158,7 @@ graph LR
 
 - 主图（同属替补）：[File:Eptatretus stoutii.jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_stoutii.jpg)，实际物种 *Eptatretus stoutii*，摄影：Linda Snook, NOAA / CBNMS，许可协议：Public domain。
 - 配图（同属替补）：[File:Eptatretus okinoseanus (Takeshima aquarium).jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_okinoseanus_(Takeshima_aquarium).jpg)，实际物种 *Eptatretus okinoseanus*，摄影：雪野滾滾，许可协议：[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)。
+- 论文配图：Yu D, et al. (2024). [Hagfish genome elucidates vertebrate whole-genome duplication events and their evolutionary consequences](https://doi.org/10.1038/s41559-023-02299-z), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

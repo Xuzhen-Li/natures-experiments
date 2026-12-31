@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![银杏长末端重复反转录转座子的演化](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC5118899.jpg)
+
+银杏长末端重复反转录转座子的演化。Guan R, et al. (2016). Draft genome of the living fossil Ginkgo biloba. GigaScience, Fig. 2. [doi:10.1186/s13742-016-0154-1](https://doi.org/10.1186/s13742-016-0154-1) ([PMC5118899](https://pmc.ncbi.nlm.nih.gov/articles/PMC5118899/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 很大的基因组，以及仍然带鞭毛的精子
 
 银杏（*Ginkgo biloba*）是裸子植物。Liu 等（2021）提到，裸子植物基因组大、重复序列多，此前缺高质量参考基因组。他们拼出了接近完整的版本，大小 9.87 Gb，contig N50 为 1.58 Mb，scaffold N50 为 775 Mb。[S1]
@@ -104,6 +112,7 @@ graph LR
 ### 图片版权与署名
 
 - 主图：[File:20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg](https://commons.wikimedia.org/wiki/File:20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg)。银杏（Ginkgo biloba），波兰卡托维兹 Panewniki 方济各会修道院花园。摄影：Abraham，许可协议：CC BY 4.0。
+- 论文配图：Guan R, et al. (2016). [Draft genome of the living fossil Ginkgo biloba](https://doi.org/10.1186/s13742-016-0154-1), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
