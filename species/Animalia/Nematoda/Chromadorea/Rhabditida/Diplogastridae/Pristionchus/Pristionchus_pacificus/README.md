@@ -3,7 +3,7 @@
 # *Pristionchus pacificus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`197875` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`54126` · **GBIF**：[`7026027`](https://www.gbif.org/species/7026027)  
-**遗传学问题标签**：`次生代谢`
+**遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
 > Pristionchus pacificus 是一种与甲虫相伴生活的线虫，常用于研究环境怎样影响发育。[S1][S2]
@@ -183,7 +183,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_000180635.4`，记录名为 Prist
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "secondary_metabolism"
+        "development_reproduction"
       ]
     }
   ],
@@ -280,12 +280,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_000180635.4`，记录名为 Prist
       "negative_ott": 395048,
       "convergent_ott": 101220,
       "problem_tags": [
-        "secondary_metabolism"
+        "development_reproduction"
       ]
     }
   ],
   "problem_tags": [
-    "secondary_metabolism"
+    "development_reproduction"
   ],
   "sources": [
     {

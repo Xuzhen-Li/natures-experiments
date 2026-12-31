@@ -17,7 +17,7 @@
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 18 大门类 76 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata`、纽形动物门 `Nemertea`和曳鳃动物门 `Priapulida`）、植物界 27 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 16 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 15 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 161 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 18 大门类 76 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata`、纽形动物门 `Nemertea`和曳鳃动物门 `Priapulida`）、植物界 27 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 16 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 15 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 161 个代表科，覆盖全部 20 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -1010,7 +1010,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Stentor_coeruleus_1.JPG/960px-Stentor_coeruleus_1.JPG" alt="Stentor coeruleus" width="100%" />
-      <p><strong>Stentor coeruleus <em>Stentor coeruleus</em></strong> · <code>Heterotrichea · Stentoridae</code> · <code>已解经典</code></p>
+      <p><strong><em>Stentor coeruleus</em></strong> · <code>Heterotrichea · Stentoridae</code> · <code>已解经典</code></p>
       <p>单个细胞长约 1 毫米；切除大部分后仍能按比例再生。</p>
       <p><a href="species/Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=stentor-coeruleus">在生命树中定位 ↗</a></p>
     </td>
@@ -1024,13 +1024,13 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PlatynereisDumeriliiAtoke.tif/lossy-page1-960px-PlatynereisDumeriliiAtoke.tif.jpg" alt="Platynereis dumerilii" width="100%" />
-      <p><strong>Platynereis dumerilii <em>Platynereis dumerilii</em></strong> · <code>Polychaeta · Nereididae</code> · <code>已解经典</code></p>
+      <p><strong><em>Platynereis dumerilii</em></strong> · <code>Polychaeta · Nereididae</code> · <code>已解经典</code></p>
       <p>海洋多毛类；月相和进食状态共同调节性成熟。</p>
       <p><a href="species/Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=platynereis-dumerilii">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bat_starfish_%28Patiria_miniata%29_NOAA.jpg/960px-Bat_starfish_%28Patiria_miniata%29_NOAA.jpg" alt="Patiria miniata" width="100%" />
-      <p><strong>Patiria miniata <em>Patiria miniata</em></strong> · <code>Asteroidea · Asterinidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Patiria miniata</em></strong> · <code>Asteroidea · Asterinidae</code> · <code>已解经典</code></p>
       <p>幼虫可从切成两半的片段再生。</p>
       <p><a href="species/Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=patiria-miniata">在生命树中定位 ↗</a></p>
     </td>
@@ -1038,7 +1038,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Penicillium_rubens_%28type_specimen%29.png" alt="Penicillium rubens" width="100%" />
-      <p><strong>Penicillium rubens <em>Penicillium rubens</em></strong> · <code>Eurotiomycetes · Aspergillaceae</code> · <code>已解经典</code></p>
+      <p><strong><em>Penicillium rubens</em></strong> · <code>Eurotiomycetes · Aspergillaceae</code> · <code>已解经典</code></p>
       <p>生产青霉素的丝状真菌；旧文献常记为 P. chrysogenum。</p>
       <p><a href="species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=penicillium-rubens">在生命树中定位 ↗</a></p>
     </td>
@@ -1052,8 +1052,8 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Porphyra_umbilicalis_Helgoland.JPG/960px-Porphyra_umbilicalis_Helgoland.JPG" alt="Porphyra umbilicalis" width="100%" />
-      <p><strong>Porphyra umbilicalis <em>Porphyra umbilicalis</em></strong> · <code>Bangiophyceae · Bangiaceae</code> · <code>已解经典</code></p>
-      <p>高潮间带的多细胞红藻；细胞骨架动力蛋白很少。</p>
+      <p><strong><em>Porphyra umbilicalis</em></strong> · <code>Bangiophyceae · Bangiaceae</code> · <code>已解经典</code></p>
+      <p>高潮间带的多细胞红藻；细胞骨架运动蛋白很少。</p>
       <p><a href="species/Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=porphyra-umbilicalis">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
@@ -1072,7 +1072,7 @@
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Geobacter_sulfurreducens.TIF/lossy-page1-960px-Geobacter_sulfurreducens.TIF.jpg" alt="Geobacter sulfurreducens" width="100%" />
-      <p><strong>Geobacter sulfurreducens <em>Geobacter sulfurreducens</em></strong> · <code>Desulfuromonadia · Geobacteraceae</code> · <code>已解经典</code></p>
+      <p><strong><em>Geobacter sulfurreducens</em></strong> · <code>Desulfuromonadia · Geobacteraceae</code> · <code>已解经典</code></p>
       <p>脱硫杆菌门；通过导电菌毛和细胞色素向细胞外传递电子。</p>
       <p><a href="species/Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=geobacter-sulfurreducens">在生命树中定位 ↗</a></p>
     </td>
@@ -1080,7 +1080,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/European_medicinal_leech_%28Hirudo_medicinalis%29_at_the_California_Academy_of_Sciences_01.jpg/960px-European_medicinal_leech_%28Hirudo_medicinalis%29_at_the_California_Academy_of_Sciences_01.jpg" alt="Hirudo medicinalis" width="100%" />
-      <p><strong>Hirudo medicinalis <em>Hirudo medicinalis</em></strong> · <code>Clitellata · Hirudinidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Hirudo medicinalis</em></strong> · <code>Clitellata · Hirudinidae</code> · <code>已解经典</code></p>
       <p>吸血环节动物；唾液中的水蛭素抑制凝血酶。</p>
       <p><a href="species/Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hirudo-medicinalis">在生命树中定位 ↗</a></p>
     </td>
@@ -1094,7 +1094,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Folsomia_candida_%288416640195%29.jpg/960px-Folsomia_candida_%288416640195%29.jpg" alt="Folsomia candida" width="100%" />
-      <p><strong>Folsomia candida <em>Folsomia candida</em></strong> · <code>Collembola · Isotomidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Folsomia candida</em></strong> · <code>Collembola · Isotomidae</code> · <code>已解经典</code></p>
       <p>土壤中的孤雌生殖跳虫；通过水平基因转移获得大量基因。</p>
       <p><a href="species/Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=folsomia-candida">在生命树中定位 ↗</a></p>
     </td>
@@ -1108,13 +1108,13 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Pristionchus_pacificus_g001_%282%29.jpg" alt="Pristionchus pacificus" width="100%" />
-      <p><strong>Pristionchus pacificus <em>Pristionchus pacificus</em></strong> · <code>Chromadorea · Diplogastridae</code> · <code>已解经典</code></p>
+      <p><strong><em>Pristionchus pacificus</em></strong> · <code>Chromadorea · Diplogastridae</code> · <code>已解经典</code></p>
       <p>线虫；口型受培养环境影响，可用于研究发育可塑性。</p>
       <p><a href="species/Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pristionchus-pacificus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Lichens_and_algae_%28explored%29_-_Flickr_-_hedera.baltica.jpg/960px-Lichens_and_algae_%28explored%29_-_Flickr_-_hedera.baltica.jpg" alt="Xanthoria parietina" width="100%" />
-      <p><strong>Xanthoria parietina <em>Xanthoria parietina</em></strong> · <code>Lecanoromycetes · Teloschistaceae</code> · <code>已解经典</code></p>
+      <p><strong><em>Xanthoria parietina</em></strong> · <code>Lecanoromycetes · Teloschistaceae</code> · <code>已解经典</code></p>
       <p>真菌与绿藻共生的地衣；色素保护光合系统。</p>
       <p><a href="species/Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=xanthoria-parietina">在生命树中定位 ↗</a></p>
     </td>
@@ -1128,7 +1128,7 @@
     </td>
     <td width="50%" valign="top">
       <img src="figures/verified_20270101_wave14d/PMC7062702_photo.jpg" alt="Hypsibius exemplaris" width="100%" />
-      <p><strong>Hypsibius exemplaris <em>Hypsibius exemplaris</em></strong> · <code>Eutardigrada · Hypsibiidae</code> · <code>新兴模型</code></p>
+      <p><strong><em>Hypsibius exemplaris</em></strong> · <code>Eutardigrada · Hypsibiidae</code> · <code>新兴模型</code></p>
       <p>缓步动物；身体透明，可用于观察脱水和复水过程。</p>
       <p><a href="species/Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hypsibius-exemplaris">在生命树中定位 ↗</a></p>
     </td>
@@ -1136,7 +1136,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Paramecia_tetraurelia.jpeg" alt="Paramecium tetraurelia" width="100%" />
-      <p><strong>Paramecium tetraurelia <em>Paramecium tetraurelia</em></strong> · <code>Oligohymenophorea · Parameciidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Paramecium tetraurelia</em></strong> · <code>Oligohymenophorea · Parameciidae</code> · <code>已解经典</code></p>
       <p>纤毛虫；多次全基因组复制，大核发育时大规模重排 DNA。</p>
       <p><a href="species/Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paramecium-tetraurelia">在生命树中定位 ↗</a></p>
     </td>
@@ -1150,7 +1150,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="figures/verified_20270101_wave14d/PMC6398422_photo.jpg" alt="Chlorobaculum tepidum" width="100%" />
-      <p><strong>Chlorobaculum tepidum <em>Chlorobaculum tepidum</em></strong> · <code>Chlorobia · Chlorobiaceae</code> · <code>已解经典</code></p>
+      <p><strong><em>Chlorobaculum tepidum</em></strong> · <code>Chlorobia · Chlorobiaceae</code> · <code>已解经典</code></p>
       <p>绿色硫细菌；进行不产氧光合作用并氧化硫化物。</p>
       <p><a href="species/Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chlorobaculum-tepidum">在生命树中定位 ↗</a></p>
     </td>
@@ -1158,13 +1158,13 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Adult_priapulid.jpg/960px-Adult_priapulid.jpg" alt="Priapulus caudatus" width="100%" />
-      <p><strong>Priapulus caudatus <em>Priapulus caudatus</em></strong> · <code>Priapulimorpha · Priapulidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Priapulus caudatus</em></strong> · <code>Priapulimorpha · Priapulidae</code> · <code>已解经典</code></p>
       <p>海底的曳鳃动物；用于比较蜕皮动物的消化道发育。</p>
       <p><a href="species/Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=priapulus-caudatus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Sycon_ciliatum_27364996.jpg/960px-Sycon_ciliatum_27364996.jpg" alt="Sycon ciliatum" width="100%" />
-      <p><strong>Sycon ciliatum <em>Sycon ciliatum</em></strong> · <code>Calcarea · Syconidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Sycon ciliatum</em></strong> · <code>Calcarea · Syconidae</code> · <code>已解经典</code></p>
       <p>钙质海绵；用于研究身体轴线和碳酸钙骨针的形成。</p>
       <p><a href="species/Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sycon-ciliatum">在生命树中定位 ↗</a></p>
     </td>
@@ -1172,7 +1172,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Lineus_longissimus_Grevelingen.jpg" alt="Lineus longissimus" width="100%" />
-      <p><strong>Lineus longissimus <em>Lineus longissimus</em></strong> · <code>Pilidiophora · Lineidae</code> · <code>已解经典</code></p>
+      <p><strong><em>Lineus longissimus</em></strong> · <code>Pilidiophora · Lineidae</code> · <code>已解经典</code></p>
       <p>纽形动物；表皮黏液含有作用于钠通道的毒素。</p>
       <p><a href="species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lineus-longissimus">在生命树中定位 ↗</a></p>
     </td>
@@ -1214,7 +1214,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Beroe_ovata_%28I0855%29_%2815311747649%29.jpg/960px-Beroe_ovata_%28I0855%29_%2815311747649%29.jpg" alt="Beroe ovata" width="100%" />
-      <p><strong>Beroe ovata <em>Beroe ovata</em></strong> · <code>Nuda · Beroidae</code> · <code>新兴模型</code></p>
+      <p><strong><em>Beroe ovata</em></strong> · <code>Nuda · Beroidae</code> · <code>新兴模型</code></p>
       <p>专门捕食其他栉水母的栉水母。</p>
       <p><a href="species/Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=beroe-ovata">在生命树中定位 ↗</a></p>
     </td>
@@ -1228,7 +1228,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg" alt="Bdellovibrio bacteriovorus" width="100%" />
-      <p><strong>Bdellovibrio bacteriovorus <em>Bdellovibrio bacteriovorus</em></strong> · <code>Bdellovibrionia · Bdellovibrionaceae</code> · <code>已解经典</code></p>
+      <p><strong><em>Bdellovibrio bacteriovorus</em></strong> · <code>Bdellovibrionia · Bdellovibrionaceae</code> · <code>已解经典</code></p>
       <p>捕食其他细菌的细菌。</p>
       <p><a href="species/Bacteria/Bdellovibrionota/Bdellovibrionia/Bdellovibrionales/Bdellovibrionaceae/Bdellovibrio/Bdellovibrio_bacteriovorus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bdellovibrio-bacteriovorus">在生命树中定位 ↗</a></p>
     </td>
@@ -1242,7 +1242,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Macrostomum_lignano.jpg/960px-Macrostomum_lignano.jpg" alt="Macrostomum lignano" width="100%" />
-      <p><strong>Macrostomum lignano <em>Macrostomum lignano</em></strong> · <code>Turbellaria · Macrostomidae</code> · <code>新兴模型</code></p>
+      <p><strong><em>Macrostomum lignano</em></strong> · <code>Turbellaria · Macrostomidae</code> · <code>新兴模型</code></p>
       <p>可再生的扁形动物；研究成体干细胞。</p>
       <p><a href="species/Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrostomum-lignano">在生命树中定位 ↗</a></p>
     </td>
@@ -2100,7 +2100,7 @@ species/
 
 每份档案都基于同一份资料组织为两层阅读结构。表层以平实的自然志交代生物现象与演化代价，方便普通读者直接阅读；深层则整理生活史基础数据、对照组、分子机制与一手文献，用于科研检索与课题调研。
 
-页面提供三个检索入口。读者可以沿着生命树查看物种间的亲缘关系，也可以拖动地质时间轴定位物种所处的地质年代，还可以从 19 个遗传学核心问题出发，反查自然界中演化出相应极端性状的物种。
+页面提供三个检索入口。读者可以沿着生命树查看物种间的亲缘关系，也可以拖动地质时间轴定位物种所处的地质年代，还可以从 20 个遗传学核心问题出发，反查自然界中演化出相应极端性状的物种。
 
 为便于判断研究进展，所有收录物种按成熟度分为三类。标注为 `已解经典` 的物种，其极端表型已有明确的比较基因组学或功能实验机制论文支持；标注为 `新兴模型` 的物种虽已具备基因组或转录组资源，但核心因果机制尚未完全明晰，或仍存在学术争议；标注为 `待解天然实验` 的物种则表型特征与天然对照清晰，而基因组与遗传学研究仍近乎空白，适合探索新的研究课题。
 

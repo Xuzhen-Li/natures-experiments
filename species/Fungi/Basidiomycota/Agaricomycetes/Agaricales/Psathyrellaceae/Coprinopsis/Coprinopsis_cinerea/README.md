@@ -3,7 +3,7 @@
 # 灰色拟鬼伞 · *Coprinopsis cinerea*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`737441` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`5346` · **GBIF**：[`5242754`](https://www.gbif.org/species/5242754)  
-**遗传学问题标签**：`基因组扩张`
+**遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
 > 灰色拟鬼伞是研究真菌多细胞发育的经典蘑菇，在成分明确的培养基上两周就能完成生命周期。[S1]
@@ -184,7 +184,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000182895.1`，记录名为 Copri
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "genome_expansion"
+        "development_reproduction"
       ]
     }
   ],
@@ -280,12 +280,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000182895.1`，记录名为 Copri
       "negative_ott": 8357,
       "convergent_ott": 356221,
       "problem_tags": [
-        "genome_expansion"
+        "development_reproduction"
       ]
     }
   ],
   "problem_tags": [
-    "genome_expansion"
+    "development_reproduction"
   ],
   "sources": [
     {

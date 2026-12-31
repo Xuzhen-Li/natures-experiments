@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T22:10:57Z",
+  "generated_at": "2026-12-31T22:18:28Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 165,
   "species": [
@@ -14393,7 +14393,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "sensory_extreme",
+            "development_reproduction",
             "regeneration"
           ]
         }
@@ -14492,13 +14492,13 @@
           "negative_ott": 954033,
           "convergent_ott": 505714,
           "problem_tags": [
-            "sensory_extreme",
+            "development_reproduction",
             "regeneration"
           ]
         }
       ],
       "problem_tags": [
-        "sensory_extreme",
+        "development_reproduction",
         "regeneration"
       ],
       "sources": [
@@ -21944,7 +21944,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "secondary_metabolism"
+            "development_reproduction"
           ]
         }
       ],
@@ -22042,12 +22042,12 @@
           "negative_ott": 395048,
           "convergent_ott": 101220,
           "problem_tags": [
-            "secondary_metabolism"
+            "development_reproduction"
           ]
         }
       ],
       "problem_tags": [
-        "secondary_metabolism"
+        "development_reproduction"
       ],
       "sources": [
         {
@@ -23820,7 +23820,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "appendage_innovation"
+            "development_reproduction"
           ]
         }
       ],
@@ -23924,12 +23924,12 @@
           "negative_ott": 707499,
           "convergent_ott": 1053060,
           "problem_tags": [
-            "appendage_innovation"
+            "development_reproduction"
           ]
         }
       ],
       "problem_tags": [
-        "appendage_innovation"
+        "development_reproduction"
       ],
       "sources": [
         {
@@ -24284,7 +24284,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "appendage_innovation"
+            "development_reproduction"
           ]
         }
       ],
@@ -24387,12 +24387,12 @@
           "negative_ott": 395048,
           "convergent_ott": 305770,
           "problem_tags": [
-            "appendage_innovation"
+            "development_reproduction"
           ]
         }
       ],
       "problem_tags": [
-        "appendage_innovation"
+        "development_reproduction"
       ],
       "sources": [
         {
@@ -34187,7 +34187,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "genome_expansion"
+            "development_reproduction"
           ]
         }
       ],
@@ -34284,12 +34284,12 @@
           "negative_ott": 8357,
           "convergent_ott": 356221,
           "problem_tags": [
-            "genome_expansion"
+            "development_reproduction"
           ]
         }
       ],
       "problem_tags": [
-        "genome_expansion"
+        "development_reproduction"
       ],
       "sources": [
         {
@@ -34408,7 +34408,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "secondary_metabolism"
+            "development_reproduction"
           ]
         }
       ],
@@ -34506,12 +34506,12 @@
           "negative_ott": 285447,
           "convergent_ott": 356221,
           "problem_tags": [
-            "secondary_metabolism"
+            "development_reproduction"
           ]
         }
       ],
       "problem_tags": [
-        "secondary_metabolism"
+        "development_reproduction"
       ],
       "sources": [
         {
@@ -38320,7 +38320,7 @@
           "quant_status": "described",
           "source_id": "S1",
           "problem_tags": [
-            "desiccation_tolerance"
+            "development_reproduction"
           ]
         }
       ],
@@ -38415,12 +38415,12 @@
           "negative_ott": 85503,
           "convergent_ott": 878345,
           "problem_tags": [
-            "desiccation_tolerance"
+            "development_reproduction"
           ]
         }
       ],
       "problem_tags": [
-        "desiccation_tolerance"
+        "development_reproduction"
       ],
       "sources": [
         {

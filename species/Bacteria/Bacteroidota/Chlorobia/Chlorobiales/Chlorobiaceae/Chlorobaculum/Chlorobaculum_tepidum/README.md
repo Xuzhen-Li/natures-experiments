@@ -4,7 +4,7 @@
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1016090` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`1097` · **GBIF**：[`3225915`](https://www.gbif.org/species/3225915)  
 **遗传学问题标签**：`极端代谢`
-**大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
+**大生物学问题**：[生物怎样获取能量、固定碳或捕食其他生物](../../../../../../../questions.md#energy-metabolism)
 
 > Chlorobaculum tepidum 是一种厌氧光合细菌，旧名为 Chlorobium tepidum。它进行不产氧的光合作用。[S1]
 

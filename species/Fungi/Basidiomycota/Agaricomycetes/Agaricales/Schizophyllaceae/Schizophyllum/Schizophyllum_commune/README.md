@@ -3,7 +3,7 @@
 # 裂褶菌 · *Schizophyllum commune*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`8357` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`5334` · **GBIF**：[`5241128`](https://www.gbif.org/species/5241128)  
-**遗传学问题标签**：`次生代谢`
+**遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
 
 > 裂褶菌是一种降解木材的真菌，也是研究蘑菇发育和真菌交配的模式生物。[S1][S2]
@@ -184,7 +184,7 @@ fst4 是形成蘑菇所必需的转录因子，fst3 则影响蘑菇的数量和�
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "secondary_metabolism"
+        "development_reproduction"
       ]
     }
   ],
@@ -281,12 +281,12 @@ fst4 是形成蘑菇所必需的转录因子，fst3 则影响蘑菇的数量和�
       "negative_ott": 285447,
       "convergent_ott": 356221,
       "problem_tags": [
-        "secondary_metabolism"
+        "development_reproduction"
       ]
     }
   ],
   "problem_tags": [
-    "secondary_metabolism"
+    "development_reproduction"
   ],
   "sources": [
     {

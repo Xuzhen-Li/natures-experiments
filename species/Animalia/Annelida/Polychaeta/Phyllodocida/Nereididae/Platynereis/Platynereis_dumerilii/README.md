@@ -3,8 +3,8 @@
 # *Platynereis dumerilii*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`305770` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`6359` · **GBIF**：[`2315901`](https://www.gbif.org/species/2315901)  
-**遗传学问题标签**：`极端感官或生物电` · `再生`
-**大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
+**遗传学问题标签**：`发育与繁殖` · `再生`
+**大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
 > Platynereis dumerilii 是一种海洋多毛类环节动物。它的生长和性成熟受进食状态和月相影响。[S1]
 
@@ -183,7 +183,7 @@ CRZ1 将进食和月相相关的变化与能量稳态、生长、性成熟及再
       "quant_status": "described",
       "source_id": "S1",
       "problem_tags": [
-        "sensory_extreme",
+        "development_reproduction",
         "regeneration"
       ]
     }
@@ -281,13 +281,13 @@ CRZ1 将进食和月相相关的变化与能量稳态、生长、性成熟及再
       "negative_ott": 954033,
       "convergent_ott": 505714,
       "problem_tags": [
-        "sensory_extreme",
+        "development_reproduction",
         "regeneration"
       ]
     }
   ],
   "problem_tags": [
-    "sensory_extreme",
+    "development_reproduction",
     "regeneration"
   ],
   "sources": [
