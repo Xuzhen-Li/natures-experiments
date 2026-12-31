@@ -2,7 +2,7 @@
 
 # 多头绒泡菌 · *Physarum polycephalum*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`422679` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5791` · **GBIF**：[`3214606`](https://www.gbif.org/species/3214606)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`422679` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5791` · **GBIF**：[`3214606`](https://www.gbif.org/species/3214606)  
 **遗传学问题标签**：`感觉极端`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour) · [多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
@@ -130,7 +130,7 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

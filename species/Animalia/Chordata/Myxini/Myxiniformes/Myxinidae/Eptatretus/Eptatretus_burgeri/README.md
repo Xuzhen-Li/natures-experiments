@@ -178,11 +178,19 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Myxiniformes node 852676 age 110.0 Ma, CYCLOSTOMATA node 5424564 age 482.0 Ma, Vertebrata node 801601 age 525.0 Ma, and Chordata node 125642 age 540.0 Ma in local oz.sqlite; species-level origin of Eptatretus burgeri [待确认].",
-  "earth_periods": ["ediacaran", "cambrian", "ordovician", "cretaceous", "quaternary"],
+  "earth_periods": [
+    "ediacaran",
+    "cambrian",
+    "ordovician",
+    "cretaceous",
+    "quaternary"
+  ],
   "habitat_biome": "近岸海域；NCBI 俗名 inshore hagfish。参考基因组样本采集地 China。精确分布定量 [待确认]。本档案配图为同属替补。",
   "iucn_status": "NT",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "圆口类无颌双锚点：本种单细胞只装配一种 VLR，肠道造血巢不宜称原始脾；2024 Nature 基因组与 2013 PNAS 第三条 VLR 分属姐妹种",
   "documentary_story": "蒲氏盲鳗是近岸盲鳗，和海七鳃鳗一起构成无颌类用可变淋巴细胞受体平行演化适应性免疫的两个现生锚点。2024 年 Nature Ecology and Evolution 给出本种基因组，并主张第一次全基因组复制发生在早寒武纪脊椎动物干群，第二次发生在有颌类干群、与圆口类分开之后。[S1] 同年 Nature 染色体级盲鳗基因组论文的实验种是褐盲鳗 Eptatretus atami，不能写成蒲氏盲鳗事实。[S2] 2010 年单细胞实验写明，近岸盲鳗每个淋巴细胞只装配并转录一种 VLR，VLRA 或 VLRB。[S7] 2005 年盲鳗两类 VLR 论文的摘要没有写种名，GenBank 显示同时用了蒲氏盲鳗和太平洋盲鳗。[S3] 2013 年第三条盲鳗 VLR 论文发表于 PNAS，GenBank 物种全部是太平洋盲鳗 Eptatretus stoutii。[S4] 七鳃鳗第三条谱系 VLRC 的 2013 年论文实验材料是七鳃鳗。[S5][S12] 1981 年形态学比较写明，蒲氏盲鳗肠道造血与侧支静脉无关，因此不宜把这块组织叫作原始脾或肠脾。[S6] 盲鳗缺少独立脾脏的逐字句本轮核在太平洋盲鳗论文，外推到本种仍待确认。[S10] 本档案配图因本种缺少高质量清晰活体图，改用同属太平洋盲鳗与 Eptatretus okinoseanus 替补，并已在图注标明。",
   "earth_context": "本地 OneZoom 叶节点 Eptatretus burgeri（OTT 852668）无年代。目 Myxiniformes（OTT 852676）age 110.0 Ma，圆口类 CYCLOSTOMATA（OTT 5424564）age 482.0 Ma，Vertebrata（OTT 801601）age 525.0 Ma，Chordata（OTT 125642）age 540.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN NT。[S9]",
@@ -215,7 +223,9 @@ graph LR
       "unit": "lymphocyte_receptor_assembly",
       "quant_status": "measured",
       "source_id": "S7",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "eptatretus_burgeri_intestinal_hematopoiesis_not_primitive_spleen",
@@ -226,7 +236,9 @@ graph LR
       "unit": "hematopoietic_anatomy",
       "quant_status": "measured",
       "source_id": "S6",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "eptatretus_burgeri_genome_1r_2r_timing",
@@ -237,14 +249,21 @@ graph LR
       "unit": "genome_duplication_timing",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "无颌盲鳗。肠道有造血巢，但 Tanaka 1981 写明不宜称为原始脾或肠脾。本种是否完全缺乏独立脾脏 [待确认]。是否存在与七鳃鳗 thymoid 同构的类胸腺 [待确认]。",
     "physiology_zh": "使用 VLR 平行适应性免疫。本种单细胞水平每个淋巴细胞只装配并转录 VLRA 或 VLRB。Pancer 2005 的两类盲鳗 VLR 记录同时包括本种与太平洋盲鳗。第三条盲鳗 VLR 的 2013 年证据来自太平洋盲鳗。",
     "cost_zh": "缺少有颌类 RAG/Ig/TCR/MHC 成套受体与真正脾脏白髓的本种闭合证据。两篇 2024 年盲鳗基因组论文、以及若干 VLR 与抗菌肽论文，实验种并不都是本种，引用时必须拆开。",
-    "sources": ["S1", "S3", "S6", "S7"]
+    "sources": [
+      "S1",
+      "S3",
+      "S6",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -262,7 +281,10 @@ graph LR
     "sequencing_note": "染色体级组装 Ebu_testis_v1；Oxford Nanopore ultra-long；注释 GCF_056783735.1-RS_2026_07，基因总数 29649，蛋白编码 19022。样本为雄性精巢。Yu 2024 写明生殖系单倍体数目 26，同时该文 v.4.0 组装含 19 个接触簇；三者口径不同，不能混写。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7764/dataset_report",
-    "sources": ["S1", "S8"]
+    "sources": [
+      "S1",
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
@@ -271,7 +293,11 @@ graph LR
     "genetic_tools": "拥有染色体级参考基因组、单细胞 VLR 装配分析与本种基因组论文。本体基因编辑本轮未核到 [待确认]。",
     "ethics_or_permit": "IUCN NT；海洋盲鳗采样与饲养须遵循当地渔业与实验动物规范。",
     "overall_score": "medium",
-    "sources": ["S1", "S7", "S8"]
+    "sources": [
+      "S1",
+      "S7",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -350,7 +376,11 @@ graph LR
     {
       "mechanism_id": "eptatretus-burgeri-genome-1r-2r",
       "title_zh": "本种基因组支持 1R 在脊椎动物干群、2R 在有颌类干群",
-      "genes_or_pathways": ["1R", "2R", "whole-genome duplication"],
+      "genes_or_pathways": [
+        "1R",
+        "2R",
+        "whole-genome duplication"
+      ],
       "summary_zh": "Yu 2024 给出近岸盲鳗 E. burgeri 基因组，并主张 1R 发生在早寒武纪脊椎动物干群，2R 发生在有颌类干群、与圆口类分开之后。所用组装是 GCA_900186335.3。",
       "evidence_type": "genome_assembly_synteny_and_phylogeny",
       "doi_or_url": "https://doi.org/10.1038/s41559-023-02299-z",
@@ -360,7 +390,10 @@ graph LR
     {
       "mechanism_id": "eptatretus-burgeri-one-vlr-per-lymphocyte",
       "title_zh": "每个淋巴细胞只装配并转录一种 VLR",
-      "genes_or_pathways": ["VLRA", "VLRB"],
+      "genes_or_pathways": [
+        "VLRA",
+        "VLRB"
+      ],
       "summary_zh": "在近岸盲鳗 E. burgeri 单细胞水平，每个淋巴细胞只装配并转录一种 VLR 基因，VLRA 或 VLRB。",
       "evidence_type": "single_cell_vlr_assembly",
       "doi_or_url": "https://doi.org/10.1038/embor.2009.274",
@@ -370,7 +403,9 @@ graph LR
     {
       "mechanism_id": "eptatretus-burgeri-intestinal-hematopoiesis-not-spleen",
       "title_zh": "肠道造血巢不宜称为原始脾或肠脾",
-      "genes_or_pathways": ["intestinal hematopoietic centers"],
+      "genes_or_pathways": [
+        "intestinal hematopoietic centers"
+      ],
       "summary_zh": "比较 E. burgeri 与 Entosphenus reissneri 幼体后，作者写明盲鳗肠道造血与侧支静脉无关，因此原始脾或肠脾可能是不当叫法。",
       "evidence_type": "comparative_morphology",
       "doi_or_url": "https://doi.org/10.1002/jmor.1051700106",
@@ -385,7 +420,9 @@ graph LR
       "why_tractable_zh": "Tanaka 1981 已否定本种肠道造血巢的原始脾叫法。Forster 2001 的 distinct spleen is lacking 实验种是 E. stouti。可在 E. burgeri 成体做连续切片，并与海七鳃鳗（OTT 227494）、护士鲨（OTT 400227）对照。",
       "negative_ott": 852671,
       "convergent_ott": 227494,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "eptatretus-burgeri-thymoid-homolog",
@@ -393,7 +430,9 @@ graph LR
       "why_tractable_zh": "本轮摘要未给出盲鳗类胸腺证据。可在 E. burgeri 鳃区做组织学与 FOXN1 同源基因表达定位，并与海七鳃鳗 thymoid 对照。",
       "negative_ott": 227494,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

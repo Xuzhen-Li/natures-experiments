@@ -177,11 +177,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Orectolobiformes node 331723 age 149.085241 Ma and CHONDRICHTHYES node 278108 age 420.0 Ma in local oz.sqlite; Ginglymostomatidae age 0.0 may be a placeholder [待确认]; species-level origin of Ginglymostoma cirratum [待确认].",
-  "earth_periods": ["silurian", "jurassic", "quaternary"],
+  "earth_periods": [
+    "silurian",
+    "jurassic",
+    "quaternary"
+  ],
   "habitat_biome": "暖海近海底栖；本轮配图拍摄于伯利兹 San Pedro 礁区。精确分布定量 [待确认]。",
   "iucn_status": "VU",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "现存最早具备真正独立脾脏白髓、胸腺和 RAG/Ig/TCR/MHC 的脊椎动物类群之一；脾滤泡有 GC 样 B 细胞选育区与完整抗原呈递髓系 APC，真正 FDC 迄今仅见于鸟类与哺乳动物",
   "documentary_story": "护士鲨站在免疫演化的一级清楚台阶上：七鳃鳗还没有真正的脾脏，它却已经有独立脾脏和胸腺，并用 RAG、免疫球蛋白、T 细胞受体和 MHC 来应付抗原。脾脏作为最早的次级淋巴器官，与适应性免疫一起出现在早期有颌脊椎动物祖先中。[S4] 成体脾脏白髓中央是带 MHC-II 阳性树突状细胞网络的 T 细胞区，外围是表面免疫球蛋白阳性的 B 细胞区；新生鲨白髓几乎只有 B 细胞，大约五个月龄才出现 T 细胞与树突状细胞。[S2] 2023 年单核转录组把抗原追踪到脾滤泡，看见类似生发中心的 B 细胞选育格局，并找到表达 Irf4、Irf8、Batf3、Cd83、能呈递完整抗原的滤泡髓系细胞。[S1] 真正的间充质滤泡树突状细胞迄今只在鸟类和哺乳动物中被确认。[S1] 护士鲨初次免疫后超过 8 年仍能回忆应答，是当时非哺乳脊椎动物最长的免疫记忆记录。[S3] 小鼠脾脏白髓的形成起始于趋化因子 CXCL13，这一开关能否直接解释护士鲨白髓 B 细胞聚集，仍待确认。[S10] 骨髓和淋巴结是否在本种完全缺如，目前也还没有逐条核验。[S4]",
   "earth_context": "本地 OneZoom 叶节点 Ginglymostoma cirratum（OTT 400227）无年代。目 Orectolobiformes（OTT 331723）age 149.085241 Ma，软骨鱼 CHONDRICHTHYES（OTT 278108）age 420.0 Ma。科节点 age 0.0 不宜写成起源年。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN VU。[S9]",
@@ -214,7 +220,9 @@ graph LR
       "unit": "lymphoid_anatomy",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "ginglymostoma_cirratum_gc_like_follicles_myeloid_apc",
@@ -225,7 +233,9 @@ graph LR
       "unit": "splenic_microanatomy",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "ginglymostoma_cirratum_memory_over_8_years",
@@ -236,14 +246,21 @@ graph LR
       "unit": "years",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "软骨鱼，具独立脾脏与胸腺。成体脾脏白髓分区清楚：中央 T 区含 MHC-II 阳性 DC 网络，外围为 B 细胞区。骨髓与淋巴结是否完全缺如 [待确认]。",
     "physiology_zh": "使用 RAG/Ig/TCR/MHC 成套适应性免疫。免疫后抗原进入脾滤泡，由髓系 APC 以非降解形式呈递完整抗原；可维持超过 8 年的回忆应答。胰腺也可形成 B 细胞滤泡。",
     "cost_zh": "真正间充质 FDC 尚未出现，完整抗原滞留是否能达到哺乳动物 FDC 那种数月到数年尺度仍不清楚。参考基因组仅为 Scaffold 级，Contig N50 较低。",
-    "sources": ["S1", "S2", "S3", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -261,7 +278,10 @@ graph LR
     "sequencing_note": "Scaffold 级组装；Datasets 未返回 annotation_info。2024 年 IgNAR 论文写到 latest released genome data，但摘要未给出组装号。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7801/dataset_report",
-    "sources": ["S5", "S8"]
+    "sources": [
+      "S5",
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
@@ -270,7 +290,11 @@ graph LR
     "genetic_tools": "拥有脾脏单核转录组、RNAscope 与长间隔免疫回忆流程；参考基因组为 Scaffold 级。本体基因编辑本轮未核到 [待确认]。",
     "ethics_or_permit": "IUCN VU；大型软骨鱼采样与饲养须遵循当地渔业、实验动物与受威胁物种规范。",
     "overall_score": "medium",
-    "sources": ["S1", "S3", "S8"]
+    "sources": [
+      "S1",
+      "S3",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -349,7 +373,11 @@ graph LR
     {
       "mechanism_id": "ginglymostoma-splenic-white-pulp-mhc2-dc",
       "title_zh": "成体脾脏白髓含 MHC-II 阳性树突状细胞网络",
-      "genes_or_pathways": ["MHC class II", "splenic white pulp", "sIg+ B cells"],
+      "genes_or_pathways": [
+        "MHC class II",
+        "splenic white pulp",
+        "sIg+ B cells"
+      ],
       "summary_zh": "护士鲨成体脾脏有明确白髓：中央 T 区含 MHC-II 阳性 DC 网络和少量 Ig+ 分泌细胞，外围为 sIg+ B 细胞区。",
       "evidence_type": "histology_and_immunohistochemistry",
       "doi_or_url": "https://doi.org/10.1046/j.1365-3083.2002.01116.x",
@@ -359,17 +387,27 @@ graph LR
     {
       "mechanism_id": "ginglymostoma-gc-like-follicles-intact-antigen",
       "title_zh": "脾滤泡具备生发中心进化基础并呈递完整抗原",
-      "genes_or_pathways": ["CXCR5", "AID", "CXCR4", "Irf4", "Irf8", "Batf3", "Cd83"],
+      "genes_or_pathways": [
+        "CXCR5",
+        "AID",
+        "CXCR4",
+        "Irf4",
+        "Irf8",
+        "Batf3",
+        "Cd83"
+      ],
       "summary_zh": "单核测序与 RNAscope 显示 PE 进入脾滤泡，与 CXCR5 高表达中心细胞样 B 细胞及推定 Tfh 共定位，外围为 Ki67+ AID+ CXCR4+ 中心母细胞样 B 细胞环。髓系 APC 表达 Irf4/Irf8/Batf3/Cd83。真正 FDC 迄今仅见于哺乳动物和鸟类。",
       "evidence_type": "single_nucleus_rna_seq_and_rnascope",
       "doi_or_url": "https://doi.org/10.1016/j.celrep.2023.112664",
       "source_id": "S1",
-      "verbatim_quote": "We tracked PE to the splenic follicles where it co-localizes with CXCR5high\u00a0centrocyte-like B cells and a population of putative T follicular helper (Tfh) cells, surrounded by a peripheral ring of Ki67+\u00a0AID+\u00a0CXCR4+\u00a0centroblast-like B cells."
+      "verbatim_quote": "We tracked PE to the splenic follicles where it co-localizes with CXCR5high centrocyte-like B cells and a population of putative T follicular helper (Tfh) cells, surrounded by a peripheral ring of Ki67+ AID+ CXCR4+ centroblast-like B cells."
     },
     {
       "mechanism_id": "ginglymostoma-memory-over-8-years",
       "title_zh": "初次免疫后超过 8 年仍可回忆应答",
-      "genes_or_pathways": ["immunological memory"],
+      "genes_or_pathways": [
+        "immunological memory"
+      ],
       "summary_zh": "护士鲨初次免疫与成功回忆之间的间隔延长到超过 8 年，是当时非哺乳脊椎动物最长的免疫记忆记录。",
       "evidence_type": "long_interval_recall_immunization",
       "doi_or_url": "https://doi.org/10.1016/j.dci.2020.103674",
@@ -384,7 +422,9 @@ graph LR
       "why_tractable_zh": "Matz 2023 已有 PE 追踪与单核图谱。可用 RNAscope 把 PE 与 My1–My3 标记、基质标记同时定位，并与小斑猫鲨（OTT 1026500）、热带爪蟾（OTT 940184）对照。",
       "negative_ott": 1026500,
       "convergent_ott": 940184,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "ginglymostoma-cxcl13-white-pulp-initiation",
@@ -392,7 +432,9 @@ graph LR
       "why_tractable_zh": "小鼠脾白髓形成起始于 CXCL13（Neely & Flajnik 2015）。可在护士鲨脾脏个体发生切片上检测 CXCL13 与 B 细胞区出现的时序，并与小斑猫鲨对照。",
       "negative_ott": 1026500,
       "convergent_ott": 227494,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

@@ -2,7 +2,7 @@
 
 # 着色泡林虫 · *Paulinella chromatophora*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`247676` · **IUCN**：`[待确认]` · **NCBI TaxID**：`39717` · **GBIF**：[`5425552`](https://www.gbif.org/species/5425552)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`247676` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`39717` · **GBIF**：[`5425552`](https://www.gbif.org/species/5425552)  
 **遗传学问题标签**：`共生` · `基因组缩减`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -105,7 +105,7 @@ Lhee 等（2019）把这次内共生放在约 9000 万到 1.4 亿年前，并与
 
 ### 4. 待核实事项
 
-- 该物种没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425552/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 宿主核基因组是否已有公开组装 `[待确认]`。
 - GBIF 未给出纲和目，本页采用 NCBI Taxonomy 的 `Imbricatea` 和 `Euglyphida`。
@@ -142,7 +142,7 @@ Lhee 等（2019）把这次内共生放在约 9000 万到 1.4 亿年前，并与
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -359,7 +359,7 @@ Lhee 等（2019）把这次内共生放在约 9000 万到 1.4 亿年前，并与
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425552/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "宿主核基因组是否已有公开组装 [待确认]",
     "GBIF 未给出纲和目",

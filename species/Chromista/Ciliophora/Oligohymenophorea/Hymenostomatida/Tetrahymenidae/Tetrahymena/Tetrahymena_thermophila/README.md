@@ -2,7 +2,7 @@
 
 # 嗜热四膜虫 · *Tetrahymena thermophila*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`180195` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5911` · **GBIF**：[`10229378`](https://www.gbif.org/species/10229378)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`180195` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5911` · **GBIF**：[`10229378`](https://www.gbif.org/species/10229378)  
 **遗传学问题标签**：`基因组缩小 / 丢失` · `基因组巨型化`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -119,7 +119,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
 
 ### 4. 待核实事项
 
-- 嗜热四膜虫没有 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10229378/iucnRedListCategory）。
 - 大核染色体数目约 225 条来自 2006 年论文的估计，精确数目 `[待确认]`。
 - 核二态性的精确起源年代 `[待确认]`。
 
@@ -158,7 +158,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -442,7 +442,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10229378/iucnRedListCategory）。",
     "大核染色体精确数目 [待确认]",
     "核二态性精确起源年代 [待确认]"
   ]

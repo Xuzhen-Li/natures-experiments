@@ -2,7 +2,7 @@
 
 # 丝盘虫 · *Trichoplax adhaerens*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`570365` · **IUCN**：`[待确认]` · **NCBI TaxID**：`10228` · **GBIF**：[`2255380`](https://www.gbif.org/species/2255380)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`570365` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`10228` · **GBIF**：[`2255380`](https://www.gbif.org/species/2255380)  
 **遗传学问题标签**：`基因组缩减`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity) · [身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
@@ -124,7 +124,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"

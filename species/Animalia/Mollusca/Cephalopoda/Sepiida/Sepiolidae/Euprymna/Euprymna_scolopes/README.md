@@ -2,7 +2,7 @@
 
 # 夏威夷短尾乌贼 · *Euprymna scolopes*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`528814` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6613` · **GBIF**：[`2289092`](https://www.gbif.org/species/2289092)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`528814` · **IUCN**：`DD` · **NCBI TaxID**：`6613` · **GBIF**：[`2289092`](https://www.gbif.org/species/2289092)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -94,7 +94,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级
 
 ### 4. 待核实事项
 
-- 夏威夷短尾乌贼 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 数据缺乏（Data Deficient）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2289092/iucnRedListCategory），IUCN 类群编号 162598。
 - 物种精确起源年代 `[待确认]`。
 
 ---
@@ -127,7 +127,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "DD",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -310,7 +310,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级
     }
   ],
   "pending_notes": [
-    "夏威夷短尾乌贼 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "数据缺乏（Data Deficient）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2289092/iucnRedListCategory），IUCN 类群编号 162598。",
     "物种精确起源年代 `[待确认]`。"
   ]
 }

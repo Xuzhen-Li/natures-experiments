@@ -168,11 +168,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S13",
   "origin_quote": "Petromyzontiformes node 1067466 age 150.0 Ma and CYCLOSTOMATA node 5424564 age 482.0 Ma in local oz.sqlite; species-level origin of Petromyzon marinus [待确认].",
-  "earth_periods": ["ordovician", "jurassic", "quaternary"],
+  "earth_periods": [
+    "ordovician",
+    "jurassic",
+    "quaternary"
+  ],
   "habitat_biome": "溯河性无颌脊椎动物；幼体与成体生活史跨越淡水与海洋阶段（精确流域分布定量 [待确认]）。",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "无真正脾脏与 RAG/Ig/TCR/MHC，靠肠道盲道、鳃尖类胸腺和 VLRA/VLRB/VLRC 平行演化出 B 样与两类 T 样淋巴细胞",
   "documentary_story": "海七鳃鳗没有上下颌，也没有真正的脾脏，更没有人类那一套 RAG、免疫球蛋白、T 细胞受体和 MHC。它却平行演化出另一套适应性免疫：用富含亮氨酸重复的可变淋巴细胞受体来识别抗原。[S2] 幼体肠道里有一条叫盲道的造血组织，后肾也参与淋巴造血，相当于真正脾脏出现之前的前脾组织。[S4] B 样细胞在肠道盲道和肾中发育，T 样细胞则在幼体鳃丝尖端的类胸腺里装配受体。[S1][S9] 后来又发现第三条谱系 VLRC，和 VLRA 一起在鳃区完成多样化，分工很像有颌类的两类 T 细胞；这项工作的方法写明用了海七鳃鳗幼体。[S3] 海七鳃鳗的吞噬细胞也能像鱼类和小鼠那样，对酵母和凋亡细胞做出不同反应。[S10] 2011 年类胸腺论文的摘要只写七鳃鳗幼体，没有写出海七鳃鳗双名，引用时要留心。[S1] 2024 年单细胞图谱用的是同科东北七鳃鳗，不能直接写成海七鳃鳗的事实；经典树突状细胞和滤泡树突状细胞在海七鳃鳗中是否存在，目前仍待确认。[S8]",
   "earth_context": "本地 OneZoom 叶节点 Petromyzon marinus（OTT 227494）无年代。目 Petromyzontiformes（OTT 1067466）age 150.0 Ma，圆口类 CYCLOSTOMATA（OTT 5424564）age 482.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S13]",
@@ -205,7 +211,9 @@ graph LR
       "unit": "antigen_receptor_system",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "petromyzon_marinus_typhlosole_thymoid",
@@ -216,14 +224,22 @@ graph LR
       "unit": "lymphoid_anatomy",
       "quant_status": "measured",
       "source_id": "S4",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "无颌，口盘具同心圆角质齿；无真正脾脏。幼体肠道盲道与后肾为淋巴—造血组织，鳃丝尖端有类胸腺 thymoid。",
     "physiology_zh": "以 VLRA/VLRB/VLRC 完成受体多样化；B 样细胞在盲道和肾发育，T 样细胞在 thymoid 发育。吞噬细胞可对酵母聚糖和凋亡细胞作出不同反应。部分 VLRA 可直接识别未加工抗原。",
     "cost_zh": "缺少有颌类 MHC 呈递与真正脾脏白髓；经典 cDC/FDC 是否存在仍待确认。寄生性生活史使实验世代周期较长。",
-    "sources": ["S1", "S3", "S4", "S9", "S10"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4",
+      "S9",
+      "S10"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -241,7 +257,10 @@ graph LR
     "sequencing_note": "RefSeq 注释 GCF_048934315.1-RS_2025_08：基因 45433，protein coding 22381。历史体细胞组装 GCA_000148955.1 被标 atypical。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7757/dataset_report",
-    "sources": ["S6", "S12"]
+    "sources": [
+      "S6",
+      "S12"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
@@ -250,7 +269,11 @@ graph LR
     "genetic_tools": "拥有 2025 年染色体级参考基因组与幼体 VLRB 长读长测序流程；本体基因编辑本轮未核到 [待确认]。",
     "ethics_or_permit": "IUCN LC；部分地区作为入侵寄生种管理，采样须遵循当地渔业与实验动物规范。",
     "overall_score": "medium",
-    "sources": ["S5", "S12", "S13"]
+    "sources": [
+      "S5",
+      "S12",
+      "S13"
+    ]
   },
   "close_negative_controls": [
     {
@@ -329,7 +352,12 @@ graph LR
     {
       "mechanism_id": "petromyzon-thymoid-foxn1-vlra",
       "title_zh": "七鳃鳗幼体鳃尖类胸腺及 FOXN1/VLRA 共表达",
-      "genes_or_pathways": ["FOXN1", "CDA1", "VLRA", "thymoid"],
+      "genes_or_pathways": [
+        "FOXN1",
+        "CDA1",
+        "VLRA",
+        "thymoid"
+      ],
       "summary_zh": "七鳃鳗幼体鳃丝尖端与邻近次级鳃瓣中存在离散胸腺样淋巴上皮结构 thymoid；仅在 thymoid 中 FOXN1 直系同源物与 CDA1、VLRA 共表达。摘要未写 Petromyzon marinus。",
       "evidence_type": "histology_and_in_situ_expression",
       "doi_or_url": "https://doi.org/10.1038/nature09655",
@@ -339,7 +367,10 @@ graph LR
     {
       "mechanism_id": "petromyzon-vlr-lrr-receptors",
       "title_zh": "七鳃鳗可变淋巴细胞受体由高度多样 LRR 构成",
-      "genes_or_pathways": ["VLR", "LRR"],
+      "genes_or_pathways": [
+        "VLR",
+        "LRR"
+      ],
       "summary_zh": "在七鳃鳗中鉴定出新型可变淋巴细胞受体，由高度多样的亮氨酸丰富重复序列夹在氨基端与羧基端 LRR 之间。摘要未写双名。",
       "evidence_type": "receptor_discovery",
       "doi_or_url": "https://doi.org/10.1038/nature02740",
@@ -349,7 +380,11 @@ graph LR
     {
       "mechanism_id": "petromyzon-vlrc-third-lineage",
       "title_zh": "VLRC 与 VLRA 在类胸腺完成装配并作为表面受体",
-      "genes_or_pathways": ["VLRC", "VLRA", "thymoid"],
+      "genes_or_pathways": [
+        "VLRC",
+        "VLRA",
+        "thymoid"
+      ],
       "summary_zh": "VLRC(+) 与 VLRA(+) 淋巴细胞表达有颌类 γδ 与 αβ T 细胞分化基因的直系同源物，在 thymoid 鳃区完成装配与库多样化，受体只作为细胞表面蛋白。方法写明使用 Petromyzon marinus。",
       "evidence_type": "lymphocyte_lineage_characterization",
       "doi_or_url": "https://doi.org/10.1038/nature12467",
@@ -364,7 +399,9 @@ graph LR
       "why_tractable_zh": "本种已有染色体级基因组；2024 年单细胞材料是 Lampetra morii，需在 Petromyzon marinus 本种重做鳃、肠、血单细胞图谱，并与护士鲨（OTT 400227）脾脏髓系 APC 对照。",
       "negative_ott": 852668,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "petromyzon-marinus-mhc-independent-vlra-selection",
@@ -372,7 +409,9 @@ graph LR
       "why_tractable_zh": "部分七鳃鳗 VLRA 可直接识别未加工抗原。可对照护士鲨 MHC-II 阳性 DC 网络，检验无颌类是否另有不依赖 MHC 的选择微环境。",
       "negative_ott": 176532,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

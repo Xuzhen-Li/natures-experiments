@@ -2,7 +2,7 @@
 
 # 蓝氏贾第鞭毛虫 · *Giardia intestinalis*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`694358` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5741` · **GBIF**：[`8635830`](https://www.gbif.org/species/8635830)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`694358` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5741` · **GBIF**：[`8635830`](https://www.gbif.org/species/8635830)  
 **遗传学问题标签**：`基因组缩减`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
@@ -132,7 +132,7 @@ NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

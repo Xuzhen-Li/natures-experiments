@@ -2,7 +2,7 @@
 
 # 水稻 · *Oryza sativa*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`709894` · **IUCN**：`[待确认]` · **NCBI TaxID**：`4530` · **GBIF**：[`2703459`](https://www.gbif.org/species/2703459)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`709894` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`4530` · **GBIF**：[`2703459`](https://www.gbif.org/species/2703459)  
 **遗传学问题标签**：`多倍体`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -131,7 +131,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

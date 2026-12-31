@@ -201,11 +201,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S12",
   "origin_quote": "Syngnathidae node 1007057 and Hippocampinae node 145129 have no age annotation in local oz.sqlite; genus Hippocampus and order Syngnathiformes are MISS; nearest dated ancestor Percomorphaceae node 5551466 age 135.5 Ma; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene", "cretaceous"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene",
+    "cretaceous"
+  ],
   "habitat_biome": "海水；本轮配图为水族箱与水族馆活体。野生精确分布定量 [待确认]。",
   "iucn_status": "VU",
   "retrieved_on": "2026-12-25",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "雄性育儿袋妊娠且无明确脾脏；斑马鱼 tlx1A208T 敲入使受检个体全部无脾；本种 NCBI 公开组装数为 0",
   "documentary_story": "线纹海马是海龙科海马属海水鱼，雄鱼用育儿袋完成妊娠。[S1] 2022 年研究以本种做湿实验，解剖确认没有明确脾脏，并把海马与部分海龙共有的一个氨基酸替换与无脾联系起来。[S1] 功能验证做在斑马鱼：同源位点改成与海马一致后，全部受检个体失去脾脏，邻近位点对照仍保留脾脏。[S1] 这是斑马鱼实验，不是海马活体敲入；海马蛋白自身残基编号仍待确认。正文有一处把替换方向写反，与图注和密码子检测冲突，两套表述都保留。[S1] 2020 年比较基因组写明，MHC II 通路基因丢失发生在海龙属；海马属则是不变链与 MHC II 序列高度分歧，且该文基因组表不含本种。[S2] 本轮 NCBI 对本种公开组装数为零。[S8] 同属虎尾海马与同科宽吻海龙分别有可引用的参考组装。[S9][S10]",
   "earth_context": "本地 OneZoom 叶节点 Hippocampus erectus（OTT 630161）无年代。科 Syngnathidae 与亚科 Hippocampinae 无年代。最近有年代上级 Percomorphaceae（OTT 5551466）age 135.5 Ma。纲 Actinopterygii（OTT 773483）age 382.6 Ma。物种级起源与 tlx1 替换年代仍 [待确认]。现生种群延续至第四纪，IUCN VU。[S1][S12]",
@@ -238,7 +245,9 @@ graph LR
       "unit": "spleen_phenotype",
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "hippocampus_erectus_male_pregnancy",
@@ -249,7 +258,9 @@ graph LR
       "unit": "reproductive_mode",
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "hippocampus_erectus_tlx1_zebrafish_knockin",
@@ -260,14 +271,21 @@ graph LR
       "unit": "spleen_development",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "海马体型：吻管、冠状突、躯干骨环、背鳍与卷尾。雄鱼具育儿袋。解剖无明确脾脏。配图为活体实拍。",
     "physiology_zh": "雄性妊娠伴随免疫耐受需求。tlx1 氨基酸替换与无脾相关，功能验证在斑马鱼同源位点完成。MHC II 状态须按属阅读：海龙属丢失通路基因，海马属为 CD74 / MHC II 序列高度分歧。",
     "cost_zh": "无脾之后如何完成免疫监视仍未闭合。本种 NCBI 参考基因组空白。海马活体因果方向作者写明 cannot be resolved。正文突变方向有一处冲突。",
-    "sources": ["S1", "S2", "S4", "S8"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4",
+      "S8"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": false,
@@ -285,7 +303,13 @@ graph LR
     "sequencing_note": "Lin 2017 PRJNA347499；Li 2021 PRJNA613175 / PRJNA613176 / PRJNA612146；另有 PRJNA1038703。本轮 Datasets 均无组装。近缘对照 H. comes GCF_001891065.2；S. typhle GCF_033458585.1。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/109281/dataset_report",
-    "sources": ["S6", "S7", "S8", "S9", "S10"]
+    "sources": [
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -294,7 +318,11 @@ graph LR
     "genetic_tools": "因果敲入做在斑马鱼 tlx1A208T / tlx1A207T。本种 NCBI 参考基因组组装数为 0。本体遗传操作 [待确认]。",
     "ethics_or_permit": "本地库 IUCN 为 VU；采集与实验许可细节 [待确认]。",
     "overall_score": "medium",
-    "sources": ["S1", "S8", "S12"]
+    "sources": [
+      "S1",
+      "S8",
+      "S12"
+    ]
   },
   "close_negative_controls": [
     {
@@ -413,7 +441,11 @@ graph LR
     {
       "mechanism_id": "hippocampus-tlx1-asplenia-zebrafish-crispr",
       "title_zh": "海马 tlx1 氨基酸替换与无脾相关，并由斑马鱼 CRISPR 确认",
-      "genes_or_pathways": ["tlx1", "spleen", "asplenia"],
+      "genes_or_pathways": [
+        "tlx1",
+        "spleen",
+        "asplenia"
+      ],
       "summary_zh": "摘要写明 tlx1 转录因子的特定氨基酸替换与海马无脾相关，并由斑马鱼 CRISPR-Cas9 实验确认。",
       "evidence_type": "comparative_association_and_zebrafish_crispr",
       "doi_or_url": "https://doi.org/10.1038/s41467-022-35338-7",
@@ -423,7 +455,11 @@ graph LR
     {
       "mechanism_id": "zebrafish-tlx1a208t-knockin-asplenia",
       "title_zh": "斑马鱼 tlx1A208T 敲入使全部受检个体失去脾脏",
-      "genes_or_pathways": ["tlx1", "tlx1A208T", "spleen"],
+      "genes_or_pathways": [
+        "tlx1",
+        "tlx1A208T",
+        "spleen"
+      ],
       "summary_zh": "tlx1 敲除与 tlx1A208T 敲入斑马鱼全部受检个体无脾。这是斑马鱼同源位点实验。邻近对照 tlx1A207T 脾脏正常。",
       "evidence_type": "zebrafish_crispr_knockin",
       "doi_or_url": "https://doi.org/10.1038/s41467-022-35338-7",
@@ -433,7 +469,12 @@ graph LR
     {
       "mechanism_id": "syngnathus-mhc2-loss-hippocampus-divergent-cd74",
       "title_zh": "海龙属丢失 MHC II 通路基因，海马属为 CD74 高度分歧",
-      "genes_or_pathways": ["MHC II", "CD74", "Syngnathus", "Hippocampus"],
+      "genes_or_pathways": [
+        "MHC II",
+        "CD74",
+        "Syngnathus",
+        "Hippocampus"
+      ],
       "summary_zh": "Roth 2020 把 MHC II 通路基因丢失写在海龙属，把高度分歧的不变链 CD74 写在海马属。Table 1 未含 H. erectus。",
       "evidence_type": "comparative_immunogenomics",
       "doi_or_url": "https://doi.org/10.1073/pnas.1916251117",
@@ -448,7 +489,9 @@ graph LR
       "why_tractable_zh": "作者写明 cannot be resolved。可对照保留脾脏的 Syngnathoides biaculeatus（OTT 763321）与 Nerophis ophidion（OTT 806821），并继续用斑马鱼 tlx1A208T / tlx1A207T 作功能读出。",
       "negative_ott": 763321,
       "convergent_ott": 1005914,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "hippocampus-erectus-zero-assembly-tlx1-mhc-loci",
@@ -456,7 +499,9 @@ graph LR
       "why_tractable_zh": "Lin 2017 与 Li 2021 已公布 BioProject。可与 H. comes GCF_001891065.2、S. typhle GCF_033458585.1 对照重注释。海马 MHC II 不得直接套用海龙属基因丢失结论。",
       "negative_ott": 806821,
       "convergent_ott": 114170,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

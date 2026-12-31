@@ -2,7 +2,7 @@
 
 # 多室草苔虫 · *Bugula neritina*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`100737` · **IUCN**：`[待确认]` · **NCBI TaxID**：`10212` · **GBIF**：[`4984851`](https://www.gbif.org/species/4984851)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`100737` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`10212` · **GBIF**：[`4984851`](https://www.gbif.org/species/4984851)  
 **遗传学问题标签**：`共生` · `次生代谢`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis) · [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism) · [多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
@@ -130,7 +130,7 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

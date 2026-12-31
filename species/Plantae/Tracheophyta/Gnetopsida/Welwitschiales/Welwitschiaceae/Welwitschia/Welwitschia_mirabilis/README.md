@@ -151,7 +151,7 @@ flowchart LR
 ### 待确认事项
 
 - 世代时间、个体倍性、细胞学染色体计数与单株种子产量级 `[待确认]`。
-- IUCN 受威胁等级与 CITES 附录级别 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。
 - 叶片是否能直接吸收海雾水分 `[待确认]`；CAM 与 C3 光合路径争议尚无最终定论。
 - Wan 2021 与 Han 2022 染色体级组装在 NCBI Assembly 的统一登录号，以及 2026 *Cell Reports* 性别决定论文全文细节 `[待确认]`。
 
@@ -220,11 +220,18 @@ flowchart LR
   "origin_kind": "text",
   "origin_source": "https://www.nature.com/articles/s41598-021-81150-6",
   "origin_quote": "With a fossil record of 112 My and phylogenetically isolated within the order Gnetales, the monotypic genus Welwitschia has survived only in the northern Namib Desert in Angola and Namibia.",
-  "earth_periods": ["cretaceous", "paleogene", "neogene", "quaternary"],
+  "earth_periods": [
+    "cretaceous",
+    "paleogene",
+    "neogene",
+    "quaternary"
+  ],
   "habitat_biome": "namib_desert",
-  "iucn_status": null,
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-19",
-  "authors": ["R2b"],
+  "authors": [
+    "R2b"
+  ],
   "hook_title": "一生只守两片叶子，却能在纳米布荒漠活过千年",
   "documentary_story": "在纳米比亚北部到安哥拉南部的纳米布海岸荒漠上，年降水量常常不足 50 毫米，砾石与流沙被烈日晒得发白。[S1] 百岁兰不长高大树冠，而是把粗短的木质茎盘紧贴地面，远远望去仿佛一堆被狂风撕裂的深绿皮带——而它一生几乎只守着两片叶子。[S1][S8] 幼苗刚长出真叶不久，茎顶端的生长点便会死去，终身生长的任务移交给茎盘两侧沟槽里的基部分生组织；两片叶子像传送带一样不断从那里向外推送，末端被风沙与酷热撕成枯条，基部仍在成百上千年里补进新鲜组织。[S1] 碳-14 测年证实，一些最大个体已超过 1,500 岁，这两片叶也因此成为植物界寿命最长的叶子。[S1] 分布区西半部还能不时迎来大西洋飘来的海雾，越近海岸雾气越重、含盐越高，但戈巴贝布的野外观测并未发现海雾会直接改变叶片生长速度或萌发。[S5] 代价同样清晰而冷酷：叶片每年只伸长约 10–13 厘米，植株长得极慢；平时哪怕叶片大半损毁，只要基部分生组织无恙就能存活，可一旦这圈要害组织受损，个体很快死亡。[S1] 它是雌雄异株的裸子植物，雄球花与雌球花分别开在不同的植株上。[S5][S8]",
   "earth_context": "化石记录将百岁兰支系推回了早白垩世：该属化石记录距今约 1.12 亿年，巴西 Crato 组百岁兰科植物大化石地层定年约 1.14–1.12 亿年前。[S5][S12] 分子研究估算百岁兰与买麻藤分歧超过 1.1 亿年，百岁兰支系在约 8,600 万年前（晚白垩世）经历过一次独立的全基因组加倍。[S1] 现今分布区的干旱与半干旱气候已延续约 5,500–8,000 万年，近 1,000 万年来因本格拉上升流而进一步加剧干旱，现存种群在纳米布荒漠延续至今（第四纪）。[S1]",
@@ -246,7 +253,15 @@ flowchart LR
     "reproduction": "雌雄异株的裸子植物，属单受精（缺少麻黄与买麻藤的规则双受精）；单株球果与种子产量级 [待确认]。[S1][S5][S8][S13]",
     "migration_or_dormancy": "无季节性休眠报道，以极慢的持续生长（叶片年伸长约 10–13 cm）度过极端干旱期。[S1]",
     "diet_or_nutrition": "光合自养陆生植物；关于其光合碳同化存在两派文献分歧——2005 年研究支持弱 CAM（但夜间吸碳不超过 24 小时总量的 4%），1982 年研究则认为属干旱 C3 植物且未测到夜间净吸收。[S14][S24]",
-    "sources": ["S1", "S5", "S8", "S13", "S14", "S15", "S24"]
+    "sources": [
+      "S1",
+      "S5",
+      "S8",
+      "S13",
+      "S14",
+      "S15",
+      "S24"
+    ]
   },
   "extreme_traits": [
     {
@@ -258,7 +273,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["longevity"]
+      "problem_tags": [
+        "longevity"
+      ]
     },
     {
       "trait_id": "millennial_lifespan",
@@ -269,7 +286,9 @@ flowchart LR
       "unit": "year",
       "quant_status": "reported_range",
       "source_id": "S1",
-      "problem_tags": ["longevity"]
+      "problem_tags": [
+        "longevity"
+      ]
     },
     {
       "trait_id": "basal_meristem_persistence",
@@ -280,7 +299,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["longevity"]
+      "problem_tags": [
+        "longevity"
+      ]
     },
     {
       "trait_id": "namib_aridity",
@@ -291,7 +312,9 @@ flowchart LR
       "unit": "mm/year",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "fog_moisture_context",
@@ -302,7 +325,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S5",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "slow_leaf_elongation",
@@ -313,7 +338,9 @@ flowchart LR
       "unit": "cm/year",
       "quant_status": "reported_range",
       "source_id": "S1",
-      "problem_tags": ["extreme_metabolism"]
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "lineage_specific_wgd",
@@ -324,7 +351,9 @@ flowchart LR
       "unit": "mya",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["polyploidy"]
+      "problem_tags": [
+        "polyploidy"
+      ]
     },
     {
       "trait_id": "high_chh_methylation",
@@ -335,14 +364,22 @@ flowchart LR
       "unit": "%",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["extreme_metabolism"]
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "核心结构为幼年早亡的茎顶端、终生活跃的基部分生组织，以及从茎盘两条沟槽持续推出的两片高度纤维化带状叶；植株雌雄异株，球果着生于茎盘边缘。",
     "physiology_zh": "在年降水不足 50 mm 的荒漠中，叶片年伸长约 10–13 cm。基部分生组织维持极高 CHH 甲基化（野生 58.72%、温室 31.42%），同时油菜素甾醇（castasterone）与 ABA 合成基因 NCED4 上调。CAM 与干旱 C3 光合路径尚存文献争议，叶片直接吸雾机制 [待确认]。",
     "cost_zh": "生长极慢，叶端持续受风沙撕裂损耗；高强度甲基化沉默转座子能耗高，并伴随极低 GC 含量（约 29.07%）；分布区高度收窄破碎，基部分生组织一旦受损即致命。",
-    "sources": ["S1", "S5", "S8", "S14", "S24"]
+    "sources": [
+      "S1",
+      "S5",
+      "S8",
+      "S14",
+      "S24"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -360,7 +397,14 @@ flowchart LR
     "sequencing_note": "NCBI 当前参考组装为 Iridian Genomes 的 Illumina Scaffold（GCA_051453625.1，PRJNA1255494）。Wan 2021 采用 Nanopore 108× + Illumina 134× + Hi-C 构建 21 条伪染色体（26,990 基因，Dryad / PRJNA680422）；Han 2022 亦发表 6.30 Gb 染色体级组装。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Welwitschia%20mirabilis/dataset_report",
-    "sources": ["S1", "S2", "S3", "S6", "S7", "S15"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S6",
+      "S7",
+      "S15"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "zoo_or_botanic",
@@ -369,7 +413,12 @@ flowchart LR
     "genetic_tools": "已在叶盘水平建立 TRV 病毒诱导基因沉默（VIGS）与瞬时转化体系（Xu et al. 2025），并具备比较基因组、甲基化组与 130 个体重测序数据；尚无稳定遗传转化、全株再生或 CRISPR 体系。",
     "ethics_or_permit": "野外采样需持纳米比亚官方研究许可（如 RCIV00032018）；IUCN 等级与 CITES 附录级别 [待确认]。",
     "overall_score": "medium",
-    "sources": ["S1", "S16", "S17", "S21"]
+    "sources": [
+      "S1",
+      "S16",
+      "S17",
+      "S21"
+    ]
   },
   "close_negative_controls": [
     {
@@ -460,7 +509,11 @@ flowchart LR
       "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
       "verbatim_quote": "we found upregulation of transcripts encoding proteins needed for small RNA (smRNA) biogenesis (e.g., NRPD4 (a component of RNA Polymerase IV), RDR2, and DCL3)",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["NRPD4", "RDR2", "DCL3"],
+      "genes_or_pathways": [
+        "NRPD4",
+        "RDR2",
+        "DCL3"
+      ],
       "applies_to_trait": "high_chh_methylation"
     },
     {
@@ -471,7 +524,11 @@ flowchart LR
       "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
       "verbatim_quote": "In this study, we observed overlapping gene expression of ARP3, ARP4, and KNOX 1 in the “basal meristem”",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["ARP3", "ARP4", "KNOX 1"],
+      "genes_or_pathways": [
+        "ARP3",
+        "ARP4",
+        "KNOX 1"
+      ],
       "applies_to_trait": "two_evergrowing_leaves"
     },
     {
@@ -482,7 +539,9 @@ flowchart LR
       "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8275611&retmode=xml",
       "verbatim_quote": "R2R3-MYB transcription factors belonging to subfamily VIII (a subgroup containing AtMYB11 and its paralogs AtMYB12, AtMYB111), which are expanded in Welwitschia (11 copies) compared to other land plants",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["R2R3-MYB"],
+      "genes_or_pathways": [
+        "R2R3-MYB"
+      ],
       "applies_to_trait": "basal_meristem_persistence"
     },
     {
@@ -493,7 +552,9 @@ flowchart LR
       "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12665073&retmode=xml",
       "verbatim_quote": "The phenotype indicated the silence of WmMYB111 could delay leaf senescence",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["WmMYB111"],
+      "genes_or_pathways": [
+        "WmMYB111"
+      ],
       "applies_to_trait": "two_evergrowing_leaves"
     },
     {
@@ -517,7 +578,10 @@ flowchart LR
       "convergent_ott": 568647,
       "recommended_strategy_zh": "[推测] 联合比较基因组与基部分生组织单细胞/空间转录组，解析干细胞龛的长期稳态机制。",
       "bottleneck_zh": "缺乏稳定转化与全株再生体系；世代时间 [待确认]；野生采样受限。",
-      "depends_on_source_ids": ["S1", "S9"],
+      "depends_on_source_ids": [
+        "S1",
+        "S9"
+      ],
       "speculation": true
     },
     {
@@ -528,7 +592,9 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 在可控水分与温度条件下开展表观基因组时间序列干预实验，检验环境胁迫与 CHH 甲基化的因果响应。",
       "bottleneck_zh": "尚无稳定遗传转化与全株基因敲除手段。",
-      "depends_on_source_ids": ["S1"],
+      "depends_on_source_ids": [
+        "S1"
+      ],
       "speculation": true
     },
     {
@@ -539,7 +605,11 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 追踪 WGD 后保留的重复基因在基部分生组织中的表达分化与顺式调控演化。",
       "bottleneck_zh": "NCBI 当前仅挂出支架级组装，论文染色体级组装的公共统一登录号仍 [待确认]。",
-      "depends_on_source_ids": ["S1", "S2", "S9"],
+      "depends_on_source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ],
       "speculation": true
     },
     {
@@ -550,11 +620,20 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 依托群体遗传学绘制性别连锁区两侧的重组抑制与性别特异表达图谱。",
       "bottleneck_zh": "2026 Cell Reports 论文全文未开放，连锁区细节仅取自摘要；世代时间 [待确认]。",
-      "depends_on_source_ids": ["S1", "S8", "S17"],
+      "depends_on_source_ids": [
+        "S1",
+        "S8",
+        "S17"
+      ],
       "speculation": true
     }
   ],
-  "problem_tags": ["longevity", "polyploidy", "desiccation_tolerance", "extreme_metabolism"],
+  "problem_tags": [
+    "longevity",
+    "polyploidy",
+    "desiccation_tolerance",
+    "extreme_metabolism"
+  ],
   "sources": [
     {
       "source_id": "S1",
@@ -564,7 +643,13 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "It is a unique desert plant with extreme longevity and two ever-elongating leaves.",
-      "used_for": ["documentary_story", "extreme_traits", "solved_mechanisms", "genome_profile", "life_history"]
+      "used_for": [
+        "documentary_story",
+        "extreme_traits",
+        "solved_mechanisms",
+        "genome_profile",
+        "life_history"
+      ]
     },
     {
       "source_id": "S2",
@@ -574,7 +659,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"assembly_level\":\"Scaffold\"",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S3",
@@ -584,7 +671,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"tax_id\":3377",
-      "used_for": ["ncbi_taxid"]
+      "used_for": [
+        "ncbi_taxid"
+      ]
     },
     {
       "source_id": "S4",
@@ -594,7 +683,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Welwitschia mirabilis",
-      "used_for": ["oz_ott", "oz_name"]
+      "used_for": [
+        "oz_ott",
+        "oz_name"
+      ]
     },
     {
       "source_id": "S5",
@@ -604,7 +696,12 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The western half of the range receives additional moisture in the form of fog, which increases in amount, frequency, and salinity toward the coast.",
-      "used_for": ["documentary_story", "origin_ma", "extreme_traits", "earth_context"]
+      "used_for": [
+        "documentary_story",
+        "origin_ma",
+        "extreme_traits",
+        "earth_context"
+      ]
     },
     {
       "source_id": "S6",
@@ -614,7 +711,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Welwitschia genome project",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S7",
@@ -624,7 +723,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Two leaves that cannot die: the genome sequence of Welwitschia mirabilis reveals its unique biology and evolutionary history",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S8",
@@ -634,7 +735,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "textbook_page",
       "verbatim_quote": "It produces only two leaves, which grow continuously throughout the life of the plant (some plants are hundreds of years old).",
-      "used_for": ["documentary_story", "close_negative_controls", "life_history"]
+      "used_for": [
+        "documentary_story",
+        "close_negative_controls",
+        "life_history"
+      ]
     },
     {
       "source_id": "S9",
@@ -644,7 +749,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Gnetophytes differ from other extant gymnosperms in growth form, with the unusual and distinct form of Welwitschia, the shrub habit of Ephedra and the shrub and liana habit and specialized leaf morphologies of Gnetum",
-      "used_for": ["close_negative_controls"]
+      "used_for": [
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S10",
@@ -654,7 +761,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "百岁兰 Welwitschia mirabilis",
-      "used_for": ["common_zh"]
+      "used_for": [
+        "common_zh"
+      ]
     },
     {
       "source_id": "S11",
@@ -664,7 +773,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Welwitschia mirabilis Hook.f.",
-      "used_for": ["sci_name"]
+      "used_for": [
+        "sci_name"
+      ]
     },
     {
       "source_id": "S12",
@@ -674,7 +785,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "They were collected in the Crato Formation, which is dated by palynomorphs and ostracods as Late Aptian (114 to 112 million years ago).",
-      "used_for": ["earth_context"]
+      "used_for": [
+        "earth_context"
+      ]
     },
     {
       "source_id": "S13",
@@ -684,7 +797,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "Welwitschia lacks the gnetalean pattern of regular double fertilization, as found in Ephedra and Gnetum, involving sperm from a single pollen tube to yield two zygotes.",
-      "used_for": ["life_history", "close_negative_controls"]
+      "used_for": [
+        "life_history",
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S14",
@@ -694,7 +810,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "After more than 20 years of extensive study we found clear evidence that Welwitschia mirabilis Hook.f. is able to take up CO2 at night in both of its natural ecosystems, the Namib desert and the Mopane savannah, and hence should be classified a crassulacean acid metabolism (CAM) plant.",
-      "used_for": ["life_history", "anatomy_physiology"]
+      "used_for": [
+        "life_history",
+        "anatomy_physiology"
+      ]
     },
     {
       "source_id": "S15",
@@ -704,7 +823,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "This species has an extremely long lifespan of up to 2,000 years and bears a single pair of opposite leaves that persist whilst alive.",
-      "used_for": ["life_history", "genome_profile"]
+      "used_for": [
+        "life_history",
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S16",
@@ -714,7 +836,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The phenotype indicated the silence of WmMYB111 could delay leaf senescence",
-      "used_for": ["solved_mechanisms", "experimental_tractability"]
+      "used_for": [
+        "solved_mechanisms",
+        "experimental_tractability"
+      ]
     },
     {
       "source_id": "S17",
@@ -724,7 +849,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "Further genome-wide association analyses indicate that Welwitschia has an XY-type sex-determination system, with the sex-linked region located at 72.04-92.82 Mb on chromosome 6.",
-      "used_for": ["open_genetic_puzzles", "experimental_tractability"]
+      "used_for": [
+        "open_genetic_puzzles",
+        "experimental_tractability"
+      ]
     },
     {
       "source_id": "S18",
@@ -734,7 +862,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The bristlecone pine, Pinus longaeva, is the oldest known living eukaryotic organism, with the oldest on record turning 4770 years old in 2005.",
-      "used_for": ["distant_convergent_peers"]
+      "used_for": [
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S19",
@@ -744,7 +874,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The primary goal of this project was to generate a reference genome sequence for P. longaeva that, among its many possible applications, will serve as an important genetic resource to better understand the genetic mechanisms underlying its extreme longevity and its adaptation to the extreme environmental conditions where it is found.",
-      "used_for": ["distant_convergent_peers"]
+      "used_for": [
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S20",
@@ -754,7 +886,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"id\": \"cretaceous\"",
-      "used_for": ["earth_periods", "earth_context"]
+      "used_for": [
+        "earth_periods",
+        "earth_context"
+      ]
     },
     {
       "source_id": "S21",
@@ -764,7 +899,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "This study was authorized by the National Commission on Research, Science and Technology of Namibia (Research Permit RCIV00032018)",
-      "used_for": ["experimental_tractability"]
+      "used_for": [
+        "experimental_tractability"
+      ]
     },
     {
       "source_id": "S22",
@@ -774,7 +911,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"assembly_level\":\"Scaffold\"",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S23",
@@ -784,7 +923,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Scaffold",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S24",
@@ -794,13 +935,16 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The CO2 gas exchange of Welwitschia is that of a C3 plant under arid conditions.",
-      "used_for": ["life_history", "anatomy_physiology"]
+      "used_for": [
+        "life_history",
+        "anatomy_physiology"
+      ]
     }
   ],
   "pending_notes": [
     "世代时间 [待确认]",
     "个体倍性与细胞学染色体计数 [待确认]",
-    "IUCN 受威胁等级与 CITES 附录级别 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
     "叶片是否能直接吸收海雾水分 [待确认]",
     "单株球果与种子产量级 [待确认]",
     "CAM 与 C3 光合路径文献争议尚无定论",

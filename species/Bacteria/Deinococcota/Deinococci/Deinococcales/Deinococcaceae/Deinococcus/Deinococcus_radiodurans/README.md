@@ -2,7 +2,7 @@
 
 # 耐辐射奇球菌 · *Deinococcus radiodurans*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`563955` · **IUCN**：`[待确认]` · **NCBI TaxID**：`1299` · **GBIF**：[`9797722`](https://www.gbif.org/species/9797722)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`563955` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`1299` · **GBIF**：[`9797722`](https://www.gbif.org/species/9797722)  
 **遗传学问题标签**：`耐脱水 / 复苏` · `休眠 / 滞育`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
@@ -123,7 +123,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
 
 ### 4. 待核实事项
 
-- 耐辐射奇球菌没有 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9797722/iucnRedListCategory）。
 - 两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 `GCF_020546685.1` 总长 3,279,598 bp。两者都注明各自来源，不互相替换。
 - 奇球菌属抗逆机制的精确起源年代 `[待确认]`。
 - 本页未逐篇核对基因组工程方法学文献，相关细节 `[待确认]`。
@@ -164,7 +164,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -462,7 +462,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9797722/iucnRedListCategory）。",
     "两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 GCF_020546685.1 总长 3,279,598 bp。两者都注明各自来源，不互相替换。",
     "精确起源年代 [待确认]",
     "基因组工程方法学文献未逐篇核对 [待确认]"

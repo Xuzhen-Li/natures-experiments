@@ -2,7 +2,7 @@
 
 # 天蓝色链霉菌 · *Streptomyces coelicolor*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`102276` · **IUCN**：`[待确认]` · **NCBI TaxID**：`100226` · **GBIF**：[`3223691`](https://www.gbif.org/species/3223691)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`102276` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`100226` · **GBIF**：[`3223691`](https://www.gbif.org/species/3223691)  
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -131,7 +131,7 @@ A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

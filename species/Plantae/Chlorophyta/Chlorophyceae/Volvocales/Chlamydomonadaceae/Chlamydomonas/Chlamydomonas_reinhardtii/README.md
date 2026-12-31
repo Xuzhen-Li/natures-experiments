@@ -2,7 +2,7 @@
 
 # 莱茵衣藻 · *Chlamydomonas reinhardtii*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`33153` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3055` · **GBIF**：[`5271221`](https://www.gbif.org/species/5271221)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`33153` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`3055` · **GBIF**：[`5271221`](https://www.gbif.org/species/5271221)  
 **遗传学问题标签**：`感觉极端`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan) · [没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour) · [植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -105,7 +105,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000002595.2`（`Chlamydomonas_rei
 
 ### 4. 待核实事项
 
-- 莱茵衣藻没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。
 - 两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种本身的精确起源年代 `[待确认]`。
 - 眼点趋光的具体分子通路 `[待确认]`。
@@ -141,7 +141,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000002595.2`（`Chlamydomonas_rei
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -343,7 +343,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000002595.2`（`Chlamydomonas_rei
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。",
     "两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。",
     "物种本身精确起源年代 [待确认]",
     "眼点趋光通路 [待确认]"

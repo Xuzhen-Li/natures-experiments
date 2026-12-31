@@ -2,7 +2,7 @@
 
 # 葡萄 · *Vitis vinifera*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`756728` · **IUCN**：`[待确认]` · **NCBI TaxID**：`29760` · **GBIF**：[`5372392`](https://www.gbif.org/species/5372392)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`756728` · **IUCN**：`LC` · **NCBI TaxID**：`29760` · **GBIF**：[`5372392`](https://www.gbif.org/species/5372392)  
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -97,7 +97,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。
 - 2007 年基因组论文的长度本页未摘录 [待确认]
 
 ---
@@ -131,7 +131,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "LC",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -321,7 +321,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。",
     "2007 年基因组论文的长度本页未摘录 [待确认]"
   ]
 }

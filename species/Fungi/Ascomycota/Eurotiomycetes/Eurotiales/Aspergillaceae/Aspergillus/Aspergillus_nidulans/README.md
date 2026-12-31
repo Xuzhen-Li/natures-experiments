@@ -2,7 +2,7 @@
 
 # 构巢曲霉 · *Aspergillus nidulans*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`117339` · **IUCN**：`[待确认]` · **NCBI TaxID**：`162425` · **GBIF**：[`5260160`](https://www.gbif.org/species/5260160)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`117339` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`162425` · **GBIF**：[`5260160`](https://www.gbif.org/species/5260160)  
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -128,7 +128,7 @@ NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_00001142
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

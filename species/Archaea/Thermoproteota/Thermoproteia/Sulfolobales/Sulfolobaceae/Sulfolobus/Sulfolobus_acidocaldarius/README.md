@@ -2,7 +2,7 @@
 
 # 嗜酸热硫化叶菌 · *Sulfolobus acidocaldarius*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`98118` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2285` · **GBIF**：[`1000053`](https://www.gbif.org/species/1000053)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`98118` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2285` · **GBIF**：[`1000053`](https://www.gbif.org/species/1000053)  
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GC
 
 ### 4. 待核实事项
 
-- 嗜酸热硫化叶菌 IUCN 等级不适用或未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。
 - 主图许可为 CC BY-SA 3.0，不是 CC BY。
 - 本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
@@ -131,7 +131,7 @@ NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GC
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -314,7 +314,7 @@ NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GC
     }
   ],
   "pending_notes": [
-    "嗜酸热硫化叶菌 IUCN 等级不适用或未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。",
     "主图许可为 CC BY-SA 3.0，不是 CC BY。",
     "本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"

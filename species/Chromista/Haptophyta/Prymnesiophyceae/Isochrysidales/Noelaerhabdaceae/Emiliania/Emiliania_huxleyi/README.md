@@ -2,7 +2,7 @@
 
 # 赫氏颗石藻 · *Emiliania huxleyi*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`695761` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2903` · **GBIF**：[`5423960`](https://www.gbif.org/species/5423960)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`695761` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2903` · **GBIF**：[`5423960`](https://www.gbif.org/species/5423960)  
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
 
@@ -88,7 +88,7 @@ NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `G
 
 ### 4. 待核实事项
 
-- 赫氏颗石藻 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5423960/iucnRedListCategory）。
 - 本轮没有找到合适的 CC BY 机制配图，颗石形成过程的示意图留给后续示意图任务。
 - 2013 年论文在 Europe PMC 的许可记录为 cc by-nc-sa，因此没有转载该文插图。
 - 物种精确起源年代 `[待确认]`。
@@ -123,7 +123,7 @@ NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `G
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -306,7 +306,7 @@ NCBI Datasets 对菌株 CCMP1516（TaxID 280463）的参考基因组记录为 `G
     }
   ],
   "pending_notes": [
-    "赫氏颗石藻 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5423960/iucnRedListCategory）。",
     "本轮没有找到合适的 CC BY 机制配图，颗石形成过程的示意图留给后续示意图任务。",
     "2013 年论文在 Europe PMC 的许可记录为 cc by-nc-sa，因此没有转载该文插图。",
     "物种精确起源年代 `[待确认]`。"

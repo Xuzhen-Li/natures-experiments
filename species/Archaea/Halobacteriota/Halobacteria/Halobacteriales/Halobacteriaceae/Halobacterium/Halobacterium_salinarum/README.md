@@ -2,7 +2,7 @@
 
 # 盐生盐杆菌 · *Halobacterium salinarum*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`33192` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2242` · **GBIF**：[`7357253`](https://www.gbif.org/species/7357253)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`33192` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2242` · **GBIF**：[`7357253`](https://www.gbif.org/species/7357253)  
 **遗传学问题标签**：`极端盐度耐受` · `极端代谢` · `感官极端或生物电`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes) · [没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
@@ -119,7 +119,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
 
 ### 4. 待核实事项
 
-- 盐生盐杆菌没有 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7357253/iucnRedListCategory）。
 - NRC-1 与 91-R6 两个菌株的基因组差异本页未逐项比较，标 `[待确认]`。
 - 细菌视紫红质的精确起源年代 `[待确认]`。
 - *Halobacterium halobium* 与 *Halobacterium salinarum* 的名称对应关系，本页按 Eichler（2023）的综述背景处理，命名史细节 `[待确认]`。
@@ -158,7 +158,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -434,7 +434,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7357253/iucnRedListCategory）。",
     "NRC-1 与 91-R6 基因组差异未逐项比较 [待确认]",
     "细菌视紫红质精确起源年代 [待确认]",
     "Halobacterium halobium 命名史细节 [待确认]"

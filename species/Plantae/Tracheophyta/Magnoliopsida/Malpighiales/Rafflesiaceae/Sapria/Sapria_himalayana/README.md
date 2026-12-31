@@ -2,7 +2,7 @@
 
 # 喜马拉雅寄生花 · *Sapria himalayana*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1053599` · **IUCN**：`[待确认]` · **NCBI TaxID**：`289637` · **GBIF**：[7279689](https://www.gbif.org/species/7279689)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1053599` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`289637` · **GBIF**：[7279689](https://www.gbif.org/species/7279689)  
 **遗传学问题标签**：`基因组缩小 / 丢失` · `特殊共生`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -112,7 +112,7 @@ flowchart LR
 
 - 喜马拉雅寄生花的染色体数目与倍性 `[待确认]`。
 - 个体生活史周期（从寄主内潜伏到开花）、最大寿命与世代时间实测值 `[待确认]`。
-- IUCN 受威胁等级、CITES 附录级别与种级精确起源年代 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7279689/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。
 
 ---
 
@@ -159,11 +159,18 @@ flowchart LR
   "origin_kind": null,
   "origin_source": "S3",
   "origin_quote": "We present results of phylogenetic analyses of mitochondrial, nuclear, and plastid data showing that Rafflesiaceae are derived from within Euphorbiaceae, the spurge family.",
-  "earth_periods": ["quaternary", "neogene", "paleogene", "cretaceous"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene",
+    "cretaceous"
+  ],
   "habitat_biome": "南亚至东南亚热带与亚热带山地森林（专性内寄生于葡萄科崖爬藤属藤本）",
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "扔掉根茎叶与全部叶绿体基因组，却潜伏寄主体内窃取基因并开出硕大红花",
   "documentary_story": "在东南亚与喜马拉雅东段潮湿的林下，若不是花期突然冒出一朵鲜红带黄斑的硕大花朵，你根本察觉不到喜马拉雅寄生花的存在。它与大王花同属大花草科，是一株彻底抛弃常规植物躯体的全内寄生开花植物——没有根、没有茎、也没有绿叶，平时化作细微细胞索潜伏在葡萄科藤本寄主的组织里吸取养分。[S1][S2] 拆开它的基因组，能看到被子植物世界最剧烈的基因大拆除：叶绿体基因组彻底消失，核心保守基因丢失高达 44% 至 54%，全基因组仅保留 13,670 个蛋白编码基因，但保留基因的内含子却两极分化，最长接近 100 kb。[S1][S2] 与此同时，它从葡萄科寄主处大规模窃取了水平转移基因：核基因组至少 1.2% 来自寄主并记录着早已更换的古代寄主史，824 kb 裂分为 40 条环状染色体的线粒体中更有高达 60% 源自寄主 DNA，成为研究植物基因组缩减与跨物种基因交流的极端样本。[S1][S4]",
   "earth_context": "分子系统发育证实大花草科源自开着细微小花的大戟科内部，并在干群谱系上实现了约 79 倍的花径暴涨。本地 OneZoom 生命树中大花草科节点未标注年代，喜马拉雅寄生花自身的种级精确起源年代仍 [待确认]；现生种群伴随亚洲热带与亚热带山地森林中的葡萄科寄主延续至今（第四纪）。[S3][S6]",
@@ -196,7 +203,9 @@ flowchart LR
       "unit": "%",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["genome_reduction"]
+      "problem_tags": [
+        "genome_reduction"
+      ]
     },
     {
       "trait_id": "extreme_intron_disparity",
@@ -207,7 +216,9 @@ flowchart LR
       "unit": "kb",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["genome_reduction"]
+      "problem_tags": [
+        "genome_reduction"
+      ]
     },
     {
       "trait_id": "host_to_parasite_hgt_nuclear_and_mito",
@@ -218,14 +229,21 @@ flowchart LR
       "unit": "%",
       "quant_status": "measured",
       "source_id": "S4",
-      "problem_tags": ["symbiosis", "genome_reduction"]
+      "problem_tags": [
+        "symbiosis",
+        "genome_reduction"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "营养体彻底退化为寄生在寄主藤本内部的丝状内生组织，无根、茎、叶，仅在繁殖期于寄主表面形成鲜红带淡黄斑纹的大型花朵；所属大花草科曾经历约 79 倍花径暴涨。",
     "physiology_zh": "彻底失去光合作用与叶绿体基因组，但残留质体很可能仍合成必需脂肪酸及芳香族氨基酸/赖氨酸；趋同水平转移基因集中表达于寄生—寄主界面协助掠夺养分。",
     "cost_zh": "彻底丧失自养生存能力，完全受限于特定葡萄科崖爬藤属寄主的分布与健康，难以人工独立离体栽培。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -243,7 +261,12 @@ flowchart LR
     "sequencing_note": "已公开两套独立核基因组 Scaffold 级组装（GCA_029783825.1 / PRJNA797720 与 GCA_016808135.1 / PRJNA686196）以及 824 kb / 40 条环状染色体的完整线粒体基因组；核染色体数目与倍性 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/289637/dataset_report",
-    "sources": ["S1", "S2", "S4", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4",
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_only",
@@ -252,7 +275,11 @@ flowchart LR
     "genetic_tools": "拥有两套公开核基因组组装、40 环线粒体基因组与寄生界面转录组，比较基因组资源丰富，但尚无本体转化或基因编辑体系。",
     "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。热带山地野生居群采样须遵循所在国野生植物保护法规与林区采研许可。",
     "overall_score": "low",
-    "sources": ["S1", "S2", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S5"
+    ]
   },
   "close_negative_controls": [
     {
@@ -303,7 +330,12 @@ flowchart LR
     {
       "mechanism_id": "sapria-extreme-gene-loss-and-introns",
       "title_zh": "44%–54% 保守基因丢失与极端双峰内含子架构",
-      "genes_or_pathways": ["photosynthesis genes", "body-plan genes", "100-kb introns", "HGT"],
+      "genes_or_pathways": [
+        "photosynthesis genes",
+        "body-plan genes",
+        "100-kb introns",
+        "HGT"
+      ],
       "summary_zh": "喜马拉雅寄生花丢失了 44%–54% 核心真蔷薇类基因（集中于光合、营养体、营养吸收与防御），仅留 13,670 个编码基因，同时保留基因呈现近 100 kb 超长内含子与极短/无内含子的剧烈分化。",
       "evidence_type": "comparative_genomics",
       "doi_or_url": "https://doi.org/10.1016/j.cub.2020.12.045",
@@ -313,7 +345,11 @@ flowchart LR
     {
       "mechanism_id": "sapria-plastome-loss-and-interface-hgt",
       "title_zh": "叶绿体基因组彻底丢失与寄生界面纯化选择 HGT",
-      "genes_or_pathways": ["plastid fatty acid biosynthesis", "aromatic amino acid biosynthesis", "interface HGT"],
+      "genes_or_pathways": [
+        "plastid fatty acid biosynthesis",
+        "aromatic amino acid biosynthesis",
+        "interface HGT"
+      ],
       "summary_zh": "尽管叶绿体基因组完全丢失，残留质体仍可能合成必需脂肪酸与芳香族氨基酸/赖氨酸；来自寄主的水平转移基因处于纯化选择下，与菟丝子、列当科的趋同 HGT 一样主要在寄生—寄主界面表达，搭建掠夺养分的分子桥梁。",
       "evidence_type": "comparative_genomics_and_transcriptomics",
       "doi_or_url": "https://doi.org/10.1186/s12915-023-01620-3",
@@ -323,7 +359,11 @@ flowchart LR
     {
       "mechanism_id": "sapria-mitogenome-circular-hgt",
       "title_zh": "RECX / ODB1 丢失与 40 条环状线粒体染色体中的 60% 外来 DNA",
-      "genes_or_pathways": ["RECX", "ODB1", "circular mitogenome chromosomes"],
+      "genes_or_pathways": [
+        "RECX",
+        "ODB1",
+        "circular mitogenome chromosomes"
+      ],
       "summary_zh": "大花草科祖先丢失重组监控基因 RECX 与 ODB1，伴随染色体共线性完全丧失；喜马拉雅寄生花将 824 kb 线粒体裂分为 40 条环状染色体，把高达 60% 的寄主来源外来 DNA 隔离储存在 21 条以非编码区为主的自主环状染色体中。",
       "evidence_type": "comparative_genomics",
       "doi_or_url": "https://doi.org/10.1093/gbe/evag300",
@@ -338,7 +378,9 @@ flowchart LR
       "why_tractable_zh": "两套核基因组组装（GCA_029783825.1 与 GCA_016808135.1）已公开，对照同目自养木薯（OTT 339369）与独立全寄生南美菟丝子（OTT 839684）做质体靶向信号肽比较，即可锁定被子植物「最低限度质体」必需基因集。",
       "negative_ott": 339369,
       "convergent_ott": 839684,
-      "problem_tags": ["genome_reduction"]
+      "problem_tags": [
+        "genome_reduction"
+      ]
     },
     {
       "puzzle_id": "sapria-hgt-floral-gigantism-coupling",
@@ -346,7 +388,10 @@ flowchart LR
       "why_tractable_zh": "可整合喜马拉雅寄生花与大王花属花芽发育时空转录组，并以木薯（OTT 339369）微小花发育网络作阴性参照，定位巨花器官大小调控中的特有顺式变化与 HGT 贡献。",
       "negative_ott": 339369,
       "convergent_ott": 839684,
-      "problem_tags": ["symbiosis", "genome_reduction"]
+      "problem_tags": [
+        "symbiosis",
+        "genome_reduction"
+      ]
     }
   ],
   "problem_tags": [
@@ -394,7 +439,7 @@ flowchart LR
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
     "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
-    "传粉生态定量参数、IUCN 受威胁等级、CITES 附录级别与种级精确起源年代 [待确认]"
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7279689/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。"
   ]
 }
 ```

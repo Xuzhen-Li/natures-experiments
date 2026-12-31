@@ -2,7 +2,7 @@
 
 # 酿酒酵母 · *Saccharomyces cerevisiae*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`356221` · **IUCN**：`[待确认]` · **NCBI TaxID**：`4932` · **GBIF**：[`7440012`](https://www.gbif.org/species/7440012)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`356221` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`4932` · **GBIF**：[`7440012`](https://www.gbif.org/species/7440012)  
 **遗传学问题标签**：`多倍化`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -107,7 +107,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000146045.2`（`R64`，株系 S28
 
 ### 4. 待核实事项
 
-- 酿酒酵母没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。
 - 两个数字都保留：1996 年论文写作 5,885 个潜在蛋白编码基因，NCBI 注释为 6,477 个基因。两者都注明各自来源，不互相替换。
 - 全基因组加倍的具体年代 `[待确认]`。
 - 物种本身的精确起源年代 `[待确认]`。
@@ -145,7 +145,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000146045.2`（`R64`，株系 S28
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -358,7 +358,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000146045.2`（`R64`，株系 S28
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。",
     "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
     "全基因组加倍的具体年代 [待确认]",
     "物种本身精确起源年代 [待确认]"

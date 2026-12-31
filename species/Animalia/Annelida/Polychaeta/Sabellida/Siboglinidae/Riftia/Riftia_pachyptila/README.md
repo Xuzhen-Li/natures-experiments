@@ -2,7 +2,7 @@
 
 # 巨型管虫 · *Riftia pachyptila*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`954033` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6426` · **GBIF**：[2329590](https://www.gbif.org/species/2329590)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`954033` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`6426` · **GBIF**：[2329590](https://www.gbif.org/species/2329590)  
 **遗传学问题标签**：`特殊共生` · `极端代谢` · `缺氧耐受`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -117,7 +117,7 @@ flowchart LR
 
 - NCBI Datasets v2 尚未挂接 TaxID `6426` 的正式组装号，宿主基因组的精确总长（bp）、Scaffold N50、染色体数目与倍性仍 `[待确认]`。
 - 巨型管虫的自然最大寿命、野外生长速率与平均世代时间实测值尚 `[待确认]`。
-- IUCN 受威胁等级、CITES 附录状态与种级精确起源年代同样 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329590/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。
 
 ---
 
@@ -164,11 +164,18 @@ flowchart LR
   "origin_kind": null,
   "origin_source": "S5",
   "origin_quote": "Phylogenetic analyses combining fifteen mitochondrial genes and the nuclear 18S rRNA gene recovered Lamellibrachia as sister to the remaining Vestimentifera and Riftia pachyptila as separate from the other vent-endemic taxa.",
-  "earth_periods": ["quaternary", "neogene", "paleogene", "cretaceous"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene",
+    "cretaceous"
+  ],
   "habitat_biome": "深海热液喷口高压、无光、富硫化氢极端化能生态系",
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "成体无口无肠，在深海黑烟囱旁靠体内硫氧化细菌把剧毒硫化氢炼成全部食粮",
   "documentary_story": "在数千米深、终年不见阳光的太平洋热液喷口旁，成簇洁白硬管顶端探出鲜红的羽毛状鳃羽，这就是巨型管虫。成体巨型管虫彻底丢掉了嘴、消化道和肛门，躯干大半被特化的「营养体」占据，里面寄居着专性化能自养硫氧化细菌 Candidatus Endoriftia persephone。[S1] 宿主通过鲜红鳃羽同步吸收氧气、二氧化碳与对多数动物剧毒的硫化氢，输送给体内细菌；共生菌则在高压深海里同时运转还原性三羧酸循环和卡尔文循环两条固碳通路，把硫化氢氧化的化学能转化为养分，而宿主不仅吸收产物，还靠胞内溶酶体消化菌体并把营养体兼作造血与排泄储存器官。[S1][S2] 尽管体构高度特化，它的基因组却保留着近乎完整的 Hox 基因簇，每一代幼体还必须从周围海水中水平筛选并招募自由生活的共生菌，构成动物界最极端的化能共生实验。[S1][S3]",
   "earth_context": "西伯加虫科（Siboglinidae）深海管虫依托洋中脊热液与冷泉化能生态系演化辐射，线粒体基因组系统发育显示 Riftia pachyptila 独立于其他热液特有管虫支系。本地 OneZoom 生命树中该科及环节动物门节点未提供年代标注，其种级精确起源年代仍 [待确认]；现生群落繁荣于东太平洋深海热液喷口并延续至今（第四纪）。[S5][S6]",
@@ -201,7 +208,10 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["symbiosis", "extreme_metabolism"]
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "dual_carbon_fixation_symbiont",
@@ -212,7 +222,10 @@ flowchart LR
       "unit": "fold",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["symbiosis", "extreme_metabolism"]
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "sulfide_detox_oxygen_transport",
@@ -223,14 +236,21 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["hypoxia_tolerance", "extreme_metabolism"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "extreme_metabolism"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "身居坚硬白色几丁质管内，顶端具高细胞周转的鲜红羽状鳃羽；成体无口、无肠、无肛门，躯干内部被富含细菌的营养体占据，但仍保有近乎完整的 Hox 发育基因簇。",
     "physiology_zh": "鳃羽同步摄取氧、二氧化碳与硫化氢输送至营养体；共生菌双轨运转 rCAC 与 CBB 固碳；宿主靠溶酶体胞内消化控制菌群稳态，营养体含抗菌脂肪酸与溶血磷脂抑制外来革兰氏阳性菌。",
     "cost_zh": "对深海高压、持续硫化氢喷流与特定环境共生菌库形成绝对依赖，热液喷口熄灭即导致整片群落死亡，且离开高压原位环境极难存活。",
-    "sources": ["S1", "S2", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": false,
@@ -248,7 +268,10 @@ flowchart LR
     "sequencing_note": "2022 年 MBE 论文（PMID 34893862，BioProject PRJNA754493）已公开宿主基因组草图与多组织转录组数据，同时有多套共生菌宏基因组；NCBI Datasets v2 尚未挂接正式 RefSeq/GenBank 组装号。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6426/dataset_report",
-    "sources": ["S1", "S6"]
+    "sources": [
+      "S1",
+      "S6"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_only",
@@ -257,7 +280,11 @@ flowchart LR
     "genetic_tools": "已具备宿主基因组草图、多组织转录组、共生菌宏基因组与高压舱生理酶活测定手段，尚无遗传转化或基因编辑工具。",
     "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。深海热液区采样须遵守国际海域科研规范及相应专属经济区采样许可。",
     "overall_score": "low",
-    "sources": ["S1", "S2", "S6"]
+    "sources": [
+      "S1",
+      "S2",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -295,7 +322,14 @@ flowchart LR
     {
       "mechanism_id": "riftia-host-genome-symbiostasis",
       "title_zh": "宿主基因组精简与硫解毒/溶酶体/免疫模块扩张",
-      "genes_or_pathways": ["Hox cluster", "sulfur metabolism", "detoxification", "oxygen transport", "lysosomal digestion", "innate immunity"],
+      "genes_or_pathways": [
+        "Hox cluster",
+        "sulfur metabolism",
+        "detoxification",
+        "oxygen transport",
+        "lysosomal digestion",
+        "innate immunity"
+      ],
       "summary_zh": "巨型管虫宿主基因组呈现还原演化，但精准扩张了硫代谢、解毒、抗氧化、氧运输、免疫与溶酶体消化基因家族，同时保有近乎完整的 Hox 簇；先天免疫主要作用于幼体感染建群期，成体稳态靠营养体胞内消化维持。",
       "evidence_type": "comparative_genomics_and_transcriptomics",
       "doi_or_url": "https://doi.org/10.1093/molbev/msab347",
@@ -305,7 +339,12 @@ flowchart LR
     {
       "mechanism_id": "riftia-dual-autotrophic-fixation",
       "title_zh": "共生菌同时运行 rCAC 与 CBB 双固碳通路",
-      "genes_or_pathways": ["ACL (ATP-dependent citrate lyase)", "RubisCO", "rCAC", "CBB"],
+      "genes_or_pathways": [
+        "ACL (ATP-dependent citrate lyase)",
+        "RubisCO",
+        "rCAC",
+        "CBB"
+      ],
       "summary_zh": "高压舱原位培养证实，营养体内共生菌同时保持 rCAC（ACL）与 CBB（RubisCO）两条自养固碳通路活性，并在低硫化氢供给时将 ACL 转录水平提升 4–5 倍。",
       "evidence_type": "physiological_and_molecular",
       "doi_or_url": "https://doi.org/10.1128/AEM.00794-21",
@@ -315,7 +354,13 @@ flowchart LR
     {
       "mechanism_id": "riftia-polyclonal-partner-choice",
       "title_zh": "水平传播与选择性多克隆共生菌招募",
-      "genes_or_pathways": ["gyrB", "atpA", "uvrD", "recA", "partner choice"],
+      "genes_or_pathways": [
+        "gyrB",
+        "atpA",
+        "uvrD",
+        "recA",
+        "partner choice"
+      ],
       "summary_zh": "高覆盖宏基因组揭示成体管虫携带以单一优势型为主、含低频变体的多克隆共生菌群，且其遗传多样性显著窄于环境自由生活种群，表明宿主伴侣选择既具筛选力又保留一定弹性。",
       "evidence_type": "metagenomics",
       "doi_or_url": "https://doi.org/10.1098/rspb.2018.1281",
@@ -330,7 +375,10 @@ flowchart LR
       "why_tractable_zh": "已有宿主基因组与成体多组织转录组，若在深海采集或高压育苗中获得幼体变态时序样本，对照完整消化道的小头虫（OTT 707082）即可锁定消化道退化的关键调控模块。",
       "negative_ott": 707082,
       "convergent_ott": 388568,
-      "problem_tags": ["symbiosis", "extreme_metabolism"]
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ]
     },
     {
       "puzzle_id": "riftia-larval-immune-gatekeeper",
@@ -338,7 +386,9 @@ flowchart LR
       "why_tractable_zh": "结合宿主免疫扩张基因清单、环境与成体菌群宏基因组以及跨门趋同对照绿叶海天牛（OTT 388568），可筛选动物建立胞内自养共生的保守免疫耐受因子。",
       "negative_ott": 707082,
       "convergent_ott": 388568,
-      "problem_tags": ["symbiosis"]
+      "problem_tags": [
+        "symbiosis"
+      ]
     }
   ],
   "problem_tags": [
@@ -387,7 +437,7 @@ flowchart LR
   "pending_notes": [
     "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
     "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
-    "IUCN 红色名录等级、CITES 附录状态与种级精确起源年代 [待确认]"
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329590/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。"
   ]
 }
 ```

@@ -2,7 +2,7 @@
 
 # 激烈火球菌 · *Pyrococcus furiosus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1043510` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2261` · **GBIF**：[`1000309`](https://www.gbif.org/species/1000309)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1043510` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2261` · **GBIF**：[`1000309`](https://www.gbif.org/species/1000309)  
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
@@ -130,7 +130,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

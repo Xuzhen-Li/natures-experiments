@@ -2,7 +2,7 @@
 
 # 非洲鳉 · *Nothobranchius furzeri*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`513643` · **IUCN**：`[待确认]` · **NCBI TaxID**：`105023` · **GBIF**：[`2348706`](https://www.gbif.org/species/2348706)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`513643` · **IUCN**：`LC` · **NCBI TaxID**：`105023` · **GBIF**：[`2348706`](https://www.gbif.org/species/2348706)  
 **遗传学问题标签**：`长寿`
 **大生物学问题**：[有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
@@ -129,7 +129,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "LC",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

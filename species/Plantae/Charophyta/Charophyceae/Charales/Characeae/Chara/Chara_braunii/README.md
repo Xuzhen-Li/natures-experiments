@@ -2,7 +2,7 @@
 
 # 布氏轮藻 · *Chara braunii*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`179069` · **IUCN**：`[待确认]` · **NCBI TaxID**：`69332` · **GBIF**：[`5270720`](https://www.gbif.org/species/5270720)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`179069` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`69332` · **GBIF**：[`5270720`](https://www.gbif.org/species/5270720)  
 **遗传学问题标签**：`登陆`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -130,7 +130,7 @@ NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

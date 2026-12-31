@@ -187,11 +187,19 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Actinopterygii node 773483 age 382.6 Ma, Actinopteri node 285821 age 350.1 Ma, Teleostei node 212201 age 283.3 Ma, Ostariophysi node 803544 age 200.5 Ma, and Otophysi node 285818 age 175.5 Ma in local oz.sqlite; Cypriniformes age is None; species-level origin of Danio rerio [待确认].",
-  "earth_periods": ["devonian", "carboniferous", "permian", "jurassic", "quaternary"],
+  "earth_periods": [
+    "devonian",
+    "carboniferous",
+    "permian",
+    "jurassic",
+    "quaternary"
+  ],
   "habitat_biome": "淡水模式种；本轮配图为水族箱活体。参考基因组样本 strain M-AB。野生精确分布定量 [待确认]。",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "硬骨鱼脾脏发育金标准：tlx1 突变造成先天无脾；成体造血在全肾髓；NCBI 科名 Danionidae，GBIF 传统科名 Cyprinidae",
   "documentary_story": "斑马鱼是鲤形目小型淡水鱼，也是发育、造血与免疫研究里最常用的硬骨鱼模式种之一。NCBI 当前科名是 Danionidae，GBIF Backbone 仍把本种放在传统科名 Cyprinidae，两套科名都要记录。2019 年实验写明，斑马鱼 tlx1 突变造成先天无脾；无脾鱼在标准饲养下可存活繁殖，感染后存活率下降。[S1] 该文摘要没有出现人类孤立性先天无脾症字样，直接对读句目前待确认。造血干细胞早期在主动脉–性腺–中肾区出生，迁到尾部造血组织扩增，最后定居肾髓；成体全肾髓是造血场所。[S5][S12] 2018 年活体成像追踪的是尾部造血组织中的干细胞归巢，不是脾脏树突状细胞活体成像。[S6] 2010 年鉴定出与哺乳动物树突状细胞相似的抗原呈递细胞亚群，并能抗原依赖地激活 T 淋巴细胞；摘要没有点名脾脏。[S2] 2022 年进一步看到，Zbtb46 缺失后脾中肾髓来源树突状细胞堆积，脾内这些细胞对 CD4 阳性 T 细胞激活刺激强。[S3] 2023 年给出斑马鱼脾脏免疫细胞单细胞图谱。[S4] 2026 年从脾脏黑色素巨噬细胞中心找到带滤泡树突状细胞相关标志的群体，摘要用的是 suggesting，功能确认仍待确认。[S7] 当前参考基因组是 GRCz13ab，旧参考 GRCz11 已被抑制。[S8]",
   "earth_context": "本地 OneZoom 叶节点 Danio rerio（OTT 1005914）无年代。目 Cypriniformes age 为 None。纲 Actinopterygii（OTT 773483）age 382.6 Ma，Actinopteri（OTT 285821）age 350.1 Ma，Teleostei（OTT 212201）age 283.3 Ma，Ostariophysi（OTT 803544）age 200.5 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S9]",
@@ -224,7 +232,9 @@ graph LR
       "unit": "spleen_development",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "danio_rerio_dc_like_apc_t_activation",
@@ -235,7 +245,9 @@ graph LR
       "unit": "antigen_presentation",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "danio_rerio_spleen_immune_atlas",
@@ -246,14 +258,22 @@ graph LR
       "unit": "spleen_cell_atlas",
       "quant_status": "measured",
       "source_id": "S4",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "鲤形目硬骨鱼，具独立脾脏。tlx1 突变可造成先天无脾。成体造血场所是全肾髓。脾脏有黑色素巨噬细胞中心。真正哺乳动物式 FDC 是否已功能确认 [待确认]。",
     "physiology_zh": "保留硬骨鱼适应性免疫骨架。DC 样 APC 可抗原依赖激活 T 细胞。Zbtb46 控制肾髓来源 DC 的共刺激分子；缺失后脾内 KMDC 对 CD4+ T 激活刺激强。HSPC 经 AGM、尾部造血组织后定居肾髓。",
     "cost_zh": "人类 ICA 与本种 tlx1 模型的直接对读句本轮未在 Xie 2019 摘要出现。脾脏 cDC 活体成像专门论文本轮未核到。NCBI 与 GBIF 科名不一致，引用分类时必须同时记录。",
-    "sources": ["S1", "S2", "S3", "S4", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -271,7 +291,9 @@ graph LR
     "sequencing_note": "Complete Genome 级组装 GRCz13ab；Oxford Nanopore PromethION 与 PacBio；注释 GCF_052040795.2-RS_2026_08，基因总数 54900，蛋白编码 28509。样本 strain M-AB。当前参考不是 GRCz11。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7955/dataset_report",
-    "sources": ["S8"]
+    "sources": [
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -280,7 +302,11 @@ graph LR
     "genetic_tools": "拥有 Complete Genome 级参考基因组、CRISPR tlx1 无脾模型、脾脏单细胞图谱与造血活体成像。",
     "ethics_or_permit": "IUCN LC；模式鱼饲养与实验须遵循当地实验动物规范。",
     "overall_score": "high",
-    "sources": ["S1", "S4", "S8"]
+    "sources": [
+      "S1",
+      "S4",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -359,7 +385,10 @@ graph LR
     {
       "mechanism_id": "danio-tlx1-congenital-asplenia",
       "title_zh": "tlx1 突变造成斑马鱼先天无脾",
-      "genes_or_pathways": ["tlx1", "spleen development"],
+      "genes_or_pathways": [
+        "tlx1",
+        "spleen development"
+      ],
       "summary_zh": "斑马鱼 tlx1 突变造成先天无脾。作者提出 tlx1 在鱼类中也是脾脏发育的关键调控因子，与哺乳动物一致。摘要未写人类 ICA。",
       "evidence_type": "crispr_knockout_and_infection_survival",
       "doi_or_url": "https://doi.org/10.1016/j.fsi.2019.10.065",
@@ -369,7 +398,13 @@ graph LR
     {
       "mechanism_id": "danio-dc-like-apc-t-activation",
       "title_zh": "DC 样 APC 可抗原依赖激活 T 淋巴细胞",
-      "genes_or_pathways": ["PNA", "il12", "iclp1", "csf1r", "MHC class II"],
+      "genes_or_pathways": [
+        "PNA",
+        "il12",
+        "iclp1",
+        "csf1r",
+        "MHC class II"
+      ],
       "summary_zh": "斑马鱼存在与哺乳动物 DC 相似的 APC 亚群；PNA(hi) 细胞能抗原依赖地激活 T 淋巴细胞。摘要未点名脾脏，也未描述活体成像。",
       "evidence_type": "apc_characterization_and_t_cell_activation",
       "doi_or_url": "https://doi.org/10.1073/pnas.1000494107",
@@ -379,7 +414,10 @@ graph LR
     {
       "mechanism_id": "danio-spleen-immune-single-cell-atlas",
       "title_zh": "斑马鱼脾脏免疫细胞单细胞图谱",
-      "genes_or_pathways": ["splenic leukocytes", "SVCV"],
+      "genes_or_pathways": [
+        "splenic leukocytes",
+        "SVCV"
+      ],
       "summary_zh": "基于单细胞转录组给出斑马鱼脾脏免疫细胞类型图谱，从脾脏白细胞制备物中鉴定 11 大类。",
       "evidence_type": "single_cell_transcriptome",
       "doi_or_url": "https://doi.org/10.1096/fj.202201505RRRR",
@@ -394,7 +432,9 @@ graph LR
       "why_tractable_zh": "Xie 2019 已证明斑马鱼 tlx1 突变造成先天无脾，但摘要未写 ICA。人类 ICA 家系 NKX2-5 证据来自 Koss 2012。可并列临床遗传学与斑马鱼表型，并与热带爪蟾 RPSA 无脾模型（OTT 940184）对照。",
       "negative_ott": 429083,
       "convergent_ott": 940184,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "danio-spleen-fdc-and-cdc-live-imaging",
@@ -402,7 +442,9 @@ graph LR
       "why_tractable_zh": "Legaspi 2026 只写到 FDC 相关标志，摘要用 suggesting。Lugo-Villarino 2010 未把 DC 样细胞定位到脾脏。可在脾脏 MMC 图谱上补抗原滞留功能实验，并做脾脏 cDC 活体成像，对照护士鲨（OTT 400227）滤泡髓系 APC。",
       "negative_ott": 114170,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

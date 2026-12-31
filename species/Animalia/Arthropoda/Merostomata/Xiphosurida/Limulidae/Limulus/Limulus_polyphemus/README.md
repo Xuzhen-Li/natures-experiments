@@ -2,7 +2,7 @@
 
 # 美洲鲎 · *Limulus polyphemus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`511973` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6850` · **GBIF**：[`1010610`](https://www.gbif.org/species/1010610)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`511973` · **IUCN**：`VU` · **NCBI TaxID**：`6850` · **GBIF**：[`1010610`](https://www.gbif.org/species/1010610)  
 **遗传学问题标签**：`感觉极端`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
 
 - 2016 年论文的基因组总长本轮未核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
-- IUCN 等级本轮未核对，记为 `[待确认]`。
+- 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。
 
 ---
 
@@ -127,7 +127,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "VU",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -306,7 +306,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
   "pending_notes": [
     "2016 年论文的基因组总长本轮未核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。",
-    "IUCN 等级本轮未核对，记为 `[待确认]`。"
+    "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。"
   ]
 }
 ```

@@ -2,7 +2,7 @@
 
 # 星状海葵 · *Nematostella vectensis*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`938118` · **IUCN**：`[待确认]` · **NCBI TaxID**：`45351` · **GBIF**：[`2255972`](https://www.gbif.org/species/2255972)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`938118` · **IUCN**：`VU` · **NCBI TaxID**：`45351` · **GBIF**：[`2255972`](https://www.gbif.org/species/2255972)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan) · [失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
 
 ### 4. 待核实事项
 
-- 星状海葵 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。
 - 2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -131,7 +131,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "VU",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -320,7 +320,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级
     }
   ],
   "pending_notes": [
-    "星状海葵 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。",
     "2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

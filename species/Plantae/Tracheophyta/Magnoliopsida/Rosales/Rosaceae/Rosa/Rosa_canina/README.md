@@ -2,7 +2,7 @@
 
 # 狗蔷薇 · *Rosa canina*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`333885` · **IUCN**：`未评定（本地库无记录）` · **NCBI TaxID**：`74635` · **GBIF**：[`3002461`](https://www.gbif.org/species/3002461)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`333885` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`74635` · **GBIF**：[`3002461`](https://www.gbif.org/species/3002461)  
 **遗传学问题标签**：`多倍性`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -116,7 +116,7 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
 ### 4. 待核实事项
 
 - 狗蔷薇野生灌木单株自然最大寿命与从实生苗到首次开花结实的精确世代时间 `[待确认]`。
-- 狗蔷薇在全球 IUCN 红色名录中的最新正式评估状态 `[待确认]`（本地 `oz.sqlite` 暂无对应记录）。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3002461/iucnRedListCategory）。
 - 犬蔷薇组（*Rosa* sect. *Caninae*）五倍体不对称减数分裂系统的精确分子钟起源年代 `[待确认]`。
 
 ---
@@ -165,11 +165,16 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
   "origin_kind": null,
   "origin_source": "S7",
   "origin_quote": "Rosa node 259066 and Rosales node 208031 have no age annotation in local oz.sqlite; origin of Rosa sect. Caninae pentaploidy [待确认].",
-  "earth_periods": ["quaternary", "neogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene"
+  ],
   "habitat_biome": "欧洲、西亚与北非温带林缘、灌丛与开阔坡地",
-  "iucn_status": null,
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-22",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "永久五倍体（2n=5x=35）把五套染色体劈成「7 对双亲二价体 + 21 条母系单价体」，靠双峰着丝粒驱动打破奇数多倍体不育铁律",
   "documentary_story": "在经典遗传学里，奇数多倍体几乎注定因为染色体配对混乱而不育，但欧洲林缘常见的五倍体狗蔷薇（2n = 5x = 35）却世世代代稳定开花结实。[S1][S4] 它的独门绝技叫「狗蔷薇型不对称减数分裂」：五套染色体中只有两套高度纯合、能配成 7 对二价体经花粉与卵细胞双亲传递；另外三套彼此分歧、找不到伴侣的 21 条单价体在花粉形成时被淘汰，却在制造卵细胞时集体挤进大孢子——于是花粉只传 7 条（1x），卵细胞传 28 条（4x），受精后精准复原为五倍体。[S1][S4] 2020 至 2024 年的细胞学先发现单价体近着丝粒富集卫星重复 CANR4，且终变期组蛋白 H3 磷酸化减弱、姐妹单体提前分开。[S2][S3] 2025 年 Nature 的全分相 35 条染色体组装终于揭开百年谜底：狗蔷薇长出了截然两极的「双峰着丝粒」——二价体着丝粒富含 ATHILA 反转座子，而单价体拥有更庞大的串联重复着丝粒，极可能正是驱动 21 条单价体在雌性减数分裂中抢占卵细胞的力学引擎。[S1]",
   "earth_context": "本地 OneZoom 生命树收有蔷薇目（OTT 208031）与蔷薇属（OTT 259066），但均无节点年代标注。犬蔷薇组五倍体不对称减数分裂体系的精确分化年代仍 [待确认]；全基因组比较显示其五套亚基因组源自蔷薇属内两个分歧支系的多次杂交多倍化，现生种群广布欧亚与北非温带生境（新近纪至第四纪）。[S1][S4][S7]",
@@ -202,7 +207,9 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
       "unit": "chromosomes",
       "quant_status": "measured",
       "source_id": "S4",
-      "problem_tags": ["polyploidy"]
+      "problem_tags": [
+        "polyploidy"
+      ]
     },
     {
       "trait_id": "rosa_canina_bimodal_centromeres",
@@ -213,14 +220,21 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
       "unit": "centromere_architecture",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["polyploidy"]
+      "problem_tags": [
+        "polyploidy"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "落叶攀援或拱垂状多刺灌木，具羽状复叶、五瓣淡粉至白色两性花，以及富含瘦果的鲜红肉质蔷薇果（假果）。",
     "physiology_zh": "减数分裂期通过亚基因组高度纯合度差异、着丝粒双峰 repeat 结构（ATHILA vs 串联卫星重复）及终变期组蛋白 H3 磷酸化差异，在雄性小孢子中清除 21 条单价体并在雌性大孢子中定向保留 21 条单价体，从而兼顾杂种优势锁定与局部有性重组。",
     "cost_zh": "21 条母系单传单价体长期脱离同源重组，面临潜在有害突变积累与卫星重复持续膨胀压力；雄性小孢子发生需承受大量滞后染色体清除负担。",
-    "sources": ["S1", "S2", "S3", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -238,7 +252,10 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
     "sequencing_note": "PacBio Sequel II + Illumina HiSeq3000，HiFiasm v0.16 + SALSA2 v2；完整解析 5 套亚基因组（2 套纯合二价体 + 3 套分歧单价体）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/74635/dataset_report",
-    "sources": ["S1", "S6"]
+    "sources": [
+      "S1",
+      "S6"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
@@ -247,7 +264,11 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
     "genetic_tools": "拥有 2025 年 35 条染色体单倍型分相参考基因组、7+28 分套组装、成熟 FISH/组蛋白修饰免疫荧光细胞学及花粉单倍体测序方案；本体基因编辑尚待建立 [待确认]。",
     "ethics_or_permit": "欧洲与温带地区广布野生灌木（本地库无 IUCN 受威胁记录），常规科研采集遵循当地植物种质与野外采样规范即可。",
     "overall_score": "high",
-    "sources": ["S1", "S2", "S6"]
+    "sources": [
+      "S1",
+      "S2",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -313,7 +334,12 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
     {
       "mechanism_id": "rosa-canina-bimodal-centromeres-subgenome-phasing",
       "title_zh": "五套亚基因组单倍型分相揭示「双峰着丝粒」与多重杂交起源",
-      "genes_or_pathways": ["bivalent-forming subgenome", "ATHILA retrotransposon centromeres", "tandem-repeat univalent centromeres", "univalent drive"],
+      "genes_or_pathways": [
+        "bivalent-forming subgenome",
+        "ATHILA retrotransposon centromeres",
+        "tandem-repeat univalent centromeres",
+        "univalent drive"
+      ],
       "summary_zh": "三种五倍体狗蔷薇单倍型分相染色体级组装表明，其体细胞由两套高度纯合的二价体亚基因组和三套缺乏同源伙伴的分歧单价体亚基因组构成，源自蔷薇属内两个分歧支系的多重起源；二价体着丝粒富含 ATHILA 反转座子，而单价体具更大的串联重复型着丝粒，可能驱动雌性减数分裂中的单价体偏倚传代。",
       "evidence_type": "haplotype_resolved_genomics_and_pollen_sequencing",
       "doi_or_url": "https://doi.org/10.1038/s41586-025-09171-z",
@@ -323,7 +349,13 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
     {
       "mechanism_id": "rosa-canina-h3-phosphorylation-asymmetry",
       "title_zh": "组蛋白 H3 磷酸化表观差异区分单价体与二价体减数分裂命运",
-      "genes_or_pathways": ["H3S10p", "H3S28p", "H3T3p", "H3K4me3", "meiotic cohesin"],
+      "genes_or_pathways": [
+        "H3S10p",
+        "H3S28p",
+        "H3T3p",
+        "H3K4me3",
+        "meiotic cohesin"
+      ],
       "summary_zh": "在五倍体狗蔷薇雄性减数分裂终变期，二价体近端区域富集强烈 H3 磷酸化信号并蔓延全臂，而单价体磷酸化明显偏弱且多分布于近端之外、与 H3K4me3 重叠，伴随浓缩不足与姐妹染色单体在减数分裂 I 提前均等分离。",
       "evidence_type": "immunofluorescence_cytogenetics",
       "doi_or_url": "https://doi.org/10.1093/aob/mcad198",
@@ -333,7 +365,10 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
     {
       "mechanism_id": "rosa-canina-canr4-satellite-expansion",
       "title_zh": "近着丝粒卫星重复 CANR4 在不重组单价体中的特异性扩增",
-      "genes_or_pathways": ["CANR4 pericentromeric satellite repeat", "non-recombining univalent evolution"],
+      "genes_or_pathways": [
+        "CANR4 pericentromeric satellite repeat",
+        "non-recombining univalent evolution"
+      ],
       "summary_zh": "跨 20 个蔷薇属物种测序与 FISH 证实，古老近着丝粒卫星 CANR4 在五倍体狗蔷薇中的含量（2.3%）高于非狗蔷薇物种（1.3%），并在减数分裂中明显富集于不重组的单价体染色体且呈高度均质化。",
       "evidence_type": "repeatome_sequencing_and_fish",
       "doi_or_url": "https://doi.org/10.1093/aob/mcaa028",
@@ -348,7 +383,9 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
       "why_tractable_zh": "依托 2025 年 35 条全分相着丝粒序列，结合雌性胚珠减数分裂 CENH3 ChIP-seq 与动粒微管不对称性成像，并与二倍体玫瑰（OTT 1054790）对照即可锁定着丝粒驱动的蛋白互作开关。",
       "negative_ott": 1054790,
       "convergent_ott": 901720,
-      "problem_tags": ["polyploidy"]
+      "problem_tags": [
+        "polyploidy"
+      ]
     },
     {
       "puzzle_id": "rosa-canina-univalent-degeneration-resistance",
@@ -356,7 +393,9 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
       "why_tractable_zh": "可直接利用马普所 35 条全分相组装（GCA_051942975.1）开展五套亚基因组等位特异转录组（ASE）与群体突变负荷测算，定量评估无重组单价体的衰退速率与补偿机制。",
       "negative_ott": 1054817,
       "convergent_ott": 901720,
-      "problem_tags": ["polyploidy"]
+      "problem_tags": [
+        "polyploidy"
+      ]
     }
   ],
   "problem_tags": [
@@ -408,7 +447,7 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
   ],
   "pending_notes": [
     "狗蔷薇野生灌木自然最大寿命与实生苗首次开花精确世代时间 [待确认]",
-    "狗蔷薇在全球 IUCN 红色名录中的正式受威胁等级（本地 oz.sqlite 无记录）[待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3002461/iucnRedListCategory）。",
     "犬蔷薇组五倍体不对称减数分裂系统的精确分子钟起源年代 [待确认]"
   ]
 }

@@ -181,11 +181,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S7",
   "origin_quote": "Linophrynidae node 726673 and Lophiiformes node 583640 have no age annotation in local oz.sqlite; nearest dated ancestor Percomorphaceae node 5551466 age 135.5 Ma; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene", "cretaceous"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene",
+    "cretaceous"
+  ],
   "habitat_biome": "深海无光层；具体深度范围本轮笔记未给出 [待确认]",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "深海性寄生角鮟鱇彻底丢失 RAG 介导的经典适应性免疫，公开核参考基因组组装数为 0",
   "documentary_story": "深海角鮟鱇里，棘刺光角鮟鱇的雄鱼远小于雌鱼，并以永久多雄附着的方式留在雌鱼身上。经典免疫学预期，遗传背景不同的脊椎动物个体发生异体组织接触时，完整的适应性免疫系统会识别非己并加以排斥。2020 年 Science 对 10 种角鮟鱇的全基因组测序却表明，临时附着种已缺少支撑抗体亲和力成熟的功能性 aicda；永久附着伴随更多改写，并在部分物种中丢失功能性 rag 基因，废除抗原受体基因的体细胞多样化，而这正是经典适应性免疫的标志。[S1] 正文把 Photocorynus spiniceps 与 Haplophryne mollis 写成标志种：二者免疫基因组缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征。该种还检测不到 mhc1u 与 mhc2a，每个个体仍有 1 至 2 个 mhc1z 等位基因。[S1] 同目对照呈梯度：Ceratias holboelli 保留 mhc2 多样性，Lophius piscatorius 丢失 MHC II 但并非性寄生，Antennarius striatus 保留全套 MHC II。[S1][S2] 截至本轮核验，该种公开核参考基因组组装数为 0，仅有 PRJNA578585 下 4 条原始 WGS 读段，因此按新兴模型入库。[S6]",
   "earth_context": "本地 OneZoom 将 Percomorphaceae 节点年代标为 135.5 Ma，Actinopterygii 为 382.6 Ma；Lophiiformes 与 Linophrynidae 无年代标注。种级起源与 RAG 丢失的精确年代仍 [待确认]。Brownstein 2024 支持永久融合支系趋同退化适应性免疫。现生种群延续至第四纪（IUCN LC）。[S5][S7]",
@@ -218,7 +225,10 @@ graph LR
       "unit": "immune_pathway",
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation", "genome_reduction"]
+      "problem_tags": [
+        "immune_innovation",
+        "genome_reduction"
+      ]
     },
     {
       "trait_id": "photocorynus_sexual_parasitism_pan",
@@ -229,7 +239,9 @@ graph LR
       "unit": "mating_system",
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "photocorynus_mhc_degeneration",
@@ -240,14 +252,21 @@ graph LR
       "unit": "mhc_genotype",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation", "genome_reduction"]
+      "problem_tags": [
+        "immune_innovation",
+        "genome_reduction"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "雌鱼模型显示粗短身体、巨大口裂、额部短柄发光器、胸鳍与尾鳍；雄鱼模型体型显著更小、眼大、口端位。两张配图均为博物馆科学模型，不是野外活体。",
     "physiology_zh": "永久多雄附着的性寄生繁殖；免疫基因组丢失 RAG 介导适应性免疫的定义特征，MHC 呈递基因严重退化，但仍保留少量 mhc1z 等位基因。",
     "cost_zh": "经典适应性免疫缺失后，如何在深海完成伤口愈合、抗感染与异体组织长期共存，机制仍未闭合；公开核基因组组装空白进一步限制功能验证。",
-    "sources": ["S1", "S5", "S6"]
+    "sources": [
+      "S1",
+      "S5",
+      "S6"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": false,
@@ -265,7 +284,10 @@ graph LR
     "sequencing_note": "Swann et al. 2020 鸟枪法全基因组测序；BioProject PRJNA578585，Study SRP226509。补充表覆盖度本轮未下载，标 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2656797/dataset_report",
-    "sources": ["S1", "S6"]
+    "sources": [
+      "S1",
+      "S6"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_only",
@@ -274,7 +296,11 @@ graph LR
     "genetic_tools": "无公开核参考基因组组装；可用 PRJNA578585 原始 WGS 读段做免疫基因座重注释。本体遗传操作 [待确认]。",
     "ethics_or_permit": "本地库 IUCN 为 LC；深海采样须遵守远洋科考与海洋生物伦理规范。",
     "overall_score": "low",
-    "sources": ["S1", "S6", "S7"]
+    "sources": [
+      "S1",
+      "S6",
+      "S7"
+    ]
   },
   "close_negative_controls": [
     {
@@ -381,7 +407,12 @@ graph LR
     {
       "mechanism_id": "photocorynus-rag-loss-sexual-parasitism",
       "title_zh": "永久附着支系丢失功能性 rag，废除经典适应性免疫标志",
-      "genes_or_pathways": ["aicda", "rag1", "rag2", "antigen receptor somatic diversification"],
+      "genes_or_pathways": [
+        "aicda",
+        "rag1",
+        "rag2",
+        "antigen receptor somatic diversification"
+      ],
       "summary_zh": "临时附着种缺少功能性 aicda；永久附着伴随更多改写，并在部分物种中丢失功能性 rag 基因，废除抗原受体基因的体细胞多样化。",
       "evidence_type": "whole_genome_shotgun_immunogenomics",
       "doi_or_url": "https://doi.org/10.1126/science.aaz9445",
@@ -391,7 +422,15 @@ graph LR
     {
       "mechanism_id": "photocorynus-haplophryne-lack-rag-defining-features",
       "title_zh": "P. spiniceps 与 H. mollis 缺少 RAG 介导适应性免疫的全部定义特征",
-      "genes_or_pathways": ["rag1", "rag2", "mhc1u", "mhc2a", "mhc1z", "cd4-1", "cd4-2"],
+      "genes_or_pathways": [
+        "rag1",
+        "rag2",
+        "mhc1u",
+        "mhc2a",
+        "mhc1z",
+        "cd4-1",
+        "cd4-2"
+      ],
       "summary_zh": "正文写明这两种 PAn 免疫基因组缺少有颌脊椎动物 RAG 介导适应性免疫的全部定义特征；P. spiniceps 检测不到 mhc1u 与 mhc2a，每个个体仍有 1–2 个 mhc1z 等位基因。",
       "evidence_type": "comparative_immunogenomics_fulltext",
       "doi_or_url": "https://doi.org/10.1126/science.aaz9445",
@@ -401,7 +440,12 @@ graph LR
     {
       "mechanism_id": "lophius-mhc2-pathway-loss-nonparasitic",
       "title_zh": "非性寄生鮟鱇 Lophius piscatorius 丢失 MHC II 通路全部组分",
-      "genes_or_pathways": ["MHC II", "CD4", "CD74 A/B", "MHC II alpha/beta"],
+      "genes_or_pathways": [
+        "MHC II",
+        "CD4",
+        "CD74 A/B",
+        "MHC II alpha/beta"
+      ],
       "summary_zh": "Dubin 2019 证明非性寄生鮟鱇丢失 MHC II 通路全部组分基因，说明 MHC II 丢失可以与性寄生分离。",
       "evidence_type": "genome_immunogenetics",
       "doi_or_url": "https://doi.org/10.1098/rsbl.2019.0594",
@@ -411,7 +455,10 @@ graph LR
     {
       "mechanism_id": "anglerfish-permanent-fusion-convergent-immune-degeneration",
       "title_zh": "永久融合支系趋同退化适应性免疫",
-      "genes_or_pathways": ["adaptive immunity", "sexual parasitism"],
+      "genes_or_pathways": [
+        "adaptive immunity",
+        "sexual parasitism"
+      ],
       "summary_zh": "鮟鱇演化史重建支持永久融合支系各自退化了适应性免疫。",
       "evidence_type": "phylogenetic_comparative_analysis",
       "doi_or_url": "https://doi.org/10.1016/j.cub.2024.04.066",
@@ -426,7 +473,9 @@ graph LR
       "why_tractable_zh": "可对照保留 mhc2 多样性的 Ceratias holboelli（OTT 60129）与保留全套 MHC II 的 Antennarius striatus（OTT 496400），比较已发表 WGS 中的固有免疫受体与补体基因残迹。",
       "negative_ott": 496400,
       "convergent_ott": 114170,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "photocorynus-zero-assembly-immune-loci",
@@ -434,7 +483,10 @@ graph LR
       "why_tractable_zh": "PRJNA578585 已有 SRR10320451–SRR10320454；可与测序更深的 Haplophryne mollis 及有 Contig 组装的 Lophius piscatorius（OTT 583649）对照重注释。",
       "negative_ott": 583649,
       "convergent_ott": 114170,
-      "problem_tags": ["genome_reduction", "immune_innovation"]
+      "problem_tags": [
+        "genome_reduction",
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

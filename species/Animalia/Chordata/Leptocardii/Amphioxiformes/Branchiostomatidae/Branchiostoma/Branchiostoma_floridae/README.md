@@ -2,7 +2,7 @@
 
 # 佛罗里达文昌鱼 · *Branchiostoma floridae*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`176532` · **IUCN**：`未评定（本地库无记录）` · **NCBI TaxID**：`7739` · **GBIF**：[`5227670`](https://www.gbif.org/species/5227670)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`176532` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`7739` · **GBIF**：[`5227670`](https://www.gbif.org/species/5227670)  
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
@@ -111,7 +111,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 佛罗里达文昌鱼的 IUCN 正式评估等级尚未补录（本地 `oz.sqlite` 无相关记录）`[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5227670/iucnRedListCategory）。
 - 本种的自然寿命、世代时间及精确栖息地定量数据，在本轮真源笔记中尚未收录 `[待确认]`。
 - 文昌鱼体内是否存在可界定为「类树突抗原呈递细胞」的专职 APC，仍有待证实 `[待确认]`。
 - 2026 年 *PNAS* 论文提及的 *Asymmetron lucayanum* 染色体级组装，目前尚未出现在 NCBI Datasets 的公开记录中 `[待确认]`。
@@ -165,11 +165,16 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Branchiostoma node 176550 and Cephalochordata node 176555 have no age annotation in local oz.sqlite; Chordata node 125642 age 540.0 Ma; species-level origin of Branchiostoma floridae [待确认].",
-  "earth_periods": ["cambrian", "quaternary"],
+  "earth_periods": [
+    "cambrian",
+    "quaternary"
+  ],
   "habitat_biome": "[待确认] 本轮真源笔记未给出佛罗里达文昌鱼精确栖息地描述；本地 OneZoom 俗名 Florida lancelet。",
-  "iucn_status": null,
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "无真正脾脏的头索动物留下 RAG1/2 的转座子前体 ProtoRAG；染色体基因组是 B. floridae，2016/2019 功能实验主材料是同属 B. belcheri",
   "documentary_story": "佛罗里达文昌鱼没有颌，也没有真正的脾脏，身体像一根半透明的小矛。可人类剪接抗体基因用的 RAG1/2，能在这类最基部的现生脊索动物里找到转座子亲戚。[S2] 2008 年，研究者已经在佛罗里达文昌鱼的测序基因组里检索基因家族，追问脊索动物怎样走向脊椎动物。[S1] 2016 年，科学家在文昌鱼中发现 ProtoRAG，认为它是寻找已久的 RAG 转座子活化石。[S2] 这里必须把材料和物种分开：染色体参考基因组来自佛罗里达文昌鱼，组装号是 GCF_000003815.2；而 2016 与 2019 年把 ProtoRAG 拿去做活体和体外功能实验的，主要是同属白氏文昌鱼。[S2][S3][S8] 2019 年冷冻电镜看清，ProtoRAG 转座酶后来如何被改造成只会偶联切割、不再在细胞里跳跃的 RAG。[S3] 2025 年又证明，解开 V(D)J 发夹的 Artemis 核酸酶，也能解开 ProtoRAG 留下的发夹；该文同时写明佛罗里达文昌鱼第 5 号染色体上只有一份 Artemis。[S4] 文昌鱼缺少 MHC-II 和淋巴细胞，肠里只有少量巨噬细胞样细胞，防御主要靠吞噬，这是脾脏和专职抗原呈递出现之前的基线。[S6][S7]",
   "earth_context": "本地 OneZoom 叶节点 Branchiostoma floridae（OTT 176532）无年代；属 Branchiostoma（176550）与 Cephalochordata（176555）亦无年代。可挂靠的有年代上级是 Chordata（OTT 125642，540.0 Ma）。物种级起源仍 [待确认]。现生个体存续至第四纪。[S9]",
@@ -202,7 +207,9 @@ graph LR
       "unit": "immune_gene_ancestry",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "branchiostoma_floridae_no_spleen_phagocyte_baseline",
@@ -213,14 +220,21 @@ graph LR
       "unit": "immune_anatomy",
       "quant_status": "measured",
       "source_id": "S7",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "头索动物，无上下颌、无真正脾脏；鳃与肠可见淋巴样组织聚集。经典胸腺、脾脏白髓与淋巴结尚未出现。",
     "physiology_zh": "防御以吞噬细胞和巨噬细胞样细胞为主；基因组保留 ProtoRAG 与 Artemis 等后来被驯化进 V(D)J 重组的分子构件。缺乏 MHC-II 与淋巴细胞。",
     "cost_zh": "缺少有颌类成套适应性免疫受体与专职 APC，依赖原始吞噬防御；功能实验若混用同属物种会错配结论。",
-    "sources": ["S2", "S4", "S6", "S7"]
+    "sources": [
+      "S2",
+      "S4",
+      "S6",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -238,7 +252,10 @@ graph LR
     "sequencing_note": "参考组装为染色体级；RefSeq 注释基因 29857（protein coding 26689）。ProtoRAG 功能实验主材料多为 B. belcheri，其参考组装为 Scaffold GCF_001625305.1。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7739/dataset_report",
-    "sources": ["S1", "S8"]
+    "sources": [
+      "S1",
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -247,7 +264,11 @@ graph LR
     "genetic_tools": "拥有染色体级参考基因组 GCF_000003815.2；ProtoRAG 转座、冷冻电镜与 Artemis 发夹解开实验主要在 B. belcheri 完成。本种基因编辑流程本轮未核到 [待确认]。",
     "ethics_or_permit": "本地库无 IUCN 记录 [待确认]；常规科研采样遵循当地海洋生物采集规范。",
     "overall_score": "medium",
-    "sources": ["S2", "S3", "S8"]
+    "sources": [
+      "S2",
+      "S3",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -326,7 +347,12 @@ graph LR
     {
       "mechanism_id": "branchiostoma-protorag-rag-transposon-living-fossil",
       "title_zh": "文昌鱼 ProtoRAG 被提出为 RAG 转座子的分子活化石",
-      "genes_or_pathways": ["ProtoRAG", "RAG1", "RAG2", "RAGL transposon"],
+      "genes_or_pathways": [
+        "ProtoRAG",
+        "RAG1",
+        "RAG2",
+        "RAGL transposon"
+      ],
       "summary_zh": "2016 年在文昌鱼中发现 ProtoRAG DNA 转座子家族。基因组检索覆盖 B. belcheri 与 B. floridae；功能与 BAC 测序主材料是 B. belcheri。",
       "evidence_type": "transposon_discovery_and_functional_assay",
       "doi_or_url": "https://doi.org/10.1016/j.cell.2016.05.032",
@@ -336,7 +362,10 @@ graph LR
     {
       "mechanism_id": "branchiostoma-protorag-transposase-structure",
       "title_zh": "ProtoRAG 转座酶结构解释 RAG 的偶联切割与转座丧失",
-      "genes_or_pathways": ["ProtoRAG transposase", "RAG coupled cleavage"],
+      "genes_or_pathways": [
+        "ProtoRAG transposase",
+        "RAG coupled cleavage"
+      ],
       "summary_zh": "从文昌鱼 ProtoRAG 转座酶冷冻电镜结构出发，鉴定获得或丢失后使 RAG 倾向偶联切割、偏好不对称 DNA 底物、并丧失细胞内转座能力的残基与结构域。原文材料为 Branchiostoma belcheri。",
       "evidence_type": "cryo_em_structure_and_biochemistry",
       "doi_or_url": "https://doi.org/10.1038/s41586-019-1093-7",
@@ -346,7 +375,11 @@ graph LR
     {
       "mechanism_id": "branchiostoma-artemis-resolves-protorag-hairpins",
       "title_zh": "Artemis 核酸酶同时解开 V(D)J 与 ProtoRAG 发夹末端",
-      "genes_or_pathways": ["Artemis", "ProtoRAG", "V(D)J recombination"],
+      "genes_or_pathways": [
+        "Artemis",
+        "ProtoRAG",
+        "V(D)J recombination"
+      ],
       "summary_zh": "Artemis 既能解开 V(D)J 重组产生的 DNA 发夹，也能解开 ProtoRAG 介导的发夹末端。2025 年实验缩写指向 B. belcheri，并写明 B. floridae 第 5 号染色体只有一份 Artemis。",
       "evidence_type": "nuclease_functional_assay",
       "doi_or_url": "https://doi.org/10.1371/journal.pbio.3003056",
@@ -361,7 +394,9 @@ graph LR
       "why_tractable_zh": "本种已有染色体级组装 GCF_000003815.2，可与同属功能实验种 B. belcheri（OTT 406564）对照，直接追踪插入位点与 Artemis 依赖的发夹解开。",
       "negative_ott": 406564,
       "convergent_ott": 227494,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "branchiostoma-floridae-professional-apc-absence",
@@ -369,7 +404,9 @@ graph LR
       "why_tractable_zh": "现有证据支持巨噬细胞样防御，不支持经典 DC/FDC。可用本种染色体基因组做单细胞图谱，并与海七鳃鳗（OTT 227494）吞噬细胞对照。",
       "negative_ott": 801608,
       "convergent_ott": 227494,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [
@@ -438,7 +475,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "佛罗里达文昌鱼 IUCN 正式评估（本地 oz.sqlite 无记录）[待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5227670/iucnRedListCategory）。",
     "本种自然寿命、世代时间与精确栖息地定量描述 [待确认]",
     "文昌鱼是否存在可称为类树突抗原呈递细胞的专职 APC [待确认]",
     "2016/2019 ProtoRAG 功能实验主材料为 B. belcheri，不得写成只在 B. floridae 活体完成",

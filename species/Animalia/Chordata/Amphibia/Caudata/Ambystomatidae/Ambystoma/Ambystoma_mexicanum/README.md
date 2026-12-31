@@ -2,7 +2,7 @@
 
 # 墨西哥钝口螈 · *Ambystoma mexicanum*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`984726` · **IUCN**：`[待确认]` · **NCBI TaxID**：`8296` · **GBIF**：[`2431950`](https://www.gbif.org/species/2431950)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`984726` · **IUCN**：`CR` · **NCBI TaxID**：`8296` · **GBIF**：[`2431950`](https://www.gbif.org/species/2431950)  
 **遗传学问题标签**：`再生` · `基因组扩增`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级
 
 ### 4. 待核实事项
 
-- 墨西哥钝口螈 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。
 - 两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种精确起源年代 `[待确认]`。
 
@@ -130,7 +130,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "CR",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -316,7 +316,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级
     }
   ],
   "pending_notes": [
-    "墨西哥钝口螈 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。",
     "两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
     "物种精确起源年代 `[待确认]`。"
   ]

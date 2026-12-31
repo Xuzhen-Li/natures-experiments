@@ -2,7 +2,7 @@
 
 # 黄色粘球菌 · *Myxococcus xanthus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`351447` · **IUCN**：`[待确认]` · **NCBI TaxID**：`34` · **GBIF**：[`134279235`](https://www.gbif.org/species/134279235)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`351447` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`34` · **GBIF**：[`134279235`](https://www.gbif.org/species/134279235)  
 **遗传学问题标签**：`休眠`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000012685.1`，组装级
 
 ### 4. 待核实事项
 
-- 黄色粘球菌 IUCN 等级不适用或未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/134279235/iucnRedListCategory）。
 - OneZoom 物种节点没有 ozid，定位使用菌株 DK 1622。
 - GBIF 物种匹配曾返回属级记录，物种级记录另见 usageKey 134279235。
 - 物种精确起源年代 `[待确认]`。
@@ -131,7 +131,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000012685.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -314,7 +314,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000012685.1`，组装级
     }
   ],
   "pending_notes": [
-    "黄色粘球菌 IUCN 等级不适用或未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/134279235/iucnRedListCategory）。",
     "OneZoom 物种节点没有 ozid，定位使用菌株 DK 1622。",
     "GBIF 物种匹配曾返回属级记录，物种级记录另见 usageKey 134279235。",
     "物种精确起源年代 `[待确认]`。"

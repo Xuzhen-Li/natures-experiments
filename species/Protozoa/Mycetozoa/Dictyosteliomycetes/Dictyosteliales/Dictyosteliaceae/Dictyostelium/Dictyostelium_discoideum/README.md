@@ -2,7 +2,7 @@
 
 # 盘基网柄菌 · *Dictyostelium discoideum*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`160850` · **IUCN**：`[待确认]` · **NCBI TaxID**：`44689` · **GBIF**：[`3212434`](https://www.gbif.org/species/3212434)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`160850` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`44689` · **GBIF**：[`3212434`](https://www.gbif.org/species/3212434)  
 **遗传学问题标签**：`特殊次生代谢` · `休眠 / 滞育`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity) · [性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -115,7 +115,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
 
 ### 4. 待核实事项
 
-- 盘基网柄菌没有 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3212434/iucnRedListCategory）。
 - 两个数字都保留：2005 年论文预测蛋白约 12,500 个，NCBI 注释为 13,961 个基因。两者都注明各自来源，不互相替换。
 - 社会性聚合行为的精确起源年代 `[待确认]`。
 
@@ -152,7 +152,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -430,7 +430,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3212434/iucnRedListCategory）。",
     "两个数字都保留：2005 年论文预测蛋白约 12,500 个，NCBI 注释为 13,961 个基因。两者都注明各自来源，不互相替换。",
     "社会性聚合行为精确起源年代 [待确认]"
   ]

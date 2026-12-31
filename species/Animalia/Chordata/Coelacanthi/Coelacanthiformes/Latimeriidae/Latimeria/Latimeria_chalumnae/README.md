@@ -2,7 +2,7 @@
 
 # 西印度洋矛尾鱼 · *Latimeria chalumnae*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`773491` · **IUCN**：`[待确认]` · **NCBI TaxID**：`7897` · **GBIF**：[`2441273`](https://www.gbif.org/species/2441273)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`773491` · **IUCN**：`CR` · **NCBI TaxID**：`7897` · **GBIF**：[`2441273`](https://www.gbif.org/species/2441273)  
 **遗传学问题标签**：`登陆`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -92,7 +92,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
 
 ### 4. 待核实事项
 
-- 西印度洋矛尾鱼 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。
 - 2013 年论文的基因组总长本轮未核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -126,7 +126,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "CR",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -309,7 +309,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
     }
   ],
   "pending_notes": [
-    "西印度洋矛尾鱼 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。",
     "2013 年论文的基因组总长本轮未核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

@@ -2,7 +2,7 @@
 
 # 长囊水云 · *Ectocarpus siliculosus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`878345` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2880` · **GBIF**：[`3199521`](https://www.gbif.org/species/3199521)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`878345` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2880` · **GBIF**：[`3199521`](https://www.gbif.org/species/3199521)  
 **遗传学问题标签**：`耐盐`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
@@ -131,7 +131,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

@@ -207,11 +207,17 @@ flowchart LR
   "origin_kind": null,
   "origin_source": null,
   "origin_quote": null,
-  "earth_periods": ["neogene", "quaternary", "paleogene"],
+  "earth_periods": [
+    "neogene",
+    "quaternary",
+    "paleogene"
+  ],
   "habitat_biome": "australian_arid",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-19",
-  "authors": ["Worker G"],
+  "authors": [
+    "Worker G"
+  ],
   "hook_title": "从不低头喝水洼，却能用全身皮肤把雨水吸到嘴边",
   "documentary_story": "在澳洲内陆滚烫的沙地上，澳洲棘蜥顶着满身尖刺，四肢短小、身躯宽扁，一步一步走得极慢。[S4][S12][S13] 它几乎专一捕食蚂蚁，特化的口舌让它难以直接低头喝水，于是整张皮肤被改造成了一套被动集水系统：覆瓦状鳞片之间密布细小的毛细沟道，雨水落到身上就会被迅速吸入，一路输送到嘴边。[S1][S3] 活体实验显示，滴在它背上的水会向四周放射状铺开，不像德州角蜥那样单向流往吻部；灌满全身毛细网络约需体重 3.19% 的水量，而仅仅站在近饱和的湿沙上时最多只能灌到 59%，还不足以触发饮水。[S1][S3] 同科杂食的中部须蜥成体既吃昆虫也吃植物，正好衬托出这种专食蚂蚁的生存策略有多极端。[S5][S10] 远在北美与阿拉伯荒漠的沙漠角蜥和阿拉伯沙蜥也各自独立演化出了皮肤集水绝技。[S2][S8] 极端特化也伴随着高昂代价：它对活蚁食谱与环境极为挑剔，极少能长期圈养，艾丽斯泉沙漠公园圈养群平均仅存活 2.16 年；[S4] 在分子层面，这个明星荒漠物种至今仍无公开宿主基因组，皮肤集水与棘刺背后的遗传密码依然等待揭晓。[S6][S7]",
   "earth_context": "系统发育时间树显示，飞蜥科冠群起源于约 9000 万年前的晚白垩世，澳洲所在的 Amphibolurinae 亚科冠群辐射于约 4300 万年前的古近纪。[S11] 另有分子钟估算东南亚与澳洲飞蜥约在 3000 万年前分歧（置信区间 14–41 Ma）。[S16] 进入新近纪早中新世后，澳洲大陆干旱化与开阔荒漠扩张塑造了部分干旱适应性有鳞类，现存种群分布于西澳与南澳沙漠并延续至今（第四纪）。[S9][S11][S17] 该物种自身的精确起源年代仍 [待确认]。",
@@ -233,7 +239,12 @@ flowchart LR
     "reproduction": "卵生细节、窝卵数与孵化期 [待确认]；艾丽斯泉沙漠公园自 1996 年起维持含野外救护与园内繁殖个体的圈养群。[S4]",
     "migration_or_dormancy": "尚无季节迁徙或休眠专论；水源利用研究评估了降雨、水洼、露水、凝结与湿沙，先前观察亦记录到铲沙行为。[S1][S3]",
     "diet_or_nutrition": "高度专一的蚁食性蜥蜴，与北美沙漠角蜥同为典型蚂蚁专食代表；实验室个体需每 1–2 天投喂当地采集的活蚁。[S1][S4][S5]",
-    "sources": ["S1", "S3", "S4", "S5"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ]
   },
   "extreme_traits": [
     {
@@ -245,7 +256,9 @@ flowchart LR
       "unit": "%; µl cm−2",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "radial_skin_transport",
@@ -256,7 +269,9 @@ flowchart LR
       "unit": "mm",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "myrmecophagy",
@@ -267,7 +282,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S4",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "defensive_thorns",
@@ -278,7 +295,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S11",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "slow_wide_body",
@@ -289,7 +308,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S13",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     },
     {
       "trait_id": "ant_specialist_feeding_kinematics",
@@ -300,14 +321,25 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S5",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "招牌结构是覆瓦状不规则六边形大棘鳞之间形成的半管状毛细通道网，主通道内还被细微突起分隔出更细的亚毛细管（背侧主通道宽约 186 µm，腹侧约 158 µm）。头骨短钝、眶后区粗壮、背腹向高，身体短肢宽扁并披满防御棘刺。",
     "physiology_zh": "超亲水蜂窝状体表接触角低于 10°（粗糙比约 3），空气凝结效率较光滑表面高约 100%，但单纯凝结水量仅占体重约 0.22%，尚不足以饮用。活体背侧水滴约 1.17 秒完全吸入通道，输送持续约 9.79 秒，亚毛细管可将输送距离延长约 39%。循环、呼吸与体温调节极限 [待确认]。",
     "cost_zh": "高度特化的蚁食口舌使其难以直接饮水，必须仰赖皮肤集水；苛刻的活蚁食谱使长期圈养困难（沙漠公园平均存活 2.16 年）；定量皮肤输水依赖活体，馆藏标本输水会显著变慢；宿主基因组空白目前制约了比较遗传学研究。",
-    "sources": ["S1", "S2", "S3", "S4", "S6", "S11", "S12", "S13"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S11",
+      "S12",
+      "S13"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": false,
@@ -325,7 +357,11 @@ flowchart LR
     "sequencing_note": "尚无公开宿主基因组组装；PubMed 相关基因组文献仅涉及粪便寄生球虫（Isospora amphiboluri）的 DNA 测序。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/52198/dataset_report",
-    "sources": ["S4", "S6", "S7"]
+    "sources": [
+      "S4",
+      "S6",
+      "S7"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "zoo_or_botanic",
@@ -334,7 +370,13 @@ flowchart LR
     "genetic_tools": "尚无宿主基因组、CRISPR、转基因或遗传图谱；现有研究手段以活体高速摄像、µCT、SEM 显微成像与取食运动学分析为主。",
     "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。澳洲野外采样与实验需持州级野生动物许可及高校动物伦理审批。",
     "overall_score": "low",
-    "sources": ["S1", "S4", "S5", "S6", "S14"]
+    "sources": [
+      "S1",
+      "S4",
+      "S5",
+      "S6",
+      "S14"
+    ]
   },
   "close_negative_controls": [
     {
@@ -407,7 +449,11 @@ flowchart LR
       "convergent_ott": 968168,
       "recommended_strategy_zh": "[推测] 优先测序并组装澳洲棘蜥高质量参考基因组，再与中部须蜥、沙漠角蜥联做比较基因组与皮肤发育转录组。",
       "bottleneck_zh": "本种宿主基因组空白；中部须蜥是否缺乏皮肤集水能力仍 [待确认]。",
-      "depends_on_source_ids": ["S1", "S2", "S6"],
+      "depends_on_source_ids": [
+        "S1",
+        "S2",
+        "S6"
+      ],
       "speculation": true
     },
     {
@@ -418,7 +464,11 @@ flowchart LR
       "convergent_ott": 671419,
       "recommended_strategy_zh": "[推测] 联合比较基因组与舌、颌肌发育表达谱，检验跨科蚁食特化是否共用相似遗传通路。",
       "bottleneck_zh": "本种基因组空白；世代时间 [待确认]。",
-      "depends_on_source_ids": ["S5", "S10", "S6"],
+      "depends_on_source_ids": [
+        "S5",
+        "S10",
+        "S6"
+      ],
       "speculation": true
     },
     {
@@ -429,7 +479,10 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 结合比较基因组与鳞片/棘刺发育切片空间转录组，定位形态发生关键差异。",
       "bottleneck_zh": "缺乏本种遗传操作工具；野外采样须持严格伦理与许可批件。",
-      "depends_on_source_ids": ["S11", "S1"],
+      "depends_on_source_ids": [
+        "S11",
+        "S1"
+      ],
       "speculation": true
     },
     {
@@ -440,7 +493,10 @@ flowchart LR
       "convergent_ott": 671419,
       "recommended_strategy_zh": "[推测] 先开展食谱化学分析与生理耐受实测，再定向扫描相关代谢解毒基因家族。",
       "bottleneck_zh": "本种蚁毒耐受生理表型尚无公开原测数据 [待确认]。",
-      "depends_on_source_ids": ["S4", "S5"],
+      "depends_on_source_ids": [
+        "S4",
+        "S5"
+      ],
       "speculation": true
     },
     {
@@ -451,7 +507,10 @@ flowchart LR
       "convergent_ott": 671419,
       "recommended_strategy_zh": "[推测] 量化对比皮肤三维通道几何与颌部吞咽节律，再结合跨科比较基因组定位结构调控差异。",
       "bottleneck_zh": "德州角蜥（Phrynosoma cornutum）目前在 NCBI 同样缺乏公开基因组。",
-      "depends_on_source_ids": ["S1", "S19"],
+      "depends_on_source_ids": [
+        "S1",
+        "S19"
+      ],
       "speculation": true
     },
     {
@@ -462,11 +521,17 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 先建立标准化非损伤采样与短期放归实验流程，确保高质量长读长测序样本后再拓展群体研究。",
       "bottleneck_zh": "宿主基因组空白；CITES 附录级别 [待确认]。",
-      "depends_on_source_ids": ["S4", "S1", "S6"],
+      "depends_on_source_ids": [
+        "S4",
+        "S1",
+        "S6"
+      ],
       "speculation": true
     }
   ],
-  "problem_tags": ["desiccation_tolerance"],
+  "problem_tags": [
+    "desiccation_tolerance"
+  ],
   "sources": [
     {
       "source_id": "S1",
@@ -476,7 +541,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Moisture-harvesting lizards, such as the Australian thorny devil Moloch horridus, have remarkable adaptations for inhabiting arid regions.",
-      "used_for": ["documentary_story", "extreme_traits", "anatomy_physiology"]
+      "used_for": [
+        "documentary_story",
+        "extreme_traits",
+        "anatomy_physiology"
+      ]
     },
     {
       "source_id": "S2",
@@ -486,7 +555,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "We have investigated three different lizard species which have developed the ability for moisture harvesting independently, viz. the Australian thorny devil (Moloch horridus), the Arabian toadhead agama (Phrynocephalus arabicus) and the Texas horned lizard (Phrynosoma cornutum).",
-      "used_for": ["distant_convergent_peers", "documentary_story"]
+      "used_for": [
+        "distant_convergent_peers",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S3",
@@ -496,7 +568,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The water volume required to fill the skin capillary system is 3.19% of body mass.",
-      "used_for": ["extreme_traits", "documentary_story", "life_history"]
+      "used_for": [
+        "extreme_traits",
+        "documentary_story",
+        "life_history"
+      ]
     },
     {
       "source_id": "S4",
@@ -506,7 +582,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The thorny devil, Moloch horridus, is a small myrmecophagous lizard, endemic to arid Australia.",
-      "used_for": ["life_history", "experimental_tractability", "documentary_story"]
+      "used_for": [
+        "life_history",
+        "experimental_tractability",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S5",
@@ -516,7 +596,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "By comparing the prey capture kinematics and overall feeding behavior in two highly specialized ant-eating lizards (Moloch horridus and Phrynosoma platyrhinos) with those of two closely related dietary generalists (Pogona vitticeps and Uma notata), we investigate whether dietary specialization has been accompanied by changes in the function and use of the feeding system.",
-      "used_for": ["close_negative_controls", "life_history", "extreme_traits"]
+      "used_for": [
+        "close_negative_controls",
+        "life_history",
+        "extreme_traits"
+      ]
     },
     {
       "source_id": "S6",
@@ -526,7 +610,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "{}",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S7",
@@ -536,7 +622,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"tax_id\":52198,\"organism_name\":\"Moloch horridus\"",
-      "used_for": ["ncbi_taxid", "sci_name"]
+      "used_for": [
+        "ncbi_taxid",
+        "sci_name"
+      ]
     },
     {
       "source_id": "S8",
@@ -546,7 +635,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Notably, many species of desert horned lizards utilize a dermal drinking method, employing integumental microchannels to draw water from raindrops and moist soils via capillary action.",
-      "used_for": ["distant_convergent_peers"]
+      "used_for": [
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S9",
@@ -556,7 +647,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "While M. horridus lives in the desert regions of Western and South Australia, P. cornutum occupies a variety of open desert and grassland habitats in North America.",
-      "used_for": ["earth_context", "life_history"]
+      "used_for": [
+        "earth_context",
+        "life_history"
+      ]
     },
     {
       "source_id": "S10",
@@ -566,7 +660,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The bearded dragon feeds on insects and other invertebrates, but a substantial component of the diet of adults is vegetable matter.",
-      "used_for": ["close_negative_controls"]
+      "used_for": [
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S11",
@@ -576,7 +672,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Phylogenomic timetrees indicate that crown Agamidae evolved during the Late Cretaceous (median age 90 Ma), and the crown clades of Agaminae, Amphibolurinae, and Draconinae are Cenozoic radiations, appearing in the late Eocene (median age 43.0 Ma), early Oligocene (median age 29.7 Ma), and early Eocene (median age 52.4 Ma), respectively (Supplementary Fig. S13).",
-      "used_for": ["earth_context", "extreme_traits"]
+      "used_for": [
+        "earth_context",
+        "extreme_traits"
+      ]
     },
     {
       "source_id": "S12",
@@ -586,7 +685,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The third extreme form of shape variation has a short and blunt snout, robust post-orbit elements, and a dorsoventrally deep overall skull profile, e.g. Ctenophorus nuchalis, Ct. reticulatus and Moloch horridus.",
-      "used_for": ["anatomy_physiology"]
+      "used_for": [
+        "anatomy_physiology"
+      ]
     },
     {
       "source_id": "S13",
@@ -596,7 +697,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "an extreme example of this is the thorny devil, Moloch horridus, which moves slowly over sandy deserts (Pianka & Vitt, 2003) and possesses short limbs and a wide body that is unique among terrestrial agamid species",
-      "used_for": ["extreme_traits", "documentary_story"]
+      "used_for": [
+        "extreme_traits",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S14",
@@ -606,7 +710,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "leaf ott 116307 name Moloch horridus；iucn LC；vern Thorny Devil",
-      "used_for": ["oz_ott", "iucn_status", "common_en"]
+      "used_for": [
+        "oz_ott",
+        "iucn_status",
+        "common_en"
+      ]
     },
     {
       "source_id": "S15",
@@ -616,7 +724,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"vernacularName\":\"澳洲魔蜥\",\"language\":\"zho\"",
-      "used_for": ["common_zh"]
+      "used_for": [
+        "common_zh"
+      ]
     },
     {
       "source_id": "S16",
@@ -626,7 +736,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "Analyses of the mtDNA data using more appropriate methods and new information from nuclear (c-mos) sequences suggest a much more recent divergence between SE Asian and Australian agamids (around 30 MYA).",
-      "used_for": ["earth_context"]
+      "used_for": [
+        "earth_context"
+      ]
     },
     {
       "source_id": "S17",
@@ -636,7 +748,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "新近纪草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化（细节待确认）。",
-      "used_for": ["earth_context", "earth_periods"]
+      "used_for": [
+        "earth_context",
+        "earth_periods"
+      ]
     },
     {
       "source_id": "S18",
@@ -646,7 +761,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"accession\":\"GCA_051106095.1\"",
-      "used_for": ["genome_profile", "close_negative_controls"]
+      "used_for": [
+        "genome_profile",
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S19",
@@ -656,7 +774,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"accession\":\"GCA_020142125.1\"",
-      "used_for": ["genome_profile", "distant_convergent_peers"]
+      "used_for": [
+        "genome_profile",
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S20",
@@ -666,7 +787,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "Moisture-harvesting lizards such as the Texas horned lizard (Iguanidae: Phrynosoma cornutum) live in arid regions.",
-      "used_for": ["distant_convergent_peers"]
+      "used_for": [
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S21",
@@ -676,7 +799,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "M. horridus is often used as a comparison species for Phrynosoma, as it inhabits a similar habitat in Australia, but developed moisture‐harvesting independently of Phrynosoma",
-      "used_for": ["distant_convergent_peers"]
+      "used_for": [
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S22",
@@ -686,7 +811,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Here, we introduce the genome of the desert horned lizard, Phrynosoma platyrhinos, an iguanid lizard occupying extreme desert conditions of the American southwest.",
-      "used_for": ["distant_convergent_peers", "genome_profile"]
+      "used_for": [
+        "distant_convergent_peers",
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S23",
@@ -696,7 +824,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"combinedName\":\"Moloch horridus\"",
-      "used_for": ["sci_name"]
+      "used_for": [
+        "sci_name"
+      ]
     },
     {
       "source_id": "S24",
@@ -706,7 +836,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"scientificName\":\"Moloch horridus\"",
-      "used_for": ["sci_name"]
+      "used_for": [
+        "sci_name"
+      ]
     },
     {
       "source_id": "S25",
@@ -716,7 +848,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "omnivorous agamids (Pogona sp., this study)",
-      "used_for": ["close_negative_controls"]
+      "used_for": [
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S26",
@@ -726,7 +860,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "AnAge entry not found",
-      "used_for": ["life_history.lifespan"]
+      "used_for": [
+        "life_history.lifespan"
+      ]
     },
     {
       "source_id": "S27",
@@ -736,7 +872,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"id\": \"quaternary\"",
-      "used_for": ["earth_periods"]
+      "used_for": [
+        "earth_periods"
+      ]
     },
     {
       "source_id": "S28",
@@ -746,7 +884,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "{}",
-      "used_for": ["genome_profile", "distant_convergent_peers"]
+      "used_for": [
+        "genome_profile",
+        "distant_convergent_peers"
+      ]
     }
   ],
   "pending_notes": [

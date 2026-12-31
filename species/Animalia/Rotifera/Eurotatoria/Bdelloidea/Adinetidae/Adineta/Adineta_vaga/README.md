@@ -2,7 +2,7 @@
 
 # 游荡旋轮虫 · *Adineta vaga*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`681215` · **IUCN**：`[待确认]` · **NCBI TaxID**：`104782` · **GBIF**：[`1000794`](https://www.gbif.org/species/1000794)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`681215` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`104782` · **GBIF**：[`1000794`](https://www.gbif.org/species/1000794)  
 **遗传学问题标签**：`耐脱水 / 复苏`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
@@ -116,7 +116,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"

@@ -2,7 +2,7 @@
 
 # 黑腹果蝇 · *Drosophila melanogaster*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`505714` · **IUCN**：`[待确认]` · **NCBI TaxID**：`7227` · **GBIF**：[`5073713`](https://www.gbif.org/species/5073713)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`505714` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`7227` · **GBIF**：[`5073713`](https://www.gbif.org/species/5073713)  
 **遗传学问题标签**：`附肢创新`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级
 
 ### 4. 待核实事项
 
-- 黑腹果蝇没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5073713/iucnRedListCategory）。
 - 2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。
 - 物种精确起源年代 `[待确认]`。
 
@@ -132,7 +132,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -327,7 +327,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级
     }
   ],
   "pending_notes": [
-    "黑腹果蝇没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5073713/iucnRedListCategory）。",
     "2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。",
     "物种精确起源年代 `[待确认]`。"
   ]

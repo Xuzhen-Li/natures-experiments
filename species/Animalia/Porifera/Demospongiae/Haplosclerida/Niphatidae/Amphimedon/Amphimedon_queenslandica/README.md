@@ -2,7 +2,7 @@
 
 # 昆士兰海绵 · *Amphimedon queenslandica*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`707499` · **IUCN**：`[待确认]` · **NCBI TaxID**：`400682` · **GBIF**：[`2245332`](https://www.gbif.org/species/2245332)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`707499` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`400682` · **GBIF**：[`2245332`](https://www.gbif.org/species/2245332)  
 **遗传学问题标签**：`免疫创新`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity) · [适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
@@ -103,7 +103,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000090795.2`（`v1.1`），组装
 
 ### 4. 待核实事项
 
-- 该物种没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2245332/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 实验室遗传操作工具 `[待确认]`。
 - 物种本身的精确起源年代 `[待确认]`。
@@ -139,7 +139,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000090795.2`（`v1.1`），组装
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -343,7 +343,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000090795.2`（`v1.1`），组装
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2245332/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "遗传操作工具 [待确认]",
     "物种本身精确起源年代 [待确认]"

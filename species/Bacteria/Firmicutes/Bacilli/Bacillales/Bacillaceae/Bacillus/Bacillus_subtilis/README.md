@@ -2,7 +2,7 @@
 
 # 枯草芽孢杆菌 · *Bacillus subtilis*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1084928` · **IUCN**：`[待确认]` · **NCBI TaxID**：`1423` · **GBIF**：[`10826006`](https://www.gbif.org/species/10826006)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1084928` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`1423` · **GBIF**：[`10826006`](https://www.gbif.org/species/10826006)  
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity) · [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -130,7 +130,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

@@ -163,11 +163,22 @@ graph LR
   "origin_kind": null,
   "origin_source": "S8",
   "origin_quote": "Ophioglossales node 687388 and Polypodiopsida node 166292 have no age annotation in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene", "cretaceous", "jurassic", "triassic", "permian", "carboniferous"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene",
+    "cretaceous",
+    "jurassic",
+    "triassic",
+    "permian",
+    "carboniferous"
+  ],
   "habitat_biome": "泛热带与亚热带湿润林下、草坡与腐殖质土壤",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-22",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "巴掌大的单叶小蕨却塞着地球真核生物最多的染色体（多倍体细胞型高达 2n ≈ 1,260–1,520），整科至今仍无核参考基因组",
   "documentary_story": "外表看似朴素得不能再朴素的网脉瓶尔小草，地上往往只长出一枚带网状叶脉的心形小叶和一根「蛇舌状」孢子穗，却稳坐地球已知真核生物染色体数目的头把交椅：经典与现代细胞学记录其高倍体细胞型高达 2n = 1,260 至 1,520 条染色体，是人类 46 条的三十倍左右。[S2][S3][S4] 为什么这群古老的厚囊蕨没有像大多数开花植物那样在全基因组加倍后迅速把染色体融合精简？2026 年跨越 1,100 多种蕨类的比较研究给出了关键线索：蕨类染色体大小演化速率比被子植物慢约 16 倍，且基因组体量与染色体数目始终正相关，说明它们极少经历倍性后二倍化重排——这很可能与蕨类对称减数分裂（迥异于被子植物的不对称减数分裂与着丝粒驱动）息息相关。[S1] 令人着迷的是，截至 2026 年整个瓶尔小草科仍无一份公开核参考基因组，上千条染色体在细胞分裂中如何避免缠结错配，依旧是植物遗传学最诱人的未解珠峰。[S7]",
   "earth_context": "本地 OneZoom 生命树收有真蕨纲（OTT 166292）与瓶尔小草目（OTT 687388），均无节点年代标注。瓶尔小草科是现存最古老的厚囊蕨支系之一，但网脉瓶尔小草现生高倍体细胞型的精确起源年代仍 [待确认]；现生种群广布全球热带与亚热带生境（IUCN LC）。[S3][S8]",
@@ -200,7 +211,10 @@ graph LR
       "unit": "chromosomes",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["polyploidy", "genome_expansion"]
+      "problem_tags": [
+        "polyploidy",
+        "genome_expansion"
+      ]
     },
     {
       "trait_id": "fern_limited_post_polyploid_diploidization",
@@ -211,14 +225,21 @@ graph LR
       "unit": "evolutionary_rate_ratio",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["polyploidy", "genome_expansion"]
+      "problem_tags": [
+        "polyploidy",
+        "genome_expansion"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "小型多年生陆生厚囊蕨，具短直立地下根茎；地上通常单生一片具明显网状叶脉的心形至卵圆形营养叶，以及从叶柄基部伸出的直立线形孢子穗（厚囊孢子囊排成两列、无环带）。",
     "physiology_zh": "以同型孢子与地下菌根共生配子体完成生活史；细胞核容纳超千条染色体导致细胞与气孔尺度显著受核型体量（基因组大小）约束，全基因组平均重组率偏低。",
     "cost_zh": "超多染色体与庞大核 DNA 增加复制与有丝/减数分裂调度负担、放大细胞与气孔体积并压低重组率；同时导致其核基因组测序与单倍型组装难度极高，整科至今仍无公开核参考基因组。",
-    "sources": ["S1", "S3", "S7"]
+    "sources": [
+      "S1",
+      "S3",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": false,
@@ -236,7 +257,11 @@ graph LR
     "sequencing_note": "整科目前仅有质体/线粒体基因组及同科二倍体近亲月蕨（Botrychium lunaria）的参考转录组，核参考基因组完全空白。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13828/dataset_report",
-    "sources": ["S2", "S5", "S7"]
+    "sources": [
+      "S2",
+      "S5",
+      "S7"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_herbarium",
@@ -245,7 +270,11 @@ graph LR
     "genetic_tools": "尚无核参考基因组、遗传图谱或基因编辑工具；现阶段最现实的手段为馆藏/新鲜孢子流式细胞术倍性普查、超长读长低深度重复组/着丝粒扫描与孢子囊减数分裂单核转录组。",
     "ethics_or_permit": "IUCN 为无危（LC），广泛分布于全球热带与亚热带区域；野外采样与跨国种质转移仍须遵守当地野生植物保护与名古屋议定书合规要求。",
     "overall_score": "low",
-    "sources": ["S5", "S7", "S8"]
+    "sources": [
+      "S5",
+      "S7",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -324,7 +353,11 @@ graph LR
     {
       "mechanism_id": "fern-low-diploidization-symmetric-meiosis",
       "title_zh": "蕨类 16 倍更慢的染色体尺度演化与极低倍性后二倍化率",
-      "genes_or_pathways": ["post-polyploid diploidization", "meiotic symmetry", "nucleotypic stomatal scaling"],
+      "genes_or_pathways": [
+        "post-polyploid diploidization",
+        "meiotic symmetry",
+        "nucleotypic stomatal scaling"
+      ],
       "summary_zh": "整合 1,100 余种蕨类与大量被子植物数据证实，蕨类染色体大小演化速率较被子植物慢约 16 倍，且基因组大小与染色体数目始终正相关，表明其多倍化后几乎不发生大规模染色体重排减数；研究者提出蕨类对称减数分裂与被子植物不对称减数分裂/着丝粒驱动塑造了二者深层分岔。",
       "evidence_type": "macroevolutionary_comparative_cytogenetics",
       "doi_or_url": "https://doi.org/10.1111/nph.71458",
@@ -334,7 +367,11 @@ graph LR
     {
       "mechanism_id": "ophioglossaceae-herbarium-spore-cvalue",
       "title_zh": "馆藏标本孢子流式细胞术打通瓶尔小草科倍性与 C 值普查瓶颈",
-      "genes_or_pathways": ["spore flow cytometry", "C-value inference", "genome downsizing in Sceptridium"],
+      "genes_or_pathways": [
+        "spore flow cytometry",
+        "C-value inference",
+        "genome downsizing in Sceptridium"
+      ],
       "summary_zh": "利用保存最长 26 年的馆藏干标本孢子成功测定瓶尔小草科 8 个属的高质量基因组 C 值，未检出无融合生殖信号，并在同科阴地蕨类多倍体中发现显著基因组缩减，为无温室培养条件下系统测绘网脉瓶尔小草全球倍性谱提供了可行方法。",
       "evidence_type": "flow_cytometry_methodology",
       "doi_or_url": "https://doi.org/10.1002/aps3.11452",
@@ -349,7 +386,9 @@ graph LR
       "why_tractable_zh": "在全基因组组装成本仍高昂的当下，可直接先对发育期孢子穗开展减数分裂前期单核/批量 RNA-seq，并与同科二倍体月蕨（OTT 658631）比对联会复合体与重组抑制基因拷贝及表达变化。",
       "negative_ott": 658631,
       "convergent_ott": 333885,
-      "problem_tags": ["polyploidy"]
+      "problem_tags": [
+        "polyploidy"
+      ]
     },
     {
       "puzzle_id": "ophioglossum-vs-tmesipteris-karyotype-bifurcation",
@@ -357,7 +396,10 @@ graph LR
       "why_tractable_zh": "通过低深度 PacBio HiFi 读长分别解析网脉瓶尔小草、月蕨（OTT 658631）与新喀里多尼亚松叶蕨（OTT 78175）的转座子家族年龄谱、着丝粒重复密度与双链断裂修复基因演化，即可定量拆分两条巨型核型路线。",
       "negative_ott": 58528,
       "convergent_ott": 78175,
-      "problem_tags": ["genome_expansion", "polyploidy"]
+      "problem_tags": [
+        "genome_expansion",
+        "polyploidy"
+      ]
     }
   ],
   "problem_tags": [

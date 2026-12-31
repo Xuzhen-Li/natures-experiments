@@ -2,7 +2,7 @@
 
 # 蒺藜苜蓿 · *Medicago truncatula*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1060499` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3880` · **GBIF**：[`2965280`](https://www.gbif.org/species/2965280)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1060499` · **IUCN**：`LC` · **NCBI TaxID**：`3880` · **GBIF**：[`2965280`](https://www.gbif.org/species/2965280)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
 
 ### 4. 待核实事项
 
-- 蒺藜苜蓿 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。
 - 2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -130,7 +130,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "LC",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -313,7 +313,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级
     }
   ],
   "pending_notes": [
-    "蒺藜苜蓿 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。",
     "2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

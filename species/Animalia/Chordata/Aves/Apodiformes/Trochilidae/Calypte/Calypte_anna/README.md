@@ -164,11 +164,17 @@ graph LR
   "origin_kind": "clade_oz",
   "origin_source": "S6",
   "origin_quote": "Trochilidae node 810751 age 25.986173 Ma and Aves node 81461 age 113.25 Ma in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "北美太平洋沿岸灌丛、疏林花丛及高海拔过渡带",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "鸟类祖先早已丢失甜味受体亚基 T1R2，蜂鸟却把鲜味受体改造成了糖分雷达，又删掉 FBP2 助推悬停飞行",
   "documentary_story": "在北美太平洋沿岸的花丛前，安氏蜂鸟常常定在半空纹丝不动，翅膀扇成一团绿影，为真正意义上的持续悬停支付着脊椎动物里近乎极限的能量账单。[S1] 白天它靠高糖花蜜高速运转，一到低温黑夜或高海拔寒风中，又会主动进入深度蛰眠，拉低体温和代谢率以熬过断蜜空窗。[S3] 演化为了打造这台微型糖水引擎，在基因组里做了两场关键改造：鸟类祖先普遍丢失了经典的甜味受体亚基 T1R2，蜂鸟却在同食虫雨燕分家后，把原本感知氨基酸鲜味的 T1R1–T1R3 异源二聚体改造成糖分受体，由此推开了专食花蜜的大门；[S2] 几乎在同一演化窗口期，蜂鸟祖先又彻底丢失了肌肉糖异生酶基因 FBP2——在鸟类肌细胞中敲低 FBP2 会直接拉高糖酵解通量、增多线粒体数目并增强线粒体呼吸，以「拆掉刹车」的方式换来了悬停飞行所需的爆发力。[S1]",
   "earth_context": "本地 OneZoom 生命树标定鸟纲（Aves，OTT 81461）约为 113.25 Ma，蜂鸟科（Trochilidae，OTT 810751）冠群节点约为 25.99 Ma（晚渐新世）。FBP2 丢失与 T1R1–T1R3 甜味重编程发生在蜂鸟与雨燕分化后、悬停食蜜生态位确立的早期阶段，安氏蜂鸟精确种级起源年代仍 [待确认]。[S1][S2][S6]",
@@ -201,7 +207,9 @@ graph LR
       "unit": "gene_loss",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["extreme_metabolism"]
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "t1r1_t1r3_sweet_repurposing",
@@ -212,7 +220,9 @@ graph LR
       "unit": "receptor_shift",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["sensory_extreme"]
+      "problem_tags": [
+        "sensory_extreme"
+      ]
     },
     {
       "trait_id": "high_elevation_torpor_heart",
@@ -223,14 +233,21 @@ graph LR
       "unit": "m",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["dormancy", "extreme_metabolism"]
+      "problem_tags": [
+        "dormancy",
+        "extreme_metabolism"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "体羽具金属结构色，细长喙部与管状舌适于吸食花蜜；胸肌高度发达且富含线粒体，肩关节旋转结构支持悬停；高海拔种群具有相对更大的心脏。",
     "physiology_zh": "通过失活肌肉糖异生酶 FBP2 强化糖酵解与线粒体氧化磷酸化以支撑高能耗悬停；借助改造后的 T1R1–T1R3 受体识别花蜜糖分；在冷应激或高海拔低氧条件下以深度蛰眠显著压缩夜间能耗。",
     "cost_zh": "持续悬停的极高代谢率使其高度依赖高糖花蜜补给，且在急性高海拔低氧环境下悬停代谢率受限，面临严峻的冷热与供氧边界压力。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -248,7 +265,9 @@ graph LR
     "sequencing_note": "BioProject PRJNA489139，Scaffold N50 74.08 Mb，Contig N50 14.52 Mb；NCBI Datasets 收录 6 份该物种组装。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9244/dataset_report",
-    "sources": ["S5"]
+    "sources": [
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_heterologous",
@@ -257,7 +276,12 @@ graph LR
     "genetic_tools": "具备 VGP 顶级染色体级参考基因组、成熟的野外/呼吸室代谢与蛰眠测定方案；本体基因编辑受限，机制验证主要借助鸟类成肌细胞系与异源受体表达系统。",
     "ethics_or_permit": "IUCN 为无危（LC）；北美野生鸟类采样与移地实验须遵循候鸟保护法规及动物伦理许可。",
     "overall_score": "medium",
-    "sources": ["S1", "S2", "S3", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+    ]
   },
   "close_negative_controls": [
     {
@@ -309,7 +333,11 @@ graph LR
     {
       "mechanism_id": "hummingbird-fbp2-loss",
       "title_zh": "肌肉糖异生酶 FBP2 演化性失活助推悬停飞行肌代谢",
-      "genes_or_pathways": ["FBP2", "glycolysis", "mitochondrial respiration"],
+      "genes_or_pathways": [
+        "FBP2",
+        "glycolysis",
+        "mitochondrial respiration"
+      ],
       "summary_zh": "蜂鸟祖先在悬停飞行起源窗口期特异性丢失 FBP2；在鸟类肌细胞系中敲低 FBP2 会上调糖酵解、增强线粒体呼吸并增加线粒体数量，与蜂鸟飞行肌高表达线粒体呼吸基因相符。",
       "evidence_type": "comparative_genomics_and_cell_knockdown",
       "doi_or_url": "https://doi.org/10.1126/science.abn7050",
@@ -319,7 +347,11 @@ graph LR
     {
       "mechanism_id": "hummingbird-t1r1-t1r3-sweet",
       "title_zh": "鲜味受体 T1R1–T1R3 改造为碳水化合物甜味受体",
-      "genes_or_pathways": ["T1R1", "T1R3", "T1R2 loss"],
+      "genes_or_pathways": [
+        "T1R1",
+        "T1R3",
+        "T1R2 loss"
+      ],
       "summary_zh": "在鸟类普遍丢失经典甜味受体亚基 T1R2 的前提下，蜂鸟在同食虫雨燕分化后将祖先鲜味异源二聚体 T1R1–T1R3 重编程为糖类受体，并指导野生与圈养蜂鸟的觅蜜行为。",
       "evidence_type": "receptor_expression_and_behavior",
       "doi_or_url": "https://doi.org/10.1126/science.1255097",
@@ -329,7 +361,11 @@ graph LR
     {
       "mechanism_id": "anna-elevation-torpor-heart",
       "title_zh": "高海拔低氧与低温下的蛰眠及心脏代偿可塑性",
-      "genes_or_pathways": ["torpor", "cardiac hypertrophy", "hovering metabolic rate"],
+      "genes_or_pathways": [
+        "torpor",
+        "cardiac hypertrophy",
+        "hovering metabolic rate"
+      ],
       "summary_zh": "将安氏蜂鸟移至原海拔上限以上 1,200 m 后，急性低氧压低悬停代谢率，低温诱发更频繁更长时间的蛰眠；高海拔原产个体具有更大的心脏。",
       "evidence_type": "elevation_transplant_physiology",
       "doi_or_url": "https://doi.org/10.1242/jeb.243294",
@@ -344,7 +380,9 @@ graph LR
       "why_tractable_zh": "基于 VGP 1.06 Gb 染色体基因组（GCA_003957555.2）对照食虫近亲烟囱雨燕（OTT 609785），结合餐前/餐后肝肾与胸肌转录组可系统筛选糖转运蛋白与抗糖化保护通路。",
       "negative_ott": 609785,
       "convergent_ott": 708327,
-      "problem_tags": ["extreme_metabolism"]
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
     },
     {
       "puzzle_id": "hummingbird-daily-torpor-switch",
@@ -352,7 +390,10 @@ graph LR
       "why_tractable_zh": "采集清醒、深度蛰眠与复温起飞三个状态下的下丘脑和心肌转录组，并与高海拔心脏增大种群对照即可锁定可逆低代谢调控因子。",
       "negative_ott": 609785,
       "convergent_ott": null,
-      "problem_tags": ["dormancy", "extreme_metabolism"]
+      "problem_tags": [
+        "dormancy",
+        "extreme_metabolism"
+      ]
     }
   ],
   "problem_tags": [

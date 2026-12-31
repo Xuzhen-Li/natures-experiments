@@ -2,7 +2,7 @@
 
 # 江南卷柏 · *Selaginella moellendorffii*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`799880` · **IUCN**：`[待确认]` · **NCBI TaxID**：`88036` · **GBIF**：[`5836522`](https://www.gbif.org/species/5836522)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`799880` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`88036` · **GBIF**：[`5836522`](https://www.gbif.org/species/5836522)  
 **遗传学问题标签**：`登陆` · `次生代谢`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition) · [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级
 
 ### 4. 待核实事项
 
-- 江南卷柏 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5836522/iucnRedListCategory）。
 - 2011 年论文的基因组总长本轮未核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -130,7 +130,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -316,7 +316,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级
     }
   ],
   "pending_notes": [
-    "江南卷柏 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5836522/iucnRedListCategory）。",
     "2011 年论文的基因组总长本轮未核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

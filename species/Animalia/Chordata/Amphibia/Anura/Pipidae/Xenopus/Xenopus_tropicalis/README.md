@@ -162,7 +162,9 @@ graph LR
   "common_en": "Tropical Clawed Frog",
   "kingdom_or_clade": "Animalia / Chordata / Amphibia / Anura / Pipidae",
   "intake_type": "classic_solved",
-  "synonyms": ["Silurana tropicalis"],
+  "synonyms": [
+    "Silurana tropicalis"
+  ],
   "ncbi_taxid": 8364,
   "oz_ott": 940184,
   "oz_name": "Xenopus tropicalis",
@@ -174,11 +176,16 @@ graph LR
   "origin_kind": null,
   "origin_source": "S11",
   "origin_quote": "Amphibia node 544595 age 310.0; Anura node 991547 and Pipidae node 465087 age null; Xenopus genus node MISS; species-level origin [待确认].",
-  "earth_periods": ["carboniferous", "quaternary"],
+  "earth_periods": [
+    "carboniferous",
+    "quaternary"
+  ],
   "habitat_biome": "馆藏标本标签记录塞拉利昂；完整地理分布与栖息水体 [待确认]",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "人类孤立性先天无脾症的活体模型：敲低 rpsa 破坏 pre-rRNA 加工并复现脾脏缺失；XL 细胞实证来自姊妹种非洲爪蟾",
   "documentary_story": "热带爪蟾是负子蟾科的小型全水栖蛙，也是人类孤立性先天无脾症最直接的活体功能模型。它与非洲爪蟾是姊妹种，当前参考基因组有 10 条染色体。[S8] 2018 年 Development 论文写明，RPSA 为这种蛙的正常脾脏发育所必需；早期胚胎敲低 Rpsa 会破坏 pre-rRNA 加工与核糖体生物发生，并损害脾原基中 nkx2-5、bapx1 与 pod1 的表达，从而给出第一个 RPSA 介导无脾的动物模型。[S1] 人类一侧，RPSA 单倍剂量不足导致出生时无脾，患者易发生危及生命的细菌感染；同一发育网还连着 NKX2-5、NKX2-3，以及 SF-1 对 TLX1 的反式激活。人类 ICA 以 TLX1 编码突变为主因的证据本轮未核到。[S3][S4][S5][S6][S7] 脾脏 XL 双功能细胞是另一条必须换物种来写的线索：单一细胞兼具 cDC 与 FDC 样属性，能把完整抗原展示给 B 细胞，但实证来自姊妹种非洲爪蟾；2026 年跟进显示抗原约第 30 天消失，尚非哺乳动物式长期抗原库。[S9][S10] 热带爪蟾是否同样具备 XL 细胞，本轮仍待确认。",
   "earth_context": "本地 OneZoom 纲节点 Amphibia（OTT 544595）age 310.0；目 Anura 与科 Pipidae age null；属 Xenopus 本地 MISS。物种级起源年代仍 [待确认]。馆藏标本记录塞拉利昂 1969 年采集，完整分布 [待确认]。[S11]",
@@ -211,7 +218,9 @@ graph LR
       "unit": "developmental_phenotype",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "xenopus_tropicalis_xl_cells_sister_species",
@@ -222,14 +231,22 @@ graph LR
       "unit": "antigen_retention",
       "quant_status": "measured",
       "source_id": "S10",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "小型全水栖负子蟾科蛙，扁头、侧位眼、后肢黑爪。脾脏是本档案的核心器官；馆藏标本与活体图均已核验。",
     "physiology_zh": "RPSA 维持 pre-rRNA 加工与脾原基 patterning。人类 ICA 连着 RPSA、NKX2-5、NKX2-3 与 SF-1–TLX1 通路。XL 细胞把完整抗原展示给 B 细胞的证据来自非洲爪蟾，且抗原滞留短于哺乳动物 FDC。",
     "cost_zh": "无脾表型会失去脾脏过滤与淋巴功能；人类 ICA 患者易发生危及生命的细菌感染。把非洲爪蟾 XL 细胞直接写成热带爪蟾事实会造成物种错配。",
-    "sources": ["S1", "S3", "S4", "S9", "S10"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4",
+      "S9",
+      "S10"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -247,7 +264,10 @@ graph LR
     "sequencing_note": "2010 年 Science 发表草稿基因组；当前最佳参考为 2019 年染色体级组装 UCB_Xtro_10.0。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8364/dataset_report",
-    "sources": ["S2", "S8"]
+    "sources": [
+      "S2",
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -256,7 +276,10 @@ graph LR
     "genetic_tools": "已有染色体级参考基因组、早期胚胎 Rpsa 敲低与脾原基基因表达读出。热带爪蟾 XL 细胞鉴定 [待确认]。",
     "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验须遵守两栖类伦理与当地许可；具体条款 [待确认]。",
     "overall_score": "high",
-    "sources": ["S1", "S8"]
+    "sources": [
+      "S1",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -335,7 +358,14 @@ graph LR
     {
       "mechanism_id": "xenopus-tropicalis-rpsa-spleen",
       "title_zh": "RPSA 为热带爪蟾脾形成所必需",
-      "genes_or_pathways": ["RPSA", "Rpsa", "pre-rRNA processing", "nkx2-5", "bapx1", "pod1"],
+      "genes_or_pathways": [
+        "RPSA",
+        "Rpsa",
+        "pre-rRNA processing",
+        "nkx2-5",
+        "bapx1",
+        "pod1"
+      ],
       "summary_zh": "2018 年 Development 论文证明 RPSA 为 Xenopus tropicalis 正常脾发育所必需；早期胚胎敲低 Rpsa 破坏 pre-rRNA 加工与核糖体生物发生，并损害脾原基 nkx2-5、bapx1、pod1 表达。",
       "evidence_type": "embryonic_knockdown_and_in_situ",
       "doi_or_url": "https://doi.org/10.1242/dev.166181",
@@ -345,7 +375,9 @@ graph LR
     {
       "mechanism_id": "homo-sapiens-rpsa-ica",
       "title_zh": "人类 RPSA 单倍剂量不足导致孤立性先天无脾",
-      "genes_or_pathways": ["RPSA"],
+      "genes_or_pathways": [
+        "RPSA"
+      ],
       "summary_zh": "2013 年 Science 将人类 ICA 定义为出生时无脾且无其他发育缺陷，并指出患者易发生危及生命的细菌感染；该文把病因落到 RPSA 单倍剂量不足。",
       "evidence_type": "human_genetics",
       "doi_or_url": "https://doi.org/10.1126/science.1234864",
@@ -355,17 +387,25 @@ graph LR
     {
       "mechanism_id": "xenopus-laevis-xl-dual-duty-dc",
       "title_zh": "非洲爪蟾单一 DC 兼具 cDC 与 FDC 属性",
-      "genes_or_pathways": ["MHC class II", "native antigen display", "XL cells"],
+      "genes_or_pathways": [
+        "MHC class II",
+        "native antigen display",
+        "XL cells"
+      ],
       "summary_zh": "2018 年论文证明爪蟾中单一类型 DC 兼具 cDC 与 FDC 属性。后续一手文献把实验种明确写为 Xenopus laevis。不得把该机制直接写成热带爪蟾本种事实。",
       "evidence_type": "cellular_immunology",
       "doi_or_url": "https://doi.org/10.1002/eji.201747260",
       "source_id": "S9",
-      "verbatim_quote": "We demonstrate that in\u00a0Xenopus, an amphibian in which immunoglobulin CSR and SHM occur without GC formation, a single type of DC has properties of both cDC and FDC, including high expression of MHC class II for the former and display of native antigen at the cell surface for the latter."
+      "verbatim_quote": "We demonstrate that in Xenopus, an amphibian in which immunoglobulin CSR and SHM occur without GC formation, a single type of DC has properties of both cDC and FDC, including high expression of MHC class II for the former and display of native antigen at the cell surface for the latter."
     },
     {
       "mechanism_id": "xenopus-laevis-xl-not-long-term-depot",
       "title_zh": "非洲爪蟾 XL 细胞展示天然抗原，但不作为长期抗原库",
-      "genes_or_pathways": ["XL cells", "MHC class II", "native antigen"],
+      "genes_or_pathways": [
+        "XL cells",
+        "MHC class II",
+        "native antigen"
+      ],
       "summary_zh": "2026 年论文写明 XL 细胞是 Xenopus laevis 脾 B 滤泡中的 MHC-II hi、带 Ig、免疫后携带天然抗原的细胞。作者结论是它们在体液应答中充当 APC，但不作为维持记忆 B 细胞的抗原库；抗原约第 30 天消失。",
       "evidence_type": "antigen_retention_assay",
       "doi_or_url": "https://doi.org/10.1016/j.molimm.2025.11.008",
@@ -380,7 +420,9 @@ graph LR
       "why_tractable_zh": "热带爪蟾已有染色体级基因组与脾发育功能实验；只需把非洲爪蟾（OTT 465096）的 MHC-II / 天然抗原展示与滞留测定平行做到本种。",
       "negative_ott": 465096,
       "convergent_ott": 1005914,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "xenopus-tropicalis-ica-apc-versus-igm-memory",
@@ -388,7 +430,9 @@ graph LR
       "why_tractable_zh": "已有热带爪蟾 RPSA 无脾模型与人类 ICA 遗传学；人脾没有小鼠式连续边缘区，需要按人脾 perifollicular zone 来设计读出，而不能直接套用小鼠结论。",
       "negative_ott": 770315,
       "convergent_ott": 1005914,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

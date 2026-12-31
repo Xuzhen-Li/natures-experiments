@@ -2,7 +2,7 @@
 
 # 横纲水熊虫 · *Ramazzottius varieornatus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`320817` · **IUCN**：`[待确认]` · **NCBI TaxID**：`947166` · **GBIF**：[`2253920`](https://www.gbif.org/species/2253920)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`320817` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`947166` · **GBIF**：[`2253920`](https://www.gbif.org/species/2253920)  
 **遗传学问题标签**：`耐脱水 / 复苏` · `休眠 / 滞育` · `长寿`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes) · [有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
@@ -110,7 +110,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 横纲水熊虫的 IUCN 评估状态与野生及活跃态寿命精确统计尚 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 寿命精确统计 [待确认]。
 - 染色体级参考组装与精确单倍染色体数目仍 `[待确认]`，当前参考组装 `GCA_001949185.1` 为高连续性 Scaffold 级。
 - `Ramazzottiidae` 与 `Dsup` 蛋白家族的精确起源地质年代同样 `[待确认]`。
 
@@ -158,11 +158,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S5",
   "origin_quote": "Tardigrada node 111438 and Ramazzottiidae node 7485642 have no age annotation in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "cretaceous", "cambrian"],
+  "earth_periods": [
+    "quaternary",
+    "cretaceous",
+    "cambrian"
+  ],
   "habitat_biome": "干湿剧烈交替的陆生苔藓与地衣微水膜",
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "脱水缩成隐生小桶扛过辐射与极干，基因组靠独创染色质护盾蛋白 Dsup 护体，而非大量窃取细菌基因",
   "documentary_story": "栖息在干湿剧烈交替苔藓水膜中的横纲水熊虫，是地球上抗逆实力登顶的微型动物。水膜一干，它便收足脱水缩成几乎停摆代谢的「小桶」进入隐生状态，熬过近乎彻底的干涸与高能辐射，遇水后又能重启爬行。[S1] 2016 年的高质量基因组澄清了早年「水熊虫大量窃取细菌基因」的误解——它体内的疑似外源基因比例仅 1.2% 或更低，真正撑起铁甲抗逆的，是常年保持高表达备战的保护基因、促损伤通路丢失，以及缓步动物独创的染色质结合蛋白 Dsup。[S1] 把 Dsup 表达在人源培养细胞中，可将 X 射线诱导的 DNA 损伤压低约 40%；[S1] 2025 年机制研究进一步证明，Dsup 凭借类 HMGN 基序与 C 端序列多价包裹核小体组蛋白与 DNA，像贴身防弹衣护住整套基因组，并能在慢性氧化应激下延长酵母寿命。[S2]",
   "earth_context": "本地 OneZoom 生命树收有缓步动物门（OTT 111438）、真缓步纲（OTT 111445）与 Ramazzottiidae（OTT 7485642），均无年代标注。缓步动物干群可溯至早古生代，但横纲水熊虫与 Dsup 家族精确起源年代仍 [待确认]。[S1][S5]",
@@ -195,7 +201,10 @@ graph LR
       "unit": "%",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["desiccation_tolerance", "longevity"]
+      "problem_tags": [
+        "desiccation_tolerance",
+        "longevity"
+      ]
     },
     {
       "trait_id": "constitutive_low_hgt_genome",
@@ -206,7 +215,10 @@ graph LR
       "unit": "%",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["desiccation_tolerance", "dormancy"]
+      "problem_tags": [
+        "desiccation_tolerance",
+        "dormancy"
+      ]
     },
     {
       "trait_id": "ferritin_like_metabolite_phosphatase",
@@ -217,14 +229,20 @@ graph LR
       "unit": "Å",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["desiccation_tolerance"]
+      "problem_tags": [
+        "desiccation_tolerance"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "亚毫米级微体多细胞动物，具四对带爪步足与几丁质口针；脱水时纵向收缩折叠呈桶状隐生体（tun）。",
     "physiology_zh": "抗逆基因呈组成型表达，脱水与复水阶段转录组变动极小；借助 Dsup 物理屏蔽染色质并配合铁蛋白样代谢物磷酸酶清理氧化与辐射产生的畸形核苷酸磷酸。",
     "cost_zh": "进入隐生状态期间代谢与生命活动近乎完全暂停，无法生长或繁殖，且常年维持组成型高水平抗逆蛋白表达存在持续基础能耗。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -242,7 +260,9 @@ graph LR
     "sequencing_note": "BioProject PRJDB4588，Contig N50 130.11 kb；尚缺染色体级组装。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/947166/dataset_report",
-    "sources": ["S4"]
+    "sources": [
+      "S4"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab_and_heterologous",
@@ -251,7 +271,11 @@ graph LR
     "genetic_tools": "55.83 Mb 紧凑基因组与标准无性实验品系易于培养；核心保护基因（Dsup、代谢物磷酸酶）已在人源细胞、酿酒酵母、水稻等异源平台成功验证；本体定向基因编辑尚在兴起阶段。",
     "ethics_or_permit": "无脊椎微体动物，IUCN 等级 [待确认]，基础科研伦理与采样门槛极低。",
     "overall_score": "high",
-    "sources": ["S1", "S2", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4"
+    ]
   },
   "close_negative_controls": [
     {
@@ -303,7 +327,10 @@ graph LR
     {
       "mechanism_id": "tardigrade-dsup-radiotolerance",
       "title_zh": "Dsup 染色质结合蛋白与低 HGT 组成型抗逆基因组",
-      "genes_or_pathways": ["Dsup", "constitutive stress repertoire"],
+      "genes_or_pathways": [
+        "Dsup",
+        "constitutive stress repertoire"
+      ],
       "summary_zh": "高质量基因组显示外源基因占比仅 <=1.2%，抗逆基因呈组成型表达；缓步动物独有 DNA 结合蛋白 Dsup 在人源培养细胞中可将 X 射线诱导 DNA 损伤降低约 40% 并提升抗辐射能力。",
       "evidence_type": "comparative_genomics_and_heterologous_assay",
       "doi_or_url": "https://doi.org/10.1038/ncomms12808",
@@ -313,7 +340,12 @@ graph LR
     {
       "mechanism_id": "tardigrade-dsup-multivalent-chromatin",
       "title_zh": "Dsup 多价结合核小体（HMGN 样基序 + C 端）延长酵母氧化应激寿命",
-      "genes_or_pathways": ["Dsup", "H2A/H2B acidic patch", "H3/H4 tails", "HMGN-like motif"],
+      "genes_or_pathways": [
+        "Dsup",
+        "H2A/H2B acidic patch",
+        "H3/H4 tails",
+        "HMGN-like motif"
+      ],
       "summary_zh": "Dsup 通过多模式结合核小体 H2A/H2B 酸性斑块、H3/H4 组蛋白尾与 DNA，无偏覆盖染色质；在酿酒酵母中减轻慢性氧化基因毒性并延长寿命。",
       "evidence_type": "chromatin_biochemistry_and_lifespan_assay",
       "doi_or_url": "https://doi.org/10.1038/s41467-025-63652-3",
@@ -323,7 +355,10 @@ graph LR
     {
       "mechanism_id": "tardigrade-metabolite-phosphatase",
       "title_zh": "脱水/紫外上调的铁蛋白样代谢物磷酸酶清理受损核苷酸",
-      "genes_or_pathways": ["Ferritin-like metabolite phosphatase", "nucleotide sanitation"],
+      "genes_or_pathways": [
+        "Ferritin-like metabolite phosphatase",
+        "nucleotide sanitation"
+      ],
       "summary_zh": "1.05 Å 原子分辨率晶体结构揭示其双核金属催化位点，可水解氧化与辐射产生的异常核苷酸磷酸，并与极端抗辐射细菌耐辐射奇球菌同源。",
       "evidence_type": "structural_biology_and_enzymology",
       "doi_or_url": "https://doi.org/10.1111/febs.17296",
@@ -338,7 +373,10 @@ graph LR
       "why_tractable_zh": "比较活跃态、脱水态与复水态的 Dsup 翻译后修饰谱与 ChIP-seq 分布，可为工程细胞设计「仅在应激时上锁」的可诱导基因护盾。",
       "negative_ott": 7485612,
       "convergent_ott": 129872,
-      "problem_tags": ["desiccation_tolerance", "longevity"]
+      "problem_tags": [
+        "desiccation_tolerance",
+        "longevity"
+      ]
     },
     {
       "puzzle_id": "tardigrade-in-vivo-knockout-weights",
@@ -346,7 +384,10 @@ graph LR
       "why_tractable_zh": "在横纲水熊虫及其淡水近亲杜氏高生熊虫（OTT 7485612）中建立定向基因敲除与等位互换，可直接把异源有效升级为本体因果必需。",
       "negative_ott": 7485612,
       "convergent_ott": 129872,
-      "problem_tags": ["desiccation_tolerance", "dormancy"]
+      "problem_tags": [
+        "desiccation_tolerance",
+        "dormancy"
+      ]
     }
   ],
   "problem_tags": [
@@ -387,7 +428,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "横纲水熊虫 IUCN 评估状态、活跃态寿命与室内世代周期精确值 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 寿命精确统计 [待确认]。",
     "染色体级参考组装与单倍染色体数目 [待确认]",
     "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
   ]

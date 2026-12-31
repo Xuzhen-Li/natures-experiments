@@ -2,7 +2,7 @@
 
 # 团藻 · *Volvox carteri*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`391120` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3067` · **GBIF**：[`2639377`](https://www.gbif.org/species/2639377)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`391120` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`3067` · **GBIF**：[`2639377`](https://www.gbif.org/species/2639377)  
 **遗传学问题标签**：`感觉极端`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
@@ -94,7 +94,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
 
 ### 4. 待核实事项
 
-- 团藻 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。
 - 参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。
 - 主图分辨率较低，更清晰的本种实拍 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
@@ -130,7 +130,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -319,7 +319,7 @@ regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能
     }
   ],
   "pending_notes": [
-    "团藻 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
     "参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。",
     "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"

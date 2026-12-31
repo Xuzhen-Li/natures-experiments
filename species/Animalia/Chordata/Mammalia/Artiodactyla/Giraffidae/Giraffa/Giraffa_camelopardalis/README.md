@@ -194,7 +194,9 @@ flowchart LR
   "common_en": "Giraffe",
   "kingdom_or_clade": "Metazoa",
   "intake_type": "classic_solved",
-  "synonyms": ["Cervus camelopardalis"],
+  "synonyms": [
+    "Cervus camelopardalis"
+  ],
   "ncbi_taxid": 9894,
   "oz_ott": 768674,
   "oz_name": "Giraffa camelopardalis",
@@ -206,11 +208,16 @@ flowchart LR
   "origin_kind": null,
   "origin_source": null,
   "origin_quote": null,
-  "earth_periods": ["neogene", "quaternary"],
+  "earth_periods": [
+    "neogene",
+    "quaternary"
+  ],
   "habitat_biome": "savanna_woodland",
   "iucn_status": "VU",
   "retrieved_on": "2026-12-19",
-  "authors": ["R2a"],
+  "authors": [
+    "R2a"
+  ],
   "hook_title": "脖子越长，心脏越要扛住更高的血压",
   "documentary_story": "在非洲金合欢疏林点缀的稀树草原上，长颈鹿将脖子和四肢同时拉到了陆地哺乳动物的极限。[S1][S7] 站直时，它既能轻松够到高处的树叶与嫩枝，也能居高临下扫视地平线，提前察觉掠食者和竞争者。[S1][S7] 但把头抬到五六米高空，全身都得跟着重写设计：为了把血液一路泵向大脑，长颈鹿维持着约普通哺乳动物两倍、人类 2.5 倍的全身高血压，心壁与细动脉壁因此显著增厚；低头饮水或猛然抬头时，循环系统还得稳住剧烈的血压波动。[S1][S2] 长腿同样是把双刃剑——由于躺下后再起身迟缓而危险，长颈鹿把每日睡眠压缩到了哺乳动物中最短的一档。[S1] 与此同时，它的骨骼以哺乳动物中罕见的速率飞快生长，却仍能守住正常骨密度；为了托住沉重的长颈，项韧带大幅加粗，神经信号不得不走更长的传导路径，嗅觉受体基因也大量丢失，将警戒重任更多交给眼睛。[S1] 反观住在非洲雨林里的同科近亲霍加狓，体型敦实、颈长平平，正好衬托出长颈鹿这套极端高个子方案有多么罕见。[S2][S9]",
   "earth_context": "生命树上，长颈鹿科冠群的分化节点位于约 650 万年前（6.48 Ma），落在新近纪。[S5] 当时全球草原与开阔疏林持续扩张，大陆轮廓接近现代，为长颈鹿偏爱的稀疏林地生境铺开了舞台；现存种群延续进入第四纪。[S7][S16] 该物种自身的精确起源年代仍 [待确认]，科冠群节点年代不等同于该物种的首次出现时间。",
@@ -232,7 +239,12 @@ flowchart LR
     "reproduction": "胎生，每胎 1 仔，妊娠期 457 天（AnAge）。[S6]",
     "migration_or_dormancy": "活动时间分配存在干湿季变化 [S7]；目前未见季节性迁徙或休眠报道。",
     "diet_or_nutrition": "大型啃叶动物 [S8]，偏好金合欢（Vachellia）等疏林树种 [S7]；高挑体型使其能取食含毒性生物碱的树叶与种荚，并依靠瘤胃微生物发酵供能。[S2]",
-    "sources": ["S2", "S6", "S7", "S8"]
+    "sources": [
+      "S2",
+      "S6",
+      "S7",
+      "S8"
+    ]
   },
   "extreme_traits": [
     {
@@ -244,7 +256,9 @@ flowchart LR
       "unit": "m",
       "quant_status": "reported_range",
       "source_id": "S2",
-      "problem_tags": ["appendage_innovation"]
+      "problem_tags": [
+        "appendage_innovation"
+      ]
     },
     {
       "trait_id": "long_neck_legs",
@@ -255,7 +269,9 @@ flowchart LR
       "unit": "count",
       "quant_status": "qualitative",
       "source_id": "S2",
-      "problem_tags": ["appendage_innovation"]
+      "problem_tags": [
+        "appendage_innovation"
+      ]
     },
     {
       "trait_id": "systemic_hypertension",
@@ -266,7 +282,9 @@ flowchart LR
       "unit": "fold",
       "quant_status": "reported_range",
       "source_id": "S1",
-      "problem_tags": ["cardiovascular_extreme"]
+      "problem_tags": [
+        "cardiovascular_extreme"
+      ]
     },
     {
       "trait_id": "cardiac_vascular_remodeling",
@@ -277,7 +295,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["cardiovascular_extreme"]
+      "problem_tags": [
+        "cardiovascular_extreme"
+      ]
     },
     {
       "trait_id": "rapid_bone_growth",
@@ -288,7 +308,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["appendage_innovation"]
+      "problem_tags": [
+        "appendage_innovation"
+      ]
     },
     {
       "trait_id": "short_fragmented_sleep",
@@ -299,7 +321,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["extreme_metabolism"]
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "sensory_tradeoff",
@@ -310,14 +334,19 @@ flowchart LR
       "unit": "genes",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["sensory_extreme"]
+      "problem_tags": [
+        "sensory_extreme"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "最具辨识度的结构是极度伸长的颈和四肢：颈部仍保持哺乳动物共有的 7 枚颈椎，靠逐节大幅拉长成形，并配以显著加粗的项韧带承重。循环系统表现为心壁与细动脉壁肥厚、左心室扩大及四肢远端血管壁增厚；感官方面相对霍加狓丢失大量嗅觉受体基因。",
     "physiology_zh": "体循环血压约为多数哺乳动物的 2 倍（人类的 2.5 倍），以便把血液垂直泵往大脑，同时在低头饮水或迅速抬头时缓冲突变血压。肾脏在高动脉压下依靠较高的肾间质压与较低的肾小球滤过率维持稳态。睡眠短而碎。具体血压（mmHg）、心率与每日睡眠小时数原测值 [待确认]。",
     "cost_zh": "长神经通路导致运动信号传导延迟；长腿使卧地起身缓慢，休息和饮水时极易暴露，不得不大幅压缩睡眠时间；全身高血压迫使心、血管与肾脏同步改写；高速骨生长必须保住骨强度；嗅觉基因大量丢失则体现出向高处视觉警戒倾斜的感官权衡。",
-    "sources": ["S1", "S2"]
+    "sources": [
+      "S1",
+      "S2"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -335,7 +364,11 @@ flowchart LR
     "sequencing_note": "采用 Oxford Nanopore + Illumina HiSeq + Hi-C 锚定至 15 条染色体（2n = 30），注释 21,580 个蛋白编码基因（BioProject PRJNA627604）。NCBI 另收录两份 Scaffold 级组装（GCA_018282235.1、GCA_006408565.1）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Giraffa%20camelopardalis/dataset_report",
-    "sources": ["S1", "S3", "S4"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "zoo_or_botanic",
@@ -344,7 +377,12 @@ flowchart LR
     "genetic_tools": "已具备高质量染色体级基因组与比较基因组分析基础；功能验证目前依托小鼠异源编辑（如 CRISPR-Cas9 敲入长颈鹿型 FGFRL1 的 7 个氨基酸替换），尚无长颈鹿本体基因编辑或转基因体系。",
     "ethics_or_permit": "IUCN 易危（VU）；CITES 附录级别 [待确认]。动物园体检采样及跨物种小鼠实验均须经机构伦理委员会审批。",
     "overall_score": "medium",
-    "sources": ["S1", "S3", "S5", "S6"]
+    "sources": [
+      "S1",
+      "S3",
+      "S5",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -388,7 +426,9 @@ flowchart LR
       "doi_or_url": "https://doi.org/10.1126/sciadv.abe9459",
       "verbatim_quote": "Among them, the giraffe FGFRL1 gene is an outlier with seven unique amino acid substitutions not found in any other ruminant. Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature.",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["FGFRL1"],
+      "genes_or_pathways": [
+        "FGFRL1"
+      ],
       "applies_to_trait": "systemic_hypertension"
     },
     {
@@ -399,7 +439,11 @@ flowchart LR
       "doi_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7968835&retmode=xml",
       "verbatim_quote": "giraffe sleep durations are among the lowest recorded ( 37 ). Concordantly, we found evidence of rapid evolution of PER1 in giraffe, a period family gene critical for the maintenance of circadian rhythm ( 38 ) and the emergence of a stop codon in the first exon of PER2 ( Fig. 4C and fig. S23), possibly altering the transcript of this important circadian rhythm gene. HCRT , which plays a role in the regulation of sleep and arousal ( 39 ), also shows accelerated evolution in giraffe.",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["PER1", "PER2", "HCRT"],
+      "genes_or_pathways": [
+        "PER1",
+        "PER2",
+        "HCRT"
+      ],
       "applies_to_trait": "short_fragmented_sleep"
     },
     {
@@ -410,7 +454,11 @@ flowchart LR
       "doi_or_url": "https://doi.org/10.1038/ncomms11519",
       "verbatim_quote": "Some of these genes are in the HOX, NOTCH and FGF signalling pathways, which regulate both skeletal and cardiovascular development, suggesting that giraffe's stature and cardiovascular adaptations evolved in parallel through changes in a small number of genes.",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["HOX", "NOTCH", "FGF"],
+      "genes_or_pathways": [
+        "HOX",
+        "NOTCH",
+        "FGF"
+      ],
       "applies_to_trait": "long_neck_legs"
     },
     {
@@ -421,7 +469,11 @@ flowchart LR
       "doi_or_url": "https://doi.org/10.1126/sciadv.abe9459",
       "verbatim_quote": "Our results revealed that several pathways involving tissues influenced by high blood pressure, such as blood vessels, heart, and kidney, were significantly diverged between giraffe and other ruminants (table S16). The “platelet activation” pathway plays an important role in hypertension-associated thrombosis ( Fig. 3A ) ( 21 ). Three REGs ( COL1A2 , LYN , and PLCB1 ) and a number of genes with giraffe-specific amino acid variations are involved in the two major platelet activation, shape change, and platelet aggregation paths. A further set of PSGs and REGs that participate in phosphatidylinositol metabolism ( PIP4K2A , ISYNA1 , MTMR3 , CDS1 , and INPP1 ) may also be involved in the regulation of platelet activation ( 22 ). Another giraffe-divergent pathway is the “adrenergic signaling pathway in cardiomyocytes,” which is related to cardiac contraction and possibly the morphological remodeling of the giraffe heart ( Fig. 3B ) ( 23 ). Highly divergent genes in this pathway are mainly involved in ion transport ( SCN7A , SLC9A1 , ATP1A4 , and CACNA2D4 ), which is important for myocardial function ( 24 ). We also found strong signals of adaptation in two major adrenergic receptors ( ADRA1A and ADRA2B ), as previously reported ( 7 ). Although ADRA2B is mainly expressed in the nervous system, both of these receptors are strongly related to blood pressure regulation ( 25 , 26 ). Last, we detected strong giraffe-specific divergence in genes related to the “proximal tubule bicarbonate reclamation” and “endocrine and other factor-regulated calcium reabsorption” pathways. Changes in these pathways may reduce the pressure gradient across membranes in the giraffe kidney and protect it from hypertensive damage ( Fig. 3C ) ( 20 ).",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["COL1A2", "LYN", "PLCB1"],
+      "genes_or_pathways": [
+        "COL1A2",
+        "LYN",
+        "PLCB1"
+      ],
       "applies_to_trait": "cardiac_vascular_remodeling"
     },
     {
@@ -445,7 +497,10 @@ flowchart LR
       "convergent_ott": 647692,
       "recommended_strategy_zh": "[推测] 结合比较基因组与颈椎/四肢发育转录组，在模式动物中验证除 FGFRL1 之外的多基因或顺式调控元件改变。",
       "bottleneck_zh": "尚无长颈鹿本体基因编辑体系；世代时间 [待确认]；大型保护动物采样困难。",
-      "depends_on_source_ids": ["S1", "S2"],
+      "depends_on_source_ids": [
+        "S1",
+        "S2"
+      ],
       "speculation": true
     },
     {
@@ -456,7 +511,9 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 先建立长颈鹿与霍加狓的连续睡眠生理对照数据，再在模式小鼠中检验对应基因替换对睡眠结构的影响。",
       "bottleneck_zh": "动物园或野外连续睡眠监测难度大；因果验证目前只能借道模式动物。",
-      "depends_on_source_ids": ["S1"],
+      "depends_on_source_ids": [
+        "S1"
+      ],
       "speculation": true
     },
     {
@@ -467,7 +524,9 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 将单基因小鼠实验放回多器官调控网络，结合比较基因组与心血管/肾脏生理数据拆解协同贡献。",
       "bottleneck_zh": "长颈鹿原测血压绝对值（mmHg）[待确认]；生理采样与伦理门槛高。",
-      "depends_on_source_ids": ["S1"],
+      "depends_on_source_ids": [
+        "S1"
+      ],
       "speculation": true
     },
     {
@@ -478,7 +537,9 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 结合比较基因组、感官神经解剖与行为学对照检验视觉—嗅觉重配机制。",
       "bottleneck_zh": "大型野生及圈养动物的行为实验条件受限。",
-      "depends_on_source_ids": ["S1"],
+      "depends_on_source_ids": [
+        "S1"
+      ],
       "speculation": true
     },
     {
@@ -489,7 +550,11 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 联合比较基因组、食谱化学成分分析与代谢组对比，定位解毒与挥发性脂肪酸利用通路。",
       "bottleneck_zh": "霍加狓食谱中同类有毒植物次生代谢物的暴露量尚无定量对比 [待确认]。",
-      "depends_on_source_ids": ["S2", "S7", "S8"],
+      "depends_on_source_ids": [
+        "S2",
+        "S7",
+        "S8"
+      ],
       "speculation": true
     }
   ],
@@ -508,7 +573,13 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Gene-edited mice with the giraffe-type FGFRL1 show exceptional hypertension resistance and higher bone mineral density, both of which are tightly connected with giraffe adaptations to high stature.",
-      "used_for": ["documentary_story", "extreme_traits", "solved_mechanisms", "genome_profile", "experimental_tractability"]
+      "used_for": [
+        "documentary_story",
+        "extreme_traits",
+        "solved_mechanisms",
+        "genome_profile",
+        "experimental_tractability"
+      ]
     },
     {
       "source_id": "S2",
@@ -518,7 +589,12 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Okapi, which lacks these unique features, is giraffe's closest relative and provides a useful comparison, to identify genetic variation underlying giraffe's long neck and cardiovascular system.",
-      "used_for": ["close_negative_controls", "extreme_traits", "solved_mechanisms", "life_history"]
+      "used_for": [
+        "close_negative_controls",
+        "extreme_traits",
+        "solved_mechanisms",
+        "life_history"
+      ]
     },
     {
       "source_id": "S3",
@@ -528,7 +604,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"assembly_level\":\"Chromosome\"",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S4",
@@ -538,7 +616,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"tax_id\":9894",
-      "used_for": ["ncbi_taxid"]
+      "used_for": [
+        "ncbi_taxid"
+      ]
     },
     {
       "source_id": "S5",
@@ -548,7 +628,12 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Giraffa camelopardalis",
-      "used_for": ["oz_ott", "oz_name", "iucn_status", "earth_context"]
+      "used_for": [
+        "oz_ott",
+        "oz_name",
+        "iucn_status",
+        "earth_context"
+      ]
     },
     {
       "source_id": "S6",
@@ -558,7 +643,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "39.5 years (captivity)",
-      "used_for": ["life_history.lifespan", "life_history.reproduction"]
+      "used_for": [
+        "life_history.lifespan",
+        "life_history.reproduction"
+      ]
     },
     {
       "source_id": "S7",
@@ -568,7 +656,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Giraffe prefer Vachellia ‐dominated savanna woodlands characterised by evenly spaced trees and open canopies that provide ample forage",
-      "used_for": ["habitat_biome", "life_history.diet_or_nutrition", "documentary_story"]
+      "used_for": [
+        "habitat_biome",
+        "life_history.diet_or_nutrition",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S8",
@@ -578,7 +670,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "diet selection of this large browser species.",
-      "used_for": ["life_history.diet_or_nutrition"]
+      "used_for": [
+        "life_history.diet_or_nutrition"
+      ]
     },
     {
       "source_id": "S9",
@@ -588,7 +682,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The okapi ( Okapia johnstoni ), or forest giraffe, is the only species in its genus and the only extant sister group of the giraffe within the family Giraffidae.",
-      "used_for": ["close_negative_controls", "documentary_story"]
+      "used_for": [
+        "close_negative_controls",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S10",
@@ -598,7 +695,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The ostrich (Struthio camelus) is the tallest and heaviest living bird.",
-      "used_for": ["distant_convergent_peers"]
+      "used_for": [
+        "distant_convergent_peers"
+      ]
     },
     {
       "source_id": "S11",
@@ -608,7 +707,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"vernacularName\":\"长颈鹿\"",
-      "used_for": ["common_zh"]
+      "used_for": [
+        "common_zh"
+      ]
     },
     {
       "source_id": "S12",
@@ -618,7 +719,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"assembly_level\":\"Chromosome\"",
-      "used_for": ["close_negative_controls"]
+      "used_for": [
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S13",
@@ -628,7 +731,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"tax_id\":86973",
-      "used_for": ["close_negative_controls"]
+      "used_for": [
+        "close_negative_controls"
+      ]
     },
     {
       "source_id": "S14",
@@ -638,7 +743,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Giraffa camelopardalis (Linnaeus, 1758)",
-      "used_for": ["sci_name"]
+      "used_for": [
+        "sci_name"
+      ]
     },
     {
       "source_id": "S15",
@@ -648,7 +755,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The suite of adaptations associated with the extreme stature of the giraffe has long interested biologists and physiologists.",
-      "used_for": ["solved_mechanisms"]
+      "used_for": [
+        "solved_mechanisms"
+      ]
     },
     {
       "source_id": "S16",
@@ -658,7 +767,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "新近纪草原与开阔生境扩张，有蹄类、食肉类与早期人科在稀树草原与疏林镶嵌中演化（细节待确认）。",
-      "used_for": ["earth_context", "earth_periods"]
+      "used_for": [
+        "earth_context",
+        "earth_periods"
+      ]
     },
     {
       "source_id": "S17",
@@ -668,7 +780,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"combinedName\":\"Giraffa camelopardalis\"",
-      "used_for": ["sci_name"]
+      "used_for": [
+        "sci_name"
+      ]
     }
   ],
   "pending_notes": [
