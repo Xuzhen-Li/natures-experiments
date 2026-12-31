@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:34:21Z",
+  "generated_at": "2026-12-31T21:41:52Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -83,6 +83,7 @@
         "moloch-horridus",
         "ramazzottius-varieornatus",
         "adineta-vaga",
+        "hypsibius-exemplaris",
         "deinococcus-radiodurans",
         "physcomitrium-patens",
         "porphyra-umbilicalis"
@@ -92,11 +93,12 @@
         116307,
         320817,
         681215,
+        7485612,
         563955,
         821359,
         726207
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "longevity",
@@ -178,6 +180,7 @@
         "ophioglossum-reticulatum",
         "potamopyrgus-antipodarum",
         "stentor-coeruleus",
+        "paramecium-tetraurelia",
         "saccharomyces-cerevisiae",
         "cryptococcus-neoformans",
         "phycomyces-blakesleeanus",
@@ -191,13 +194,14 @@
         901720,
         1096310,
         703499,
+        568130,
         356221,
         48333,
         735973,
         709894,
         309263
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "genome_expansion",
@@ -213,6 +217,7 @@
         "crassostrea-gigas",
         "tetrahymena-thermophila",
         "phytophthora-infestans",
+        "coprinopsis-cinerea",
         "entomophthora-muscae",
         "ginkgo-biloba",
         "pinus-taeda",
@@ -228,13 +233,14 @@
         987409,
         180195,
         775725,
+        737441,
         167668,
         994084,
         1075736,
         1073327,
         494245
       ],
-      "count": 13
+      "count": 14
     },
     {
       "id": "genome_reduction",
@@ -293,6 +299,7 @@
         "nanoarchaeum-equitans",
         "thermoplasma-acidophilum",
         "sulfolobus-acidocaldarius",
+        "chlorobaculum-tepidum",
         "prochlorococcus-marinus",
         "geobacter-sulfurreducens",
         "gemmata-obscuriglobus",
@@ -316,6 +323,7 @@
         395935,
         891210,
         98118,
+        1016090,
         4646,
         1089839,
         686207,
@@ -324,7 +332,7 @@
         695761,
         753596
       ],
-      "count": 21
+      "count": 22
     },
     {
       "id": "hypoxia_tolerance",
@@ -385,6 +393,7 @@
         "paulinella-chromatophora",
         "guillardia-theta",
         "toxoplasma-gondii",
+        "xanthoria-parietina",
         "puccinia-graminis",
         "ustilago-maydis",
         "rhizophagus-irregularis",
@@ -410,6 +419,7 @@
         247676,
         5247740,
         252145,
+        1001387,
         665704,
         285447,
         403130,
@@ -419,7 +429,7 @@
         1002450,
         1073327
       ],
-      "count": 23
+      "count": 24
     },
     {
       "id": "terrestrialization",
@@ -465,12 +475,15 @@
         "amanita-phalloides",
         "phyllobates-terribilis",
         "hirudo-medicinalis",
+        "tetranychus-urticae",
         "bugula-neritina",
+        "pristionchus-pacificus",
         "notospermus-geniculatus",
         "streptomyces-coelicolor",
         "bacillus-subtilis",
         "aspergillus-nidulans",
         "penicillium-rubens",
+        "xanthoria-parietina",
         "schizophyllum-commune",
         "selaginella-moellendorffii",
         "artemisia-annua",
@@ -482,12 +495,15 @@
         545199,
         451900,
         954042,
+        106112,
         100737,
+        197875,
         317572,
         102276,
         1084928,
         117339,
         1034308,
+        1001387,
         8357,
         799880,
         637444,
@@ -495,7 +511,7 @@
         756728,
         160850
       ],
-      "count": 15
+      "count": 18
     },
     {
       "id": "sensory_extreme",
@@ -633,8 +649,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 118,
-    "emerging_model": 24,
+    "classic_solved": 124,
+    "emerging_model": 25,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

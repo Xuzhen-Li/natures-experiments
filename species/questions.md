@@ -9,18 +9,18 @@
 ## 问题目录
 
 - [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（17 个物种）
-- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（14 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（15 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（17 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（19 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（13 个物种）
 - [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（16 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（20 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（21 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（12 个物种）
-- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（16 个物种）
+- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（17 个物种）
 - [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（16 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（25 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（26 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
-- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（14 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（15 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -70,6 +70,7 @@
 | [Capsaspora owczarzaki · *Capsaspora owczarzaki*](Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md) | 能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。 | 只解决了问题的一部分 |
 | [Spizellomyces punctatus · *Spizellomyces punctatus*](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md) | 多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。 | 只解决了问题的一部分 |
 | [Porphyra umbilicalis · *Porphyra umbilicalis*](Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md) | 多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。 | 只解决了问题的一部分 |
+| [灰色拟鬼伞 · *Coprinopsis cinerea*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md) | 研究真菌多细胞发育的模式蘑菇，两周可完成生命周期。染色体重组频率与不同类型基因的分布有关。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -123,6 +124,8 @@
 | [Thermoplasma acidophilum · *Thermoplasma acidophilum*](Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md) | 这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。 | 只解决了问题的一部分 |
 | [海栖热袍菌 · *Thermotoga maritima*](Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md) | 高温厌氧发酵细菌，其基因组中有许多与古菌相似的基因，为不同域之间的水平基因转移提供了证据。 | 只解决了问题的一部分 |
 | [Geobacter sulfurreducens · *Geobacter sulfurreducens*](Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md) | 能还原金属的脱硫杆菌门细菌。导电菌毛与细胞色素共同作用，把电子从细胞传到生物膜基质和电极。 | 只解决了问题的一部分 |
+| [Hypsibius exemplaris · *Hypsibius exemplaris*](Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md) | 可在实验室培养的透明缓步动物。干燥时细胞和线粒体会缩小，细胞外围出现特殊结构，复水后逐渐恢复。 | 只解决了问题的一部分 |
+| [Chlorobaculum tepidum · *Chlorobaculum tepidum*](Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md) | 厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -199,6 +202,7 @@
 | [Saccoglossus kowalevskii · *Saccoglossus kowalevskii*](Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md) | 半索动物、棘皮动物和脊索动物同属后口动物。该种的胚胎实验表明，经典 Wnt 信号抑制前端命运并促进中轴命运，但最末端的命运不受同样影响。 | 只解决了问题的一部分 |
 | [鸭嘴海豆芽 · *Lingula anatina*](Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md) | 腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。 | 只解决了问题的一部分 |
 | [海月水母 · *Aurelia aurita*](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md) | 季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。 | 只解决了问题的一部分 |
+| [Pristionchus pacificus · *Pristionchus pacificus*](Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md) | 与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -245,6 +249,7 @@
 | [玉米黑粉菌 · *Ustilago maydis*](Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md) | 作为互利共生的对照，这种活体营养真菌依赖活的玉米组织增殖。不同感染阶段表达的效应因子具有不同的演化速度。 | 只解决了问题的一部分 |
 | [嗜黏蛋白阿克曼菌 · *Akkermansia muciniphila*](Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md) | 生活在肠道黏液层中的疣微菌门细菌，可以把黏蛋白作为唯一的碳源和氮源；小鼠实验显示它会影响肠道屏障和宿主代谢。 | 只解决了问题的一部分 |
 | [曼森氏裂体吸虫 · *Schistosoma mansoni*](Animalia/Platyhelminthes/Trematoda/Diplostomida/Schistosomatidae/Schistosoma/Schistosoma_mansoni/README.md) | 寄生性扁形动物，脂质代谢存在缺陷，因此依赖宿主获取所需物质；转录过程中还存在较普遍的反式剪接。 | 只解决了问题的一部分 |
+| [Xanthoria parietina · *Xanthoria parietina*](Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md) | 由真菌与绿藻组成的地衣。地衣色素 parietin保护光合系统免受强光伤害，生长在树皮和石头上的个体利用的氮源有所不同。 | 只解决了问题的一部分 |
 
 <a id="sensory-behaviour"></a>
 
@@ -304,6 +309,7 @@
 | [骑行纳古菌 · *Nanoarchaeum equitans*](Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md) | 基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。 | 只解决了问题的一部分 |
 | [致病疫霉 · *Phytophthora infestans*](Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md) | 重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。 | 只解决了问题的一部分 |
 | [蝇虫霉 · *Entomophthora muscae*](Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md) | 寄生于蝇类的真菌，基因组超过 1 Gb。虫霉科真菌的巨大基因组与过去 Ty3 反转录转座子的大量活动有关。 | 只解决了问题的一部分 |
+| [Paramecium tetraurelia · *Paramecium tetraurelia*](Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md) | 经历至少三次全基因组复制的纤毛虫。大核形成时会精确切除至少 45,000 段序列，DNA 切割与修复紧密相连。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 
@@ -350,4 +356,5 @@
 | [Notospermus geniculatus · *Notospermus geniculatus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md) | 纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。 | 只解决了问题的一部分 |
 | [Penicillium rubens · *Penicillium rubens*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md) | 生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。 | 只解决了问题的一部分 |
 | [Hirudo medicinalis · *Hirudo medicinalis*](Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md) | 吸食血液的欧洲医蛭，唾液腺分泌抑制凝血酶的水蛭素。基因组和唾液转录组研究发现了多种已知和新的唾液成分。 | 只解决了问题的一部分 |
+| [二斑叶螨 · *Tetranychus urticae*](Animalia/Arthropoda/Arachnida/Trombidiformes/Tetranychidae/Tetranychus/Tetranychus_urticae/README.md) | 可取食 1,100 多种植物的植食性螨。与消化和解毒有关的基因家族扩张，部分新基因来自水平基因转移。 | 只解决了问题的一部分 |
 

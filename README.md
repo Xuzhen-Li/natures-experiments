@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-143%20科%20144%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-150%20科%20151%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 65 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 13 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 13 科、古菌界 `Archaea` 6 科、`Chromista` 10 科和 `Protozoa` 10 科，共 143 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 68 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 15 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 14 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 150 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 143 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 150 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（143 个代表科、144 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（150 个代表科、151 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -1106,6 +1106,56 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Pristionchus_pacificus_g001_%282%29.jpg" alt="Pristionchus pacificus" width="100%" />
+      <p><strong>Pristionchus pacificus <em>Pristionchus pacificus</em></strong> · <code>Chromadorea · Diplogastridae</code> · <code>已解经典</code></p>
+      <p>线虫；口型受培养环境影响，可用于研究发育可塑性。</p>
+      <p><a href="species/Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pristionchus-pacificus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Lichens_and_algae_%28explored%29_-_Flickr_-_hedera.baltica.jpg/960px-Lichens_and_algae_%28explored%29_-_Flickr_-_hedera.baltica.jpg" alt="Xanthoria parietina" width="100%" />
+      <p><strong>Xanthoria parietina <em>Xanthoria parietina</em></strong> · <code>Lecanoromycetes · Teloschistaceae</code> · <code>已解经典</code></p>
+      <p>真菌与绿藻共生的地衣；色素保护光合系统。</p>
+      <p><a href="species/Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=xanthoria-parietina">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Tetranychus_urticae_%284883560779%29.jpg/960px-Tetranychus_urticae_%284883560779%29.jpg" alt="二斑叶螨 Tetranychus urticae" width="100%" />
+      <p><strong>二斑叶螨 <em>Tetranychus urticae</em></strong> · <code>Arachnida · Tetranychidae</code> · <code>已解经典</code></p>
+      <p>蛛形纲螨类；取食多种植物，具有扩张的解毒基因家族。</p>
+      <p><a href="species/Animalia/Arthropoda/Arachnida/Trombidiformes/Tetranychidae/Tetranychus/Tetranychus_urticae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=tetranychus-urticae">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="figures/verified_20270101_wave14d/PMC7062702_photo.jpg" alt="Hypsibius exemplaris" width="100%" />
+      <p><strong>Hypsibius exemplaris <em>Hypsibius exemplaris</em></strong> · <code>Eutardigrada · Hypsibiidae</code> · <code>新兴模型</code></p>
+      <p>缓步动物；身体透明，可用于观察脱水和复水过程。</p>
+      <p><a href="species/Animalia/Tardigrada/Eutardigrada/Parachela/Hypsibiidae/Hypsibius/Hypsibius_exemplaris/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hypsibius-exemplaris">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Paramecia_tetraurelia.jpeg" alt="Paramecium tetraurelia" width="100%" />
+      <p><strong>Paramecium tetraurelia <em>Paramecium tetraurelia</em></strong> · <code>Oligohymenophorea · Parameciidae</code> · <code>已解经典</code></p>
+      <p>纤毛虫；多次全基因组复制，大核发育时大规模重排 DNA。</p>
+      <p><a href="species/Chromista/Ciliophora/Oligohymenophorea/Peniculida/Parameciidae/Paramecium/Paramecium_tetraurelia/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paramecium-tetraurelia">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/2015-05-30_Coprinopsis_cinerea_%28Schaeff.-_Fr.%29_Redhead%2C_Vilgalys_%26_Moncalvo_593470.jpg/960px-2015-05-30_Coprinopsis_cinerea_%28Schaeff.-_Fr.%29_Redhead%2C_Vilgalys_%26_Moncalvo_593470.jpg" alt="灰色拟鬼伞 Coprinopsis cinerea" width="100%" />
+      <p><strong>灰色拟鬼伞 <em>Coprinopsis cinerea</em></strong> · <code>Agaricomycetes · Psathyrellaceae</code> · <code>已解经典</code></p>
+      <p>形成蘑菇的担子菌；用于研究多细胞发育和减数分裂。</p>
+      <p><a href="species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=coprinopsis-cinerea">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="figures/verified_20270101_wave14d/PMC6398422_photo.jpg" alt="Chlorobaculum tepidum" width="100%" />
+      <p><strong>Chlorobaculum tepidum <em>Chlorobaculum tepidum</em></strong> · <code>Chlorobia · Chlorobiaceae</code> · <code>已解经典</code></p>
+      <p>绿色硫细菌；进行不产氧光合作用并氧化硫化物。</p>
+      <p><a href="species/Bacteria/Bacteroidota/Chlorobia/Chlorobiales/Chlorobiaceae/Chlorobaculum/Chlorobaculum_tepidum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chlorobaculum-tepidum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -1122,7 +1172,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 65 科）
+├── Animalia（动物界 · 68 科）
 │   ├── Annelida
 │   │   ├── Clitellata
 │   │   │   └── Arhynchobdellida
@@ -1139,6 +1189,11 @@ species/
 │   │               └── Riftia
 │   │                   └── Riftia_pachyptila（巨型管虫）
 │   ├── Arthropoda
+│   │   ├── Arachnida
+│   │   │   └── Trombidiformes
+│   │   │       └── Tetranychidae
+│   │   │           └── Tetranychus
+│   │   │               └── Tetranychus_urticae（二斑叶螨）
 │   │   ├── Branchiopoda
 │   │   │   └── Diplostraca
 │   │   │       └── Daphniidae
@@ -1392,6 +1447,9 @@ species/
 │   ├── Nematoda
 │   │   └── Chromadorea
 │   │       └── Rhabditida
+│   │           ├── Diplogastridae
+│   │           │   └── Pristionchus
+│   │           │       └── Pristionchus_pacificus
 │   │           └── Rhabditidae
 │   │               └── Caenorhabditis
 │   │                   └── Caenorhabditis_elegans（秀丽隐杆线虫）
@@ -1433,6 +1491,9 @@ species/
 │   └── Tardigrada
 │       └── Eutardigrada
 │           └── Parachela
+│               ├── Hypsibiidae
+│               │   └── Hypsibius
+│               │       └── Hypsibius_exemplaris
 │               └── Ramazzottiidae
 │                   └── Ramazzottius
 │                       └── Ramazzottius_varieornatus（横纲水熊虫）
@@ -1472,7 +1533,7 @@ species/
 │               └── Sulfolobaceae
 │                   └── Sulfolobus
 │                       └── Sulfolobus_acidocaldarius（嗜酸热硫化叶菌）
-├── Bacteria（细菌界 · 13 科）
+├── Bacteria（细菌界 · 14 科）
 │   ├── Actinobacteriota
 │   │   └── Actinomycetia
 │   │       └── Streptomycetales
@@ -1480,11 +1541,16 @@ species/
 │   │               └── Streptomyces
 │   │                   └── Streptomyces_coelicolor（天蓝色链霉菌）
 │   ├── Bacteroidota
-│   │   └── Bacteroidia
-│   │       └── Bacteroidales
-│   │           └── Bacteroidaceae
-│   │               └── Bacteroides
-│   │                   └── Bacteroides_thetaiotaomicron（多形拟杆菌）
+│   │   ├── Bacteroidia
+│   │   │   └── Bacteroidales
+│   │   │       └── Bacteroidaceae
+│   │   │           └── Bacteroides
+│   │   │               └── Bacteroides_thetaiotaomicron（多形拟杆菌）
+│   │   └── Chlorobia
+│   │       └── Chlorobiales
+│   │           └── Chlorobiaceae
+│   │               └── Chlorobaculum
+│   │                   └── Chlorobaculum_tepidum
 │   ├── Cyanobacteriota
 │   │   └── Cyanophyceae
 │   │       └── Synechococcales
@@ -1548,7 +1614,7 @@ species/
 │               └── Akkermansiaceae
 │                   └── Akkermansia
 │                       └── Akkermansia_muciniphila（嗜黏蛋白阿克曼菌）
-├── Chromista（10 科）
+├── Chromista（11 科）
 │   ├── Cercozoa
 │   │   └── Imbricatea
 │   │       └── Euglyphida
@@ -1562,10 +1628,14 @@ species/
 │   │   │           └── Stentor
 │   │   │               └── Stentor_coeruleus
 │   │   └── Oligohymenophorea
-│   │       └── Hymenostomatida
-│   │           └── Tetrahymenidae
-│   │               └── Tetrahymena
-│   │                   └── Tetrahymena_thermophila（嗜热四膜虫）
+│   │       ├── Hymenostomatida
+│   │       │   └── Tetrahymenidae
+│   │       │       └── Tetrahymena
+│   │       │           └── Tetrahymena_thermophila（嗜热四膜虫）
+│   │       └── Peniculida
+│   │           └── Parameciidae
+│   │               └── Paramecium
+│   │                   └── Paramecium_tetraurelia
 │   ├── Cryptophyta
 │   │   └── Cryptophyceae
 │   │       └── Pyrenomonadales
@@ -1606,7 +1676,7 @@ species/
 │               └── Peronosporaceae
 │                   └── Phytophthora
 │                       └── Phytophthora_infestans（致病疫霉）
-├── Fungi（真菌界 · 13 科、14 种）
+├── Fungi（真菌界 · 15 科、16 种）
 │   ├── Ascomycota
 │   │   ├── Eurotiomycetes
 │   │   │   └── Eurotiales
@@ -1615,6 +1685,11 @@ species/
 │   │   │           │   └── Aspergillus_nidulans（构巢曲霉）
 │   │   │           └── Penicillium
 │   │   │               └── Penicillium_rubens
+│   │   ├── Lecanoromycetes
+│   │   │   └── Teloschistales
+│   │   │       └── Teloschistaceae
+│   │   │           └── Xanthoria
+│   │   │               └── Xanthoria_parietina
 │   │   ├── Saccharomycetes
 │   │   │   └── Saccharomycetales
 │   │   │       └── Saccharomycetaceae
@@ -1636,6 +1711,9 @@ species/
 │   │   │       ├── Amanitaceae
 │   │   │       │   └── Amanita
 │   │   │       │       └── Amanita_phalloides（毒鹅膏）
+│   │   │       ├── Psathyrellaceae
+│   │   │       │   └── Coprinopsis
+│   │   │       │       └── Coprinopsis_cinerea（灰色拟鬼伞）
 │   │   │       └── Schizophyllaceae
 │   │   │           └── Schizophyllum
 │   │   │               └── Schizophyllum_commune（裂褶菌）
@@ -2063,3 +2141,10 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 裂褶菌 *Schizophyllum commune* | Ermell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Gemeiner Spaltblättling, Schizophyllum commune-20191216-RM-152856.jpg](<https://commons.wikimedia.org/wiki/File:Gemeiner_Spaltbl%C3%A4ttling,_Schizophyllum_commune-20191216-RM-152856.jpg>) |
 | *Folsomia candida* | Andy Murray | CC BY-SA 2.0 | [File:Folsomia candida (8416640195).jpg](<https://commons.wikimedia.org/wiki/File:Folsomia_candida_(8416640195).jpg>) |
 | 肾脏钩端螺旋体 *Leptospira interrogans* | CDC/NCID/HIP/Janice Carr | Public domain | [File:Leptospira interrogans strain RGA 01.png](<https://commons.wikimedia.org/wiki/File:Leptospira_interrogans_strain_RGA_01.png>) |
+| *Pristionchus pacificus* | Robbie Rae, Amit Sinha, and Ralf J. Sommer | [CC BY 1.0](https://creativecommons.org/licenses/by/1.0/) | [File:Pristionchus pacificus g001 (2).jpg](<https://commons.wikimedia.org/wiki/File:Pristionchus_pacificus_g001_(2).jpg>) |
+| *Xanthoria parietina* | hedera.baltica | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [File:Lichens and algae (explored) - Flickr - hedera.baltica.jpg](<https://commons.wikimedia.org/wiki/File:Lichens_and_algae_(explored)_-_Flickr_-_hedera.baltica.jpg>) |
+| 二斑叶螨 *Tetranychus urticae* | Gilles San Martin | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [File:Tetranychus urticae (4883560779).jpg](<https://commons.wikimedia.org/wiki/File:Tetranychus_urticae_(4883560779).jpg>) |
+| *Hypsibius exemplaris* | Richaud M, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC7062702 Figure 1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7062702/>) |
+| *Paramecium tetraurelia* | DavidpBowman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Paramecia tetraurelia.jpeg](<https://commons.wikimedia.org/wiki/File:Paramecia_tetraurelia.jpeg>) |
+| 灰色拟鬼伞 *Coprinopsis cinerea* | Igor Yevdokimov, Mushroom Observer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:2015-05-30 Coprinopsis cinerea (Schaeff.- Fr.) Redhead, Vilgalys & Moncalvo 593470.jpg](<https://commons.wikimedia.org/wiki/File:2015-05-30_Coprinopsis_cinerea_(Schaeff.-_Fr.)_Redhead,_Vilgalys_%26_Moncalvo_593470.jpg>) |
+| *Chlorobaculum tepidum* | Marnocha CL, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC6398422 Figure 6](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6398422/>) |
