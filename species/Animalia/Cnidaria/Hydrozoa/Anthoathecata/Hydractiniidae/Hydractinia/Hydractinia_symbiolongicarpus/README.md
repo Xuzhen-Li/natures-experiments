@@ -49,6 +49,8 @@ Kon-Nanjo 等（2023）写道，*H. symbiolongicarpus* 是干细胞生物学的�
 
 OneZoom 生命树收录该物种叶节点（OTT `35793`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -97,7 +99,7 @@ graph LR
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - Frank 等（2020）以属名 Hydractinia 讨论再生能力，同时写明 Hydractinia symbiolongicarpus 与 H. echinata 是姐妹种，并说明多数实验室使用的 H. symbiolongicarpus 品系来自 New Haven Harbor。摘要把再生写成该属的特点，没有单独给出只针对本种的再生实验结论。来源：Frank et al. 2020, EvoDevo, doi:10.1186/s13227-020-00151-0。
 - 两个数字都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。[S5]
 
 ---
 
@@ -109,6 +111,7 @@ graph LR
 | `S2` | `1` | Kon-Nanjo K, Kon T, Horkan HR, et al. (2023). Chromosome-level genome assembly of Hydractinia symbiolongicarpus. G3. [https://doi.org/10.1093/g3journal/jkad107](https://doi.org/10.1093/g3journal/jkad107) | 来源 | 483 Mb，15 条染色体；i-cell |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 13093 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13093/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13093/dataset_report) | 来源 | GCF_029227915.1，480,922,349 bp，15 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2265895 [https://www.gbif.org/species/2265895](https://www.gbif.org/species/2265895) | 来源 | OTT 35793 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/13093/35630](https://timetree.org/pairwise/13093/35630) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -145,8 +148,8 @@ graph LR
   "oz_ott": 35793,
   "oz_name": "Hydractinia symbiolongicarpus",
   "oz_note": "OneZoom 节点 OTT 35793（ozid -817456）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -309,13 +312,19 @@ graph LR
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2265895",
       "url": "https://www.gbif.org/species/2265895"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/13093/35630"
     }
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "2020 年综述以属为单位讨论再生，对本种的适用范围 `[待确认]`。",
     "两个数字都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。[S5]"
   ]
 }
 ```

@@ -53,6 +53,8 @@
 
 OneZoom 生命树收录该物种叶节点（OTT `199300`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。论文所说的 4 亿多年前是角苔谱系与其他现生陆生植物分开的时间，不是本种的起源年代。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -100,7 +102,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - NCBI Datasets 按学名 Anthoceros agrestis 查询，当前没有返回基因组组装，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。[S6]
 
 ---
 
@@ -112,6 +114,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 41834 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report) | 来源 | 本轮未返回组装记录 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2689592 [https://www.gbif.org/species/2689592](https://www.gbif.org/species/2689592) | 来源 | OTT 199300 |
 | `S5` | `1` | Szövényi P, et al. (2015). Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts. BMC plant biology. [https://doi.org/10.1186/s12870-015-0481-x](https://doi.org/10.1186/s12870-015-0481-x) | 来源 | 补充论文配图 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/41834/1383768](https://timetree.org/pairwise/41834/1383768) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -149,8 +152,8 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
   "oz_ott": 199300,
   "oz_name": "Anthoceros agrestis",
   "oz_note": "OneZoom 节点 OTT 199300（ozid -157437）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,12 +316,18 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
       "tier": 1,
       "citation": "Szövényi P, et al. (2015). Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts. BMC plant biology.",
       "url": "https://doi.org/10.1186/s12870-015-0481-x"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/41834/1383768"
     }
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "NCBI Datasets 按学名 Anthoceros agrestis 查询，当前没有返回基因组组装，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。[S6]"
   ]
 }
 ```

@@ -49,6 +49,8 @@ Dörr 等（2026）报道了菌株 F003 的基因组，并将这种海葵称为�
 
 OneZoom 生命树挂了 OTT `135923` 这个节点，名字叫 Exaiptasia pallida，没带年代。物种精确起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ Aiptasia 拿来当研究珊瑚内共生的实验室模型，2015 年那套基因
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。
 - OneZoom 节点名是 Exaiptasia pallida，跟接受名 Exaiptasia diaphana 的对应按 GBIF 异名走过，后面还得再对一遍。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。[S5]
 
 ---
 
@@ -108,6 +110,7 @@ Aiptasia 拿来当研究珊瑚内共生的实验室模型，2015 年那套基因
 | `S2` | `1` | Dörr M, Sharaf A, Colin L, et al. (2026). The genome of the coral model sea anemone Exaiptasia diaphana (Aiptasia) strain F003. GigaByte. [https://doi.org/10.46471/gigabyte.188](https://doi.org/10.46471/gigabyte.188) | 来源 | 菌株 F003 基因组图，CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 2652724 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2652724/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2652724/dataset_report) | 来源 | 参考组装 GCF_001417965.1，256,132,296 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 10638056 [https://www.gbif.org/species/10638056](https://www.gbif.org/species/10638056) | 来源 | OneZoom OTT 135923，名称 Exaiptasia pallida |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2652724/45351](https://timetree.org/pairwise/2652724/45351) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -144,8 +147,8 @@ Aiptasia 拿来当研究珊瑚内共生的实验室模型，2015 年那套基因
   "oz_ott": 135923,
   "oz_name": "Exaiptasia pallida",
   "oz_note": "OneZoom 节点 OTT 135923 的名称是 Exaiptasia pallida。GBIF 将 Aiptasia pallida 和 Exaiptasia pallida 作为 Exaiptasia diaphana 的异名。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -308,12 +311,18 @@ Aiptasia 拿来当研究珊瑚内共生的实验室模型，2015 年那套基因
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 10638056",
       "url": "https://www.gbif.org/species/10638056"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2652724/45351"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。",
     "OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。[S5]"
   ]
 }
 ```

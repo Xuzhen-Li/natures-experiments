@@ -51,6 +51,8 @@ Xiao 等（2025）报道，蒺藜苜蓿形成根瘤需要局部、分阶段的�
 
 OneZoom 生命树挂了它的叶节点（OTT `1060499`），节点没带年代。这物种具体在何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_003473485.1`，Chromosome �
 
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。
 - NCBI 当前参考组装 GCF_003473485.1（MtrunA17r5.0-ANR，Chromosome）总长 429,612,362 bp；scaffold N50 56,236,587 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003473485.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。[S5]
 
 ---
 
@@ -110,6 +112,7 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_003473485.1`，Chromosome �
 | `S2` | `1` | Xiao TT, Müller LM, Shen D, et al. (2025). Nodule organogenesis in Medicago truncatula requires local stage-specific auxin biosynthesis and transport. Plant Physiology. [https://doi.org/10.1093/plphys/kiaf133](https://doi.org/10.1093/plphys/kiaf133) | 来源 | 根瘤原基阶段，CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 3880 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3880/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3880/dataset_report) | 来源 | 参考组装 GCF_003473485.1，429,612,362 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2965280 [https://www.gbif.org/species/2965280](https://www.gbif.org/species/2965280) | 来源 | OTT 1060499 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3880/3879](https://timetree.org/pairwise/3880/3879) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_003473485.1`，Chromosome �
   "oz_ott": 1060499,
   "oz_name": "Medicago truncatula",
   "oz_note": "OneZoom 节点 OTT 1060499（ozid -383909）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -310,12 +313,18 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_003473485.1`，Chromosome �
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2965280",
       "url": "https://www.gbif.org/species/2965280"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3880/3879"
     }
   ],
   "pending_notes": [
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。",
     "NCBI 当前参考组装 GCF_003473485.1（MtrunA17r5.0-ANR，Chromosome）总长 429,612,362 bp；scaffold N50 56,236,587 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003473485.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Medicago truncatula 与 Medicago sativa 的最近共同祖先中位分化时间为 6.2 MYA，区间 4.4 - 8.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3880/3879）。[S5]"
   ]
 }
 ```

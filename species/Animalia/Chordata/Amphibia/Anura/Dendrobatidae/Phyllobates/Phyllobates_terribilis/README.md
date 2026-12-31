@@ -48,6 +48,8 @@
 
 这一支系的时间框架横跨 `古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）` 三个锚定地质时代。在本地 OneZoom 生命树中，两栖纲（`Amphibia`，OTT `544595`）的节点年代估计约为 `310.0 Ma`（石炭纪），而无尾目（`Anura`）与箭毒蛙科（`Dendrobatidae`，OTT `581837`）对应的节点年代记录目前为空。至于金色箭毒蛙自身的精确种级分歧年代，目前仍 `[待确认]`；其现生种群仅狭域分布于哥伦比亚热带雨林，已被列为 IUCN 濒危（`EN`）物种。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -117,7 +119,7 @@ flowchart LR
 
 - NCBI 参考组装 GCF_046119375.1 级别为 Scaffold，总长 10,565,289,555 bp，scaffold N50 657,084,709 bp。组装报告没有列出染色体数，也不能据此判断倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_046119375.1/）。
 - AnAge 数据集中没有 Phyllobates terribilis 的最大寿命记录。世代时间也没有在 AnAge 中给出。本页引用的来源没有给出野外 BTX 的确切节肢动物食源种类。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。[S7] CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -131,6 +133,7 @@ flowchart LR
 | S4 | 1 | Dos Santos Arraes et al. (2024), *J Toxicol Environ Health B*, [doi:10.1080/10937404.2023.2270408](https://doi.org/10.1080/10937404.2023.2270408)（PMID `37889647`） | 同行评议综述 | 箭毒蛙总科 23+ 类食源生物碱、BTX 占研究文献 27.63% |
 | S5 | 1 | [NCBI Datasets v2 Genome API（TaxID 111132）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/111132/dataset_report) | 基因组数据库 | 2024-12-17 RefSeq 参考组装 `GCF_046119375.1`（10.57 Gb，Scaffold N50 657.08 Mb，`PRJNA1073876`） |
 | S6 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 5218020](https://www.gbif.org/species/5218020) | 分类与系统树数据库 | OTT `451900`（leaf `884579`）；IUCN `EN`；`Amphibia` `544595`（`310.0 Ma`） |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/111132/152497](https://timetree.org/pairwise/111132/152497) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -162,8 +165,8 @@ flowchart LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 451900（leaf 884579，IUCN EN）；两栖纲 Amphibia 节点 544595 估计年代 310.0 Ma，箭毒蛙科 Dendrobatidae 节点 581837 无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。[S7]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -420,12 +423,18 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 884579, OTT 451900, IUCN EN, Amphibia node 544595 age 310.0 Ma) & GBIF Backbone usageKey 5218020.",
       "url": "https://www.gbif.org/species/5218020"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/111132/152497"
     }
   ],
   "pending_notes": [
     "2024 年 RefSeq 参考组装 GCF_046119375.1 对应的染色体精确锚定数 [待确认]",
     "野外最大自然寿命、平均世代时间与 BTX 确切野外节肢动物食源 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。 CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phyllobates terribilis 与 Phyllobates aurotaenia 的最近共同祖先中位分化时间为 3.60 MYA，区间 2.9 - 4.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/111132/152497）。[S7] CITES 附录 II（按 Phyllobates spp. 列入）。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

@@ -51,6 +51,8 @@ NCBI Datasets 当前参考记录是 `GCA_024626585.2`，级别 Scaffold，总长
 
 OneZoom 生命树收了这支的叶节点（OTT `994084`），但叶节点不带年代。物种自己的精确起源时间标 `[待确认]`。银杏常被称为活化石，不过这个叫法本身不是年代测定。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。[S4]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。[S4]
 - Liu 等（2021）报道银杏基因组 9.87 Gb。NCBI Datasets 当前只列出一条银杏组装 GCA_024626585.2（ASM2462658v2），提交者是 Iridian Genomes，级别 Scaffold，总长 2,638,010,630 bp。这是另一条组装，不是 2021 年论文的 9.87 Gb 组装。组装报告没有说明这条组装为什么短于论文报道的长度。来源：Liu et al. 2021, doi:10.1038/s41477-021-00933-x；NCBI Datasets genome taxon report。
 
 ---
@@ -108,6 +110,7 @@ graph LR
 | `S1` | `1` | Liu H, Wang X, Wang G, et al. (2021). The nearly complete genome of Ginkgo biloba illuminates gymnosperm evolution. Nature Plants. [https://doi.org/10.1038/s41477-021-00933-x](https://doi.org/10.1038/s41477-021-00933-x) | 来源 | 9.87 Gb，27,832 个基因，LTR 插入 |
 | `S2` | `1` | NCBI Datasets v2 genome report for Ginkgo biloba (TaxID 3311). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3311/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3311/dataset_report) | 来源 | GCA_024626585.2，2,638,010,630 bp |
 | `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 2687885. [https://www.gbif.org/species/2687885](https://www.gbif.org/species/2687885) | 来源 | OTT 994084 |
+| `S4` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3311/3396](https://timetree.org/pairwise/3311/3396) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -145,8 +148,8 @@ graph LR
   "oz_ott": 994084,
   "oz_name": "Ginkgo biloba",
   "oz_note": "OneZoom 节点 OTT 994084（ozid -172531）。",
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。",
+  "origin_source": "S4",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。[S4]",
   "earth_periods": [
     "quaternary"
   ],
@@ -319,10 +322,16 @@ graph LR
       "tier": 1,
       "citation": "OneZoom public API and GBIF Backbone usageKey 2687885.",
       "url": "https://www.gbif.org/species/2687885"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3311/3396"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ginkgo biloba 与 Cycas revoluta 的最近共同祖先中位分化时间为 262 MYA，区间 236.5 - 287.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3311/3396）。[S4]",
     "NCBI 当前参考记录长度与 2021 年论文不一致，原因 [待确认]"
   ]
 }

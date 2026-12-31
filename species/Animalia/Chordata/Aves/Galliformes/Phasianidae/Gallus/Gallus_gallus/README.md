@@ -58,6 +58,8 @@
 
 原鸡谱系的演化时间坐标跨越 `白垩纪（Cretaceous）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）` 四个锚定地质时代。在本地 OneZoom 生命树中，叶节点 *Gallus gallus*（OTT `153563`）未记录年代；向上追溯，属节点 `GALLUS`（OTT `153562`）的年代为 age `2.938989 Ma`（新近纪），科节点 `Phasianidae`（OTT `728070`）为 age `23.766269 Ma`（接近古近纪末至新近纪初），目节点 `GALLIFORMES`（OTT `837585`）为 age `56.581004 Ma`（古近纪），纲节点 `Aves`（OTT `81461`）为 age `113.25 Ma`（白垩纪），门节点 `Chordata`（OTT `125642`）则为 age `540.0 Ma`。原鸡物种自身的精确起源年代目前仍 `[待确认]`，现生种群存续至第四纪，受威胁等级为 IUCN `LC`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gallus gallus 与 Gallus varius 的最近共同祖先中位分化时间为 4.92 MYA，区间 3.4 - 6.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9031/9034）。[S12]
+
 ---
 
 ## 身体构造与关键表型
@@ -162,6 +164,7 @@ graph LR
 | `S9` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `9326020`](https://www.gbif.org/species/9326020) | 分类与系统树数据库 | OTT `153563`（leaf `891061`，IUCN `LC`）；`GALLUS` `153562` / `2.938989 Ma`；`GALLIFORMES` `837585` / `56.581004 Ma`；`Aves` `81461` / `113.25 Ma` |
 | `S10` | `1` | Oláh I, Nagy N. (2013), *Developmental & Comparative Immunology*, [doi:10.1016/j.dci.2013.03.007](https://doi.org/10.1016/j.dci.2013.03.007)（PMID `23570710`） | 同行评议综述 | 摘要写 1954 年发现法氏囊功能，与 Ribatti 2006 的 1956 不一致 |
 | `S11` | `1` | Jin et al. (2023), *Journal of Immunology*, [doi:10.4049/jimmunol.2200423](https://doi.org/10.4049/jimmunol.2200423)（PMID `36971659`） | 同行评议论文 | 鉴定鸡 CR2（chCR2）；摘要写 CR2 表达于 B 细胞和 FDC |
+| `S12` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/9031/9034](https://timetree.org/pairwise/9031/9034) | 来源 | 谱系分化估计 |
 
 补充已核、未列入主叙事定量：Shah et al. 2021 *Cell Bioscience* 法氏囊单细胞，PMID `34915931`，DOI `10.1186/s13578-021-00728-9`。
 
@@ -198,8 +201,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 153563（leaf 891061，IUCN LC）。属节点实名 GALLUS（OTT 153562，age 2.938989）；Phasianidae（728070）age 23.766269；目节点实名 GALLIFORMES（837585）age 56.581004；Aves（81461）age 113.25。库内无 Galliformes / Gallus / Animalia 节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gallus gallus 与 Gallus varius 的最近共同祖先中位分化时间为 4.92 MYA，区间 3.4 - 6.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9031/9034）。",
+  "origin_source": "S12",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gallus gallus 与 Gallus varius 的最近共同祖先中位分化时间为 4.92 MYA，区间 3.4 - 6.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9031/9034）。[S12]",
   "earth_periods": [
     "cretaceous",
     "paleogene",
@@ -541,6 +544,12 @@ graph LR
       "tier": 1,
       "citation": "Jin et al. (2023). Identification and Characterization of chCR2, a Protein That Binds Chicken Complement Component 3d. Journal of Immunology. PMID: 36971659.",
       "url": "https://doi.org/10.4049/jimmunol.2200423"
+    },
+    {
+      "id": "S12",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/9031/9034"
     }
   ],
   "pending_notes": [

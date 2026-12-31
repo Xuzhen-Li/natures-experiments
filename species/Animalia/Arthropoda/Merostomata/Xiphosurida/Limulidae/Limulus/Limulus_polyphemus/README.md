@@ -49,6 +49,8 @@
 
 OneZoom 生命树收录该物种叶节点（OTT `511973`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -95,7 +97,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
 ### 4. 待核实事项
 
 - NCBI 当前参考组装 GCF_000517525.1（Limulus_polyphemus-2.1.2，Scaffold）总长 1,828,256,766 bp；scaffold N50 254,089 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000517525.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。[S5]
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。
 
 ---
@@ -107,6 +109,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
 | `S1` | `1` | Battelle BA, Ryan JF, Kempler KE, et al. (2016). Opsin Repertoire and Expression Patterns in Horseshoe Crabs: Evidence from the Genome of Limulus polyphemus. Genome Biology and Evolution. [https://doi.org/10.1093/gbe/evw100](https://doi.org/10.1093/gbe/evw100) | 来源 | 视蛋白组成与视觉系统；CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6850 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report) | 来源 | GCF_000517525.1，1,828,256,766 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 1010610 [https://www.gbif.org/species/1010610](https://www.gbif.org/species/1010610) | 来源 | OTT 511973 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6850/6853](https://timetree.org/pairwise/6850/6853) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -143,8 +146,8 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
   "oz_ott": 511973,
   "oz_name": "Limulus polyphemus",
   "oz_note": "OneZoom 节点 OTT 511973（ozid -1078490）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -301,11 +304,17 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 1010610",
       "url": "https://www.gbif.org/species/1010610"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6850/6853"
     }
   ],
   "pending_notes": [
     "NCBI 当前参考组装 GCF_000517525.1（Limulus_polyphemus-2.1.2，Scaffold）总长 1,828,256,766 bp；scaffold N50 254,089 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000517525.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。[S5]",
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。"
   ]
 }

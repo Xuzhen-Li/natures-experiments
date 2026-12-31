@@ -49,6 +49,8 @@
 
 OneZoom 生命树挂着它的叶节点（OTT `58528`），没带年代。这物种具体何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。[S4]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。
 - NCBI 当前只列出 Azolla filiculoides 的一条组装 GCA_910574055.2，名称 Azfil_double-filtered_wild-strain，级别 Scaffold，总长 4,794,733 bp。组装报告没有说明这是否为完整核基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910574055.2/）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。[S4]
 
 ---
 
@@ -107,6 +109,7 @@ NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别
 | `S1` | `1` | Dijkhuizen LW, Tabatabaei BES, Brouwer P, et al. (2021). Far-Red Light-Induced Azolla filiculoides Symbiosis Sexual Reproduction: Responsive Transcripts of Symbiont Nostoc azollae. Frontiers in Plant Science. [https://doi.org/10.3389/fpls.2021.693039](https://doi.org/10.3389/fpls.2021.693039) | 来源 | 与 Nostoc azollae 的共生；茎尖图像，CC BY 4.0 |
 | `S2` | `1` | NCBI Datasets v2 genome report, TaxID 84609 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/84609/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/84609/dataset_report) | 来源 | 参考组装 GCA_910574055.2，4,794,733 bp |
 | `S3` | `1` | OneZoom 生命树与 GBIF 2650107 [https://www.gbif.org/species/2650107](https://www.gbif.org/species/2650107) | 来源 | OTT 58528 |
+| `S4` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/84609/45988](https://timetree.org/pairwise/84609/45988) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -143,8 +146,8 @@ NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别
   "oz_ott": 58528,
   "oz_name": "Azolla filiculoides",
   "oz_note": "OneZoom 节点 OTT 58528（ozid -160820）。",
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。",
+  "origin_source": "S4",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。[S4]",
   "earth_periods": [
     "quaternary"
   ],
@@ -301,12 +304,18 @@ NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2650107",
       "url": "https://www.gbif.org/species/2650107"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/84609/45988"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。",
     "NCBI 当前只列出 Azolla filiculoides 的一条组装 GCA_910574055.2，名称 Azfil_double-filtered_wild-strain，级别 Scaffold，总长 4,794,733 bp。组装报告没有说明这是否为完整核基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910574055.2/）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Azolla filiculoides 与 Azolla rubra 的最近共同祖先中位分化时间为 5.2 MYA，区间 1.6 - 8.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/84609/45988）。[S4]"
   ]
 }
 ```

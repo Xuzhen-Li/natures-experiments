@@ -58,6 +58,8 @@
 
 就物种尺度而言，羊驼自身的精确起源或驯化年代目前仍为 `[待确认]`。现生个体延续至第四纪，本地 `iucn` 表中暂未收录该物种的记录。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vicugna pacos 与 Vicugna vicugna 的最近共同祖先中位分化时间为 4.78 MYA，区间 3.3 - 6.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/30538/9843）。[S12]
+
 ---
 
 ## 身体构造与关键表型
@@ -164,6 +166,7 @@ graph LR
 | `S9` | `1` | [NCBI Datasets v2 Genome API（TaxID 30538）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/30538/dataset_report) | 基因组数据库 | 当前参考 `GCF_048564905.1` / `VicPac4`，Chromosome，`2,572,244,716 bp`，release 2025-03-12 |
 | `S10` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `7515593`](https://www.gbif.org/species/7515593) | 分类与系统树数据库 | OTT `906301`（leaf `886123`，iucn 表无记录）；`Vicugna` `906305` / `8.551263 Ma`；`Camelidae` `510775` / `18.09879 Ma`；`Cetartiodactyla` `622916` / `54.628458 Ma` |
 | `S11` | `1` | Richardson MF et al. (2019), *Frontiers in Genetics*, [doi:10.3389/fgene.2019.00586](https://doi.org/10.3389/fgene.2019.00586)（PMID `31293619`） | 同行评议论文 | 题目与摘要使用 `VicPac3.1`；与 NCBI `VicPac3.2` 对应关系 `[待确认]` |
+| `S12` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/30538/9843](https://timetree.org/pairwise/30538/9843) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -198,8 +201,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 906301（leaf 886123）；iucn 表无记录。Vicugna（906305）age 8.551263；Camelidae（510775）age 18.09879；库内无 Artiodactyla 节点，最近有名目级节点 Cetartiodactyla（622916）age 54.628458；Mammalia（244265）age 180.0。leaf id 886123 与 Cetartiodactyla node id 同号，OTT 不同。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S10",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vicugna pacos 与 Vicugna vicugna 的最近共同祖先中位分化时间为 4.78 MYA，区间 3.3 - 6.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/30538/9843）。",
+  "origin_source": "S12",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vicugna pacos 与 Vicugna vicugna 的最近共同祖先中位分化时间为 4.78 MYA，区间 3.3 - 6.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/30538/9843）。[S12]",
   "earth_periods": [
     "jurassic",
     "paleogene",
@@ -554,6 +557,12 @@ graph LR
       "tier": 1,
       "citation": "Richardson MF et al. (2019). Chromosome-Level Alpaca Reference Genome VicPac3.1 Improves Genomic Insight Into the Biology of New World Camelids. Frontiers in Genetics. PMID: 31293619. VicPac3.1 vs NCBI VicPac3.2 correspondence [待确认].",
       "url": "https://doi.org/10.3389/fgene.2019.00586"
+    },
+    {
+      "id": "S12",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/30538/9843"
     }
   ],
   "pending_notes": [

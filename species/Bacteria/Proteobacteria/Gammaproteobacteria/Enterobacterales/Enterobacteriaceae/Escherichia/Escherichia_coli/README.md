@@ -51,6 +51,8 @@ Sendy 等（2016）量了 MG1655 染色体上乳糖操纵子那块的 RNA 聚合
 
 OneZoom 能定到菌株 K-12 W3110（OTT `756477`），不过节点没带年代。物种节点 OTT `474506` 没可定位的 ozid，物种或菌株具体的起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。[S23]
+
 ---
 
 ## 身体构造与关键表型
@@ -100,7 +102,7 @@ K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平�
 - GBIF 有条记录把本种标成 DOUBTFUL。
 - OneZoom 物种节点没 ozid，定位走的是菌株 W3110。
 - 1997 年基因组数字归 MG1655，不能写成 W3110 的长度。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。[S23]
 
 ---
 
@@ -113,6 +115,7 @@ K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平�
 | `S3` | `1` | Sendy B, Lee DJ, Busby SJW, et al. (2016). RNA polymerase supply and flux through the lac operon in Escherichia coli. Philosophical Transactions of the Royal Society B. [https://doi.org/10.1098/rstb.2016.0080](https://doi.org/10.1098/rstb.2016.0080) | 来源 | MG1655 乳糖操纵子上的 RNA 聚合酶占用，CC BY 4.0 |
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 316407 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/316407/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/316407/dataset_report) | 来源 | W3110 组装 GCF_000010245.2，4,646,332 bp |
 | `S5` | `1` | OneZoom 生命树与 GBIF 232209463 [https://www.gbif.org/species/232209463](https://www.gbif.org/species/232209463) | 来源 | 菌株 W3110 OTT 756477；物种节点 OTT 474506 无 ozid |
+| `S23` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/562/28901](https://timetree.org/pairwise/562/28901) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -149,8 +152,8 @@ K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平�
   "oz_ott": 756477,
   "oz_name": "Escherichia coli str. K-12 substr. W3110",
   "oz_note": "OneZoom 物种节点 OTT 474506 没有 ozid。菌株 MG1655 的 ozid 为正值，不是叶节点。本页生命树定位使用菌株 Escherichia coli str. K-12 substr. W3110，OTT 756477，ozid -56795。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。",
+  "origin_source": "S23",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。[S23]",
   "earth_periods": [
     "quaternary"
   ],
@@ -319,6 +322,12 @@ K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 232209463",
       "url": "https://www.gbif.org/species/232209463"
+    },
+    {
+      "id": "S23",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/562/28901"
     }
   ],
   "pending_notes": [
@@ -326,7 +335,7 @@ K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平�
     "GBIF 有一条记录将本种标为 DOUBTFUL。",
     "OneZoom 物种节点没有 ozid，定位使用菌株 W3110。",
     "1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。[S23]"
   ]
 }
 ```

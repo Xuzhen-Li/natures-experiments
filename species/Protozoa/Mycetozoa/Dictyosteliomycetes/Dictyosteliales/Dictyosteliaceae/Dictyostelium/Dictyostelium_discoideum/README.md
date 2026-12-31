@@ -57,6 +57,8 @@
 
 这一支系的地质时代坐标锚定在 `第四纪（Quaternary）`。OneZoom 生命树收录了 *Dictyostelium discoideum* 叶节点（OTT `160850`），但叶节点本身没有年代信息。盘基网柄菌以及社会性聚合行为的确切起源时间目前仍为 `[待确认]`。现生种群生活在土壤和落叶层里，一直延续至今。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dictyostelium discoideum 与 Dictyostelium purpureum 的最近共同祖先中位分化时间为 252 MYA，区间 111.3 - 393.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/44689/5786）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -131,6 +133,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
 | `S4` | `1` | Katoh-Kurasawa M, Lehmann P, Shaulsky G (2024), *Nature Communications*, [doi:10.1038/s41467-024-48380-4](https://doi.org/10.1038/s41467-024-48380-4)（PMC11088635，CC BY 4.0） | 同行评议论文 | `tgrB1` 激活带来利他，失活导致同型别欺骗 |
 | `S5` | `1` | [NCBI Datasets v2 Genome API（TaxID 44689）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/44689/dataset_report) | 基因组数据库 | 参考组装 `GCF_000004695.1`（`dicty_2.7`，AX4，`34,149,409 bp`，`13,961` 个基因，PRJNA201） |
 | `S6` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `3212434`](https://www.gbif.org/species/3212434) | 分类与系统树数据库 | OTT `160850`（leaf `543222`）；GBIF 分类路径 Protozoa > Mycetozoa > Dictyosteliomycetes > Dictyosteliales > Dictyosteliaceae |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/44689/5786](https://timetree.org/pairwise/44689/5786) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -168,8 +171,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
   "oz_ott": 160850,
   "oz_name": "Dictyostelium discoideum",
   "oz_note": "OneZoom 生命树叶节点 OTT 160850（leaf 543222）；叶节点无年代标注。",
-  "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dictyostelium discoideum 与 Dictyostelium purpureum 的最近共同祖先中位分化时间为 252 MYA，区间 111.3 - 393.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/44689/5786）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dictyostelium discoideum 与 Dictyostelium purpureum 的最近共同祖先中位分化时间为 252 MYA，区间 111.3 - 393.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/44689/5786）。[S7]",
   "earth_periods": [
     "quaternary"
   ],
@@ -427,6 +430,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
       "tier": 1,
       "citation": "OneZoom public API (leaf 543222, OTT 160850) and GBIF Backbone usageKey 3212434.",
       "url": "https://www.gbif.org/species/3212434"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/44689/5786"
     }
   ],
   "pending_notes": [

@@ -51,6 +51,8 @@
 
 在物种尺度上，瓶尔小草科属于现存最古老的厚囊蕨（eusporangiate fern）支系之一（Zhang et al., 2020, 2022），但网脉瓶尔小草现生高倍体细胞型的精确分化与多倍化年代仍 `[待确认]`。目前其自然种群广泛分布于泛热带与亚热带地区，并延续至第四纪（IUCN `LC`）。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ophioglossum reticulatum 与 Ophioglossum falcatum 的最近共同祖先中位分化时间为 82 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/58522/1008361）。[S9]
+
 ---
 
 ## 身体构造与关键表型
@@ -138,6 +140,7 @@ graph LR
 | `S6` | `1` | Fernández P, Amice R, Bruy D, Christenhusz MJM, et al. (2024), *iScience*, [doi:10.1016/j.isci.2024.109889](https://doi.org/10.1016/j.isci.2024.109889)（PMID `39055604`） | 同行评议论文 | 姊妹目松叶蕨目 *Tmesipteris oblanceolata* `160.45 Gbp/1C` 刷新真核生物最大基因组纪录 |
 | `S7` | `1` | [NCBI Datasets v2 Genome API（TaxID 13828 / 58522）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13828/dataset_report) | 基因组数据库 | 核实网脉瓶尔小草（`58522`）、瓶尔小草属（`13833`）及整个瓶尔小草科（`13828`）当前核基因组组装数为 `0` |
 | `S8` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2650137`](https://www.gbif.org/species/2650137) | 分类与系统树数据库 | OTT `901720`（leaf `159374`，IUCN `LC`）；`Ophioglossales` `687388`；`Polypodiopsida` `166292` |
+| `S9` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/58522/1008361](https://timetree.org/pairwise/58522/1008361) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -170,8 +173,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 901720（leaf 159374，IUCN LC）；瓶尔小草目（687388）与真蕨纲（166292）节点均无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S8",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ophioglossum reticulatum 与 Ophioglossum falcatum 的最近共同祖先中位分化时间为 82 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/58522/1008361）。",
+  "origin_source": "S9",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ophioglossum reticulatum 与 Ophioglossum falcatum 的最近共同祖先中位分化时间为 82 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/58522/1008361）。[S9]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -463,6 +466,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 159374, OTT 901720, IUCN LC; Ophioglossales node 687388; Polypodiopsida node 166292) & GBIF Backbone usageKey 2650137.",
       "url": "https://www.gbif.org/species/2650137"
+    },
+    {
+      "id": "S9",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/58522/1008361"
     }
   ],
   "pending_notes": [

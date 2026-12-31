@@ -44,6 +44,8 @@
 
 该谱系锚定的地质时代涵盖 `白垩纪（Cretaceous）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）`。分子系统发育分析表明，大花草科嵌套在通常开细微小花的大戟科（Euphorbiaceae）内部；在其干群谱系上，花径经历了约 **79 倍**的快速增大，属于真核生物中幅度最大的器官尺度演化事件之一。在起源年代上，本地 OneZoom 生命树中 `Rafflesiaceae` 节点（OTT `684051`）的年代字段为空，喜马拉雅寄生花自身的精确种级起源年代仍 `[待确认]`；现生种群分布于南亚至东南亚的热带与亚热带山地森林，延续至今（第四纪）。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -112,7 +114,7 @@ flowchart LR
 
 - NCBI 参考组装 GCA_029783825.1 级别为 Scaffold，总长 2,060,974,854 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029783825.1/）。
 - AnAge 数据集中没有 Sapria himalayana 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。[S7] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -126,6 +128,7 @@ flowchart LR
 | S4 | 1 | Ceriotti et al. (2026), *Genome Biology and Evolution*, [doi:10.1093/gbe/evag300](https://doi.org/10.1093/gbe/evag300)（PMID `43156222`） | 同行评议论文 | 824 kb 线粒体裂分为 40 条环状染色体、60% 外来 HGT、祖先丢失 `RECX`/`ODB1` |
 | S5 | 1 | [NCBI Datasets v2 Genome API（TaxID 289637）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/289637/dataset_report) | 基因组数据库 | 参考组装 `GCA_029783825.1`（2.06 Gb，`PRJNA797720`）与哈佛组装 `GCA_016808135.1`（1.28 Gb，`PRJNA686196`） |
 | S6 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 7279689](https://www.gbif.org/species/7279689) | 分类与系统树数据库 | OTT `1053599`（leaf `337922`）；`Rafflesiaceae` 节点 `684051` |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/289637/301894](https://timetree.org/pairwise/289637/301894) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -157,8 +160,8 @@ flowchart LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 1053599（leaf 337922）；大花草科 Rafflesiaceae 节点 OTT 684051 无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。[S7]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -434,12 +437,18 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 337922, OTT 1053599, Rafflesiaceae node 684051) & GBIF Backbone usageKey 7279689.",
       "url": "https://www.gbif.org/species/7279689"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/289637/301894"
     }
   ],
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
     "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。[S7] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

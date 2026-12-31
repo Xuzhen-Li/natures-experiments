@@ -51,6 +51,8 @@ Zhu 等（2009）报道，过表达 miR172 会使水稻小穗失去确定性，�
 
 OneZoom 生命树收录该物种叶节点（OTT `709894`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ graph LR
 
 - 2005 年两篇基因组论文的基因数口径不同，不能互相替换。
 - NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，其物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。[S6]
 
 ---
 
@@ -111,6 +113,7 @@ graph LR
 | `S3` | `1` | Zhu QH, Upadhyaya NM, Gubler F, Helliwell CA (2009). Over-expression of miR172 causes loss of spikelet determinacy and floral organ abnormalities in rice. BMC Plant Biology. [https://doi.org/10.1186/1471-2229-9-149](https://doi.org/10.1186/1471-2229-9-149) | 来源 | miR172 与小穗发育；CC BY 4.0 |
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 4530 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4530/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4530/dataset_report) | 来源 | GCF_034140825.1，385,710,679 bp，12 条染色体 |
 | `S5` | `1` | OneZoom 生命树与 GBIF 2703459 [https://www.gbif.org/species/2703459](https://www.gbif.org/species/2703459) | 来源 | OTT 709894 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4530/4529](https://timetree.org/pairwise/4530/4529) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,8 +150,8 @@ graph LR
   "oz_ott": 709894,
   "oz_name": "Oryza sativa",
   "oz_note": "OneZoom 节点 OTT 709894（ozid -225349）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -317,12 +320,18 @@ graph LR
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2703459",
       "url": "https://www.gbif.org/species/2703459"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/4530/4529"
     }
   ],
   "pending_notes": [
     "2005 年两篇基因组论文的基因数口径不同，不能互相替换。",
     "NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，其物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。[S6]"
   ]
 }
 ```

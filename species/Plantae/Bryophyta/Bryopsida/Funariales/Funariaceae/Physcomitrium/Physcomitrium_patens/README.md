@@ -57,6 +57,8 @@
 
 这一支系的地质时代坐标锚定于 `第四纪（Quaternary）`，并与植物登陆相关的 `泥盆纪（Devonian）` 对照阅读。OneZoom 生命树收录了该物种叶节点（OTT `821359`），节点名称是异名 *Physcomitrella patens*，叶节点本身没有年代标注。Rensing 等（2008）指出，小立碗藓与开花植物的分化时间超过 4 亿年。[S1] 小立碗藓本身的确切起源时间仍为 `[待确认]`。现生植株一直延续至今。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。[S8]
+
 ---
 
 ## 身体构造与关键表型
@@ -119,7 +121,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。
 - 两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 `GCF_059467195.1` 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。[S8]
 - OneZoom 仍使用异名 *Physcomitrella patens*。
 
 ---
@@ -135,6 +137,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
 | `S5` | `1` | Collonnier C, Epert A, Mara K, et al. (2016), *Plant Biotechnology Journal*, [doi:10.1111/pbi.12596](https://doi.org/10.1111/pbi.12596)（PMC5253467，CC BY 4.0） | 同行评议论文 | 非维管植物中首次使用 CRISPR-Cas9；约 2% 再生植株发生突变；约 30% 的 HDR 打靶在缺少 PpRAD51 时仍发生 |
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 3218）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3218/dataset_report) | 基因组数据库 | 参考组装 `GCF_059467195.1`（`ASM5946719v1`，Gransden，`481,355,555 bp`，`27,567` 个基因，26 条染色体，PRJNA1356729） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `8179907`](https://www.gbif.org/species/8179907) | 分类与系统树数据库 | OTT `821359`（leaf `142232`），OneZoom 名称为 *Physcomitrella patens*；GBIF 分类路径 Plantae > Bryophyta > Bryopsida > Funariales > Funariaceae |
+| `S8` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3218/37415](https://timetree.org/pairwise/3218/37415) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -175,8 +178,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
   "oz_ott": 821359,
   "oz_name": "Physcomitrella patens",
   "oz_note": "OneZoom 生命树叶节点 OTT 821359（leaf 142232），节点名称为异名 Physcomitrella patens；叶节点无年代标注。",
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。",
+  "origin_source": "S8",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。[S8]",
   "earth_periods": [
     "quaternary",
     "devonian"
@@ -444,12 +447,18 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
       "tier": 1,
       "citation": "OneZoom public API (leaf 142232, OTT 821359, name Physcomitrella patens) and GBIF Backbone usageKey 8179907.",
       "url": "https://www.gbif.org/species/8179907"
+    },
+    {
+      "id": "S8",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3218/37415"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。",
     "两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 GCF_059467195.1 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Physcomitrium patens 与 Physcomitrium pyriforme 的最近共同祖先中位分化时间为 19.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3218/37415）。[S8]",
     "OneZoom 仍使用异名 Physcomitrella patens"
   ]
 }

@@ -53,6 +53,8 @@ Sulston、Schierenberg、White 与 Thomson（1983）追踪了从受精卵到刚�
 
 这支的地质时代坐标定在 `第四纪（Quaternary）`。OneZoom 生命树收了它的叶节点（OTT `395048`），但叶节点不带年代。物种自己具体的起源时间仍是 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。[S8]
+
 ---
 
 ## 身体构造与关键表型
@@ -116,7 +118,7 @@ Sulston 等（1983）早就指出，固定的细胞谱系和细胞命运之间�
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。
 - 两个数字都保留：1998 年论文写作超过 19,000 个基因，NCBI 注释为 46,926 个基因。两者都注明各自来源，不互相替换。
 - AnAge 记录的最大寿命为 0.16 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Caenorhabditis_elegans）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。[S8]
 
 ---
 
@@ -131,6 +133,7 @@ Sulston 等（1983）早就指出，固定的细胞谱系和细胞命运之间�
 | `S5` | `1` | Johnsen HL, Horvitz HR (2016), *BMC Biology*, [doi:10.1186/s12915-016-0262-5](https://doi.org/10.1186/s12915-016-0262-5)（PMC4867531，CC BY） | 同行评议论文 | 特定细胞死亡依赖自杀途径和吞噬 |
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 6239）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6239/dataset_report) | 基因组数据库 | 参考组装 `GCF_000002985.6`（WBcel235，`100,272,607 bp`，6 条染色体，`46,926` 个基因，PRJNA13758） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `2283683`](https://www.gbif.org/species/2283683) | 分类与系统树数据库 | OTT `395048`（leaf `1072309`）；GBIF 分类路径 Animalia > Nematoda > Chromadorea > Rhabditida > Rhabditidae |
+| `S8` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6239/6238](https://timetree.org/pairwise/6239/6238) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -168,8 +171,8 @@ Sulston 等（1983）早就指出，固定的细胞谱系和细胞命运之间�
   "oz_ott": 395048,
   "oz_name": "Caenorhabditis elegans",
   "oz_note": "OneZoom 生命树叶节点 OTT 395048（leaf 1072309）；叶节点无年代标注。",
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。",
+  "origin_source": "S8",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。[S8]",
   "earth_periods": [
     "quaternary"
   ],
@@ -381,13 +384,19 @@ Sulston 等（1983）早就指出，固定的细胞谱系和细胞命运之间�
       "tier": 1,
       "citation": "OneZoom public API (leaf 1072309, OTT 395048) and GBIF Backbone usageKey 2283683.",
       "url": "https://www.gbif.org/species/2283683"
+    },
+    {
+      "id": "S8",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6239/6238"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。",
     "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
     "寿命数值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Caenorhabditis elegans 与 Caenorhabditis briggsae 的最近共同祖先中位分化时间为 70 MYA，区间 35.4 - 105.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6239/6238）。[S8]"
   ]
 }
 ```

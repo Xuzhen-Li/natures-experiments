@@ -51,6 +51,8 @@ Liu 等（2026）研究 Atp12。作者写道，Atp12 已知是线粒体 ATP 合�
 
 OneZoom 生命树收录该物种叶节点（OTT `990004`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
 
 - 中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。
 - 主图是示意图，不是显微照片。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。[S5]
 
 ---
 
@@ -110,6 +112,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
 | `S2` | `1` | Liu Z, Zhu G, Zeng Y, et al. (2026). Atp12 regulates mitochondrial fusion and chronological aging through Fzo1 in Schizosaccharomyces pombe. Microbiology Spectrum. [https://doi.org/10.1128/spectrum.02283-26](https://doi.org/10.1128/spectrum.02283-26) | 来源 | Atp12 缺失缩短时序寿命；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 4896 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4896/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4896/dataset_report) | 来源 | GCF_000002945.2，12,571,820 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2586935 [https://www.gbif.org/species/2586935](https://www.gbif.org/species/2586935) | 来源 | OTT 990004；GBIF 接受名 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4896/866546](https://timetree.org/pairwise/4896/866546) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
   "oz_ott": 990004,
   "oz_name": "Schizosaccharomyces pombe",
   "oz_note": "OneZoom 节点 OTT 990004（ozid -626011）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -310,12 +313,18 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2586935",
       "url": "https://www.gbif.org/species/2586935"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/4896/866546"
     }
   ],
   "pending_notes": [
     "中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。",
     "主图是示意图，不是显微照片。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。[S5]"
   ]
 }
 ```

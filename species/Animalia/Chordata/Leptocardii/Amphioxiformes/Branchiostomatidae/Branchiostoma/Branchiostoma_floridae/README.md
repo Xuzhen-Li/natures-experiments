@@ -54,6 +54,8 @@
 
 就物种尺度而言，佛罗里达文昌鱼自身的确切起源时间仍 `[待确认]`。`Chordata` 节点对应的 `540.0 Ma` 落在本地地球年代表寒武纪底界（`538.8 Ma`）之前的埃迪卡拉纪末端附近，因此本档案仅将其用作脊索动物冠群的近似时间坐标，而不等同于佛罗里达文昌鱼的物种起源年代。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Branchiostoma floridae 与 Branchiostoma lanceolatum 的最近共同祖先中位分化时间为 62 MYA，区间 9.0 - 114.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7739/7740）。[S11]
+
 ---
 
 ## 身体构造与关键表型
@@ -140,6 +142,7 @@ graph LR
 | `S8` | `1` | [NCBI Datasets v2 Genome API（TaxID 7739）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7739/dataset_report) | 基因组数据库 | 参考组装 `GCF_000003815.2` / `Bfl_VNyyK`，Chromosome，19 条，`513,445,848 bp` |
 | `S9` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `5227670`](https://www.gbif.org/species/5227670) | 分类与系统树数据库 | OTT `176532`（leaf `837556`）；`Branchiostoma` `176550`；`Cephalochordata` `176555`；`Chordata` `125642`（`540.0 Ma`） |
 | `S10` | `1` | Liu S et al. (2020), *Nature Communications*, [doi:10.1038/s41467-020-18261-7](https://doi.org/10.1038/s41467-020-18261-7)（PMID `32908127`） | 同行评议论文 | `ProtoRAG` 功能调控；正文基因符号 `bbYY1` / `bbRAG1L`，对应 *B. belcheri* |
+| `S11` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7739/7740](https://timetree.org/pairwise/7739/7740) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -172,8 +175,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 176532（leaf 837556，本地库无 IUCN 记录）；属 Branchiostoma（176550）与 Cephalochordata（176555）无年代；Chordata（125642）age 540.0。本地无 Amphioxiformes / Branchiostomatidae 有名节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Branchiostoma floridae 与 Branchiostoma lanceolatum 的最近共同祖先中位分化时间为 62 MYA，区间 9.0 - 114.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7739/7740）。",
+  "origin_source": "S11",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Branchiostoma floridae 与 Branchiostoma lanceolatum 的最近共同祖先中位分化时间为 62 MYA，区间 9.0 - 114.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7739/7740）。[S11]",
   "earth_periods": [
     "cambrian",
     "quaternary"
@@ -481,6 +484,12 @@ graph LR
       "tier": 1,
       "citation": "Liu S et al. (2020). Nature Communications. PMID: 32908127. Functional regulation of ProtoRAG in lancelet; gene symbols bbYY1 / bbRAG1L correspond to B. belcheri.",
       "url": "https://doi.org/10.1038/s41467-020-18261-7"
+    },
+    {
+      "id": "S11",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7739/7740"
     }
   ],
   "pending_notes": [

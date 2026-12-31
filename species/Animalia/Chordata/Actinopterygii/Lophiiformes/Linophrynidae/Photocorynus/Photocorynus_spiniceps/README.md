@@ -57,6 +57,8 @@
 
 在本地 OneZoom 生命树中，鮟鱇目（`Lophiiformes`，OTT `583640`）与树须鱼科（`Linophrynidae`，OTT `726673`）均未附带年代标注，最近的有年代上级节点为 `Percomorphaceae`（OTT `5551466`，年代 `135.5 Ma`），更上层的辐鳍鱼纲 `Actinopterygii` 估算年代为 `382.6 Ma`。在物种层面，*Photocorynus spiniceps* 的起源时间及 RAG 基因丢失的精确分子钟年代仍 `[待确认]`。Brownstein et al. 2024 指出，永久融合支系趋同退化了适应性免疫。[S5] 现生种群延续至第四纪，IUCN 评估等级为 `LC`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。[S10]
+
 ---
 
 ## 身体构造与关键表型
@@ -130,7 +132,7 @@ graph LR
 - Swann 等（2020）摘要把雄鱼对雌鱼的永久附着写成一种自然界其他地方未知的解剖连接，用词是 permanent attachment。Brownstein 等（2024）摘要写雄鱼暂时附着或永久融合到雌鱼。这两篇摘要都没有给出血管融合或共用循环的组织学细节。来源：Swann et al. 2020, Science, doi:10.1126/science.aaz9445；Brownstein et al. 2024, Current Biology, doi:10.1016/j.cub.2024.04.066。
 - GBIF 的 Photocorynus spiniceps 俗名记录中，Catalogue of Life 给出中文名「棘頭光棒鮟鱇」，另有日文名和俄文名。这份俗名列表没有英文俗名。来源：GBIF vernacular names（https://api.gbif.org/v1/species/2414346/vernacularNames）。
 - Swann 等（2020）摘要没有给出标本编号或测序覆盖度。本轮没有取得该文补充表，因此不写入标本编号和覆盖度。来源：Swann et al. 2020, Science, doi:10.1126/science.aaz9445。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。[S10] AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI Datasets 按学名 Photocorynus spiniceps 查询，当前没有返回基因组组装。来源：NCBI Datasets genome taxon report。
 
 ---
@@ -148,6 +150,7 @@ graph LR
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2414346`](https://www.gbif.org/species/2414346) | 分类与系统树数据库 | OTT `3630306`（leaf `871991`，IUCN `LC`）；`Linophrynidae` `726673`；`Lophiiformes` `583640`；`Percomorphaceae` `5551466` / `135.5 Ma` |
 | `S8` | `1` | Star et al. 2011, *Nature*, [doi:10.1038/nature10342](https://doi.org/10.1038/nature10342)（PMID `21832995`） | 同行评议论文 | 大西洋鳕丢失 MHC II、CD4、Ii，作为远缘免疫敲除对照 |
 | `S9` | `1` | Venkatesh et al. 2014, *Nature*, [doi:10.1038/nature12826](https://doi.org/10.1038/nature12826)（PMID `24402279`） | 同行评议论文 | 澳洲象鲨缺少经典 CD4 共受体，但仍有多态 MHC II |
+| `S10` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2656797/206108](https://timetree.org/pairwise/2656797/206108) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -179,8 +182,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 3630306（leaf 871991，IUCN LC）；sqlite vern_ott 无中文俗名。最近有名上级 Linophrynidae OTT 726673 无年代；最近有年代上级 Percomorphaceae OTT 5551466 / 135.5 Ma；Lophiiformes OTT 583640 无年代。本地无 Ceratioidei、无 Photocorynus 有名节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。",
+  "origin_source": "S10",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。[S10]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -547,13 +550,19 @@ graph LR
       "tier": 1,
       "citation": "Venkatesh B et al. (2014). Nature. PMID: 24402279.",
       "url": "https://doi.org/10.1038/nature12826"
+    },
+    {
+      "id": "S10",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2656797/206108"
     }
   ],
   "pending_notes": [
     "雄鱼与雌鱼血管融合、共用循环的组织学细节 [待确认]",
     "sqlite vern_ott 无中文俗名；英文通行俗名 [待确认]",
     "Swann 补充表中的标本编号与测序覆盖度 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。 AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Photocorynus spiniceps 与 Ceratias holboelli 的最近共同祖先中位分化时间为 59 MYA，区间 13.0 - 104.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2656797/206108）。[S10] AnAge 数据集中没有 Photocorynus spiniceps 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
     "公开核参考基因组何时发布（当前组装数为 0）[待确认]"
   ]
 }

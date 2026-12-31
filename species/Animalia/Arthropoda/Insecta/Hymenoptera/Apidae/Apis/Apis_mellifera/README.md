@@ -51,6 +51,8 @@
 
 这一支系的地质时代坐标锚定于 `第四纪（Quaternary）`、`新近纪（Neogene）` 与 `古近纪（Paleogene）`。本地 OneZoom 生命树已收录节肢动物门（`Arthropoda`，OTT `632179`）、昆虫纲（`Insecta`，OTT `1062253`）与膜翅目（`Hymenoptera`，OTT `753726`），但上述高层节点在本地库中均缺乏年代标注。在物种层面，蜜蜂属真社会性与 `csd` 互补性别决定机制的具体起源时间，以及西方蜜蜂的种级分化年代，在本轮核验数据中仍为 `[待确认]`；其现生种群伴随被子植物传粉群落一直延续至第四纪。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apis mellifera 与 Apis laboriosa 的最近共同祖先中位分化时间为 16.2 MYA，区间 15.2 - 17.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7460/183418）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -132,6 +134,7 @@ graph LR
 | `S4` | `1` | Seiler J, Beye M (2024), *Trends in Genetics*, [doi:10.1016/j.tig.2024.08.001](https://doi.org/10.1016/j.tig.2024.08.001)（PMID `39232877`） | 同行评议综述 | `csd` 互补性别决定机制：杂合雌、半合雄、二倍体纯合致死与超多等位演化 |
 | `S5` | `1` | Wan DC, Morgan SL, Spencley AL, et al. (2018), *Nature Communications*, [doi:10.1038/s41467-018-06256-4](https://doi.org/10.1038/s41467-018-06256-4)（PMID `30510260`） | 同行评议论文 | 蜜蜂 Royalactin 在小鼠胚胎干细胞中激活多能性基因网络及哺乳动物结构类似物 Regina |
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 7460）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7460/dataset_report) 与 [GBIF `1341976`](https://www.gbif.org/species/1341976) / OneZoom 本地镜像 | 基因组与分类数据库 | 染色体级组装 `GCA_003254395.2`（`Amel_HAv3.1`，`225.23 Mb`，`16` 条染色体，Scaffold N50 `13.62 Mb`）；OTT `461645`（leaf `1509707`） |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7460/183418](https://timetree.org/pairwise/7460/183418) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -163,8 +166,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 461645（leaf 1509707）；节肢动物门（632179）、昆虫纲（1062253）与膜翅目（753726）节点均无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apis mellifera 与 Apis laboriosa 的最近共同祖先中位分化时间为 16.2 MYA，区间 15.2 - 17.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7460/183418）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apis mellifera 与 Apis laboriosa 的最近共同祖先中位分化时间为 16.2 MYA，区间 15.2 - 17.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7460/183418）。[S7]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -453,6 +456,12 @@ graph LR
       "tier": 1,
       "citation": "NCBI Datasets v2 Genome report for Apis mellifera (TaxID 7460): GCA_003254395.2 (Amel_HAv3.1, 225,234,541 bp, 16 chromosomes, Scaffold N50 13,619,445 bp, PRJNA471592), OneZoom local oz.sqlite (leaf 1509707, OTT 461645), & GBIF usageKey 1341976.",
       "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7460/dataset_report"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7460/183418"
     }
   ],
   "pending_notes": [

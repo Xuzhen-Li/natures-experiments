@@ -49,6 +49,8 @@ Marshall（2024）列举了衣藻适合用于纤毛和鞭毛实验的几个特�
 
 这支的地质时代坐标定在 `第四纪（Quaternary）`。OneZoom 生命树收了它的叶节点（OTT `33153`），但叶节点本身不带年代。Merchant 等（2007）指出，莱茵衣藻这一支跟陆生植物的分化超过 10 亿年。[S1] 物种自己具体的起源时间，目前仍是 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -107,7 +109,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000002595.2`（`Chlamydomonas_rei
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。
 - 两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。[S5]
 - 本页引用的衣藻来源是基因组和鞭毛再生综述，没有给出眼点趋光的具体分子通路。来源：Merchant et al. 2007, doi:10.1126/science.1143609；Marshall 2024, doi:10.3389/fcell.2024.1412641。
 
 ---
@@ -120,6 +122,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000002595.2`（`Chlamydomonas_rei
 | `S2` | `1` | Marshall WF (2024), *Frontiers in Cell and Developmental Biology*, [doi:10.3389/fcell.2024.1412641](https://doi.org/10.3389/fcell.2024.1412641)（PMC11169674，CC BY） | 同行评议综述 | 单倍体和二倍体生长；鞭毛一步分离；同步再生 |
 | `S3` | `1` | [NCBI Datasets v2 Genome API（TaxID 3055）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3055/dataset_report) | 基因组数据库 | 参考组装 `GCF_000002595.2`（v5.5，`111,098,438 bp`，17 条染色体，`17,742` 个基因，PRJNA12260） |
 | `S4` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `5271221`](https://www.gbif.org/species/5271221) | 分类与系统树数据库 | OTT `33153`（leaf `125835`）；GBIF 分类路径 Plantae > Chlorophyta > Chlorophyceae > Volvocales > Chlamydomonadaceae |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3055/3067](https://timetree.org/pairwise/3055/3067) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -157,8 +160,8 @@ NCBI Datasets 收录的参考基因组是 `GCF_000002595.2`（`Chlamydomonas_rei
   "oz_ott": 33153,
   "oz_name": "Chlamydomonas reinhardtii",
   "oz_note": "OneZoom 生命树叶节点 OTT 33153（leaf 125835）；叶节点无年代标注。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -340,12 +343,18 @@ NCBI Datasets 收录的参考基因组是 `GCF_000002595.2`（`Chlamydomonas_rei
       "tier": 1,
       "citation": "OneZoom public API (leaf 125835, OTT 33153) and GBIF Backbone usageKey 5271221.",
       "url": "https://www.gbif.org/species/5271221"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3055/3067"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。",
     "两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。[S5]",
     "眼点趋光通路 [待确认]"
   ]
 }

@@ -55,6 +55,8 @@ van Gestel、Vlamakis 和 Kolter（2015）盯的是滑动运动。滑动运动�
 
 OneZoom 生命树挂着它的叶节点（OTT `1084928`），没标年代。这物种具体何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -102,7 +104,7 @@ graph LR
 
 - 两个数字都保留：1997 年论文为 4,214,810 bp，NCBI 菌株 168 记录为 4,215,606 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - NCBI Taxonomy 将 TaxID 224308 记为 Bacillus subtilis subsp. subtilis str. 168，等级 strain，其物种节点是 TaxID 1423 Bacillus subtilis。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=224308）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。[S6]
 
 ---
 
@@ -115,6 +117,7 @@ graph LR
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 1423 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report) | 来源 | GCF_000009045.1，4,215,606 bp，菌株 168 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 10826006 [https://www.gbif.org/species/10826006](https://www.gbif.org/species/10826006) | 来源 | OTT 1084928 |
 | `S5` | `1` | Doan T, et al. (2009). Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis. PLoS genetics. [https://doi.org/10.1371/journal.pgen.1000566](https://doi.org/10.1371/journal.pgen.1000566) | 来源 | 补充论文配图 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/1423/1402](https://timetree.org/pairwise/1423/1402) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -152,8 +155,8 @@ graph LR
   "oz_ott": 1084928,
   "oz_name": "Bacillus subtilis",
   "oz_note": "OneZoom 节点 OTT 1084928（ozid -8358）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -322,12 +325,18 @@ graph LR
       "tier": 1,
       "citation": "Doan T, et al. (2009). Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis. PLoS genetics.",
       "url": "https://doi.org/10.1371/journal.pgen.1000566"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/1423/1402"
     }
   ],
   "pending_notes": [
     "两个数字都保留：1997 年论文为 4,214,810 bp，NCBI 菌株 168 记录为 4,215,606 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
     "NCBI Taxonomy 将 TaxID 224308 记为 Bacillus subtilis subsp. subtilis str. 168，等级 strain，其物种节点是 TaxID 1423 Bacillus subtilis。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=224308）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。[S6]"
   ]
 }
 ```

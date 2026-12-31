@@ -52,6 +52,8 @@
 
 就物种层级而言，澳洲象鲨自身的精确种级分歧年代仍 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -119,7 +121,7 @@ graph LR
 - 本页来源表没有列入 2022 至 2026 年针对象鲨脾脏或辅助 T 细胞的专题一手论文。这只说明本页没有引用这样的论文，不表示这类论文一定不存在。
 - NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数。NCBI 组装报告不说明污染警告对免疫基因注释完整性的具体影响，本页没有另找到给出这一影响的来源。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。
 - AnAge 记录的最大寿命为 6 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Callorhinchus_milii）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。本页引用的来源没有给出完整地理分布。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。[S7] NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。
 
 ---
 
@@ -133,6 +135,7 @@ graph LR
 | `S4` | `1` | 03 调研笔记对 Venkatesh 2014 的核对表述 | 调研笔记 | 「象鲨基因组是已知进化最慢的脊椎动物基因组之一」 |
 | `S5` | `1` | [NCBI Datasets v2 Genome API（TaxID 7868）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7868/dataset_report) | 基因组数据库 | `GCF_018977255.1`（Scaffold，`991,519,186 bp`，contaminated 警告）；历史组装 `GCA_000165045.2` |
 | `S6` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2417418`](https://www.gbif.org/species/2417418)；Wikimedia Commons A5 | 分类库与影像 | OTT `550662`（leaf `840899`，IUCN `LC`）；`Holocephali` `550652` age `170.0`；活体图与卵鞘图 HEAD 200 |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7868/765184](https://timetree.org/pairwise/7868/765184) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -165,8 +168,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 550662（leaf 840899，IUCN LC）。属 Callorhinchus 与目 Chimaeriformes 本地 MISS。科 Callorhinchidae OTT 550645 age null；纲 Holocephali OTT 550652 age 170.0；CHONDRICHTHYES OTT 278108 age 420.0。GBIF 纲名 Holocephali；NCBI 纲名 Chondrichthyes，Holocephali 为亚纲。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。[S7]",
   "earth_periods": [
     "jurassic",
     "quaternary"
@@ -437,6 +440,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 840899, OTT 550662, IUCN LC; Holocephali node 550652 age 170.0; Callorhinchidae node 550645 age null) & GBIF Backbone usageKey 2417418; Wikimedia Commons A5 960px images HEAD 200.",
       "url": "https://www.gbif.org/species/2417418"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7868/765184"
     }
   ],
   "pending_notes": [
@@ -444,7 +453,7 @@ graph LR
     "象鲨脾脏 DC/FDC 专职鉴定 [待确认]",
     "2022–2026 年脾脏或辅助 T 细胞专题一手论文 [待确认]",
     "当前参考组装染色体数、污染警告对免疫基因注释的影响 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 自然寿命与世代时间 [待确认]；NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。[S7] 自然寿命与世代时间 [待确认]；NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。"
   ]
 }
 ```

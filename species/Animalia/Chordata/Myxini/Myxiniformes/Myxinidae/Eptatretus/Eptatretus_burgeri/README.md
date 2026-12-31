@@ -58,6 +58,8 @@
 
 在物种层级上，蒲氏盲鳗自身的精确起源年代仍 `[待确认]`，现生种群延续至今（第四纪），IUCN 评估等级为 `NT`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Eptatretus burgeri 与 Myxine glutinosa 的最近共同祖先中位分化时间为 49 MYA，区间 14.3 - 83.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7764/7769）。[S14]
+
 ---
 
 ## 身体构造与关键表型
@@ -153,6 +155,7 @@ graph LR
 | `S11` | `1` | Uzzell et al. (2003), [doi:10.1016/j.peptides.2003.08.024](https://doi.org/10.1016/j.peptides.2003.08.024)（PMID `15019197`） | 同行评议论文 | 实验种 *M. glutinosa*；肠道 cathelicidin 样抗菌肽 |
 | `S12` | `1` | Hirano M et al. (2013), *Nature*, [doi:10.1038/nature12467](https://doi.org/10.1038/nature12467)（PMID `23934109`） | 同行评议论文 | 第三条淋巴细胞谱系；PMC 方法写明材料是七鳃鳗，不是盲鳗 |
 | `S13` | `1` | Jung et al. (2020),（PMID `31836656`） | 同行评议论文 | 摘要写明 hagfish (*Eptatretus burgeri*) `VLRB`。本轮真源未摘 DOI，DOI `[待确认]` |
+| `S14` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7764/7769](https://timetree.org/pairwise/7764/7769) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -185,8 +188,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 852668（leaf 840897，IUCN NT）；属 Eptatretus（852681）age None；目 Myxiniformes（852676）age 110.0。本地无 Myxini、无 Myxinidae 节点。CYCLOSTOMATA（5424564）age 482.0；Vertebrata（801601）age 525.0；Chordata（125642）age 540.0。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Eptatretus burgeri 与 Myxine glutinosa 的最近共同祖先中位分化时间为 49 MYA，区间 14.3 - 83.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7764/7769）。",
+  "origin_source": "S14",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Eptatretus burgeri 与 Myxine glutinosa 的最近共同祖先中位分化时间为 49 MYA，区间 14.3 - 83.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7764/7769）。[S14]",
   "earth_periods": [
     "ediacaran",
     "cambrian",
@@ -525,6 +528,12 @@ graph LR
       "tier": 1,
       "citation": "Jung et al. (2020). PMID: 31836656. Abstract names hagfish (Eptatretus burgeri) VLRB. DOI not extracted in source notes [待确认].",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31836656/"
+    },
+    {
+      "id": "S14",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7764/7769"
     }
   ],
   "pending_notes": [

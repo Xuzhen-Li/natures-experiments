@@ -55,6 +55,8 @@ Peyfoon 等（2010）研究了它的 S 层糖蛋白的糖基化，发现多个�
 
 OneZoom 生命树挂了它的叶节点（OTT `98118`），不过节点上没带年代。这物种具体在何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -103,7 +105,7 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。
 - 主图走的是 CC BY-SA 3.0，不是 CC BY。
 - 本页引用的 Sulfolobus acidocaldarius 来源是基因组和 S 层糖蛋白，不是 DNA 修复实验。本页没有与「DNA 损伤中怎样活下来」直接对应的实验证据。来源：Chen et al. 2005, doi:10.1128/JB.187.14.4992-4999.2005。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。[S6]
 
 ---
 
@@ -116,6 +118,7 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 330779 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report) | 来源 | DSM 639 组装 GCF_000012285.1，2,225,959 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 1000053 [https://www.gbif.org/species/1000053](https://www.gbif.org/species/1000053) | 来源 | OTT 98118 |
 | `S5` | `1` | Wang K, et al. (2019). A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius. Nature communications. [https://doi.org/10.1038/s41467-019-09479-1](https://doi.org/10.1038/s41467-019-09479-1) | 来源 | 补充论文配图 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2285/2287](https://timetree.org/pairwise/2285/2287) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -153,8 +156,8 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
   "oz_ott": 98118,
   "oz_name": "Sulfolobus acidocaldarius",
   "oz_note": "OneZoom 节点 OTT 98118（ozid -60602）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -323,13 +326,19 @@ NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GC
       "tier": 1,
       "citation": "Wang K, et al. (2019). A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius. Nature communications.",
       "url": "https://doi.org/10.1038/s41467-019-09479-1"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2285/2287"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。",
     "主图许可为 CC BY-SA 3.0，不是 CC BY。",
     "本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。[S6]"
   ]
 }
 ```

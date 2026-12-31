@@ -49,6 +49,8 @@ Galagan 等（2005）较早组装了构巢曲霉的基因组，并将其与致�
 
 OneZoom 生命树挂着它的叶节点（OTT `117339`），没标年代。这物种具体何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ graph LR
 
 - NCBI 当前参考组装 GCF_000011425.1（ASM1142v1，Chromosome）总长 29,828,291 bp；scaffold N50 3,704,807 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - NCBI Taxonomy 将 TaxID 227321 记为 Aspergillus nidulans FGSC A4，等级 strain，其物种节点是 TaxID 162425 Aspergillus nidulans。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227321）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。[S5]
 
 ---
 
@@ -108,6 +110,7 @@ graph LR
 | `S2` | `1` | Galagan JE, Calvo SE, Cuomo C, et al. (2005). Sequencing of Aspergillus nidulans and comparative analysis with A. fumigatus and A. oryzae. Nature. [https://doi.org/10.1038/nature04341](https://doi.org/10.1038/nature04341) | 来源 | 构巢曲霉基因组及与另外两种曲霉的比较 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 162425 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/162425/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/162425/dataset_report) | 来源 | GCF_000011425.1，29,828,291 bp，8 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5260160 [https://www.gbif.org/species/5260160](https://www.gbif.org/species/5260160) | 来源 | OTT 117339 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/162425/746128](https://timetree.org/pairwise/162425/746128) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -144,8 +147,8 @@ graph LR
   "oz_ott": 117339,
   "oz_name": "Aspergillus nidulans",
   "oz_note": "OneZoom 节点 OTT 117339（ozid -765386）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -308,12 +311,18 @@ graph LR
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 5260160",
       "url": "https://www.gbif.org/species/5260160"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/162425/746128"
     }
   ],
   "pending_notes": [
     "NCBI 当前参考组装 GCF_000011425.1（ASM1142v1，Chromosome）总长 29,828,291 bp；scaffold N50 3,704,807 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "NCBI Taxonomy 将 TaxID 227321 记为 Aspergillus nidulans FGSC A4，等级 strain，其物种节点是 TaxID 162425 Aspergillus nidulans。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227321）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。[S5]"
   ]
 }
 ```

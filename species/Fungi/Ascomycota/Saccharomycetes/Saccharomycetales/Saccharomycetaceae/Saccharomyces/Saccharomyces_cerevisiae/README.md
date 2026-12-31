@@ -51,6 +51,8 @@ Wolfe（2015）评述了后来的研究：酵母这次全基因组加倍，很�
 
 这支的地质时代坐标定在 `第四纪（Quaternary）`。OneZoom 生命树收了它的叶节点（OTT `356221`），但叶节点不带年代。全基因组加倍发生在 Saccharomyces 和 Kluyveromyces 分家之后，具体哪会儿这页没核对，标 `[待确认]`。物种自己具体的起源时间也标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -110,7 +112,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000146045.2`（`R64`，株系 S28
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。
 - 两个数字都保留：1996 年论文写作 5,885 个潜在蛋白编码基因，NCBI 注释为 6,477 个基因。两者都注明各自来源，不互相替换。
 - Wolfe（2015）的摘要讨论酵母全基因组加倍的起源方式，认为它很可能涉及两个祖先物种交配后再加倍，但摘要没有给出这次加倍的具体年代。来源：Wolfe 2015, PLOS Biology, doi:10.1371/journal.pbio.1002221。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。[S7]
 
 ---
 
@@ -124,6 +126,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000146045.2`（`R64`，株系 S28
 | `S4` | `1` | Wolfe KH (2015), *PLOS Biology*, [doi:10.1371/journal.pbio.1002221](https://doi.org/10.1371/journal.pbio.1002221)（PMC4529243，CC BY） | 同行评议评述 | 加倍可能涉及两个祖先物种交配后再加倍恢复育性 |
 | `S5` | `1` | [NCBI Datasets v2 Genome API（TaxID 4932）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4932/dataset_report) | 基因组数据库 | 参考组装 `GCF_000146045.2`（R64，S288C，`12,071,326 bp`，16 条染色体，`6,477` 个基因，PRJNA43747） |
 | `S6` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `7440012`](https://www.gbif.org/species/7440012) | 分类与系统树数据库 | OTT `356221`（leaf `626903`）；GBIF 分类路径 Fungi > Ascomycota > Saccharomycetes > Saccharomycetales > Saccharomycetaceae |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4932/27291](https://timetree.org/pairwise/4932/27291) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -161,8 +164,8 @@ NCBI Datasets 收录的参考基因组是 `GCF_000146045.2`（`R64`，株系 S28
   "oz_ott": 356221,
   "oz_name": "Saccharomyces cerevisiae",
   "oz_note": "OneZoom 生命树叶节点 OTT 356221（leaf 626903）；叶节点无年代标注。",
-  "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。[S7]",
   "earth_periods": [
     "quaternary"
   ],
@@ -355,13 +358,19 @@ NCBI Datasets 收录的参考基因组是 `GCF_000146045.2`（`R64`，株系 S28
       "tier": 1,
       "citation": "OneZoom public API (leaf 626903, OTT 356221) and GBIF Backbone usageKey 7440012.",
       "url": "https://www.gbif.org/species/7440012"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/4932/27291"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。",
     "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
     "全基因组加倍的具体年代 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。[S7]"
   ]
 }
 ```

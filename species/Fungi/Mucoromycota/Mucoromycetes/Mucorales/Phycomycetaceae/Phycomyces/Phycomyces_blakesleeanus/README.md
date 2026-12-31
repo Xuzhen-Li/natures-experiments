@@ -51,6 +51,8 @@ NCBI Datasets 参考组装是 `GCF_001638985.1`，级别 Scaffold，总长 53,93
 
 OneZoom 生命树收了这支的叶节点（OTT `735973`），但叶节点不带年代。物种自己的精确起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。[S4]
+
 ---
 
 ## 身体构造与关键表型
@@ -97,7 +99,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。[S4]
 - 2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对
 
 ---
@@ -109,6 +111,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 | `S1` | `1` | Corrochano LM, Kuo A, Marcet-Houben M, et al. (2016). Expansion of signal transduction pathways in fungi by extensive genome duplication. Current Biology. [https://doi.org/10.1016/j.cub.2016.04.038](https://doi.org/10.1016/j.cub.2016.04.038) | 来源 | 广泛基因组重复，信号转导基因家族扩大 |
 | `S2` | `1` | NCBI Datasets v2 genome report for Phycomyces blakesleeanus (TaxID 4837). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4837/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4837/dataset_report) | 来源 | GCF_001638985.1，53,939,167 bp |
 | `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 2558255. [https://www.gbif.org/species/2558255](https://www.gbif.org/species/2558255) | 来源 | OTT 735973 |
+| `S4` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4837/269771](https://timetree.org/pairwise/4837/269771) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
   "oz_ott": 735973,
   "oz_name": "Phycomyces blakesleeanus",
   "oz_note": "OneZoom 节点 OTT 735973（ozid -549105）。",
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。",
+  "origin_source": "S4",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。[S4]",
   "earth_periods": [
     "quaternary"
   ],
@@ -320,11 +323,17 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
       "tier": 1,
       "citation": "OneZoom public API and GBIF Backbone usageKey 2558255.",
       "url": "https://www.gbif.org/species/2558255"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/4837/269771"
     }
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。[S4]",
     "2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对"
   ]
 }

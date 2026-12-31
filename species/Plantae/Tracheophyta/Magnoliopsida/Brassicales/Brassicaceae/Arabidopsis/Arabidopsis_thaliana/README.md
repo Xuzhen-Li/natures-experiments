@@ -51,6 +51,8 @@ Coen 和 Meyerowitz（1991）顺着这类突变搭了一套分子模型，讲花
 
 OneZoom 生命树挂了它的叶节点（OTT `309263`），不过节点上没带年代。这物种具体在何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001735.4`，Chromosome 级别�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。
 - 两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。[S7]
 
 ---
 
@@ -112,6 +114,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001735.4`，Chromosome 级别�
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 3702 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3702/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3702/dataset_report) | 来源 | 参考组装 GCF_000001735.4，119,146,348 bp，5 条染色体 |
 | `S5` | `1` | Wellmer F, Alves-Ferreira M, Dubois A, et al. (2006). Genome-Wide Analysis of Gene Expression during Early Arabidopsis Flower Development. PLoS Genetics. [https://doi.org/10.1371/journal.pgen.0020117](https://doi.org/10.1371/journal.pgen.0020117) | 来源 | 早期花发育基因调控网络图，CC BY 4.0 |
 | `S6` | `1` | OneZoom 生命树与 GBIF 3052436 [https://www.gbif.org/species/3052436](https://www.gbif.org/species/3052436) | 来源 | OTT 309263；GBIF 路径 Plantae / Tracheophyta / Magnoliopsida / Brassicales / Brassicaceae |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3702/81970](https://timetree.org/pairwise/3702/81970) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -148,8 +151,8 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001735.4`，Chromosome 级别�
   "oz_ott": 309263,
   "oz_name": "Arabidopsis thaliana",
   "oz_note": "OneZoom 节点 OTT 309263（ozid -313374）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。[S7]",
   "earth_periods": [
     "quaternary"
   ],
@@ -324,12 +327,18 @@ NCBI Datasets 档里的参考基因组是 `GCF_000001735.4`，Chromosome 级别�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 3052436",
       "url": "https://www.gbif.org/species/3052436"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3702/81970"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。",
     "两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。[S7]"
   ]
 }
 ```

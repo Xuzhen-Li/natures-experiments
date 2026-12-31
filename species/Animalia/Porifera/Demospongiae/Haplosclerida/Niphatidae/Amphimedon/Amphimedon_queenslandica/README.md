@@ -53,6 +53,8 @@
 
 这支的地质时代坐标定在 `第四纪（Quaternary）`，可以对照动物早期分化相关的 `埃迪卡拉纪（Ediacaran）` 来看。OneZoom 生命树收了它的叶节点（OTT `707499`），但叶节点不带年代。Srivastava 等（2010）指出，海绵跟其他后生动物的分化超过 6 亿年。[S1] 物种自己具体的起源时间仍是 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -110,7 +112,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2245332/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 本页引用的 Amphimedon queenslandica 来源是基因组和领细胞基因表达，没有描述实验室遗传操作工具。来源：Srivastava et al. 2010, doi:10.1038/nature09201；Wong et al. 2019, doi:10.1038/s41598-019-51282-x。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。[S6]
 
 ---
 
@@ -123,6 +125,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
 | `S3` | `1` | [NCBI Datasets v2 Genome API（TaxID 400682）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/400682/dataset_report) | 基因组数据库 | 参考组装 `GCF_000090795.2`（v1.1，Scaffold，`164,242,647 bp`，`25,955` 个基因，PRJNA39517） |
 | `S4` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `2245332`](https://www.gbif.org/species/2245332) | 分类与系统树数据库 | OTT `707499`（leaf `809257`）；GBIF 分类路径 Animalia > Porifera > Demospongiae > Haplosclerida > Niphatidae |
 | `S5` | `1` | Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one. [https://doi.org/10.1371/journal.pone.0001031](https://doi.org/10.1371/journal.pone.0001031) | 来源 | 补充论文配图 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/400682/178514](https://timetree.org/pairwise/400682/178514) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -161,8 +164,8 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
   "oz_ott": 707499,
   "oz_name": "Amphimedon queenslandica",
   "oz_note": "OneZoom 生命树叶节点 OTT 707499（leaf 809257）；叶节点无年代标注。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。[S6]",
   "earth_periods": [
     "quaternary",
     "ediacaran"
@@ -352,13 +355,19 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
       "tier": 1,
       "citation": "Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one.",
       "url": "https://doi.org/10.1371/journal.pone.0001031"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/400682/178514"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2245332/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "遗传操作工具 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。[S6]"
   ]
 }
 ```

@@ -62,6 +62,8 @@
 
 在本地 OneZoom 生命树中，叶节点 *Danio rerio*（OTT `1005914`）没有年代标注，属 `Danio` 与目 `Cypriniformes` 的 age 也均为 `None`。沿系统发育向上回溯，各主要节点的年代依次为：纲 `Actinopterygii`（OTT `773483`）位于 `382.6 Ma` 的泥盆纪，`Actinopteri`（OTT `285821`）位于 `350.1 Ma` 的石炭纪，`Teleostei`（OTT `212201`）位于 `283.3 Ma` 的二叠纪，而 `Ostariophysi`（OTT `803544`）与 `Otophysi`（OTT `285818`）分别落在 `200.5 Ma` 与 `175.5 Ma` 的侏罗纪。斑马鱼在物种层面的精确起源年代目前仍 `[待确认]`，现生个体延续至第四纪，IUCN 评级为 `LC`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Danio rerio 与 Danio kyathit 的最近共同祖先中位分化时间为 19.3 MYA，区间 15.3 - 23.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7955/242068）。[S13]
+
 ---
 
 ## 身体构造与关键表型
@@ -154,6 +156,7 @@ graph LR
 | `S10` | `1` | Liu et al. (2022), *Nature Communications*, [doi:10.1038/s41467-022-35338-7](https://doi.org/10.1038/s41467-022-35338-7)（PMID `36494371`） | 同行评议论文 | 海马 `tlx1` 氨基酸替换与无脾相关，并用斑马鱼 CRISPR 验证 |
 | `S11` | `1` | Koss M et al. (2012), *Developmental Cell*, [doi:10.1016/j.devcel.2012.02.009](https://doi.org/10.1016/j.devcel.2012.02.009)（PMID `22560297`） | 同行评议论文 | 人类 ICA 家系 `NKX2-5` 杂合错义突变；不是斑马鱼实验 |
 | `S12` | `1` | Mahony et al. (2024),（PMID `38261517`） | 同行评议论文 | 成体斑马鱼全肾髓是造血场所。本轮真源未摘 DOI，DOI `[待确认]` |
+| `S13` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7955/242068](https://timetree.org/pairwise/7955/242068) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -185,8 +188,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 1005914（leaf 846278，IUCN LC）；属 Danio（1005927）与目 Cypriniformes（1005931）age 均为 None。科 Danionidae / Cyprinidae 有名节点本轮 MISS。Actinopterygii（773483）age 382.6；Actinopteri（285821）age 350.1；Teleostei（212201）age 283.3；Ostariophysi（803544）age 200.5；Otophysi（285818）age 175.5。NCBI 科名 Danionidae；GBIF 科名 Cyprinidae。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Danio rerio 与 Danio kyathit 的最近共同祖先中位分化时间为 19.3 MYA，区间 15.3 - 23.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7955/242068）。",
+  "origin_source": "S13",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Danio rerio 与 Danio kyathit 的最近共同祖先中位分化时间为 19.3 MYA，区间 15.3 - 23.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7955/242068）。[S13]",
   "earth_periods": [
     "devonian",
     "carboniferous",
@@ -522,6 +525,12 @@ graph LR
       "tier": 1,
       "citation": "Mahony et al. (2024). PMID: 38261517. Whole kidney marrow is the site for hematopoiesis in the adult zebrafish. DOI not extracted in source notes [待确认].",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38261517/"
+    },
+    {
+      "id": "S13",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7955/242068"
     }
   ],
   "pending_notes": [

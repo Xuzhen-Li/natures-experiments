@@ -63,6 +63,8 @@
 
 这一支系的地质时代坐标锚定在 `第四纪（Quaternary）`。OneZoom 生命树收录了 *Halobacterium salinarum* 叶节点（OTT `33192`），但叶节点本身没有年代信息。盐生盐杆菌以及细菌视紫红质的精确起源时间目前仍为 `[待确认]`。现生种群生活在盐湖、盐场和盐渍食品等接近饱和的盐水里，一直延续至今。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Halobacterium salinarum 与 Haloarcula marismortui 的最近共同祖先中位分化时间为 237 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2242/2238）。[S9]
+
 ---
 
 ## 身体构造与关键表型
@@ -142,6 +144,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 2242）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2242/dataset_report) | 基因组数据库 | 参考组装 `GCF_004799605.1`（`ASM479960v1`，菌株 91-R6，`2,429,680 bp`，`2,597` 个基因，PRJNA530823） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `7357253`](https://www.gbif.org/species/7357253) | 分类与系统树数据库 | OTT `33192`（leaf `60063`）；GBIF 分类路径 Archaea > Halobacteriota > Halobacteria > Halobacteriales > Halobacteriaceae |
 | `S8` | `1` | Gonzalez O, et al. (2009). Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum. PLoS computational biology. [https://doi.org/10.1371/journal.pcbi.1000332](https://doi.org/10.1371/journal.pcbi.1000332) | 来源 | 补充论文配图 |
+| `S9` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2242/2238](https://timetree.org/pairwise/2242/2238) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -182,8 +185,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
   "oz_ott": 33192,
   "oz_name": "Halobacterium salinarum",
   "oz_note": "OneZoom 生命树叶节点 OTT 33192（leaf 60063）；叶节点无年代标注。",
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Halobacterium salinarum 与 Haloarcula marismortui 的最近共同祖先中位分化时间为 237 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2242/2238）。",
+  "origin_source": "S9",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Halobacterium salinarum 与 Haloarcula marismortui 的最近共同祖先中位分化时间为 237 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2242/2238）。[S9]",
   "earth_periods": [
     "quaternary"
   ],
@@ -443,6 +446,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
       "tier": 1,
       "citation": "Gonzalez O, et al. (2009). Systems analysis of bioenergetics and growth of the extreme halophile Halobacterium salinarum. PLoS computational biology.",
       "url": "https://doi.org/10.1371/journal.pcbi.1000332"
+    },
+    {
+      "id": "S9",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2242/2238"
     }
   ],
   "pending_notes": [

@@ -55,6 +55,8 @@
 
 这一支系的演化时间坐标跨越 `古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，鸟纲（`Aves`，OTT `81461`）的节点年代估计为 **113.25 Ma**（早白垩世），蜂鸟科（`Trochilidae`，OTT `810751`）的冠群节点则估计为 **25.99 Ma**（晚渐新世）。安氏蜂鸟自身的精确物种级分化年代仍 `[待确认]`，但蜂鸟祖先的 `FBP2` 丢失与 `T1R1–T1R3` 甜味受体改造均发生在蜂鸟科与雨燕分道扬镳之后、悬停飞行及食蜜辐射确立的早期阶段，时间大约落在古近纪晚期至新近纪早期。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -131,6 +133,7 @@ graph LR
 | `S4` | `1` | Toda et al. (2021), *Science*, [doi:10.1126/science.abf6505](https://doi.org/10.1126/science.abf6505)（PMID `34244416`） | 同行评议论文 | 鸣禽与蜂鸟独立改造 `T1R1–T1R3` 的鸟类感官趋同演化 |
 | `S5` | `1` | [NCBI Datasets v2 Genome API（TaxID 9244）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9244/dataset_report) | 基因组数据库 | VGP 染色体级参考组装 `GCA_003957555.2`（`bCalAnn1_v1.p`，`1.06 Gb`，`33` 条染色体，Scaffold N50 `74.08 Mb`） |
 | `S6` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2476674`](https://www.gbif.org/species/2476674) | 分类与系统树数据库 | OTT `810756`（leaf `891559`，IUCN `LC`）；`Trochilidae` `810751`（`25.99 Ma`）；`Aves` `81461`（`113.25 Ma`） |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/9244/371909](https://timetree.org/pairwise/9244/371909) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -163,7 +166,7 @@ graph LR
   "origin_ma": 25.99,
   "origin_kind": "clade_oz",
   "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。[S7]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -437,11 +440,17 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 891559, OTT 810756, IUCN LC; Trochilidae node 810751 age 25.99 Ma; Aves node 81461 age 113.25 Ma) & GBIF Backbone usageKey 2476674.",
       "url": "https://www.gbif.org/species/2476674"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/9244/371909"
     }
   ],
   "pending_notes": [
     "安氏蜂鸟野生最大寿命与平均世代时间定量值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。[S7]"
   ]
 }
 ```
