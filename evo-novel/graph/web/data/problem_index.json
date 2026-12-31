@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T16:35:36Z",
+  "generated_at": "2026-12-31T16:47:11Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -12,18 +12,22 @@
       "species_slugs": [
         "turritopsis-dohrnii",
         "xenopus-tropicalis",
+        "ambystoma-mexicanum",
         "nematostella-vectensis",
+        "hydra-vulgaris",
         "mnemiopsis-leidyi",
         "dugesia-japonica"
       ],
       "species_otts": [
         566397,
         940184,
+        984726,
         938118,
+        111442,
         161877,
         101220
       ],
-      "count": 5
+      "count": 7
     },
     {
       "id": "cancer_resistance",
@@ -90,6 +94,7 @@
         "neoceratodus-forsteri",
         "apis-mellifera",
         "ramazzottius-varieornatus",
+        "hydra-vulgaris",
         "caenorhabditis-elegans",
         "ginkgo-biloba"
       ],
@@ -100,10 +105,11 @@
         773500,
         461645,
         320817,
+        111442,
         395048,
         994084
       ],
-      "count": 8
+      "count": 9
     },
     {
       "id": "dormancy",
@@ -165,6 +171,7 @@
         "phyllobates-terribilis",
         "ophioglossum-reticulatum",
         "daphnia-pulex",
+        "ambystoma-mexicanum",
         "tetrahymena-thermophila",
         "ginkgo-biloba",
         "trypanosoma-brucei"
@@ -174,11 +181,12 @@
         451900,
         901720,
         59086,
+        984726,
         180195,
         994084,
         494245
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "genome_reduction",
@@ -289,17 +297,27 @@
         "riftia-pachyptila",
         "sapria-himalayana",
         "elysia-chlorotica",
+        "exaiptasia-diaphana",
+        "euprymna-scolopes",
+        "aliivibrio-fischeri",
         "paulinella-chromatophora",
+        "medicago-truncatula",
+        "azolla-filiculoides",
         "salpingoeca-rosetta"
       ],
       "species_otts": [
         954033,
         1053599,
         388568,
+        135923,
+        528814,
+        79581,
         247676,
+        1060499,
+        58528,
         1002450
       ],
-      "count": 5
+      "count": 10
     },
     {
       "id": "terrestrialization",
@@ -309,16 +327,20 @@
       "species_slugs": [
         "neoceratodus-forsteri",
         "avicennia-marina",
+        "latimeria-chalumnae",
         "physcomitrium-patens",
-        "marchantia-polymorpha"
+        "marchantia-polymorpha",
+        "selaginella-moellendorffii"
       ],
       "species_otts": [
         773500,
         77591,
+        773491,
         821359,
-        56596
+        56596,
+        799880
       ],
-      "count": 4
+      "count": 6
     },
     {
       "id": "secondary_metabolism",
@@ -328,14 +350,18 @@
       "species_slugs": [
         "amanita-phalloides",
         "phyllobates-terribilis",
+        "streptomyces-coelicolor",
+        "selaginella-moellendorffii",
         "dictyostelium-discoideum"
       ],
       "species_otts": [
         545199,
         451900,
+        102276,
+        799880,
         160850
       ],
-      "count": 3
+      "count": 5
     },
     {
       "id": "sensory_extreme",
@@ -451,8 +477,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 58,
-    "emerging_model": 9,
+    "classic_solved": 66,
+    "emerging_model": 11,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

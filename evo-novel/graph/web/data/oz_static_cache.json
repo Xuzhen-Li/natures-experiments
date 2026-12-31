@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T16:35:36Z",
+  "generated_at": "2026-12-31T16:47:11Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2679,6 +2679,66 @@
           "pinpoint": "@=201128",
           "ozid": -80371,
           "ott": 201128
+        }
+      ]
+    },
+    "135923": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=135923",
+          "ozid": -825180,
+          "ott": 135923
+        }
+      ]
+    },
+    "528814": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=528814",
+          "ozid": -974567,
+          "ott": 528814
+        }
+      ]
+    },
+    "79581": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=79581",
+          "ozid": -53916,
+          "ott": 79581
+        }
+      ]
+    },
+    "102276": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=102276",
+          "ozid": -25791,
+          "ott": 102276
+        }
+      ]
+    },
+    "799880": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=799880",
+          "ozid": -158630,
+          "ott": 799880
+        }
+      ]
+    },
+    "1060499": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1060499",
+          "ozid": -383909,
+          "ott": 1060499
         }
       ]
     }
@@ -7387,6 +7447,54 @@
       "Emiliania huxleyi",
       null,
       500
+    ],
+    "825180": [
+      825180,
+      135923,
+      78194.68,
+      "Exaiptasia pallida",
+      null,
+      2000
+    ],
+    "974567": [
+      974567,
+      528814,
+      113404.45,
+      "Euprymna scolopes",
+      null,
+      2000
+    ],
+    "53916": [
+      53916,
+      79581,
+      25647.89,
+      "Aliivibrio fischeri",
+      null,
+      500
+    ],
+    "25791": [
+      25791,
+      102276,
+      30377.19,
+      "Streptomyces coelicolor",
+      null,
+      500
+    ],
+    "158630": [
+      158630,
+      799880,
+      70004.04,
+      "Selaginella moellendorffii",
+      null,
+      2000
+    ],
+    "383909": [
+      383909,
+      1060499,
+      62695.84,
+      "Medicago truncatula",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -10917,6 +11025,42 @@
       "id": 80371,
       "ozid": -80371,
       "name": "Plasmodium falciparum"
+    },
+    "135923": {
+      "table": "leaf",
+      "id": 825180,
+      "ozid": -825180,
+      "name": "Exaiptasia pallida"
+    },
+    "528814": {
+      "table": "leaf",
+      "id": 974567,
+      "ozid": -974567,
+      "name": "Euprymna scolopes"
+    },
+    "79581": {
+      "table": "leaf",
+      "id": 53916,
+      "ozid": -53916,
+      "name": "Aliivibrio fischeri"
+    },
+    "102276": {
+      "table": "leaf",
+      "id": 25791,
+      "ozid": -25791,
+      "name": "Streptomyces coelicolor"
+    },
+    "799880": {
+      "table": "leaf",
+      "id": 158630,
+      "ozid": -158630,
+      "name": "Selaginella moellendorffii"
+    },
+    "1060499": {
+      "table": "leaf",
+      "id": 383909,
+      "ozid": -383909,
+      "name": "Medicago truncatula"
     }
   },
   "vernacular_by_ott": [
@@ -13371,6 +13515,18 @@
     [
       756477,
       "E. coli"
+    ],
+    [
+      135923,
+      "pale anemone"
+    ],
+    [
+      528814,
+      "Bobtail squid"
+    ],
+    [
+      1060499,
+      "Strong-spined Medick"
     ]
   ],
   "vernacular_by_name": [],
@@ -17540,6 +17696,18 @@
       27702327,
       99,
       25000
+    ],
+    [
+      528814,
+      31924376,
+      99,
+      25000
+    ],
+    [
+      1060499,
+      1387941,
+      99,
+      25000
     ]
   ],
   "reservations": [
@@ -18115,6 +18283,20 @@
       "by",
       "The Reitzel Lab",
       "UNC Charlotte, USA",
+      null
+    ],
+    [
+      528814,
+      "by",
+      "Katelyn Pyper and Joshua Jacob",
+      "",
+      null
+    ],
+    [
+      79581,
+      "for",
+      "Federico Tortorella suka",
+      "",
       null
     ]
   ],

@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-69%20科%2069%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-79%20科%2079%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 39 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 13 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 3 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 4 科、古菌界 `Archaea` 2 科、`Chromista` 5 科和 `Protozoa` 3 科，共 69 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 44 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 16 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 3 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 6 科、古菌界 `Archaea` 2 科、`Chromista` 5 科和 `Protozoa` 3 科，共 79 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 69 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 79 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（69 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（79 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -578,6 +578,76 @@
       <p>生命树定位使用菌株 K-12 W3110。</p>
       <p><a href="species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Enterobacteriaceae/Escherichia/Escherichia_coli/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=escherichia-coli">在生命树中定位 ↗</a></p>
     </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Streptomyces_coelicolor.jpg/960px-Streptomyces_coelicolor.jpg" alt="天蓝色链霉菌 Streptomyces coelicolor" width="100%" />
+      <p><strong>天蓝色链霉菌 <em>Streptomyces coelicolor</em></strong> · <code>放线菌纲 · 链霉菌科</code> · <code>已解经典</code></p>
+      <p>线性染色体上有超过 20 个次生代谢基因簇。</p>
+      <p><a href="species/Bacteria/Actinobacteriota/Actinomycetia/Streptomycetales/Streptomycetaceae/Streptomyces/Streptomyces_coelicolor/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=streptomyces-coelicolor">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Ambystoma_mexicanum_at_Vancouver_Aquarium.jpg/960px-Ambystoma_mexicanum_at_Vancouver_Aquarium.jpg" alt="墨西哥钝口螈 Ambystoma mexicanum" width="100%" />
+      <p><strong>墨西哥钝口螈 <em>Ambystoma mexicanum</em></strong> · <code>两栖纲 · 钝口螈科</code> · <code>已解经典</code></p>
+      <p>能够再生肢体，基因组约 32 Gb。</p>
+      <p><a href="species/Animalia/Chordata/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma_mexicanum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ambystoma-mexicanum">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hydra_vulgaris.jpg/960px-Hydra_vulgaris.jpg" alt="普通水螅 Hydra vulgaris" width="100%" />
+      <p><strong>普通水螅 <em>Hydra vulgaris</em></strong> · <code>水螅纲 · 水螅科</code> · <code>已解经典</code></p>
+      <p>四年观察中死亡率保持很低。</p>
+      <p><a href="species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hydra-vulgaris">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Aliivibrio_fischeri.jpg/960px-Aliivibrio_fischeri.jpg" alt="费氏弧菌 Aliivibrio fischeri" width="100%" />
+      <p><strong>费氏弧菌 <em>Aliivibrio fischeri</em></strong> · <code>变形菌门 · 弧菌科</code> · <code>已解经典</code></p>
+      <p>夏威夷短尾乌贼发光器的共生细菌。</p>
+      <p><a href="species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aliivibrio-fischeri">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Medicago_truncatula_Enfoque_2010-3-29_DehesaBoyalPuertollano.jpg/960px-Medicago_truncatula_Enfoque_2010-3-29_DehesaBoyalPuertollano.jpg" alt="蒺藜苜蓿 Medicago truncatula" width="100%" />
+      <p><strong>蒺藜苜蓿 <em>Medicago truncatula</em></strong> · <code>双子叶植物纲 · 豆科</code> · <code>已解经典</code></p>
+      <p>在根瘤中与根瘤菌内共生固氮。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Medicago/Medicago_truncatula/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=medicago-truncatula">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Selaginella_moellendorffii_Hieron._%28AM_AK363570-3%29.jpg/960px-Selaginella_moellendorffii_Hieron._%28AM_AK363570-3%29.jpg" alt="江南卷柏 Selaginella moellendorffii" width="100%" />
+      <p><strong>江南卷柏 <em>Selaginella moellendorffii</em></strong> · <code>石松纲 · 卷柏科</code> · <code>已解经典</code></p>
+      <p>第一个被报道基因组的非种子维管植物。</p>
+      <p><a href="species/Plantae/Tracheophyta/Lycopodiopsida/Selaginellales/Selaginellaceae/Selaginella/Selaginella_moellendorffii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=selaginella-moellendorffii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Exaiptasia_diaphana_-_Cricket_Raspet_-_590748473.jpeg/960px-Exaiptasia_diaphana_-_Cricket_Raspet_-_590748473.jpeg" alt="透明艾普塔海葵 Exaiptasia diaphana" width="100%" />
+      <p><strong>透明艾普塔海葵 <em>Exaiptasia diaphana</em></strong> · <code>珊瑚纲 · 艾普塔海葵科</code> · <code>新兴模型</code></p>
+      <p>研究珊瑚与虫黄藻内共生的海葵模型。</p>
+      <p><a href="species/Animalia/Cnidaria/Anthozoa/Actiniaria/Aiptasiidae/Exaiptasia/Exaiptasia_diaphana/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=exaiptasia-diaphana">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Euprymna_scolopes.jpg/960px-Euprymna_scolopes.jpg" alt="夏威夷短尾乌贼 Euprymna scolopes" width="100%" />
+      <p><strong>夏威夷短尾乌贼 <em>Euprymna scolopes</em></strong> · <code>头足纲 · 耳乌贼科</code> · <code>已解经典</code></p>
+      <p>孵化时尚未被费氏弧菌定殖。</p>
+      <p><a href="species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiolidae/Euprymna/Euprymna_scolopes/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=euprymna-scolopes">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Azolla_filiculoides_111586158.jpg/960px-Azolla_filiculoides_111586158.jpg" alt="细叶满江红 Azolla filiculoides" width="100%" />
+      <p><strong>细叶满江红 <em>Azolla filiculoides</em></strong> · <code>蕨纲 · 槐叶蘋科</code> · <code>新兴模型</code></p>
+      <p>茎尖含有共生蓝细菌 Nostoc azollae。</p>
+      <p><a href="species/Plantae/Tracheophyta/Polypodiopsida/Salviniales/Salviniaceae/Azolla/Azolla_filiculoides/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=azolla-filiculoides">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Latimeria_chalumnae_Harvard.jpg/960px-Latimeria_chalumnae_Harvard.jpg" alt="西印度洋矛尾鱼 Latimeria chalumnae" width="100%" />
+      <p><strong>西印度洋矛尾鱼 <em>Latimeria chalumnae</em></strong> · <code>腔棘鱼纲 · 矛尾鱼科</code> · <code>已解经典</code></p>
+      <p>基因组分析认为肺鱼才是四足动物最近的现生亲戚。</p>
+      <p><a href="species/Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=latimeria-chalumnae">在生命树中定位 ↗</a></p>
+    </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
@@ -738,7 +808,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 50 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
+本页展示的 70 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -802,3 +872,13 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 嗜酸热硫化叶菌 *Sulfolobus acidocaldarius* | Ag.archaea | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:MW001-good 022-new.jpg](https://commons.wikimedia.org/wiki/File:MW001-good_022-new.jpg) |
 | 黄色粘球菌 *Myxococcus xanthus* | Ronald Garcia | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Myxococcus-xanthus-schwarm.jpg](https://commons.wikimedia.org/wiki/File:Myxococcus-xanthus-schwarm.jpg) |
 | 大肠杆菌 *Escherichia coli* | CDC | Public domain | [File:Escherichia coli (MCC).jpg](https://commons.wikimedia.org/wiki/File:Escherichia_coli_(MCC).jpg) |
+| 天蓝色链霉菌 *Streptomyces coelicolor* | LunMa4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Streptomyces coelicolor.jpg](https://commons.wikimedia.org/wiki/File:Streptomyces_coelicolor.jpg) |
+| 墨西哥钝口螈 *Ambystoma mexicanum* | ZeWrestler | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Ambystoma mexicanum at Vancouver Aquarium.jpg](https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_at_Vancouver_Aquarium.jpg) |
+| 普通水螅 *Hydra vulgaris* | Samantha Makrocka | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Hydra vulgaris.jpg](https://commons.wikimedia.org/wiki/File:Hydra_vulgaris.jpg) |
+| 费氏弧菌 *Aliivibrio fischeri* | nicholas | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Aliivibrio fischeri.jpg](https://commons.wikimedia.org/wiki/File:Aliivibrio_fischeri.jpg) |
+| 蒺藜苜蓿 *Medicago truncatula* | Javier martin | Public domain | [File:Medicago truncatula Enfoque 2010-3-29 DehesaBoyalPuertollano.jpg](https://commons.wikimedia.org/wiki/File:Medicago_truncatula_Enfoque_2010-3-29_DehesaBoyalPuertollano.jpg) |
+| 江南卷柏 *Selaginella moellendorffii* | P. J. de Lange | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Selaginella moellendorffii Hieron. (AM AK363570-3).jpg](<https://commons.wikimedia.org/wiki/File:Selaginella_moellendorffii_Hieron._(AM_AK363570-3).jpg>) |
+| 透明艾普塔海葵 *Exaiptasia diaphana* | Cricket Raspet | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Exaiptasia diaphana - Cricket Raspet - 590748473.jpeg](https://commons.wikimedia.org/wiki/File:Exaiptasia_diaphana_-_Cricket_Raspet_-_590748473.jpeg) |
+| 夏威夷短尾乌贼 *Euprymna scolopes* | R. L. Hudson | Public domain | [File:Euprymna scolopes.jpg](https://commons.wikimedia.org/wiki/File:Euprymna_scolopes.jpg) |
+| 细叶满江红 *Azolla filiculoides* | Yi-fan翊凡 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Azolla filiculoides 111586158.jpg](https://commons.wikimedia.org/wiki/File:Azolla_filiculoides_111586158.jpg) |
+| 西印度洋矛尾鱼 *Latimeria chalumnae* | David Starner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Latimeria chalumnae Harvard.jpg](https://commons.wikimedia.org/wiki/File:Latimeria_chalumnae_Harvard.jpg) |

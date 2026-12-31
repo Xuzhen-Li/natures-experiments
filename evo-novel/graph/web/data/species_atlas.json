@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T16:35:36Z",
+  "generated_at": "2026-12-31T16:47:11Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 69,
+  "species_count": 79,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -14353,6 +14353,217 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "ambystoma-mexicanum",
+      "sci_name": "Ambystoma mexicanum",
+      "display_species": "Ambystoma mexicanum",
+      "common_zh": "墨西哥钝口螈",
+      "common_en": "Ambystoma mexicanum",
+      "kingdom_or_clade": "Animalia / Chordata / Amphibia / Caudata / Ambystomatidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 8296,
+      "oz_ott": 984726,
+      "oz_name": "Ambystoma mexicanum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 984726（ozid -876984）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水有尾两栖动物",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "能够再生肢体，基因组约 32 Gb",
+      "documentary_story": "墨西哥钝口螈是研究再生、演化和发育的模型。2021 年的研究报道了染色体级别的组装，基因组约 32 Gb，并讨论肢体再生时的基因调控如何在这样大的基因组中发生。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `984726`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ambystoma-mexicanum-trait",
+          "name_zh": "能够再生肢体，基因组约 32 Gb",
+          "name_en": "Ambystoma mexicanum",
+          "description_zh": "染色体级别组装对应约 32 Gb 的基因组。该种是研究成功再生的主要模型。背腹方向介导的 Shh 诱导被报道为肢体再生所必需。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration",
+            "genome_expansion"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "有尾两栖动物，能够再生肢体。基因组约 32 Gb。[S1]",
+        "physiology_zh": "染色体级别组装对应约 32 Gb 的基因组。该种是研究成功再生的主要模型。背腹方向介导的 Shh 诱导被报道为肢体再生所必需。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_040938575.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 29117848270,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级别为 Chromosome，总长 29,117,848,270 bp，21 条染色体。[S3] 2021 年论文写的基因组是 32 Gb。[S1] 两个数字口径不同，不能互相替换。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "21",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级别为 Chromosome，总长 29,117,848,270 bp，21 条染色体。[S3] 2021 年论文写的基因组是 32 Gb。[S1] 两个数字口径不同，不能互相替换。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8296/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Xenopus tropicalis",
+          "common_zh": "热带爪蟾",
+          "oz_ott": 940184,
+          "oz_name": "Xenopus tropicalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为两栖动物，但属于无尾目。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为两栖动物，但属于无尾目。",
+          "why_close_zh": "同为两栖动物，但属于无尾目。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种再生能力很强的动物，但不是脊椎动物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种再生能力很强的动物，但不是脊椎动物。",
+          "independence_zh": "另一种再生能力很强的动物，但不是脊椎动物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "ambystoma-mexicanum-solved",
+          "title_zh": "肢体再生，以及很大的基因组",
+          "genes_or_pathways": [],
+          "summary_zh": "染色体级别组装对应约 32 Gb 的基因组。该种是研究成功再生的主要模型。背腹方向介导的 Shh 诱导被报道为肢体再生所必需。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.2017176118",
+          "source_id": "S1",
+          "verbatim_quote": "The axolotl serves as a primary model for studying successful regeneration."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "ambystoma-mexicanum-open",
+          "question_zh": "[推测] 巨大基因组中的调控区域怎样在截肢后被迅速重新调用，2021 年论文把这一点作为仍待解释的问题。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 940184,
+          "convergent_ott": 101220,
+          "problem_tags": [
+            "regeneration",
+            "genome_expansion"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration",
+        "genome_expansion"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Schloissnig S, Kawaguchi A, Nowoshilow S, et al. (2021). The giant axolotl genome uncovers the evolution, scaling, and transcriptional control of complex gene loci. PNAS.",
+          "url": "https://doi.org/10.1073/pnas.2017176118"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Yamamoto S, Furukawa S, Ohashi A, et al. (2026). Dorsoventral-mediated Shh induction is required for axolotl limb regeneration. eLife.",
+          "url": "https://doi.org/10.7554/elife.106917"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 8296",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8296/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2431950",
+          "url": "https://www.gbif.org/species/2431950"
+        }
+      ],
+      "pending_notes": [
+        "墨西哥钝口螈 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "NCBI 参考组装 29,117,848,270 bp 与论文 32 Gb 的差异原因 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Chordata/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma_mexicanum/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Amphibia",
+        "Caudata",
+        "Ambystomatidae",
+        "Ambystoma",
+        "Ambystoma_mexicanum"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma_mexicanum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "ciona-intestinalis",
       "sci_name": "Ciona intestinalis",
       "display_species": "Ciona intestinalis",
@@ -14567,6 +14778,422 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "latimeria-chalumnae",
+      "sci_name": "Latimeria chalumnae",
+      "display_species": "Latimeria chalumnae",
+      "common_zh": "西印度洋矛尾鱼",
+      "common_en": "Latimeria chalumnae",
+      "kingdom_or_clade": "Animalia / Chordata / Coelacanthi / Coelacanthiformes / Latimeriidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7897,
+      "oz_ott": 773491,
+      "oz_name": "Latimeria chalumnae",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 773491（ozid -876628）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "西印度洋深水",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "现生矛尾鱼与古代近亲形态相似；基因组分析认为肺鱼而不是矛尾鱼才是四足动物最近的现生亲戚",
+      "documentary_story": "西印度洋矛尾鱼是现生的肉鳍鱼。2013 年的基因组分析认为，肺鱼而不是矛尾鱼是四足动物最近的现生亲戚，并比较了脊椎动物适应陆地过程中的基因和调控元件变化。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `773491`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "latimeria-chalumnae-trait",
+          "name_zh": "现生矛尾鱼与古代近亲形态相似；基因组分析认为肺鱼而不是矛尾鱼才是四足动物最近的现",
+          "name_en": "Latimeria chalumnae",
+          "description_zh": "系统基因组分析认为肺鱼而不是矛尾鱼是四足动物最近的现生亲戚。矛尾鱼蛋白编码基因的演化比四足动物慢。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "肉鳍鱼，具有肉质鳍。现生个体与古代近亲形态相似。[S1]",
+        "physiology_zh": "系统基因组分析认为肺鱼而不是矛尾鱼是四足动物最近的现生亲戚。矛尾鱼蛋白编码基因的演化比四足动物慢。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_037176945.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2947609019,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级别为 Chromosome，总长 2,947,609,019 bp，30 条染色体。[S2] 2013 年论文摘要没有给出基因组总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "30",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级别为 Chromosome，总长 2,947,609,019 bp，30 条染色体。[S2] 2013 年论文摘要没有给出基因组总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7897/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Neoceratodus forsteri",
+          "common_zh": "澳洲肺鱼",
+          "oz_ott": 773500,
+          "oz_name": "Neoceratodus forsteri",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "基因组分析认为肺鱼是四足动物最近的现生亲戚。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "基因组分析认为肺鱼是四足动物最近的现生亲戚。",
+          "why_close_zh": "基因组分析认为肺鱼是四足动物最近的现生亲戚。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Danio rerio",
+          "common_zh": "斑马鱼",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "辐鳍鱼，不是肉鳍鱼。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "辐鳍鱼，不是肉鳍鱼。",
+          "independence_zh": "辐鳍鱼，不是肉鳍鱼。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "latimeria-chalumnae-solved",
+          "title_zh": "肉鳍鱼，以及四足动物的现生亲戚",
+          "genes_or_pathways": [],
+          "summary_zh": "系统基因组分析认为肺鱼而不是矛尾鱼是四足动物最近的现生亲戚。矛尾鱼蛋白编码基因的演化比四足动物慢。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature12027",
+          "source_id": "S1",
+          "verbatim_quote": "Through a phylogenomic analysis, we conclude that the lungfish, and not the coelacanth, is the closest living relative of tetrapods."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "latimeria-chalumnae-open",
+          "question_zh": "[推测] 蛋白编码基因演化较慢，与形态相似之间是什么关系，2013 年论文没有把这一点写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 773500,
+          "convergent_ott": 1005914,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Amemiya CT, Alföldi J, Lee AP, et al. (2013). The African coelacanth genome provides insights into tetrapod evolution. Nature.",
+          "url": "https://doi.org/10.1038/nature12027"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lauridsen H, Pedersen M, Ringgaard S, et al. (2022). Buoyancy and hydrostatic balance in a West Indian Ocean coelacanth Latimeria chalumnae. BMC Biology.",
+          "url": "https://doi.org/10.1186/s12915-022-01354-8"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7897",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7897/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2441273",
+          "url": "https://www.gbif.org/species/2441273"
+        }
+      ],
+      "pending_notes": [
+        "西印度洋矛尾鱼 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "2013 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Coelacanthi",
+        "Coelacanthiformes",
+        "Latimeriidae",
+        "Latimeria",
+        "Latimeria_chalumnae"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "exaiptasia-diaphana",
+      "sci_name": "Exaiptasia diaphana",
+      "display_species": "Exaiptasia diaphana",
+      "common_zh": "透明艾普塔海葵",
+      "common_en": "Exaiptasia diaphana",
+      "kingdom_or_clade": "Animalia / Cnidaria / Anthozoa / Actiniaria / Aiptasiidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 2652724,
+      "oz_ott": 135923,
+      "oz_name": "Exaiptasia pallida",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 135923 的名称是 Exaiptasia pallida。GBIF 将 Aiptasia pallida 和 Exaiptasia pallida 作为 Exaiptasia diaphana 的异名。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海水中的海葵",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "研究珊瑚与虫黄藻内共生的实验室海葵模型",
+      "documentary_story": "透明艾普塔海葵是研究珊瑚共生的实验室模型。2015 年的基因组论文写道，珊瑚礁依赖刺胞动物宿主与细胞内光合甲藻的功能性共生，而这种海葵便于在实验室研究这些机制。",
+      "earth_context": "OneZoom 生命树收录节点 OTT `135923`，名称是 Exaiptasia pallida，不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "exaiptasia-diaphana-trait",
+          "name_zh": "研究珊瑚与虫黄藻内共生的实验室海葵模型",
+          "name_en": "Exaiptasia diaphana",
+          "description_zh": "Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分析指出基因组重排、分类群限制性基因，以及宿主对藻类来源营养的依赖。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型海葵。可作为研究刺胞动物与光合甲藻内共生的实验室模型。[S1]",
+        "physiology_zh": "Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分析指出基因组重排、分类群限制性基因，以及宿主对藻类来源营养的依赖。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_001417965.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 256132296,
+          "unit": "bp",
+          "note": "NCBI Datasets 对 Exaiptasia diaphana（TaxID 2652724）的参考基因组记录为 `GCF_001417965.1`，组装级别为 Scaffold，总长 256,132,296 bp，组装名 Aiptasia genome 1.1。[S3]",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对 Exaiptasia diaphana（TaxID 2652724）的参考基因组记录为 `GCF_001417965.1`，组装级别为 Scaffold，总长 256,132,296 bp，组装名 Aiptasia genome 1.1。[S3]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2652724/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Nematostella vectensis",
+          "common_zh": "星状海葵",
+          "oz_ott": 938118,
+          "oz_name": "Nematostella vectensis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为海葵目，但不是以虫黄藻共生为主要模型的种类。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为海葵目，但不是以虫黄藻共生为主要模型的种类。",
+          "why_close_zh": "同为海葵目，但不是以虫黄藻共生为主要模型的种类。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Elysia chlorotica",
+          "common_zh": "绿叶海天牛",
+          "oz_ott": 388568,
+          "oz_name": "Elysia chlorotica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种保留藻类光合能力的动物，但不是刺胞动物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种保留藻类光合能力的动物，但不是刺胞动物。",
+          "independence_zh": "另一种保留藻类光合能力的动物，但不是刺胞动物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "exaiptasia-diaphana-solved",
+          "title_zh": "珊瑚共生的海葵模型",
+          "genes_or_pathways": [],
+          "summary_zh": "Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分析指出基因组重排、分类群限制性基因，以及宿主对藻类来源营养的依赖。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1513318112",
+          "source_id": "S1",
+          "verbatim_quote": "The small sea anemone Aiptasia provides a tractable laboratory model for investigating these mechanisms."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "exaiptasia-diaphana-open",
+          "question_zh": "[推测] 这些基因组特征怎样决定共生的建立和维持，2015 年论文把它们写成可能相关，而不是已经确定的因果。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 938118,
+          "convergent_ott": 388568,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Baumgarten S, Simakov O, Esherick LY, et al. (2015). The genome of Aiptasia, a sea anemone model for coral symbiosis. PNAS.",
+          "url": "https://doi.org/10.1073/pnas.1513318112"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Dörr M, Sharaf A, Colin L, et al. (2026). The genome of the coral model sea anemone Exaiptasia diaphana (Aiptasia) strain F003. GigaByte.",
+          "url": "https://doi.org/10.46471/gigabyte.188"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2652724",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2652724/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 10638056",
+          "url": "https://www.gbif.org/species/10638056"
+        }
+      ],
+      "pending_notes": [
+        "透明艾普塔海葵 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Cnidaria/Anthozoa/Actiniaria/Aiptasiidae/Exaiptasia/Exaiptasia_diaphana/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Anthozoa",
+        "Actiniaria",
+        "Aiptasiidae",
+        "Exaiptasia",
+        "Exaiptasia_diaphana"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Anthozoa/Actiniaria/Aiptasiidae/Exaiptasia/Exaiptasia_diaphana/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "nematostella-vectensis",
       "sci_name": "Nematostella vectensis",
       "display_species": "Nematostella vectensis",
@@ -14778,6 +15405,218 @@
         "Nematostella_vectensis"
       ],
       "github_doc_path": "species/Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/Nematostella_vectensis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "hydra-vulgaris",
+      "sci_name": "Hydra vulgaris",
+      "display_species": "Hydra vulgaris",
+      "common_zh": "普通水螅",
+      "common_en": "Hydra vulgaris",
+      "kingdom_or_clade": "Animalia / Cnidaria / Hydrozoa / Anthoathecata / Hydridae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6085,
+      "oz_ott": 111442,
+      "oz_name": "Hydra vulgaris",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 111442（ozid -816596）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "四年观察中死亡率保持很低，繁殖率也没有明显下降；足部再生能力在水螅属内并不相同",
+      "documentary_story": "水螅是刺胞动物中的淡水单体动物。1998 年的研究分析了三个水螅群体四年的死亡率和繁殖率，没有找到衰老的证据。2025 年的比较研究显示，水螅属内多数物种能稳健地全身再生，但 Oligactis 支系的足部再生明显减弱。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `111442`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "hydra-vulgaris-trait",
+          "name_zh": "四年观察中死亡率保持很低，繁殖率也没有明显下降；足部再生能力在水螅属内并不相同",
+          "name_en": "Hydra vulgaris",
+          "description_zh": "四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration",
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "淡水单体刺胞动物，身体有触手和足部。足部再生能力在水螅属的不同物种之间不同。[S2]",
+        "physiology_zh": "四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_037890685.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 834212037,
+          "unit": "bp",
+          "note": "NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`，组装级别为 Complete Genome，总长 834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录中的分类编号为 6087。另有组装 HydraT2T_AEP，总长 911,675,201 bp。本页不把两条组装合并。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "15",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`，组装级别为 Complete Genome，总长 834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录中的分类编号为 6087。另有组装 HydraT2T_AEP，总长 911,675,201 bp。本页不把两条组装合并。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Turritopsis dohrnii",
+          "common_zh": "灯塔水母",
+          "oz_ott": 566397,
+          "oz_name": "Turritopsis dohrnii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为水螅纲，并以生活史逆转为特点。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为水螅纲，并以生活史逆转为特点。",
+          "why_close_zh": "同为水螅纲，并以生活史逆转为特点。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Nematostella vectensis",
+          "common_zh": "星状海葵",
+          "oz_ott": 938118,
+          "oz_name": "Nematostella vectensis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为刺胞动物，但属于珊瑚纲。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "同为刺胞动物，但属于珊瑚纲。",
+          "independence_zh": "同为刺胞动物，但属于珊瑚纲。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "hydra-vulgaris-solved",
+          "title_zh": "很少衰老的迹象，以及并不相同的足部再生",
+          "genes_or_pathways": [],
+          "summary_zh": "四年观察没有找到水螅衰老的证据。水螅属内多数物种能稳健地全身再生，Oligactis 支系的足部再生明显减弱。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1016/s0531-5565(97)00113-7",
+          "source_id": "S1",
+          "verbatim_quote": "The results provide no evidence for aging in hydra: mortality rates have remained extremely low and there are no apparent signs of decline in reproductive rates."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "hydra-vulgaris-open",
+          "question_zh": "[推测] 不断更新组织怎样使死亡率长期保持很低，1998 年论文没有给出分子机制。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 566397,
+          "convergent_ott": 938118,
+          "problem_tags": [
+            "regeneration",
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration",
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Martínez DE (1998). Mortality patterns suggest lack of senescence in hydra. Experimental Gerontology.",
+          "url": "https://doi.org/10.1016/s0531-5565(97)00113-7"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Campos SE, Naziri S, Crane J, et al. (2025). Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra. Nature Communications.",
+          "url": "https://doi.org/10.1038/s41467-025-66299-2"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6085",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5185782",
+          "url": "https://www.gbif.org/species/5185782"
+        }
+      ],
+      "pending_notes": [
+        "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
+        "普通水螅 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Hydrozoa",
+        "Anthoathecata",
+        "Hydridae",
+        "Hydra",
+        "Hydra_vulgaris"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -15011,6 +15850,213 @@
         "Mnemiopsis_leidyi"
       ],
       "github_doc_path": "species/Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "euprymna-scolopes",
+      "sci_name": "Euprymna scolopes",
+      "display_species": "Euprymna scolopes",
+      "common_zh": "夏威夷短尾乌贼",
+      "common_en": "Euprymna scolopes",
+      "kingdom_or_clade": "Animalia / Mollusca / Cephalopoda / Sepiida / Sepiolidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6613,
+      "oz_ott": 528814,
+      "oz_name": "Euprymna scolopes",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 528814（ozid -974567）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "夏威夷沿岸海水",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "孵化时尚未被定殖，随后与发光细菌费氏弧菌建立发光器共生",
+      "documentary_story": "夏威夷短尾乌贼与发光细菌费氏弧菌的共生，是研究动物—细菌共生如何建立的模型。幼体从卵中孵出时尚未被定殖。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `528814`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "euprymna-scolopes-trait",
+          "name_zh": "孵化时尚未被定殖，随后与发光细菌费氏弧菌建立发光器共生",
+          "name_en": "Euprymna scolopes",
+          "description_zh": "幼体孵化时尚未被定殖，随后可与费氏弧菌建立共生。这一系统用于研究动物—细菌共生的起始。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型乌贼，具有发光器。发光器可被费氏弧菌定殖。[S1]",
+        "physiology_zh": "幼体孵化时尚未被定殖，随后可与费氏弧菌建立共生。这一系统用于研究动物—细菌共生的起始。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_053919585.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 5899119343,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级别为 Chromosome，总长 5,899,119,343 bp，46 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "chromosome_number": "46",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_053919585.1`，组装级别为 Chromosome，总长 5,899,119,343 bp，46 条染色体。[S3]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6613/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Octopus bimaculoides",
+          "common_zh": "加州双斑蛸",
+          "oz_ott": 609510,
+          "oz_name": "Octopus bimaculoides",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为头足类，但不是这种发光器共生的模型。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为头足类，但不是这种发光器共生的模型。",
+          "why_close_zh": "同为头足类，但不是这种发光器共生的模型。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Aliivibrio fischeri",
+          "common_zh": "费氏弧菌",
+          "oz_ott": 79581,
+          "oz_name": "Aliivibrio fischeri",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "发光器中的共生细菌。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "发光器中的共生细菌。",
+          "independence_zh": "发光器中的共生细菌。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "euprymna-scolopes-solved",
+          "title_zh": "孵化后才建立的发光器共生",
+          "genes_or_pathways": [],
+          "summary_zh": "幼体孵化时尚未被定殖，随后可与费氏弧菌建立共生。这一系统用于研究动物—细菌共生的起始。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1371/journal.pone.0287519",
+          "source_id": "S1",
+          "verbatim_quote": "E. scolopes hatch from their eggs uncolonized."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "euprymna-scolopes-open",
+          "question_zh": "[推测] 孵化后宿主怎样从周围海水中选择费氏弧菌并排除其他细菌，本页引用的摘要没有给出完整机制。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 609510,
+          "convergent_ott": 79581,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Donnelly S, Giacobe EJ, Cook NM, et al. (2023). Quantification of the capacity of Vibrio fischeri to establish symbiosis with Euprymna scolopes. PLoS ONE.",
+          "url": "https://doi.org/10.1371/journal.pone.0287519"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lupp C, Urbanowski M, Greenberg EP, Ruby EG (2003). The Vibrio fischeri quorum-sensing systems ain and lux sequentially induce luminescence gene expression and are important for persistence in the squid host. Molecular Microbiology.",
+          "url": "https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6613",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6613/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2289092",
+          "url": "https://www.gbif.org/species/2289092"
+        }
+      ],
+      "pending_notes": [
+        "夏威夷短尾乌贼 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiolidae/Euprymna/Euprymna_scolopes/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Cephalopoda",
+        "Sepiida",
+        "Sepiolidae",
+        "Euprymna",
+        "Euprymna_scolopes"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiolidae/Euprymna/Euprymna_scolopes/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -16768,6 +17814,215 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "streptomyces-coelicolor",
+      "sci_name": "Streptomyces coelicolor",
+      "display_species": "Streptomyces coelicolor",
+      "common_zh": "天蓝色链霉菌",
+      "common_en": "Streptomyces coelicolor",
+      "kingdom_or_clade": "Bacteria / Actinobacteriota / Actinomycetia / Streptomycetales / Streptomycetaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 100226,
+      "oz_ott": 102276,
+      "oz_name": "Streptomyces coelicolor",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 102276（ozid -25791）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤中的丝状细菌",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "线性染色体上有超过 20 个已知或预测的次生代谢基因簇，是产生天然抗生素的丝状土壤细菌的代表",
+      "documentary_story": "天蓝色链霉菌是土壤中丝状细菌的代表，这类细菌产生人类和兽医使用的多数天然抗生素。2002 年的基因组论文报道了它的线性染色体，长度为 8,667,507 bp，预测基因中包括超过 20 个已知或预测的次生代谢基因簇。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `102276`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "streptomyces-coelicolor-trait",
+          "name_zh": "线性染色体上有超过 20 个已知或预测的次生代谢基因簇，是产生天然抗生素的丝状土",
+          "name_en": "Streptomyces coelicolor",
+          "description_zh": "A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 个已知或预测的次生代谢基因簇。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状土壤细菌。基因组是线性染色体。次生代谢基因簇编码已知或预测的次生代谢物。[S1]",
+        "physiology_zh": "A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 个已知或预测的次生代谢基因簇。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_008931305.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 8667664,
+          "unit": "bp",
+          "note": "2002 年论文给出的线性染色体是 8,667,507 bp。[S1] NCBI Datasets 对 TaxID 100226 列出多条组装。其中 `GCF_008931305.1` 为 Complete Genome，总长 8,667,664 bp，名称指向菌株 A3(2)；`GCF_000203835.1` 总长 9,054,847 bp。本页不把这些组装合并成一个数字。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "1",
+        "ploidy": "[待确认]",
+        "sequencing_note": "2002 年论文给出的线性染色体是 8,667,507 bp。[S1] NCBI Datasets 对 TaxID 100226 列出多条组装。其中 `GCF_008931305.1` 为 Complete Genome，总长 8,667,664 bp，名称指向菌株 A3(2)；`GCF_000203835.1` 总长 9,054,847 bp。本页不把这些组装合并成一个数字。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/100226/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Myxococcus xanthus",
+          "common_zh": "黄色粘球菌",
+          "oz_ott": 351447,
+          "oz_name": "Myxococcus xanthus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种能产生多种次生代谢物的土壤细菌，但属于粘球菌门。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种能产生多种次生代谢物的土壤细菌，但属于粘球菌门。",
+          "why_close_zh": "另一种能产生多种次生代谢物的土壤细菌，但属于粘球菌门。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "肠道细菌，不以大量次生代谢基因簇为特点。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "肠道细菌，不以大量次生代谢基因簇为特点。",
+          "independence_zh": "肠道细菌，不以大量次生代谢基因簇为特点。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "streptomyces-coelicolor-solved",
+          "title_zh": "线性染色体上的次生代谢基因簇",
+          "genes_or_pathways": [],
+          "summary_zh": "A3(2) 的线性染色体为 8,667,507 bp。7,825 个预测基因中有超过 20 个已知或预测的次生代谢基因簇。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/417141a",
+          "source_id": "S1",
+          "verbatim_quote": "The 7,825 predicted genes include more than 20 clusters coding for known or predicted secondary metabolites."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "streptomyces-coelicolor-open",
+          "question_zh": "[推测] 这些次生代谢基因簇在自然环境中何时表达、产物怎样避免伤害产生菌自身，本页引用的基因组论文没有给出完整答案。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 351447,
+          "convergent_ott": 756477,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Bentley SD, Chater KF, Cerdeño-Tárraga AM, et al. (2002). Complete genome sequence of the model actinomycete Streptomyces coelicolor A3(2). Nature.",
+          "url": "https://doi.org/10.1038/417141a"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Otani H, Louie KB, Faltane M, et al. (2026). Salt supplementation-induced metabolic reprogramming in Streptomyces coelicolor. mSystems.",
+          "url": "https://doi.org/10.1128/msystems.01718-25"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 100226",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/100226/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3223691",
+          "url": "https://www.gbif.org/species/3223691"
+        }
+      ],
+      "pending_notes": [
+        "GBIF 将 Streptomyces coelicolor 作为 Streptomyces albidoflavus 的异名，这一处理与文献通用名的关系在本页注明，但仍标 `[待确认]` 以便后续统一。",
+        "主图原图较小，960px 缩略图是否由原图放大，标 `[待确认]`。",
+        "NCBI 两条 A3(2) 组装长度不同，差异原因 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Bacteria/Actinobacteriota/Actinomycetia/Streptomycetales/Streptomycetaceae/Streptomyces/Streptomyces_coelicolor/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Actinobacteriota",
+        "Actinomycetia",
+        "Streptomycetales",
+        "Streptomycetaceae",
+        "Streptomyces",
+        "Streptomyces_coelicolor"
+      ],
+      "github_doc_path": "species/Bacteria/Actinobacteriota/Actinomycetia/Streptomycetales/Streptomycetaceae/Streptomyces/Streptomyces_coelicolor/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "prochlorococcus-marinus",
       "sci_name": "Prochlorococcus marinus",
       "display_species": "Prochlorococcus marinus",
@@ -17741,6 +18996,214 @@
         "Escherichia_coli"
       ],
       "github_doc_path": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Enterobacteriaceae/Escherichia/Escherichia_coli/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "aliivibrio-fischeri",
+      "sci_name": "Aliivibrio fischeri",
+      "display_species": "Aliivibrio fischeri",
+      "common_zh": "费氏弧菌",
+      "common_en": "Aliivibrio fischeri",
+      "kingdom_or_clade": "Bacteria / Proteobacteria / Gammaproteobacteria / Enterobacterales / Vibrionaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 668,
+      "oz_ott": 79581,
+      "oz_name": "Aliivibrio fischeri",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 79581（ozid -53916）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海水，以及夏威夷短尾乌贼的发光器",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "夏威夷短尾乌贼发光器的共生细菌，通过群体感应调节发光",
+      "documentary_story": "费氏弧菌是夏威夷短尾乌贼的共生伙伴。它通过群体感应调节生物发光。2003 年的研究比较了 ain 和 lux 两套群体感应系统对发光和共生定殖的作用。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `79581`），节点名称是 Aliivibrio fischeri，不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "aliivibrio-fischeri-trait",
+          "name_zh": "夏威夷短尾乌贼发光器的共生细菌，通过群体感应调节发光",
+          "name_en": "Aliivibrio fischeri",
+          "description_zh": "ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "海洋细菌，能生物发光。发光受群体感应调节。[S2]",
+        "physiology_zh": "ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000011805.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 4273718,
+          "unit": "bp",
+          "note": "NCBI Datasets 对菌株 ES114 的参考基因组记录为 `GCF_000011805.1`，组装级别为 Complete Genome，总长 4,273,718 bp，3 条染色体。[S3] 本轮没有核对该菌株论文中的基因组长度。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "3",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对菌株 ES114 的参考基因组记录为 `GCF_000011805.1`，组装级别为 Complete Genome，总长 4,273,718 bp，3 条染色体。[S3] 本轮没有核对该菌株论文中的基因组长度。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/668/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为变形菌门的细菌，但不是发光器共生菌。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为变形菌门的细菌，但不是发光器共生菌。",
+          "why_close_zh": "同为变形菌门的细菌，但不是发光器共生菌。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Euprymna scolopes",
+          "common_zh": "夏威夷短尾乌贼",
+          "oz_ott": 528814,
+          "oz_name": "Euprymna scolopes",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "费氏弧菌的宿主。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "费氏弧菌的宿主。",
+          "independence_zh": "费氏弧菌的宿主。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "aliivibrio-fischeri-solved",
+          "title_zh": "群体感应与发光器共生",
+          "genes_or_pathways": [],
+          "summary_zh": "ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共生定殖和在宿主中的持续存在有关。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x",
+          "source_id": "S1",
+          "verbatim_quote": "Vibrio fischeri, the symbiotic partner of the Hawaiian bobtail squid Euprymna scolopes, possesses two distinct acyl-HSL synthase proteins, LuxI and AinS."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "aliivibrio-fischeri-open",
+          "question_zh": "[推测] 单细胞对自诱导物的反应并不一致，这种差异怎样影响发光器内的群体行为，2010 年论文把它作为单细胞层面的问题。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 528814,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Lupp C, Urbanowski M, Greenberg EP, Ruby EG (2003). The Vibrio fischeri quorum-sensing systems ain and lux sequentially induce luminescence gene expression and are important for persistence in the squid host. Molecular Microbiology.",
+          "url": "https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Pérez PD, Hagen SJ (2010). Heterogeneous Response to a Quorum-Sensing Signal in the Luminescence of Individual Vibrio fischeri. PLoS ONE.",
+          "url": "https://doi.org/10.1371/journal.pone.0015473"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/312309/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5908955",
+          "url": "https://www.gbif.org/species/5908955"
+        }
+      ],
+      "pending_notes": [
+        "费氏弧菌 IUCN 等级不适用，记为 `[待确认]`。",
+        "ES114 基因组论文本轮未核对，标 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Proteobacteria",
+        "Gammaproteobacteria",
+        "Enterobacterales",
+        "Vibrionaceae",
+        "Aliivibrio",
+        "Aliivibrio_fischeri"
+      ],
+      "github_doc_path": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -20876,6 +22339,217 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "selaginella-moellendorffii",
+      "sci_name": "Selaginella moellendorffii",
+      "display_species": "Selaginella moellendorffii",
+      "common_zh": "江南卷柏",
+      "common_en": "Selaginella moellendorffii",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Lycopodiopsida / Selaginellales / Selaginellaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 88036,
+      "oz_ott": 799880,
+      "oz_name": "Selaginella moellendorffii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 799880（ozid -158630）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "陆生石松类植物",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "第一个被报道的非种子维管植物基因组；次生代谢基因在石松类和被子植物中平行扩增",
+      "documentary_story": "江南卷柏是石松类植物。2011 年的研究报道了它的基因组，这是第一个被报道的非种子维管植物基因组。比较显示，次生代谢基因在石松类和被子植物谱系中都发生了广泛扩增。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `799880`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。维管植物出现的时间在论文中写作约 4.1 亿年前，这不是本种的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "selaginella-moellendorffii-trait",
+          "name_zh": "第一个被报道的非种子维管植物基因组；次生代谢基因在石松类和被子植物中平行扩增",
+          "name_en": "Selaginella moellendorffii",
+          "description_zh": "江南卷柏基因组是第一个被报道的非种子维管植物基因组。次生代谢基因在石松类和被子植物中平行扩增。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "石松类维管植物。有根托，根可二叉分枝。[S2]",
+        "physiology_zh": "江南卷柏基因组是第一个被报道的非种子维管植物基因组。次生代谢基因在石松类和被子植物中平行扩增。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000143415.4",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 212315224,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级别为 Scaffold，总长 212,315,224 bp。[S3] 2011 年论文摘要没有给出基因组总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000143415.4`，组装级别为 Scaffold，总长 212,315,224 bp。[S3] 2011 年论文摘要没有给出基因组总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/88036/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ophioglossum reticulatum",
+          "common_zh": "网脉瓶尔小草",
+          "oz_ott": 901720,
+          "oz_name": "Ophioglossum reticulatum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "蕨类，属于真叶植物，可对照石松类。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "蕨类，属于真叶植物，可对照石松类。",
+          "why_close_zh": "蕨类，属于真叶植物，可对照石松类。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrium patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "非维管陆生植物，可对照维管组织出现之前的陆生植物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "非维管陆生植物，可对照维管组织出现之前的陆生植物。",
+          "independence_zh": "非维管陆生植物，可对照维管组织出现之前的陆生植物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "selaginella-moellendorffii-solved",
+          "title_zh": "石松类的基因组，以及次生代谢基因的扩增",
+          "genes_or_pathways": [],
+          "summary_zh": "江南卷柏基因组是第一个被报道的非种子维管植物基因组。次生代谢基因在石松类和被子植物中平行扩增。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.1203810",
+          "source_id": "S1",
+          "verbatim_quote": "secondary metabolic genes expanded extensively and in parallel in the lycophyte and angiosperm lineages."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "selaginella-moellendorffii-open",
+          "question_zh": "[推测] 石松类和被子植物次生代谢基因的平行扩增，是否对应相似的代谢产物，本页引用的基因组摘要没有列出具体产物。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 901720,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "terrestrialization",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Banks JA, Nishiyama T, Hasebe M, et al. (2011). The Selaginella genome identifies genetic changes associated with the evolution of vascular plants. Science.",
+          "url": "https://doi.org/10.1126/science.1203810"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Fang T, Motte H, Parizot B, et al. (2019). Root Branching Is Not Induced by Auxins in Selaginella moellendorffii. Frontiers in Plant Science.",
+          "url": "https://doi.org/10.3389/fpls.2019.00154"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 88036",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/88036/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5836522",
+          "url": "https://www.gbif.org/species/5836522"
+        }
+      ],
+      "pending_notes": [
+        "江南卷柏 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "2011 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Lycopodiopsida/Selaginellales/Selaginellaceae/Selaginella/Selaginella_moellendorffii/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Lycopodiopsida",
+        "Selaginellales",
+        "Selaginellaceae",
+        "Selaginella",
+        "Selaginella_moellendorffii"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Lycopodiopsida/Selaginellales/Selaginellaceae/Selaginella/Selaginella_moellendorffii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "arabidopsis-thaliana",
       "sci_name": "Arabidopsis thaliana",
       "display_species": "Arabidopsis thaliana",
@@ -21093,6 +22767,416 @@
         "Arabidopsis_thaliana"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Brassicales/Brassicaceae/Arabidopsis/Arabidopsis_thaliana/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "medicago-truncatula",
+      "sci_name": "Medicago truncatula",
+      "display_species": "Medicago truncatula",
+      "common_zh": "蒺藜苜蓿",
+      "common_en": "Medicago truncatula",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Magnoliopsida / Fabales / Fabaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3880,
+      "oz_ott": 1060499,
+      "oz_name": "Medicago truncatula",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1060499（ozid -383909）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "地中海地区的豆科草本",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "豆科模式植物，在根瘤中与根瘤菌进行内共生固氮；约 5800 万年前的全基因组加倍参与塑造了这一基因组",
+      "documentary_story": "蒺藜苜蓿是研究豆科生物学的模式植物。豆科能在根瘤中与根瘤菌进行内共生固氮。2011 年的基因组分析认为，约 5800 万年前的一次全基因组加倍对蒺藜苜蓿基因组的形成有重要作用，并因此影响了内共生固氮的演化。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1060499`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "medicago-truncatula-trait",
+          "name_zh": "豆科模式植物，在根瘤中与根瘤菌进行内共生固氮；约 5800 万年前的全基因组加倍",
+          "name_en": "Medicago truncatula",
+          "description_zh": "豆科在根瘤中与根瘤菌内共生固氮。约 5800 万年前的全基因组加倍参与塑造蒺藜苜蓿基因组，并与内共生固氮的演化有关。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "豆科草本。根瘤是与根瘤菌内共生固氮的场所。[S1]",
+        "physiology_zh": "豆科在根瘤中与根瘤菌内共生固氮。约 5800 万年前的全基因组加倍参与塑造蒺藜苜蓿基因组，并与内共生固氮的演化有关。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_003473485.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 429612362,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级别为 Chromosome，总长 429,612,362 bp，8 条染色体。[S3] 2011 年论文是常染色质草图，摘要没有给出可直接对照的总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "8",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_003473485.1`，组装级别为 Chromosome，总长 429,612,362 bp，8 条染色体。[S3] 2011 年论文是常染色质草图，摘要没有给出可直接对照的总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3880/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "开花植物模式种，但不形成根瘤固氮共生。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "开花植物模式种，但不形成根瘤固氮共生。",
+          "why_close_zh": "开花植物模式种，但不形成根瘤固氮共生。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Azolla filiculoides",
+          "common_zh": "满江红",
+          "oz_ott": 58528,
+          "oz_name": "Azolla filiculoides",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种与固氮微生物共生的植物，但共生伙伴是蓝细菌。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种与固氮微生物共生的植物，但共生伙伴是蓝细菌。",
+          "independence_zh": "另一种与固氮微生物共生的植物，但共生伙伴是蓝细菌。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "medicago-truncatula-solved",
+          "title_zh": "根瘤，以及一次全基因组加倍",
+          "genes_or_pathways": [],
+          "summary_zh": "豆科在根瘤中与根瘤菌内共生固氮。约 5800 万年前的全基因组加倍参与塑造蒺藜苜蓿基因组，并与内共生固氮的演化有关。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature10625",
+          "source_id": "S1",
+          "verbatim_quote": "A whole-genome duplication (WGD) approximately 58 Myr ago had a major role in shaping the M. truncatula genome and thereby contributed to the evolution of endosymbiotic nitrogen fixation."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "medicago-truncatula-open",
+          "question_zh": "[推测] 全基因组加倍之后，哪些重复基因被保留并专门用于根瘤共生，还需要把加倍历史和根瘤发育基因放在一起看。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 309263,
+          "convergent_ott": 58528,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Young ND, Debellé F, Oldroyd GED, et al. (2011). The Medicago genome provides insight into the evolution of rhizobial symbioses. Nature.",
+          "url": "https://doi.org/10.1038/nature10625"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Xiao TT, Müller LM, Shen D, et al. (2025). Nodule organogenesis in Medicago truncatula requires local stage-specific auxin biosynthesis and transport. Plant Physiology.",
+          "url": "https://doi.org/10.1093/plphys/kiaf133"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 3880",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3880/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2965280",
+          "url": "https://www.gbif.org/species/2965280"
+        }
+      ],
+      "pending_notes": [
+        "蒺藜苜蓿 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Medicago/Medicago_truncatula/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Fabales",
+        "Fabaceae",
+        "Medicago",
+        "Medicago_truncatula"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Medicago/Medicago_truncatula/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "azolla-filiculoides",
+      "sci_name": "Azolla filiculoides",
+      "display_species": "Azolla filiculoides",
+      "common_zh": "细叶满江红",
+      "common_en": "Azolla filiculoides",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Polypodiopsida / Salviniales / Salviniaceae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 84609,
+      "oz_ott": 58528,
+      "oz_name": "Azolla filiculoides",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 58528（ozid -160820）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S3",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水水面漂浮的蕨类",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "水生蕨类与蓝细菌 Nostoc azollae 构成共生，漂浮的群体能固氮",
+      "documentary_story": "细叶满江红属于满江红属。满江红与丝状蓝细菌 Nostoc azollae 构成一种模式共生。漂浮的群体能利用光能固定二氧化碳和氮气。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `58528`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "azolla-filiculoides-trait",
+          "name_zh": "水生蕨类与蓝细菌 Nostoc azollae 构成共生，漂浮的群体能固氮",
+          "name_en": "Azolla filiculoides",
+          "description_zh": "满江红与 Nostoc azollae 构成共生，漂浮群体能固定二氧化碳和氮气。茎尖含有顶端的共生蓝细菌群体。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "漂浮的水生蕨类。茎尖含有共生蓝细菌 *Nostoc azollae* 的群体。[S1]",
+        "physiology_zh": "满江红与 Nostoc azollae 构成共生，漂浮群体能固定二氧化碳和氮气。茎尖含有顶端的共生蓝细菌群体。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_910574055.2",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 4794733,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级别为 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于通常的蕨类核基因组，它是否代表完整核基因组标 `[待确认]`。本页不把它写成核基因组大小。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级别为 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于通常的蕨类核基因组，它是否代表完整核基因组标 `[待确认]`。本页不把它写成核基因组大小。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/84609/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ophioglossum reticulatum",
+          "common_zh": "网脉瓶尔小草",
+          "oz_ott": 901720,
+          "oz_name": "Ophioglossum reticulatum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为蕨类纲，但没有这种蓝细菌共生。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为蕨类纲，但没有这种蓝细菌共生。",
+          "why_close_zh": "同为蕨类纲，但没有这种蓝细菌共生。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Medicago truncatula",
+          "common_zh": "蒺藜苜蓿",
+          "oz_ott": 1060499,
+          "oz_name": "Medicago truncatula",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与根瘤菌共生固氮的豆科植物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与根瘤菌共生固氮的豆科植物。",
+          "independence_zh": "与根瘤菌共生固氮的豆科植物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "azolla-filiculoides-solved",
+          "title_zh": "蕨类与念珠藻的共生",
+          "genes_or_pathways": [],
+          "summary_zh": "满江红与 Nostoc azollae 构成共生，漂浮群体能固定二氧化碳和氮气。茎尖含有顶端的共生蓝细菌群体。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.3389/fpls.2021.693039",
+          "source_id": "S1",
+          "verbatim_quote": "Water ferns of the genus Azolla and the filamentous cyanobacteria Nostoc azollae constitute a model symbiosis."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "azolla-filiculoides-open",
+          "question_zh": "[推测] 宿主怎样在世代之间传递共生蓝细菌，本页引用的论文没有在摘要中给出完整过程。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 901720,
+          "convergent_ott": 1060499,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Dijkhuizen LW, Tabatabaei BES, Brouwer P, et al. (2021). Far-Red Light-Induced Azolla filiculoides Symbiosis Sexual Reproduction: Responsive Transcripts of Symbiont Nostoc azollae. Frontiers in Plant Science.",
+          "url": "https://doi.org/10.3389/fpls.2021.693039"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 84609",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/84609/dataset_report"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2650107",
+          "url": "https://www.gbif.org/species/2650107"
+        }
+      ],
+      "pending_notes": [
+        "细叶满江红 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Polypodiopsida/Salviniales/Salviniaceae/Azolla/Azolla_filiculoides/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Polypodiopsida",
+        "Salviniales",
+        "Salviniaceae",
+        "Azolla",
+        "Azolla_filiculoides"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Polypodiopsida/Salviniales/Salviniaceae/Azolla/Azolla_filiculoides/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -21874,9 +23958,14 @@
     "630161": "hippocampus-erectus",
     "59086": "daphnia-pulex",
     "505714": "drosophila-melanogaster",
+    "984726": "ambystoma-mexicanum",
     "744224": "ciona-intestinalis",
+    "773491": "latimeria-chalumnae",
+    "135923": "exaiptasia-diaphana",
     "938118": "nematostella-vectensis",
+    "111442": "hydra-vulgaris",
     "161877": "mnemiopsis-leidyi",
+    "528814": "euprymna-scolopes",
     "395048": "caenorhabditis-elegans",
     "570365": "trichoplax-adhaerens",
     "101220": "dugesia-japonica",
@@ -21884,10 +23973,12 @@
     "681215": "adineta-vaga",
     "33192": "halobacterium-salinarum",
     "98118": "sulfolobus-acidocaldarius",
+    "102276": "streptomyces-coelicolor",
     "4646": "prochlorococcus-marinus",
     "563955": "deinococcus-radiodurans",
     "351447": "myxococcus-xanthus",
     "756477": "escherichia-coli",
+    "79581": "aliivibrio-fischeri",
     "247676": "paulinella-chromatophora",
     "180195": "tetrahymena-thermophila",
     "695761": "emiliania-huxleyi",
@@ -21901,7 +23992,10 @@
     "56596": "marchantia-polymorpha",
     "85503": "cyanidioschyzon-merolae",
     "994084": "ginkgo-biloba",
+    "799880": "selaginella-moellendorffii",
     "309263": "arabidopsis-thaliana",
+    "1060499": "medicago-truncatula",
+    "58528": "azolla-filiculoides",
     "1002450": "salpingoeca-rosetta",
     "494245": "trypanosoma-brucei",
     "160850": "dictyostelium-discoideum"
@@ -22060,18 +24154,38 @@
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
     "drosophila_melanogaster": "drosophila-melanogaster",
+    "ambystoma-mexicanum": "ambystoma-mexicanum",
+    "Ambystoma_mexicanum": "ambystoma-mexicanum",
+    "Ambystoma-mexicanum": "ambystoma-mexicanum",
+    "ambystoma_mexicanum": "ambystoma-mexicanum",
     "ciona-intestinalis": "ciona-intestinalis",
     "Ciona_intestinalis": "ciona-intestinalis",
     "Ciona-intestinalis": "ciona-intestinalis",
     "ciona_intestinalis": "ciona-intestinalis",
+    "latimeria-chalumnae": "latimeria-chalumnae",
+    "Latimeria_chalumnae": "latimeria-chalumnae",
+    "Latimeria-chalumnae": "latimeria-chalumnae",
+    "latimeria_chalumnae": "latimeria-chalumnae",
+    "exaiptasia-diaphana": "exaiptasia-diaphana",
+    "Exaiptasia_diaphana": "exaiptasia-diaphana",
+    "Exaiptasia-diaphana": "exaiptasia-diaphana",
+    "exaiptasia_diaphana": "exaiptasia-diaphana",
     "nematostella-vectensis": "nematostella-vectensis",
     "Nematostella_vectensis": "nematostella-vectensis",
     "Nematostella-vectensis": "nematostella-vectensis",
     "nematostella_vectensis": "nematostella-vectensis",
+    "hydra-vulgaris": "hydra-vulgaris",
+    "Hydra_vulgaris": "hydra-vulgaris",
+    "Hydra-vulgaris": "hydra-vulgaris",
+    "hydra_vulgaris": "hydra-vulgaris",
     "mnemiopsis-leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis_leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis-leidyi": "mnemiopsis-leidyi",
     "mnemiopsis_leidyi": "mnemiopsis-leidyi",
+    "euprymna-scolopes": "euprymna-scolopes",
+    "Euprymna_scolopes": "euprymna-scolopes",
+    "Euprymna-scolopes": "euprymna-scolopes",
+    "euprymna_scolopes": "euprymna-scolopes",
     "caenorhabditis-elegans": "caenorhabditis-elegans",
     "Caenorhabditis_elegans": "caenorhabditis-elegans",
     "Caenorhabditis-elegans": "caenorhabditis-elegans",
@@ -22100,6 +24214,10 @@
     "Sulfolobus_acidocaldarius": "sulfolobus-acidocaldarius",
     "Sulfolobus-acidocaldarius": "sulfolobus-acidocaldarius",
     "sulfolobus_acidocaldarius": "sulfolobus-acidocaldarius",
+    "streptomyces-coelicolor": "streptomyces-coelicolor",
+    "Streptomyces_coelicolor": "streptomyces-coelicolor",
+    "Streptomyces-coelicolor": "streptomyces-coelicolor",
+    "streptomyces_coelicolor": "streptomyces-coelicolor",
     "prochlorococcus-marinus": "prochlorococcus-marinus",
     "Prochlorococcus_marinus": "prochlorococcus-marinus",
     "Prochlorococcus-marinus": "prochlorococcus-marinus",
@@ -22116,6 +24234,10 @@
     "Escherichia_coli": "escherichia-coli",
     "Escherichia-coli": "escherichia-coli",
     "escherichia_coli": "escherichia-coli",
+    "aliivibrio-fischeri": "aliivibrio-fischeri",
+    "Aliivibrio_fischeri": "aliivibrio-fischeri",
+    "Aliivibrio-fischeri": "aliivibrio-fischeri",
+    "aliivibrio_fischeri": "aliivibrio-fischeri",
     "paulinella-chromatophora": "paulinella-chromatophora",
     "Paulinella_chromatophora": "paulinella-chromatophora",
     "Paulinella-chromatophora": "paulinella-chromatophora",
@@ -22168,10 +24290,22 @@
     "Ginkgo_biloba": "ginkgo-biloba",
     "Ginkgo-biloba": "ginkgo-biloba",
     "ginkgo_biloba": "ginkgo-biloba",
+    "selaginella-moellendorffii": "selaginella-moellendorffii",
+    "Selaginella_moellendorffii": "selaginella-moellendorffii",
+    "Selaginella-moellendorffii": "selaginella-moellendorffii",
+    "selaginella_moellendorffii": "selaginella-moellendorffii",
     "arabidopsis-thaliana": "arabidopsis-thaliana",
     "Arabidopsis_thaliana": "arabidopsis-thaliana",
     "Arabidopsis-thaliana": "arabidopsis-thaliana",
     "arabidopsis_thaliana": "arabidopsis-thaliana",
+    "medicago-truncatula": "medicago-truncatula",
+    "Medicago_truncatula": "medicago-truncatula",
+    "Medicago-truncatula": "medicago-truncatula",
+    "medicago_truncatula": "medicago-truncatula",
+    "azolla-filiculoides": "azolla-filiculoides",
+    "Azolla_filiculoides": "azolla-filiculoides",
+    "Azolla-filiculoides": "azolla-filiculoides",
+    "azolla_filiculoides": "azolla-filiculoides",
     "salpingoeca-rosetta": "salpingoeca-rosetta",
     "Salpingoeca_rosetta": "salpingoeca-rosetta",
     "Salpingoeca-rosetta": "salpingoeca-rosetta",
@@ -22354,9 +24488,14 @@
       "hippocampus-erectus",
       "daphnia-pulex",
       "drosophila-melanogaster",
+      "ambystoma-mexicanum",
       "ciona-intestinalis",
+      "latimeria-chalumnae",
+      "exaiptasia-diaphana",
       "nematostella-vectensis",
+      "hydra-vulgaris",
       "mnemiopsis-leidyi",
+      "euprymna-scolopes",
       "caenorhabditis-elegans",
       "trichoplax-adhaerens",
       "dugesia-japonica",
@@ -22364,10 +24503,12 @@
       "adineta-vaga",
       "halobacterium-salinarum",
       "sulfolobus-acidocaldarius",
+      "streptomyces-coelicolor",
       "prochlorococcus-marinus",
       "deinococcus-radiodurans",
       "myxococcus-xanthus",
       "escherichia-coli",
+      "aliivibrio-fischeri",
       "paulinella-chromatophora",
       "tetrahymena-thermophila",
       "emiliania-huxleyi",
@@ -22381,7 +24522,10 @@
       "marchantia-polymorpha",
       "cyanidioschyzon-merolae",
       "ginkgo-biloba",
+      "selaginella-moellendorffii",
       "arabidopsis-thaliana",
+      "medicago-truncatula",
+      "azolla-filiculoides",
       "salpingoeca-rosetta",
       "trypanosoma-brucei",
       "dictyostelium-discoideum"
