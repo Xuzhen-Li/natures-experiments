@@ -33,6 +33,10 @@
 
 *Developmental changes of protonema upon exogenous ABA application.* Arif MA, Hiss M, Tomek M et al. (2019). ABA-Induced Vegetative Diaspore Formation in Physcomitrella patens. Frontiers in Plant Science 10, Fig. 1. [doi:10.3389/fpls.2019.00315](https://doi.org/10.3389/fpls.2019.00315) (PMC6433873). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![小立碗藓的单倍体配子体从原丝体到叶状茎，以及同源重组介导的基因打靶。](../../../../../../../../figures/schematics_20261231/physcomitrium_haploid_targeting.png)
+
+*Physcomitrium patens: haploid life cycle and gene targeting.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 单倍体占优势的苔藓，以及植物中少见的高效基因打靶
@@ -136,6 +140,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
 
 - 主图：[File:Physcomitrium patens (b, 144719-481022) 7135.JPG](<https://commons.wikimedia.org/wiki/File:Physcomitrium_patens_(b,_144719-481022)_7135.JPG>)，作者：HermannSchachner，许可协议：[CC0](https://creativecommons.org/publicdomain/zero/1.0/)。
 - 论文配图：Arif 等（2019）Frontiers in Plant Science Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 示意图：本库原创示意图 `physcomitrium_haploid_targeting.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
