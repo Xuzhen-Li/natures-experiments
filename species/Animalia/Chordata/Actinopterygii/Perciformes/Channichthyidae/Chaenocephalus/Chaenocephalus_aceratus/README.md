@@ -114,7 +114,7 @@ flowchart LR
 
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。
 - AnAge 数据集中没有 Chaenocephalus aceratus 的记录，因此没有可引用的最大寿命、性成熟年龄或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 CITES 附录级别 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -273,7 +273,7 @@ flowchart LR
     "generation_time_note": "世代时间 [待确认]；极寒海洋生活史与采集限制使其无法在常规实验室建立多代繁育品系。",
     "sampling_difficulty": "hard",
     "genetic_tools": "具备高质量 Hi-C 染色体级参考基因组、完整基因注释与多组织生理比较数据，尚无本体基因编辑或转基因工具。",
-    "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
+    "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
     "overall_score": "low",
     "sources": [
       "S1",
@@ -423,7 +423,7 @@ flowchart LR
   "pending_notes": [
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。",
     "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 CITES 附录级别 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

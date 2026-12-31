@@ -112,7 +112,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - NCBI 参考组装 GCA_003991915.1（ElyChl2.0）级别为 Scaffold，总长 557,480,303 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003991915.1/）。
-- TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 CITES 附录级别 [待确认]。
+- TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 - 成体中偶见藻类核基因 PCR 阳性信号是否源自染色体外 DNA 的定量核实 `[待确认]`。
 
 ---
@@ -258,7 +258,7 @@ flowchart LR
     "generation_time_note": "一年生短寿命海洋软体动物（约 10 个月），可在实验室海水箱配藻培养追踪盗质体建立全过程。",
     "sampling_difficulty": "moderate",
     "genetic_tools": "具备 557 Mb 高完整度基因组草图（BUSCO 93.3%）、24,980 基因注释与成熟卵/成体 DNA/RNA 比较方案；尚缺常规本体基因编辑品系。",
-    "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。作为无脊椎软体动物，潮间带盐沼采样按常规海洋科研采集规范执行。",
+    "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。作为无脊椎软体动物，潮间带盐沼采样按常规海洋科研采集规范执行。",
     "overall_score": "medium",
     "sources": [
       "S1",
@@ -382,7 +382,7 @@ flowchart LR
   ],
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
-    "TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 CITES 附录级别 [待确认]。",
+    "TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
     "成体样本中偶见藻类核基因片段是否源自染色体外暂留 DNA [待确认]"
   ]
 }

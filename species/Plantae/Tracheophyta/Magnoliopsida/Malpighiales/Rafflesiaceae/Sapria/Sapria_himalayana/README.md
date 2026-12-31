@@ -112,7 +112,7 @@ flowchart LR
 
 - NCBI 参考组装 GCA_029783825.1 级别为 Scaffold，总长 2,060,974,854 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029783825.1/）。
 - AnAge 数据集中没有 Sapria himalayana 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 CITES 附录级别 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -273,7 +273,7 @@ flowchart LR
     "generation_time_note": "世代时间 [待确认]；专性热带内寄生植物，目前无法脱离木质藤本寄主进行常规实验室培养或遗传杂交。",
     "sampling_difficulty": "hard",
     "genetic_tools": "拥有两套公开核基因组组装、40 环线粒体基因组与寄生界面转录组，比较基因组资源丰富，但尚无本体转化或基因编辑体系。",
-    "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。热带山地野生居群采样须遵循所在国野生植物保护法规与林区采研许可。",
+    "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。热带山地野生居群采样须遵循所在国野生植物保护法规与林区采研许可。",
     "overall_score": "low",
     "sources": [
       "S1",
@@ -439,7 +439,7 @@ flowchart LR
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
     "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 CITES 附录级别 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sapria himalayana 与 Sapria ram 的最近共同祖先中位分化时间为 16.3 MYA，区间 5.7 - 26.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/289637/301894）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

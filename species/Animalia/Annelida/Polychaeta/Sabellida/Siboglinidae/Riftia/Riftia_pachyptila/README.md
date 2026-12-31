@@ -117,7 +117,7 @@ flowchart LR
 
 - NCBI Datasets 按学名 Riftia pachyptila 查询，当前没有返回基因组组装，因此没有可引用的总长、Scaffold N50 或染色体数。倍性也不能从组装报告读出。来源：NCBI Datasets genome taxon report。
 - AnAge 数据集中没有 Riftia pachyptila 的记录，因此没有可引用的最大寿命。野外生长速率与平均世代时间也没有在 AnAge 中给出。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 CITES 附录级别 [待确认]。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -278,7 +278,7 @@ flowchart LR
     "generation_time_note": "世代时间 [待确认]；依赖深海热液航次采样与高压循环水族舱原位维持，无多代实验室繁育体系。",
     "sampling_difficulty": "hard",
     "genetic_tools": "已具备宿主基因组草图、多组织转录组、共生菌宏基因组与高压舱生理酶活测定手段，尚无遗传转化或基因编辑工具。",
-    "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。深海热液区采样须遵守国际海域科研规范及相应专属经济区采样许可。",
+    "ethics_or_permit": "IUCN 等级 [待确认]；未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。深海热液区采样须遵守国际海域科研规范及相应专属经济区采样许可。",
     "overall_score": "low",
     "sources": [
       "S1",
@@ -437,7 +437,7 @@ flowchart LR
   "pending_notes": [
     "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
     "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 CITES 附录级别 [待确认]。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

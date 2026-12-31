@@ -115,7 +115,7 @@ flowchart LR
 | 参考基因组 | **已有染色体级参考组装**：NCBI `GCA_017591445.1`（罗氏长颈鹿亚种，BioProject `PRJNA627604`），全长约 **2.44 Gb**（2,441,480,433 bp），15 条染色体（二倍体 `2n = 30`），注释 21,580 个蛋白编码基因；测序采用 Oxford Nanopore + Illumina HiSeq + Hi-C 锚定。近缘阴性霍加狓同样具备染色体级组装（`GCA_024291935.2`）。 |
 | 实验与采样场景 | 动物园例行体检可获取血样（如 2021 年基因组测序样本来自广州动物园），但不具备实验室种群；体型庞大、繁殖慢且受保护级别限制，采样难度为 **困难（hard）**。 |
 | 遗传工具 | 目前尚无长颈鹿本体的转基因、CRISPR 或正向遗传图谱体系；跨物种功能验证通常在模式小鼠中进行（例如通过 CRISPR-Cas9 将长颈鹿特有的 *FGFRL1* 突变敲入小鼠）。 |
-| 伦理与许可 | IUCN 易危（`VU`）；CITES 附录级别 `[待确认]`；动物园采样与实验需经机构伦理委员会审批。 |
+| 伦理与许可 | IUCN 易危（`VU`）；CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）；动物园采样与实验需经机构伦理委员会审批。 |
 | 选材综合评估 | **中等（medium）**：比较基因组与天然阴性对照质量极高，适合做跨物种演化基因组分析与小鼠异源功能验证，但不适合直接在本体开展正向遗传筛选。 |
 
 ### 已解分子机制
@@ -146,7 +146,7 @@ flowchart LR
 
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Giraffa camelopardalis 与 Giraffa tippelskirchi 的最近共同祖先中位分化时间为 1.16 MYA，区间 0.9 - 1.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9894/439328）。
 - AnAge 记录的最大寿命为 39.5 年（样本来源：captivity；数据质量：high）。AnAge 不提供世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis）。原测血压绝对值（mmHg）、静息心率与具体睡眠小时数 [待确认]。
-- CITES 附录等级、分类学上「四种说」与现行单种亚种体系的对应关系，以及鸵鸟高血压机制与霍加狓有毒食谱的重叠度 `[待确认]`。
+- CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 分类学上「四种说」与现行单种亚种体系的对应关系，以及鸵鸟高血压机制与霍加狓有毒食谱的重叠度 [待确认]。
 
 ---
 
@@ -375,7 +375,7 @@ flowchart LR
     "generation_time_note": "世代时间 [待确认]（雌性性成熟约 1,278 天，繁殖周期长，不适合本体正向遗传筛选）。",
     "sampling_difficulty": "hard",
     "genetic_tools": "已具备高质量染色体级基因组与比较基因组分析基础；功能验证目前依托小鼠异源编辑（如 CRISPR-Cas9 敲入长颈鹿型 FGFRL1 的 7 个氨基酸替换），尚无长颈鹿本体基因编辑或转基因体系。",
-    "ethics_or_permit": "IUCN 易危（VU）；CITES 附录级别 [待确认]。动物园体检采样及跨物种小鼠实验均须经机构伦理委员会审批。",
+    "ethics_or_permit": "IUCN 易危（VU）；CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。动物园体检采样及跨物种小鼠实验均须经机构伦理委员会审批。",
     "overall_score": "medium",
     "sources": [
       "S1",
@@ -790,7 +790,7 @@ flowchart LR
     "长颈鹿—霍加狓分歧年代（11.5 Ma 与科节点 6.48 Ma 差异）[待确认]",
     "世代时间 [待确认]",
     "长颈鹿血压绝对值（mmHg）、心率与每日睡眠小时数 [待确认]",
-    "CITES 附录等级 [待确认]",
+    "CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。",
     "长颈鹿四种说与现行单种亚种分类的对应 [待确认]",
     "鸵鸟高血压分子机制 [待确认]",
     "霍加狓食谱中有毒植物的定量对比 [待确认]"
