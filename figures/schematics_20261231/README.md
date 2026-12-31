@@ -1,6 +1,6 @@
 # Original schematics for this repository, 2026-12-31
 
-These 23 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+These 26 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
 
 Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
 
@@ -187,6 +187,30 @@ Each image was checked against the species page before it was placed there. Spel
 ![Trypanosoma brucei. 布氏锥虫（Trypanosoma brucei）线粒体 coxII 转录本的 RNA 编辑和亚端粒区的 VSG 基因。](trypanosoma_rna_editing.png)
 
 *Trypanosoma brucei. 布氏锥虫（Trypanosoma brucei）线粒体 coxII 转录本的 RNA 编辑和亚端粒区的 VSG 基因。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Thalassiosira pseudonana
+
+[Species page](../../species/Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md)
+
+![Thalassiosira pseudonana. 假微型海链藻（Thalassiosira pseudonana）的硅质壳瓣和硅酸转运。](thalassiosira_silica_valve_v2.png)
+
+*Thalassiosira pseudonana. 假微型海链藻（Thalassiosira pseudonana）的硅质壳瓣和硅酸转运。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Marchantia polymorpha
+
+[Species page](../../species/Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md)
+
+![Marchantia polymorpha. 地钱（Marchantia polymorpha）的胞芽杯和 MpGMFR 的作用。](marchantia_gemma_cup_v2.png)
+
+*Marchantia polymorpha. 地钱（Marchantia polymorpha）的胞芽杯和 MpGMFR 的作用。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Amphimedon queenslandica
+
+[Species page](../../species/Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md)
+
+![Amphimedon queenslandica. 昆士兰海绵（Amphimedon queenslandica）没有神经系统，其领细胞表达与突触有关的基因。](amphimedon_choanocyte_synaptic_genes_v2.png)
+
+*Amphimedon queenslandica. 昆士兰海绵（Amphimedon queenslandica）没有神经系统，其领细胞表达与突触有关的基因。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
 
 ## Withdrawn files
 

@@ -37,6 +37,10 @@
 
 昆士兰海绵的生命周期和胚胎发育。Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one, Fig. 1. [doi:10.1371/journal.pone.0001031](https://doi.org/10.1371/journal.pone.0001031) ([PMC2000352](https://pmc.ncbi.nlm.nih.gov/articles/PMC2000352/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
 
+![昆士兰海绵（Amphimedon queenslandica）没有神经系统，其领细胞表达与突触有关的基因。](../../../../../../../../figures/schematics_20261231/amphimedon_choanocyte_synaptic_genes_v2.png)
+
+*昆士兰海绵（Amphimedon queenslandica）没有神经系统，其领细胞表达与突触有关的基因。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 没有神经系统的海绵，以及动物早期的基因工具箱
@@ -132,6 +136,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
 - 主图：[File:Amphimedon queenslandica adult.png](https://commons.wikimedia.org/wiki/File:Amphimedon_queenslandica_adult.png)，作者：Maja Adamska、Sandie M. Degnan、Kathryn M. Green、Marcin Adamski、Alina Craigie、Claire Larroux、Bernard M. Degnan，许可协议：[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)。
 - 论文配图：Wong 等（2019）Scientific Reports Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
 - 论文配图：Adamska M, et al. (2007). [Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning](https://doi.org/10.1371/journal.pone.0001031), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `amphimedon_choanocyte_synaptic_genes_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
