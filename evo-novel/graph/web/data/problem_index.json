@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T20:03:49Z",
+  "generated_at": "2026-12-31T20:47:23Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -138,6 +138,7 @@
         "deinococcus-radiodurans",
         "myxococcus-xanthus",
         "physcomitrium-patens",
+        "acanthamoeba-castellanii",
         "capsaspora-owczarzaki",
         "dictyostelium-discoideum"
       ],
@@ -149,10 +150,11 @@
         563955,
         351447,
         821359,
+        120245,
         1053060,
         160850
       ],
-      "count": 9
+      "count": 10
     },
     {
       "id": "polyploidy",
@@ -166,6 +168,7 @@
         "ophioglossum-reticulatum",
         "potamopyrgus-antipodarum",
         "saccharomyces-cerevisiae",
+        "cryptococcus-neoformans",
         "phycomyces-blakesleeanus",
         "oryza-sativa",
         "arabidopsis-thaliana"
@@ -177,11 +180,12 @@
         901720,
         1096310,
         356221,
+        48333,
         735973,
         709894,
         309263
       ],
-      "count": 9
+      "count": 10
     },
     {
       "id": "genome_expansion",
@@ -196,6 +200,7 @@
         "ambystoma-mexicanum",
         "crassostrea-gigas",
         "tetrahymena-thermophila",
+        "phytophthora-infestans",
         "ginkgo-biloba",
         "pinus-taeda",
         "euglena-gracilis",
@@ -209,12 +214,13 @@
         984726,
         987409,
         180195,
+        775725,
         994084,
         1075736,
         1073327,
         494245
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "genome_reduction",
@@ -267,6 +273,7 @@
         "methanocaldococcus-jannaschii",
         "pyrococcus-furiosus",
         "nanoarchaeum-equitans",
+        "thermoplasma-acidophilum",
         "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
         "escherichia-coli",
@@ -286,13 +293,14 @@
         44033,
         1043510,
         395935,
+        891210,
         98118,
         4646,
         756477,
         695761,
         753596
       ],
-      "count": 17
+      "count": 18
     },
     {
       "id": "hypoxia_tolerance",
@@ -343,10 +351,13 @@
         "exaiptasia-diaphana",
         "euprymna-scolopes",
         "nanoarchaeum-equitans",
+        "bacteroides-thetaiotaomicron",
         "aliivibrio-fischeri",
         "paulinella-chromatophora",
         "toxoplasma-gondii",
+        "ustilago-maydis",
         "rhizophagus-irregularis",
+        "cyanophora-paradoxa",
         "medicago-truncatula",
         "azolla-filiculoides",
         "salpingoeca-rosetta",
@@ -360,16 +371,19 @@
         135923,
         528814,
         395935,
+        41294,
         79581,
         247676,
         252145,
+        285447,
         403130,
+        878960,
         1060499,
         58528,
         1002450,
         1073327
       ],
-      "count": 15
+      "count": 18
     },
     {
       "id": "terrestrialization",
@@ -411,6 +425,7 @@
         "amanita-phalloides",
         "phyllobates-terribilis",
         "bugula-neritina",
+        "notospermus-geniculatus",
         "streptomyces-coelicolor",
         "bacillus-subtilis",
         "aspergillus-nidulans",
@@ -424,6 +439,7 @@
         545199,
         451900,
         100737,
+        317572,
         102276,
         1084928,
         117339,
@@ -433,7 +449,7 @@
         756728,
         160850
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "sensory_extreme",
@@ -449,9 +465,11 @@
         "limulus-polyphemus",
         "aplysia-californica",
         "halobacterium-salinarum",
+        "bacteroides-thetaiotaomicron",
         "phycomyces-blakesleeanus",
         "chlamydomonas-reinhardtii",
         "volvox-carteri",
+        "acanthamoeba-castellanii",
         "physarum-polycephalum"
       ],
       "species_otts": [
@@ -463,12 +481,14 @@
         511973,
         51009,
         33192,
+        41294,
         735973,
         33153,
         391120,
+        120245,
         422679
       ],
-      "count": 12
+      "count": 14
     },
     {
       "id": "appendage_innovation",
@@ -561,8 +581,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 91,
-    "emerging_model": 23,
+    "classic_solved": 98,
+    "emerging_model": 24,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

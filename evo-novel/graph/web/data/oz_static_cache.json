@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T20:03:49Z",
+  "generated_at": "2026-12-31T20:47:23Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -3089,6 +3089,86 @@
           "pinpoint": "@=1073327",
           "ozid": -62741,
           "ott": 1073327
+        }
+      ]
+    },
+    "317572": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=317572",
+          "ozid": -941017,
+          "ott": 317572
+        }
+      ]
+    },
+    "891210": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=891210",
+          "ozid": -59896,
+          "ott": 891210
+        }
+      ]
+    },
+    "41294": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=41294",
+          "ozid": -36383,
+          "ott": 41294
+        }
+      ]
+    },
+    "775725": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=775725",
+          "ozid": -95210,
+          "ott": 775725
+        }
+      ]
+    },
+    "48333": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=48333",
+          "ozid": -566551,
+          "ott": 48333
+        }
+      ]
+    },
+    "285447": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=285447",
+          "ozid": -564909,
+          "ott": 285447
+        }
+      ]
+    },
+    "878960": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=878960",
+          "ozid": -121646,
+          "ott": 878960
+        }
+      ]
+    },
+    "120245": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=120245",
+          "ozid": -543526,
+          "ott": 120245
         }
       ]
     }
@@ -8101,6 +8181,62 @@
       "Euglena gracilis",
       null,
       1000
+    ],
+    "941017": [
+      941017,
+      317572,
+      76094.44,
+      "Notospermus geniculatus",
+      null,
+      2000
+    ],
+    "59896": [
+      59896,
+      891210,
+      2261.66,
+      "Thermoplasma acidophilum",
+      null,
+      500
+    ],
+    "36383": [
+      36383,
+      41294,
+      27745.87,
+      "Bacteroides thetaiotaomicron",
+      null,
+      500
+    ],
+    "566551": [
+      566551,
+      48333,
+      42081.79,
+      "Cryptococcus neoformans",
+      null,
+      1000
+    ],
+    "564909": [
+      564909,
+      285447,
+      72118.47,
+      "Ustilago maydis",
+      null,
+      2000
+    ],
+    "121646": [
+      121646,
+      878960,
+      63005.69,
+      "Cyanophora paradoxa",
+      null,
+      1000
+    ],
+    "543526": [
+      543526,
+      120245,
+      39706.18,
+      "Acanthamoeba castellanii",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -11877,6 +12013,54 @@
       "id": 62741,
       "ozid": -62741,
       "name": "Euglena gracilis"
+    },
+    "317572": {
+      "table": "leaf",
+      "id": 941017,
+      "ozid": -941017,
+      "name": "Notospermus geniculatus"
+    },
+    "891210": {
+      "table": "leaf",
+      "id": 59896,
+      "ozid": -59896,
+      "name": "Thermoplasma acidophilum"
+    },
+    "41294": {
+      "table": "leaf",
+      "id": 36383,
+      "ozid": -36383,
+      "name": "Bacteroides thetaiotaomicron"
+    },
+    "775725": {
+      "table": "leaf",
+      "id": 95210,
+      "ozid": -95210,
+      "name": "Phytophthora infestans"
+    },
+    "48333": {
+      "table": "leaf",
+      "id": 566551,
+      "ozid": -566551,
+      "name": "Cryptococcus neoformans"
+    },
+    "285447": {
+      "table": "leaf",
+      "id": 564909,
+      "ozid": -564909,
+      "name": "Ustilago maydis"
+    },
+    "878960": {
+      "table": "leaf",
+      "id": 121646,
+      "ozid": -121646,
+      "name": "Cyanophora paradoxa"
+    },
+    "120245": {
+      "table": "leaf",
+      "id": 543526,
+      "ozid": -543526,
+      "name": "Acanthamoeba castellanii"
     }
   },
   "vernacular_by_ott": [
@@ -14419,6 +14603,14 @@
     [
       570370,
       "Acorn worm"
+    ],
+    [
+      317572,
+      "Ribbon Worm"
+    ],
+    [
+      285447,
+      "corn smut"
     ]
   ],
   "vernacular_by_name": [],
@@ -18724,6 +18916,30 @@
     [
       403130,
       32446604,
+      99,
+      25000
+    ],
+    [
+      317572,
+      31350311,
+      99,
+      25000
+    ],
+    [
+      41294,
+      26817700,
+      99,
+      25000
+    ],
+    [
+      48333,
+      3602809,
+      99,
+      25000
+    ],
+    [
+      285447,
+      31931034,
       99,
       25000
     ]

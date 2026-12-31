@@ -8,19 +8,19 @@
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（14 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（15 个物种）
 - [多细胞个体怎样形成，合作怎样维持](#multicellularity)（13 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（14 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（15 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（11 个物种）
-- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（13 个物种）
+- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（14 个物种）
 - [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（19 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（11 个物种）
-- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（13 个物种）
-- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（12 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（23 个物种）
+- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（14 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（14 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（24 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（12 个物种）
-- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（11 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（12 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -44,6 +44,7 @@
 | [溶组织内阿米巴 · *Entamoeba histolytica*](Protozoa/Amoebozoa/Lobosa/Amoebida/Entamoebidae/Entamoeba/Entamoeba_histolytica/README.md) | 基因组显示大多数线粒体代谢通路被缩减或消除。残余细胞器还执行哪些功能，本页没有逐项收束。 | 只解决了问题的一部分 |
 | [Encephalitozoon cuniculi · *Encephalitozoon cuniculi*](Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md) | 微孢子虫保留了线粒体退化而来的线粒体小体。2001 年的研究推测其存在，2024 年的研究描述了其生长和分裂。系统发育分析支持微孢子虫与真菌有亲缘关系。 | 只解决了问题的一部分 |
 | [细小裸藻 · *Euglena gracilis*](Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md) | 光合眼虫，核基因组中有来自多个光合谱系的基因，支持其质体获得过程涉及多个来源的假说。这不是初级质体起源本身。 | 只解决了问题的一部分 |
+| [Cyanophora paradoxa · *Cyanophora paradoxa*](Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md) | 灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -116,6 +117,7 @@
 | [嗜酸热硫化叶菌 · *Sulfolobus acidocaldarius*](Archaea/Thermoproteota/Thermoproteia/Sulfolobales/Sulfolobaceae/Sulfolobus/Sulfolobus_acidocaldarius/README.md) | 它在约 80 °C、pH 2 的环境中生长，基因组缺少活跃移动元件。本页没有直接给出 DNA 修复实验。 | 只解决了问题的一部分 |
 | [激烈火球菌 · *Pyrococcus furiosus*](Archaea/Methanobacteriota/Thermococci/Thermococcales/Thermococcaceae/Pyrococcus/Pyrococcus_furiosus/README.md) | 超嗜热古菌。本页引用的是基因组可塑性比较，没有专门的 DNA 修复实验。 | 关键环节仍待确认 |
 | [詹氏甲烷球菌 · *Methanocaldococcus jannaschii*](Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md) | 来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。 | 只解决了问题的一部分 |
+| [Thermoplasma acidophilum · *Thermoplasma acidophilum*](Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md) | 这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -158,6 +160,7 @@
 | [赫氏颗石藻 · *Emiliania huxleyi*](Chromista/Haptophyta/Prymnesiophyceae/Isochrysidales/Noelaerhabdaceae/Emiliania/Emiliania_huxleyi/README.md) | 生活史包括单倍体和二倍体细胞，两个阶段的转录组有功能分化。这不是性别决定本身。 | 只解决了问题的一部分 |
 | [Podospora anserina · *Podospora anserina*](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | 缺失 CIA30 后，有性发育停在子囊孢子形成之前。 | 只解决了问题的一部分 |
 | [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 从专性有性到专性无性有多次独立转变，表型相似的有性和无性类型共存。 | 只解决了问题的一部分 |
+| [新型隐球菌 · *Cryptococcus neoformans*](Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md) | 异性交配和同性交配都能诱导酵母转变为菌丝。两条途径共用许多信号组分，但对交配型位点编码蛋白的依赖不同。 | 只解决了问题的一部分 |
 
 <a id="development-body-plan"></a>
 
@@ -228,6 +231,7 @@
 | [刚地弓形虫 · *Toxoplasma gondii*](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/Toxoplasma_gondii/README.md) | 顶质体被认为来自二次内共生。APP1 参与顶质体在分裂时的分配。 | 只解决了问题的一部分 |
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 共生细菌 Candidatus Endobugula sertula 合成苔藓虫素，使幼虫不易被捕食者取食。 | 这一物种上的关键事实已经比较清楚 |
 | [Rhizophagus irregularis · *Rhizophagus irregularis*](Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md) | 模式丛枝菌根真菌，必须依赖活的宿主植物。染色体级基因组显示，营养运输相关基因既有古老来源，也有该谱系特有的新基因。 | 只解决了问题的一部分 |
+| [玉米黑粉菌 · *Ustilago maydis*](Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md) | 作为互利共生的对照，这种活体营养真菌依赖活的玉米组织增殖。不同感染阶段表达的效应因子具有不同的演化速度。 | 只解决了问题的一部分 |
 
 <a id="sensory-behaviour"></a>
 
@@ -249,6 +253,8 @@
 | [美洲鲎 · *Limulus polyphemus*](Animalia/Arthropoda/Merostomata/Xiphosurida/Limulidae/Limulus/Limulus_polyphemus/README.md) | 视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象。基因组被用于注释视蛋白组成。 | 只解决了问题的一部分 |
 | [多头绒泡菌 · *Physarum polycephalum*](Protozoa/Mycetozoa/Myxomycetes/Physarales/Physaraceae/Physarum/Physarum_polycephalum/README.md) | 没有神经系统的原质团能够运动。它怎样整合环境信息，本页引用的基因组论文没有给出完整答案。 | 关键环节仍待确认 |
 | [加州海兔 · *Aplysia californica*](Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md) | 学习与记忆的细胞和分子研究模型。长期敏感化后 1 天内有广泛转录变化，一周之内几乎所有转录变化回到基线。 | 只解决了问题的一部分 |
+| [Acanthamoeba castellanii · *Acanthamoeba castellanii*](Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md) | 单细胞、自由生活的阿米巴已具有完整的酪氨酸激酶信号系统，以及多种预测的模式识别受体，为多细胞生物信号系统的起源提供了参照。 | 只解决了问题的一部分 |
+| [多形拟杆菌 · *Bacteroides thetaiotaomicron*](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | 肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>
 
@@ -281,6 +287,7 @@
 | [长牡蛎 · *Crassostrea gigas*](Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md) | 2012 年论文报道牡蛎基因组高度多态、重复序列丰富。这不是极端基因组大小的例子，只说明重复序列仍在塑造变异。 | 只解决了问题的一部分 |
 | [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 基因组分析发现近期全基因组加倍的证据。 | 只解决了问题的一部分 |
 | [骑行纳古菌 · *Nanoarchaeum equitans*](Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md) | 基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。 | 只解决了问题的一部分 |
+| [致病疫霉 · *Phytophthora infestans*](Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md) | 重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 
@@ -322,4 +329,5 @@
 | [长春花 · *Catharanthus roseus*](Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md) | 沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱积累。 | 只解决了问题的一部分 |
 | [葡萄 · *Vitis vinifera*](Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md) | 酚类化合物参与防御和葡萄酒品质。成熟和灰霉病感染会改变酚类谱，变化主要涉及羟基肉桂酸和甲氧基化合物。 | 只解决了问题的一部分 |
 | [黄花蒿 · *Artemisia annua*](Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md) | AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。 | 只解决了问题的一部分 |
+| [Notospermus geniculatus · *Notospermus geniculatus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md) | 纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。 | 只解决了问题的一部分 |
 
