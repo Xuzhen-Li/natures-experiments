@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T20:03:49Z",
+  "generated_at": "2026-12-31T20:47:23Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 116,
+  "species_count": 124,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -18833,6 +18833,215 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "notospermus-geniculatus",
+      "sci_name": "Notospermus geniculatus",
+      "display_species": "Notospermus geniculatus",
+      "common_zh": "Notospermus geniculatus",
+      "common_en": "Notospermus geniculatus",
+      "kingdom_or_clade": "Animalia / Nemertea / Pilidiophora / Heteronemertea / Lineidae",
+      "intake_type": "emerging_model",
+      "synonyms": [
+        "Lineus geniculatus"
+      ],
+      "ncbi_taxid": 416868,
+      "oz_ott": 317572,
+      "oz_name": "Notospermus geniculatus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 317572（ozid -941017）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "纽形动物；基因组显示毒素相关基因的谱系扩张",
+      "documentary_story": "Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "notospermus-geniculatus-trait",
+          "name_zh": "纽形动物；基因组显示毒素相关基因的谱系扩张",
+          "name_en": "Notospermus geniculatus",
+          "description_zh": "基因组系统分析确定了纽形动物在冠轮动物中的位置，并发现先天免疫和毒素相关基因的谱系特有扩张。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身体细长呈带状；文献记载地中海个体体长可达 1 m，宽 15 mm。[S2]",
+        "physiology_zh": "基因组系统分析确定了纽形动物在冠轮动物中的位置，并发现先天免疫和毒素相关基因的谱系特有扩张。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_002633025.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 858599399,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_002633025.1`，记录名为 Notospermus geniculatus，级别 Scaffold，总长 858,599,399 bp，该记录没有给出染色体数。[S3] 2018 年报道了核基因组草图。[S1] 线粒体基因组另有独立研究，长度为 15,180 bp。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_002633025.1`，记录名为 Notospermus geniculatus，级别 Scaffold，总长 858,599,399 bp，该记录没有给出染色体数。[S3] 2018 年报道了核基因组草图。[S1] 线粒体基因组另有独立研究，长度为 15,180 bp。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/416868/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Lingula anatina",
+          "common_zh": "鸭嘴海豆芽",
+          "oz_ott": 1027439,
+          "oz_name": "Lingula anatina",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "腕足动物，属于冠轮动物；Luo 等（2018）的系统分析支持纽形动物与帚虫动物、腕足动物组成的类群互为姐妹群。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "腕足动物，属于冠轮动物；Luo 等（2018）的系统分析支持纽形动物与帚虫动物、腕足动物组成的类群互为姐妹群。",
+          "why_close_zh": "腕足动物，属于冠轮动物；Luo 等（2018）的系统分析支持纽形动物与帚虫动物、腕足动物组成的类群互为姐妹群。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Branchiostoma floridae",
+          "common_zh": "佛罗里达文昌鱼",
+          "oz_ott": 176532,
+          "oz_name": "Branchiostoma floridae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "后口动物，可用于比较冠轮动物和后口动物保留的核心基因。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "后口动物，可用于比较冠轮动物和后口动物保留的核心基因。",
+          "independence_zh": "后口动物，可用于比较冠轮动物和后口动物保留的核心基因。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "notospermus-geniculatus-solved",
+          "title_zh": "纽形动物基因组与冠轮动物的演化",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组系统分析确定了纽形动物在冠轮动物中的位置，并发现先天免疫和毒素相关基因的谱系特有扩张。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/s41559-017-0389-y",
+          "source_id": "S1",
+          "verbatim_quote": "Furthermore, we observe lineage-specific expansions of innate immunity and toxin-related genes."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "notospermus-geniculatus-open",
+          "question_zh": "扩张的毒素相关基因编码哪些产物，这些产物是否参与捕食或防御，本页引用的研究没有确定。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1027439,
+          "convergent_ott": 176532,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Luo YJ, Kanda M, Koyanagi R, et al. (2018). Nemertean and phoronid genomes reveal lophotrochozoan evolution and the origin of bilaterian heads. Nature ecology & evolution.",
+          "url": "https://doi.org/10.1038/s41559-017-0389-y"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Jiang JQ, Deng RG (2018). Characterization of the complete mitochondrial genome of Notospermus geniculatus. Mitochondrial DNA. Part B, Resources.",
+          "url": "https://doi.org/10.1080/23802359.2018.1522976"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 416868",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/416868/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2508351",
+          "url": "https://www.gbif.org/species/2508351"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2508351/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Nemertea",
+        "Pilidiophora",
+        "Heteronemertea",
+        "Lineidae",
+        "Notospermus",
+        "Notospermus_geniculatus"
+      ],
+      "github_doc_path": "species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "trichoplax-adhaerens",
       "sci_name": "Trichoplax adhaerens",
       "display_species": "Trichoplax adhaerens",
@@ -20768,6 +20977,217 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "thermoplasma-acidophilum",
+      "sci_name": "Thermoplasma acidophilum",
+      "display_species": "Thermoplasma acidophilum",
+      "common_zh": "Thermoplasma acidophilum",
+      "common_en": "Thermoplasma acidophilum",
+      "kingdom_or_clade": "Archaea / Thermoplasmatota / Thermoplasmata / Thermoplasmatales / Thermoplasmataceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 2303,
+      "oz_ott": 891210,
+      "oz_name": "Thermoplasma acidophilum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 891210（ozid -59896）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "自热煤矸石堆和硫质喷气孔地区",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "高温酸性环境中的古菌；细胞没有刚性细胞壁",
+      "documentary_story": "Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "论文将其称为 scavenger，即利用环境中现成物质的古菌。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "thermoplasma-acidophilum-trait",
+          "name_zh": "高温酸性环境中的古菌；细胞没有刚性细胞壁",
+          "name_en": "Thermoplasma acidophilum",
+          "description_zh": "HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "没有刚性细胞壁，细胞由质膜包围。[S1]",
+        "physiology_zh": "HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000195915.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1564906,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000195915.1`，记录名为 Thermoplasma acidophilum DSM 1728，级别 Complete Genome，总长 1,564,906 bp，记录的染色体数为 1。[S3] 2000 年报道的基因组为 1,564,905 bp，当前 NCBI 记录为 1,564,906 bp。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000195915.1`，记录名为 Thermoplasma acidophilum DSM 1728，级别 Complete Genome，总长 1,564,906 bp，记录的染色体数为 1。[S3] 2000 年报道的基因组为 1,564,905 bp，当前 NCBI 记录为 1,564,906 bp。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2303/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Pyrococcus furiosus",
+          "common_zh": "激烈火球菌",
+          "oz_ott": 1043510,
+          "oz_name": "Pyrococcus furiosus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为生活在高温环境中的古菌，可用于比较极端环境下的代谢。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为生活在高温环境中的古菌，可用于比较极端环境下的代谢。",
+          "why_close_zh": "同为生活在高温环境中的古菌，可用于比较极端环境下的代谢。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Sulfolobus acidocaldarius",
+          "common_zh": "嗜酸热硫化叶菌",
+          "oz_ott": 98118,
+          "oz_name": "Sulfolobus acidocaldarius",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "嗜酸热硫化叶菌也生活在高温酸性环境中；Ruepp 等（2000）研究的近缘嗜酸热古菌是 Sulfolobus solfataricus，而不是当前这个对照种。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "嗜酸热硫化叶菌也生活在高温酸性环境中；Ruepp 等（2000）研究的近缘嗜酸热古菌是 Sulfolobus solfataricus，而不是当前这个对照种。",
+          "independence_zh": "嗜酸热硫化叶菌也生活在高温酸性环境中；Ruepp 等（2000）研究的近缘嗜酸热古菌是 Sulfolobus solfataricus，而不是当前这个对照种。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "thermoplasma-acidophilum-solved",
+          "title_zh": "高温酸性环境中没有刚性细胞壁的古菌",
+          "genes_or_pathways": [
+            "HTa",
+            "Alba",
+            "Rad50"
+          ],
+          "summary_zh": "HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/35035069",
+          "source_id": "S1",
+          "verbatim_quote": "Thermoplasma acidophilum is a thermoacidophilic archaeon that thrives at 59 degrees C and pH 2, which was isolated from self-heating coal refuse piles and solfatara fields."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "thermoplasma-acidophilum-open",
+          "question_zh": "细胞膜、蛋白质和染色体各自对耐受高温和强酸有多大贡献，本页引用的研究没有分开测定。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1043510,
+          "convergent_ott": 98118,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ruepp A, Graml W, Santos-Martinez ML, et al. (2000). The genome sequence of the thermoacidophilic scavenger Thermoplasma acidophilum. Nature.",
+          "url": "https://doi.org/10.1038/35035069"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Maruyama H, Prieto EI, Nambu T, et al. (2020). Different Proteins Mediate Step-Wise Chromosome Architectures in Thermoplasma acidophilum and Pyrobaculum calidifontis. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2020.01247"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2303",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2303/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 1000089",
+          "url": "https://www.gbif.org/species/1000089"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000089/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md",
+      "taxonomy_path": [
+        "Archaea",
+        "Thermoplasmatota",
+        "Thermoplasmata",
+        "Thermoplasmatales",
+        "Thermoplasmataceae",
+        "Thermoplasma",
+        "Thermoplasma_acidophilum"
+      ],
+      "github_doc_path": "species/Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "sulfolobus-acidocaldarius",
       "sci_name": "Sulfolobus acidocaldarius",
       "display_species": "Sulfolobus acidocaldarius",
@@ -21183,6 +21603,225 @@
         "Streptomyces_coelicolor"
       ],
       "github_doc_path": "species/Bacteria/Actinobacteriota/Actinomycetia/Streptomycetales/Streptomycetaceae/Streptomyces/Streptomyces_coelicolor/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "bacteroides-thetaiotaomicron",
+      "sci_name": "Bacteroides thetaiotaomicron",
+      "display_species": "Bacteroides thetaiotaomicron",
+      "common_zh": "多形拟杆菌",
+      "common_en": "Bacteroides thetaiotaomicron",
+      "kingdom_or_clade": "Bacteria / Bacteroidota / Bacteroidia / Bacteroidales / Bacteroidaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 818,
+      "oz_ott": 41294,
+      "oz_name": "Bacteroides thetaiotaomicron",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 41294（ozid -36383）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "人类远端肠道",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "人类肠道共生细菌；识别并降解复杂多糖",
+      "documentary_story": "多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "利用植物细胞壁多糖和宿主聚糖的厌氧菌。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "bacteroides-thetaiotaomicron-trait",
+          "name_zh": "人类肠道共生细菌；识别并降解复杂多糖",
+          "name_en": "Bacteroides thetaiotaomicron",
+          "description_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "革兰氏阴性厌氧菌，依靠膜蛋白复合物获取和分解多糖。[S1][S2]",
+        "physiology_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_014131755.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 6304193,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacteroides thetaiotaomicron，级别 Complete Genome，总长 6,304,193 bp，记录的染色体数为 2。[S3] 2003 年报道的蛋白质组包含 4779 个成员。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 2,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacteroides thetaiotaomicron，级别 Complete Genome，总长 6,304,193 bp，记录的染色体数为 2。[S3] 2003 年报道的蛋白质组包含 4779 个成员。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/818/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已通过基因失活实验确定多糖利用位点的功能。[S2]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种常见于肠道的细菌，属于不同的细菌门，可用于比较肠道细菌的代谢和环境感知。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种常见于肠道的细菌，属于不同的细菌门，可用于比较肠道细菌的代谢和环境感知。",
+          "why_close_zh": "另一种常见于肠道的细菌，属于不同的细菌门，可用于比较肠道细菌的代谢和环境感知。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Rhizophagus irregularis",
+          "common_zh": "Rhizophagus irregularis",
+          "oz_ott": 403130,
+          "oz_name": "Rhizophagus irregularis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与植物共生的真菌，可作为另一种生物间营养交换关系的参照。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与植物共生的真菌，可作为另一种生物间营养交换关系的参照。",
+          "independence_zh": "与植物共生的真菌，可作为另一种生物间营养交换关系的参照。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "bacteroides-thetaiotaomicron-solved",
+          "title_zh": "肠道细菌怎样识别不同的多糖",
+          "genes_or_pathways": [
+            "Sus",
+            "PUL"
+          ],
+          "summary_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.1080029",
+          "source_id": "S1",
+          "verbatim_quote": "Its 4779-member proteome includes an elaborate apparatus for acquiring and hydrolyzing otherwise indigestible dietary polysaccharides and an associated environment-sensing system consisting of a large repertoire of extracytoplasmic function sigma factors and one- and two-component signal transduction systems."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "bacteroides-thetaiotaomicron-open",
+          "question_zh": "多种多糖同时存在时，细菌怎样在不同多糖利用位点之间分配资源，本页引用的研究没有给出完整答案。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 403130,
+          "problem_tags": [
+            "symbiosis",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Xu J, Bjursell MK, Himrod J, et al. (2003). A genomic view of the human-Bacteroides thetaiotaomicron symbiosis. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.1080029"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Martens EC, Lowe EC, Chiang H, et al. (2011). Recognition and degradation of plant cell wall polysaccharides by two human gut symbionts. PLoS biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.1001221"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 818",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/818/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3228377",
+          "url": "https://www.gbif.org/species/3228377"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q798597: Bacteroides thetaiotaomicron",
+          "url": "https://www.wikidata.org/wiki/Q798597"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228377/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Bacteroidota",
+        "Bacteroidia",
+        "Bacteroidales",
+        "Bacteroidaceae",
+        "Bacteroides",
+        "Bacteroides_thetaiotaomicron"
+      ],
+      "github_doc_path": "species/Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -24223,6 +24862,222 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "phytophthora-infestans",
+      "sci_name": "Phytophthora infestans",
+      "display_species": "Phytophthora infestans",
+      "common_zh": "致病疫霉",
+      "common_en": "Phytophthora infestans",
+      "kingdom_or_clade": "Chromista / Oomycota / Peronosporea / Peronosporales / Peronosporaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4787,
+      "oz_ott": 775725,
+      "oz_name": "Phytophthora infestans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 775725（ozid -95210）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "马铃薯等宿主植物",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "引起马铃薯晚疫病的卵菌；基因组富含重复序列",
+      "documentary_story": "致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "植物病原卵菌。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "phytophthora-infestans-trait",
+          "name_zh": "引起马铃薯晚疫病的卵菌；基因组富含重复序列",
+          "name_en": "Phytophthora infestans",
+          "description_zh": "吸器通过不同分泌途径递送细胞质效应因子和质外体效应因子。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "卵菌，感染期间形成与植物细胞密切接触的吸器。[S1][S2]",
+        "physiology_zh": "吸器通过不同分泌途径递送细胞质效应因子和质外体效应因子。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000142945.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 228543505,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phytophthora infestans T30-4，级别 Scaffold，总长 228,543,505 bp，该记录没有给出染色体数。[S3] 2009 年报道的基因组约为 240 Mb，重复 DNA 约占 74%。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phytophthora infestans T30-4，级别 Scaffold，总长 228,543,505 bp，该记录没有给出染色体数。[S3] 2009 年报道的基因组约为 240 Mb，重复 DNA 约占 74%。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4787/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已获得表达荧光蛋白融合效应因子的转化菌株。[S2]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Thalassiosira pseudonana",
+          "common_zh": "假微型海链藻",
+          "oz_ott": 753596,
+          "oz_name": "Thalassiosira pseudonana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "卵菌与褐藻、硅藻等生物相关；硅藻进行光合作用，可用于比较不同生活方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "卵菌与褐藻、硅藻等生物相关；硅藻进行光合作用，可用于比较不同生活方式。",
+          "why_close_zh": "卵菌与褐藻、硅藻等生物相关；硅藻进行光合作用，可用于比较不同生活方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Rhizophagus irregularis",
+          "common_zh": "Rhizophagus irregularis",
+          "oz_ott": 403130,
+          "oz_name": "Rhizophagus irregularis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "真菌界中的植物共生生物，可用于比较独立形成的植物相互作用。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "真菌界中的植物共生生物，可用于比较独立形成的植物相互作用。",
+          "independence_zh": "真菌界中的植物共生生物，可用于比较独立形成的植物相互作用。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "phytophthora-infestans-solved",
+          "title_zh": "形态类似真菌的卵菌及其扩展的基因组",
+          "genes_or_pathways": [
+            "Pi04314",
+            "EPIC1"
+          ],
+          "summary_zh": "吸器通过不同分泌途径递送细胞质效应因子和质外体效应因子。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature08358",
+          "source_id": "S1",
+          "verbatim_quote": "Its expansion results from a proliferation of repetitive DNA accounting for approximately 74% of the genome."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "phytophthora-infestans-open",
+          "question_zh": "重复序列区域是否直接促进效应因子基因的产生和变化，以及这类变化如何使病原体克服宿主抗性，仍需进一步检验。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 753596,
+          "convergent_ott": 403130,
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_expansion"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Haas BJ, Kamoun S, Zody MC, et al. (2009). Genome sequence and analysis of the Irish potato famine pathogen Phytophthora infestans. Nature.",
+          "url": "https://doi.org/10.1038/nature08358"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wang S, Boevink PC, Welsh L, et al. (2017). Delivery of cytoplasmic and apoplastic effectors from Phytophthora infestans haustoria by distinct secretion pathways. The New phytologist.",
+          "url": "https://doi.org/10.1111/nph.14696"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 4787",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4787/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3203716",
+          "url": "https://www.gbif.org/species/3203716"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q149072: Phytophthora infestans",
+          "url": "https://www.wikidata.org/wiki/Q149072"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3203716/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Oomycota",
+        "Peronosporea",
+        "Peronosporales",
+        "Peronosporaceae",
+        "Phytophthora",
+        "Phytophthora_infestans"
+      ],
+      "github_doc_path": "species/Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "aspergillus-nidulans",
       "sci_name": "Aspergillus nidulans",
       "display_species": "Aspergillus nidulans",
@@ -25096,6 +25951,442 @@
         "Podospora_anserina"
       ],
       "github_doc_path": "species/Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "cryptococcus-neoformans",
+      "sci_name": "Cryptococcus neoformans",
+      "display_species": "Cryptococcus neoformans",
+      "common_zh": "新型隐球菌",
+      "common_en": "Cryptococcus neoformans",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Tremellomycetes / Tremellales / Cryptococcaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5207,
+      "oz_ott": 48333,
+      "oz_name": "Cryptococcus neoformans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 48333（ozid -566551）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "自然环境，也可感染人体",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "有荚膜的担子菌酵母；异性和同性交配均可形成菌丝",
+      "documentary_story": "新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "异性交配和同性交配均可诱导酵母向菌丝转换；异性交配后可形成二倍体酵母。[S2]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "异养真菌，也可作为机会性病原体感染人类。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "cryptococcus-neoformans-trait",
+          "name_zh": "有荚膜的担子菌酵母；异性和同性交配均可形成菌丝",
+          "name_en": "Cryptococcus neoformans",
+          "description_zh": "Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共同使用这些转录因子。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "细胞外有荚膜，在印度墨汁负染的显微照片中，荚膜表现为细胞周围的透明区域。可在单细胞酵母和多细胞菌丝之间转换。[S2]",
+        "physiology_zh": "Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共同使用这些转录因子。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000149245.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 18891193,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000149245.1`，记录名为 Cryptococcus neoformans H99，级别 Chromosome，总长 18,891,193 bp，记录的染色体数为 14。[S3] 2005 年报道的基因组约为 20 Mb。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 14,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000149245.1`，记录名为 Cryptococcus neoformans H99，级别 Chromosome，总长 18,891,193 bp，记录的染色体数为 14。[S3] 2005 年报道的基因组约为 20 Mb。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5207/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已使用农杆菌介导的插入突变和全基因组微阵列研究其分化。[S2]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "子囊菌门的酵母，可用于比较不同真菌谱系的交配和形态转换。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "子囊菌门的酵母，可用于比较不同真菌谱系的交配和形态转换。",
+          "why_close_zh": "子囊菌门的酵母，可用于比较不同真菌谱系的交配和形态转换。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dictyostelium discoideum",
+          "common_zh": "盘基网柄菌",
+          "oz_ott": 160850,
+          "oz_name": "Dictyostelium discoideum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "阿米巴原虫，可从单细胞状态转向多细胞发育；本页没有比较二者的分子机制。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "阿米巴原虫，可从单细胞状态转向多细胞发育；本页没有比较二者的分子机制。",
+          "independence_zh": "阿米巴原虫，可从单细胞状态转向多细胞发育；本页没有比较二者的分子机制。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "cryptococcus-neoformans-solved",
+          "title_zh": "异性交配与同性交配中的菌丝发育",
+          "genes_or_pathways": [
+            "CPK1",
+            "MAT2",
+            "ZNF2",
+            "SXI1",
+            "SXI2"
+          ],
+          "summary_zh": "Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共同使用这些转录因子。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.1103773",
+          "source_id": "S1",
+          "verbatim_quote": "Cryptococcus neoformans is a basidiomycetous yeast ubiquitous in the environment, a model for fungal pathogenesis, and an opportunistic human pathogen of global importance."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "cryptococcus-neoformans-open",
+          "question_zh": "同性交配和异性交配怎样产生不同的发育结果，以及相关调控网络如何影响自然环境中的传播，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 356221,
+          "convergent_ott": 160850,
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Loftus BJ, Fung E, Roncaglia P, et al. (2005). The genome of the basidiomycetous yeast and human pathogen Cryptococcus neoformans. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.1103773"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lin X, Jackson JC, Feretzaki M, Xue C, Heitman J (2010). Transcription factors Mat2 and Znf2 operate cellular circuits orchestrating opposite- and same-sex mating in Cryptococcus neoformans. PLoS genetics.",
+          "url": "https://doi.org/10.1371/journal.pgen.1000953"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5207",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5207/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5237368",
+          "url": "https://www.gbif.org/species/5237368"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q131924: Cryptococcus neoformans",
+          "url": "https://www.wikidata.org/wiki/Q131924"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5237368/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Tremellomycetes",
+        "Tremellales",
+        "Cryptococcaceae",
+        "Cryptococcus",
+        "Cryptococcus_neoformans"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "ustilago-maydis",
+      "sci_name": "Ustilago maydis",
+      "display_species": "Ustilago maydis",
+      "common_zh": "玉米黑粉菌",
+      "common_en": "Ustilago maydis",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Ustilaginomycetes / Ustilaginales / Ustilaginaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Mycosarcoma maydis"
+      ],
+      "ncbi_taxid": 5270,
+      "oz_ott": 285447,
+      "oz_name": "Ustilago maydis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 285447（ozid -564909）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "玉米植株",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "玉米的活体营养病原真菌；分泌蛋白决定侵染结果",
+      "documentary_story": "玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "活体营养寄生，依赖活的玉米组织。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ustilago-maydis-trait",
+          "name_zh": "玉米的活体营养病原真菌；分泌蛋白决定侵染结果",
+          "name_en": "Ustilago maydis",
+          "description_zh": "小型分泌蛋白基因簇在受感染组织中诱导表达，删除部分基因簇会改变真菌的毒力。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "担子菌，感染玉米时引发菌瘿；属于依赖活的宿主组织的活体营养寄生菌。[S1]",
+        "physiology_zh": "小型分泌蛋白基因簇在受感染组织中诱导表达，删除部分基因簇会改变真菌的毒力。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000328475.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 19664356,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000328475.2`，记录名为 Mycosarcoma maydis，级别 Chromosome，总长 19,664,356 bp，记录的染色体数为 23。[S3] 2006 年的组装为 20.5 Mb，与当前 NCBI 组装大小不同，本页分别列出。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 23,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000328475.2`，记录名为 Mycosarcoma maydis，级别 Chromosome，总长 19,664,356 bp，记录的染色体数为 23。[S3] 2006 年的组装为 20.5 Mb，与当前 NCBI 组装大小不同，本页分别列出。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5270/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "已通过删除分泌蛋白基因簇验证其致病作用。[S1]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Rhizophagus irregularis",
+          "common_zh": "Rhizophagus irregularis",
+          "oz_ott": 403130,
+          "oz_name": "Rhizophagus irregularis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为与植物密切相关的真菌，但丛枝菌根真菌与植物根系形成共生，可用于比较不同的植物—真菌关系。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为与植物密切相关的真菌，但丛枝菌根真菌与植物根系形成共生，可用于比较不同的植物—真菌关系。",
+          "why_close_zh": "同为与植物密切相关的真菌，但丛枝菌根真菌与植物根系形成共生，可用于比较不同的植物—真菌关系。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Medicago truncatula",
+          "common_zh": "蒺藜苜蓿",
+          "oz_ott": 1060499,
+          "oz_name": "Medicago truncatula",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "豆科植物，可通过根瘤与根瘤菌建立互利共生，作为另一种植物与微生物相互作用的参照。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "豆科植物，可通过根瘤与根瘤菌建立互利共生，作为另一种植物与微生物相互作用的参照。",
+          "independence_zh": "豆科植物，可通过根瘤与根瘤菌建立互利共生，作为另一种植物与微生物相互作用的参照。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "ustilago-maydis-solved",
+          "title_zh": "依赖活的玉米组织生长的真菌",
+          "genes_or_pathways": [
+            "Pep1"
+          ],
+          "summary_zh": "小型分泌蛋白基因簇在受感染组织中诱导表达，删除部分基因簇会改变真菌的毒力。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature05248",
+          "source_id": "S1",
+          "verbatim_quote": "Ustilago maydis is a ubiquitous pathogen of maize and a well-established model organism for the study of plant-microbe interactions."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "ustilago-maydis-open",
+          "question_zh": "效应因子之间存在功能重复，哪些效应因子在不同玉米基因型中是必需的，还需要逐一检验。[S2]",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 403130,
+          "convergent_ott": 1060499,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Kämper J, Kahmann R, Bölker M, et al. (2006). Insights from the genome of the biotrophic fungal plant pathogen Ustilago maydis. Nature.",
+          "url": "https://doi.org/10.1038/nature05248"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Depotter JRL, Zuo W, Hansen M, et al. (2020). Effectors with Different Gears: Divergence of Ustilago maydis Effector Genes Is Associated with Their Temporal Expression Pattern during Plant Infection. Journal of fungi (Basel, Switzerland).",
+          "url": "https://doi.org/10.3390/jof7010016"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5270",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5270/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 8092646",
+          "url": "https://www.gbif.org/species/8092646"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q1430040: Ustilago maydis",
+          "url": "https://www.wikidata.org/wiki/Q1430040"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8092646/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Ustilaginomycetes",
+        "Ustilaginales",
+        "Ustilaginaceae",
+        "Ustilago",
+        "Ustilago_maydis"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -27114,6 +28405,213 @@
         "Volvox_carteri"
       ],
       "github_doc_path": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Volvocaceae/Volvox/Volvox_carteri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "cyanophora-paradoxa",
+      "sci_name": "Cyanophora paradoxa",
+      "display_species": "Cyanophora paradoxa",
+      "common_zh": "Cyanophora paradoxa",
+      "common_en": "Cyanophora paradoxa",
+      "kingdom_or_clade": "Plantae / Glaucophyta / Glaucophyceae / Glaucocystales / Glaucocystaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 2762,
+      "oz_ott": 878960,
+      "oz_name": "Cyanophora paradoxa",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 878960（ozid -121646）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水浮游环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "灰胞藻；质体保留肽聚糖层",
+      "documentary_story": "Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "光合藻类。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "cyanophora-paradoxa-trait",
+          "name_zh": "灰胞藻；质体保留肽聚糖层",
+          "name_en": "Cyanophora paradoxa",
+          "description_zh": "基因组比较支持原始质体的单一起源，并提示衣原体样细菌曾向早期藻类转移与碳代谢有关的基因。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "具有两根鞭毛的单细胞藻类；质体含有肽聚糖、类囊体和中央的蛋白核。[S2]",
+        "physiology_zh": "基因组比较支持原始质体的单一起源，并提示衣原体样细菌曾向早期藻类转移与碳代谢有关的基因。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_004431415.1",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 98351904,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyanophora paradoxa，级别 Contig，总长 98,351,904 bp，该记录没有给出染色体数。[S3] 2019 年利用长读段获得约 100 Mb 的核基因组组装。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyanophora paradoxa，级别 Contig，总长 98,351,904 bp，该记录没有给出染色体数。[S3] 2019 年利用长读段获得约 100 Mb 的核基因组组装。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2762/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Cyanidioschyzon merolae",
+          "common_zh": "温泉红藻",
+          "oz_ott": 85503,
+          "oz_name": "Cyanidioschyzon merolae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "红藻也属于原始质体生物，可用于比较不同原始质体谱系保留的特征。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "红藻也属于原始质体生物，可用于比较不同原始质体谱系保留的特征。",
+          "why_close_zh": "红藻也属于原始质体生物，可用于比较不同原始质体谱系保留的特征。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Euglena gracilis",
+          "common_zh": "细小裸藻",
+          "oz_ott": 1073327,
+          "oz_name": "Euglena gracilis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一类具有光合能力的真核生物，但不属于原始质体生物，可用于比较不同光合谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一类具有光合能力的真核生物，但不属于原始质体生物，可用于比较不同光合谱系。",
+          "independence_zh": "另一类具有光合能力的真核生物，但不属于原始质体生物，可用于比较不同光合谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "cyanophora-paradoxa-solved",
+          "title_zh": "保留肽聚糖的质体与早期光合作用",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组比较支持原始质体的单一起源，并提示衣原体样细菌曾向早期藻类转移与碳代谢有关的基因。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.1213561",
+          "source_id": "S1",
+          "verbatim_quote": "We analyzed draft genome and transcriptome data from the basally diverging alga Cyanophora paradoxa and provide evidence for a single origin of the primary plastid in the eukaryote supergroup Plantae."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "cyanophora-paradoxa-open",
+          "question_zh": "灰胞藻质体的肽聚糖在质体分裂和维护中分别起什么作用，仍需进一步检验。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 85503,
+          "convergent_ott": 1073327,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Price DC, Chan CX, Yoon HS, et al. (2012). Cyanophora paradoxa genome elucidates origin of photosynthesis in algae and plants. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.1213561"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Price DC, Goodenough UW, Roth R, et al. (2019). Analysis of an improved Cyanophora paradoxa genome assembly. DNA research : an international journal for rapid publication of reports on genes and genomes.",
+          "url": "https://doi.org/10.1093/dnares/dsz009"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2762",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2762/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2687908",
+          "url": "https://www.gbif.org/species/2687908"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687908/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Glaucophyta",
+        "Glaucophyceae",
+        "Glaucocystales",
+        "Glaucocystaceae",
+        "Cyanophora",
+        "Cyanophora_paradoxa"
+      ],
+      "github_doc_path": "species/Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -29701,6 +31199,223 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "acanthamoeba-castellanii",
+      "sci_name": "Acanthamoeba castellanii",
+      "display_species": "Acanthamoeba castellanii",
+      "common_zh": "Acanthamoeba castellanii",
+      "common_en": "Acanthamoeba castellanii",
+      "kingdom_or_clade": "Protozoa / Amoebozoa / Lobosa / Amoebida / Acanthamoebidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5755,
+      "oz_ott": 120245,
+      "oz_name": "Acanthamoeba castellanii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 120245（ozid -543526）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤、自然水体及人工水环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "自由生活的单细胞阿米巴；可形成休眠包囊",
+      "documentary_story": "Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本页引用的摘要未说明其具体营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "acanthamoeba-castellanii-trait",
+          "name_zh": "自由生活的单细胞阿米巴；可形成休眠包囊",
+          "name_en": "Acanthamoeba castellanii",
+          "description_zh": "基因组编码酪氨酸激酶信号系统以及多种模式识别受体。[S1] 包囊形成早期，细胞骨架和翻译相关位点发生快速磷酸化调控。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "dormancy",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "滋养体具有棘足，用于运动；包囊壁由外层和内层构成。[S5]",
+        "physiology_zh": "基因组编码酪氨酸激酶信号系统以及多种模式识别受体。[S1] 包囊形成早期，细胞骨架和翻译相关位点发生快速磷酸化调控。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000313135.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 42019824,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000313135.1`，记录名为 Acanthamoeba castellanii str. Neff，级别 Scaffold，总长 42,019,824 bp，该记录没有给出染色体数。[S3] 2013 年的基因组分析预测有 15,455 个基因。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000313135.1`，记录名为 Acanthamoeba castellanii str. Neff，级别 Scaffold，总长 42,019,824 bp，该记录没有给出染色体数。[S3] 2013 年的基因组分析预测有 15,455 个基因。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5755/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Entamoeba histolytica",
+          "common_zh": "溶组织内阿米巴",
+          "oz_ott": 120250,
+          "oz_name": "Entamoeba histolytica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属阿米巴目的寄生性原生生物，可用于比较自由生活与寄生生活方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同属阿米巴目的寄生性原生生物，可用于比较自由生活与寄生生活方式。",
+          "why_close_zh": "同属阿米巴目的寄生性原生生物，可用于比较自由生活与寄生生活方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Capsaspora owczarzaki",
+          "common_zh": "Capsaspora owczarzaki",
+          "oz_ott": 1053060,
+          "oz_name": "Capsaspora owczarzaki",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与动物关系较近的单细胞生物，可用于比较多细胞生物起源之前的细胞信号系统。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与动物关系较近的单细胞生物，可用于比较多细胞生物起源之前的细胞信号系统。",
+          "independence_zh": "与动物关系较近的单细胞生物，可用于比较多细胞生物起源之前的细胞信号系统。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "acanthamoeba-castellanii-solved",
+          "title_zh": "单细胞阿米巴中的信号系统与包囊",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组编码酪氨酸激酶信号系统以及多种模式识别受体。[S1] 包囊形成早期，细胞骨架和翻译相关位点发生快速磷酸化调控。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/gb-2013-14-2-r11",
+          "source_id": "S1",
+          "verbatim_quote": "Ac manifests a complex signaling and cell communication repertoire, including a complete tyrosine kinase signaling toolkit and a comparable diversity of predicted extracellular receptors to that found in the facultatively multicellular dictyostelids."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "acanthamoeba-castellanii-open",
+          "question_zh": "哪些信号使滋养体进入包囊状态，以及磷酸化变化中哪些是决定性的调控步骤，仍需通过功能实验检验。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 120250,
+          "convergent_ott": 1053060,
+          "problem_tags": [
+            "dormancy",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "dormancy",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Clarke M, Lohan AJ, Liu B, et al. (2013). Genome of Acanthamoeba castellanii highlights extensive lateral gene transfer and early evolution of tyrosine kinase signaling. Genome biology.",
+          "url": "https://doi.org/10.1186/gb-2013-14-2-r11"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Bernard C, Locard-Paulet M, Noël C, et al. (2022). A time-resolved multi-omics atlas of Acanthamoeba castellanii encystment. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-022-31832-0"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5755",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5755/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5425243",
+          "url": "https://www.gbif.org/species/5425243"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Choaji M, Samba-Louaka A, Fechtali-Moute Z, Aucher W, Pomel S (2025). Encystment and Excystment Processes in Acanthamoeba castellanii: An Emphasis on Cellulose Involvement. Pathogens (Basel, Switzerland).",
+          "url": "https://doi.org/10.3390/pathogens14030268"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425243/iucnRedListCategory）。",
+        "本页主图和卡片使用已核验的开放获取论文显微照片。[S5]"
+      ],
+      "source_file": "species/Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md",
+      "taxonomy_path": [
+        "Protozoa",
+        "Amoebozoa",
+        "Lobosa",
+        "Amoebida",
+        "Acanthamoebidae",
+        "Acanthamoeba",
+        "Acanthamoeba_castellanii"
+      ],
+      "github_doc_path": "species/Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "entamoeba-histolytica",
       "sci_name": "Entamoeba histolytica",
       "display_species": "Entamoeba histolytica",
@@ -31760,6 +33475,7 @@
     "51009": "aplysia-californica",
     "1096310": "potamopyrgus-antipodarum",
     "395048": "caenorhabditis-elegans",
+    "317572": "notospermus-geniculatus",
     "570365": "trichoplax-adhaerens",
     "101220": "dugesia-japonica",
     "707499": "amphimedon-queenslandica",
@@ -31768,8 +33484,10 @@
     "44033": "methanocaldococcus-jannaschii",
     "1043510": "pyrococcus-furiosus",
     "395935": "nanoarchaeum-equitans",
+    "891210": "thermoplasma-acidophilum",
     "98118": "sulfolobus-acidocaldarius",
     "102276": "streptomyces-coelicolor",
+    "41294": "bacteroides-thetaiotaomicron",
     "4646": "prochlorococcus-marinus",
     "563955": "deinococcus-radiodurans",
     "1084928": "bacillus-subtilis",
@@ -31783,10 +33501,13 @@
     "252145": "toxoplasma-gondii",
     "753596": "thalassiosira-pseudonana",
     "878345": "ectocarpus-siliculosus",
+    "775725": "phytophthora-infestans",
     "117339": "aspergillus-nidulans",
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
+    "48333": "cryptococcus-neoformans",
+    "285447": "ustilago-maydis",
     "708156": "spizellomyces-punctatus",
     "403130": "rhizophagus-irregularis",
     "735973": "phycomyces-blakesleeanus",
@@ -31796,6 +33517,7 @@
     "899673": "klebsormidium-nitens",
     "33153": "chlamydomonas-reinhardtii",
     "391120": "volvox-carteri",
+    "878960": "cyanophora-paradoxa",
     "56596": "marchantia-polymorpha",
     "85503": "cyanidioschyzon-merolae",
     "994084": "ginkgo-biloba",
@@ -31808,6 +33530,7 @@
     "756728": "vitis-vinifera",
     "1075736": "pinus-taeda",
     "58528": "azolla-filiculoides",
+    "120245": "acanthamoeba-castellanii",
     "120250": "entamoeba-histolytica",
     "1002450": "salpingoeca-rosetta",
     "1053060": "capsaspora-owczarzaki",
@@ -32056,6 +33779,10 @@
     "Caenorhabditis_elegans": "caenorhabditis-elegans",
     "Caenorhabditis-elegans": "caenorhabditis-elegans",
     "caenorhabditis_elegans": "caenorhabditis-elegans",
+    "notospermus-geniculatus": "notospermus-geniculatus",
+    "Notospermus_geniculatus": "notospermus-geniculatus",
+    "Notospermus-geniculatus": "notospermus-geniculatus",
+    "notospermus_geniculatus": "notospermus-geniculatus",
     "trichoplax-adhaerens": "trichoplax-adhaerens",
     "Trichoplax_adhaerens": "trichoplax-adhaerens",
     "Trichoplax-adhaerens": "trichoplax-adhaerens",
@@ -32088,6 +33815,10 @@
     "Nanoarchaeum_equitans": "nanoarchaeum-equitans",
     "Nanoarchaeum-equitans": "nanoarchaeum-equitans",
     "nanoarchaeum_equitans": "nanoarchaeum-equitans",
+    "thermoplasma-acidophilum": "thermoplasma-acidophilum",
+    "Thermoplasma_acidophilum": "thermoplasma-acidophilum",
+    "Thermoplasma-acidophilum": "thermoplasma-acidophilum",
+    "thermoplasma_acidophilum": "thermoplasma-acidophilum",
     "sulfolobus-acidocaldarius": "sulfolobus-acidocaldarius",
     "Sulfolobus_acidocaldarius": "sulfolobus-acidocaldarius",
     "Sulfolobus-acidocaldarius": "sulfolobus-acidocaldarius",
@@ -32096,6 +33827,10 @@
     "Streptomyces_coelicolor": "streptomyces-coelicolor",
     "Streptomyces-coelicolor": "streptomyces-coelicolor",
     "streptomyces_coelicolor": "streptomyces-coelicolor",
+    "bacteroides-thetaiotaomicron": "bacteroides-thetaiotaomicron",
+    "Bacteroides_thetaiotaomicron": "bacteroides-thetaiotaomicron",
+    "Bacteroides-thetaiotaomicron": "bacteroides-thetaiotaomicron",
+    "bacteroides_thetaiotaomicron": "bacteroides-thetaiotaomicron",
     "prochlorococcus-marinus": "prochlorococcus-marinus",
     "Prochlorococcus_marinus": "prochlorococcus-marinus",
     "Prochlorococcus-marinus": "prochlorococcus-marinus",
@@ -32148,6 +33883,10 @@
     "Ectocarpus_siliculosus": "ectocarpus-siliculosus",
     "Ectocarpus-siliculosus": "ectocarpus-siliculosus",
     "ectocarpus_siliculosus": "ectocarpus-siliculosus",
+    "phytophthora-infestans": "phytophthora-infestans",
+    "Phytophthora_infestans": "phytophthora-infestans",
+    "Phytophthora-infestans": "phytophthora-infestans",
+    "phytophthora_infestans": "phytophthora-infestans",
     "aspergillus-nidulans": "aspergillus-nidulans",
     "Aspergillus_nidulans": "aspergillus-nidulans",
     "Aspergillus-nidulans": "aspergillus-nidulans",
@@ -32164,6 +33903,14 @@
     "Podospora_anserina": "podospora-anserina",
     "Podospora-anserina": "podospora-anserina",
     "podospora_anserina": "podospora-anserina",
+    "cryptococcus-neoformans": "cryptococcus-neoformans",
+    "Cryptococcus_neoformans": "cryptococcus-neoformans",
+    "Cryptococcus-neoformans": "cryptococcus-neoformans",
+    "cryptococcus_neoformans": "cryptococcus-neoformans",
+    "ustilago-maydis": "ustilago-maydis",
+    "Ustilago_maydis": "ustilago-maydis",
+    "Ustilago-maydis": "ustilago-maydis",
+    "ustilago_maydis": "ustilago-maydis",
     "spizellomyces-punctatus": "spizellomyces-punctatus",
     "Spizellomyces_punctatus": "spizellomyces-punctatus",
     "Spizellomyces-punctatus": "spizellomyces-punctatus",
@@ -32200,6 +33947,10 @@
     "Volvox_carteri": "volvox-carteri",
     "Volvox-carteri": "volvox-carteri",
     "volvox_carteri": "volvox-carteri",
+    "cyanophora-paradoxa": "cyanophora-paradoxa",
+    "Cyanophora_paradoxa": "cyanophora-paradoxa",
+    "Cyanophora-paradoxa": "cyanophora-paradoxa",
+    "cyanophora_paradoxa": "cyanophora-paradoxa",
     "marchantia-polymorpha": "marchantia-polymorpha",
     "Marchantia_polymorpha": "marchantia-polymorpha",
     "Marchantia-polymorpha": "marchantia-polymorpha",
@@ -32248,6 +33999,10 @@
     "Azolla_filiculoides": "azolla-filiculoides",
     "Azolla-filiculoides": "azolla-filiculoides",
     "azolla_filiculoides": "azolla-filiculoides",
+    "acanthamoeba-castellanii": "acanthamoeba-castellanii",
+    "Acanthamoeba_castellanii": "acanthamoeba-castellanii",
+    "Acanthamoeba-castellanii": "acanthamoeba-castellanii",
+    "acanthamoeba_castellanii": "acanthamoeba-castellanii",
     "entamoeba-histolytica": "entamoeba-histolytica",
     "Entamoeba_histolytica": "entamoeba-histolytica",
     "Entamoeba-histolytica": "entamoeba-histolytica",
@@ -32475,6 +34230,7 @@
       "aplysia-californica",
       "potamopyrgus-antipodarum",
       "caenorhabditis-elegans",
+      "notospermus-geniculatus",
       "trichoplax-adhaerens",
       "dugesia-japonica",
       "amphimedon-queenslandica",
@@ -32483,8 +34239,10 @@
       "methanocaldococcus-jannaschii",
       "pyrococcus-furiosus",
       "nanoarchaeum-equitans",
+      "thermoplasma-acidophilum",
       "sulfolobus-acidocaldarius",
       "streptomyces-coelicolor",
+      "bacteroides-thetaiotaomicron",
       "prochlorococcus-marinus",
       "deinococcus-radiodurans",
       "bacillus-subtilis",
@@ -32498,10 +34256,13 @@
       "toxoplasma-gondii",
       "thalassiosira-pseudonana",
       "ectocarpus-siliculosus",
+      "phytophthora-infestans",
       "aspergillus-nidulans",
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
+      "cryptococcus-neoformans",
+      "ustilago-maydis",
       "spizellomyces-punctatus",
       "rhizophagus-irregularis",
       "phycomyces-blakesleeanus",
@@ -32511,6 +34272,7 @@
       "klebsormidium-nitens",
       "chlamydomonas-reinhardtii",
       "volvox-carteri",
+      "cyanophora-paradoxa",
       "marchantia-polymorpha",
       "cyanidioschyzon-merolae",
       "ginkgo-biloba",
@@ -32523,6 +34285,7 @@
       "vitis-vinifera",
       "pinus-taeda",
       "azolla-filiculoides",
+      "acanthamoeba-castellanii",
       "entamoeba-histolytica",
       "salpingoeca-rosetta",
       "capsaspora-owczarzaki",

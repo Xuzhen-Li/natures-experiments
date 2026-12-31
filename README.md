@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-116%20科%20116%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-124%20科%20124%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 16 大门类 56 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera` 苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda` 和半索动物门 `Hemichordata`）、植物界 24 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 8 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 5 科、`Chromista` 7 科和 `Protozoa` 9 科，共 116 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 57 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 25 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 10 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 8 科、古菌界 `Archaea` 6 科、`Chromista` 8 科和 `Protozoa` 10 科，共 124 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 116 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 124 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（116 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（124 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -910,6 +910,62 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg/960px-Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg" alt="新型隐球菌 Cryptococcus neoformans" width="100%" />
+      <p><strong>新型隐球菌 <em>Cryptococcus neoformans</em></strong> · <code>Tremellomycetes · Cryptococcaceae</code> · <code>已解经典</code></p>
+      <p>有荚膜的担子菌酵母；异性和同性交配均可形成菌丝。</p>
+      <p><a href="species/Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=cryptococcus-neoformans">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Ustilago_maydis_J1b.jpg/960px-Ustilago_maydis_J1b.jpg" alt="玉米黑粉菌 Ustilago maydis" width="100%" />
+      <p><strong>玉米黑粉菌 <em>Ustilago maydis</em></strong> · <code>Ustilaginomycetes · Ustilaginaceae</code> · <code>已解经典</code></p>
+      <p>玉米的活体营养病原真菌；分泌蛋白决定侵染结果。</p>
+      <p><a href="species/Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ustilago-maydis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Thermoplasma.acidophilum.jpg" alt="Thermoplasma acidophilum" width="100%" />
+      <p><strong>Thermoplasma acidophilum <em>Thermoplasma acidophilum</em></strong> · <code>Thermoplasmata · Thermoplasmataceae</code> · <code>已解经典</code></p>
+      <p>高温酸性环境中的古菌；细胞没有刚性细胞壁。</p>
+      <p><a href="species/Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thermoplasma-acidophilum">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="figures/verified_20270101_wave13/PMC11945136.jpg" alt="Acanthamoeba castellanii" width="100%" />
+      <p><strong>Acanthamoeba castellanii <em>Acanthamoeba castellanii</em></strong> · <code>Lobosa · Acanthamoebidae</code> · <code>已解经典</code></p>
+      <p>自由生活的单细胞阿米巴；可形成休眠包囊。</p>
+      <p><a href="species/Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=acanthamoeba-castellanii">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bacteroides_thetaiotaomicron.png/960px-Bacteroides_thetaiotaomicron.png" alt="多形拟杆菌 Bacteroides thetaiotaomicron" width="100%" />
+      <p><strong>多形拟杆菌 <em>Bacteroides thetaiotaomicron</em></strong> · <code>Bacteroidia · Bacteroidaceae</code> · <code>已解经典</code></p>
+      <p>人类肠道共生细菌；识别并降解复杂多糖。</p>
+      <p><a href="species/Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bacteroides-thetaiotaomicron">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Late_blight_on_potato_leaf_2.jpg/960px-Late_blight_on_potato_leaf_2.jpg" alt="致病疫霉 Phytophthora infestans" width="100%" />
+      <p><strong>致病疫霉 <em>Phytophthora infestans</em></strong> · <code>Peronosporea · Peronosporaceae</code> · <code>已解经典</code></p>
+      <p>引起马铃薯晚疫病的卵菌；基因组富含重复序列。</p>
+      <p><a href="species/Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phytophthora-infestans">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Woelfib_cyanphoraparadoxa_teilungsfigur_1_0632002_img_54414492_ude_20131024233254_small.jpg" alt="Cyanophora paradoxa" width="100%" />
+      <p><strong>Cyanophora paradoxa <em>Cyanophora paradoxa</em></strong> · <code>Glaucophyceae · Glaucocystaceae</code> · <code>已解经典</code></p>
+      <p>灰胞藻；质体保留肽聚糖层。</p>
+      <p><a href="species/Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=cyanophora-paradoxa">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lineus_geniculatus_misakihmms01.JPG/960px-Lineus_geniculatus_misakihmms01.JPG" alt="Notospermus geniculatus" width="100%" />
+      <p><strong>Notospermus geniculatus <em>Notospermus geniculatus</em></strong> · <code>Pilidiophora · Lineidae</code> · <code>新兴模型</code></p>
+      <p>纽形动物；基因组显示毒素相关基因的谱系扩张。</p>
+      <p><a href="species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=notospermus-geniculatus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -926,7 +982,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 56 科）
+├── Animalia（动物界 · 57 科）
 │   ├── Annelida
 │   │   └── Polychaeta
 │   │       └── Sabellida
@@ -1166,6 +1222,12 @@ species/
 │   │           └── Rhabditidae
 │   │               └── Caenorhabditis
 │   │                   └── Caenorhabditis_elegans（秀丽隐杆线虫）
+│   ├── Nemertea
+│   │   └── Pilidiophora
+│   │       └── Heteronemertea
+│   │           └── Lineidae
+│   │               └── Notospermus
+│   │                   └── Notospermus_geniculatus
 │   ├── Placozoa
 │   │   └── Uniplacotomia
 │   │       └── Trichoplacea
@@ -1196,7 +1258,7 @@ species/
 │               └── Ramazzottiidae
 │                   └── Ramazzottius
 │                       └── Ramazzottius_varieornatus（横纲水熊虫）
-├── Archaea（古菌界 · 5 科）
+├── Archaea（古菌界 · 6 科）
 │   ├── Halobacteriota
 │   │   └── Halobacteria
 │   │       └── Halobacteriales
@@ -1220,19 +1282,31 @@ species/
 │   │           └── Nanoarchaeaceae
 │   │               └── Nanoarchaeum
 │   │                   └── Nanoarchaeum_equitans（骑行纳古菌）
+│   ├── Thermoplasmatota
+│   │   └── Thermoplasmata
+│   │       └── Thermoplasmatales
+│   │           └── Thermoplasmataceae
+│   │               └── Thermoplasma
+│   │                   └── Thermoplasma_acidophilum
 │   └── Thermoproteota
 │       └── Thermoproteia
 │           └── Sulfolobales
 │               └── Sulfolobaceae
 │                   └── Sulfolobus
 │                       └── Sulfolobus_acidocaldarius（嗜酸热硫化叶菌）
-├── Bacteria（细菌界 · 7 科）
+├── Bacteria（细菌界 · 8 科）
 │   ├── Actinobacteriota
 │   │   └── Actinomycetia
 │   │       └── Streptomycetales
 │   │           └── Streptomycetaceae
 │   │               └── Streptomyces
 │   │                   └── Streptomyces_coelicolor（天蓝色链霉菌）
+│   ├── Bacteroidota
+│   │   └── Bacteroidia
+│   │       └── Bacteroidales
+│   │           └── Bacteroidaceae
+│   │               └── Bacteroides
+│   │                   └── Bacteroides_thetaiotaomicron（多形拟杆菌）
 │   ├── Cyanobacteriota
 │   │   └── Cyanophyceae
 │   │       └── Synechococcales
@@ -1266,7 +1340,7 @@ species/
 │               └── Vibrionaceae
 │                   └── Aliivibrio
 │                       └── Aliivibrio_fischeri（费氏弧菌）
-├── Chromista（7 科）
+├── Chromista（8 科）
 │   ├── Cercozoa
 │   │   └── Imbricatea
 │   │       └── Euglyphida
@@ -1296,18 +1370,24 @@ species/
 │   │           └── Sarcocystidae
 │   │               └── Toxoplasma
 │   │                   └── Toxoplasma_gondii（刚地弓形虫）
-│   └── Ochrophyta
-│       ├── Bacillariophyceae
-│       │   └── Thalassiosirales
-│       │       └── Thalassiosiraceae
-│       │           └── Thalassiosira
-│       │               └── Thalassiosira_pseudonana（假微型海链藻）
-│       └── Phaeophyceae
-│           └── Ectocarpales
-│               └── Ectocarpaceae
-│                   └── Ectocarpus
-│                       └── Ectocarpus_siliculosus（长囊水云）
-├── Fungi（真菌界 · 8 科）
+│   ├── Ochrophyta
+│   │   ├── Bacillariophyceae
+│   │   │   └── Thalassiosirales
+│   │   │       └── Thalassiosiraceae
+│   │   │           └── Thalassiosira
+│   │   │               └── Thalassiosira_pseudonana（假微型海链藻）
+│   │   └── Phaeophyceae
+│   │       └── Ectocarpales
+│   │           └── Ectocarpaceae
+│   │               └── Ectocarpus
+│   │                   └── Ectocarpus_siliculosus（长囊水云）
+│   └── Oomycota
+│       └── Peronosporea
+│           └── Peronosporales
+│               └── Peronosporaceae
+│                   └── Phytophthora
+│                       └── Phytophthora_infestans（致病疫霉）
+├── Fungi（真菌界 · 10 科）
 │   ├── Ascomycota
 │   │   ├── Eurotiomycetes
 │   │   │   └── Eurotiales
@@ -1330,11 +1410,21 @@ species/
 │   │               └── Podospora
 │   │                   └── Podospora_anserina（Podospora anserina）
 │   ├── Basidiomycota
-│   │   └── Agaricomycetes
-│   │       └── Agaricales
-│   │           └── Amanitaceae
-│   │               └── Amanita
-│   │                   └── Amanita_phalloides（毒鹅膏）
+│   │   ├── Agaricomycetes
+│   │   │   └── Agaricales
+│   │   │       └── Amanitaceae
+│   │   │           └── Amanita
+│   │   │               └── Amanita_phalloides（毒鹅膏）
+│   │   ├── Tremellomycetes
+│   │   │   └── Tremellales
+│   │   │       └── Cryptococcaceae
+│   │   │           └── Cryptococcus
+│   │   │               └── Cryptococcus_neoformans（新型隐球菌）
+│   │   └── Ustilaginomycetes
+│   │       └── Ustilaginales
+│   │           └── Ustilaginaceae
+│   │               └── Ustilago
+│   │                   └── Ustilago_maydis（玉米黑粉菌）
 │   ├── Chytridiomycota
 │   │   └── Chytridiomycetes
 │   │       └── Spizellomycetales
@@ -1353,7 +1443,7 @@ species/
 │               └── Phycomycetaceae
 │                   └── Phycomyces
 │                       └── Phycomyces_blakesleeanus（布拉克须霉）
-├── Plantae（植物界 · 24 科）
+├── Plantae（植物界 · 25 科）
 │   ├── Anthocerotophyta
 │   │   └── Anthocerotopsida
 │   │       └── Anthocerotales
@@ -1386,6 +1476,12 @@ species/
 │   │           └── Volvocaceae
 │   │               └── Volvox
 │   │                   └── Volvox_carteri（团藻）
+│   ├── Glaucophyta
+│   │   └── Glaucophyceae
+│   │       └── Glaucocystales
+│   │           └── Glaucocystaceae
+│   │               └── Cyanophora
+│   │                   └── Cyanophora_paradoxa
 │   ├── Marchantiophyta
 │   │   └── Marchantiopsida
 │   │       └── Marchantiales
@@ -1470,10 +1566,13 @@ species/
 │               └── Salviniaceae
 │                   └── Azolla
 │                       └── Azolla_filiculoides（细叶满江红）
-└── Protozoa（9 科）
+└── Protozoa（10 科）
     ├── Amoebozoa
     │   └── Lobosa
     │       └── Amoebida
+    │           ├── Acanthamoebidae
+    │           │   └── Acanthamoeba
+    │           │       └── Acanthamoeba_castellanii
     │           └── Entamoebidae
     │               └── Entamoeba
     │                   └── Entamoeba_histolytica（溶组织内阿米巴）
@@ -1695,3 +1794,11 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 细小裸藻 *Euglena gracilis* | Ellis O'Neill | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:FieldofEuglena.gracilis.jpg](<https://commons.wikimedia.org/wiki/File:FieldofEuglena.gracilis.jpg>) |
 | *Saccoglossus kowalevskii* | Sabrina Kaul-Strehlow ; Thomas Stach | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:S kowalevskii 36 hs.jpg](<https://commons.wikimedia.org/wiki/File:S_kowalevskii_36_hs.jpg>) |
 | 鸭嘴海豆芽 *Lingula anatina* | Wilson44691 | Public domain | [File:LingulaanatinaAA.JPG](<https://commons.wikimedia.org/wiki/File:LingulaanatinaAA.JPG>) |
+| 新型隐球菌 *Cryptococcus neoformans* | CDC/Dr. Leanor Haley | Public domain | [File:Cryptococcus neoformans using a light India ink staining preparation PHIL 3771 lores.jpg](<https://commons.wikimedia.org/wiki/File:Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg>) |
+| 玉米黑粉菌 *Ustilago maydis* | Jamain | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Ustilago maydis J1b.jpg](<https://commons.wikimedia.org/wiki/File:Ustilago_maydis_J1b.jpg>) |
+| *Thermoplasma acidophilum* | Victor Wong | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Thermoplasma.acidophilum.jpg](<https://commons.wikimedia.org/wiki/File:Thermoplasma.acidophilum.jpg>) |
+| *Acanthamoeba castellanii* | Choaji M, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC11945136 Figure 1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11945136/>) |
+| 多形拟杆菌 *Bacteroides thetaiotaomicron* | CDC/Dr. V. R. Dowell, Jr. | Public domain | [File:Bacteroides thetaiotaomicron.png](<https://commons.wikimedia.org/wiki/File:Bacteroides_thetaiotaomicron.png>) |
+| 致病疫霉 *Phytophthora infestans* | Howard F. Schwartz, Colorado State University, United States | [CC BY 3.0 us](https://creativecommons.org/licenses/by/3.0/us/) | [File:Late blight on potato leaf 2.jpg](<https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg>) |
+| *Cyanophora paradoxa* | Wolfgang Bettighofer at www.protisten.de | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Woelfib cyanphoraparadoxa teilungsfigur 1 0632002 img 54414492 ude 20131024233254 small.jpg](<https://commons.wikimedia.org/wiki/File:Woelfib_cyanphoraparadoxa_teilungsfigur_1_0632002_img_54414492_ude_20131024233254_small.jpg>) |
+| *Notospermus geniculatus* | Keisotyo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Lineus geniculatus misakihmms01.JPG](<https://commons.wikimedia.org/wiki/File:Lineus_geniculatus_misakihmms01.JPG>) |

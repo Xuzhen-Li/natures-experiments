@@ -76,6 +76,11 @@
           "species_id": "euglena-gracilis",
           "contribution_zh": "光合眼虫，核基因组中有来自多个光合谱系的基因，支持其质体获得过程涉及多个来源的假说。这不是初级质体起源本身。",
           "status": "partial"
+        },
+        {
+          "species_id": "cyanophora-paradoxa",
+          "contribution_zh": "灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。",
+          "status": "partial"
         }
       ]
     },
@@ -322,6 +327,11 @@
           "species_id": "methanocaldococcus-jannaschii",
           "contribution_zh": "来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。",
           "status": "partial"
+        },
+        {
+          "species_id": "thermoplasma-acidophilum",
+          "contribution_zh": "这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。",
+          "status": "partial"
         }
       ]
     },
@@ -455,6 +465,11 @@
         {
           "species_id": "potamopyrgus-antipodarum",
           "contribution_zh": "从专性有性到专性无性有多次独立转变，表型相似的有性和无性类型共存。",
+          "status": "partial"
+        },
+        {
+          "species_id": "cryptococcus-neoformans",
+          "contribution_zh": "异性交配和同性交配都能诱导酵母转变为菌丝。两条途径共用许多信号组分，但对交配型位点编码蛋白的依赖不同。",
           "status": "partial"
         }
       ]
@@ -692,6 +707,11 @@
           "species_id": "rhizophagus-irregularis",
           "contribution_zh": "模式丛枝菌根真菌，必须依赖活的宿主植物。染色体级基因组显示，营养运输相关基因既有古老来源，也有该谱系特有的新基因。",
           "status": "partial"
+        },
+        {
+          "species_id": "ustilago-maydis",
+          "contribution_zh": "作为互利共生的对照，这种活体营养真菌依赖活的玉米组织增殖。不同感染阶段表达的效应因子具有不同的演化速度。",
+          "status": "partial"
         }
       ]
     },
@@ -758,6 +778,16 @@
         {
           "species_id": "aplysia-californica",
           "contribution_zh": "学习与记忆的细胞和分子研究模型。长期敏感化后 1 天内有广泛转录变化，一周之内几乎所有转录变化回到基线。",
+          "status": "partial"
+        },
+        {
+          "species_id": "acanthamoeba-castellanii",
+          "contribution_zh": "单细胞、自由生活的阿米巴已具有完整的酪氨酸激酶信号系统，以及多种预测的模式识别受体，为多细胞生物信号系统的起源提供了参照。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bacteroides-thetaiotaomicron",
+          "contribution_zh": "肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。",
           "status": "partial"
         }
       ]
@@ -880,6 +910,11 @@
         {
           "species_id": "nanoarchaeum-equitans",
           "contribution_zh": "基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。",
+          "status": "partial"
+        },
+        {
+          "species_id": "phytophthora-infestans",
+          "contribution_zh": "重复 DNA 约占基因组的 74%。快速演化的效应因子基因位于基因组中高度动态的区域，可供研究重复序列扩张与适应性之间的关系。",
           "status": "partial"
         }
       ]
@@ -1009,6 +1044,11 @@
         {
           "species_id": "artemisia-annua",
           "contribution_zh": "AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。",
+          "status": "partial"
+        },
+        {
+          "species_id": "notospermus-geniculatus",
+          "contribution_zh": "纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。",
           "status": "partial"
         }
       ]
@@ -1430,6 +1470,30 @@
     ],
     "lingula-anatina": [
       "development-body-plan"
+    ],
+    "cryptococcus-neoformans": [
+      "sex-reproduction"
+    ],
+    "ustilago-maydis": [
+      "symbiosis"
+    ],
+    "thermoplasma-acidophilum": [
+      "dna-repair-extremes"
+    ],
+    "acanthamoeba-castellanii": [
+      "sensory-behaviour"
+    ],
+    "bacteroides-thetaiotaomicron": [
+      "sensory-behaviour"
+    ],
+    "phytophthora-infestans": [
+      "genome-size"
+    ],
+    "cyanophora-paradoxa": [
+      "eukaryote-organelles"
+    ],
+    "notospermus-geniculatus": [
+      "secondary-metabolism"
     ]
   }
 }
