@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T16:15:34Z",
+  "generated_at": "2026-12-31T16:35:36Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2609,6 +2609,76 @@
           "pinpoint": "@=494245",
           "ozid": -61584,
           "ott": 494245
+        }
+      ]
+    },
+    "148904": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=148904",
+          "ozid": -1792578,
+          "ott": 148904
+        }
+      ]
+    },
+    "938118": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=938118",
+          "ozid": -824537,
+          "ott": 938118
+        }
+      ]
+    },
+    "98118": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=98118",
+          "ozid": -60602,
+          "ott": 98118
+        }
+      ]
+    },
+    "351447": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=351447",
+          "ozid": -39075,
+          "ott": 351447
+        }
+      ]
+    },
+    "756477": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=756477",
+          "ozid": -56795,
+          "ott": 756477
+        }
+      ]
+    },
+    "695761": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=695761",
+          "ozid": -63497,
+          "ott": 695761
+        }
+      ]
+    },
+    "201128": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=201128",
+          "ozid": -80371,
+          "ott": 201128
         }
       ]
     }
@@ -7269,6 +7339,54 @@
       "Trypanosoma brucei",
       null,
       1000
+    ],
+    "1792578": [
+      1792578,
+      148904,
+      147461.93,
+      "Tribolium castaneum",
+      null,
+      4000
+    ],
+    "824537": [
+      824537,
+      938118,
+      83232.77,
+      "Nematostella vectensis",
+      null,
+      2000
+    ],
+    "60602": [
+      60602,
+      98118,
+      4306.79,
+      "Sulfolobus acidocaldarius",
+      null,
+      500
+    ],
+    "39075": [
+      39075,
+      351447,
+      33493.66,
+      "Myxococcus xanthus DK 1622",
+      null,
+      500
+    ],
+    "56795": [
+      56795,
+      756477,
+      23840.19,
+      "Escherichia coli str. K-12 substr. W3110",
+      null,
+      500
+    ],
+    "63497": [
+      63497,
+      695761,
+      32342.41,
+      "Emiliania huxleyi",
+      null,
+      500
     ]
   },
   "nodes": {
@@ -10757,6 +10875,48 @@
       "id": 61584,
       "ozid": -61584,
       "name": "Trypanosoma brucei"
+    },
+    "148904": {
+      "table": "leaf",
+      "id": 1792578,
+      "ozid": -1792578,
+      "name": "Tribolium castaneum"
+    },
+    "938118": {
+      "table": "leaf",
+      "id": 824537,
+      "ozid": -824537,
+      "name": "Nematostella vectensis"
+    },
+    "98118": {
+      "table": "leaf",
+      "id": 60602,
+      "ozid": -60602,
+      "name": "Sulfolobus acidocaldarius"
+    },
+    "351447": {
+      "table": "leaf",
+      "id": 39075,
+      "ozid": -39075,
+      "name": "Myxococcus xanthus DK 1622"
+    },
+    "756477": {
+      "table": "leaf",
+      "id": 56795,
+      "ozid": -56795,
+      "name": "Escherichia coli str. K-12 substr. W3110"
+    },
+    "695761": {
+      "table": "leaf",
+      "id": 63497,
+      "ozid": -63497,
+      "name": "Emiliania huxleyi"
+    },
+    "201128": {
+      "table": "leaf",
+      "id": 80371,
+      "ozid": -80371,
+      "name": "Plasmodium falciparum"
     }
   },
   "vernacular_by_ott": [
@@ -13199,6 +13359,18 @@
     [
       494245,
       "African Sleeping Sickness Trypanosome"
+    ],
+    [
+      148904,
+      "Red Grain Beetle"
+    ],
+    [
+      938118,
+      "Starlet seanemone"
+    ],
+    [
+      756477,
+      "E. coli"
     ]
   ],
   "vernacular_by_name": [],
@@ -17356,6 +17528,18 @@
       13144653,
       99,
       31000
+    ],
+    [
+      938118,
+      27242290,
+      99,
+      25000
+    ],
+    [
+      351447,
+      27702327,
+      99,
+      25000
     ]
   ],
   "reservations": [
@@ -17924,6 +18108,13 @@
       "by",
       "Chris Jackson",
       "Dalbury Lees, UK",
+      null
+    ],
+    [
+      938118,
+      "by",
+      "The Reitzel Lab",
+      "UNC Charlotte, USA",
       null
     ]
   ],

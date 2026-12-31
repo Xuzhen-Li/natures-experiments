@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-59%20科%2059%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-69%20科%2069%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -17,7 +17,7 @@
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 36 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 11 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 3 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 2 科、古菌界 `Archaea` 1 科、`Chromista` 3 科和 `Protozoa` 3 科，共 59 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 39 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 13 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 3 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 4 科、古菌界 `Archaea` 2 科、`Chromista` 5 科和 `Protozoa` 3 科，共 69 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 59 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 69 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（59 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（69 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -508,7 +508,76 @@
       <p>生命树定位使用菌株 PAC2。不同菌株的基因组大小不同。</p>
       <p><a href="species/Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=prochlorococcus-marinus">在生命树中定位 ↗</a></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Arabidopsis_thaliana01.jpg/960px-Arabidopsis_thaliana01.jpg" alt="拟南芥 Arabidopsis thaliana" width="100%" />
+      <p><strong>拟南芥 <em>Arabidopsis thaliana</em></strong> · <code>双子叶植物纲 · 十字花科</code> · <code>已解经典</code></p>
+      <p>花器官身份由相邻两轮的同源异型基因决定。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Brassicales/Brassicaceae/Arabidopsis/Arabidopsis_thaliana/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=arabidopsis-thaliana">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Drosophila_melanogaster_53362116.jpg/960px-Drosophila_melanogaster_53362116.jpg" alt="黑腹果蝇 Drosophila melanogaster" width="100%" />
+      <p><strong>黑腹果蝇 <em>Drosophila melanogaster</em></strong> · <code>昆虫纲 · 果蝇科</code> · <code>已解经典</code></p>
+      <p>胚胎分节至少有三个空间层次。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/Drosophila/Drosophila_melanogaster/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=drosophila-melanogaster">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Plasmodium_falciparum_macrogametocyte_5942_lores.jpg/960px-Plasmodium_falciparum_macrogametocyte_5942_lores.jpg" alt="恶性疟原虫 Plasmodium falciparum" width="100%" />
+      <p><strong>恶性疟原虫 <em>Plasmodium falciparum</em></strong> · <code>无类锥体纲 · 疟原虫科</code> · <code>已解经典</code></p>
+      <p>var 基因家族编码抗原性可变的黏附蛋白。</p>
+      <p><a href="species/Chromista/Myzozoa/Aconoidasida/Haemospororida/Plasmodiidae/Plasmodium/Plasmodium_falciparum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=plasmodium-falciparum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Nematostella_vectensis_%28I1425%29_017_%2831164408140%29.jpg/960px-Nematostella_vectensis_%28I1425%29_017_%2831164408140%29.jpg" alt="星状海葵 Nematostella vectensis" width="100%" />
+      <p><strong>星状海葵 <em>Nematostella vectensis</em></strong> · <code>珊瑚纲 · Edwardsiidae</code> · <code>已解经典</code></p>
+      <p>β-catenin 沿口—反口轴差别稳定。</p>
+      <p><a href="species/Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/Nematostella_vectensis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=nematostella-vectensis">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Ciona_intestinalis_%28YPM_IZ_082346%29.jpeg/960px-Ciona_intestinalis_%28YPM_IZ_082346%29.jpeg" alt="玻璃海鞘 Ciona intestinalis" width="100%" />
+      <p><strong>玻璃海鞘 <em>Ciona intestinalis</em></strong> · <code>海鞘纲 · 玻璃海鞘科</code> · <code>已解经典</code></p>
+      <p>被囊中有纤维素，幼体具有脊索。</p>
+      <p><a href="species/Animalia/Chordata/Ascidiacea/Phlebobranchia/Cionidae/Ciona/Ciona_intestinalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ciona-intestinalis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Volvox_carteri.png/960px-Volvox_carteri.png" alt="团藻 Volvox carteri" width="100%" />
+      <p><strong>团藻 <em>Volvox carteri</em></strong> · <code>绿藻纲 · 团藻科</code> · <code>已解经典</code></p>
+      <p>regA 在体细胞中抑制生殖。</p>
+      <p><a href="species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Volvocaceae/Volvox/Volvox_carteri/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=volvox-carteri">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Emiliania_huxleyi_coccolithophore_%28PLoS%29.png/960px-Emiliania_huxleyi_coccolithophore_%28PLoS%29.png" alt="赫氏颗石藻 Emiliania huxleyi" width="100%" />
+      <p><strong>赫氏颗石藻 <em>Emiliania huxleyi</em></strong> · <code>定鞭藻门 · Noelaerhabdaceae</code> · <code>新兴模型</code></p>
+      <p>不同菌株之间存在泛基因组。</p>
+      <p><a href="species/Chromista/Haptophyta/Prymnesiophyceae/Isochrysidales/Noelaerhabdaceae/Emiliania/Emiliania_huxleyi/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=emiliania-huxleyi">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/MW001-good_022-new.jpg/960px-MW001-good_022-new.jpg" alt="嗜酸热硫化叶菌 Sulfolobus acidocaldarius" width="100%" />
+      <p><strong>嗜酸热硫化叶菌 <em>Sulfolobus acidocaldarius</em></strong> · <code>热变形菌门 · 硫化叶菌科</code> · <code>已解经典</code></p>
+      <p>在约 80 °C、pH 2 的硫磺温泉中生长。</p>
+      <p><a href="species/Archaea/Thermoproteota/Thermoproteia/Sulfolobales/Sulfolobaceae/Sulfolobus/Sulfolobus_acidocaldarius/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sulfolobus-acidocaldarius">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Myxococcus-xanthus-schwarm.jpg/960px-Myxococcus-xanthus-schwarm.jpg" alt="黄色粘球菌 Myxococcus xanthus" width="100%" />
+      <p><strong>黄色粘球菌 <em>Myxococcus xanthus</em></strong> · <code>粘球菌门 · 粘球菌科</code> · <code>已解经典</code></p>
+      <p>饥饿时建成多细胞子实体。</p>
+      <p><a href="species/Bacteria/Myxococcota/Myxococcia/Myxococcales/Myxococcaceae/Myxococcus/Myxococcus_xanthus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=myxococcus-xanthus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Escherichia_coli_%28MCC%29.jpg/960px-Escherichia_coli_%28MCC%29.jpg" alt="大肠杆菌 Escherichia coli" width="100%" />
+      <p><strong>大肠杆菌 <em>Escherichia coli</em></strong> · <code>变形菌门 · 肠杆菌科</code> · <code>已解经典</code></p>
+      <p>生命树定位使用菌株 K-12 W3110。</p>
+      <p><a href="species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Enterobacteriaceae/Escherichia/Escherichia_coli/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=escherichia-coli">在生命树中定位 ↗</a></p>
+    </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
@@ -723,3 +792,13 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 昆士兰海绵 *Amphimedon queenslandica* | Maja Adamska 等 | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Amphimedon queenslandica adult.png](https://commons.wikimedia.org/wiki/File:Amphimedon_queenslandica_adult.png) |
 | 淡海栉水母 *Mnemiopsis leidyi* | Robert Aguilar, Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Mnemiopsis leidyi (I0853) (14921061575).jpg](<https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi_(I0853)_(14921061575).jpg>) |
 | 着色泡林虫 *Paulinella chromatophora* | Eva C.M. Nowack | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Paulinella-chromatophora-fig1ab.jpg](https://commons.wikimedia.org/wiki/File:Paulinella-chromatophora-fig1ab.jpg) |
+| 拟南芥 *Arabidopsis thaliana* | Apple2000 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Arabidopsis thaliana01.jpg](https://commons.wikimedia.org/wiki/File:Arabidopsis_thaliana01.jpg) |
+| 黑腹果蝇 *Drosophila melanogaster* | Alexis | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Drosophila melanogaster 53362116.jpg](https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg) |
+| 恶性疟原虫 *Plasmodium falciparum* | CDC / Steven Glenn | Public domain | [File:Plasmodium falciparum macrogametocyte 5942 lores.jpg](https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_macrogametocyte_5942_lores.jpg) |
+| 星状海葵 *Nematostella vectensis* | Robert Aguilar, Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Nematostella vectensis (I1425) 017 (31164408140).jpg](<https://commons.wikimedia.org/wiki/File:Nematostella_vectensis_(I1425)_017_(31164408140).jpg>) |
+| 玻璃海鞘 *Ciona intestinalis* | Eric A. Lazo-Wasem | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Ciona intestinalis (YPM IZ 082346).jpeg](https://commons.wikimedia.org/wiki/File:Ciona_intestinalis_(YPM_IZ_082346).jpeg) |
+| 团藻 *Volvox carteri* | Aurora M. Nedelcu | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Volvox carteri.png](https://commons.wikimedia.org/wiki/File:Volvox_carteri.png) |
+| 赫氏颗石藻 *Emiliania huxleyi* | Alison R. Taylor | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Emiliania huxleyi coccolithophore (PLoS).png](<https://commons.wikimedia.org/wiki/File:Emiliania_huxleyi_coccolithophore_(PLoS).png>) |
+| 嗜酸热硫化叶菌 *Sulfolobus acidocaldarius* | Ag.archaea | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:MW001-good 022-new.jpg](https://commons.wikimedia.org/wiki/File:MW001-good_022-new.jpg) |
+| 黄色粘球菌 *Myxococcus xanthus* | Ronald Garcia | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Myxococcus-xanthus-schwarm.jpg](https://commons.wikimedia.org/wiki/File:Myxococcus-xanthus-schwarm.jpg) |
+| 大肠杆菌 *Escherichia coli* | CDC | Public domain | [File:Escherichia coli (MCC).jpg](https://commons.wikimedia.org/wiki/File:Escherichia_coli_(MCC).jpg) |
