@@ -1,0 +1,325 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ectocarpus-siliculosus)
+
+# 长囊水云 · *Ectocarpus siliculosus*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`878345` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2880` · **GBIF**：[`3199521`](https://www.gbif.org/species/3199521)  
+**遗传学问题标签**：`耐盐`
+**大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
+
+> 长囊水云是褐藻的模式物种。2010 年的基因组论文写道，褐藻是少数演化出复杂多细胞性的真核谱系之一，并报道了该种 214 Mbp 的基因组序列。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Chromista` |
+| 门 Phylum | `Ochrophyta` |
+| 纲 Class | `Phaeophyceae` |
+| 目 Order | `Ectocarpales` |
+| 科 Family | `Ectocarpaceae` |
+| 属 Genus | `Ectocarpus` |
+| 种 Species | `Ectocarpus siliculosus` |
+
+> **分类路径**：`Chromista > Ochrophyta > Phaeophyceae > Ectocarpales > Ectocarpaceae > Ectocarpus > Ectocarpus siliculosus`（OneZoom 节点 OTT `878345`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Ochrophyta / Phaeophyceae / Ectocarpales / Ectocarpaceae。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ectocarpus_siliculosus.jpg/960px-Ectocarpus_siliculosus.jpg" alt="长囊水云 Ectocarpus siliculosus" width="100%" />
+</p>
+<p align="center"><sub>长囊水云（Ectocarpus siliculosus）的历史图版，出自 Brockhaus and Efron Encyclopedic Dictionary（1890–1907）。作者：Brockhaus and Efron，许可协议：公有领域。这是图版，不是现代照片。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![无菌培养和有菌培养的水云形态](../../../../../../../../figures/verified_20270101_wave6/OA41_ectocarpus_morphology.jpg)
+
+*Morphology of Ectocarpus sp. under axenic and non-axenic culture. Tapia JE, González B, Goulitquer S, Potin P, Correa JA (2016). Microbiota Influences Morphology and Reproduction of the Brown Alga Ectocarpus sp. Frontiers in Microbiology, Fig. 1. doi:10.3389/fmicb.2016.00197 (PMC4765120). Licence: CC BY 4.0; reproduced unchanged. The paper names the organism Ectocarpus sp., not necessarily Ectocarpus siliculosus.*
+
+---
+
+## 自然志 · 独立起源的褐藻多细胞性
+
+长囊水云（*Ectocarpus siliculosus*）是褐藻。Cock 等（2010）写道，褐藻与绿色植物的亲缘关系很远，演化历史也很不相同。这些海藻是岩岸生态系统中的优势种类。[S1]
+
+作者写道，褐藻是少数演化出复杂多细胞性的真核谱系之一。该研究报道了丝状褐藻 *Ectocarpus siliculosus* 的 214 Mbp 基因组序列，并称它是褐藻的模式生物，与 kelp 类亲缘较近。[S1]
+
+基因组特征包括扩展的捕光和色素合成基因，以及卤素代谢等新的代谢过程。作者认为，这些特征有助于解释它怎样应对变化很大的潮间带环境。[S1]
+
+Tapia 等（2016）报道，在无菌条件下培养时，丝状褐藻模式种 *Ectocarpus* sp. 失去分枝形态，长成小球状。从单藻培养中分离的附着细菌里，有六株能恢复无菌水云的形态和繁殖特征。[S2] 该文写的是 *Ectocarpus* sp.，没有在摘要中限定为 *Ectocarpus siliculosus*，种级对应标 `[待确认]`。
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `878345`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+丝状褐藻。褐藻是独立演化出复杂多细胞性的真核谱系之一。[S1]
+
+2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 长囊水云<br/>Ectocarpus siliculosus (OTT 878345)"]
+  B["近缘对照 · 假微型海链藻<br/>Thalassiosira pseudonana (OTT 753596)"]
+  C["远缘对照 · 团藻<br/>Volvox carteri (OTT 391120)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **长囊水云** *Ectocarpus siliculosus* | `878345` | 褐藻模式种；褐藻是少数独立演化出复杂多细胞性的真核谱系之一 |
+| 近缘对照 | 假微型海链藻 *Thalassiosira pseudonana* | `753596` | 同为 Ochrophyta，但属于硅藻纲，不是褐藻。 |
+| 远缘对照 | 团藻 *Volvox carteri* | `391120` | 绿色谱系中独立出现多细胞性的例子。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。
+
+### 2. 已阐明的核心分子机制
+
+褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 褐藻复杂多细胞性具体依赖哪些基因，以及微生物怎样参与维持分枝形态，本页引用的文献只给出部分线索。
+
+### 4. 待核实事项
+
+- Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。
+- 2010 年论文的 214 Mbp 与 NCBI 组装 200,168,972 bp 的差异原因 `[待确认]`。
+- 主图是历史图版，不是现代照片。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Cock JM, Sterck L, Rouzé P, et al. (2010). The Ectocarpus genome and the independent evolution of multicellularity in brown algae. Nature. [https://doi.org/10.1038/nature09016](https://doi.org/10.1038/nature09016) | 来源 | 214 Mbp 基因组；褐藻独立演化出复杂多细胞性 |
+| `S2` | `1` | Tapia JE, González B, Goulitquer S, Potin P, Correa JA (2016). Microbiota Influences Morphology and Reproduction of the Brown Alga Ectocarpus sp. Frontiers in Microbiology. [https://doi.org/10.3389/fmicb.2016.00197](https://doi.org/10.3389/fmicb.2016.00197) | 来源 | 无菌培养失去分枝形态；CC BY 4.0 |
+| `S3` | `1` | NCBI Datasets v2 genome report, TaxID 2880 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report) | 来源 | GCA_964200065.2，200,168,972 bp |
+| `S4` | `1` | OneZoom 生命树与 GBIF 3199521 [https://www.gbif.org/species/3199521](https://www.gbif.org/species/3199521) | 来源 | OTT 878345；GBIF 接受名 |
+
+### 图片版权与署名
+
+- 主图：[File:Ectocarpus_siliculosus.jpg](https://commons.wikimedia.org/wiki/File:Ectocarpus_siliculosus.jpg)。长囊水云（Ectocarpus siliculosus）的历史图版，出自 Brockhaus and Efron Encyclopedic Dictionary（1890–1907）。作者：Brockhaus and Efron，许可协议：公有领域。这是图版，不是现代照片。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Ectocarpus siliculosus",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "ectocarpus-siliculosus",
+  "sci_name": "Ectocarpus siliculosus",
+  "common_zh": "长囊水云",
+  "common_en": "Ectocarpus siliculosus",
+  "kingdom_or_clade": "Chromista / Ochrophyta / Phaeophyceae / Ectocarpales / Ectocarpaceae",
+  "synonyms": [],
+  "ncbi_taxid": 2880,
+  "oz_ott": 878345,
+  "oz_name": "Ectocarpus siliculosus",
+  "oz_note": "OneZoom 节点 OTT 878345（ozid -98902）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "岩岸海域的丝状褐藻",
+  "hook_title": "褐藻模式种；褐藻是少数独立演化出复杂多细胞性的真核谱系之一",
+  "documentary_story": "长囊水云是褐藻的模式物种。2010 年的基因组论文写道，褐藻是少数演化出复杂多细胞性的真核谱系之一，并报道了该种 214 Mbp 的基因组序列。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878345`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "ectocarpus-siliculosus-trait",
+      "name_zh": "褐藻模式种；褐藻是少数独立演化出复杂多细胞性的真核谱系之一",
+      "name_en": "Ectocarpus siliculosus",
+      "description_zh": "褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "salinity_tolerance"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "丝状褐藻。褐藻是独立演化出复杂多细胞性的真核谱系之一。[S1]",
+    "physiology_zh": "褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCA_964200065.2",
+    "assembly_level": "Contig",
+    "genome_size": {
+      "status": "measured",
+      "value": 200168972,
+      "unit": "bp",
+      "note": "2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。",
+      "source_id": "S3"
+    },
+    "chromosome_number": "[待确认]",
+    "ploidy": "[待确认]",
+    "sequencing_note": "2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Thalassiosira pseudonana",
+      "common_zh": "假微型海链藻",
+      "oz_ott": 753596,
+      "oz_name": "Thalassiosira pseudonana",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同为 Ochrophyta，但属于硅藻纲，不是褐藻。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "同为 Ochrophyta，但属于硅藻纲，不是褐藻。",
+      "why_close_zh": "同为 Ochrophyta，但属于硅藻纲，不是褐藻。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Volvox carteri",
+      "common_zh": "团藻",
+      "oz_ott": 391120,
+      "oz_name": "Volvox carteri",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "绿色谱系中独立出现多细胞性的例子。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "绿色谱系中独立出现多细胞性的例子。",
+      "independence_zh": "绿色谱系中独立出现多细胞性的例子。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "ectocarpus-siliculosus-solved",
+      "title_zh": "独立起源的褐藻多细胞性",
+      "genes_or_pathways": [],
+      "summary_zh": "褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1038/nature09016",
+      "source_id": "S1",
+      "verbatim_quote": "Brown algae are also one of only a small number of eukaryotic lineages that have evolved complex multicellularity."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "ectocarpus-siliculosus-open",
+      "question_zh": "[推测] 褐藻复杂多细胞性具体依赖哪些基因，以及微生物怎样参与维持分枝形态，本页引用的文献只给出部分线索。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 753596,
+      "convergent_ott": 391120,
+      "problem_tags": [
+        "salinity_tolerance"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "salinity_tolerance"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Cock JM, Sterck L, Rouzé P, et al. (2010). The Ectocarpus genome and the independent evolution of multicellularity in brown algae. Nature.",
+      "url": "https://doi.org/10.1038/nature09016"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Tapia JE, González B, Goulitquer S, Potin P, Correa JA (2016). Microbiota Influences Morphology and Reproduction of the Brown Alga Ectocarpus sp. Frontiers in Microbiology.",
+      "url": "https://doi.org/10.3389/fmicb.2016.00197"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 2880",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 3199521",
+      "url": "https://www.gbif.org/species/3199521"
+    }
+  ],
+  "pending_notes": [
+    "Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。",
+    "2010 年论文的 214 Mbp 与 NCBI 组装 200,168,972 bp 的差异原因 `[待确认]`。",
+    "主图是历史图版，不是现代照片。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>

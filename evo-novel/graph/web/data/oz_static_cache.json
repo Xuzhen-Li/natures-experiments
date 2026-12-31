@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T16:47:11Z",
+  "generated_at": "2026-12-31T17:05:27Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2739,6 +2739,106 @@
           "pinpoint": "@=1060499",
           "ozid": -383909,
           "ott": 1060499
+        }
+      ]
+    },
+    "511973": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=511973",
+          "ozid": -1078490,
+          "ott": 511973
+        }
+      ]
+    },
+    "513643": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=513643",
+          "ozid": -868804,
+          "ott": 513643
+        }
+      ]
+    },
+    "35793": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=35793",
+          "ozid": -817456,
+          "ott": 35793
+        }
+      ]
+    },
+    "1084928": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1084928",
+          "ozid": -8358,
+          "ott": 1084928
+        }
+      ]
+    },
+    "878345": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=878345",
+          "ozid": -98902,
+          "ott": 878345
+        }
+      ]
+    },
+    "117339": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=117339",
+          "ozid": -765386,
+          "ott": 117339
+        }
+      ]
+    },
+    "199300": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=199300",
+          "ozid": -157437,
+          "ott": 199300
+        }
+      ]
+    },
+    "179069": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=179069",
+          "ozid": -128829,
+          "ott": 179069
+        }
+      ]
+    },
+    "709894": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=709894",
+          "ozid": -225349,
+          "ott": 709894
+        }
+      ]
+    },
+    "422679": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=422679",
+          "ozid": -544289,
+          "ott": 422679
         }
       ]
     }
@@ -7495,6 +7595,86 @@
       "Medicago truncatula",
       null,
       1000
+    ],
+    "1078490": [
+      1078490,
+      511973,
+      149093.96,
+      "Limulus polyphemus",
+      null,
+      7500
+    ],
+    "868804": [
+      868804,
+      513643,
+      119623.33,
+      "Nothobranchius furzeri",
+      null,
+      2000
+    ],
+    "817456": [
+      817456,
+      35793,
+      85762.75,
+      "Hydractinia symbiolongicarpus",
+      null,
+      2000
+    ],
+    "8358": [
+      8358,
+      1084928,
+      27259.3,
+      "Bacillus subtilis",
+      null,
+      500
+    ],
+    "98902": [
+      98902,
+      878345,
+      36962.17,
+      "Ectocarpus siliculosus",
+      null,
+      1000
+    ],
+    "765386": [
+      765386,
+      117339,
+      72133.42,
+      "Aspergillus nidulans",
+      null,
+      2000
+    ],
+    "157437": [
+      157437,
+      199300,
+      61904.27,
+      "Anthoceros agrestis",
+      null,
+      1000
+    ],
+    "128829": [
+      128829,
+      179069,
+      64699.62,
+      "Chara braunii",
+      null,
+      1000
+    ],
+    "225349": [
+      225349,
+      709894,
+      68262.82,
+      "Oryza sativa",
+      null,
+      2000
+    ],
+    "544289": [
+      544289,
+      422679,
+      35087.34,
+      "Physarum polycephalum",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -11061,6 +11241,66 @@
       "id": 383909,
       "ozid": -383909,
       "name": "Medicago truncatula"
+    },
+    "511973": {
+      "table": "leaf",
+      "id": 1078490,
+      "ozid": -1078490,
+      "name": "Limulus polyphemus"
+    },
+    "513643": {
+      "table": "leaf",
+      "id": 868804,
+      "ozid": -868804,
+      "name": "Nothobranchius furzeri"
+    },
+    "35793": {
+      "table": "leaf",
+      "id": 817456,
+      "ozid": -817456,
+      "name": "Hydractinia symbiolongicarpus"
+    },
+    "1084928": {
+      "table": "leaf",
+      "id": 8358,
+      "ozid": -8358,
+      "name": "Bacillus subtilis"
+    },
+    "878345": {
+      "table": "leaf",
+      "id": 98902,
+      "ozid": -98902,
+      "name": "Ectocarpus siliculosus"
+    },
+    "117339": {
+      "table": "leaf",
+      "id": 765386,
+      "ozid": -765386,
+      "name": "Aspergillus nidulans"
+    },
+    "199300": {
+      "table": "leaf",
+      "id": 157437,
+      "ozid": -157437,
+      "name": "Anthoceros agrestis"
+    },
+    "179069": {
+      "table": "leaf",
+      "id": 128829,
+      "ozid": -128829,
+      "name": "Chara braunii"
+    },
+    "709894": {
+      "table": "leaf",
+      "id": 225349,
+      "ozid": -225349,
+      "name": "Oryza sativa"
+    },
+    "422679": {
+      "table": "leaf",
+      "id": 544289,
+      "ozid": -544289,
+      "name": "Physarum polycephalum"
     }
   },
   "vernacular_by_ott": [
@@ -13527,6 +13767,30 @@
     [
       1060499,
       "Strong-spined Medick"
+    ],
+    [
+      511973,
+      "Horseshoe crab"
+    ],
+    [
+      513643,
+      "Turquoise killifish"
+    ],
+    [
+      199300,
+      "Field Hornwort"
+    ],
+    [
+      179069,
+      "Braun's Stonewort"
+    ],
+    [
+      709894,
+      "rice"
+    ],
+    [
+      422679,
+      "Many-headed slime"
     ]
   ],
   "vernacular_by_name": [],
@@ -17708,6 +17972,48 @@
       1387941,
       99,
       25000
+    ],
+    [
+      511973,
+      31335378,
+      99,
+      40000
+    ],
+    [
+      513643,
+      32359127,
+      99,
+      25000
+    ],
+    [
+      1084928,
+      23293434,
+      99,
+      25000
+    ],
+    [
+      878345,
+      26867093,
+      99,
+      50000
+    ],
+    [
+      117339,
+      26929317,
+      99,
+      25000
+    ],
+    [
+      199300,
+      26223268,
+      99,
+      25000
+    ],
+    [
+      179069,
+      19670645,
+      99,
+      25000
     ]
   ],
   "reservations": [
@@ -18297,6 +18603,13 @@
       "for",
       "Federico Tortorella suka",
       "",
+      null
+    ],
+    [
+      422679,
+      "by",
+      "Tom McNally",
+      "Ancestor’s Trail 2016\u001d",
       null
     ]
   ],

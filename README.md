@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-79%20科%2079%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-89%20科%2089%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 44 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 16 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 3 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 6 科、古菌界 `Archaea` 2 科、`Chromista` 5 科和 `Protozoa` 3 科，共 79 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 13 大门类 47 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 和轮虫动物门 `Rotifera`）、植物界 19 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 4 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 2 科、`Chromista` 6 科和 `Protozoa` 4 科，共 89 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 79 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 89 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（79 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（89 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -648,6 +648,76 @@
       <p>基因组分析认为肺鱼才是四足动物最近的现生亲戚。</p>
       <p><a href="species/Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=latimeria-chalumnae">在生命树中定位 ↗</a></p>
     </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ectocarpus_siliculosus.jpg/960px-Ectocarpus_siliculosus.jpg" alt="长囊水云 Ectocarpus siliculosus" width="100%" />
+      <p><strong>长囊水云 <em>Ectocarpus siliculosus</em></strong> · <code>褐藻纲 · 水云科</code> · <code>已解经典</code></p>
+      <p>褐藻独立演化出复杂多细胞性。</p>
+      <p><a href="species/Chromista/Ochrophyta/Phaeophyceae/Ectocarpales/Ectocarpaceae/Ectocarpus/Ectocarpus_siliculosus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ectocarpus-siliculosus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bacillus_subtilis_colonies_20200406_012836.jpg/960px-Bacillus_subtilis_colonies_20200406_012836.jpg" alt="枯草芽孢杆菌 Bacillus subtilis" width="100%" />
+      <p><strong>枯草芽孢杆菌 <em>Bacillus subtilis</em></strong> · <code>芽孢杆菌纲 · 芽孢杆菌科</code> · <code>已解经典</code></p>
+      <p>滑动运动中两种细胞分工合作。</p>
+      <p><a href="species/Bacteria/Firmicutes/Bacilli/Bacillales/Bacillaceae/Bacillus/Bacillus_subtilis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bacillus-subtilis">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Aspergillus_nidulans.jpg/960px-Aspergillus_nidulans.jpg" alt="构巢曲霉 Aspergillus nidulans" width="100%" />
+      <p><strong>构巢曲霉 <em>Aspergillus nidulans</em></strong> · <code>散囊菌纲 · 曲霉科</code> · <code>已解经典</code></p>
+      <p>次生代谢基因簇已被系统注释。</p>
+      <p><a href="species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_nidulans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aspergillus-nidulans">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Nothobranchius_furzeri_GRZ.jpg/960px-Nothobranchius_furzeri_GRZ.jpg" alt="非洲鳉 Nothobranchius furzeri" width="100%" />
+      <p><strong>非洲鳉 <em>Nothobranchius furzeri</em></strong> · <code>辐鳍鱼纲 · 假鳃鳉科</code> · <code>新兴模型</code></p>
+      <p>可在实验室繁殖的寿命最短的脊椎动物。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=nothobranchius-furzeri">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Hydractinia_symbiolongicarpus_%28YPM_IZ_080456%29.jpeg/960px-Hydractinia_symbiolongicarpus_%28YPM_IZ_080456%29.jpeg" alt="Hydractinia symbiolongicarpus" width="100%" />
+      <p><strong>共生水螅 <em>Hydractinia symbiolongicarpus</em></strong> · <code>水螅纲 · 贝螅科</code> · <code>新兴模型</code></p>
+      <p>群体刺胞动物，具有再生能力。</p>
+      <p><a href="species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/Hydractinia/Hydractinia_symbiolongicarpus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hydractinia-symbiolongicarpus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG/960px-Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG" alt="角苔 Anthoceros agrestis" width="100%" />
+      <p><strong>角苔 <em>Anthoceros agrestis</em></strong> · <code>角苔纲 · 角苔科</code> · <code>新兴模型</code></p>
+      <p>角苔是苔类加藓类的姐妹群。</p>
+      <p><a href="species/Plantae/Anthocerotophyta/Anthocerotopsida/Anthocerotales/Anthocerotaceae/Anthoceros/Anthoceros_agrestis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=anthoceros-agrestis">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Chara_braunii_97910075.jpg/960px-Chara_braunii_97910075.jpg" alt="布氏轮藻 Chara braunii" width="100%" />
+      <p><strong>布氏轮藻 <em>Chara braunii</em></strong> · <code>轮藻纲 · 轮藻科</code> · <code>新兴模型</code></p>
+      <p>轮藻植物是陆生植物的近亲。</p>
+      <p><a href="species/Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chara-braunii">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Atlantic_horseshoe_crab_%28Limulus_polyphemus%29_%281%29.jpg/960px-Atlantic_horseshoe_crab_%28Limulus_polyphemus%29_%281%29.jpg" alt="美洲鲎 Limulus polyphemus" width="100%" />
+      <p><strong>美洲鲎 <em>Limulus polyphemus</em></strong> · <code>肢口纲 · 鲎科</code> · <code>已解经典</code></p>
+      <p>视觉系统是节肢动物视觉演化研究的长期对象。</p>
+      <p><a href="species/Animalia/Arthropoda/Merostomata/Xiphosurida/Limulidae/Limulus/Limulus_polyphemus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=limulus-polyphemus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Physarum_polycephalum_plasmodium.jpg/960px-Physarum_polycephalum_plasmodium.jpg" alt="多头绒泡菌 Physarum polycephalum" width="100%" />
+      <p><strong>多头绒泡菌 <em>Physarum polycephalum</em></strong> · <code>黏菌纲 · 绒泡菌科</code> · <code>已解经典</code></p>
+      <p>原质团是一个多核的巨大细胞。</p>
+      <p><a href="species/Protozoa/Mycetozoa/Myxomycetes/Physarales/Physaraceae/Physarum/Physarum_polycephalum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=physarum-polycephalum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Asian_rice_%28Oryza_sativa%29_%E0%B4%A8%E0%B5%86%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%8D._%2832398084044%29.jpg/960px-Asian_rice_%28Oryza_sativa%29_%E0%B4%A8%E0%B5%86%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%8D._%2832398084044%29.jpg" alt="水稻 Oryza sativa" width="100%" />
+      <p><strong>水稻 <em>Oryza sativa</em></strong> · <code>单子叶植物纲 · 禾本科</code> · <code>已解经典</code></p>
+      <p>禾本科模式植物。</p>
+      <p><a href="species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=oryza-sativa">在生命树中定位 ↗</a></p>
+    </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
@@ -808,7 +878,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 70 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
+本页展示的 80 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -882,3 +952,13 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 夏威夷短尾乌贼 *Euprymna scolopes* | R. L. Hudson | Public domain | [File:Euprymna scolopes.jpg](https://commons.wikimedia.org/wiki/File:Euprymna_scolopes.jpg) |
 | 细叶满江红 *Azolla filiculoides* | Yi-fan翊凡 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Azolla filiculoides 111586158.jpg](https://commons.wikimedia.org/wiki/File:Azolla_filiculoides_111586158.jpg) |
 | 西印度洋矛尾鱼 *Latimeria chalumnae* | David Starner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Latimeria chalumnae Harvard.jpg](https://commons.wikimedia.org/wiki/File:Latimeria_chalumnae_Harvard.jpg) |
+| 长囊水云 *Ectocarpus siliculosus* | Brockhaus and Efron | Public domain | [File:Ectocarpus siliculosus.jpg](https://commons.wikimedia.org/wiki/File:Ectocarpus_siliculosus.jpg) |
+| 枯草芽孢杆菌 *Bacillus subtilis* | Korinna | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Bacillus subtilis colonies 20200406 012836.jpg](https://commons.wikimedia.org/wiki/File:Bacillus_subtilis_colonies_20200406_012836.jpg) |
+| 构巢曲霉 *Aspergillus nidulans* | Plasmidmap | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Aspergillus nidulans.jpg](https://commons.wikimedia.org/wiki/File:Aspergillus_nidulans.jpg) |
+| 非洲鳉 *Nothobranchius furzeri* | Ugau | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Nothobranchius furzeri GRZ.jpg](https://commons.wikimedia.org/wiki/File:Nothobranchius_furzeri_GRZ.jpg) |
+| 共生水螅 *Hydractinia symbiolongicarpus* | Eric A. Lazo-Wasem | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Hydractinia symbiolongicarpus (YPM IZ 080456).jpeg](<https://commons.wikimedia.org/wiki/File:Hydractinia_symbiolongicarpus_(YPM_IZ_080456).jpeg>) |
+| 角苔 *Anthoceros agrestis* | HermannSchachner | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Anthoceros agrestis (a, 150910-484827) 6274.JPG](<https://commons.wikimedia.org/wiki/File:Anthoceros_agrestis_(a,_150910-484827)_6274.JPG>) |
+| 布氏轮藻 *Chara braunii* | Юлия | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Chara braunii 97910075.jpg](https://commons.wikimedia.org/wiki/File:Chara_braunii_97910075.jpg) |
+| 美洲鲎 *Limulus polyphemus* | domdomegg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Atlantic horseshoe crab (Limulus polyphemus) (1).jpg](<https://commons.wikimedia.org/wiki/File:Atlantic_horseshoe_crab_(Limulus_polyphemus)_(1).jpg>) |
+| 多头绒泡菌 *Physarum polycephalum* | frankenstoen | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Physarum polycephalum plasmodium.jpg](https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg) |
+| 水稻 *Oryza sativa* | Rison Thumboor | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Asian rice (Oryza sativa) നെല്ല്. (32398084044).jpg](<https://commons.wikimedia.org/wiki/File:Asian_rice_(Oryza_sativa)_നെല്ല്._(32398084044).jpg>) |
