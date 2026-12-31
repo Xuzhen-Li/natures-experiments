@@ -35,6 +35,10 @@
 
 *Main interactions in the Riftia symbiosis between host tissues and the bacterial endosymbiont, including carbon, sulfur and nitrogen exchange.* Hinzke T, Kleiner M, Breusing C et al. (2019). Host-microbe interactions in the chemosynthetic Riftia pachyptila symbiosis. mBio 10, Fig 1. [doi:10.1128/mBio.02243-19](https://doi.org/10.1128/mBio.02243-19) (PMC6918071). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![成体失去口、消化道和肛门的巨型管虫 Riftia pachyptila，以及营养体中的共生菌。](../../../../../../../../figures/schematics_20261231/Riftia_pachyptila_gut_loss.png)
+
+*Gut loss and the trophosome in the giant tubeworm Riftia pachyptila.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 深海黑烟囱旁的无口农场主
