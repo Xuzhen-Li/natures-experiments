@@ -121,7 +121,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 护士鲨参考组装 `GCA_024137785.1` 对应的正式基因组发表论文 `[待确认]`。
+- NCBI 组装 GCA_024137785.1（ASM2413778v1）由 Texas A&M University 提交，BioProject PRJNA732133，级别 Scaffold。组装报告本身不给出对应论文。本轮 Europe PMC 检索没有返回专门报道该组装号的基因组论文。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_024137785.1/）。
 - 本种体内是否完全缺乏骨髓与淋巴结的直接组织学文献 `[待确认]`。
 - 脾滤泡中展示完整抗原的具体 APC 细胞身份，以及相关 CR/Fc 受体同源物 `[待确认]`。
 - 本地生命树中 `Ginglymostomatidae` 节点的 age 原值 `0.0` 是否属于占位数值 `[待确认]`。

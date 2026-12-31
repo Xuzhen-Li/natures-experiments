@@ -112,9 +112,9 @@ graph LR
 
 ### 4. 待核实事项
 
-- 网脉瓶尔小草不同多倍体细胞型（如 `2n = 1,260`、`1,440`、`1,520`）各自精确的 1C/2C 基因组 DNA 总量（pg / Gb）`[待确认]`。
+- 本页列出的多倍体细胞型包括 2n = 1,260、1,440 和 1,520。本页引用的来源没有给出这些细胞型各自的 1C/2C 基因组 DNA 总量。NCBI Datasets 也没有本种核基因组组装。
 - AnAge 数据集中没有 Ophioglossum reticulatum 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- NCBI Datasets 按学名 Ophioglossum reticulatum 查询，当前没有返回基因组组装。着丝粒与端粒重复序列的组成特征 [待确认]。来源：NCBI Datasets genome taxon report。
+- NCBI Datasets 按学名 Ophioglossum reticulatum 查询，当前没有返回基因组组装。NCBI Datasets 按学名 Ophioglossum reticulatum 查询没有返回基因组组装，因此没有可从组装报告读取的着丝粒或端粒重复序列组成。来源：NCBI Datasets genome taxon report。
 
 ---
 

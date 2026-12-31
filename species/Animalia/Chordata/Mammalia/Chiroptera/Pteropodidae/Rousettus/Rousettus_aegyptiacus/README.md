@@ -140,7 +140,7 @@ graph LR
 - Ahn 等（2019）关于 NLRP3 的实验主体为 *Pteropus alecto*，而非 *Rousettus aegyptiacus*。
 - Xie 等（2018）关于 STING `S358` 的功能实验未包含 *Rousettus*。
 - NCBI Datasets 同时返回两条 `reference genome`：2025 年的 `GCA_014176215.2` 与 2020 年的 `GCF_014176215.1`。
-- Pavlovich 等（2018）所用组装版本与当前 `GCA_014176215.2` 的对应关系仍为 `[待确认]`。
+- Pavlovich 等（2018）全文写明该文报道的 Raegyp2.0 组装登录号是 GenBank GCA_001466805.2 和 RefSeq GCF_001466805.2。这与当前组装 GCA_014176215.2（mRouAeg1.pri）不是同一个登录号。来源：Pavlovich et al. 2018, Cell, doi:10.1016/j.cell.2018.03.070。
 - 埃及果蝠自身的 NLRP3 与 STING `S358` 特征是否与姐妹属相同 `[待确认]`。
 - 本地生命树库中不含 `Rousettus` 属节点，目节点名称写作 `CHIROPTERA`。
 - *Myotis davidii* 的 OTT 编号与 IUCN 状态尚未单独核查，暂记 `[待确认]`。

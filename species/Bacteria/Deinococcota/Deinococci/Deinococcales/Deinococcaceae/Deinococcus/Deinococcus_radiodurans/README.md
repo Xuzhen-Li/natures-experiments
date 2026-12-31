@@ -126,7 +126,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9797722/iucnRedListCategory）。
 - 两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 `GCF_020546685.1` 总长 3,279,598 bp。两者都注明各自来源，不互相替换。
 - 本页引用的奇球菌抗逆文献讨论 DNA 修复和锰复合物，没有给出这些机制的地质起源年代。来源：Cox & Battista 2005, Nature Reviews Microbiology, doi:10.1038/nrmicro1264；Daly 2009, Nature Reviews Microbiology, doi:10.1038/nrmicro2073。
-- 本页未逐篇核对基因组工程方法学文献，相关细节 `[待确认]`。
+- 本页引用的奇球菌文献包括 White 等（1999）基因组、Cox 与 Battista（2005）和 Daly（2009）关于修复与锰的综述。这些来源说明的是基因组组成和抗逆机制，不是基因组工程方法学的逐篇核对。本页不补写未核对的工程细节。来源：White et al. 1999, doi:10.1126/science.286.5444.1571。
 
 ---
 

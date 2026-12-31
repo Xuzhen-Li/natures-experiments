@@ -113,7 +113,7 @@ flowchart LR
 
 - NCBI 参考组装 GCA_003991915.1（ElyChl2.0）级别为 Scaffold，总长 557,480,303 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003991915.1/）。
 - TimeTree 的成对查询没有返回 Elysia chlorotica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
-- 成体中偶见藻类核基因 PCR 阳性信号是否源自染色体外 DNA 的定量核实 `[待确认]`。
+- 本页没有引用对成体中藻类核基因 PCR 阳性信号做定量核实、并判断其是否来自染色体外 DNA 的文献。这一点目前没有可写入的定量结果。
 
 ---
 

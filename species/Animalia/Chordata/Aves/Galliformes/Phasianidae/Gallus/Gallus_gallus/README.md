@@ -138,7 +138,7 @@ graph LR
 - 法氏囊功能发现年份的文献口径差异：Oláh 2013 记为 1954 年，Ribatti 2006 记为 1956 年 `[待确认]`。
 - 字母 `B` 作为 B 细胞命名来源的原始逐字表述 `[待确认]`。
 - 斯里兰卡原鸡在 OneZoom 中的 `Gallus lafayetii` 与 GBIF 中的 `Gallus lafayettii` 拼写边界。
-- GRCg7b 为 broiler × white leghorn 家鸡杂交样本，野生红原鸡是否存在专属参考组装 `[待确认]`。
+- GRCg7b（GCF_016699485.2）的 BioSample 记录为 broiler 母本与 white leghorn 父本的杂交。NCBI 另有红原鸡组装：GCF_000002315.6（GRCg6a，breed 记为 Red Jungle Fowl）和 GCA_059054405.1（RJF_Ggm_1，organism 记为 Gallus gallus murghi，breed 记为 Indian Red Junglefowl）。这些是红原鸡组装，但当前参考组装仍是 GRCg7b。来源：NCBI Datasets genome taxon report。
 - NCBI Datasets 中 `number_of_chromosomes` 字段为 `null`，当前染色体数暂取 `total_number_of_chromosomes=41`。
 - 鸡参考组装 GCF_016699485.2（bGalGal1.mat.broiler.GRCg7b）对应 BioProject PRJNA660757。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/）。
 - 鸟类缺乏经典淋巴结这一解剖命题的一手解剖学论文 `[待确认]`。
