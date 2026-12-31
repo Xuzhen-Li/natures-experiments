@@ -63,7 +63,7 @@ OneZoom 生命树收录该物种叶节点（OTT `694358`），叶节点不带年
 
 双滴虫。含有双层膜的线粒体小体，参与铁硫蛋白成熟。[S1]
 
-NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`，级别 Chromosome，总长 12,078,186 bp，5 条染色体。
+NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`，级别 Chromosome，总长 12,078,186 bp，5 条染色体。[S3]
 
 ---
 
@@ -90,7 +90,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`，级别 Chromosome，总长 12,078,186 bp，5 条染色体。
+NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`，级别 Chromosome，总长 12,078,186 bp，5 条染色体。[S3]
 
 ### 2. 已阐明的核心分子机制
 

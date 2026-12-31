@@ -55,7 +55,7 @@ OneZoom 生命树挂着它的叶节点（OTT `111442`），但叶节点没带年
 
 淡水单体刺胞动物，有触手也有足部。水螅属里不同种的足部再生本事不一样。[S2]
 
-NCBI Datasets 录的 Hydra vulgaris 参考基因组是 `GCF_037890685.1`，Complete Genome，834,212,037 bp，15 条染色体，叫 HydraT2T_105。那条记录里的分类编号是 6087。另有个组装叫 HydraT2T_AEP，911,675,201 bp。这页不把两条拼一块。
+NCBI Datasets 录的 Hydra vulgaris 参考基因组是 `GCF_037890685.1`，Complete Genome，834,212,037 bp，15 条染色体，叫 HydraT2T_105。[S3]那条记录里的分类编号是 6087。另有个组装叫 HydraT2T_AEP，911,675,201 bp。这页不把两条拼一块。
 
 ---
 
@@ -82,7 +82,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 给 Hydra vulgaris 记的参考基因组是 `GCF_037890685.1`，Complete Genome，834,212,037 bp，15 条染色体，组装名 HydraT2T_105。记录里写的分类编号是 6087。还有一套组装 HydraT2T_AEP，911,675,201 bp。这页不把两条组装合在一起。
+NCBI Datasets 给 Hydra vulgaris 记的参考基因组是 `GCF_037890685.1`，Complete Genome，834,212,037 bp，15 条染色体，组装名 HydraT2T_105。[S3]记录里写的分类编号是 6087。还有一套组装 HydraT2T_AEP，911,675,201 bp。这页不把两条组装合在一起。
 
 ### 2. 已阐明的核心分子机制
 

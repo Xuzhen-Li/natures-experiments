@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `252145`），叶节点不带年
 
 顶复门寄生虫。35 kb 环状 DNA 位于一个四周膜的细胞器中。[S1]
 
-NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosome，总长 65,633,124 bp，14 条染色体。
+NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosome，总长 65,633,124 bp，14 条染色体。[S3]
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosome，总长 65,633,124 bp，14 条染色体。
+NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosome，总长 65,633,124 bp，14 条染色体。[S3]
 
 ### 2. 已阐明的核心分子机制
 

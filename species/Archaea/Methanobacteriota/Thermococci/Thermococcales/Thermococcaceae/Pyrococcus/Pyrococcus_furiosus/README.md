@@ -61,7 +61,7 @@ OneZoom 生命树收录该物种叶节点（OTT `1043510`），叶节点不带�
 
 超嗜热古菌。扫描电镜图显示相互连接的鞭毛。[主图说明]
 
-NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Complete Genome，总长 1,889,914 bp，1 条染色体。
+NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Complete Genome，总长 1,889,914 bp，1 条染色体。[S3]
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Complete Genome，总长 1,889,914 bp，1 条染色体。
+NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Complete Genome，总长 1,889,914 bp，1 条染色体。[S3]
 
 ### 2. 已阐明的核心分子机制
 

@@ -61,7 +61,7 @@ OneZoom 生命树收录该物种叶节点（OTT `100737`），叶节点不带年
 
 群体苔藓动物。摄食个员排列成两列。幼虫表面的苔藓虫素由共生细菌合成。[S1][S2]
 
-NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215,994,306 bp，9 条染色体，组装名 tzBugNeri2.1。
+NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215,994,306 bp，9 条染色体，组装名 tzBugNeri2.1。[S3]
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215,994,306 bp，9 条染色体，组装名 tzBugNeri2.1。
+NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215,994,306 bp，9 条染色体，组装名 tzBugNeri2.1。[S3]
 
 ### 2. 已阐明的核心分子机制
 
