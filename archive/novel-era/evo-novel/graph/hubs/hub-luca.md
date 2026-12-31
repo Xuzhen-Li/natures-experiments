@@ -16,5 +16,5 @@
   trade-off：快速繁殖 / 资源耗尽风险 → 通向光合与 [ch005 大氧化](../../chapters/final/ch005-goe.md)
 - ➡️ **古菌车道（arc）** → *stub 待写* `nd-arc-001`  
   trade-off：极端生境耐受 / 扩张慢 · 宿主谱系细节 `[待确认]`
-- 🔁 **回看** → [ch002](../../chapters/final/ch002-first-famine.md) · [START](../../../research/attic/START.md)
+- 🔁 **回看** → [ch002](../../chapters/final/ch002-first-famine.md) · [START](../../../../../research/attic/START.md)
 - 🗺️ [2D 总图](../map.md) · [3D 时空](../viewer/spacetime-3d.html) · [坐标表](../spacetime-map.md)

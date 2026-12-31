@@ -44,14 +44,14 @@ source_quality: A
 
 | event_id | Graph page |
 |----------|------------|
-| `ev-goe` | [../graph/events/ev-goe.md](../graph/events/ev-goe.md) |
-| `ev-snowball` | [../graph/events/ev-snowball.md](../graph/events/ev-snowball.md) |
-| `ev-ordovician` | [../graph/events/ev-ordovician.md](../graph/events/ev-ordovician.md) |
-| `ev-devonian` | [../graph/events/ev-devonian.md](../graph/events/ev-devonian.md) |
-| `ev-permian` | [../graph/events/ev-permian.md](../graph/events/ev-permian.md) |
-| `ev-triassic` | [../graph/events/ev-triassic.md](../graph/events/ev-triassic.md) |
-| `ev-kpg` | [../graph/events/ev-kpg.md](../graph/events/ev-kpg.md) |
-| `ev-anthropocene` | [../graph/events/ev-anthropocene.md](../graph/events/ev-anthropocene.md) |
+| `ev-goe` | [../graph/events/ev-goe.md](../../archive/novel-era/evo-novel/graph/events/ev-goe.md) |
+| `ev-snowball` | [../graph/events/ev-snowball.md](../../archive/novel-era/evo-novel/graph/events/ev-snowball.md) |
+| `ev-ordovician` | [../graph/events/ev-ordovician.md](../../archive/novel-era/evo-novel/graph/events/ev-ordovician.md) |
+| `ev-devonian` | [../graph/events/ev-devonian.md](../../archive/novel-era/evo-novel/graph/events/ev-devonian.md) |
+| `ev-permian` | [../graph/events/ev-permian.md](../../archive/novel-era/evo-novel/graph/events/ev-permian.md) |
+| `ev-triassic` | [../graph/events/ev-triassic.md](../../archive/novel-era/evo-novel/graph/events/ev-triassic.md) |
+| `ev-kpg` | [../graph/events/ev-kpg.md](../../archive/novel-era/evo-novel/graph/events/ev-kpg.md) |
+| `ev-anthropocene` | [../graph/events/ev-anthropocene.md](../../archive/novel-era/evo-novel/graph/events/ev-anthropocene.md) |
 
 ## Links
 

@@ -98,4 +98,4 @@ scientific_name: Cyanobacteria
 
 - ➡️ 主线 → [ch005 大氧化](ch005-goe.md)
 - ↩️ [回 ch003 扩散](ch003-diffusion.md)
-- 🗺️ [探索页](../../graph/web/explore.html)
+- 🗺️ [探索页](../../../../../evo-novel/graph/web/explore.html)

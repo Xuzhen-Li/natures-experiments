@@ -2,7 +2,7 @@
 
 > 3D 页 spacetime-3d.html 已退役；本表仅作 T×S×C 坐标库存。
 
-> **English Summary:** 3-axis map for the network novel. **T** = time before present (Ga); **S** = habitat / space niche; **C** = phylogenetic lane (clade). Interactive 3D: [viewer/spacetime-3d.html](viewer/spacetime-3d.html). Web shell: [web/index.html](web/index.html).
+> **English Summary:** 3-axis map for the network novel. **T** = time before present (Ga); **S** = habitat / space niche; **C** = phylogenetic lane (clade). Interactive 3D: [viewer/spacetime-3d.html](viewer/spacetime-3d.html). Web shell: [../../../../evo-novel/graph/web/index.html](../../../../evo-novel/graph/web/index.html).
 
 ## 坐标约定
 
@@ -10,7 +10,7 @@
 |----|------|------|------|
 | 时间 | **T** | 4.6 → 0 Ga | 距今十亿年；数值越大越古老（图中 Z 向上为更早） |
 | 空间/生境 | **S** | 0–10 | 0=深海喷口 · 3=浅海 · 5=潮间带 · 7=陆地 · 9=空中/开放洋表 |
-| 谱系 | **C** | 枚举→数值 | 见 [../canon/clade-lanes.md](../canon/clade-lanes.md)（mol=0 … xeno=15） |
+| 谱系 | **C** | 枚举→数值 | 见 [../../../../evo-novel/canon/clade-lanes.md](../../../../evo-novel/canon/clade-lanes.md)（mol=0 … xeno=15） |
 
 ## 当前已挂网节点
 
@@ -60,7 +60,7 @@ S 生境
 
 同一 **T=2.4** 上，`ch005` 与 `nd-bac-014` 同场不同 **S**——开放世界「同事件多视角」。
 
-交互 3D：[`viewer/spacetime-3d.html`](viewer/spacetime-3d.html) · Web atlas：[`web/index.html`](web/index.html)。
+交互 3D：[`viewer/spacetime-3d.html`](viewer/spacetime-3d.html) · Web atlas：[`../../../../evo-novel/graph/web/index.html`](../../../../evo-novel/graph/web/index.html)。
 
 ## 扩展规则
 
@@ -73,4 +73,4 @@ spacetime:
   c_lane: bac        # clade id
 ```
 
-然后更新本表 + `index.json` + viewer FALLBACK。车道词典见 [../canon/clade-lanes.md](../canon/clade-lanes.md)。
+然后更新本表 + `index.json` + viewer FALLBACK。车道词典见 [../../../../evo-novel/canon/clade-lanes.md](../../../../evo-novel/canon/clade-lanes.md)。

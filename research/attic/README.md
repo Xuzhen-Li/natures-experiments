@@ -1,6 +1,6 @@
 # research/attic — 退役文档
 
-这些文件已退役或被取代，只留作历史。现网入口是仓库根 [AGENTS.md](../../AGENTS.md) 与 [explore.html](../../evo-novel/graph/web/explore.html)。
+这些文件已退役或被取代，只留作历史。现网入口是仓库根 AGENTS.md（本仓库未收录） 与 [explore.html](../../evo-novel/graph/web/explore.html)。
 
 - `ralph/` — 旧 Ralph 循环脚手架；日常写作走 `workflows/next-chapter.md`
 - `START.md` — 旧新手村入口

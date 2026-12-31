@@ -676,7 +676,7 @@ Trade-off：放弃地表与阳光红利；世代扩张慢，但对即将到来�
 
 ## 15. 见闻对照（2026-08-13，不改本设计）
 
-收藏夹 bimelona「AI 全自动无限游戏地图」([BV1ydjC6rEUj](https://www.bilibili.com/video/BV1ydjC6rEUj)) 对照见闻卡：[ai-use-note/tools/godot-idle-pixel-workflow.md](../../../ai-use-note/tools/godot-idle-pixel-workflow.md) §7.1。
+收藏夹 bimelona「AI 全自动无限游戏地图」([BV1ydjC6rEUj](https://www.bilibili.com/video/BV1ydjC6rEUj)) 对照见闻卡：ai-use-note/tools/godot-idle-pixel-workflow.md（本仓库未收录） §7.1。
 
 - **可对齐：** tile47 邻居规则 ↔ 本文件的 `node_type` + 边类型；碰撞层 ↔ LinkQA / 科学门禁。  
 - **不对齐：** 一图外扩、Godot/FrameRonin、用模型无限自动写章。本文件仍禁止发明谱系。  

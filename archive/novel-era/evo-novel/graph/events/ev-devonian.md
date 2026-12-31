@@ -10,7 +10,7 @@ canon_ref: ../canon/life-history.md#ev-devonian
 # ev-devonian — 泥盆纪晚期灭绝（共享世界事件）
 
 > event · T≈0.372 Ga · S≈5.0 · 同场不同视角
-> **canon:** [life-history · Devonian](../../canon/life-history.md) · ~372 Ma (Frasnian–Famennian) · `[待确认 分幕]`
+> **canon:** [life-history · Devonian](../../../../../evo-novel/canon/life-history.md) · ~372 Ma (Frasnian–Famennian) · `[待确认 分幕]`
 
 造礁系统崩溃的同时，四足动物正在摸湿泥。同一危机切两刀：海与陆。
 
@@ -27,4 +27,4 @@ canon_ref: ../canon/life-history.md#ev-devonian
 - Multi-pulse Devonian crises `[待确认 分幕权重]`
 - OpenStax; land-plant / reef literature summaries
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md) · [canon](../../canon/00-canon-index.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../../../research/attic/START.md) · [canon](../../../../../evo-novel/canon/00-canon-index.md)

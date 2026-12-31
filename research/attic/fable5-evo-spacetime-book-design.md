@@ -12,7 +12,7 @@ source_quality: A
 
 > **CN 标题**：EVO 进化史诗 · 时空演化书（生命树缩放 × 深时推进 × 网状小说）产品设计  
 > **模型分工**：**Fable 5** design-only（本文件）；**Grok 4.5**（`cursor-grok-4.5-high-fast`）按 §11–§13 落地。本文件**不写**章节正文、不改 `ch001/ch002/ch005` 文件名。  
-> **关系**：扩展 [`fable5-network-tree-design.md`](fable5-network-tree-design.md)（图模型）+ [`fable5-world-web-design.md`](fable5-world-web-design.md)（正典/网页）+ [`00-open-world-strategy.md`](../00-open-world-strategy.md)。UX 对标笔记：[`benchmark-tol-earth-web-ux.md`](benchmark-tol-earth-web-ux.md)。冲突时：**产品壳以本文件为准**；科学门禁 / 节点 ID 以网状设计为准。  
+> **关系**：扩展 [`../fable5-network-tree-design.md`](../fable5-network-tree-design.md)（图模型）+ [`fable5-world-web-design.md`](fable5-world-web-design.md)（正典/网页）+ [`00-open-world-strategy.md`](../../archive/novel-era/00-open-world-strategy.md)。UX 对标笔记：[`../benchmark-tol-earth-web-ux.md`](../benchmark-tol-earth-web-ux.md)。冲突时：**产品壳以本文件为准**；科学门禁 / 节点 ID 以网状设计为准。
 > **写入范围**：仅 `evolution-novel/`。
 
 ---

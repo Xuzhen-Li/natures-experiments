@@ -14,16 +14,16 @@
 
 ## 开始
 
-➡️ [进入：熔岩与第一分子（ch001 蓝图）](../chapters/chapter-001-blueprint.md)
+➡️ [进入：熔岩与第一分子（ch001 蓝图）](../../archive/novel-era/evo-novel/chapters/chapter-001-blueprint.md)
 
 或直接跳到已定稿支线：
 
-- [ch002 · 饥荒 · 恩基（化能）](../chapters/final/ch002-first-famine.md)
-- [ch005 · 大氧化 · 图拉（光合）](../chapters/final/ch005-goe.md)
-- [ch006 · 氧气是毒 · 伊辛（厌氧）](../chapters/final/ch006-oxygen-poison.md)
+- [ch002 · 饥荒 · 恩基（化能）](../../archive/novel-era/evo-novel/chapters/final/ch002-first-famine.md)
+- [ch005 · 大氧化 · 图拉（光合）](../../archive/novel-era/evo-novel/chapters/final/ch005-goe.md)
+- [ch006 · 氧气是毒 · 伊辛（厌氧）](../../archive/novel-era/evo-novel/chapters/final/ch006-oxygen-poison.md)
 
 ## 地图
 
-- [2D 系统发育总图](map.md)
-- [3D 时间×空间地图](viewer/spacetime-3d.html)（浏览器打开）
-- [坐标表](spacetime-map.md)
+- [2D 系统发育总图](../../archive/novel-era/evo-novel/graph/map.md)
+- [3D 时间×空间地图](../../archive/novel-era/evo-novel/graph/viewer/spacetime-3d.html)（浏览器打开）
+- [坐标表](../../archive/novel-era/evo-novel/graph/spacetime-map.md)

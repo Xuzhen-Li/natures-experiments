@@ -12,7 +12,7 @@ source_quality: A
 
 **English Summary:** The story network is derived from the clade spine and the 27-period timeline, not hand-drawn. A lane is a lineage; a slot is one lane in one period; a fork is a child lane's origin; a crossing is a shared Earth event; a lateral is a sourced non-descent link. The primary path walks toward humans. Chapter placement uses `scene_ma` plus `pov_clade`. This file supersedes the topology in `fable5-network-tree-design.md`.
 
-机器可读结果：[`evo-novel/graph/web/data/story_network.json`](../evo-novel/graph/web/data/story_network.json)。车道成员锁在 [`.cursor/plans/evo-story-network-v2.md`](../.cursor/plans/evo-story-network-v2.md)，生成器只算跨度。计划标题写 14 条，表内是 L00–L14 共 15 行，15 行都保留。审阅批准的根列改动：L02 的根改为 `archaea`（canon 3500 Ma，ott 为空也可以当根）。L08 的根仍是 `mollusca`，年代来自 UCMP 引句里的 550 Ma（“more than 550 million years”，句中只有这一个数字）。
+机器可读结果：[`evo-novel/graph/web/data/story_network.json`](../archive/novel-era/evo-novel/graph/web/data/story_network.json)。车道成员锁在 [`.cursor/plans/evo-story-network-v2.md`](../.cursor/plans/evo-story-network-v2.md)，生成器只算跨度。计划标题写 14 条，表内是 L00–L14 共 15 行，15 行都保留。审阅批准的根列改动：L02 的根改为 `archaea`（canon 3500 Ma，ott 为空也可以当根）。L08 的根仍是 `mollusca`，年代来自 UCMP 引句里的 550 Ma（“more than 550 million years”，句中只有这一个数字）。
 
 ## 概念
 
@@ -24,7 +24,7 @@ source_quality: A
 - **主线 primary**：一串格子，默认走向人类。
 - **落位 placement**：有 `scene_ma` 和 `pov_clade` 的图节点落到一条车道的一格，并标明该格是否在主线上。
 
-纪的切分与 [`place_chapters.py`](../evo-novel/graph/web/data/place_chapters.py) 相同：`from_ma >= 年龄 > to_ma`（数字越大越老）。
+纪的切分与 [`place_chapters.py`](../archive/novel-era/evo-novel/graph/web/data/place_chapters.py) 相同：`from_ma >= 年龄 > to_ma`（数字越大越老）。
 
 ## 车道与算出的根纪
 
@@ -80,6 +80,6 @@ L11 的站点硬骨鱼比车道根更老，又排在表的末位，所以辐鳍�
 ## v1 错在哪
 
 1. **枢纽没有可读的下一章。** `index.json` 里 hub-cambrian、hub-terrestrial、hub-amniota、hub-mammal-radiation、hub-primate 的出边只指向另一座枢纽或一场事件，读者走到枢纽却没有故事章可打开。
-2. **三套拓扑互相打架。** 设计文 §4 的图是 LUCA 先于细菌、nd-bac-014 从 ch002 岔出；[`map.md`](../evo-novel/graph/map.md) 与 `index.json` 是 ch002→hub-luca→ch003，厌氧支从 ch005 岔出，同时 ch006 又是另一条下降边；[`remap/vol01-network.md`](../evo-novel/graph/remap/vol01-network.md) 的原路径则是 ch001→…→ch006 的一条链。
+2. **三套拓扑互相打架。** 设计文 §4 的图是 LUCA 先于细菌、nd-bac-014 从 ch002 岔出；[`map.md`](../archive/novel-era/evo-novel/graph/map.md) 与 `index.json` 是 ch002→hub-luca→ch003，厌氧支从 ch005 岔出，同时 ch006 又是另一条下降边；[`remap/vol01-network.md`](../archive/novel-era/evo-novel/graph/remap/vol01-network.md) 的原路径则是 ch001→…→ch006 的一条链。
 3. **nd-bac-014 与 ch006 是同一场戏。** 两者都是大氧化时的厌氧避难，stub 自己写着正文见 ch006，图上却分成 branch 与 descent 两个节点。
 4. **LUCA 边倒着走。** ch002 的 `scene_ma` 是 3750，hub-luca 的 `t_ga` 是 3.8（3800 Ma）。边从较年轻的章指向更老的枢纽。设计图里 LUCA 本应在细菌章之前。

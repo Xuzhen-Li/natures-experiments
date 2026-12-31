@@ -17,7 +17,7 @@ canon_ref: ../canon/tree-of-life.md
 ## 已解锁前提
 
 - [hub-terrestrial](hub-terrestrial.md) 四足支
-- 石炭–二叠背景见 [earth-history](../../canon/earth-history.md)
+- 石炭–二叠背景见 [earth-history](../../../../../evo-novel/canon/earth-history.md)
 
 ## 🧭 选择下一步
 

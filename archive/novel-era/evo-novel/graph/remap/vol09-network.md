@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol09-anthropocene.md](../../../research/attic/outline-v1/volumes/vol09-anthropocene.md)。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol09-anthropocene.md](../../../../../research/attic/outline-v1/volumes/vol09-anthropocene.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点
@@ -40,7 +40,7 @@ hub-primate → ev-anthropocene（多视角）
 | ch791–820 | 生物多样性危机 | 被影响物种 POV |
 | ch821–835 | 生物技术钩子 | → vol10/11 |
 
-权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../../../../evo-novel/canon/00-canon-index.md`](../../../../../evo-novel/canon/00-canon-index.md)
 
 ## 时空坐标约定
 

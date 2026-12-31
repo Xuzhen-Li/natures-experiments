@@ -8,7 +8,7 @@ status: seedling
 
 # EVO · scroll-world 三场试片 Brief
 
-> **产品**：EVO 生命之树 / 地球史图集（见 [`../../../../PRODUCT.md`](../../../../PRODUCT.md)）  
+> **产品**：EVO 生命之树 / 地球史图集（见 [`../../../../../PRODUCT.md`](../../../../../PRODUCT.md)）
 > **形态**：宣传落地页试片（**不是** `app.html` 探索器替代品）  
 > **引擎**：本目录 `scrub-engine.js`（来自 oso95/scroll-world）
 

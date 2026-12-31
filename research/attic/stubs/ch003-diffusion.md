@@ -8,4 +8,4 @@ status: superseded
 
 # ch003 · 扩散（已定稿）
 
-正文已迁到 [final/ch003-diffusion.md](../../chapters/final/ch003-diffusion.md)。探索页古太古代「旁白」页签可读。
+正文已迁到 [final/ch003-diffusion.md](../../../archive/novel-era/evo-novel/chapters/final/ch003-diffusion.md)。探索页古太古代「旁白」页签可读。

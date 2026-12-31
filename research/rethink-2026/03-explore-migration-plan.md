@@ -18,7 +18,7 @@ python3 serve_evo.py --port 8790 --offline
 
 ## 1. 现状代码逐块盘点
 
-盘点范围：[`explore.html`](../../evo-novel/graph/web/explore.html)、[`js/explore-shell.js`](../../evo-novel/graph/web/js/explore-shell.js)、[`js/explore-resolve.js`](../../evo-novel/graph/web/js/explore-resolve.js)、[`js/explore-time.js`](../../evo-novel/graph/web/js/explore-time.js)、[`css/explore.css`](../../evo-novel/graph/web/css/explore.css)、[`data/clade_spine.json`](../../evo-novel/graph/web/data/clade_spine.json)、[`data/earth_state.json`](../../evo-novel/graph/web/data/earth_state.json)、[`data/outline_v2.json`](../../evo-novel/graph/web/data/outline_v2.json)、[`graph/index.json`](../../evo-novel/graph/index.json)、[`data/story_network.json`](../../evo-novel/graph/web/data/story_network.json)、[`data/audit_explore.py`](../../evo-novel/graph/web/data/audit_explore.py)。
+盘点范围：[`explore.html`](../../evo-novel/graph/web/explore.html)、[`js/explore-shell.js`](../../evo-novel/graph/web/js/explore-shell.js)、[`js/explore-resolve.js`](../../evo-novel/graph/web/js/explore-resolve.js)、[`js/explore-time.js`](../../evo-novel/graph/web/js/explore-time.js)、[`css/explore.css`](../../evo-novel/graph/web/css/explore.css)、[`data/clade_spine.json`](../../evo-novel/graph/web/data/clade_spine.json)、[`data/earth_state.json`](../../evo-novel/graph/web/data/earth_state.json)、[`data/outline_v2.json`](../../archive/novel-era/evo-novel/graph/web/data/outline_v2.json)、[`graph/index.json`](../../archive/novel-era/evo-novel/graph/index.json)、[`data/story_network.json`](../../archive/novel-era/evo-novel/graph/web/data/story_network.json)、[`data/audit_explore.py`](../../evo-novel/graph/web/data/audit_explore.py)。
 
 页面启动时 `Promise.all` 实际请求 7 份数据（`explore-shell.js`）：
 

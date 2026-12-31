@@ -101,4 +101,4 @@ scientific_name: Bacteria
 - ➡️ 主线 → ch007 蓝藻霸权（待写）
 - 🔁 同场另一视角 → [ch005 大氧化 · 图拉](ch005-goe.md) / [ev-goe](../../graph/events/ev-goe.md)
 - ↩️ [回 ch004 光合前奏](ch004-photo-prelude.md)
-- 🗺️ [探索页](../../graph/web/explore.html)
+- 🗺️ [探索页](../../../../../evo-novel/graph/web/explore.html)

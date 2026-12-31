@@ -24,7 +24,7 @@ status: budding
 ## 1. Rules
 
 - **书出场面，教材出科学。** Darwin 1859 / Beagle 只提供场景与声线，不当现代系统发育或年代事实。
-- 科学主张：[`references/oa-library.md`](../references/oa-library.md)、[`references/biology-sites.md`](../references/biology-sites.md)（OpenStax、Understanding Evolution、ICS）。商业教材只对照、不镜像。
+- 科学主张：[`references/oa-library.md`](../../../references/oa-library.md)、[`references/biology-sites.md`](../../../references/biology-sites.md)（OpenStax、Understanding Evolution、ICS）。商业教材只对照、不镜像。
 - 禁止整书粘进节点。公版短句可引用并归因。
 - 未知标 `[待确认]`。禁止假 DOI。
 - 一批一书；第一波只用磁盘上已有 Gutenberg 文本。
@@ -46,7 +46,7 @@ Then:
 1. Write `evo-novel/graph/asides/<id>.md`（约 800–1500 字）。frontmatter：`source_book`、`period_id`、`scientific_name`。
 2. Add a node to [`evo-novel/graph/index.json`](../evo-novel/graph/index.json)：`kind: aside`，`path: asides/<id>.md`，`status: draft` until you choose to promote.
 3. `python3 evo-novel/graph/web/data/resolve_story_otts.py` → `ott` / `oz_pinpoint`，失败则 `unresolved` + 原因。
-4. New scientific names only: [`taxon-intro-fill.md`](taxon-intro-fill.md).
+4. New scientific names only: [`../../../workflows/taxon-intro-fill.md`](../../../workflows/taxon-intro-fill.md).
 5. Check: `node evo-novel/graph/web/js/explore-shell.test.js` and `python3 -m unittest evo-novel.graph.web.data.test_index_tree_hooks`.
 
 ## 3. Aside template

@@ -31,4 +31,4 @@ python3 -m http.server 8765
 2. 对话触发：`按 evolution-novel/.../promo-scroll-world/BRIEF.md 跑 scroll-world`  
 3. 生成物写入 `assets/`，刷新页面应自动挂载飞行链  
 
-知识库笔记：[`../../../../../ai-use-note/skills/scroll-world-skill.md`](../../../../../ai-use-note/skills/scroll-world-skill.md)
+知识库笔记：`ai-use-note/skills/scroll-world-skill.md`（外部笔记，未收录在本仓库中）。

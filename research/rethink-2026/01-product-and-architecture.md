@@ -1,7 +1,7 @@
 # 01 · 产品定位与总架构
 
 > 本轮只设计，不改现网。现网仍是 [`explore.html`](../../evo-novel/graph/web/explore.html)。  
-> 决策来源：[`.cursor/plans/rethink-project.md`](../../.cursor/plans/rethink-project.md)（2026-12-19）。  
+> 决策来源：`.cursor/plans/rethink-project.md`（本仓库未收录）（2026-12-19）。
 > 现网锁：[`PRODUCT.md`](../../PRODUCT.md)、[`DESIGN.md`](../../DESIGN.md)。  
 > 物种档案字段以 [`02-species-schema-and-workflow.md`](02-species-schema-and-workflow.md) 为 Schema 真源。本文只定产品边界、入口、数据流和模块职责。字段名、`problem_tags` 词表、`documentary_story` 字数均与 02 一致。  
 > 本地库实测见 [`00-oz-probe-and-pilots.md`](00-oz-probe-and-pilots.md)。M0 三个样板的 OTT 以 00 第 2 节为准。灯塔水母的 `intake_type` 以样板证据与 02 §1.3 为准，定为 `emerging_model`，不再沿用 00 初稿的 `understudied_experiment`。
@@ -16,9 +16,9 @@
 
 - [`PRODUCT.md`](../../PRODUCT.md) 写明：读者只用一页 `explore.html`。生命树是舞台，小地球是罗盘，27 纪时间条是相机。小说章节只在 `graph/index.json` 里当旁白，按 `period_id` + `ott` 挂上。
 - [`DESIGN.md`](../../DESIGN.md) 写明：给想把深时握在手里的读者，不要双门户，也不要 1000 章地图。反参照包括「读故事 / 探索」双门户、顶栏搜索框、左侧 ICS 柱。
-- [`evo-novel/truth/state.yaml`](../../evo-novel/truth/state.yaml)：`chapters_final: 5`，`last_final: ch006`，`next_chapter: ch007`。定稿是 `ch002`–`ch006`；`ch001` 仍是蓝图。
-- [`evo-novel/outline/00-series-outline.md`](../../evo-novel/outline/00-series-outline.md)：v2 网格 835 行（主线 426、支线 409），V11/V12 旁白另计。游标停在 ch007、格子 `L01@rhyacian`。
-- 现网页加载 [`outline_v2.json`](../../evo-novel/graph/web/data/outline_v2.json) 与 [`story_network.json`](../../evo-novel/graph/web/data/story_network.json)，在「本纪」里列出「这一纪的故事」。旁白 Tab 读 `index.json` 节点。
+- [`evo-novel/truth/state.yaml`](../../archive/novel-era/evo-novel/truth/state.yaml)：`chapters_final: 5`，`last_final: ch006`，`next_chapter: ch007`。定稿是 `ch002`–`ch006`；`ch001` 仍是蓝图。
+- [`evo-novel/outline/00-series-outline.md`](../../archive/novel-era/evo-novel/outline/00-series-outline.md)：v2 网格 835 行（主线 426、支线 409），V11/V12 旁白另计。游标停在 ch007、格子 `L01@rhyacian`。
+- 现网页加载 [`outline_v2.json`](../../archive/novel-era/evo-novel/graph/web/data/outline_v2.json) 与 [`story_network.json`](../../archive/novel-era/evo-novel/graph/web/data/story_network.json)，在「本纪」里列出「这一纪的故事」。旁白 Tab 读 `index.json` 节点。
 
 所以失败点已经发生过两次：先把连载做成 835 格写不完的网；再把网降成旁白，页面主体仍围着「这一纪有哪些章」。新项目要拆掉的是这条叙事主线，留下已经跑通的「树 × 地球 × 时间」。
 

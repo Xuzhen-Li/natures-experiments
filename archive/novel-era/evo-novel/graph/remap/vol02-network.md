@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol02-eukaryote-sex.md](../../../research/attic/outline-v1/volumes/vol02-eukaryote-sex.md)。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol02-eukaryote-sex.md](../../../../../research/attic/outline-v1/volumes/vol02-eukaryote-sex.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点
@@ -40,7 +40,7 @@ ch005 → ch006-euk → hub-eukarya → (plantae/fungi/metazoa stubs)
 | ch091–120 | 有性 / 减数分裂 | process 图重点 |
 | ch121–155 | 群体遗传 + 雪球在望 | ev-snowball 挂钩 |
 
-权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../../../../evo-novel/canon/00-canon-index.md`](../../../../../evo-novel/canon/00-canon-index.md)
 
 ## 时空坐标约定
 

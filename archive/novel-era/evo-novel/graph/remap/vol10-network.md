@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol10-beyond.md](../../../research/attic/outline-v1/volumes/vol10-beyond.md)。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol10-beyond.md](../../../../../research/attic/outline-v1/volumes/vol10-beyond.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点
@@ -40,7 +40,7 @@ ev-anthropocene → xeno stubs（全 [推测]）
 | ch861–885 | 平行进化思想实验 | 非史实 |
 | ch886–905 | 回望地球对照 | → vol11 |
 
-权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../../../../evo-novel/canon/00-canon-index.md`](../../../../../evo-novel/canon/00-canon-index.md)
 
 ## 时空坐标约定
 

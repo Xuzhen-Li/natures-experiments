@@ -12,7 +12,7 @@ source_quality: A
 
 > **CN 标题**：EVO 进化史诗 · 世界正典 + 全书章节架构 + 插图策略 + 三维时空地图网页设计
 > **模型分工**：本文件由 **Claude Fable 5**（design-only）撰写；**Grok**（`cursor-grok-4.5-high-fast`）据此落地文件。本文件**不实现** HTML / 章节正文 / canon 正文——只出设计与可执行文件清单。
-> **关系**：本文件**扩展**、不覆盖 [`fable5-workflow-design.md`](fable5-workflow-design.md)（线性 8 角色 + 5 工作流 + truth 五表 + 双门禁）与 [`fable5-network-tree-design.md`](fable5-network-tree-design.md)（图数据模型 / hub / event / remap / 三新角色）。冲突时：图层规则以网状设计为准，科学正典以本文件 §2 canon 为准。
+> **关系**：本文件**扩展**、不覆盖 [`../fable5-workflow-design.md`](../fable5-workflow-design.md)（线性 8 角色 + 5 工作流 + truth 五表 + 双门禁）与 [`../fable5-network-tree-design.md`](../fable5-network-tree-design.md)（图数据模型 / hub / event / remap / 三新角色）。冲突时：图层规则以网状设计为准，科学正典以本文件 §2 canon 为准。
 > **写入范围**：仅 `evolution-novel/`。
 
 ---
@@ -28,7 +28,7 @@ source_quality: A
 ## 2. Research Canon Blueprint — 世界正典蓝图
 
 > **设计意图**：给 EVO 一个**独立、可被 ScienceQA / Planner / 章末注释引用的科学正典**。它是「地球史 + 生命史 + 生命之树」的 canonical 单一事实源，落在新目录 `evo-novel/canon/`。正典**只写有据的事实**，争议标 `[待确认]` + `confidence`；不复制 `world/evolution-as-system.md`（六法则）正文，只相对链接。
-> **信源政策**：边界年代优先引 **ICS 国际年代地层表**（S）与 **OpenStax Biology 2e**（CC BY-NC-SA, S/A）；机制与教学优先 **Understanding Evolution (UCMP Berkeley)**（S）；F&H 商业教材仅本地对照，不镜像；具体机制论文以 DOI/经典引用标注并允许 `[待确认]`。见 [`references/oa-library.md`](../references/oa-library.md)、[`references/biology-sites.md`](../references/biology-sites.md)。
+> **信源政策**：边界年代优先引 **ICS 国际年代地层表**（S）与 **OpenStax Biology 2e**（CC BY-NC-SA, S/A）；机制与教学优先 **Understanding Evolution (UCMP Berkeley)**（S）；F&H 商业教材仅本地对照，不镜像；具体机制论文以 DOI/经典引用标注并允许 `[待确认]`。见 [`references/oa-library.md`](../../references/oa-library.md)、[`references/biology-sites.md`](../../references/biology-sites.md)。
 
 ### 2.1 Grok 要创建的 canon 文件（相对链接目标）
 
@@ -98,7 +98,7 @@ source_quality: A
 
 ### 2.5 clade 车道字典 / Clade Lanes（→ `canon/clade-lanes.md`）
 
-> 把 clade 词表映射到 **3D 地图坐标轴** 的车道号（C 轴）与代表生境（S 轴）、年代范围（T 轴）。这是 canon 与 `graph/index.json` / 3D viewer 之间的桥。轴定义承 [`graph/spacetime-map.md`](../evo-novel/graph/spacetime-map.md)：T=Ga 距今（越大越古老），S=生境 0–10（0 喷口→5 潮间→9 空中），C=clade 枚举→车道号。
+> 把 clade 词表映射到 **3D 地图坐标轴** 的车道号（C 轴）与代表生境（S 轴）、年代范围（T 轴）。这是 canon 与 `graph/index.json` / 3D viewer 之间的桥。轴定义承 [`graph/spacetime-map.md`](../../archive/novel-era/evo-novel/graph/spacetime-map.md)：T=Ga 距今（越大越古老），S=生境 0–10（0 喷口→5 潮间→9 空中），C=clade 枚举→车道号。
 
 | clade | 车道 C | 代表 S 生境 | 首现年代（approx） | 对应卷 |
 |-------|--------|-------------|--------------------|--------|
@@ -140,7 +140,7 @@ source_quality: A
 
 ### 3.2 卷 ↔ 车道 ↔ canon 事件 映射总表
 
-> 每卷落一张 `graph/remap/volNN-network.md`（vol01 已存在，格式见 [`graph/remap/vol01-network.md`](../evo-novel/graph/remap/vol01-network.md)）。下表是 Grok 生成 remap 的**主索引**。
+> 每卷落一张 `graph/remap/volNN-network.md`（vol01 已存在，格式见 [`graph/remap/vol01-network.md`](../../archive/novel-era/evo-novel/graph/remap/vol01-network.md)）。下表是 Grok 生成 remap 的**主索引**。
 
 | 卷 | 章号 | 主 clade 车道 | 关键 hub（clade-hub） | 关键 event | canon 锚 |
 |----|------|---------------|------------------------|------------|----------|
@@ -160,7 +160,7 @@ source_quality: A
 
 ### 3.3 Event 节点注册表（→ `graph/events/`）
 
-> `ev-goe.md` 已存在（格式见 [`graph/events/ev-goe.md`](../evo-novel/graph/events/ev-goe.md)）。Grok 按同格式建下列事件页：科学锚（≤120 字 + 信源）+「同场不同视角」表（≥2 个 POV 节点/占位）+ 坐标 + 返回链接。多视角节点科学事实必须一致（LinkQA 校验）。
+> `ev-goe.md` 已存在（格式见 [`graph/events/ev-goe.md`](../../archive/novel-era/evo-novel/graph/events/ev-goe.md)）。Grok 按同格式建下列事件页：科学锚（≤120 字 + 信源）+「同场不同视角」表（≥2 个 POV 节点/占位）+ 坐标 + 返回链接。多视角节点科学事实必须一致（LinkQA 校验）。
 
 | event_id | 标题 | t_ga | s_niche | 触及车道 | 视角占位（≥2） | 状态 |
 |----------|------|------|---------|----------|----------------|------|
@@ -234,7 +234,7 @@ source_quality: A
 | **PhyloPic** | 多为 PD / CC BY | organism 剪影 | 按条目许可标注作者 |
 | **Wikimedia Commons** | PD / CC（逐图核） | organism、老版画 | 图注写作者+许可+链接 |
 | **Smithsonian Open Access** | CC0 | 化石/标本 | CC0 可免注但建议注来源 |
-| **OpenStax Biology 2e 图** | CC BY-NC-SA 4.0 | process 图 | 用 [`oa-library.md`](../references/oa-library.md) 归因模板 |
+| **OpenStax Biology 2e 图** | CC BY-NC-SA 4.0 | process 图 | 用 [`oa-library.md`](../../references/oa-library.md) 归因模板 |
 | **PD 博物学版画（Gutenberg/BHL）** | Public Domain | era plate | 注出处 |
 | **AI 自证图** | 自持 | era plate / process 概念图 | **必须标「artist's impression · AI 生成 · 非真实化石/标本」** |
 
@@ -265,18 +265,18 @@ evo-novel/art/
 
 ## 5. Web Atlas UX Design — 三维时空地图网页
 
-> **目标**：一张**好看、无后端**的静态落地页，**承载并扩展**已有的 Three.js 3D 时空地图（[`graph/viewer/spacetime-3d.html`](../evo-novel/graph/viewer/spacetime-3d.html)），读取 canonical [`graph/index.json`](../evo-novel/graph/index.json)。**不重写** viewer 引擎——落地页做「外壳 + 导览 + 图例 + 无障碍回退」，通过 iframe 内嵌现有 viewer（viewer 已 `fetch ../index.json`，路径天然正确）。
+> **目标**：一张**好看、无后端**的静态落地页，**承载并扩展**已有的 Three.js 3D 时空地图（[`graph/viewer/spacetime-3d.html`](../../archive/novel-era/evo-novel/graph/viewer/spacetime-3d.html)），读取 canonical [`graph/index.json`](../../archive/novel-era/evo-novel/graph/index.json)。**不重写** viewer 引擎——落地页做「外壳 + 导览 + 图例 + 无障碍回退」，通过 iframe 内嵌现有 viewer（viewer 已 `fetch ../index.json`，路径天然正确）。
 
 ### 5.1 信息架构 / Information Architecture
 
 落地页 `evo-novel/graph/web/index.html` 单页分区（从上到下）：
 
-1. **Hero**：书名 + 一句 kicker（「你是一段还没有名字的化学反应」）+ 主 CTA「进入新手村 →」链 [`START.md`](../evo-novel/graph/START.md)。
+1. **Hero**：书名 + 一句 kicker（「你是一段还没有名字的化学反应」）+ 主 CTA「进入新手村 →」链 [`START.md`](START.md)。
 2. **3D Atlas**：全宽内嵌 `../viewer/spacetime-3d.html`（iframe），旁置**图例面板**（颜色/形状/边类型，承 viewer HUD）与**轴说明**（T 时间 / S 生境 / C 谱系）。
 3. **Node Inspector**：点击 3D 节点时，由 `atlas.js` 读 `index.json` 在侧栏显示节点详情（id/status/title/坐标/`canon_ref`）+「打开章节」链接（无 iframe 跨域问题时用 postMessage；MVP 可先在 iframe 内跳转）。
 4. **Reading-path Rail 读法导轨**：横向时间轴，高亮 `primary_path`（线性兜底读法）+ 「事件多视角」入口（列 `ev-*`）。
 5. **Legend / Clade Key**：clade 车道色卡（§2.5）+ 节点状态图例 + `[待确认]` 说明。
-6. **Fallback 无障碍区**：纯文本**节点列表**（按 T 排序，可键盘 Tab 导航，直接链章）+ 指向 [`map.md`](../evo-novel/graph/map.md) 2D 图与 [`spacetime-map.md`](../evo-novel/graph/spacetime-map.md) 坐标表。
+6. **Fallback 无障碍区**：纯文本**节点列表**（按 T 排序，可键盘 Tab 导航，直接链章）+ 指向 [`map.md`](../../archive/novel-era/evo-novel/graph/map.md) 2D 图与 [`spacetime-map.md`](../../archive/novel-era/evo-novel/graph/spacetime-map.md) 坐标表。
 7. **Footer**：信源政策链接（oa-library / biology-sites）+ 许可声明。
 
 ### 5.2 视觉方向 / Visual Direction（避开 AI 陈词滥调）

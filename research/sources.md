@@ -24,7 +24,7 @@
 |-----|------|
 | 合法书库 | [references/oa-library.md](../references/oa-library.md) |
 | 科普网站 | [references/biology-sites.md](../references/biology-sites.md) |
-| 开放世界策略 | [00-open-world-strategy.md](../00-open-world-strategy.md) |
+| 开放世界策略 | [00-open-world-strategy.md](../archive/novel-era/00-open-world-strategy.md) |
 | 网状设计 | [fable5-network-tree-design.md](fable5-network-tree-design.md) |
 
 ## Round 2 — 科普深度 / 硬科幻邻近（2026-07-17）
@@ -69,8 +69,8 @@
 
 | Doc | Path |
 |-----|------|
-| 汽水猫自研 helper 测试片（无公开仓；勿 vendor） | [ai-use-note/tools/soda-cat-ai-novel-helper.md](../../../ai-use-note/tools/soda-cat-ai-novel-helper.md) |
-| 姚武酒番茄/飞卢副业实验（已不在默认收藏夹） | [ai-use-note/tools/yao-wujiu-ai-webnovel.md](../../../ai-use-note/tools/yao-wujiu-ai-webnovel.md) |
+| 汽水猫自研 helper 测试片（无公开仓；勿 vendor） | ai-use-note/tools/soda-cat-ai-novel-helper.md（本仓库未收录） |
+| 姚武酒番茄/飞卢副业实验（已不在默认收藏夹） | ai-use-note/tools/yao-wujiu-ai-webnovel.md（本仓库未收录） |
 
 ## Policy
 
