@@ -6,7 +6,7 @@
 **遗传学问题标签**：`附肢创新`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> 玻璃海鞘是海鞘里扒得最深的一种。2002 年那份基因组草图报出约 16,000 个蛋白编码基因，还顺嘴提了句：脊椎动物的基因家族在海鞘里大多缩成简装版。被囊动物也是眼下已知唯一会自己合纤维素的动物。
+> 玻璃海鞘是海鞘里研究得最深入的一种。2002 年那份基因组草图报出约 16,000 个蛋白编码基因，还提到：脊椎动物的基因家族在海鞘里大多缩成简装版。被囊动物也是眼下已知唯一会自己合纤维素的动物。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Ciona` |
 | 种 Species | `Ciona intestinalis` |
 
-> **分类路径**：`Animalia > Chordata > Ascidiacea > Phlebobranchia > Cionidae > Ciona > Ciona intestinalis`（OneZoom 节点 OTT `744224`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Animalia / Chordata / Ascidiacea / Phlebobranchia / Cionidae。这库前面没留过海鞘纲档案。近些年有些论文把实验室常用的 A 型料喊成 Ciona robusta，这页先按 Ciona intestinalis 建档，两者怎么对上标 `[待确认]`。
+> **分类路径**：`Animalia > Chordata > Ascidiacea > Phlebobranchia > Cionidae > Ciona > Ciona intestinalis`（OneZoom 节点 OTT `744224`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Animalia / Chordata / Ascidiacea / Phlebobranchia / Cionidae。这库前面没留过海鞘纲档案。近些年有些论文把实验室常用的 A 型材料称为 Ciona robusta，这页先按 Ciona intestinalis 建档，两者怎么对上标 `[待确认]`。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Ciona_intestinalis_%28YPM_IZ_082346%29.jpeg/960px-Ciona_intestinalis_%28YPM_IZ_082346%29.jpeg" alt="玻璃海鞘 Ciona intestinalis 馆藏标本" width="100%" />
@@ -39,17 +39,17 @@
 
 玻璃海鞘（*Ciona intestinalis*）就是海鞘。Dehal 等（2002）说，现生海鞘那副小蝌蚪样幼体，拿来当祖先脊索动物的近似版看挺合适。[S1]
 
-那项工作测了玻璃海鞘基因组里编蛋白的那块。整套有约 16,000 个蛋白编码基因，跟别的无脊椎动物差不离，但只有脊椎动物一半上下。脊椎动物的基因家族到了海鞘这儿多半缩水了，作者顺着这个苗头估摸，它手里还压着管细胞信号和发育的基本盘。海鞘基因组也攒出过自家的新玩意，其中有一组跟细菌、真菌基因搭边的纤维素代谢基因。[S1]
+那项工作测了玻璃海鞘基因组里编蛋白的那块。整套有约 16,000 个蛋白编码基因，跟别的无脊椎动物差不离，但只有脊椎动物一半上下。脊椎动物的基因家族到了海鞘这儿多半缩水了，作者顺着这个苗头估摸，它还保留着管细胞信号和发育的基本盘。海鞘基因组也获得了一些谱系特有的新特征，其中有一组跟细菌、真菌基因搭边的纤维素代谢基因。[S1]
 
-Nakashima、Sugiyama 和 Satoh（2008）提到，被囊动物是目前已知唯一能合纤维素的动物。早先有种猜想，说细菌水平转移过来的纤维素合酶基因可能帮了忙。他们用化学纯化和后续分析，把成体被囊里的纤维素实锤并拆解了。[S2]
+Nakashima、Sugiyama 和 Satoh（2008）提到，被囊动物是目前已知唯一能合纤维素的动物。早先有种猜想，说细菌水平转移过来的纤维素合酶基因可能帮了忙。他们用化学纯化和后续分析，把成体被囊里的纤维素证实并分析了。[S2]
 
-Katikala 等（2013）盯的是玻璃海鞘脊索里 Brachyury 靶基因怎么按顺序启动，还掏出了从 110 细胞期到尾芽期的原位杂交图。[S3]
+Katikala 等（2013）盯的是玻璃海鞘脊索里 Brachyury 靶基因怎么按顺序启动，还给出了从 110 细胞期到尾芽期的原位杂交图。[S3]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树挂了它的叶节点（OTT `744224`），不过节点不带年代。这物种到底哪会儿冒出来的，标 `[待确认]`。
+OneZoom 生命树挂了它的叶节点（OTT `744224`），不过节点不带年代。这物种到底何时出现的，标 `[待确认]`。
 
 ---
 

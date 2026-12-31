@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 大肠杆菌是聊基因调控绕不开的细菌。Jacob 和 Monod 在 1961 年拆了蛋白质合成的遗传调控路数，1997 年那篇论文又把大肠杆菌 K-12 的全套基因组序列端出来了。
+> 大肠杆菌是聊基因调控绕不开的细菌。Jacob 和 Monod 在 1961 年分析了蛋白质合成的遗传调控机制，1997 年那篇论文又把大肠杆菌 K-12 的全套基因组序列发表了。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Escherichia` |
 | 种 Species | `Escherichia coli` |
 
-> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Enterobacteriaceae > Escherichia > Escherichia coli`（OneZoom 节点 OTT `756477`）。GBIF Backbone 里有条物种记录 usageKey 6110934 把 Escherichia coli 标成 DOUBTFUL，门是 Proteobacteria；另有一条 usageKey 232209463 记为 ACCEPTED，门同为 Proteobacteria，目写 Enterobacteriales。这页目录按物种存，目用 Enterobacterales，跟那条记录有点打架，顺手标明；OneZoom 物种节点 OTT 474506 没 ozid，生命树定位走的是菌株 K-12 W3110，OTT 756477。
+> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Enterobacteriaceae > Escherichia > Escherichia coli`（OneZoom 节点 OTT `756477`）。GBIF Backbone 里有条物种记录 usageKey 6110934 把 Escherichia coli 标成 DOUBTFUL，门是 Proteobacteria；另有一条 usageKey 232209463 记为 ACCEPTED，门同为 Proteobacteria，目写 Enterobacteriales。这页目录按物种存，目用 Enterobacterales，跟那条记录不一致，这里一并标明；OneZoom 物种节点 OTT 474506 没 ozid，生命树定位走的是菌株 K-12 W3110，OTT 756477。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Escherichia_coli_%28MCC%29.jpg/960px-Escherichia_coli_%28MCC%29.jpg" alt="麦康凯琼脂上的大肠杆菌" width="100%" />
@@ -37,9 +37,9 @@
 
 ## 自然志 · 乳糖操纵子，以及 K-12 基因组
 
-大肠杆菌（*Escherichia coli*）属于革兰氏阴性菌。Jacob 和 Monod（1961）把蛋白质合成的遗传调控路数摸出来后，乳糖操纵子就成了这类调控的活教材。[S1]
+大肠杆菌（*Escherichia coli*）属于革兰氏阴性菌。Jacob 和 Monod（1961）把蛋白质合成的遗传调控机制阐明后，乳糖操纵子就成了这类调控的活教材。[S1]
 
-Blattner 等（1997）报出大肠杆菌 K-12 的完整基因组，长 4,639,221 bp。标出来的 4,288 个蛋白编码基因里，38% 还没挂上明确功能。拿它跟另外五个测过序的微生物对账，通吃的基因家族和窄门家族都能看清；自家内部也有好多相似基因抱团，最大的旁系同源家族塞着 80 个 ABC 转运蛋白。[S2]
+Blattner 等（1997）报出大肠杆菌 K-12 的完整基因组，长 4,639,221 bp。标出来的 4,288 个蛋白编码基因里，38% 还没挂上明确功能。拿它跟另外五个测过序的微生物比较，既能看到普遍存在的基因家族，也能看到分布较窄的基因家族；它自身内部也有许多相似基因组成的家族，最大的旁系同源家族塞着 80 个 ABC 转运蛋白。[S2]
 
 整条基因组大致顺着局部复制方向排，鸟嘌呤、疑似跟复制和重组沾边的寡核苷酸，还有大多数基因都在这个朝向上。里头还混着插入序列、噬菌体残余，以及不少组成跳脱的片段，说明水平转移一直在改它的底子。[S2]
 
@@ -92,7 +92,7 @@ K-12 基因组序列长 4,639,221 bp，塞着插入序列、噬菌体残余和�
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 不同 K-12 菌株之间那点基因组长度差，到底有多少是插入序列和噬菌体片段闹出来的，还得拿逐条组装对账。
+[推测] 不同 K-12 菌株之间那点基因组长度差，到底有多少是插入序列和噬菌体片段造成的，还需要逐条比较组装。
 
 ### 4. 待核实事项
 

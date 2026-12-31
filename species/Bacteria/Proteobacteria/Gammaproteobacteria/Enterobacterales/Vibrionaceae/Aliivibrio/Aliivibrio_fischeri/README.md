@@ -6,7 +6,7 @@
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
-> 费氏弧菌跟夏威夷短尾乌贼凑成一对共生。亮不亮灯看群体感应。2003 年有组人拿 ain 和 lux 两套系统做对照，看谁在发光和定殖上出力。
+> 费氏弧菌是夏威夷短尾乌贼的共生体。它是否发光由群体感应调节。2003 年有组人拿 ain 和 lux 两套系统做对照，看它们分别在发光和定殖中起什么作用。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Aliivibrio` |
 | 种 Species | `Aliivibrio fischeri` |
 
-> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Vibrionaceae > Aliivibrio > Aliivibrio fischeri`（OneZoom 节点 OTT `79581`）。GBIF 认的正式名是 Aliivibrio fischeri，Vibrio fischeri 算异名。论文里两个名字都常出镜。这页按 Aliivibrio fischeri 归档。
+> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Vibrionaceae > Aliivibrio > Aliivibrio fischeri`（OneZoom 节点 OTT `79581`）。GBIF 认的正式名是 Aliivibrio fischeri，Vibrio fischeri 算异名。论文里两个名字都很常见。这页按 Aliivibrio fischeri 归档。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Aliivibrio_fischeri.jpg/960px-Aliivibrio_fischeri.jpg" alt="发光的费氏弧菌" width="100%" />
@@ -37,25 +37,25 @@
 
 ## 自然志 · 群体感应与发光器共生
 
-费氏弧菌（*Aliivibrio fischeri*，论文里常写成 *Vibrio fischeri*）跟夏威夷短尾乌贼 *Euprymna scolopes* 搭伙共生。[S1]
+费氏弧菌（*Aliivibrio fischeri*，论文里常写成 *Vibrio fischeri*）跟夏威夷短尾乌贼 *Euprymna scolopes* 共生。[S1]
 
-Lupp 等（2003）聊到，靠酰基高丝氨酸内酯报密度的群体感应，牵着好多菌宿关系基因的转录。这菌自己备了两套合酶，LuxI 和 AinS。LuxI 那套信号怎么按密度调发光，早被摸清了，它在发光器共生里的活儿也算有定论。[S1]
+Lupp 等（2003）聊到，以酰基高丝氨酸内酯作为密度信号的群体感应，调控许多与细菌和宿主关系有关的基因的转录。这菌自己备了两套合酶，LuxI 和 AinS。LuxI 那套信号怎么按密度调发光，早被摸清了，它在发光器共生里的作用也已明确。[S1]
 
-突变体表型又补了一刀。培养时想把发光叫起来，主力其实是 AinS 信号，乌贼刚接纳它也指望这股劲。两套系统一前一后拱着发光基因，还帮细菌在宿主里站稳脚跟。[S1]
+突变体表型显示，培养时诱导发光表达的主要是 AinS 信号，它对细菌开始在乌贼体内定殖也很重要。两套系统依次诱导发光基因表达，还有助于细菌在宿主中持续存在。[S1]
 
-Pérez 和 Hagen（2010）换到单细胞视角看它怎么接招。人一多，可扩散的自诱导物就往上堆，顺手把发光和定殖相关的转录调控因子拽起来。[S2]
+Pérez 和 Hagen（2010）在单细胞水平测量了它对群体感应信号的发光反应。随着种群密度升高，可扩散的自诱导物不断积累，随后激活与发光和定殖相关的转录调控因子。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树挂着它的叶节点（OTT `79581`），名是 Aliivibrio fischeri，没带年代。这物种具体哪会儿冒出来的，标 `[待确认]`。
+OneZoom 生命树挂着它的叶节点（OTT `79581`），名是 Aliivibrio fischeri，没带年代。这物种具体何时出现，标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-海里的细菌，能自己发光，开关捏在群体感应手里。[S2]
+海里的细菌，能自己发光，发光受群体感应调节。[S2]
 
 NCBI Datasets 录的 ES114 参考基因组是 `GCF_000011805.1`，Complete Genome，4,273,718 bp，3 条染色体。[S3] 这轮没去核对那篇菌株论文里的基因组长度。
 
@@ -88,11 +88,11 @@ ES114 在 NCBI Datasets 里的参考基因组记录是 `GCF_000011805.1`，Compl
 
 ### 2. 已阐明的核心分子机制
 
-ain 和 lux 接力催动发光基因，跟共生定殖还有宿主里的留存都拴在一起。
+ain 和 lux 接力催动发光基因，跟共生定殖以及细菌在宿主里的持续存在都有关。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 单细胞对自诱导物的反应各说各话，这种凑不到一块的劲儿怎么影响发光器里的集体表现，2010 年那篇论文还停在单细胞层面。
+[推测] 单细胞对自诱导物的反应并不一致，这种差异怎么影响发光器里的集体表现，2010 年那篇论文还停在单细胞层面。
 
 ### 4. 待核实事项
 
