@@ -37,6 +37,10 @@
 
 具鞘的 Salpingoeca rosetta 细胞捕获和吞入猎物的过程。Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one, Fig. 1. [doi:10.1371/journal.pone.0095577](https://doi.org/10.1371/journal.pone.0095577) ([PMC4012994](https://pmc.ncbi.nlm.nih.gov/articles/PMC4012994/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
 
+![玫瑰领鞭毛虫的单生细胞和玫瑰花结状群体。细菌产生的脂类参与调控，rosetteless 是玫瑰花结状群体发育所必需的。](../../../../../../../../figures/schematics_20261231/salpingoeca_rosette_v2.png)
+
+*玫瑰领鞭毛虫的单生细胞和玫瑰花结状群体。细菌产生的脂类参与调控，rosetteless 是玫瑰花结状群体发育所必需的。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 从单体到玫瑰花结，以及细菌发出的发育信号
@@ -126,6 +130,7 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
 - 主图：[File:Salpingoeca_rosetta_Colonia_roseta.jpg](https://commons.wikimedia.org/wiki/File:Salpingoeca_rosetta_Colonia_roseta.jpg)。Salpingoeca rosetta 培养物中的不同细胞形态，包括玫瑰花结状群体。作者：Mark J. Dayel、Rosanna A. Alegado、Stephen R. Fairclough 等，许可协议：CC BY 4.0。
 - 论文配图：Booth DS, et al. (2020). [Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta](https://doi.org/10.7554/elife.56193), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 - 论文配图：Dayel MJ, et al. (2014). [Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta](https://doi.org/10.1371/journal.pone.0095577), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `salpingoeca_rosette_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

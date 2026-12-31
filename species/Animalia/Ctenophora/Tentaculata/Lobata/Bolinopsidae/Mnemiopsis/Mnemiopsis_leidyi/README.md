@@ -37,6 +37,10 @@
 
 栉水母 Wnt/β-catenin 信号通路概况。Pang K, et al. (2010). Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi. EvoDevo, Fig. 3. [doi:10.1186/2041-9139-1-10](https://doi.org/10.1186/2041-9139-1-10) ([PMC2959043](https://pmc.ncbi.nlm.nih.gov/articles/PMC2959043/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S6]
 
+![淡海栉水母的逆向发育：成熟的瓣水母经过一段时间的胁迫后重新进食，可以退回早期的球栉水母阶段。](../../../../../../../../figures/schematics_20261231/mnemiopsis_reverse_development_v2.png)
+
+*淡海栉水母的逆向发育：成熟的瓣水母经过一段时间的胁迫后重新进食，可以退回早期的球栉水母阶段。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 早期动物姐妹群之争，以及可以倒退的生活史
@@ -133,6 +137,7 @@ NCBI Datasets 收录的组装是 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
 - 主图：[File:Mnemiopsis leidyi (I0853) (14921061575).jpg](<https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi_(I0853)_(14921061575).jpg>)，摄影：Robert Aguilar, Smithsonian Environmental Research Center，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
 - 论文配图：Soto-Angel 与 Burkhardt（2024）PNAS Fig. 2，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
 - 论文配图：Pang K, et al. (2010). [Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi](https://doi.org/10.1186/2041-9139-1-10), Fig. 3. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
+- 示意图：本库原创示意图 `mnemiopsis_reverse_development_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

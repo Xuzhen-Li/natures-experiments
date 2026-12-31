@@ -1,6 +1,6 @@
 # Original schematics for this repository, 2026-12-31
 
-These 26 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+These 34 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
 
 Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
 
@@ -211,6 +211,70 @@ Each image was checked against the species page before it was placed there. Spel
 ![Amphimedon queenslandica. 昆士兰海绵（Amphimedon queenslandica）没有神经系统，其领细胞表达与突触有关的基因。](amphimedon_choanocyte_synaptic_genes_v2.png)
 
 *Amphimedon queenslandica. 昆士兰海绵（Amphimedon queenslandica）没有神经系统，其领细胞表达与突触有关的基因。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Phycomyces blakesleeanus
+
+[Species page](../../species/Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md)
+
+![Phycomyces blakesleeanus. 布拉克须霉对光有反应的单细胞子实体，以及基因组复制和信号转导基因家族的扩张。](phycomyces_light_v2.png)
+
+*Phycomyces blakesleeanus. 布拉克须霉对光有反应的单细胞子实体，以及基因组复制和信号转导基因家族的扩张。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Drosophila melanogaster
+
+[Species page](../../species/Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/Drosophila/Drosophila_melanogaster/README.md)
+
+![Drosophila melanogaster. 黑腹果蝇体节形成的三个空间层次：整个卵、两个体节组成的重复单位，以及单个体节。](drosophila_segmentation_v2.png)
+
+*Drosophila melanogaster. 黑腹果蝇体节形成的三个空间层次：整个卵、两个体节组成的重复单位，以及单个体节。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Cyanidioschyzon merolae
+
+[Species page](../../species/Plantae/Rhodophyta/Cyanidiophyceae/Cyanidiales/Cyanidiaceae/Cyanidioschyzon/Cyanidioschyzon_merolae/README.md)
+
+![Cyanidioschyzon merolae. Cyanidioschyzon merolae 在 2004 年报道的基因组：20 条染色体，5,331 个基因，其中只有 26 个基因含内含子。](cyanidioschyzon_genome_v2.png)
+
+*Cyanidioschyzon merolae. Cyanidioschyzon merolae 在 2004 年报道的基因组：20 条染色体，5,331 个基因，其中只有 26 个基因含内含子。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Adineta vaga
+
+[Species page](../../species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md)
+
+![Adineta vaga. 游荡旋轮虫所属的蛭态轮虫尚未观察到雄性和减数分裂。其基因组在基因尺度上为四倍体，等位区域发生了重排。](adineta_ameiotic_genome_v2.png)
+
+*Adineta vaga. 游荡旋轮虫所属的蛭态轮虫尚未观察到雄性和减数分裂。其基因组在基因尺度上为四倍体，等位区域发生了重排。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Mnemiopsis leidyi
+
+[Species page](../../species/Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md)
+
+![Mnemiopsis leidyi. 淡海栉水母的逆向发育：成熟的瓣水母经过一段时间的胁迫后重新进食，可以退回早期的球栉水母阶段。](mnemiopsis_reverse_development_v2.png)
+
+*Mnemiopsis leidyi. 淡海栉水母的逆向发育：成熟的瓣水母经过一段时间的胁迫后重新进食，可以退回早期的球栉水母阶段。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Trichoplax adhaerens
+
+[Species page](../../species/Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md)
+
+![Trichoplax adhaerens. 丝盘虫身体结构简单，没有中央神经系统，但约 98 Mb 的核基因组仍编码转录因子和信号通路。](trichoplax_body_genome_v2.png)
+
+*Trichoplax adhaerens. 丝盘虫身体结构简单，没有中央神经系统，但约 98 Mb 的核基因组仍编码转录因子和信号通路。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Prochlorococcus marinus
+
+[Species page](../../species/Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md)
+
+![Prochlorococcus marinus. 原绿球藻适应高光和低光的两个菌株的基因组大小与基因数量比较。图中数值不是 PAC2 的数据。](prochlorococcus_genome_divergence_v2.png)
+
+*Prochlorococcus marinus. 原绿球藻适应高光和低光的两个菌株的基因组大小与基因数量比较。图中数值不是 PAC2 的数据。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Salpingoeca rosetta
+
+[Species page](../../species/Protozoa/Choanozoa/Choanoflagellatea/Choanoflagellida/Salpingoecidae/Salpingoeca/Salpingoeca_rosetta/README.md)
+
+![Salpingoeca rosetta. 玫瑰领鞭毛虫的单生细胞和玫瑰花结状群体。细菌产生的脂类参与调控，rosetteless 是玫瑰花结状群体发育所必需的。](salpingoeca_rosette_v2.png)
+
+*Salpingoeca rosetta. 玫瑰领鞭毛虫的单生细胞和玫瑰花结状群体。细菌产生的脂类参与调控，rosetteless 是玫瑰花结状群体发育所必需的。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
 
 ## Withdrawn files
 
