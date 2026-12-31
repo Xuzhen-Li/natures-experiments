@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:32:02Z",
+  "generated_at": "2026-12-31T21:34:21Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 138,
+  "species_count": 144,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -13919,6 +13919,221 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "hirudo-medicinalis",
+      "sci_name": "Hirudo medicinalis",
+      "display_species": "Hirudo medicinalis",
+      "common_zh": "Hirudo medicinalis",
+      "common_en": "Hirudo medicinalis",
+      "kingdom_or_clade": "Animalia / Annelida / Clitellata / Arhynchobdellida / Hirudinidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6421,
+      "oz_ott": 954042,
+      "oz_name": "Hirudo medicinalis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 954042（ozid -967149）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 的最近共同祖先中位分化时间为 501 MYA，区间 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水",
+      "iucn_status": "NT",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "吸血环节动物；唾液中的水蛭素抑制凝血酶",
+      "documentary_story": "Hirudo medicinalis 是吸食血液的欧洲医蛭。它的唾液腺分泌水蛭素，水蛭素能强烈抑制凝血酶。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `954042`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 的最近共同祖先中位分化时间为 501 MYA，区间 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "吸食血液。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "hirudo-medicinalis-trait",
+          "name_zh": "吸血环节动物；唾液中的水蛭素抑制凝血酶",
+          "name_en": "Hirudo medicinalis",
+          "description_zh": "水蛭素抑制凝血酶对纤维蛋白原的切割；该种有多种水蛭素相关转录本。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "吸食血液的环节动物，唾液腺分泌抗凝血蛋白。[S1]",
+        "physiology_zh": "水蛭素抑制凝血酶对纤维蛋白原的切割；该种有多种水蛭素相关转录本。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_011800805.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 187546627,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_011800805.1`，记录名为 Hirudo medicinalis，级别 Scaffold，总长 187,546,627 bp，该记录没有给出染色体数。[S3] 2020 年发表了该种基因组草图的注释，并比较了三种近缘医蛭的唾液转录组。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_011800805.1`，记录名为 Hirudo medicinalis，级别 Scaffold，总长 187,546,627 bp，该记录没有给出染色体数。[S3] 2020 年发表了该种基因组草图的注释，并比较了三种近缘医蛭的唾液转录组。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6421/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Platynereis dumerilii",
+          "common_zh": "Platynereis dumerilii",
+          "oz_ott": 305770,
+          "oz_name": "Platynereis dumerilii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为环节动物，但生活在海洋中，可用于比较不同食性环节动物的分泌蛋白。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为环节动物，但生活在海洋中，可用于比较不同食性环节动物的分泌蛋白。",
+          "why_close_zh": "同为环节动物，但生活在海洋中，可用于比较不同食性环节动物的分泌蛋白。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Schistosoma mansoni",
+          "common_zh": "曼森氏裂体吸虫",
+          "oz_ott": 191483,
+          "oz_name": "Schistosoma mansoni",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "以宿主血液或组织为生的寄生扁形动物，可用于比较寄生动物与宿主的相互作用。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "以宿主血液或组织为生的寄生扁形动物，可用于比较寄生动物与宿主的相互作用。",
+          "independence_zh": "以宿主血液或组织为生的寄生扁形动物，可用于比较寄生动物与宿主的相互作用。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "hirudo-medicinalis-solved",
+          "title_zh": "吸血水蛭怎样阻止血液凝固",
+          "genes_or_pathways": [
+            "hirudin"
+          ],
+          "summary_zh": "水蛭素抑制凝血酶对纤维蛋白原的切割；该种有多种水蛭素相关转录本。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.83.4.1084",
+          "source_id": "S1",
+          "verbatim_quote": "Cloned cDNAs have been isolated that encode a variant of hirudin, a potent thrombin inhibitor that is secreted by the salivary glands of the medicinal leech, Hirudo medicinalis."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "hirudo-medicinalis-open",
+          "question_zh": "不同水蛭素变体以及新发现的唾液成分在吸血过程中分别起什么作用，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 305770,
+          "convergent_ott": 191483,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Harvey RP, Degryse E, Stefani L, et al. (1986). Cloning and expression of a cDNA coding for the anticoagulant hirudin from the bloodsucking leech, Hirudo medicinalis. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.83.4.1084"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Babenko VV, Podgorny OV, Manuvera VA, et al. (2020). Draft genome sequences of Hirudo medicinalis and salivary transcriptome of three closely related medicinal leeches. BMC genomics.",
+          "url": "https://doi.org/10.1186/s12864-020-6748-0"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6421",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6421/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2308887",
+          "url": "https://www.gbif.org/species/2308887"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/6421/6426"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 的最近共同祖先中位分化时间为 501 MYA，区间 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。",
+        "IUCN 类别 NT。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2308887/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Annelida",
+        "Clitellata",
+        "Arhynchobdellida",
+        "Hirudinidae",
+        "Hirudo",
+        "Hirudo_medicinalis"
+      ],
+      "github_doc_path": "species/Animalia/Annelida/Clitellata/Arhynchobdellida/Hirudinidae/Hirudo/Hirudo_medicinalis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "platynereis-dumerilii",
       "sci_name": "Platynereis dumerilii",
       "display_species": "Platynereis dumerilii",
@@ -14566,6 +14781,238 @@
         "Strigamia_maritima"
       ],
       "github_doc_path": "species/Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "folsomia-candida",
+      "sci_name": "Folsomia candida",
+      "display_species": "Folsomia candida",
+      "common_zh": "Folsomia candida",
+      "common_en": "Folsomia candida",
+      "kingdom_or_clade": "Animalia / Arthropoda / Collembola / Entomobryomorpha / Isotomidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 158441,
+      "oz_ott": 861693,
+      "oz_name": "Folsomia candida",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 861693（ozid -1266568）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 465 MYA，区间 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "土壤中的孤雌生殖跳虫；通过水平基因转移获得大量基因",
+      "documentary_story": "Folsomia candida 是一种生活在土壤中的跳虫，以孤雌生殖方式繁殖。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `861693`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 465 MYA，区间 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "孤雌生殖。[S1][S2]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "实验室中可取食干酵母；在自然环境中也会取食真菌。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "folsomia-candida-trait",
+          "name_zh": "土壤中的孤雌生殖跳虫；通过水平基因转移获得大量基因",
+          "name_en": "Folsomia candida",
+          "description_zh": "应激反应相关基因家族扩张，并具有大量与木质纤维素降解等功能有关的水平转移基因。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization",
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身体细长、白色的跳虫；实验室品系进行孤雌生殖。[S1][S2]",
+        "physiology_zh": "应激反应相关基因家族扩张，并具有大量与木质纤维素降解等功能有关的水平转移基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_002217175.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 221702752,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_002217175.1`，记录名为 Folsomia candida，级别 Scaffold，总长 221,702,752 bp，该记录没有给出染色体数。[S3] 2017 年的基因组为 221.7 Mb，由 162 个支架组成。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_002217175.1`，记录名为 Folsomia candida，级别 Scaffold，总长 221,702,752 bp，该记录没有给出染色体数。[S3] 2017 年的基因组为 221.7 Mb，由 162 个支架组成。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/158441/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "昆虫，可用于比较不同六足类动物进入土壤或其他陆地环境后的适应。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "昆虫，可用于比较不同六足类动物进入土壤或其他陆地环境后的适应。",
+          "why_close_zh": "昆虫，可用于比较不同六足类动物进入土壤或其他陆地环境后的适应。"
+        },
+        {
+          "sci_name": "Strigamia maritima",
+          "common_zh": "Strigamia maritima",
+          "oz_ott": 274999,
+          "oz_name": "Strigamia maritima",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。",
+          "why_close_zh": "同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Strigamia maritima",
+          "common_zh": "Strigamia maritima",
+          "oz_ott": 274999,
+          "oz_name": "Strigamia maritima",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。",
+          "independence_zh": "同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "folsomia-candida-solved",
+          "title_zh": "跳虫怎样适应土壤生活",
+          "genes_or_pathways": [
+            "Hox"
+          ],
+          "summary_zh": "应激反应相关基因家族扩张，并具有大量与木质纤维素降解等功能有关的水平转移基因。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/s12864-017-3852-x",
+          "source_id": "S1",
+          "verbatim_quote": "The expansion of stress response gene families suggests that stress defense was important to facilitate colonization of soils."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "folsomia-candida-open",
+          "question_zh": "沃尔巴克体具体如何维持这种跳虫的孤雌生殖，以及各水平转移基因对取食有多大贡献，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 505714,
+          "convergent_ott": 274999,
+          "problem_tags": [
+            "terrestrialization",
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization",
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Faddeeva-Vakhrusheva A, Kraaijeveld K, Derks MFL, et al. (2017). Coping with living in the soil: the genome of the parthenogenetic springtail Folsomia candida. BMC genomics.",
+          "url": "https://doi.org/10.1186/s12864-017-3852-x"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Fountain MT, Hopkin SP (2005). Folsomia candida (Collembola): a \"standard\" soil arthropod. Annual review of entomology.",
+          "url": "https://doi.org/10.1146/annurev.ento.50.071803.130331"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 158441",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/158441/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2120383",
+          "url": "https://www.gbif.org/species/2120383"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/158441/7227"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 465 MYA，区间 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2120383/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Collembola",
+        "Entomobryomorpha",
+        "Isotomidae",
+        "Folsomia",
+        "Folsomia_candida"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23754,6 +24201,235 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "geobacter-sulfurreducens",
+      "sci_name": "Geobacter sulfurreducens",
+      "display_species": "Geobacter sulfurreducens",
+      "common_zh": "Geobacter sulfurreducens",
+      "common_en": "Geobacter sulfurreducens",
+      "kingdom_or_clade": "Bacteria / Desulfobacterota / Desulfuromonadia / Geobacterales / Geobacteraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 35554,
+      "oz_ott": 1089839,
+      "oz_name": "Geobacter sulfurreducens",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1089839（ozid -38483）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Geobacter sulfurreducens 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35554/562）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "地下环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "脱硫杆菌门；通过导电菌毛和细胞色素向细胞外传递电子",
+      "documentary_story": "Geobacter sulfurreducens 是一种能还原金属的细菌，也能把电子传递给电极。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1089839`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Geobacter sulfurreducens 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35554/562）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "参与金属还原；实验室研究可在以醋酸盐为底物的电极上培养其生物膜。[S1][S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "geobacter-sulfurreducens-trait",
+          "name_zh": "脱硫杆菌门；通过导电菌毛和细胞色素向细胞外传递电子",
+          "name_en": "Geobacter sulfurreducens",
+          "description_zh": "导电菌毛与细胞色素协同作用，使生物膜中的细胞能够把电子传到电极。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "细菌细胞；生物膜中的导电菌毛与 c 型细胞色素参与细胞外电子传递。[S1][S2]",
+        "physiology_zh": "导电菌毛与细胞色素协同作用，使生物膜中的细胞能够把电子传到电极。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000007985.2",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 3814128,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000007985.2`，记录名为 Geobacter sulfurreducens PCA，级别 Complete Genome，总长 3,814,128 bp，记录的染色体数为 1。[S3] 2003 年的基因组分析还发现了与趋化、运动和多种碳代谢有关的功能。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000007985.2`，记录名为 Geobacter sulfurreducens PCA，级别 Complete Genome，总长 3,814,128 bp，记录的染色体数为 1。[S3] 2003 年的基因组分析还发现了与趋化、运动和多种碳代谢有关的功能。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35554/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种细菌，可用于比较细胞外电子传递和呼吸方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种细菌，可用于比较细胞外电子传递和呼吸方式。",
+          "why_close_zh": "另一种细菌，可用于比较细胞外电子传递和呼吸方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种细菌，可用于比较细胞外电子传递和呼吸方式。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种细菌，可用于比较细胞外电子传递和呼吸方式。",
+          "independence_zh": "另一种细菌，可用于比较细胞外电子传递和呼吸方式。"
+        },
+        {
+          "sci_name": "Riftia pachyptila",
+          "common_zh": "巨型管虫",
+          "oz_ott": 954033,
+          "oz_name": "Riftia pachyptila",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与化能合成细菌共生的动物，可用于比较不同环境中利用无机物氧化还原反应的代谢。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与化能合成细菌共生的动物，可用于比较不同环境中利用无机物氧化还原反应的代谢。",
+          "independence_zh": "与化能合成细菌共生的动物，可用于比较不同环境中利用无机物氧化还原反应的代谢。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "geobacter-sulfurreducens-solved",
+          "title_zh": "细菌怎样把电子传到细胞外",
+          "genes_or_pathways": [
+            "pilA",
+            "pilB"
+          ],
+          "summary_zh": "导电菌毛与细胞色素协同作用，使生物膜中的细胞能够把电子传到电极。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1126/science.1088727",
+          "source_id": "S1",
+          "verbatim_quote": "The complete genome sequence of Geobacter sulfurreducens, a delta-proteobacterium, reveals unsuspected capabilities"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "geobacter-sulfurreducens-open",
+          "question_zh": "自然环境中，不同类型的细胞色素分别承担哪些电子传递步骤，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 954033,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Methé BA, Nelson KE, Eisen JA, et al. (2003). Genome of Geobacter sulfurreducens: metal reduction in subsurface environments. Science (New York, N.Y.).",
+          "url": "https://doi.org/10.1126/science.1088727"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Steidl RJ, Lampa-Pastirk S, Reguera G (2016). Mechanistic stratification in electroactive biofilms of Geobacter sulfurreducens mediated by pilus nanowires. Nature communications.",
+          "url": "https://doi.org/10.1038/ncomms12217"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 35554",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35554/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3220519",
+          "url": "https://www.gbif.org/species/3220519"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/35554/562"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Geobacter sulfurreducens 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35554/562）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3220519/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Desulfobacterota",
+        "Desulfuromonadia",
+        "Geobacterales",
+        "Geobacteraceae",
+        "Geobacter",
+        "Geobacter_sulfurreducens"
+      ],
+      "github_doc_path": "species/Bacteria/Desulfobacterota/Desulfuromonadia/Geobacterales/Geobacteraceae/Geobacter/Geobacter_sulfurreducens/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "bacillus-subtilis",
       "sci_name": "Bacillus subtilis",
       "display_species": "Bacillus subtilis",
@@ -24824,6 +25500,238 @@
         "Aliivibrio_fischeri"
       ],
       "github_doc_path": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "leptospira-interrogans",
+      "sci_name": "Leptospira interrogans",
+      "display_species": "Leptospira interrogans",
+      "common_zh": "肾脏钩端螺旋体",
+      "common_en": "Leptospira interrogans",
+      "kingdom_or_clade": "Bacteria / Spirochaetota / Leptospirae / Leptospirales / Leptospiraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 173,
+      "oz_ott": 979379,
+      "oz_name": "Leptospira interrogans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 979379（ozid -33437）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptospira interrogans 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173/562）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "水、土壤及动物宿主",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "螺旋体门；能在环境中生活，也能感染宿主",
+      "documentary_story": "肾脏钩端螺旋体是一种螺旋体细菌，可以生活在环境中，也能感染动物和人。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `979379`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptospira interrogans 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173/562）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "leptospira-interrogans-trait",
+          "name_zh": "螺旋体门；能在环境中生活，也能感染宿主",
+          "name_en": "Leptospira interrogans",
+          "description_zh": "基因组中发现了趋化、运动和脂多糖合成相关基因，以及可能参与黏附和入侵的基因。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "螺旋状细菌，具有趋化和运动相关基因。[S1]",
+        "physiology_zh": "基因组中发现了趋化、运动和脂多糖合成相关基因，以及可能参与黏附和入侵的基因。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_002073495.2",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 4630763,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 2,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_002073495.2`，记录名为 Leptospira interrogans serovar Copenhageni，级别 Complete Genome，总长 4,630,763 bp，记录的染色体数为 2。[S3] 2003 年测序的是 Lai 菌株，NCBI 本页所列组装来自 Copenhageni 血清型，因此两者的基因组长度不同。[S1][S3]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "杆状细菌，可用于比较细菌的运动和趋化系统。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "杆状细菌，可用于比较细菌的运动和趋化系统。",
+          "why_close_zh": "杆状细菌，可用于比较细菌的运动和趋化系统。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "杆状细菌，可用于比较细菌的运动和趋化系统。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "杆状细菌，可用于比较细菌的运动和趋化系统。",
+          "independence_zh": "杆状细菌，可用于比较细菌的运动和趋化系统。"
+        },
+        {
+          "sci_name": "Schistosoma mansoni",
+          "common_zh": "曼森氏裂体吸虫",
+          "oz_ott": 191483,
+          "oz_name": "Schistosoma mansoni",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "专性寄生的扁形动物，可用于比较兼性寄生与专性寄生生物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "专性寄生的扁形动物，可用于比较兼性寄生与专性寄生生物。",
+          "independence_zh": "专性寄生的扁形动物，可用于比较兼性寄生与专性寄生生物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "leptospira-interrogans-solved",
+          "title_zh": "环境中的螺旋体怎样变成病原体",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组中发现了趋化、运动和脂多糖合成相关基因，以及可能参与黏附和入侵的基因。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature01597",
+          "source_id": "S1",
+          "verbatim_quote": "The discovery of a series of genes possibly related to adhesion, invasion and the haematological changes that characterize leptospirosis has provided clues about how an environmental organism might evolve into an important human pathogen."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "leptospira-interrogans-open",
+          "question_zh": "环境生活转向宿主感染时，哪些趋化和运动基因的表达变化是必需的，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 191483,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ren SX, Fu G, Jiang XG, et al. (2003). Unique physiological and pathogenic features of Leptospira interrogans revealed by whole-genome sequencing. Nature.",
+          "url": "https://doi.org/10.1038/nature01597"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Zhukova A, Fernandes LG, Hugon P, et al. (2017). Genome-Wide Transcriptional Start Site Mapping and sRNA Identification in the Pathogen Leptospira interrogans. Frontiers in cellular and infection microbiology.",
+          "url": "https://doi.org/10.3389/fcimb.2017.00010"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 173",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/173/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 8796208",
+          "url": "https://www.gbif.org/species/8796208"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q143779: Leptospira interrogans",
+          "url": "https://www.wikidata.org/wiki/Q143779"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/173/562"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptospira interrogans 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/173/562）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8796208/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Spirochaetota",
+        "Leptospirae",
+        "Leptospirales",
+        "Leptospiraceae",
+        "Leptospira",
+        "Leptospira_interrogans"
+      ],
+      "github_doc_path": "species/Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -28692,6 +29600,228 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "schizophyllum-commune",
+      "sci_name": "Schizophyllum commune",
+      "display_species": "Schizophyllum commune",
+      "common_zh": "裂褶菌",
+      "common_en": "Schizophyllum commune",
+      "kingdom_or_clade": "Fungi / Basidiomycota / Agaricomycetes / Agaricales / Schizophyllaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5334,
+      "oz_ott": 8357,
+      "oz_name": "Schizophyllum commune",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 8357（ozid -599740）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizophyllum commune 与 Cryptococcus neoformans 的最近共同祖先中位分化时间为 368 MYA，区间 331.4 - 404.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5334/5207）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "木材",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "降解木材的蘑菇；细胞核在菌丝体之间迁移以完成交配",
+      "documentary_story": "裂褶菌是一种降解木材的真菌，也是研究蘑菇发育和真菌交配的模式生物。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `8357`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizophyllum commune 与 Cryptococcus neoformans 的最近共同祖先中位分化时间为 368 MYA，区间 331.4 - 404.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5334/5207）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "交配时，细胞核从一个菌丝体迁移到另一个菌丝体中。[S2]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "降解木材的真菌。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "schizophyllum-commune-trait",
+          "name_zh": "降解木材的蘑菇；细胞核在菌丝体之间迁移以完成交配",
+          "name_en": "Schizophyllum commune",
+          "description_zh": "fst4 是形成蘑菇所必需的转录因子，fst3 则影响蘑菇的数量和大小。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "形成菌丝体和蘑菇状子实体的真菌。[S1][S2]",
+        "physiology_zh": "fst4 是形成蘑菇所必需的转录因子，fst3 则影响蘑菇的数量和大小。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000143185.2",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 38670379,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000143185.2`，记录名为 Schizophyllum commune H4-8，级别 Scaffold，总长 38,670,379 bp，该记录没有给出染色体数。[S3] 2010 年报道的基因组为 38.5 Mb，预测编码 13,210 个基因。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000143185.2`，记录名为 Schizophyllum commune H4-8，级别 Scaffold，总长 38,670,379 bp，该记录没有给出染色体数。[S3] 2010 年报道的基因组为 38.5 Mb，预测编码 13,210 个基因。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5334/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ustilago maydis",
+          "common_zh": "玉米黑粉菌",
+          "oz_ott": 285447,
+          "oz_name": "Ustilago maydis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种双核阶段与有性发育有关的担子菌，可用于比较不同担子菌的交配过程。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种双核阶段与有性发育有关的担子菌，可用于比较不同担子菌的交配过程。",
+          "why_close_zh": "另一种双核阶段与有性发育有关的担子菌，可用于比较不同担子菌的交配过程。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "单细胞的子囊菌，可用于比较真菌有性生殖的方式。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "单细胞的子囊菌，可用于比较真菌有性生殖的方式。",
+          "independence_zh": "单细胞的子囊菌，可用于比较真菌有性生殖的方式。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "schizophyllum-commune-solved",
+          "title_zh": "蘑菇真菌怎样交配并形成子实体",
+          "genes_or_pathways": [
+            "fst3",
+            "fst4"
+          ],
+          "summary_zh": "fst4 是形成蘑菇所必需的转录因子，fst3 则影响蘑菇的数量和大小。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nbt.1643",
+          "source_id": "S1",
+          "verbatim_quote": "Whereas inactivation of one of these, fst4, prevented mushroom formation, inactivation of another, fst3, resulted in more, albeit smaller, mushrooms than in the wild-type fungus."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "schizophyllum-commune-open",
+          "question_zh": "哪些遗传变化使某些细胞核在菌丝体中迁移得更快，或在交配竞争中更成功，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 285447,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Ohm RA, de Jong JF, Lugones LG, et al. (2010). Genome sequence of the model mushroom Schizophyllum commune. Nature biotechnology.",
+          "url": "https://doi.org/10.1038/nbt.1643"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Nieuwenhuis BPS, Aanen DK (2018). Nuclear arms races: Experimental evolution for mating success in the mushroom-forming fungus Schizophyllum commune. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0209671"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5334",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5334/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5241128",
+          "url": "https://www.gbif.org/species/5241128"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q941733: Schizophyllum commune",
+          "url": "https://www.wikidata.org/wiki/Q941733"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5334/5207"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizophyllum commune 与 Cryptococcus neoformans 的最近共同祖先中位分化时间为 368 MYA，区间 331.4 - 404.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5334/5207）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5241128/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Agaricomycetes",
+        "Agaricales",
+        "Schizophyllaceae",
+        "Schizophyllum",
+        "Schizophyllum_commune"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "puccinia-graminis",
       "sci_name": "Puccinia graminis",
       "display_species": "Puccinia graminis",
@@ -29568,6 +30698,240 @@
         "Spizellomyces_punctatus"
       ],
       "github_doc_path": "species/Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "entomophthora-muscae",
+      "sci_name": "Entomophthora muscae",
+      "display_species": "Entomophthora muscae",
+      "common_zh": "蝇虫霉",
+      "common_en": "Entomophthora muscae",
+      "kingdom_or_clade": "Fungi / Entomophthoromycota / Entomophthoromycetes / Entomophthorales / Entomophthoraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 34485,
+      "oz_ott": 167668,
+      "oz_name": "Entomophthora muscae",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 167668（ozid -547671）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Entomophthora muscae 与 Ustilago maydis 的最近共同祖先中位分化时间为 657 MYA，区间 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "感染的蝇类昆虫",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "虫霉门；感染蝇类，基因组超过 1 Gb",
+      "documentary_story": "蝇虫霉是专性寄生于昆虫的真菌。它感染果蝇的一个分离株，基因组大小达到 1.03 Gb。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `167668`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Entomophthora muscae 与 Ustilago maydis 的最近共同祖先中位分化时间为 657 MYA，区间 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "专性寄生于昆虫。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "entomophthora-muscae-trait",
+          "name_zh": "虫霉门；感染蝇类，基因组超过 1 Gb",
+          "name_en": "Entomophthora muscae",
+          "description_zh": "虫霉科真菌的基因组扩张与 Ty3 反转录转座子的活动有关。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "专性昆虫寄生真菌；死后的宿主果蝇身上可长出分生孢子梗。[S1][S2]",
+        "physiology_zh": "虫霉科真菌的基因组扩张与 Ty3 反转录转座子的活动有关。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_014839935.2",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1031188800,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_014839935.2`，记录名为 Entomophthora muscae，级别 Scaffold，总长 1,031,188,800 bp，该记录没有给出染色体数。[S3] 2024 年发表的组装为 1.03 Gb，由 7810 个重叠群组成。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_014839935.2`，记录名为 Entomophthora muscae，级别 Scaffold，总长 1,031,188,800 bp，该记录没有给出染色体数。[S3] 2024 年发表的组装为 1.03 Gb，由 7810 个重叠群组成。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/34485/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Ustilago maydis",
+          "common_zh": "玉米黑粉菌",
+          "oz_ott": 285447,
+          "oz_name": "Ustilago maydis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种依赖活宿主的寄生真菌，宿主为玉米，可用于比较寄生真菌的基因组大小。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种依赖活宿主的寄生真菌，宿主为玉米，可用于比较寄生真菌的基因组大小。",
+          "why_close_zh": "另一种依赖活宿主的寄生真菌，宿主为玉米，可用于比较寄生真菌的基因组大小。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ustilago maydis",
+          "common_zh": "玉米黑粉菌",
+          "oz_ott": 285447,
+          "oz_name": "Ustilago maydis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种依赖活宿主的寄生真菌，宿主为玉米，可用于比较寄生真菌的基因组大小。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种依赖活宿主的寄生真菌，宿主为玉米，可用于比较寄生真菌的基因组大小。",
+          "independence_zh": "另一种依赖活宿主的寄生真菌，宿主为玉米，可用于比较寄生真菌的基因组大小。"
+        },
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "基因组较紧凑的单细胞真菌，可用于比较重复序列与基因组大小的关系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "基因组较紧凑的单细胞真菌，可用于比较重复序列与基因组大小的关系。",
+          "independence_zh": "基因组较紧凑的单细胞真菌，可用于比较重复序列与基因组大小的关系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "entomophthora-muscae-solved",
+          "title_zh": "寄生蝇类的真菌为什么有巨大基因组",
+          "genes_or_pathways": [
+            "white-collar 1"
+          ],
+          "summary_zh": "虫霉科真菌的基因组扩张与 Ty3 反转录转座子的活动有关。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.7554/elife.92863",
+          "source_id": "S1",
+          "verbatim_quote": "Using a comparative approach with recent datasets from entomophthoralean fungi, we show that giant genomes are the norm within Entomophthoraceae owing to extensive, but not recent, Ty3 retrotransposon activity."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "entomophthora-muscae-open",
+          "question_zh": "蓝光感受蛋白的同源基因是否参与蝇虫霉感染宿主后的时间调控，仍需实验验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 285447,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_expansion"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Stajich JE, Lovett B, Lee E, et al. (2024). Signatures of transposon-mediated genome inflation, host specialization, and photoentrainment in Entomophthora muscae and allied entomophthoralean fungi. eLife.",
+          "url": "https://doi.org/10.7554/elife.92863"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Becher PG, Jensen RE, Natsopoulou ME, Verschut V, De Fine Licht HH (2018). Infection of Drosophila suzukii with the obligate insect-pathogenic fungus Entomophthora muscae. Journal of pest science.",
+          "url": "https://doi.org/10.1007/s10340-017-0915-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 34485",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/34485/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5250887",
+          "url": "https://www.gbif.org/species/5250887"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q1428492: Entomophthora muscae",
+          "url": "https://www.wikidata.org/wiki/Q1428492"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/34485/5270"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Entomophthora muscae 与 Ustilago maydis 的最近共同祖先中位分化时间为 657 MYA，区间 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5250887/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Entomophthoromycota",
+        "Entomophthoromycetes",
+        "Entomophthorales",
+        "Entomophthoraceae",
+        "Entomophthora",
+        "Entomophthora_muscae"
+      ],
+      "github_doc_path": "species/Fungi/Entomophthoromycota/Entomophthoromycetes/Entomophthorales/Entomophthoraceae/Entomophthora/Entomophthora_muscae/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -36668,9 +38032,11 @@
     "813034": "rousettus-aegyptiacus",
     "906301": "vicugna-pacos",
     "630161": "hippocampus-erectus",
+    "954042": "hirudo-medicinalis",
     "305770": "platynereis-dumerilii",
     "59086": "daphnia-pulex",
     "274999": "strigamia-maritima",
+    "861693": "folsomia-candida",
     "505714": "drosophila-melanogaster",
     "511973": "limulus-polyphemus",
     "1027439": "lingula-anatina",
@@ -36712,11 +38078,13 @@
     "41294": "bacteroides-thetaiotaomicron",
     "4646": "prochlorococcus-marinus",
     "563955": "deinococcus-radiodurans",
+    "1089839": "geobacter-sulfurreducens",
     "1084928": "bacillus-subtilis",
     "351447": "myxococcus-xanthus",
     "686207": "gemmata-obscuriglobus",
     "756477": "escherichia-coli",
     "79581": "aliivibrio-fischeri",
+    "979379": "leptospira-interrogans",
     "1044370": "thermotoga-maritima",
     "39156": "akkermansia-muciniphila",
     "247676": "paulinella-chromatophora",
@@ -36734,10 +38102,12 @@
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
+    "8357": "schizophyllum-commune",
     "665704": "puccinia-graminis",
     "48333": "cryptococcus-neoformans",
     "285447": "ustilago-maydis",
     "708156": "spizellomyces-punctatus",
+    "167668": "entomophthora-muscae",
     "403130": "rhizophagus-irregularis",
     "735973": "phycomyces-blakesleeanus",
     "199300": "anthoceros-agrestis",
@@ -36917,6 +38287,10 @@
     "Hippocampus_erectus": "hippocampus-erectus",
     "Hippocampus-erectus": "hippocampus-erectus",
     "hippocampus_erectus": "hippocampus-erectus",
+    "hirudo-medicinalis": "hirudo-medicinalis",
+    "Hirudo_medicinalis": "hirudo-medicinalis",
+    "Hirudo-medicinalis": "hirudo-medicinalis",
+    "hirudo_medicinalis": "hirudo-medicinalis",
     "platynereis-dumerilii": "platynereis-dumerilii",
     "Platynereis_dumerilii": "platynereis-dumerilii",
     "Platynereis-dumerilii": "platynereis-dumerilii",
@@ -36929,6 +38303,10 @@
     "Strigamia_maritima": "strigamia-maritima",
     "Strigamia-maritima": "strigamia-maritima",
     "strigamia_maritima": "strigamia-maritima",
+    "folsomia-candida": "folsomia-candida",
+    "Folsomia_candida": "folsomia-candida",
+    "Folsomia-candida": "folsomia-candida",
+    "folsomia_candida": "folsomia-candida",
     "drosophila-melanogaster": "drosophila-melanogaster",
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
@@ -37093,6 +38471,10 @@
     "Deinococcus_radiodurans": "deinococcus-radiodurans",
     "Deinococcus-radiodurans": "deinococcus-radiodurans",
     "deinococcus_radiodurans": "deinococcus-radiodurans",
+    "geobacter-sulfurreducens": "geobacter-sulfurreducens",
+    "Geobacter_sulfurreducens": "geobacter-sulfurreducens",
+    "Geobacter-sulfurreducens": "geobacter-sulfurreducens",
+    "geobacter_sulfurreducens": "geobacter-sulfurreducens",
     "bacillus-subtilis": "bacillus-subtilis",
     "Bacillus_subtilis": "bacillus-subtilis",
     "Bacillus-subtilis": "bacillus-subtilis",
@@ -37113,6 +38495,10 @@
     "Aliivibrio_fischeri": "aliivibrio-fischeri",
     "Aliivibrio-fischeri": "aliivibrio-fischeri",
     "aliivibrio_fischeri": "aliivibrio-fischeri",
+    "leptospira-interrogans": "leptospira-interrogans",
+    "Leptospira_interrogans": "leptospira-interrogans",
+    "Leptospira-interrogans": "leptospira-interrogans",
+    "leptospira_interrogans": "leptospira-interrogans",
     "thermotoga-maritima": "thermotoga-maritima",
     "Thermotoga_maritima": "thermotoga-maritima",
     "Thermotoga-maritima": "thermotoga-maritima",
@@ -37181,6 +38567,10 @@
     "Podospora_anserina": "podospora-anserina",
     "Podospora-anserina": "podospora-anserina",
     "podospora_anserina": "podospora-anserina",
+    "schizophyllum-commune": "schizophyllum-commune",
+    "Schizophyllum_commune": "schizophyllum-commune",
+    "Schizophyllum-commune": "schizophyllum-commune",
+    "schizophyllum_commune": "schizophyllum-commune",
     "puccinia-graminis": "puccinia-graminis",
     "Puccinia_graminis": "puccinia-graminis",
     "Puccinia-graminis": "puccinia-graminis",
@@ -37197,6 +38587,10 @@
     "Spizellomyces_punctatus": "spizellomyces-punctatus",
     "Spizellomyces-punctatus": "spizellomyces-punctatus",
     "spizellomyces_punctatus": "spizellomyces-punctatus",
+    "entomophthora-muscae": "entomophthora-muscae",
+    "Entomophthora_muscae": "entomophthora-muscae",
+    "Entomophthora-muscae": "entomophthora-muscae",
+    "entomophthora_muscae": "entomophthora-muscae",
     "rhizophagus-irregularis": "rhizophagus-irregularis",
     "Rhizophagus_irregularis": "rhizophagus-irregularis",
     "Rhizophagus-irregularis": "rhizophagus-irregularis",
@@ -37493,9 +38887,11 @@
       "rousettus-aegyptiacus",
       "vicugna-pacos",
       "hippocampus-erectus",
+      "hirudo-medicinalis",
       "platynereis-dumerilii",
       "daphnia-pulex",
       "strigamia-maritima",
+      "folsomia-candida",
       "drosophila-melanogaster",
       "limulus-polyphemus",
       "lingula-anatina",
@@ -37537,11 +38933,13 @@
       "bacteroides-thetaiotaomicron",
       "prochlorococcus-marinus",
       "deinococcus-radiodurans",
+      "geobacter-sulfurreducens",
       "bacillus-subtilis",
       "myxococcus-xanthus",
       "gemmata-obscuriglobus",
       "escherichia-coli",
       "aliivibrio-fischeri",
+      "leptospira-interrogans",
       "thermotoga-maritima",
       "akkermansia-muciniphila",
       "paulinella-chromatophora",
@@ -37559,10 +38957,12 @@
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
+      "schizophyllum-commune",
       "puccinia-graminis",
       "cryptococcus-neoformans",
       "ustilago-maydis",
       "spizellomyces-punctatus",
+      "entomophthora-muscae",
       "rhizophagus-irregularis",
       "phycomyces-blakesleeanus",
       "anthoceros-agrestis",
