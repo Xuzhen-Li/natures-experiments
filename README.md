@@ -13,7 +13,7 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
@@ -883,7 +883,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="figures/verified_20270101_wave12/PMC10618108.jpg" alt="Encephalitozoon cuniculi 的线粒体小体" width="100%" />
+      <img src="figures/verified_20270101_wave14b/PMC13850702_photo.webp" alt="Encephalitozoon cuniculi 及其他微孢子虫的荧光显微照片" width="100%" />
       <p><strong>Encephalitozoon cuniculi <em>Encephalitozoon cuniculi</em></strong> · <code>Microsporea · Nosematidae</code> · <code>已解经典</code></p>
       <p>专性胞内寄生的微孢子虫；基因组紧凑，保留线粒体小体。</p>
       <p><a href="species/Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=encephalitozoon-cuniculi">在生命树中定位 ↗</a></p>
@@ -981,7 +981,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="figures/verified_20270101_wave13c/PMC7414866_fig10.jpg" alt="海栖热袍菌的葡萄糖代谢模型" width="100%" />
+      <img src="figures/verified_20270101_wave14b/PMC8788747_photo.jpg" alt="海栖热袍菌细胞的荧光显微照片" width="100%" />
       <p><strong>海栖热袍菌 <em>Thermotoga maritima</em></strong> · <code>Thermotogae · Thermotogaceae</code> · <code>已解经典</code></p>
       <p>高温厌氧发酵细菌；许多基因与古菌基因相似。</p>
       <p><a href="species/Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thermotoga-maritima">在生命树中定位 ↗</a></p>
@@ -1957,7 +1957,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Rhizophagus irregularis* | Mylène Durant | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Mycorhize dans racine.jpg](<https://commons.wikimedia.org/wiki/File:Mycorhize_dans_racine.jpg>) |
 | 骑行纳古菌 *Nanoarchaeum equitans* | Karl O. Stetter | Public domain | [File:Urzwerg.jpg](<https://commons.wikimedia.org/wiki/File:Urzwerg.jpg>) |
 | 詹氏甲烷球菌 *Methanocaldococcus jannaschii* | Nanako Kanno, Shingo Kato, Takashi Itoh, Moriya Ohkuma, Shinsuke Shigeto | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Ansa.202100042-Fig2-PDF-big.png](<https://commons.wikimedia.org/wiki/File:Ansa.202100042-Fig2-PDF-big.png>) |
-| *Encephalitozoon cuniculi* | Hacker C, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC10618108 Figure 1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10618108/>) |
+| *Encephalitozoon cuniculi* | Bin Saleh M, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC13850702 Figure 1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13850702/>) |
 | 细小裸藻 *Euglena gracilis* | Ellis O'Neill | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:FieldofEuglena.gracilis.jpg](<https://commons.wikimedia.org/wiki/File:FieldofEuglena.gracilis.jpg>) |
 | *Saccoglossus kowalevskii* | Sabrina Kaul-Strehlow ; Thomas Stach | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:S kowalevskii 36 hs.jpg](<https://commons.wikimedia.org/wiki/File:S_kowalevskii_36_hs.jpg>) |
 | 鸭嘴海豆芽 *Lingula anatina* | Wilson44691 | Public domain | [File:LingulaanatinaAA.JPG](<https://commons.wikimedia.org/wiki/File:LingulaanatinaAA.JPG>) |
@@ -1971,7 +1971,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Notospermus geniculatus* | Keisotyo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Lineus geniculatus misakihmms01.JPG](<https://commons.wikimedia.org/wiki/File:Lineus_geniculatus_misakihmms01.JPG>) |
 | 海月水母 *Aurelia aurita* | Marek Ślusarczyk | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:21 Underwater world - jellyfish in Valencia Aquarium, Spain - moon jellyfish (Aurelia aurita).jpg](<https://commons.wikimedia.org/wiki/File:21_Underwater_world_-_jellyfish_in_Valencia_Aquarium,_Spain_-_moon_jellyfish_(Aurelia_aurita).jpg>) |
 | 北极蛤 *Arctica islandica* | Hans Hillewaert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Arctica islandica valves.jpg](<https://commons.wikimedia.org/wiki/File:Arctica_islandica_valves.jpg>) |
-| 海栖热袍菌 *Thermotoga maritima* | Kuhns M, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC7414866 Figure 10](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7414866/>) |
+| 海栖热袍菌 *Thermotoga maritima* | Sahonero-Canavesi DX, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC8788747 Figure 5](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8788747/>) |
 | *Guillardia theta* | Ryo Onuma, Neha Mishra, Shin-ya Miyagishima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:41598 2017 2668 Fig2d HTML.jpg](<https://commons.wikimedia.org/wiki/File:41598_2017_2668_Fig2d_HTML.jpg>) |
 | 禾柄锈菌 *Puccinia graminis* | bjoerns | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Puccinia graminis 106744000.jpg](<https://commons.wikimedia.org/wiki/File:Puccinia_graminis_106744000.jpg>) |
 | *Strigamia maritima* | Carlo Brena, Jack Green and Michael Akam | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Strigamia maritima male.jpg](<https://commons.wikimedia.org/wiki/File:Strigamia_maritima_male.jpg>) |

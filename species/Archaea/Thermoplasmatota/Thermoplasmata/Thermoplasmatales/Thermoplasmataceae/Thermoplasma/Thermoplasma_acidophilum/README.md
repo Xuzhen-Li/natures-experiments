@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。
+> Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Maruyama 等（2020）用原子力显微镜观察该种染色体，发现 10 nm 
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。
+OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]
 
 ---
 
@@ -96,7 +96,7 @@ HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000089/iucnRedListCategory）。
 
 ---
@@ -147,14 +147,14 @@ HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]
   "oz_name": "Thermoplasma acidophilum",
   "oz_note": "OneZoom 节点 OTT 891210（ozid -59896）。",
   "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "自热煤矸石堆和硫质喷气孔地区",
   "hook_title": "高温酸性环境中的古菌；细胞没有刚性细胞壁",
-  "documentary_story": "Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+  "documentary_story": "Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -314,10 +314,16 @@ HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 1000089",
       "url": "https://www.gbif.org/species/1000089"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2303/2261"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000089/iucnRedListCategory）。"
   ]
 }

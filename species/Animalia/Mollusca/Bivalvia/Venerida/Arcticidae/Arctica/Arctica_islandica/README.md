@@ -6,7 +6,7 @@
 **遗传学问题标签**：`长寿` · `缺氧耐受`
 **大生物学问题**：[有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
-> 北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。
+> 北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Philipp 等（2012）比较了德国湾和波罗的海的种群。低氧条件�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。
+OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arcti
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5189341/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arcti
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 59239 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/59239/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/59239/dataset_report) | 来源 | GCA_060511605.1，1,721,918,861 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5189341 [https://www.gbif.org/species/5189341](https://www.gbif.org/species/5189341) | 来源 | OTT 1023549；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q856177: Arctica islandica [https://www.wikidata.org/wiki/Q856177](https://www.wikidata.org/wiki/Q856177) | 来源 | 中文名北极蛤 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/59239/29159](https://timetree.org/pairwise/59239/29159) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/59239/29159](https://timetree.org/pairwise/59239/29159) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arcti
   "oz_ott": 1023549,
   "oz_name": "Arctica islandica",
   "oz_note": "OneZoom 节点 OTT 1023549（ozid -983383）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "海洋沉积物",
   "hook_title": "寿命可超过 400 年的海洋双壳类；耐受低氧",
-  "documentary_story": "北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+  "documentary_story": "北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -324,10 +324,16 @@ NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arcti
       "tier": 1,
       "citation": "Wikidata Q856177: Arctica islandica",
       "url": "https://www.wikidata.org/wiki/Q856177"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/59239/29159"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]",
     "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5189341/iucnRedListCategory）。"
   ]
 }

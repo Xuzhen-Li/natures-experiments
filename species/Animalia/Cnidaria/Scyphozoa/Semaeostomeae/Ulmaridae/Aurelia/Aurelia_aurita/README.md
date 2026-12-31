@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端感官或生物电`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> 海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。
+> 海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,9 +39,9 @@
 
 钵水母的生活周期包括固着生活、进行无性繁殖的水螅体，以及在水中生活的水母体。环境信号会触发二者之间的转变。[S1]
 
-Fuchs 等（2014）发现，海月水母（*Aurelia aurita*）从水螅体转变为水母的调控机制由两部分组成。一部分是保守的视黄酸信号；另一部分涉及分泌蛋白，这些蛋白在变态前响应季节性温度变化而强烈上调。其中一个蛋白对温度敏感，起到计时作用，其基因编码海月水母横裂激素的前体。[S1]
+Fuchs 等（2014）发现，海月水母（*Aurelia aurita*）从水螅体转变为水母的调控机制由两部分组成。一部分是保守的视黄酸信号；另一部分涉及分泌蛋白，季节性温度变化使这些蛋白的表达在变态前大幅增加。其中一个蛋白对温度敏感，起到计时作用；它的基因编码海月水母横裂激素的前体。[S1]
 
-Brekhman 等（2015）研究的是红海的 Aurelia 品系，分析了从浮浪幼虫到成熟水母的六个阶段。浮浪幼虫中与纤毛和微管有关的功能表达较多；横裂体和碟状幼体中发现了与感觉有关的转录本；水母体中与细胞外基质有关的转录本较多，可能参与中胶层的发育。[S2]
+Brekhman 等（2015）研究的是红海的 Aurelia 品系，分析了从浮浪幼虫到成熟水母的六个阶段。浮浪幼虫中与纤毛和微管有关的基因表达较多；横裂体和碟状幼体中发现了与感觉有关的转录本；水母体中与细胞外基质有关的转录本较多，可能参与中胶层的发育。[S2]
 
 该研究鉴定出 487 个转录因子，其中 70% 在特定发育阶段表达。[S2]
 
@@ -49,7 +49,7 @@ Brekhman 等（2015）研究的是红海的 Aurelia 品系，分析了从浮浪�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。
+OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurel
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2264442/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurel
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6145 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6145/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6145/dataset_report) | 来源 | GCA_004194415.1，376,932,402 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2264442 [https://www.gbif.org/species/2264442](https://www.gbif.org/species/2264442) | 来源 | OTT 404481；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q26864: Aurelia aurita [https://www.wikidata.org/wiki/Q26864](https://www.wikidata.org/wiki/Q26864) | 来源 | 中文名海月水母 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6145/45351](https://timetree.org/pairwise/6145/45351) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6145/45351](https://timetree.org/pairwise/6145/45351) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurel
   "oz_ott": 404481,
   "oz_name": "Aurelia aurita",
   "oz_note": "OneZoom 节点 OTT 404481（ozid -815824）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "海洋",
   "hook_title": "钵水母；季节性温度变化诱导水螅体转变为水母",
-  "documentary_story": "海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+  "documentary_story": "海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -320,10 +320,16 @@ NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurel
       "tier": 1,
       "citation": "Wikidata Q26864: Aurelia aurita",
       "url": "https://www.wikidata.org/wiki/Q26864"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6145/45351"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]",
     "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2264442/iucnRedListCategory）。"
   ]
 }

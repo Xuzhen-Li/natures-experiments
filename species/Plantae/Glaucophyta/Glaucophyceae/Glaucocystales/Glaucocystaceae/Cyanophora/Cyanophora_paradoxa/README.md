@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊共生`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
-> Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。
+> Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,7 +39,7 @@
 
 灰胞藻门（Glaucophyta）与红藻、绿藻和陆生植物共同属于原始质体生物（Archaeplastida）。*Cyanophora paradoxa* 是研究灰胞藻的模式物种。[S2]
 
-Price 等（2012）分析了该种的基因组和转录组草图，提出Plantae 的原始质体只有一次起源。该种保留了淀粉合成、发酵和质体蛋白转运方面的一些祖先特征，但缺少典型的真核捕光复合体蛋白。[S1]
+Price 等（2012）分析了该种的基因组和转录组草图，提出 Plantae 的原始质体只有一次起源。该种保留了淀粉合成、发酵和质体蛋白转运方面的一些祖先特征，但缺少典型的真核捕光复合体蛋白。[S1]
 
 该研究还发现，衣原体样细菌可能向这些生物转移了基因，使光合产物能够运出质体，并在细胞质中聚合为储存多糖。[S1]
 
@@ -51,7 +51,7 @@ Price 等（2019）利用长读段组装了约 100 Mb 的核基因组。基于�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。
+OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]
 
 ---
 
@@ -98,7 +98,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyano
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687908/iucnRedListCategory）。
 
 ---
@@ -149,14 +149,14 @@ NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyano
   "oz_name": "Cyanophora paradoxa",
   "oz_note": "OneZoom 节点 OTT 878960（ozid -121646）。",
   "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "淡水浮游环境",
   "hook_title": "灰胞藻；质体保留肽聚糖层",
-  "documentary_story": "Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+  "documentary_story": "Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。[S1][S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -312,10 +312,16 @@ NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyano
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2687908",
       "url": "https://www.gbif.org/species/2687908"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2762/3702"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687908/iucnRedListCategory）。"
   ]
 }

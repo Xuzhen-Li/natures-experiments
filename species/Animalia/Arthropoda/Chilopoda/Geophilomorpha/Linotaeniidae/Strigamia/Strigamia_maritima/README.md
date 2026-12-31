@@ -6,7 +6,7 @@
 **遗传学问题标签**：`登陆 / 陆生适应`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
-> Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。
+> Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Brena 等（2013）追踪了胚胎发育过程中 *even skipped* 和 *Delta* 的
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。
+OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]
 
 ---
 
@@ -88,7 +88,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
 
 ### 2. 已阐明的核心分子机制
 
-多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]
+这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2232987/iucnRedListCategory）。
 
 ---
@@ -147,14 +147,14 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
   "oz_name": "Strigamia maritima",
   "oz_note": "OneZoom 节点 OTT 274999（ozid -1174912）。",
   "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "土壤",
   "hook_title": "多足类蜈蚣；独立于昆虫适应陆地生活",
-  "documentary_story": "Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+  "documentary_story": "Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -179,7 +179,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
       "trait_id": "strigamia-maritima-trait",
       "name_zh": "多足类蜈蚣；独立于昆虫适应陆地生活",
       "name_en": "Strigamia maritima",
-      "description_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+      "description_zh": "这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]",
       "value": null,
       "unit": null,
       "quant_status": "described",
@@ -191,7 +191,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
   ],
   "anatomy_physiology": {
     "anatomy_zh": "身体分节，具有许多带足的体节；没有视觉。[S1]",
-    "physiology_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+    "physiology_zh": "这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]",
     "cost_zh": "本页未核对具体代价。[待确认]",
     "sources": [
       "S1"
@@ -268,7 +268,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
         "eve1",
         "Delta"
       ],
-      "summary_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+      "summary_zh": "这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]",
       "evidence_type": "published study",
       "doi_or_url": "https://doi.org/10.1371/journal.pbio.1002005",
       "source_id": "S1",
@@ -314,10 +314,16 @@ NCBI Datasets 记录的参考基因组为 `GCA_000239455.1`，记录名为 Strig
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2232987",
       "url": "https://www.gbif.org/species/2232987"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/126957/7227"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]",
     "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2232987/iucnRedListCategory）。"
   ]
 }

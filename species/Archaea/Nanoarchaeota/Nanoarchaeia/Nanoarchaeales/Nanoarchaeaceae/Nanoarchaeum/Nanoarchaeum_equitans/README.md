@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组缩小 / 丢失` · `特殊共生` · `极端代谢`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 骑行纳古菌是必须与另一种古菌 Ignicoccus 共同培养的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。
+> 骑行纳古菌是寄生于另一种古菌 Ignicoccus 的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -41,7 +41,7 @@
 
 Waters 等（2003）测定了它的基因组，长度为 490,885 bp，约 95% 的 DNA 被预测编码蛋白质或稳定 RNA。基因组保留了信息处理和修复所需的基因，却缺少合成脂类、辅因子、氨基酸或核苷酸的基因。作者据此认为，它与 Ignicoccus 的关系属于寄生。[S1]
 
-这篇论文发表时，这是当时已测序的最小微生物基因组；论文称它为唯一已知的寄生古菌，也对应 2003 年时的认识。与一些基因组正在缩减的寄生细菌不同，它的假基因和非编码区都很少。[S1]
+截至 2003 年，这是已测序的最小微生物基因组，作者称它为当时已知唯一的寄生古菌。与一些基因组正在缩减的寄生细菌不同，它的假基因和非编码区都很少。[S1]
 
 Heimerl 等（2017）用连续切片、聚焦离子束扫描电镜和电子断层扫描观察到，骑行纳古菌的细胞质可以与宿主的内膜系统直接接触。[S2]
 
@@ -49,7 +49,7 @@ Heimerl 等（2017）用连续切片、聚焦离子束扫描电镜和电子断�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。
+OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoa
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10801319/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoa
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 160232 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/160232/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/160232/dataset_report) | 来源 | GCF_000008085.1，490,885 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 10801319 [https://www.gbif.org/species/10801319](https://www.gbif.org/species/10801319) | 来源 | OTT 395935；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q221936: Nanoarchaeum equitans [https://www.wikidata.org/wiki/Q221936](https://www.wikidata.org/wiki/Q221936) | 来源 | 中文名骑行纳古菌 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/160232/2285](https://timetree.org/pairwise/160232/2285) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/160232/2285](https://timetree.org/pairwise/160232/2285) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoa
   "oz_ott": 395935,
   "oz_name": "Nanoarchaeum equitans",
   "oz_note": "OneZoom 节点 OTT 395935（ozid -59624）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "高温海洋环境，与 Ignicoccus 共同生活",
   "hook_title": "超嗜热纳古菌；基因组极小，依赖另一种古菌生活",
-  "documentary_story": "骑行纳古菌是必须与另一种古菌 Ignicoccus 共同培养的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+  "documentary_story": "骑行纳古菌是寄生于另一种古菌 Ignicoccus 的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -323,10 +323,16 @@ NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoa
       "tier": 1,
       "citation": "Wikidata Q221936: Nanoarchaeum equitans",
       "url": "https://www.wikidata.org/wiki/Q221936"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/160232/2285"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10801319/iucnRedListCategory）。"
   ]
 }

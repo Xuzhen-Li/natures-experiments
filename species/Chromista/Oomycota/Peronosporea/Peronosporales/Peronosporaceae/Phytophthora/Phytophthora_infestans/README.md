@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组巨型化`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。
+> 致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -41,7 +41,7 @@
 
 Haas 等（2009）报道的基因组约为 240 Mb，重复 DNA 约占 74%，重复序列的扩增导致了基因组扩张。[S1]
 
-与另外两种疫霉比较，致病疫霉的一些分泌型效应因子家族发生了快速更替和大规模扩张。这些快速演化的基因位于基因组中高度动态、发生扩张的区域。作者认为这可能与病原体迅速适应宿主植物有关。[S1]
+与另外两种疫霉比较，致病疫霉的一些分泌型效应因子家族发生了快速更替和大规模扩张。这些快速演化的基因位于基因组中变化频繁、发生扩张的区域。作者认为这可能与病原体迅速适应宿主植物有关。[S1]
 
 Wang 等（2017）发现，吸器能够向宿主递送两类效应因子。细胞质效应因子 Pi04314 从吸器转移到宿主细胞核；质外体效应因子 EPIC1 也由吸器分泌。布雷菲德菌素 A 抑制 EPIC1 的分泌，却不影响 Pi04314，说明两者采用不同的分泌途径。[S2]
 
@@ -49,7 +49,7 @@ Wang 等（2017）发现，吸器能够向宿主递送两类效应因子。细�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。
+OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phyto
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3203716/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phyto
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 4787 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4787/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4787/dataset_report) | 来源 | GCF_000142945.1，228,543,505 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 3203716 [https://www.gbif.org/species/3203716](https://www.gbif.org/species/3203716) | 来源 | OTT 775725；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q149072: Phytophthora infestans [https://www.wikidata.org/wiki/Q149072](https://www.wikidata.org/wiki/Q149072) | 来源 | 中文名致病疫霉 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4787/35128](https://timetree.org/pairwise/4787/35128) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4787/35128](https://timetree.org/pairwise/4787/35128) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phyto
   "oz_ott": 775725,
   "oz_name": "Phytophthora infestans",
   "oz_note": "OneZoom 节点 OTT 775725（ozid -95210）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "马铃薯等宿主植物",
   "hook_title": "引起马铃薯晚疫病的卵菌；基因组富含重复序列",
-  "documentary_story": "致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+  "documentary_story": "致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -320,10 +320,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phyto
       "tier": 1,
       "citation": "Wikidata Q149072: Phytophthora infestans",
       "url": "https://www.wikidata.org/wiki/Q149072"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/4787/35128"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3203716/iucnRedListCategory）。"
   ]
 }

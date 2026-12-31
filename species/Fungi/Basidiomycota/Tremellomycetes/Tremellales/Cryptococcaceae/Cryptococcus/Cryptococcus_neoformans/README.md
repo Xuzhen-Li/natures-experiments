@@ -6,7 +6,7 @@
 **遗传学问题标签**：`多倍性`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
 
-> 新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。
+> 新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Lin 等（2010）比较了异性交配和同性交配。两种交配由相似的
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。
+OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5237368/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 5207 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5207/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5207/dataset_report) | 来源 | GCF_000149245.1，18,891,193 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5237368 [https://www.gbif.org/species/5237368](https://www.gbif.org/species/5237368) | 来源 | OTT 48333；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q131924: Cryptococcus neoformans [https://www.wikidata.org/wiki/Q131924](https://www.wikidata.org/wiki/Q131924) | 来源 | 中文名新型隐球菌 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5207/5270](https://timetree.org/pairwise/5207/5270) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5207/5270](https://timetree.org/pairwise/5207/5270) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共
   "oz_ott": 48333,
   "oz_name": "Cryptococcus neoformans",
   "oz_note": "OneZoom 节点 OTT 48333（ozid -566551）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "自然环境，也可感染人体",
   "hook_title": "有荚膜的担子菌酵母；异性和同性交配均可形成菌丝",
-  "documentary_story": "新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+  "documentary_story": "新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。[S1][S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -323,10 +323,16 @@ Cpk1 MAPK 通路作用于 Mat2，Znf2 调控菌丝形成；两种交配途径共
       "tier": 1,
       "citation": "Wikidata Q131924: Cryptococcus neoformans",
       "url": "https://www.wikidata.org/wiki/Q131924"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/5207/5270"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5237368/iucnRedListCategory）。"
   ]
 }

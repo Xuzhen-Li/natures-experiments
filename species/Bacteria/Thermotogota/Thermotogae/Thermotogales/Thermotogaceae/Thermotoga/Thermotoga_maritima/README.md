@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> 海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。
+> 海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -21,9 +21,9 @@
 > **分类路径**：`Bacteria > Thermotogota > Thermotogae > Thermotogales > Thermotogaceae > Thermotoga > Thermotoga maritima`（OneZoom 节点 OTT `1044370`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Bacteria / Thermotogota / Thermotogae / Thermotogales / Thermotogaceae。中文名「海栖热袍菌」见 Wikidata Q7783261。[S5]
 
 <p align="center">
-  <img src="../../../../../../../../figures/verified_20270101_wave13c/PMC7414866_fig10.jpg" alt="海栖热袍菌的葡萄糖代谢模型" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave14b/PMC8788747_photo.jpg" alt="海栖热袍菌细胞的荧光显微照片" width="100%" />
 </p>
-<p align="center"><sub>海栖热袍菌的葡萄糖代谢模型。Kuhns M, et al. (2020). The Rnf complex is a Na+ coupled respiratory enzyme in a fermenting bacterium, Thermotoga maritima. Communications biology, Fig. 10. doi:10.1038/s42003-020-01158-y (PMC7414866). Licence: CC BY 4.0; reproduced unchanged.</sub></p>
+<p align="center"><sub>海栖热袍菌在 80 °C 和 55 °C 下的荧光显微照片，红色为细胞膜，蓝色和绿色为 DNA。Sahonero-Canavesi DX, et al. (2022). Changes in the Distribution of Membrane Lipids during Growth of Thermotoga maritima at Different Temperatures: Indications for the Potential Mechanism of Biosynthesis of Ether-Bound Diabolic Acid (Membrane-Spanning) Lipids. Applied and environmental microbiology, Fig. 5. doi:10.1128/aem.01763-21 (PMC8788747). Licence: CC BY 4.0; reproduced unchanged. [S7]</sub></p>
 
 ## 已核验配图
 
@@ -47,7 +47,7 @@ Kuhns 等（2020）从该种纯化了 Rnf 复合体，证明它是一种初级�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。
+OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]
 
 ---
 
@@ -94,9 +94,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_000230655.2`，记录名为 Therm
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228949/iucnRedListCategory）。
-- 本种实拍照片尚未找到可核实的文件。[待确认] 本页上方使用已核验的论文代谢模型图。
 
 ---
 
@@ -109,11 +108,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000230655.2`，记录名为 Therm
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 2336 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2336/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2336/dataset_report) | 来源 | GCF_000230655.2，1,869,644 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 3228949 [https://www.gbif.org/species/3228949](https://www.gbif.org/species/3228949) | 来源 | OTT 1044370；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q7783261: Thermotoga maritima [https://www.wikidata.org/wiki/Q7783261](https://www.wikidata.org/wiki/Q7783261) | 来源 | 中文名海栖热袍菌 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2336/562](https://timetree.org/pairwise/2336/562) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2336/562](https://timetree.org/pairwise/2336/562) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Sahonero-Canavesi DX, et al. (2022). Changes in the Distribution of Membrane Lipids during Growth of Thermotoga maritima at Different Temperatures: Indications for the Potential Mechanism of Biosynthesis of Ether-Bound Diabolic Acid (Membrane-Spanning) Lipids. Applied and environmental microbiology. [https://doi.org/10.1128/aem.01763-21](https://doi.org/10.1128/aem.01763-21) | 来源 | 主图来源 |
 
 ### 图片版权与署名
 
-- 主图：[https://pmc.ncbi.nlm.nih.gov/articles/PMC7414866/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7414866/)。海栖热袍菌的葡萄糖代谢模型。Kuhns M, et al. (2020). The Rnf complex is a Na+ coupled respiratory enzyme in a fermenting bacterium, Thermotoga maritima. Communications biology, Fig. 10. doi:10.1038/s42003-020-01158-y (PMC7414866). Licence: CC BY 4.0; reproduced unchanged.
+- 主图：[PMC8788747 Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8788747/)。海栖热袍菌在 80 °C 和 55 °C 下的荧光显微照片，红色为细胞膜，蓝色和绿色为 DNA。Sahonero-Canavesi DX, et al. (2022). Changes in the Distribution of Membrane Lipids during Growth of Thermotoga maritima at Different Temperatures: Indications for the Potential Mechanism of Biosynthesis of Ether-Bound Diabolic Acid (Membrane-Spanning) Lipids. Applied and environmental microbiology, Fig. 5. doi:10.1128/aem.01763-21 (PMC8788747). Licence: CC BY 4.0; reproduced unchanged.
 
 ---
 
@@ -146,15 +146,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_000230655.2`，记录名为 Therm
   "oz_ott": 1044370,
   "oz_name": "Thermotoga maritima",
   "oz_note": "OneZoom 节点 OTT 1044370（ozid -2864）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "高温环境",
   "hook_title": "高温厌氧发酵细菌；许多基因与古菌基因相似",
-  "documentary_story": "海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+  "documentary_story": "海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。[S1][S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -318,12 +318,23 @@ NCBI Datasets 记录的参考基因组为 `GCF_000230655.2`，记录名为 Therm
       "tier": 1,
       "citation": "Wikidata Q7783261: Thermotoga maritima",
       "url": "https://www.wikidata.org/wiki/Q7783261"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2336/562"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Sahonero-Canavesi DX, et al. (2022). Changes in the Distribution of Membrane Lipids during Growth of Thermotoga maritima at Different Temperatures: Indications for the Potential Mechanism of Biosynthesis of Ether-Bound Diabolic Acid (Membrane-Spanning) Lipids. Applied and environmental microbiology.",
+      "url": "https://doi.org/10.1128/aem.01763-21"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
-    "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228949/iucnRedListCategory）。",
-    "本种实拍照片尚未找到可核实的文件。[待确认] 本页上方使用已核验的论文代谢模型图。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]",
+    "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228949/iucnRedListCategory）。"
   ]
 }
 ```

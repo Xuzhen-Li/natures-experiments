@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
-> Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。
+> Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -51,7 +51,7 @@ Keymer 等（2017）在百脉根与丛枝菌根的共生体系中发现，宿主
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。
+OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]
 
 ---
 
@@ -98,7 +98,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizo
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7764042/iucnRedListCategory）。
 
 ---
@@ -112,7 +112,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizo
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 588596 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/588596/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/588596/dataset_report) | 来源 | GCF_026210795.1，146,773,001 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 7764042 [https://www.gbif.org/species/7764042](https://www.gbif.org/species/7764042) | 来源 | OTT 403130；GBIF ACCEPTED |
 | `S5` | `1` | Keymer A, Pimprikar P, Wewer V, et al. (2017). Lipid transfer from plants to arbuscular mycorrhiza fungi. eLife. [https://doi.org/10.7554/elife.29107](https://doi.org/10.7554/elife.29107) | 来源 | 补充研究 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/588596/4837](https://timetree.org/pairwise/588596/4837) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/588596/4837](https://timetree.org/pairwise/588596/4837) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -149,15 +149,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizo
   "oz_ott": 403130,
   "oz_name": "Rhizophagus irregularis",
   "oz_note": "OneZoom 节点 OTT 403130（ozid -548490）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "土壤和植物根系",
   "hook_title": "丛枝菌根真菌；多核菌丝，依赖植物宿主生活",
-  "documentary_story": "Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+  "documentary_story": "Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -319,10 +319,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizo
       "tier": 1,
       "citation": "Keymer A, Pimprikar P, Wewer V, et al. (2017). Lipid transfer from plants to arbuscular mycorrhiza fungi. eLife.",
       "url": "https://doi.org/10.7554/elife.29107"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/588596/4837"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7764042/iucnRedListCategory）。"
   ]
 }

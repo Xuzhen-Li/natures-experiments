@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> 詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。
+> 詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Cha 等（2024）用超分辨率显微镜观察到，该种的 γ-前折叠素�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。
+OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]
 
 ---
 
@@ -88,7 +88,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
 
 ### 2. 已阐明的核心分子机制
 
-利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]
+遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000159/iucnRedListCategory）。
 
 ---
@@ -111,7 +111,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
 | `S4` | `1` | OneZoom 生命树与 GBIF 1000159 [https://www.gbif.org/species/1000159](https://www.gbif.org/species/1000159) | 来源 | OTT 44033；GBIF ACCEPTED |
 | `S5` | `1` | Cha HJ, He C, Glover DJ, Xu K, Clark DS (2024). STORM Super-Resolution Visualization of Self-Assembled γPFD Chaperone Ultrastructures in Methanocaldococcus jannaschii. Nano letters. [https://doi.org/10.1021/acs.nanolett.4c01043](https://doi.org/10.1021/acs.nanolett.4c01043) | 来源 | 补充研究 |
 | `S6` | `1` | Wikidata Q6823580: Methanocaldococcus jannaschii [https://www.wikidata.org/wiki/Q6823580](https://www.wikidata.org/wiki/Q6823580) | 来源 | 中文名詹氏甲烷球菌 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2190/2261](https://timetree.org/pairwise/2190/2261) | 来源 | 谱系分化估计 |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2190/2261](https://timetree.org/pairwise/2190/2261) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -150,15 +150,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
   "oz_ott": 44033,
   "oz_name": "Methanocaldococcus jannaschii",
   "oz_note": "OneZoom 节点 OTT 44033（ozid -59995）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "深海热液喷口",
   "hook_title": "深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌",
-  "documentary_story": "詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+  "documentary_story": "詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。[S1][S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -183,7 +183,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
       "trait_id": "methanocaldococcus-jannaschii-trait",
       "name_zh": "深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌",
       "name_en": "Methanocaldococcus jannaschii",
-      "description_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+      "description_zh": "遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]",
       "value": null,
       "unit": null,
       "quant_status": "described",
@@ -195,7 +195,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
   ],
   "anatomy_physiology": {
     "anatomy_zh": "来自深海热液喷口的超嗜热自养古菌，通过利用氢气产生甲烷获得能量。[S2]",
-    "physiology_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+    "physiology_zh": "遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]",
     "cost_zh": "本页未核对具体代价。[待确认]",
     "sources": [
       "S1"
@@ -268,7 +268,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
       "mechanism_id": "methanocaldococcus-jannaschii-solved",
       "title_zh": "深海热液喷口中的产甲烷古菌",
       "genes_or_pathways": [],
-      "summary_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+      "summary_zh": "遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]",
       "evidence_type": "published study",
       "doi_or_url": "https://doi.org/10.1126/science.273.5278.1058",
       "source_id": "S1",
@@ -326,10 +326,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
       "tier": 1,
       "citation": "Wikidata Q6823580: Methanocaldococcus jannaschii",
       "url": "https://www.wikidata.org/wiki/Q6823580"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2190/2261"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000159/iucnRedListCategory）。"
   ]
 }

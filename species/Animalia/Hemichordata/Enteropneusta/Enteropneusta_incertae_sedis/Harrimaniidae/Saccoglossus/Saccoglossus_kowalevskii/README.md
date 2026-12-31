@@ -6,7 +6,7 @@
 **遗传学问题标签**：`附肢或角的创新`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。
+> Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,7 +39,7 @@
 
 *Saccoglossus kowalevskii* 是海洋无脊椎动物，属于半索动物门肠鳃纲。半索动物与棘皮动物、脊索动物共同组成后口动物。[S1]
 
-Simakov 等（2015）报道了该种和 *Ptychodera flava* 的草图基因组。半索动物基因组与文昌鱼等其他两侧对称动物有广泛的保守共线性。半索动物还有一个后口动物特有的基因簇，由四个依次排列的转录因子基因组成，其表达与咽鳃裂的发育有关。[S1]
+Simakov 等（2015）报道了该种和 *Ptychodera flava* 的基因组草图。半索动物基因组与文昌鱼等其他两侧对称动物有广泛的保守共线性。半索动物还有一个后口动物特有的基因簇，由四个依次排列的转录因子基因组成，其表达与咽鳃裂的发育有关。[S1]
 
 Darras 等（2018）研究了早期胚胎前后轴的形成。该种 13 个 Wnt 配体中有 11 个在外胚层表达，主要位于后端，而 Wnt 拮抗因子主要分布在前端外胚层。[S2]
 
@@ -49,15 +49,15 @@ Darras 等（2018）研究了早期胚胎前后轴的形成。该种 13 个 Wnt 
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。
+OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-海洋橡子虫。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]
+海洋橡子虫，属于半索动物。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]
 
 ### 2. 已阐明的核心分子机制
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2254481/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 10224 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10224/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10224/dataset_report) | 来源 | GCF_978046115.1，895,420,700 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2254481 [https://www.gbif.org/species/2254481](https://www.gbif.org/species/2254481) | 来源 | OTT 570370；GBIF ACCEPTED |
 | `S5` | `1` | WoRMS: Saccoglossus kowalevskii (Agassiz, 1873), AphiaID 137600 [https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600](https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600) | 来源 | 目级位置 Enteropneusta incertae sedis |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/10224/7668](https://timetree.org/pairwise/10224/7668) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/10224/7668](https://timetree.org/pairwise/10224/7668) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
   "oz_ott": 570370,
   "oz_name": "Saccoglossus kowalevskii",
   "oz_note": "OneZoom 节点 OTT 570370（ozid -829045）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "海洋",
   "hook_title": "半索动物门的橡子虫；用于研究后口动物起源和胚胎体轴",
-  "documentary_story": "Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+  "documentary_story": "Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -191,7 +191,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
     }
   ],
   "anatomy_physiology": {
-    "anatomy_zh": "海洋橡子虫。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]",
+    "anatomy_zh": "海洋橡子虫，属于半索动物。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]",
     "physiology_zh": "早期胚胎中的经典 Wnt 信号抑制前端命运，并促进中轴外胚层命运。[S2]",
     "cost_zh": "本页未核对具体代价。[待确认]",
     "sources": [
@@ -206,12 +206,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
       "status": "measured",
       "value": 895420700,
       "unit": "bp",
-      "note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]",
+      "note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]",
       "source_id": "S3"
     },
     "chromosome_number": 22,
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]",
+    "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10224/dataset_report",
     "sources": [
@@ -321,10 +321,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
       "tier": 1,
       "citation": "WoRMS: Saccoglossus kowalevskii (Agassiz, 1873), AphiaID 137600",
       "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/10224/7668"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2254481/iucnRedListCategory）。"
   ]
 }

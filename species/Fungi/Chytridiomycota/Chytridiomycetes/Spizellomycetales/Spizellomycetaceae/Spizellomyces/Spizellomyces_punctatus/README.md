@@ -6,7 +6,7 @@
 **遗传学问题标签**：`登陆 / 陆生适应`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
-> Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。
+> Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -47,7 +47,7 @@
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。
+OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]
 
 ---
 
@@ -94,7 +94,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spize
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2627404/iucnRedListCategory）。
 
 ---
@@ -145,14 +145,14 @@ NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spize
   "oz_name": "Spizellomyces punctatus",
   "oz_note": "OneZoom 节点 OTT 708156（ozid -546601）。",
   "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "土壤",
   "hook_title": "土壤壶菌；游动孢子能游动，也能依靠肌动蛋白爬行",
-  "documentary_story": "Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+  "documentary_story": "Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。[S1][S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -308,10 +308,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spize
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2627404",
       "url": "https://www.gbif.org/species/2627404"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/109760/4932"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2627404/iucnRedListCategory）。"
   ]
 }
