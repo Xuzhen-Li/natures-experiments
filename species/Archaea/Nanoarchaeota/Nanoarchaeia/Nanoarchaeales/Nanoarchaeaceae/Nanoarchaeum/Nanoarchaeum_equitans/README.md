@@ -33,6 +33,10 @@
 
 *Contact site of N. equitans and Ignicoccus hospitalis. Heimerl T, et al. (2017). A Complex Endomembrane System in the Archaeon Ignicoccus hospitalis Tapped by Nanoarchaeum equitans. Frontiers in microbiology, Fig. 8. doi:10.3389/fmicb.2017.01072 (PMC5468417). Licence: CC BY 4.0; reproduced unchanged.*
 
+![Ignicoccus hospitalis 与骑行纳古菌不同功能类别蛋白质的检出情况](../../../../../../../../figures/verified_20270101_wave14e/PMC3149612.jpg)
+
+Ignicoccus hospitalis 与骑行纳古菌不同功能类别蛋白质的检出情况。Giannone RJ, et al. (2011). Proteomic characterization of cellular and molecular processes that enable the Nanoarchaeum equitans--Ignicoccus hospitalis relationship. PloS one, Fig. 2. [doi:10.1371/journal.pone.0022942](https://doi.org/10.1371/journal.pone.0022942) ([PMC3149612](https://pmc.ncbi.nlm.nih.gov/articles/PMC3149612/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 依赖宿主古菌的极小基因组
@@ -111,10 +115,12 @@ NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoa
 | `S4` | `1` | OneZoom 生命树与 GBIF 10801319 [https://www.gbif.org/species/10801319](https://www.gbif.org/species/10801319) | 来源 | OTT 395935；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q221936: Nanoarchaeum equitans [https://www.wikidata.org/wiki/Q221936](https://www.wikidata.org/wiki/Q221936) | 来源 | 中文名骑行纳古菌 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/160232/2285](https://timetree.org/pairwise/160232/2285) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Giannone RJ, et al. (2011). Proteomic characterization of cellular and molecular processes that enable the Nanoarchaeum equitans--Ignicoccus hospitalis relationship. PloS one. [https://doi.org/10.1371/journal.pone.0022942](https://doi.org/10.1371/journal.pone.0022942) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Urzwerg.jpg](https://commons.wikimedia.org/wiki/File:Urzwerg.jpg)。Nanoarchaeum equitans 影像。作者：Karl O. Stetter，许可协议：公有领域。原图为 220×184 像素。
+- 论文配图：Giannone RJ, et al. (2011). [Proteomic characterization of cellular and molecular processes that enable the Nanoarchaeum equitans--Ignicoccus hospitalis relationship](https://doi.org/10.1371/journal.pone.0022942), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -329,6 +335,12 @@ NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoa
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/160232/2285"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Giannone RJ, et al. (2011). Proteomic characterization of cellular and molecular processes that enable the Nanoarchaeum equitans--Ignicoccus hospitalis relationship. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0022942"
     }
   ],
   "pending_notes": [

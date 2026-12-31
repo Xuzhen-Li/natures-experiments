@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:41:52Z",
+  "generated_at": "2026-12-31T21:43:28Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 151,
   "species": [
@@ -16069,6 +16069,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 4984851",
           "url": "https://www.gbif.org/species/4984851"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Linneman J, et al. (2014). Latitudinal variation of a defensive symbiosis in the Bugula neritina (Bryozoa) sibling species complex. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0108783"
         }
       ],
       "pending_notes": [
@@ -21260,6 +21266,12 @@
           "tier": 1,
           "citation": "OneZoom public API and GBIF Backbone usageKey 2255380.",
           "url": "https://www.gbif.org/species/2255380"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Mayorova TD, et al. (2018). Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0190905"
         }
       ],
       "pending_notes": [
@@ -22024,6 +22036,12 @@
           "tier": 1,
           "citation": "OneZoom public API (leaf 809257, OTT 707499) and GBIF Backbone usageKey 2245332.",
           "url": "https://www.gbif.org/species/2245332"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0001031"
         }
       ],
       "pending_notes": [
@@ -23195,6 +23213,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 1000309",
           "url": "https://www.gbif.org/species/1000309"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Foster K, et al. (2020). Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity. Nucleic acids research.",
+          "url": "https://doi.org/10.1093/nar/gkaa176"
         }
       ],
       "pending_notes": [
@@ -23421,6 +23445,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/160232/2285"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Giannone RJ, et al. (2011). Proteomic characterization of cellular and molecular processes that enable the Nanoarchaeum equitans--Ignicoccus hospitalis relationship. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0022942"
         }
       ],
       "pending_notes": [
@@ -33099,6 +33129,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2689592",
           "url": "https://www.gbif.org/species/2689592"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Szövényi P, et al. (2015). Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts. BMC plant biology.",
+          "url": "https://doi.org/10.1186/s12870-015-0481-x"
         }
       ],
       "pending_notes": [

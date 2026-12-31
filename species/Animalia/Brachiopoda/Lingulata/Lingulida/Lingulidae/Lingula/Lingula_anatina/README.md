@@ -33,6 +33,10 @@
 
 *Deuterostomic development of the brachiopod, L. anatina, and its close relationship to molluscs. Luo YJ, et al. (2015). The Lingula genome provides insights into brachiopod evolution and the origin of phosphate biomineralization. Nature communications, Fig. 1. doi:10.1038/ncomms9301 (PMC4595640). Licence: CC BY 4.0; reproduced unchanged.*
 
+![鸭嘴海豆芽触手冠的组织结构](../../../../../../../../figures/verified_20270101_wave14e/PMC4406759.jpg)
+
+鸭嘴海豆芽触手冠的组织结构。Temereva EN, et al. (2015). Modern Data on the Innervation of the Lophophore in Lingula anatina (Brachiopoda) Support the Monophyly of the Lophophorates. PloS one, Fig. 1. [doi:10.1371/journal.pone.0123040](https://doi.org/10.1371/journal.pone.0123040) ([PMC4406759](https://pmc.ncbi.nlm.nih.gov/articles/PMC4406759/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S2]
+
 ---
 
 ## 自然志 · 磷酸钙外壳与触手冠
@@ -115,6 +119,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_051362555.1`，记录名为 Lingu
 ### 图片版权与署名
 
 - 主图：[File:LingulaanatinaAA.JPG](https://commons.wikimedia.org/wiki/File:LingulaanatinaAA.JPG)。澳大利亚斯特拉德布鲁克岛的 Lingula anatina。作者：Wilson44691，许可协议：公有领域。
+- 论文配图：Temereva EN, et al. (2015). [Modern Data on the Innervation of the Lophophore in Lingula anatina (Brachiopoda) Support the Monophyly of the Lophophorates](https://doi.org/10.1371/journal.pone.0123040), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

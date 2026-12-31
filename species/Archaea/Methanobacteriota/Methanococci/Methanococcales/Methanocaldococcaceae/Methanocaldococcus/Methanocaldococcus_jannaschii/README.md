@@ -33,6 +33,10 @@
 
 *3D-STORM of γPFD in M. jannaschii. Cha HJ, et al. (2024). STORM Super-Resolution Visualization of Self-Assembled γPFD Chaperone Ultrastructures in Methanocaldococcus jannaschii. Nano letters, Fig. 3. doi:10.1021/acs.nanolett.4c01043 (PMC11117396). Licence: CC BY 4.0; reproduced unchanged.*
 
+![以 hmgA 为选择标记删除詹氏甲烷球菌染色体基因的方法](../../../../../../../../figures/verified_20270101_wave14e/PMC6616113.jpg)
+
+以 hmgA 为选择标记删除詹氏甲烷球菌染色体基因的方法。Susanti D, et al. (2019). A Genetic System for Methanocaldococcus jannaschii: An Evolutionary Deeply Rooted Hyperthermophilic Methanarchaeon. Frontiers in microbiology, Fig. 2. [doi:10.3389/fmicb.2019.01256](https://doi.org/10.3389/fmicb.2019.01256) ([PMC6616113](https://pmc.ncbi.nlm.nih.gov/articles/PMC6616113/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S2]
+
 ---
 
 ## 自然志 · 深海热液喷口中的产甲烷古菌
@@ -116,6 +120,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091665.1`，记录名为 Metha
 ### 图片版权与署名
 
 - 主图：[File:Ansa.202100042-Fig2-PDF-big.png](https://commons.wikimedia.org/wiki/File:Ansa.202100042-Fig2-PDF-big.png)。四种产甲烷古菌的光学显微照片，其中 (d) 为 Methanocaldococcus jannaschii。作者：Nanako Kanno, Shingo Kato, Takashi Itoh, Moriya Ohkuma, Shinsuke Shigeto，许可协议：CC BY 4.0。
+- 论文配图：Susanti D, et al. (2019). [A Genetic System for Methanocaldococcus jannaschii: An Evolutionary Deeply Rooted Hyperthermophilic Methanarchaeon](https://doi.org/10.3389/fmicb.2019.01256), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

@@ -33,6 +33,10 @@
 
 *The synapse and its core submodules.* Wong E, Mölter J, Anggono V et al. (2019). Co-expression of synaptic genes in the sponge Amphimedon queenslandica uncovers ancient neural submodules. Scientific Reports 9, Fig. 1. [doi:10.1038/s41598-019-51282-x](https://doi.org/10.1038/s41598-019-51282-x) (PMC6823388). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![昆士兰海绵的生命周期和胚胎发育](../../../../../../../../figures/verified_20270101_wave14e/PMC2000352.jpg)
+
+昆士兰海绵的生命周期和胚胎发育。Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one, Fig. 1. [doi:10.1371/journal.pone.0001031](https://doi.org/10.1371/journal.pone.0001031) ([PMC2000352](https://pmc.ncbi.nlm.nih.gov/articles/PMC2000352/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 没有神经系统的海绵，以及动物早期的基因工具箱
@@ -118,11 +122,13 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
 | `S2` | `1` | Wong E, Mölter J, Anggono V, et al. (2019), *Scientific Reports*, [doi:10.1038/s41598-019-51282-x](https://doi.org/10.1038/s41598-019-51282-x)（PMC6823388，CC BY） | 同行评议论文 | 突触亚模块基因在领细胞和变态期间共表达 |
 | `S3` | `1` | [NCBI Datasets v2 Genome API（TaxID 400682）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/400682/dataset_report) | 基因组数据库 | 参考组装 `GCF_000090795.2`（v1.1，Scaffold，`164,242,647 bp`，`25,955` 个基因，PRJNA39517） |
 | `S4` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `2245332`](https://www.gbif.org/species/2245332) | 分类与系统树数据库 | OTT `707499`（leaf `809257`）；GBIF 分类路径 Animalia > Porifera > Demospongiae > Haplosclerida > Niphatidae |
+| `S5` | `1` | Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one. [https://doi.org/10.1371/journal.pone.0001031](https://doi.org/10.1371/journal.pone.0001031) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Amphimedon queenslandica adult.png](https://commons.wikimedia.org/wiki/File:Amphimedon_queenslandica_adult.png)，作者：Maja Adamska、Sandie M. Degnan、Kathryn M. Green、Marcin Adamski、Alina Craigie、Claire Larroux、Bernard M. Degnan，许可协议：[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)。
 - 论文配图：Wong 等（2019）Scientific Reports Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 论文配图：Adamska M, et al. (2007). [Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning](https://doi.org/10.1371/journal.pone.0001031), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -340,6 +346,12 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
       "tier": 1,
       "citation": "OneZoom public API (leaf 809257, OTT 707499) and GBIF Backbone usageKey 2245332.",
       "url": "https://www.gbif.org/species/2245332"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Adamska M, et al. (2007). Wnt and TGF-beta expression in the sponge Amphimedon queenslandica and the origin of metazoan embryonic patterning. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0001031"
     }
   ],
   "pending_notes": [

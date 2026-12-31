@@ -33,6 +33,10 @@
 
 *Whole colony and zooids of Bugula neritina. Rayko M, Komissarov A, Kwan JC, et al. (2020). Draft genome of Bugula neritina, a colonial animal packing powerful symbionts and potential medicines. Scientific Data, Fig. 1. doi:10.1038/s41597-020-00684-y (PMC7576161). Licence: CC BY 4.0; reproduced unchanged.*
 
+![共同采集到的 N 型和 S 型多室草苔虫群体；蓝箭头为 N 型，红箭头为 S 型](../../../../../../../../figures/verified_20270101_wave14e/PMC4183541.jpg)
+
+共同采集到的 N 型和 S 型多室草苔虫群体；蓝箭头为 N 型，红箭头为 S 型。Linneman J, et al. (2014). Latitudinal variation of a defensive symbiosis in the Bugula neritina (Bryozoa) sibling species complex. PloS one, Fig. 1. [doi:10.1371/journal.pone.0108783](https://doi.org/10.1371/journal.pone.0108783) ([PMC4183541](https://pmc.ncbi.nlm.nih.gov/articles/PMC4183541/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 共生细菌合成的幼虫防御物质
@@ -110,10 +114,12 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
 | `S2` | `1` | Rayko M, Komissarov A, Kwan JC, et al. (2020). Draft genome of Bugula neritina, a colonial animal packing powerful symbionts and potential medicines. Scientific Data. [https://doi.org/10.1038/s41597-020-00684-y](https://doi.org/10.1038/s41597-020-00684-y) | 来源 | 苔藓动物门草稿基因组；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 10212 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10212/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10212/dataset_report) | 来源 | GCA_964035545.1，215,994,306 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 4984851 [https://www.gbif.org/species/4984851](https://www.gbif.org/species/4984851) | 来源 | OTT 100737；GBIF 接受名 |
+| `S5` | `1` | Linneman J, et al. (2014). Latitudinal variation of a defensive symbiosis in the Bugula neritina (Bryozoa) sibling species complex. PloS one. [https://doi.org/10.1371/journal.pone.0108783](https://doi.org/10.1371/journal.pone.0108783) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Bugula_neritina_(YPM_IZ_088150).jpeg](https://commons.wikimedia.org/wiki/File:Bugula_neritina_(YPM_IZ_088150).jpeg)。耶鲁皮博迪博物馆保存标本玻片，鉴定为 Bugula neritina。这是保存标本，不是活体照片。摄影：Alison M. Fortunato，许可协议：CC0。
+- 论文配图：Linneman J, et al. (2014). [Latitudinal variation of a defensive symbiosis in the Bugula neritina (Bryozoa) sibling species complex](https://doi.org/10.1371/journal.pone.0108783), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -313,6 +319,12 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 4984851",
       "url": "https://www.gbif.org/species/4984851"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Linneman J, et al. (2014). Latitudinal variation of a defensive symbiosis in the Bugula neritina (Bryozoa) sibling species complex. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0108783"
     }
   ],
   "pending_notes": [

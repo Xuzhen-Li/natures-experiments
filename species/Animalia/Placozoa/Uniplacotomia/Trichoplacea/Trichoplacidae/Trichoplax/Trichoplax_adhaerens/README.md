@@ -33,6 +33,10 @@
 
 丝盘虫分泌细胞中的神经肽样分子表达。Senatore A, et al. (2017). Neuropeptidergic integration of behavior in Trichoplax adhaerens, an animal without synapses. The Journal of experimental biology, Fig. 4. [doi:10.1242/jeb.162396](https://doi.org/10.1242/jeb.162396) ([PMC5612019](https://pmc.ncbi.nlm.nih.gov/articles/PMC5612019/)). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged.
 
+![丝盘虫倾斜时晶体细胞可能被激活的机制](../../../../../../../../figures/verified_20270101_wave14e/PMC5771587.jpg)
+
+丝盘虫倾斜时晶体细胞可能被激活的机制。Mayorova TD, et al. (2018). Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses. PloS one, Fig. 6. [doi:10.1371/journal.pone.0190905](https://doi.org/10.1371/journal.pone.0190905) ([PMC5771587](https://pmc.ncbi.nlm.nih.gov/articles/PMC5771587/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 简单的身体，并不简单的基因组
@@ -112,11 +116,13 @@ graph LR
 | `S2` | `1` | Growth produces coordination trade-offs in Trichoplax adhaerens, an animal lacking a central nervous system (2023). PNAS. [https://doi.org/10.1073/pnas.2206163120](https://doi.org/10.1073/pnas.2206163120) | 来源 | 较大个体的集体运动更无序 |
 | `S3` | `1` | NCBI Datasets v2 genome report for Trichoplax adhaerens (TaxID 10228). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10228/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10228/dataset_report) | 来源 | GCF_000150275.1，105,631,681 bp |
 | `S4` | `1` | OneZoom public API and GBIF Backbone usageKey 2255380. [https://www.gbif.org/species/2255380](https://www.gbif.org/species/2255380) | 来源 | OTT 570365 |
+| `S5` | `1` | Mayorova TD, et al. (2018). Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses. PloS one. [https://doi.org/10.1371/journal.pone.0190905](https://doi.org/10.1371/journal.pone.0190905) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg](https://commons.wikimedia.org/wiki/File:EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg)。Trichoplax adhaerens 的历史插图，不是现代活体照片。依据 F. E. Schultze 1891 年的图。许可协议：公有领域。
 - 论文配图：Senatore A, et al. (2017). [Neuropeptidergic integration of behavior in Trichoplax adhaerens, an animal without synapses](https://doi.org/10.1242/jeb.162396), Fig. 4. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
+- 论文配图：Mayorova TD, et al. (2018). [Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses](https://doi.org/10.1371/journal.pone.0190905), Fig. 6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -326,6 +332,12 @@ graph LR
       "tier": 1,
       "citation": "OneZoom public API and GBIF Backbone usageKey 2255380.",
       "url": "https://www.gbif.org/species/2255380"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Mayorova TD, et al. (2018). Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0190905"
     }
   ],
   "pending_notes": [

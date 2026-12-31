@@ -33,13 +33,17 @@
 
 *Genome overview of Anthoceros agrestis. Li FW, Nishiyama T, Waller M, et al. (2020). Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants, Fig. 1. doi:10.1038/s41477-020-0618-2 (PMC8075897). Licence: CC BY 4.0; reproduced unchanged.*
 
+![角苔 Anthoceros agrestis 的生命周期](../../../../../../../../figures/verified_20270101_wave14e/PMC4393856.jpg)
+
+角苔 Anthoceros agrestis 的生命周期。Szövényi P, et al. (2015). Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts. BMC plant biology, Fig. 1. [doi:10.1186/s12870-015-0481-x](https://doi.org/10.1186/s12870-015-0481-x) ([PMC4393856](https://pmc.ncbi.nlm.nih.gov/articles/PMC4393856/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 角苔基因组，以及陆生植物的起源
 
 角苔（*Anthoceros agrestis*）属于角苔类。Li 等（2020）写道，角苔是苔藓植物的一支，在 4 亿多年前与其他现生陆生植物分开。它有独特的生物学特征，包括独特的孢子体结构、蓝细菌共生，以及基于蛋白核的碳浓缩机制。[S1]
 
-该研究提供了三个高质量的角苔基因组。系统基因组分析以较高支持把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少富含重复序列的着丝粒，也没有全基因组加倍，转录因子 repertoire 有限。[S1]
+该研究提供了三个高质量的角苔基因组。系统基因组分析以较高支持把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少富含重复序列的着丝粒，也没有全基因组加倍，转录因子种类有限。[S1]
 
 若干参与被子植物分生组织和气孔功能的基因在角苔中保守，并在孢子体发育期间上调。作者认为，这提示在遗传水平上可能存在同源。研究还鉴定了可能参与蓝细菌共生的候选基因，并发现衣藻碳浓缩机制基因 LCIB 的同源基因。[S1]
 
@@ -107,10 +111,12 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
 | `S1` | `1` | Li FW, Nishiyama T, Waller M, et al. (2020). Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants. [https://doi.org/10.1038/s41477-020-0618-2](https://doi.org/10.1038/s41477-020-0618-2) | 来源 | 三个角苔基因组；角苔是苔类加藓类的姐妹群；CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 41834 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report) | 来源 | 本轮未返回组装记录 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2689592 [https://www.gbif.org/species/2689592](https://www.gbif.org/species/2689592) | 来源 | OTT 199300 |
+| `S5` | `1` | Szövényi P, et al. (2015). Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts. BMC plant biology. [https://doi.org/10.1186/s12870-015-0481-x](https://doi.org/10.1186/s12870-015-0481-x) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Anthoceros_agrestis_(a,_150910-484827)_6274.JPG](https://commons.wikimedia.org/wiki/File:Anthoceros_agrestis_(a,_150910-484827)_6274.JPG)。角苔（Anthoceros agrestis）。摄影：HermannSchachner，许可协议：CC0。
+- 论文配图：Szövényi P, et al. (2015). [Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts](https://doi.org/10.1186/s12870-015-0481-x), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -301,6 +307,12 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2689592",
       "url": "https://www.gbif.org/species/2689592"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Szövényi P, et al. (2015). Establishment of Anthoceros agrestis as a model species for studying the biology of hornworts. BMC plant biology.",
+      "url": "https://doi.org/10.1186/s12870-015-0481-x"
     }
   ],
   "pending_notes": [
