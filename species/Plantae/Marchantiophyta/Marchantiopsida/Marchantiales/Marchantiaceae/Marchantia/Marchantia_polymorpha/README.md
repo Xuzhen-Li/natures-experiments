@@ -37,6 +37,10 @@
 
 地钱的生活史。Schmid MW, et al. (2018). Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha. Genome biology, Fig. 1. [doi:10.1186/s13059-017-1383-z](https://doi.org/10.1186/s13059-017-1383-z) ([PMC5784723](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784723/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
 
+![地钱（Marchantia polymorpha）的胞芽杯和 MpGMFR 的作用。](../../../../../../../../figures/schematics_20261231/marchantia_gemma_cup_v2.png)
+
+*地钱（Marchantia polymorpha）的胞芽杯和 MpGMFR 的作用。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 遗传冗余较低的苔类，以及胞芽杯里的无性繁殖
@@ -134,6 +138,7 @@ MpGMFR 怎么把诱导强度转成胞芽或胞芽杯，也还得靠更细的时�
 - 主图：[File:Brunnenlebermoos Marchantia polymorpha 1.jpg](https://commons.wikimedia.org/wiki/File:Brunnenlebermoos_Marchantia_polymorpha_1.jpg)，摄影：Holger Krisp，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 论文配图：Takahashi 等（2026）Current Biology Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
 - 论文配图：Schmid MW, et al. (2018). [Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha](https://doi.org/10.1186/s13059-017-1383-z), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `marchantia_gemma_cup_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

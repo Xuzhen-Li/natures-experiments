@@ -33,6 +33,10 @@
 
 *The valve silica morphology of the six dAnk knockout strains.* Aram L, Varsano N, Brontvein O et al. (2026). The morphogenetic activity of dAnk genes in the diatom Thalassiosira pseudonana is sensitive to Si availability. Communications Biology, Fig. 1. [doi:10.1038/s42003-026-10583-4](https://doi.org/10.1038/s42003-026-10583-4) (PMC13652820). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![假微型海链藻（Thalassiosira pseudonana）的硅质壳瓣和硅酸转运。](../../../../../../../../figures/schematics_20261231/thalassiosira_silica_valve_v2.png)
+
+*假微型海链藻（Thalassiosira pseudonana）的硅质壳瓣和硅酸转运。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 硅质细胞壁，以及二次内共生得来的质体
@@ -128,6 +132,7 @@ dAnk 蛋白怎么把硅供应的波动转成壳面孔纹的变化，还得把基
 
 - 主图：[File:Thalassiosira pseudonana.png](https://commons.wikimedia.org/wiki/File:Thalassiosira_pseudonana.png)，作者：Philip Gröger、Nicole Poulsen、Jennifer Klemm、Nils Kröger 与 Michael Schlierf，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 论文配图：Aram 等（2026）Communications Biology Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 示意图：本库原创示意图 `thalassiosira_silica_valve_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
