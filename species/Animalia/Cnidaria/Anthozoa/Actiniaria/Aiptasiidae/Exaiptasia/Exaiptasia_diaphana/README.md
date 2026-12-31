@@ -6,7 +6,7 @@
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
-> 透明艾普塔海葵是研究珊瑚共生的实验室模型。2015 年的基因组论文写道，珊瑚礁依赖刺胞动物宿主与细胞内光合甲藻的功能性共生，而这种海葵便于在实验室研究这些机制。
+> 想摸清珊瑚共生的底细，透明艾普塔海葵算顺手的替身。2015 年那篇基因组论文说，珊瑚礁全靠刺胞动物宿主跟胞内光合甲藻搭伙，真拿珊瑚做实验太折腾，这种海葵好上手得多。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Exaiptasia` |
 | 种 Species | `Exaiptasia diaphana` |
 
-> **分类路径**：`Animalia > Cnidaria > Anthozoa > Actiniaria > Aiptasiidae > Exaiptasia > Exaiptasia diaphana`（OneZoom 节点 OTT `135923`）。GBIF 接受名为 Exaiptasia diaphana，usageKey 10638056。Aiptasia pallida 和 Exaiptasia pallida 被记为异名。OneZoom 可定位节点 OTT 135923 的名称是 Exaiptasia pallida。本页目录按接受名 Exaiptasia diaphana 存放。
+> **分类路径**：`Animalia > Cnidaria > Anthozoa > Actiniaria > Aiptasiidae > Exaiptasia > Exaiptasia diaphana`（OneZoom 节点 OTT `135923`）。GBIF 认的接受名是 Exaiptasia diaphana，usageKey 10638056，Aiptasia pallida 和 Exaiptasia pallida 都算异名；OneZoom 节点 OTT 135923 挂的还是 Exaiptasia pallida，这页目录按接受名存。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Exaiptasia_diaphana_-_Cricket_Raspet_-_590748473.jpeg/960px-Exaiptasia_diaphana_-_Cricket_Raspet_-_590748473.jpeg" alt="透明艾普塔海葵 Exaiptasia diaphana" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图出自开放获取论文，走 CC BY 协议，来源和许可压在图底了，原文件没动。
 
 ![透明艾普塔海葵基因组概览](../../../../../../../../figures/verified_20270101_wave5/OA37_exaiptasia_genome.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 珊瑚共生的海葵模型
 
-透明艾普塔海葵在文献中常称为 Aiptasia。Baumgarten 等（2015）写道，最多样的海洋生态系统珊瑚礁，依赖刺胞动物宿主与细胞内光合甲藻之间的功能性共生。这种内共生的分子和细胞机制还不清楚，部分原因是用珊瑚做实验比较困难。[S1]
+透明艾普塔海葵在文献里常叫 Aiptasia。Baumgarten 等（2015）说，珊瑚礁是海里物种最杂的地盘，全靠刺胞动物宿主跟胞内光合甲藻配合；分子和细胞层面怎么搭伙还没摸透，很大一块是因为拿珊瑚做实验太难啃。[S1]
 
-小型海葵 Aiptasia 为研究这些机制提供了便于操作的实验室模型。该研究报道了 Aiptasia 基因组的组装和分析。作者指出，若干特征可能对理解这种内共生的演化和功能很关键，包括可能与共生有关的基因组重排和分类群限制性基因，以及宿主对藻类来源营养的依赖。[S1]
+小个子的 Aiptasia 刚好顶上，成了好养好测的实验室替身。那篇论文拼出它的基因组并做了拆解，挑出几样可能跟共生演化和运转有关的特征：基因组重排、分类群限制性基因，还有宿主对藻类供粮的依赖。[S1]
 
-Dörr 等（2026）报道了菌株 F003 的基因组，并把它称为珊瑚模型海葵。[S2]
+Dörr 等（2026）报出菌株 F003 的基因组，直接管它叫珊瑚模型海葵。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录节点 OTT `135923`，名称是 Exaiptasia pallida，不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树挂了 OTT `135923` 这个节点，名字叫 Exaiptasia pallida，没带年代。物种精确起源时间标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-小型海葵。可作为研究刺胞动物与光合甲藻内共生的实验室模型。[S1]
+个头不大的海葵，能当刺胞动物跟光合甲藻内共生的实验室替身。[S1]
 
-NCBI Datasets 对 Exaiptasia diaphana（TaxID 2652724）的参考基因组记录为 `GCF_001417965.1`，组装级别为 Scaffold，总长 256,132,296 bp，组装名 Aiptasia genome 1.1。[S3]
+NCBI Datasets 给 Exaiptasia diaphana（TaxID 2652724）的参考基因组记录是 `GCF_001417965.1`，Scaffold 级别，全长 256,132,296 bp，组装名 Aiptasia genome 1.1。[S3]
 
 ---
 
@@ -82,20 +82,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对 Exaiptasia diaphana（TaxID 2652724）的参考基因组记录为 `GCF_001417965.1`，组装级别为 Scaffold，总长 256,132,296 bp，组装名 Aiptasia genome 1.1。[S3]
+NCBI Datasets 给 Exaiptasia diaphana（TaxID 2652724）的参考基因组记录是 `GCF_001417965.1`，Scaffold 级别，全长 256,132,296 bp，组装名 Aiptasia genome 1.1。[S3]
 
 ### 2. 已阐明的核心分子机制
 
-Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分析指出基因组重排、分类群限制性基因，以及宿主对藻类来源营养的依赖。
+Aiptasia 拿来当研究珊瑚内共生的实验室模型，2015 年那套基因组分析挑出了基因组重排、分类群限制性基因，还有宿主吃藻类供粮的依赖。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 这些基因组特征怎样决定共生的建立和维持，2015 年论文把它们写成可能相关，而不是已经确定的因果。
+[推测] 这些基因组特征到底怎么拍板共生的建立和维持，2015 年论文只写成可能相关，没当成坐实的因果。
 
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。
-- OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。
+- OneZoom 节点名是 Exaiptasia pallida，跟接受名 Exaiptasia diaphana 的对应按 GBIF 异名走过，后面还得再对一遍。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。
 
 ---
