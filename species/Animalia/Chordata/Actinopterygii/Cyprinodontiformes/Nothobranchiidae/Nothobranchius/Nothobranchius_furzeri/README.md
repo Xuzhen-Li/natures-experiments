@@ -33,6 +33,10 @@
 
 *Survivorship of wild-derived Nothobranchius furzeri lines. Terzibasi E, Valenzano DR, Benedetti M, et al. (2008). Large differences in aging phenotype between strains of the short-lived annual fish Nothobranchius furzeri. PLoS ONE, Fig. 3. doi:10.1371/journal.pone.0003866 (PMC2585814). Licence: CC BY 4.0; reproduced unchanged.*
 
+![绿松石鳉 GRZ 品系雌鱼的染色体核型](../../../../../../../../figures/verified_20270101_wave14t/PMC2688266.jpg)
+
+绿松石鳉 GRZ 品系雌鱼的染色体核型。Reichwald K, et al. (2009). High tandem repeat content in the genome of the short-lived annual fish Nothobranchius furzeri: a new vertebrate model for aging research. Genome biology, Fig. 1. [doi:10.1186/gb-2009-10-2-r16](https://doi.org/10.1186/gb-2009-10-2-r16) ([PMC2688266](https://pmc.ncbi.nlm.nih.gov/articles/PMC2688266/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 很短的寿命，以及品系之间的差异
@@ -112,10 +116,12 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 105023 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105023/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105023/dataset_report) | 来源 | GCF_043380555.1，1,479,182,959 bp，19 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2348706 [https://www.gbif.org/species/2348706](https://www.gbif.org/species/2348706) | 来源 | OTT 513643 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/105023/1143688](https://timetree.org/pairwise/105023/1143688) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Reichwald K, et al. (2009). High tandem repeat content in the genome of the short-lived annual fish Nothobranchius furzeri: a new vertebrate model for aging research. Genome biology. [https://doi.org/10.1186/gb-2009-10-2-r16](https://doi.org/10.1186/gb-2009-10-2-r16) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Nothobranchius_furzeri_GRZ.jpg](https://commons.wikimedia.org/wiki/File:Nothobranchius_furzeri_GRZ.jpg)。雄性 Nothobranchius furzeri GRZ，来自 Gonarezhou 国家公园。摄影：Ugau，许可协议：CC BY-SA 3.0。原图宽 527 像素。
+- 论文配图：Reichwald K, et al. (2009). [High tandem repeat content in the genome of the short-lived annual fish Nothobranchius furzeri: a new vertebrate model for aging research](https://doi.org/10.1186/gb-2009-10-2-r16), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -318,6 +324,12 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/105023/1143688"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Reichwald K, et al. (2009). High tandem repeat content in the genome of the short-lived annual fish Nothobranchius furzeri: a new vertebrate model for aging research. Genome biology.",
+      "url": "https://doi.org/10.1186/gb-2009-10-2-r16"
     }
   ],
   "pending_notes": [

@@ -33,6 +33,10 @@
 
 *Sequential activation of Brachyury target genes in the developing notochord of C. intestinalis. Katikala L, Aihara H, Passamaneck YJ, et al. (2013). Functional Brachyury Binding Sites Establish a Temporal Read-out of Gene Expression in the Ciona Notochord. PLoS Biology, Fig. 1. doi:10.1371/journal.pbio.1001697 (PMC3812116). Licence: CC BY 4.0; reproduced unchanged.*
 
+![玻璃海鞘 A 型（现称 Ciona robusta）第四号染色体上的倒位及 Hi-C 分析结果](../../../../../../../../figures/verified_20270101_wave14t/PMC6836712.jpg)
+
+玻璃海鞘 A 型（现称 Ciona robusta）第四号染色体上的倒位及 Hi-C 分析结果。Satou Y, et al. (2019). A Nearly Complete Genome of Ciona intestinalis Type A (C. robusta) Reveals the Contribution of Inversion to Chromosomal Evolution in the Genus Ciona. Genome biology and evolution, Fig. 2. [doi:10.1093/gbe/evz228](https://doi.org/10.1093/gbe/evz228) ([PMC6836712](https://pmc.ncbi.nlm.nih.gov/articles/PMC6836712/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 脊索动物幼体，以及动物中的纤维素
@@ -114,10 +118,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 7719 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7719/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7719/dataset_report) | 来源 | 参考组装 GCF_018327825.1，140,258,035 bp，14 条染色体 |
 | `S5` | `1` | OneZoom 生命树与 GBIF 2329622 [https://www.gbif.org/species/2329622](https://www.gbif.org/species/2329622) | 来源 | OTT 744224 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7719/51511](https://timetree.org/pairwise/7719/51511) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Satou Y, et al. (2019). A Nearly Complete Genome of Ciona intestinalis Type A (C. robusta) Reveals the Contribution of Inversion to Chromosomal Evolution in the Genus Ciona. Genome biology and evolution. [https://doi.org/10.1093/gbe/evz228](https://doi.org/10.1093/gbe/evz228) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Ciona_intestinalis_(YPM_IZ_082346).jpeg](https://commons.wikimedia.org/wiki/File:Ciona_intestinalis_(YPM_IZ_082346).jpeg)。耶鲁皮博迪博物馆馆藏的玻璃海鞘（Ciona intestinalis）标本，编号 IZ 082346，由 Eric A. Lazo-Wasem 于 2016 年鉴定。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+- 论文配图：Satou Y, et al. (2019). [A Nearly Complete Genome of Ciona intestinalis Type A (C. robusta) Reveals the Contribution of Inversion to Chromosomal Evolution in the Genus Ciona](https://doi.org/10.1093/gbe/evz228), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -326,6 +332,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/7719/51511"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Satou Y, et al. (2019). A Nearly Complete Genome of Ciona intestinalis Type A (C. robusta) Reveals the Contribution of Inversion to Chromosomal Evolution in the Genus Ciona. Genome biology and evolution.",
+      "url": "https://doi.org/10.1093/gbe/evz228"
     }
   ],
   "pending_notes": [

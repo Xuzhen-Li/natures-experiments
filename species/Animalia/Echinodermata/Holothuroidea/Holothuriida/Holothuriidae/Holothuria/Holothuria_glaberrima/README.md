@@ -33,6 +33,10 @@
 
 *Diagram illustrating the intestine composition of normal and regenerating stages in H. glaberrima. Quispe-Parra DJ, Medina-Feliciano JG, Cruz-González S, Ortiz-Zuazaga H, García-Arrarás JE (2021). Transcriptomic analysis of early stages of intestinal regeneration in Holothuria glaberrima. Scientific Reports, Fig. 1. doi:10.1038/s41598-020-79436-2 (PMC7801731). Licence: CC BY 4.0; reproduced unchanged.*
 
+![光滑海参体壁组织的纵切面](../../../../../../../../figures/verified_20270101_wave14t/PMC2176065.jpg)
+
+光滑海参体壁组织的纵切面。San Miguel-Ruiz JE, et al. (2007). Common cellular events occur during wound healing and organ regeneration in the sea cucumber Holothuria glaberrima. BMC developmental biology, Fig. 1. [doi:10.1186/1471-213x-7-115](https://doi.org/10.1186/1471-213x-7-115) ([PMC2176065](https://pmc.ncbi.nlm.nih.gov/articles/PMC2176065/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 肠道再生的早期转录变化
@@ -114,10 +118,12 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 31192 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/31192/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/31192/dataset_report) | 来源 | GCA_009936505.3，1,209,481,808 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2279157 [https://www.gbif.org/species/2279157](https://www.gbif.org/species/2279157) | 来源 | OTT 887212；GBIF 接受名 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/31192/307972](https://timetree.org/pairwise/31192/307972) | 来源 | 谱系分化估计 |
+| `S6` | `1` | San Miguel-Ruiz JE, et al. (2007). Common cellular events occur during wound healing and organ regeneration in the sea cucumber Holothuria glaberrima. BMC developmental biology. [https://doi.org/10.1186/1471-213x-7-115](https://doi.org/10.1186/1471-213x-7-115) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Holothuria_glaberrima_Selenka,_1867.jpg](https://commons.wikimedia.org/wiki/File:Holothuria_glaberrima_Selenka,_1867.jpg)。Holothuria glaberrima Selenka, 1867。文件说明写出了种名。原图 496×152 像素，960 像素缩略图由原图放大。摄影：C. Messing、Stefan Countryman，许可协议：公有领域。
+- 论文配图：San Miguel-Ruiz JE, et al. (2007). [Common cellular events occur during wound healing and organ regeneration in the sea cucumber Holothuria glaberrima](https://doi.org/10.1186/1471-213x-7-115), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -320,6 +326,12 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/31192/307972"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "San Miguel-Ruiz JE, et al. (2007). Common cellular events occur during wound healing and organ regeneration in the sea cucumber Holothuria glaberrima. BMC developmental biology.",
+      "url": "https://doi.org/10.1186/1471-213x-7-115"
     }
   ],
   "pending_notes": [

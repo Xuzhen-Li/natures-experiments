@@ -33,6 +33,10 @@
 
 *Long-term sensitization of the T-SWR. Rosiles T, Nguyen M, Calin-Jageman RJ, Calin-Jageman IE (2026). Transcriptional Changes Fade Prior to Long-Term Memory for Sensitization of the Aplysia Siphon-Withdrawal Reflex. eNeuro, Fig. 1. doi:10.1523/eneuro.0477-25.2026 (PMC13064417). Licence: CC BY 4.0; reproduced unchanged.*
 
+![加州海兔衰老过程中体重、翻身反射和尾部回缩反射的变化](../../../../../../../../figures/verified_20270101_wave14t/PMC4023074.jpg)
+
+加州海兔衰老过程中体重、翻身反射和尾部回缩反射的变化。Kempsell AT, et al. (2014). Behavioral aging is associated with reduced sensory neuron excitability in Aplysia californica. Frontiers in aging neuroscience, Fig. 2. [doi:10.3389/fnagi.2014.00084](https://doi.org/10.3389/fnagi.2014.00084) ([PMC4023074](https://pmc.ncbi.nlm.nih.gov/articles/PMC4023074/)). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 学习与记忆留下的转录变化
@@ -108,10 +112,12 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
 | `S2` | `1` | Orvis J, Albertin CB, Shrestha P, et al. (2022). The evolution of synaptic and cognitive capacity: Insights from the nervous system transcriptome of Aplysia. PNAS. [https://doi.org/10.1073/pnas.2122301119](https://doi.org/10.1073/pnas.2122301119) | 来源 | 学习与记忆模型；神经系统转录组 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6500 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6500/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6500/dataset_report) | 来源 | GCF_000002075.1，927,296,314 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5191261 [https://www.gbif.org/species/5191261](https://www.gbif.org/species/5191261) | 来源 | OTT 51009；GBIF 接受名 |
+| `S5` | `1` | Kempsell AT, et al. (2014). Behavioral aging is associated with reduced sensory neuron excitability in Aplysia californica. Frontiers in aging neuroscience. [https://doi.org/10.3389/fnagi.2014.00084](https://doi.org/10.3389/fnagi.2014.00084) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Aplysia_californica,_dorsal.jpg](https://commons.wikimedia.org/wiki/File:Aplysia_californica,_dorsal.jpg)。Aplysia californica 背面观。摄影：Jerry Kirkhart，许可协议：CC BY 2.0。
+- 论文配图：Kempsell AT, et al. (2014). [Behavioral aging is associated with reduced sensory neuron excitability in Aplysia californica](https://doi.org/10.3389/fnagi.2014.00084), Fig. 2. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
 
 ---
 
@@ -308,6 +314,12 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 5191261",
       "url": "https://www.gbif.org/species/5191261"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Kempsell AT, et al. (2014). Behavioral aging is associated with reduced sensory neuron excitability in Aplysia californica. Frontiers in aging neuroscience.",
+      "url": "https://doi.org/10.3389/fnagi.2014.00084"
     }
   ],
   "pending_notes": [

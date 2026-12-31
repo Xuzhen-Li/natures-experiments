@@ -33,6 +33,10 @@
 
 蚤状溞细胞色素 P450 基因的分类。Baldwin WS, et al. (2009). The cytochrome P450 (CYP) gene superfamily in Daphnia pulex. BMC genomics, Fig. 1. [doi:10.1186/1471-2164-10-169](https://doi.org/10.1186/1471-2164-10-169) ([PMC2678163](https://pmc.ncbi.nlm.nih.gov/articles/PMC2678163/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
 
+![正常条件下和镉暴露后的蚤状溞](../../../../../../../../figures/verified_20270101_wave14t/PMC2234263.jpg)
+
+正常条件下和镉暴露后的蚤状溞。Shaw JR, et al. (2007). Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins. BMC genomics, Fig. 1. [doi:10.1186/1471-2164-8-477](https://doi.org/10.1186/1471-2164-8-477) ([PMC2234263](https://pmc.ncbi.nlm.nih.gov/articles/PMC2234263/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 不大的基因组，很多基因，以及对环境的响应
@@ -111,11 +115,13 @@ graph LR
 | `S2` | `1` | NCBI Datasets v2 genome report for Daphnia pulex (TaxID 6669). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report) | 来源 | GCF_021134715.1，133,181,052 bp，12 条染色体 |
 | `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 2234840. [https://www.gbif.org/species/2234840](https://www.gbif.org/species/2234840) | 来源 | OTT 59086 |
 | `S4` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6669/743457](https://timetree.org/pairwise/6669/743457) | 来源 | 谱系分化估计 |
+| `S5` | `1` | Shaw JR, et al. (2007). Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins. BMC genomics. [https://doi.org/10.1186/1471-2164-8-477](https://doi.org/10.1186/1471-2164-8-477) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Daphnia_pulex_(YPM_IZ_049674).jpeg](https://commons.wikimedia.org/wiki/File:Daphnia_pulex_(YPM_IZ_049674).jpeg)。蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
 - 论文配图：Baldwin WS, et al. (2009). [The cytochrome P450 (CYP) gene superfamily in Daphnia pulex](https://doi.org/10.1186/1471-2164-10-169), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
+- 论文配图：Shaw JR, et al. (2007). [Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins](https://doi.org/10.1186/1471-2164-8-477), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -325,6 +331,12 @@ graph LR
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/6669/743457"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Shaw JR, et al. (2007). Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins. BMC genomics.",
+      "url": "https://doi.org/10.1186/1471-2164-8-477"
     }
   ],
   "pending_notes": [
