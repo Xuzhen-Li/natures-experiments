@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Placozoa > Uniplacotomia > Trichoplacea > Trichoplacidae > Trichoplax > Trichoplax adhaerens`（OneZoom 节点 OTT `570365`）。GBIF Backbone 路径为 Animalia / Placozoa / Uniplacotomia / Trichoplacea / Trichoplacidae。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg/960px-EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg" alt="丝盘虫 Trichoplax adhaerens 历史插图" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Trichoplax_adhaerens_photograph.png/960px-Trichoplax_adhaerens_photograph.png" alt="丝盘虫 Trichoplax adhaerens" width="100%" />
 </p>
-<p align="center"><sub>Trichoplax adhaerens 的历史插图，不是现代活体照片。依据 F. E. Schultze 1891 年的图。许可协议：公有领域。</sub></p>
+<p align="center"><sub>丝盘虫 Trichoplax adhaerens 的照片，个体直径约 0.5 mm。摄影：Bernd Schierwater，许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</sub></p>
 
 ---
 
@@ -104,7 +104,6 @@ graph LR
 
 - TimeTree 的成对查询没有返回 Trichoplax adhaerens 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 - 2023 年论文作者名单本页没逐一核对
-- 主图是历史插图，不是活体照片
 
 ---
 
@@ -120,7 +119,7 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg](https://commons.wikimedia.org/wiki/File:EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg)。Trichoplax adhaerens 的历史插图，不是现代活体照片。依据 F. E. Schultze 1891 年的图。许可协议：公有领域。
+- 主图：[File:Trichoplax adhaerens photograph.png](https://commons.wikimedia.org/wiki/File:Trichoplax_adhaerens_photograph.png)。丝盘虫 Trichoplax adhaerens 的照片，个体直径约 0.5 mm。摄影：Bernd Schierwater，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 论文配图：Senatore A, et al. (2017). [Neuropeptidergic integration of behavior in Trichoplax adhaerens, an animal without synapses](https://doi.org/10.1242/jeb.162396), Fig. 4. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
 - 论文配图：Mayorova TD, et al. (2018). [Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses](https://doi.org/10.1371/journal.pone.0190905), Fig. 6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
@@ -342,8 +341,7 @@ graph LR
   ],
   "pending_notes": [
     "TimeTree 的成对查询没有返回 Trichoplax adhaerens 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。",
-    "2023 年论文作者名单本页未逐一核对",
-    "主图是历史插图，不是活体照片"
+    "2023 年论文作者名单本页未逐一核对"
   ]
 }
 ```
