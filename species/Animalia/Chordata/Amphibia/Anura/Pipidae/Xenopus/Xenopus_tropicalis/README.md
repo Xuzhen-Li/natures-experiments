@@ -118,10 +118,10 @@ graph LR
 
 ### 4. 待核实事项
 
-- 热带爪蟾脾脏是否具有与 *X. laevis* 相同的 XL 细胞 `[待确认]`。
-- 人类 ICA 以 `TLX1` 编码突变为主因的一手证据 `[待确认]`；任务草稿中提及的 *JCI* 2016 文献在本轮真源包中未核到。
-- 本种再生机制作为独立遗传学问题的一手文献 `[待确认]`（标签按任务写入，机制不作外推）。
-- AnAge 数据集中没有 Xenopus tropicalis 的记录，因此没有可引用的最大寿命或世代时间。完整地理分布 [待确认]。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
+- Flowers 等（2026）写明 XL 细胞见于 Xenopus laevis 脾脏 B 细胞滤泡。本页引用的来源没有说明 Xenopus tropicalis 脾脏是否有同样的 XL 细胞。来源：Flowers et al. 2026, Molecular Immunology, doi:10.1016/j.molimm.2025.11.008。
+- Zangen 等（2014，Journal of Clinical Investigation）报道一名同时有严重 46,XY 性发育障碍和无脾的患儿，SF1 R103Q 突变降低了 SF-1 对 TLX1 的反式激活，并据此认为 SF-1 通过激活 TLX1 参与人类脾发育。这不是 TLX1 编码突变本身。Koss 等（2012）报道的是 ICA 家系的 NKX2-5 杂合错义突变。本页没有核到一篇把 TLX1 编码突变写成人类 ICA 主因的文献，草稿中的 JCI 2016 文献也没有核到。来源：Zangen et al. 2014, doi:10.1172/JCI73186；Koss et al. 2012, doi:10.1016/j.devcel.2012.02.009。
+- 本页引用的 Xenopus tropicalis 实验文献是 Griffin 等（2018）关于 RPSA 与脾发育的研究，不是再生机制研究。本页引用的来源中没有把本种再生机制作为独立遗传学问题的一手文献。来源：Griffin et al. 2018, Development, doi:10.1242/dev.166181。
+- AnAge 数据集中没有 Xenopus tropicalis 的记录，因此没有可引用的最大寿命或世代时间。本页引用的来源没有给出完整地理分布。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。
 
 ---

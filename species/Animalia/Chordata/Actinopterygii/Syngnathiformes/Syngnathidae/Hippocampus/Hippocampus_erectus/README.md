@@ -141,14 +141,14 @@ graph LR
 
 ### 4. 待核实事项
 
-- 海马 Tlx1 蛋白自身的残基编号 `[待确认]`（功能实验使用的是斑马鱼位点编号 `A208T`）。
+- Liu 等（2022）把功能实验写成斑马鱼 tlx1 A208T，并说明 A208T 和 A207T 分别对应斑马鱼 tlx1 的核苷酸位点 622 和 619。该文没有另给海马 Tlx1 蛋白自身的残基编号。来源：Liu et al. 2022, Nature Communications, doi:10.1038/s41467-022-35338-7。
 - 原文 Results 与 Methods 各有一处写作 T 被 A 替换，与图注、PCR 及 CRISPR 中的 A→T 方向冲突，两套原文表述均予以保留。
 - 海马活体的演化因果方向尚未定论，原论文明确写为 cannot be resolved。
 - NCBI Datasets 按学名 Hippocampus erectus 查询，当前没有返回基因组组装。论文是否另有组装、何时入库，组装报告本身没有说明。来源：NCBI Datasets genome taxon report。
 - GBIF 记录的纲级字段为空，本地 OneZoom 亦缺少属级与目级节点。
 - sqlite 的 `vern_ott` 表中未收录中文俗名。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
-- Roth 等人 2020 年论文的 Table 1 未包含 *H. erectus*，本种 MHC II 基因座位的逐条清单 `[待确认]`。
+- Roth 等（2020）Table 1 列出的海马是 Hippocampus comes、Hippocampus kuda 和 Hippocampus whitei，没有 Hippocampus erectus。Luo 等（2016）摘要写明 H. erectus 的 MHC IIα 与 IIβ 各 1 个拷贝，但没有给出本种 MHC II 基因座位的逐条清单。来源：Roth et al. 2020, PNAS, doi:10.1073/pnas.1916251117；Luo et al. 2016, Fish & Shellfish Immunology, doi:10.1016/j.fsi.2016.09.057。
 
 ---
 

@@ -129,11 +129,11 @@ graph LR
 
 - GBIF 的科名 `Cyprinidae` 与 NCBI 的科名 `Danionidae` 同时存在，撰写档案时需一并记录。
 - GBIF 记录中的纲级字段为空，而本地 OneZoom 与 NCBI 则分别采用 `Actinopterygii` / `Actinopteri`。
-- Xie 等人 2019 年的论文摘要未提及人类 ICA，相关直接关联 `[待确认]`。
-- 斑马鱼 `nkx2.3` / `nkx2.5` 是否直接调控脾脏发育 `[待确认]`。
+- Xie 等（2019）摘要写明斑马鱼 tlx1 在受精后 52 小时已在脾原基表达，tlx1 突变造成先天无脾。摘要没有提到人类孤立性先天无脾，因此这篇摘要不能用来建立与人类 ICA 的直接关联。来源：Xie et al. 2019, Fish & Shellfish Immunology, doi:10.1016/j.fsi.2019.10.065。
+- 本页引用的斑马鱼实验是 Xie 等（2019）的 tlx1 突变。Koss 等（2012）报道的是人类 ICA 家系的 NKX2-5 突变，不是斑马鱼实验。本页引用的来源没有检验斑马鱼 nkx2.3 或 nkx2.5 是否直接调控脾脏发育。来源：Xie et al. 2019, doi:10.1016/j.fsi.2019.10.065；Koss et al. 2012, doi:10.1016/j.devcel.2012.02.009。
 - Lugo-Villarino 等人 2010 年的论文摘要既未将细胞定位到脾脏，也未描述活体成像。
-- 是否存在专门研究斑马鱼脾脏 cDC 活体成像的论文 `[待确认]`。
-- 真正意义上的哺乳动物式 FDC 是否已在斑马鱼脾脏获得功能确认 `[待确认]`。
+- 本页引用的 Li 等（2018）是尾部造血组织中造血干细胞归巢的活体成像，不是脾脏 cDC 活体成像。本页引用的来源中没有专门做斑马鱼脾脏 cDC 活体成像的论文。来源：Li et al. 2018, Nature, doi:10.1038/s41586-018-0709-7。
+- Legaspi 等（2026）的脾脏单细胞测序对 FDC 相关标志使用的是 suggesting 这一措辞。本页引用的来源没有给出斑马鱼脾脏中哺乳动物式 FDC 的功能确认。来源：Legaspi et al. 2026, Frontiers in Immunology, doi:10.3389/fimmu.2026.1893026。
 - AnAge 记录的最大寿命为 5.5 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Danio_rerio）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---

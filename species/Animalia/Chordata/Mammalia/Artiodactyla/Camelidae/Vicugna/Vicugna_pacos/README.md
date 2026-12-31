@@ -132,11 +132,11 @@ graph LR
 - Hamers-Casterman 等 1993 年研究的原始实验物种为单峰驼 *Camelus dromedarius*，而非羊驼。
 - Achour 等 2008 年论文摘要沿用的种名为 *Lama pacos*，对应 GBIF 现行接受名 *Vicugna pacos*。
 - 当前 NCBI 现行参考基因组为 `VicPac4` / `GCF_048564905.1`（发布于 2025-03-12）。
-- Richardson 等 2019 年文中提及的 `VicPac3.1` 与 NCBI 库中 `VicPac3.2` accession 之间的对应关系仍为 `[待确认]`。
+- Richardson 等（2019）题目和摘要使用的组装名是 VicPac3.1，正文把较早的 VicPac2.0.2 记为 GCA_000164845.3，没有写出 VicPac3.1 的登录号。NCBI 当前把 VicPac3.2 记为 GCA_000164845.5 和 GCF_000164845.4。论文没有说明 VicPac3.1 是否就是 VicPac3.2，因此两个名称不互相替换。来源：Richardson et al. 2019, Frontiers in Genetics, doi:10.3389/fgene.2019.00586；NCBI Datasets genome taxon report。
 - 羊驼、大羊驼、单峰驼与双峰驼在本地 `iucn` 表中均无记录。
 - 本地生命树库中不含 `Artiodactyla` 节点，最邻近的具名目级节点为 `Cetartiodactyla`（OTT `622916`，age `54.628458`）。
-- 关于 Caplacizumab「首个 FDA/EMA 纳米抗体药物」的说法，Kaplon 与 Reichert（2019）仅注明其列入 2018 年 EU 或 US 首次批准名单，Poullin 等（2019）则记载其在 EU 与 US 获批且 FDA 于 2019 年批准；EMA 的确切批准日期需核对原文，暂记 `[待确认]`。
-- 「跨 4.5 亿年」这一具体数字未见于上述文献摘要，仍属 `[待确认]`。
+- Kaplon 与 Reichert（2019）把 caplacizumab 列入 2018 年在 EU 或 US 首次批准的抗体名单，摘要没有写纳米抗体。Poullin 等（2019）摘要写明靶向 vWF 的纳米抗体 caplacizumab 已在 EU 与 US 获批。这两篇摘要都没有给出 EMA 的确切批准日期。来源：Kaplon & Reichert 2019, doi:10.1080/19420862.2018.1556465；Poullin et al. 2019, doi:10.1358/dot.2019.55.6.2989843。
+- 本页引用的骆驼科重链抗体文献和护士鲨 NAR 文献的摘要都没有出现「跨 4.5 亿年」这一数字。本页不采用这个数字。
 - AnAge 记录的最大寿命为 25.8 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Vicugna_pacos）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---

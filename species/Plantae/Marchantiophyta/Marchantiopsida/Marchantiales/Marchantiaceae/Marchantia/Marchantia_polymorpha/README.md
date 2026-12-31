@@ -108,7 +108,7 @@ MpGMFR 怎么把诱导强度转成胞芽或胞芽杯，也还得靠更细的时�
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2688570/iucnRedListCategory）。
 - 两套记录都保留：2017 年基因组论文的组装，与 NCBI `GCA_037833965.1`（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Marchantia polymorpha 与 Marchantia inflexa 的最近共同祖先中位分化时间为 131 MYA，区间 79.8 - 181.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3197/71450）。
-- 油体特化代谢物的分子机制这页没展开 `[待确认]`。
+- 本页引用的地钱来源是基因组和胞芽形成，没有展开油体特化代谢物的分子机制。来源：Bowman et al. 2017, doi:10.1016/j.cell.2017.09.030；Takahashi et al. 2026, doi:10.1016/j.cub.2026.03.083。
 
 ---
 

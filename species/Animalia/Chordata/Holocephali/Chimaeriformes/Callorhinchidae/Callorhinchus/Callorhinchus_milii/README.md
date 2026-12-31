@@ -106,11 +106,11 @@ graph LR
 
 ### 4. 待核实事项
 
-- 象鲨 `RAG`/`Ig`/`TCR` 与人类同源骨架的逐项核验仍有待完成，本轮查阅的摘要尚未给出这些基因的逐字结论 `[待确认]`。
-- 象鲨脾脏中是否存在经过专职鉴定的 DC 或 FDC 群体 `[待确认]`。
-- 2022 至 2026 年间是否发表过针对本种脾脏或辅助 T 细胞的专题一手论文 `[待确认]`。
+- Venkatesh 等（2014）摘要写明象鲨缺少经典 CD4 共受体以及多数相关辅助模块，但仍有多态 MHC II。摘要没有给出 RAG、Ig 或 TCR 与人类同源骨架的逐项结论。本轮取得的该文正文中，RAG 只出现在一篇参考文献的标题里。来源：Venkatesh et al. 2014, Nature, doi:10.1038/nature12826。
+- 本页引用的象鲨来源包括基因组、软骨鱼 CD4 T 细胞亚群和六组织 cDNA，没有经过专职鉴定的脾脏 DC 或 FDC 群体。来源：本页来源表 S1–S3。
+- 本页来源表没有列入 2022 至 2026 年针对象鲨脾脏或辅助 T 细胞的专题一手论文。这只说明本页没有引用这样的论文，不表示这类论文一定不存在。
 - NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数。NCBI 组装报告不说明污染警告对免疫基因注释完整性的具体影响，本页没有另找到给出这一影响的来源。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。
-- AnAge 记录的最大寿命为 6 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Callorhinchus_milii）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。完整地理分布 [待确认]。
+- AnAge 记录的最大寿命为 6 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Callorhinchus_milii）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。本页引用的来源没有给出完整地理分布。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 NCBI 参考组装 GCF_018977255.1 级别为 Scaffold，总长 991,519,186 bp，组装报告没有列出染色体数，也不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/）。
 
 ---

@@ -145,8 +145,8 @@ flowchart LR
 ### 待确认事项
 
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Giraffa camelopardalis 与 Giraffa tippelskirchi 的最近共同祖先中位分化时间为 1.16 MYA，区间 0.9 - 1.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9894/439328）。
-- AnAge 记录的最大寿命为 39.5 年（样本来源：captivity；数据质量：high）。AnAge 不提供世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis）。原测血压绝对值（mmHg）、静息心率与具体睡眠小时数 [待确认]。
-- CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 分类学上「四种说」与现行单种亚种体系的对应关系，以及鸵鸟高血压机制与霍加狓有毒食谱的重叠度 [待确认]。
+- AnAge 记录的最大寿命为 39.5 年（样本来源：captivity；数据质量：high）。AnAge 不提供世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Giraffa_camelopardalis）。本页引用的来源没有给出原测血压绝对值（mmHg）、静息心率与具体睡眠小时数。
+- CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 本页引用的来源没有给出分类学上「四种说」与现行单种亚种体系的对应关系，也没有给出鸵鸟高血压机制与霍加狓有毒食谱的重叠度。
 
 ---
 

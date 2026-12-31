@@ -105,7 +105,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000090795.2`（`v1.1`），Scaffo
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2245332/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 实验室遗传操作工具 `[待确认]`。
+- 本页引用的 Amphimedon queenslandica 来源是基因组和领细胞基因表达，没有描述实验室遗传操作工具。来源：Srivastava et al. 2010, doi:10.1038/nature09201；Wong et al. 2019, doi:10.1038/s41598-019-51282-x。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amphimedon queenslandica 与 Amphimedon compressa 的最近共同祖先中位分化时间为 529 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/400682/178514）。
 
 ---

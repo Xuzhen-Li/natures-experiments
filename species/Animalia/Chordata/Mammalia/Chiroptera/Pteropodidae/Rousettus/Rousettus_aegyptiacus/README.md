@@ -141,9 +141,9 @@ graph LR
 - Xie 等（2018）关于 STING `S358` 的功能实验未包含 *Rousettus*。
 - NCBI Datasets 同时返回两条 `reference genome`：2025 年的 `GCA_014176215.2` 与 2020 年的 `GCF_014176215.1`。
 - Pavlovich 等（2018）全文写明该文报道的 Raegyp2.0 组装登录号是 GenBank GCA_001466805.2 和 RefSeq GCF_001466805.2。这与当前组装 GCA_014176215.2（mRouAeg1.pri）不是同一个登录号。来源：Pavlovich et al. 2018, Cell, doi:10.1016/j.cell.2018.03.070。
-- 埃及果蝠自身的 NLRP3 与 STING `S358` 特征是否与姐妹属相同 `[待确认]`。
+- Ahn 等（2019）的 NLRP3 实验物种是 Pteropus alecto，并兼及 Myotis davidii，全文没有 Rousettus。Xie 等（2018）的 STING S358 功能实验物种是 Myotis davidii、Pteropus alecto 和 Rhinolophus sinicus，全文没有 Rousettus。因此这两篇不能说明埃及果蝠自身的 NLRP3 与 STING S358 特征是否与这些物种相同。来源：Ahn et al. 2019, doi:10.1038/s41564-019-0371-3；Xie et al. 2018, doi:10.1016/j.chom.2018.01.006。
 - 本地生命树库中不含 `Rousettus` 属节点，目节点名称写作 `CHIROPTERA`。
-- *Myotis davidii* 的 OTT 编号与 IUCN 状态尚未单独核查，暂记 `[待确认]`。
+- GBIF 将 Myotis davidii 记为接受名，IUCN 红色名录类别为 Least Concern（LC）。本轮没有核到该种的 OTT 编号。来源：GBIF（https://api.gbif.org/v1/species/4266349/iucnRedListCategory）。
 - AnAge 记录的最大寿命为 22.9 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Rousettus_aegyptiacus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---

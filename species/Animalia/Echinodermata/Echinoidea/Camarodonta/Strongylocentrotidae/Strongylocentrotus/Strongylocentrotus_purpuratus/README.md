@@ -113,10 +113,10 @@ graph LR
 
 ### 4. 待核实事项
 
-- Rast 2006 的 `203 NLR` 与 `218 SRCR` 精确计数 `[待确认]`。
+- Rast 等（2006）摘要写的是 222 个 Toll 样受体、超过 200 个 NACHT 结构域-富亮氨酸重复蛋白，以及一个很大的 SRCR 蛋白家族。摘要没有给出 203 个 NLR 或 218 个 SRCR 这两个精确计数。来源：Rast et al. 2006, Science, doi:10.1126/science.1134301。
 - NCBI 参考组装 GCF_000002235.5（Spur_5.0）级别为 Scaffold，总长 921,840,143 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/）。
 - NCBI Datasets 目前只列出 Strongylocentrotus purpuratus 的 Spur_5.0，登录号 GCA_000002235.4 与 GCF_000002235.5，级别都是 Scaffold。当前没有染色体级更新组装。来源：NCBI Datasets genome taxon report。
-- 紫海胆是否存在经典树突状细胞或脾脏同源器官 `[待确认]`。
+- 本页引用的紫海胆文献讨论免疫受体基因和吞噬细胞亚型，没有报道经典树突状细胞或脾脏同源器官。来源：本页来源表 S1–S7。
 - 本地 OneZoom 无 IUCN 记录。
 - AnAge 记录的最大寿命为 50 年（样本来源：unknown；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Strongylocentrotus_purpuratus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 2024/2026 *S. intermedius* 与 2025 *L. pictus* 论文结果不得写入本种事实。
