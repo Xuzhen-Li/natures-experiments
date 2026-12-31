@@ -33,6 +33,10 @@
 
 *Expression of miR172 in rice tissues. Zhu QH, Upadhyaya NM, Gubler F, Helliwell CA (2009). Over-expression of miR172 causes loss of spikelet determinacy and floral organ abnormalities in rice (Oryza sativa). BMC Plant Biology, Fig. 1. doi:10.1186/1471-2229-9-149 (PMC2803185). Licence: CC BY 4.0; reproduced unchanged.*
 
+![北京籼稻第 2 号染色体上由重复序列隔开的基因岛](../../../../../../../../figures/verified_20270101_wave14x/PMC546038.jpg)
+
+北京籼稻第 2 号染色体上由重复序列隔开的基因岛。Yu J, et al. (2005). The Genomes of Oryza sativa: a history of duplications. PLoS biology, Fig. 2. [doi:10.1371/journal.pbio.0030038](https://doi.org/10.1371/journal.pbio.0030038) ([PMC546038](https://pmc.ncbi.nlm.nih.gov/articles/PMC546038/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S2]
+
 ---
 
 ## 自然志 · 禾本科模式植物的基因组
@@ -118,6 +122,7 @@ graph LR
 ### 图片版权与署名
 
 - 主图：[File:Asian_rice_(Oryza_sativa)_നെല്ല്._(32398084044).jpg](https://commons.wikimedia.org/wiki/File:Asian_rice_(Oryza_sativa)_നെല്ല്._(32398084044).jpg)。亚洲栽培稻（Oryza sativa）。摄影：Rison Thumboor，许可协议：CC BY 2.0。
+- 论文配图：Yu J, et al. (2005). [The Genomes of Oryza sativa: a history of duplications](https://doi.org/10.1371/journal.pbio.0030038), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

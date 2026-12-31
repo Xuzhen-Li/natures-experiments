@@ -33,6 +33,10 @@
 
 *Comparison of secondary metabolite biosynthetic gene clusters. Inglis DO, Binkley J, Skrzypek MS, et al. (2013). Comprehensive annotation of secondary metabolite biosynthetic genes and gene clusters of Aspergillus nidulans, A. fumigatus, A. niger and A. oryzae. BMC Microbiology, Fig. 1. doi:10.1186/1471-2180-13-91 (PMC3689640). Licence: CC BY 4.0; reproduced unchanged.*
 
+![构巢曲霉野生型和多拷贝 vosA 菌株的菌落及发育](../../../../../../../../figures/verified_20270101_wave14x/PMC1978537.jpg)
+
+构巢曲霉野生型和多拷贝 vosA 菌株的菌落及发育。Ni M, et al. (2007). A novel regulator couples sporogenesis and trehalose biogenesis in Aspergillus nidulans. PloS one, Fig. 1. [doi:10.1371/journal.pone.0000970](https://doi.org/10.1371/journal.pone.0000970) ([PMC1978537](https://pmc.ncbi.nlm.nih.gov/articles/PMC1978537/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 丝状真菌的次生代谢基因簇
@@ -111,10 +115,12 @@ graph LR
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 162425 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/162425/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/162425/dataset_report) | 来源 | GCF_000011425.1，29,828,291 bp，8 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5260160 [https://www.gbif.org/species/5260160](https://www.gbif.org/species/5260160) | 来源 | OTT 117339 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/162425/746128](https://timetree.org/pairwise/162425/746128) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Ni M, et al. (2007). A novel regulator couples sporogenesis and trehalose biogenesis in Aspergillus nidulans. PloS one. [https://doi.org/10.1371/journal.pone.0000970](https://doi.org/10.1371/journal.pone.0000970) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Aspergillus_nidulans.jpg](https://commons.wikimedia.org/wiki/File:Aspergillus_nidulans.jpg)。接种在完全真菌培养基上的构巢曲霉（Aspergillus nidulans），由菌株 WG615 而来。摄影：Plasmidmap，许可协议：CC BY 3.0。
+- 论文配图：Ni M, et al. (2007). [A novel regulator couples sporogenesis and trehalose biogenesis in Aspergillus nidulans](https://doi.org/10.1371/journal.pone.0000970), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -317,6 +323,12 @@ graph LR
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/162425/746128"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Ni M, et al. (2007). A novel regulator couples sporogenesis and trehalose biogenesis in Aspergillus nidulans. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0000970"
     }
   ],
   "pending_notes": [

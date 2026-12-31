@@ -33,6 +33,10 @@
 
 *Loblolly pine life cycle and assembly strategy. Neale DB, Wegrzyn JL, Stevens KA, et al. (2014). Decoding the massive genome of loblolly pine using haploid DNA and novel assembly strategies. Genome Biology, Fig. 1. doi:10.1186/gb-2014-15-3-r59 (PMC4053751). Licence: CC BY 4.0; reproduced unchanged.*
 
+![火炬松与另外十二个已测序基因组的重复序列含量比较](../../../../../../../../figures/verified_20270101_wave14x/PMC2996948.jpg)
+
+火炬松与另外十二个已测序基因组的重复序列含量比较。Kovach A, et al. (2010). The Pinus taeda genome is characterized by diverse and highly diverged repetitive sequences. BMC genomics, Fig. 2. [doi:10.1186/1471-2164-11-420](https://doi.org/10.1186/1471-2164-11-420) ([PMC2996948](https://pmc.ncbi.nlm.nih.gov/articles/PMC2996948/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 巨大的针叶树基因组
@@ -110,10 +114,12 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 3352 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3352/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3352/dataset_report) | 来源 | GCA_000404065.3，22,103,635,615 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5285241 [https://www.gbif.org/species/5285241](https://www.gbif.org/species/5285241) | 来源 | OTT 1075736；GBIF 接受名 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3352/151558](https://timetree.org/pairwise/3352/151558) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Kovach A, et al. (2010). The Pinus taeda genome is characterized by diverse and highly diverged repetitive sequences. BMC genomics. [https://doi.org/10.1186/1471-2164-11-420](https://doi.org/10.1186/1471-2164-11-420) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Loblolly_Pine_(5746273275).jpg](https://commons.wikimedia.org/wiki/File:Loblolly_Pine_(5746273275).jpg)。Congaree National Park 的火炬松（Pinus taeda）。摄影：Chris M Morris，许可协议：CC BY 2.0。
+- 论文配图：Kovach A, et al. (2010). [The Pinus taeda genome is characterized by diverse and highly diverged repetitive sequences](https://doi.org/10.1186/1471-2164-11-420), Fig. 2. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -310,6 +316,12 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/3352/151558"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Kovach A, et al. (2010). The Pinus taeda genome is characterized by diverse and highly diverged repetitive sequences. BMC genomics.",
+      "url": "https://doi.org/10.1186/1471-2164-11-420"
     }
   ],
   "pending_notes": [
