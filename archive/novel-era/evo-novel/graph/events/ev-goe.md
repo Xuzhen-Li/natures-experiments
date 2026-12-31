@@ -10,7 +10,7 @@ canon_ref: ../canon/life-history.md#ev-goe
 # ev-goe — 大氧化（共享世界事件）
 
 > event · T≈2.4 Ga · 同场不同视角
-> **canon:** [life-history · GOE](../../canon/life-history.md#ev-goe)
+> **canon:** [life-history · GOE](../../../../../evo-novel/canon/life-history.md#ev-goe)
 
 氧气改写了整个浅海与大气。同一场灾难/机遇，不同谱系读到的结局不同。
 
@@ -28,4 +28,4 @@ canon_ref: ../canon/life-history.md#ev-goe
 - F&H Ch.17；OpenStax Biology 2e Evolutionary Processes
 - 科普节奏可参考 [BioLogos Evolution Basics](https://biologos.org/series/evolution-basics)（只取科学机制）
 
-🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../research/attic/START.md)
+🗺️ [map](../map.md) · [3D](../viewer/spacetime-3d.html) · [START](../../../../../research/attic/START.md)

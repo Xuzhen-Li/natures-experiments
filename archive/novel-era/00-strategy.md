@@ -107,7 +107,7 @@
 
 ## 四、产品主策略（2026-07-17 锁定）
 
-**网状选线 × 开放世界** 优先于单线追更。详见 [00-open-world-strategy.md](00-open-world-strategy.md) 与 [research/fable5-network-tree-design.md](research/fable5-network-tree-design.md)。
+**网状选线 × 开放世界** 优先于单线追更。详见 [00-open-world-strategy.md](00-open-world-strategy.md) 与 [../../research/fable5-network-tree-design.md](../../research/fable5-network-tree-design.md)。
 
 线性 ~1000 章大纲是内容库存；读者默认从分子新手村选线探索。
 

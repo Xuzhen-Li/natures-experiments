@@ -118,7 +118,7 @@
 
 旧版全书 **~1000 章** 逐章规划（覆盖 Freeman & Herron 二十章并可扩展）已退役：
 
-→ [00-series-outline-v1.md](../research/attic/outline-v1/00-series-outline-v1.md)
+→ [00-series-outline-v1.md](../../../research/attic/outline-v1/00-series-outline-v1.md)
 
 ---
 

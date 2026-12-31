@@ -79,19 +79,19 @@
 
 ## 与旧总纲关系
 
-- 卷级叙事见 [../00-master-plan.md](../00-master-plan.md)、[../arcs/story-arcs.md](../arcs/story-arcs.md)
+- 卷级叙事见 [../../../archive/novel-era/evo-novel/00-master-plan.md](../../../archive/novel-era/evo-novel/00-master-plan.md)、[../../../archive/novel-era/evo-novel/arcs/story-arcs.md](../../../archive/novel-era/evo-novel/arcs/story-arcs.md)
 - 本文件为 **章级 canonical**；冲突时以本大纲 + `truth/` 为准
 
 ## canon_ref 交叉引用（网状叠加 · 不改章号）
 
-> 科学正典：[`../canon/00-canon-index.md`](../canon/00-canon-index.md)。图导航：[`../graph/index.json`](../graph/index.json)。remap：[`../graph/remap/`](../graph/remap/)。
+> 科学正典：[`../../../evo-novel/canon/00-canon-index.md`](../../../evo-novel/canon/00-canon-index.md)。图导航：[`../../../archive/novel-era/evo-novel/graph/index.json`](../../../archive/novel-era/evo-novel/graph/index.json)。remap：[`../../../archive/novel-era/evo-novel/graph/remap/`](../../../archive/novel-era/evo-novel/graph/remap/)。
 
 | 卷 | 章号 | 关键 hub / event | canon 锚 |
 |----|------|-------------------|----------|
-| 一·起源 | ch001–065 | hub-luca · ev-goe · ev-snowball(在望) | [life-history](../canon/life-history.md) 起源/LUCA/GOE |
-| 二·真核与性 | ch066–155 | hub-eukarya · ev-snowball | [tree-of-life](../canon/tree-of-life.md) 内共生/二域争议 |
+| 一·起源 | ch001–065 | hub-luca · ev-goe · ev-snowball(在望) | [life-history](../../../evo-novel/canon/life-history.md) 起源/LUCA/GOE |
+| 二·真核与性 | ch066–155 | hub-eukarya · ev-snowball | [tree-of-life](../../../evo-novel/canon/tree-of-life.md) 内共生/二域争议 |
 | 三·寒武纪 | ch156–265 | hub-cambrian · ev-ordovician | life-history 埃迪卡拉/寒武 |
-| 四·登陆 | ch266–355 | hub-terrestrial · ev-devonian | [earth-history](../canon/earth-history.md) 登陆 |
+| 四·登陆 | ch266–355 | hub-terrestrial · ev-devonian | [earth-history](../../../evo-novel/canon/earth-history.md) 登陆 |
 | 五·巨虫灭世 | ch356–425 | hub-amniota · ev-permian | life-history 二叠末 |
 | 六·恐龙 | ch426–555 | hub-amniota · ev-triassic · ev-kpg | earth-history 中生代 |
 | 七·哺乳 | ch556–665 | hub-kpg-survivors · hub-mammal-radiation · ev-kpg | life-history 哺乳辐射 |

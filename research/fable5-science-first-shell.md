@@ -14,7 +14,7 @@ source_quality: A
 >
 > **中文摘要：** 现网产品是科学探索页。接口保留。OneZoom 按 L1–L4 重构。小说是旁白。只用 `serve_evo.py` 打开。
 
-**Status:** current product lock (2026-08-18). Supersedes dual-portal unify as the *shipped* surface. [`00-open-world-strategy.md`](../00-open-world-strategy.md) is an **inventory layer**, not the live nav.
+**Status:** current product lock (2026-08-18). Supersedes dual-portal unify as the *shipped* surface. [`00-open-world-strategy.md`](../archive/novel-era/00-open-world-strategy.md) is an **inventory layer**, not the live nav.
 
 ## 1. One sentence
 

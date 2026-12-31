@@ -11,7 +11,7 @@ source_quality: A
 # Clade Lanes — 谱系车道字典
 
 > **English Summary:** Maps controlled clade ids to 3D map C-axis lane numbers, representative S niches, and first-appearance ages. Bridge between canon and `graph/index.json` / viewer.
-> Axes: [../graph/spacetime-map.md](../graph/spacetime-map.md) — T=Ga BP (older=larger), S=niche 0–10, C=lane.
+> Axes: [../graph/spacetime-map.md](../../archive/novel-era/evo-novel/graph/spacetime-map.md) — T=Ga BP (older=larger), S=niche 0–10, C=lane.
 
 ## Lane table
 
@@ -43,8 +43,8 @@ source_quality: A
 When extending lanes, update **all** of:
 
 1. This file
-2. [`../graph/index.json`](../graph/index.json) → `axes.clade_lane`
-3. Viewer FALLBACK in [`../graph/viewer/spacetime-3d.html`](../graph/viewer/spacetime-3d.html)
+2. [`../../archive/novel-era/evo-novel/graph/index.json`](../../archive/novel-era/evo-novel/graph/index.json) → `axes.clade_lane`
+3. Viewer FALLBACK in [`../../archive/novel-era/evo-novel/graph/viewer/spacetime-3d.html`](../../archive/novel-era/evo-novel/graph/viewer/spacetime-3d.html)
 4. Web atlas clade key in [`../graph/web/`](../graph/web/)
 
 ## Links

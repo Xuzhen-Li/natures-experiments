@@ -108,4 +108,4 @@ scientific_name: Bacteria
 
 - ➡️ 主线 → [ch004 光合前奏](ch004-photo-prelude.md)
 - ↩️ [回 ch002 饥荒](ch002-first-famine.md)
-- 🗺️ [系统发育图](../../graph/map.md) · [探索页](../../graph/web/explore.html)
+- 🗺️ [系统发育图](../../graph/map.md) · [探索页](../../../../../evo-novel/graph/web/explore.html)

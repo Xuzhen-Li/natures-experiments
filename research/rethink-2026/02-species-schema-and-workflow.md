@@ -1,9 +1,9 @@
 # 02 · 单物种深度档案 Schema 与零编造工作流
 
 > 本轮只设计，不改现网。现网仍是 [`explore.html`](../../evo-novel/graph/web/explore.html)。  
-> 决策来源：[`.cursor/plans/rethink-project.md`](../../.cursor/plans/rethink-project.md)（2026-12-19）。  
+> 决策来源：`.cursor/plans/rethink-project.md`（本仓库未收录）（2026-12-19）。
 > 产品边界与三条入口见并行文档 [`01-product-and-architecture.md`](01-product-and-architecture.md)。**字段名以本文为 Schema 真源。**  
-> 本地生命树真源：[`vendor/OZtree/localdb/oz.sqlite`](../../vendor/OZtree/localdb/oz.sqlite)。只读打开必须带 `immutable=1`。推荐 URI：`file:<绝对路径>?mode=ro&immutable=1`。单独使用 `?mode=ro` 在本机 iCloud/WAL 盘上会报 `disk I/O error`，不得再用。  
+> 本地生命树真源：`vendor/OZtree/localdb/oz.sqlite`（本仓库未收录）。只读打开必须带 `immutable=1`。推荐 URI：`file:<绝对路径>?mode=ro&immutable=1`。单独使用 `?mode=ro` 在本机 iCloud/WAL 盘上会报 `disk I/O error`，不得再用。
 > 现网年代约定：[`clade_spine.json`](../../evo-novel/graph/web/data/clade_spine.json) 的 `origin_kind` ∈ {`oz_node`, `canon`, `text`, `null`}；`origin_kind = oz_node` 的年代写作「生命树节点估计」，不当化石首次出现。  
 > 27 纪 id 真源：[`earth_state.json`](../../evo-novel/graph/web/data/earth_state.json) 的 `periods[].id`。  
 > 合法书库与科普站：[`references/oa-library.md`](../../references/oa-library.md)、[`references/biology-sites.md`](../../references/biology-sites.md)。

@@ -17,7 +17,7 @@ canon_ref: ../canon/life-history.md
 ## 已解锁前提
 
 - [hub-eukarya](hub-eukarya.md) 动物支
-- [canon · 寒武 / 埃迪卡拉](../../canon/life-history.md)
+- [canon · 寒武 / 埃迪卡拉](../../../../../evo-novel/canon/life-history.md)
 
 ## 🧭 选择下一步
 
@@ -27,6 +27,6 @@ canon_ref: ../canon/life-history.md
   trade-off：内骨骼与神经索 / 通向 [hub-terrestrial](hub-terrestrial.md) 四足线
 - ➡️ **其他门类** → `nd-metazoa-other` stub 🚧  
   trade-off：多样性库存 / 多数支线远期 stub
-- ℹ️ **基底争议** → 海绵 vs 栉水母 `[待确认]` · [tree-of-life](../../canon/tree-of-life.md)
-- 🔁 **回看** → [hub-eukarya](hub-eukarya.md) · [START](../../../research/attic/START.md)
+- ℹ️ **基底争议** → 海绵 vs 栉水母 `[待确认]` · [tree-of-life](../../../../../evo-novel/canon/tree-of-life.md)
+- 🔁 **回看** → [hub-eukarya](hub-eukarya.md) · [START](../../../../../research/attic/START.md)
 - 🗺️ [2D](../map.md) · [3D](../viewer/spacetime-3d.html)

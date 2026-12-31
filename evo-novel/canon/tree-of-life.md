@@ -40,6 +40,6 @@ source_quality: A
 
 ## Links
 
-- UI: [`../graph/web/pixel-canon.html`](../graph/web/pixel-canon.html)
+- 像素版本已不再收录；当前可使用[互动生命树](../graph/web/explore.html)。
 - Lanes: [clade-lanes.md](clade-lanes.md)
 - Index: [00-canon-index.md](00-canon-index.md)

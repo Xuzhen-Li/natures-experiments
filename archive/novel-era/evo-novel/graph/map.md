@@ -52,4 +52,4 @@ graph TD
 | 向下 | 世系 / 时间推进（descent） |
 | 虚线横 | 选线支路、共享事件、内共生伏笔 |
 
-三维坐标与可旋转视图见 [spacetime-map.md](spacetime-map.md) / [viewer/spacetime-3d.html](viewer/spacetime-3d.html) / [web/index.html](web/index.html)。
+三维坐标与可旋转视图见 [spacetime-map.md](spacetime-map.md) / [viewer/spacetime-3d.html](viewer/spacetime-3d.html) / [../../../../evo-novel/graph/web/index.html](../../../../evo-novel/graph/web/index.html)。

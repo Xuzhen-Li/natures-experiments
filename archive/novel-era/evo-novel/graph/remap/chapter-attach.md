@@ -35,7 +35,7 @@ ch007–ch016 的放置建议已作废。这些章的 `scene_ma` 和 `pov_clade`
 1. Add a node to [`../index.json`](../index.json) with stable `id`.
 2. Set `path`, `t_ga`, `clade`, **`period_id`**, **`scientific_name`**.
 3. Run `python3 evo-novel/graph/web/data/resolve_story_otts.py` to fill `ott` / `oz_pinpoint` (or set `unresolved`).
-4. Open [`../web/explore.html`](../web/explore.html) — the node appears on the aside tab for that period; 「飞到树上」uses `ott`.
+4. Open [`../../../../../evo-novel/graph/web/explore.html`](../../../../../evo-novel/graph/web/explore.html) — the node appears on the aside tab for that period; 「飞到树上」uses `ott`.
 
 > 上列第 2–3 步里手写 `period_id`、再用 `resolve_story_otts.py` 填 `ott` 的做法，已被文首「放置规则（2026-10 起）」取代。
 

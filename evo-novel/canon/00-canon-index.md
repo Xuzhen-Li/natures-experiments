@@ -23,8 +23,8 @@ source_quality: A
 
 ## Related (link only, do not copy)
 
-- World rules: [../world/evolution-as-system.md](../world/evolution-as-system.md)
-- Graph data: [../graph/index.json](../graph/index.json)
+- World rules: [../world/evolution-as-system.md](../../archive/novel-era/evo-novel/world/evolution-as-system.md)
+- Graph data: [../graph/index.json](../../archive/novel-era/evo-novel/graph/index.json)
 - Open library: [../../references/oa-library.md](../../references/oa-library.md)
 - Biology sites: [../../references/biology-sites.md](../../references/biology-sites.md)
 

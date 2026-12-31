@@ -4,7 +4,7 @@
 
 网格是车道 × 地质时期。一格是一条血脉在一个纪里的位置。读者沿当前车道往更年轻的纪走。岔口可以进入子车道。交汇是共享的地球事件，这一纪还活着的车道可以换道。横线是写了出处的非祖裔连线，例如内共生。不另选时走主线，主线走向人类。
 
-车道、格子、岔口、交汇、横线的机器可读结果在 [story_network.json](../graph/web/data/story_network.json)。网格怎样从类群脊柱和纪表算出来，见 [网状叙事 v2](../../research/fable5-story-network-v2.md)。每卷章数在 [outline_v2_budget.json](../graph/web/data/outline_v2_budget.json)。
+车道、格子、岔口、交汇、横线的机器可读结果在 [story_network.json](../graph/web/data/story_network.json)。网格怎样从类群脊柱和纪表算出来，见 [网状叙事 v2](../../../../research/fable5-story-network-v2.md)。每卷章数在 [outline_v2_budget.json](../graph/web/data/outline_v2_budget.json)。
 
 ## 卷
 
@@ -46,6 +46,6 @@ ch001–ch006 已定稿。下一章是 ch007，格子 L01@rhyacian，行在 [V02
 
 ## 未决
 
-旧大纲的 Freeman & Herron 二十章覆盖矩阵还在 [v1 归档](../../research/attic/outline-v1/00-series-outline-v1.md) 的「F&H 二十章覆盖矩阵」一节，第 1–6、14、19 章已由 V12 覆盖；其余章（7–13、15–18、20）尚未改挂到网格章号。
+旧大纲的 Freeman & Herron 二十章覆盖矩阵还在 [v1 归档](../../../../research/attic/outline-v1/00-series-outline-v1.md) 的「F&H 二十章覆盖矩阵」一节，第 1–6、14、19 章已由 V12 覆盖；其余章（7–13、15–18、20）尚未改挂到网格章号。
 
 V10 的 `[待确认]` 已试点核源：[V10-sources](v2/sources/V10-sources.md)（核对报告 [V10-sources-verify](v2/review/V10-sources-verify.md)）。其余卷待办。

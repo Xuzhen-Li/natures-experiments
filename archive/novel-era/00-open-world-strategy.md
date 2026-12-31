@@ -1,12 +1,12 @@
 # 产品策略 — 网状选线 × 开放世界（库存图层）
 
-> **2026-08-18：** 这是**库存 / 日后图层**，不是现网主导航。现网产品是科学探索页 [`evo-novel/graph/web/explore.html`](evo-novel/graph/web/explore.html)，见 [`research/fable5-science-first-shell.md`](research/fable5-science-first-shell.md)。
+> **2026-08-18：** 这是**库存 / 日后图层**，不是现网主导航。现网产品是科学探索页 [`../../evo-novel/graph/web/explore.html`](../../evo-novel/graph/web/explore.html)，见 [`../../research/fable5-science-first-shell.md`](../../research/fable5-science-first-shell.md)。
 >
 > **English Summary:** Inventory layer (2026-07-17 lock): phylogenetic open-world novel. **Not** the live reader nav as of 2026-08-18.
 
 ## 一句话
 
-**库存图层：** 生命之树选线（分子新手村 → 系统发育树选线 → 横向网 → 共享大事件）。读者默认入口是 [`explore.html`](evo-novel/graph/web/explore.html)；小说是旁白，定稿 ch002–ch006。
+**库存图层：** 生命之树选线（分子新手村 → 系统发育树选线 → 横向网 → 共享大事件）。读者默认入口是 [`explore.html`](../../evo-novel/graph/web/explore.html)；小说是旁白，定稿 ch002–ch006。
 
 ## 为什么「开放世界」讨人喜欢（要保留的体验）
 
@@ -33,7 +33,7 @@ OA 书 + biology-sites + 本地 F&H PDF（只读）
 
 - **内容生产**：仍可按卷写；写入时带 graph frontmatter。
 - **读者默认路径**：`explore.html`。小说是旁白；定稿 ch002–ch006，不是 ch001→ch1000 强制顺序。
-- **权威设计**：[`research/fable5-network-tree-design.md`](../research/fable5-network-tree-design.md)
+- **权威设计**：[`research/fable5-network-tree-design.md`](../../research/fable5-network-tree-design.md)
 
 ## 落地优先级（建议）
 

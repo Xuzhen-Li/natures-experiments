@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol07-mammals.md](../../../research/attic/outline-v1/volumes/vol07-mammals.md)。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol07-mammals.md](../../../../../research/attic/outline-v1/volumes/vol07-mammals.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点
@@ -40,7 +40,7 @@ ev-kpg → hub-kpg-survivors → hub-mammal-radiation → hub-primate
 | ch591–630 | 有蹄/啮齿/灵长 | hub-mammal-radiation |
 | ch631–665 | 向灵长收束 | hub-primate 预告 |
 
-权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../../../../evo-novel/canon/00-canon-index.md`](../../../../../evo-novel/canon/00-canon-index.md)
 
 ## 时空坐标约定
 

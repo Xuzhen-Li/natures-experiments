@@ -11,7 +11,7 @@ source_quality: A
 # Fable 5 Design — EVO PoE-Style Network Atlas
 
 > **Role:** Design-only. Grok implements. Does not write chapter prose or rename `chNNN`.  
-> **Inputs:** Storm reports in `research/storm/`; prior [`fable5-network-tree-design.md`](fable5-network-tree-design.md), [`fable5-evo-spacetime-book-design.md`](fable5-evo-spacetime-book-design.md), [`PRODUCT.md`](../PRODUCT.md).
+> **Inputs:** Storm reports in `research/storm/`; prior [`../fable5-network-tree-design.md`](../fable5-network-tree-design.md), [`fable5-evo-spacetime-book-design.md`](fable5-evo-spacetime-book-design.md), [`PRODUCT.md`](../../PRODUCT.md).
 
 ## English Summary
 

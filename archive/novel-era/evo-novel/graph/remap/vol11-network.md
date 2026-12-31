@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol11-meta-coevolution.md](../../../research/attic/outline-v1/volumes/vol11-meta-coevolution.md)。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol11-meta-coevolution.md](../../../../../research/attic/outline-v1/volumes/vol11-meta-coevolution.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点
@@ -40,7 +40,7 @@ status: budding
 | ch931–970 | 协同/发育/HIV 等 | F&H 块 |
 | ch971–1000 | 全书回望 | 所有 ev-* |
 
-权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../../../../evo-novel/canon/00-canon-index.md`](../../../../../evo-novel/canon/00-canon-index.md)
 
 ## 时空坐标约定
 

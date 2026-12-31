@@ -13,7 +13,7 @@ status: budding
 ## 原则
 
 1. **零改名**：outline 章号与文件名保留。
-2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol05-extinction.md](../../../research/attic/outline-v1/volumes/vol05-extinction.md)。
+2. **线性 outline = 内容库存**：v1 卷表已退役，见 [vol05-extinction.md](../../../../../research/attic/outline-v1/volumes/vol05-extinction.md)。
 3. **图 = 导航层**：本文件 + [`../index.json`](../index.json)。
 
 ## 卷锚点
@@ -40,7 +40,7 @@ hub-terrestrial → hub-amniota → sauropsida/synapsida → ev-permian
 | ch381–405 | 二叠生态 | 合弓/蜥形 |
 | ch406–425 | 二叠末清场 | ev-permian |
 
-权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../canon/00-canon-index.md`](../../canon/00-canon-index.md)
+权威数据：[`../index.json`](../index.json) · 3D：[`../viewer/spacetime-3d.html`](../viewer/spacetime-3d.html) · canon：[`../../../../../evo-novel/canon/00-canon-index.md`](../../../../../evo-novel/canon/00-canon-index.md)
 
 ## 时空坐标约定
 
