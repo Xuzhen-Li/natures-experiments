@@ -96,7 +96,7 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
 
 ### 4. 待核实事项
 
-- NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。
+- NCBI Taxonomy 将 Physarum polycephalum 作为 Badhamia polycephala 的基名。当前接受名是 Badhamia polycephala，TaxID 5791，等级 species。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5791）。
 - NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - 中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。
 - TimeTree 的成对查询没有返回 Physarum polycephalum 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
@@ -307,7 +307,7 @@ NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Sc
     }
   ],
   "pending_notes": [
-    "NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。",
+    "NCBI Taxonomy 将 Physarum polycephalum 作为 Badhamia polycephala 的基名。当前接受名是 Badhamia polycephala，TaxID 5791，等级 species。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5791）。",
     "NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。",
     "TimeTree 的成对查询没有返回 Physarum polycephalum 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"

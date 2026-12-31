@@ -97,7 +97,7 @@ graph LR
 ### 4. 待核实事项
 
 - 两个数字都保留：1997 年论文为 4,214,810 bp，NCBI 菌株 168 记录为 4,215,606 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- NCBI 参考记录分类编号 224308 与物种 TaxID 1423 的关系 `[待确认]`。
+- NCBI Taxonomy 将 TaxID 224308 记为 Bacillus subtilis subsp. subtilis str. 168，等级 strain，其物种节点是 TaxID 1423 Bacillus subtilis。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=224308）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。
 
 ---
@@ -314,7 +314,7 @@ graph LR
   ],
   "pending_notes": [
     "两个数字都保留：1997 年论文为 4,214,810 bp，NCBI 菌株 168 记录为 4,215,606 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "NCBI 参考记录分类编号 224308 与物种 TaxID 1423 的关系 `[待确认]`。",
+    "NCBI Taxonomy 将 TaxID 224308 记为 Bacillus subtilis subsp. subtilis str. 168，等级 strain，其物种节点是 TaxID 1423 Bacillus subtilis。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=224308）。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。"
   ]
 }

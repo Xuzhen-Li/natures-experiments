@@ -95,7 +95,7 @@ NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_00001142
 ### 4. 待核实事项
 
 - NCBI 当前参考组装 GCF_000011425.1（ASM1142v1，Chromosome）总长 29,828,291 bp；scaffold N50 3,704,807 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。
+- NCBI Taxonomy 将 TaxID 227321 记为 Aspergillus nidulans FGSC A4，等级 strain，其物种节点是 TaxID 162425 Aspergillus nidulans。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227321）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。
 
 ---
@@ -312,7 +312,7 @@ NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_00001142
   ],
   "pending_notes": [
     "NCBI 当前参考组装 GCF_000011425.1（ASM1142v1，Chromosome）总长 29,828,291 bp；scaffold N50 3,704,807 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
-    "NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。",
+    "NCBI Taxonomy 将 TaxID 227321 记为 Aspergillus nidulans FGSC A4，等级 strain，其物种节点是 TaxID 162425 Aspergillus nidulans。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227321）。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。"
   ]
 }

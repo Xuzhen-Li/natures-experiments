@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T18:50:03Z",
+  "generated_at": "2026-12-31T18:51:52Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 108,
   "species": [
@@ -19239,7 +19239,7 @@
         }
       ],
       "anatomy_physiology": {
-        "anatomy_zh": "蛭态轮虫。卵母细胞通过有丝分裂形成。[S1] 本种实拍照片本轮未找到可确认到种的 Wikimedia Commons 文件。",
+        "anatomy_zh": "蛭态轮虫。卵母细胞通过有丝分裂形成。[S1] Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。",
         "physiology_zh": "基因组结构与常规减数分裂不相容。基因尺度上为四倍体，等位区域发生重排。",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
@@ -19371,7 +19371,7 @@
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "本种实拍照片 [待确认]",
+        "Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。",
         "TimeTree 的成对查询没有返回 Adineta vaga 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md",
@@ -20298,7 +20298,7 @@
       ],
       "pending_notes": [
         "GBIF 将 Streptomyces coelicolor 作为 Streptomyces albidoflavus 的异名，这一处理与文献通用名的关系在本页注明，但仍标 `[待确认]` 以便后续统一。",
-        "主图原图较小，960px 缩略图是否由原图放大，标 `[待确认]`。",
+        "主图 File:Streptomyces coelicolor.jpg 原图为 437 × 616 像素，页面使用的 960px 地址是由这张原图放大的。Commons 上标明 Streptomyces coelicolor 的其他文件是蛋白结构图和基因组三联体图，不是培养物照片；另两张 gif 只有 250 × 250 像素。没有更大的、标明本种且许可可用的照片。",
         "几个数字都保留：2002 年论文的线性染色体为 8,667,507 bp；NCBI `GCF_008931305.1` 为 8,667,664 bp；NCBI `GCF_000203835.1` 为 9,054,847 bp。本页不把它们合并成一个数字。",
         "TimeTree 的成对查询没有返回 Streptomyces coelicolor 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
@@ -20525,7 +20525,7 @@
       ],
       "pending_notes": [
         "NCBI Datasets 在 Prochlorococcus marinus 的 343 条组装记录中，没有 organism name 含 PAC2 的组装。物种参考组装属于菌株 MIT 9515（GCF_000015665.1，总长 1,704,176 bp），不是 PAC2。来源：NCBI Datasets genome taxon report。",
-        "照片未标明菌株 [待确认]",
+        "主图 File:Prochlorococcus marinus.jpg 的文件说明只写 Prochlorococcus marinus，没有写菌株，因此不能当作 PAC2 的照片。Commons 上有标明菌株的照片，例如 MIT9215 和 MED4，但没有标明 PAC2 的照片。主图保留为物种照片，并在图注中说明菌株未标明。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
         "GBIF 与 NCBI 的门、纲、科名称不一致"
       ],
@@ -21058,7 +21058,7 @@
       ],
       "pending_notes": [
         "两个数字都保留：1997 年论文为 4,214,810 bp，NCBI 菌株 168 记录为 4,215,606 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-        "NCBI 参考记录分类编号 224308 与物种 TaxID 1423 的关系 `[待确认]`。",
+        "NCBI Taxonomy 将 TaxID 224308 记为 Bacillus subtilis subsp. subtilis str. 168，等级 strain，其物种节点是 TaxID 1423 Bacillus subtilis。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=224308）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacillus subtilis 与 Bacillus licheniformis 的最近共同祖先中位分化时间为 459 MYA，区间 454.9 - 463.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1423/1402）。"
       ],
       "source_file": "species/Bacteria/Firmicutes/Bacilli/Bacillales/Bacillaceae/Bacillus/Bacillus_subtilis/README.md",
@@ -23544,7 +23544,7 @@
       ],
       "pending_notes": [
         "NCBI 当前参考组装 GCF_000011425.1（ASM1142v1，Chromosome）总长 29,828,291 bp；scaffold N50 3,704,807 bp；组装报告列出染色体数 8。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
-        "NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。",
+        "NCBI Taxonomy 将 TaxID 227321 记为 Aspergillus nidulans FGSC A4，等级 strain，其物种节点是 TaxID 162425 Aspergillus nidulans。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227321）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。"
       ],
       "source_file": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_nidulans/README.md",
@@ -25810,7 +25810,7 @@
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
         "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
-        "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
+        "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。"
       ],
       "source_file": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Volvocaceae/Volvox/Volvox_carteri/README.md",
@@ -26709,7 +26709,7 @@
       ],
       "pending_notes": [
         "2005 年两篇基因组论文的基因数口径不同，不能互相替换。",
-        "NCBI 参考记录分类编号 39947 与物种 TaxID 4530 的关系 `[待确认]`。",
+        "NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，其物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md",
@@ -29957,7 +29957,7 @@
         }
       ],
       "pending_notes": [
-        "NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。",
+        "NCBI Taxonomy 将 Physarum polycephalum 作为 Badhamia polycephala 的基名。当前接受名是 Badhamia polycephala，TaxID 5791，等级 species。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5791）。",
         "NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
         "中文名「多头绒泡菌」见中文维基百科「多头绒泡菌」条目，学名 Physarum polycephalum：https://zh.wikipedia.org/wiki/多头绒泡菌 。",
         "TimeTree 的成对查询没有返回 Physarum polycephalum 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"

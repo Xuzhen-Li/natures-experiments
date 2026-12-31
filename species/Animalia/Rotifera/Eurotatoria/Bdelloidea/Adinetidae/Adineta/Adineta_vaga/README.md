@@ -20,7 +20,7 @@
 
 > **分类路径**：`Animalia > Rotifera > Eurotatoria > Bdelloidea > Adinetidae > Adineta > Adineta vaga`（OneZoom 节点 OTT `681215`）。GBIF Backbone 路径为 Animalia / Rotifera / Eurotatoria / Bdelloidea / Adinetidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
-本种实拍照片本轮未在 Wikimedia Commons 找到可确认到种的文件，标 `[待确认]`。
+Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
 
 ---
 
@@ -42,7 +42,7 @@ OneZoom 生命树收录该物种叶节点（OTT `681215`），叶节点不带年
 
 ## 身体构造与关键表型
 
-蛭态轮虫。卵母细胞通过有丝分裂形成。[S1] 本种实拍照片本轮未找到可确认到种的 Wikimedia Commons 文件。
+蛭态轮虫。卵母细胞通过有丝分裂形成。[S1] Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
 
 NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色体。[S2] 2013 年论文指出基因尺度上为四倍体。[S1]
 
@@ -84,7 +84,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 本种实拍照片 [待确认]
+- Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
 - TimeTree 的成对查询没有返回 Adineta vaga 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -99,7 +99,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 
 ### 图片版权与署名
 
-- 主图：本种实拍照片 `[待确认]`。
+- 主图：Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。
 
 ---
 
@@ -176,7 +176,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
     }
   ],
   "anatomy_physiology": {
-    "anatomy_zh": "蛭态轮虫。卵母细胞通过有丝分裂形成。[S1] 本种实拍照片本轮未找到可确认到种的 Wikimedia Commons 文件。",
+    "anatomy_zh": "蛭态轮虫。卵母细胞通过有丝分裂形成。[S1] Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。",
     "physiology_zh": "基因组结构与常规减数分裂不相容。基因尺度上为四倍体，等位区域发生重排。",
     "cost_zh": "本页未核对具体代价。[待确认]",
     "sources": [
@@ -307,7 +307,7 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "本种实拍照片 [待确认]",
+    "Wikimedia Commons 没有标明 Adineta vaga 的静态照片。唯一标明本种的文件是相差显微视频 File:Коловратка Adineta vaga и инфузории Colpoda.webm（Andrei Savitsky，CC BY 4.0）。视频画面同时有 Colpoda，抽出的帧模糊，不能确认画面主体就是 Adineta vaga，因此不把它用作主图。",
     "TimeTree 的成对查询没有返回 Adineta vaga 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
