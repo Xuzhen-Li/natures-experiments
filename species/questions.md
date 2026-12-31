@@ -2,23 +2,23 @@
 
 [返回仓库首页](../README.md) · [七级分类总索引](README.md)
 
-这里按问题归类，不按分类阶元。同一个物种可以属于几个问题。每个物种后面注明它实际提供了什么，以及哪里仍然只是部分证据、仍有争论，或仍待确认。问题是从现有 50 份物种档案里归纳出来的，不是事先套用的模板。
+这里按问题归类，不按分类阶元。同一个物种可以属于几个问题。每个物种后面注明它实际提供了什么，以及哪里仍然只是部分证据、仍有争论，或仍待确认。问题是从现有物种档案里归纳出来的，不是事先套用的模板。
 
 遗传学问题的 19 个标签仍保留在各物种档案中。下面这些是更大的生物学问题，一个大问题可以包含多个遗传学标签。
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（6 个物种）
-- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（2 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（8 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（4 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（17 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（10 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（11 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（4 个物种）
-- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（8 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（8 个物种）
+- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（10 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（11 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（7 个物种）
 - [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（5 个物种）
-- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（8 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（10 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（9 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（15 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（6 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（3 个物种）
 
@@ -36,6 +36,8 @@
 | [假微型海链藻 · *Thalassiosira pseudonana*](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md) | 本页写明，硅藻的质体来自二次内共生。它说明质体可以经二次内共生进入新的谱系，但没有单独解决这类事件发生过几次。 | 只解决了问题的一部分 |
 | [莱茵衣藻 · *Chlamydomonas reinhardtii*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | 单细胞绿藻，保留初级质体所在的绿色谱系背景，并保留与植物和动物共同祖先相关的鞭毛。它是参照，不是内共生事件的直接证据。 | 只解决了问题的一部分 |
 | [嗜热四膜虫 · *Tetrahymena thermophila*](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | 基因组研究指出没有找到可靠的质体来源基因。这是一条阴性线索，不能单独证明纤毛虫从未有过质体。 | 只解决了问题的一部分 |
+| [温泉红藻 · *Cyanidioschyzon merolae*](Plantae/Rhodophyta/Cyanidiophyceae/Cyanidiales/Cyanidiaceae/Cyanidioschyzon/Cyanidioschyzon_merolae/README.md) | 卡尔文循环酶的镶嵌起源支持初级质体内共生只发生一次的假说。这是支持，不是对起源次数的最终证明。 | 只解决了问题的一部分 |
+| [原绿球藻 · *Prochlorococcus marinus*](Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md) | 它是蓝细菌，可作为质体起源所涉及的蓝细菌一侧参照。本页没有直接讨论内共生。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -47,6 +49,8 @@
 |---|---|---|
 | [昆士兰海绵 · *Amphimedon queenslandica*](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md) | 海绵基因组已经包含与动物多细胞性相关的基因工具箱。基因存在不等于这些基因当初就是为多细胞而出现的。 | 只解决了问题的一部分 |
 | [盘基网柄菌 · *Dictyostelium discoideum*](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | 食物耗尽后，成千上万个细胞聚成子实体，合作与欺骗可以同时出现。它展示的是可逆的群体多细胞，不是动物身体的起源。 | 这一物种上的关键事实已经比较清楚 |
+| [玫瑰领鞭毛虫 · *Salpingoeca rosetta*](Protozoa/Choanozoa/Choanoflagellatea/Choanoflagellida/Salpingoecidae/Salpingoeca/Salpingoeca_rosetta/README.md) | 能形成玫瑰花结状群体，发育受细菌脂类调节，rosetteless 为玫瑰花结形成所必需。它是动物近亲，但不能直接代表动物多细胞性的起源过程。 | 只解决了问题的一部分 |
+| [丝盘虫 · *Trichoplax adhaerens*](Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md) | 身体结构极简单，但基因组保留复杂动物常用的转录因子和信号通路基因。它是否代表原始动物形态，仍是解释问题。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -92,6 +96,7 @@
 | [百岁兰 · *Welwitschia mirabilis*](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | 在纳米布荒漠长期存活，并维持很高的 CHH 甲基化。干旱胁迫下怎样动态压住转座子，页面仍列为开放问题。 | 关键环节仍待确认 |
 | [裸鼹鼠 · *Heterocephalus glaber*](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md) | 断氧较长时间后仍能改用果糖保护脑组织。这是缺氧耐受，和它的长寿、抗肿瘤问题相关但不是同一件事。 | 只解决了问题的一部分 |
 | [韦德尔氏海豹 · *Leptonychotes weddellii*](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md) | 南极深潜时依靠脾脏储存和释放红细胞。这是潜水缺氧下的血液调度，不是 DNA 修复。 | 只解决了问题的一部分 |
+| [游荡旋轮虫 · *Adineta vaga*](Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md) | 蛭态轮虫能耐受干燥。本页主要依据的是 2013 年基因组论文，干燥修复的细节没有在本页展开。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -122,6 +127,8 @@
 | [地钱 · *Marchantia polymorpha*](Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md) | 胞芽杯中产生无性繁殖的胞芽。它补充的是无性繁殖方式，不是有性生殖的起源。 | 只解决了问题的一部分 |
 | [盘基网柄菌 · *Dictyostelium discoideum*](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | 聚集形成的子实体可以包含不同克隆，合作与欺骗同时出现。这是社会行为中的繁殖代价，不是减数分裂本身。 | 只解决了问题的一部分 |
 | [酿酒酵母 · *Saccharomyces cerevisiae*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md) | 基因组保留古老全基因组加倍留下的重复基因。加倍之后哪些重复被保留，是基因组演化问题，也影响后来的基因功能分工。 | 只解决了问题的一部分 |
+| [银杏 · *Ginkgo biloba*](Plantae/Tracheophyta/Ginkgoopsida/Ginkgoales/Ginkgoaceae/Ginkgo/Ginkgo_biloba/README.md) | 精子鞭毛在种子植物中除银杏和苏铁外都已丢失。银杏保留了相关候选基因。 | 只解决了问题的一部分 |
+| [游荡旋轮虫 · *Adineta vaga*](Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md) | 基因组结构与常规减数分裂不相容。罕见的隐蔽有性生殖仍不能排除。 | 只解决了问题的一部分 |
 
 <a id="development-body-plan"></a>
 
@@ -139,6 +146,9 @@
 | [加州双斑蛸 · *Octopus bimaculoides*](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | 没有全基因组加倍，却扩增了原钙黏蛋白，并有大量神经 mRNA 编辑，形成很大的神经系统和可变色皮肤。大脑变大的发育因果并未因此全部解决。 | 只解决了问题的一部分 |
 | [捕蝇草 · *Dionaea muscipula*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Droseraceae/Dionaea/Dionaea_muscipula/README.md) | 捕虫叶由叶片改造而来，并征用了部分原本在根部表达的基因。这是器官身份改变的例子。 | 只解决了问题的一部分 |
 | [莱茵衣藻 · *Chlamydomonas reinhardtii*](Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md) | 保留来自植物和动物共同祖先的鞭毛，是细胞运动结构的参照。 | 只解决了问题的一部分 |
+| [布氏锥虫 · *Trypanosoma brucei*](Protozoa/Euglenozoa/Kinetoplastea/Trypanosomatida/Trypanosomatidae/Trypanosoma/Trypanosoma_brucei/README.md) | 线粒体 coxII 转录本经过 RNA 编辑，亚端粒区保存 VSG 基因库。这是基因表达和抗原变异的机制，对身体构型问题只是间接相关。 | 只解决了问题的一部分 |
+| [丝盘虫 · *Trichoplax adhaerens*](Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md) | 没有中央神经系统，较大个体的集体运动更无序。 | 只解决了问题的一部分 |
+| [蚤状溞 · *Daphnia pulex*](Animalia/Arthropoda/Branchiopoda/Diplostraca/Daphniidae/Daphnia/Daphnia_pulex/README.md) | 溞属特有基因对生态挑战反应最明显。这提示环境响应，但表型可塑性的因果还没有在本页闭合。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -186,6 +196,7 @@
 | [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 社会分工使同一基因组产生不同的劳动角色。这是行为分化，机制涉及食物和表观调控。 | 只解决了问题的一部分 |
 | [长颈鹿 · *Giraffa camelopardalis*](Animalia/Chordata/Mammalia/Artiodactyla/Giraffidae/Giraffa/Giraffa_camelopardalis/README.md) | 睡眠短而碎片化。这是体型带来的行为限制，还是节律基因变化的结果，页面仍列为推测。 | 关键环节仍待确认 |
 | [澳洲棘蜥（魔蜥） · *Moloch horridus*](Animalia/Chordata/Reptilia/Squamata/Agamidae/Moloch/Moloch_horridus/README.md) | 皮肤输水是一种取水行为与结构的结合。感觉机制不是本页的结论。 | 只解决了问题的一部分 |
+| [布拉克须霉 · *Phycomyces blakesleeanus*](Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md) | 单细胞子实体能对光作出反应。光受体 madA 的剂量影响向光反应。完整机制仍未全部阐明。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>
 
@@ -205,6 +216,11 @@
 | [着色泡林虫 · *Paulinella chromatophora*](Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md) | 色素体基因组已经大幅缩减。核基因组目前没有公开组装，页面将核基因组标为待确认。 | 只解决了问题的一部分 |
 | [嗜热四膜虫 · *Tetrahymena thermophila*](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | 大核基因组经过删除和断裂，形成许多小染色体。这是发育中的基因组重塑，不是物种基因组整体变小的同义词。 | 只解决了问题的一部分 |
 | [加州双斑蛸 · *Octopus bimaculoides*](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | 没有全基因组加倍，基因家族扩增仍可发生。它提醒人们不要把形态复杂直接等同于全基因组加倍。 | 只解决了问题的一部分 |
+| [温泉红藻 · *Cyanidioschyzon merolae*](Plantae/Rhodophyta/Cyanidiophyceae/Cyanidiales/Cyanidiaceae/Cyanidioschyzon/Cyanidioschyzon_merolae/README.md) | 第一个完整的藻类基因组，16,520,305 bp，绝大多数基因没有内含子。 | 这一物种上的关键事实已经比较清楚 |
+| [银杏 · *Ginkgo biloba*](Plantae/Tracheophyta/Ginkgoopsida/Ginkgoales/Ginkgoaceae/Ginkgo/Ginkgo_biloba/README.md) | 9.87 Gb 基因组的扩张主要来自长末端重复序列插入，而不是最近的全基因组加倍。与先前报告不同，页面保留了这一分歧。 | 解释仍有争论 |
+| [布拉克须霉 · *Phycomyces blakesleeanus*](Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md) | 基因组经历广泛重复，最可能是全基因组加倍，并扩大了信号转导基因家族。 | 只解决了问题的一部分 |
+| [蚤状溞 · *Daphnia pulex*](Animalia/Arthropoda/Branchiopoda/Diplostraca/Daphniidae/Daphnia/Daphnia_pulex/README.md) | 基因组草案约 200 Mb，却含有至少 30,907 个基因，原因是基因重复率升高。 | 这一物种上的关键事实已经比较清楚 |
+| [原绿球藻 · *Prochlorococcus marinus*](Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md) | 不同光适应菌株的基因组大小不同。本页生命树节点是菌株 PAC2，已发表的最小基因组数字属于其他菌株。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 

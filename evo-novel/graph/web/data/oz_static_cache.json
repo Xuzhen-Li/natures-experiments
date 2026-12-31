@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T15:39:21Z",
+  "generated_at": "2026-12-31T16:15:34Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2529,6 +2529,86 @@
           "pinpoint": "@=199292",
           "ozid": -131423,
           "ott": 199292
+        }
+      ]
+    },
+    "59086": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=59086",
+          "ozid": -1247243,
+          "ott": 59086
+        }
+      ]
+    },
+    "681215": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=681215",
+          "ozid": -913158,
+          "ott": 681215
+        }
+      ]
+    },
+    "4646": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=4646",
+          "ozid": -18668,
+          "ott": 4646
+        }
+      ]
+    },
+    "735973": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=735973",
+          "ozid": -549105,
+          "ott": 735973
+        }
+      ]
+    },
+    "85503": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=85503",
+          "ozid": -112672,
+          "ott": 85503
+        }
+      ]
+    },
+    "994084": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=994084",
+          "ozid": -172531,
+          "ott": 994084
+        }
+      ]
+    },
+    "1002450": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1002450",
+          "ozid": -806611,
+          "ott": 1002450
+        }
+      ]
+    },
+    "494245": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=494245",
+          "ozid": -61584,
+          "ott": 494245
         }
       ]
     }
@@ -7133,6 +7213,62 @@
       "Conocephalum conicum",
       null,
       1000
+    ],
+    "1247243": [
+      1247243,
+      59086,
+      117692.2,
+      "Daphnia pulex",
+      null,
+      2000
+    ],
+    "913158": [
+      913158,
+      681215,
+      84455.56,
+      "Adineta vaga",
+      null,
+      2000
+    ],
+    "18668": [
+      18668,
+      4646,
+      45107.25,
+      "Prochlorococcus marinus str. PAC2",
+      null,
+      1000
+    ],
+    "549105": [
+      549105,
+      735973,
+      58320.97,
+      "Phycomyces blakesleeanus",
+      null,
+      1000
+    ],
+    "112672": [
+      112672,
+      85503,
+      67077.1,
+      "Cyanidioschyzon merolae",
+      null,
+      2000
+    ],
+    "806611": [
+      806611,
+      1002450,
+      37839.8,
+      "Salpingoeca rosetta",
+      null,
+      1000
+    ],
+    "61584": [
+      61584,
+      494245,
+      44074.69,
+      "Trypanosoma brucei",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -10573,6 +10709,54 @@
       "id": 131423,
       "ozid": -131423,
       "name": "Conocephalum conicum"
+    },
+    "59086": {
+      "table": "leaf",
+      "id": 1247243,
+      "ozid": -1247243,
+      "name": "Daphnia pulex"
+    },
+    "681215": {
+      "table": "leaf",
+      "id": 913158,
+      "ozid": -913158,
+      "name": "Adineta vaga"
+    },
+    "4646": {
+      "table": "leaf",
+      "id": 18668,
+      "ozid": -18668,
+      "name": "Prochlorococcus marinus str. PAC2"
+    },
+    "735973": {
+      "table": "leaf",
+      "id": 549105,
+      "ozid": -549105,
+      "name": "Phycomyces blakesleeanus"
+    },
+    "85503": {
+      "table": "leaf",
+      "id": 112672,
+      "ozid": -112672,
+      "name": "Cyanidioschyzon merolae"
+    },
+    "994084": {
+      "table": "leaf",
+      "id": 172531,
+      "ozid": -172531,
+      "name": "Ginkgo biloba"
+    },
+    "1002450": {
+      "table": "leaf",
+      "id": 806611,
+      "ozid": -806611,
+      "name": "Salpingoeca rosetta"
+    },
+    "494245": {
+      "table": "leaf",
+      "id": 61584,
+      "ozid": -61584,
+      "name": "Trypanosoma brucei"
     }
   },
   "vernacular_by_ott": [
@@ -13007,6 +13191,14 @@
     [
       199292,
       "Snakeskin Liverwort"
+    ],
+    [
+      59086,
+      "common water flea"
+    ],
+    [
+      494245,
+      "African Sleeping Sickness Trypanosome"
     ]
   ],
   "vernacular_by_name": [],
@@ -17146,6 +17338,24 @@
       34066202,
       99,
       25000
+    ],
+    [
+      59086,
+      27702247,
+      99,
+      40000
+    ],
+    [
+      85503,
+      26852425,
+      99,
+      25000
+    ],
+    [
+      494245,
+      13144653,
+      99,
+      31000
     ]
   ],
   "reservations": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "question-index-1",
-  "note": "Big biological questions derived from the 50 species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open.",
+  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 59 species.",
   "questions": [
     {
       "id": "eukaryote-organelles",
@@ -36,6 +36,16 @@
           "species_id": "tetrahymena-thermophila",
           "contribution_zh": "基因组研究指出没有找到可靠的质体来源基因。这是一条阴性线索，不能单独证明纤毛虫从未有过质体。",
           "status": "partial"
+        },
+        {
+          "species_id": "cyanidioschyzon-merolae",
+          "contribution_zh": "卡尔文循环酶的镶嵌起源支持初级质体内共生只发生一次的假说。这是支持，不是对起源次数的最终证明。",
+          "status": "partial"
+        },
+        {
+          "species_id": "prochlorococcus-marinus",
+          "contribution_zh": "它是蓝细菌，可作为质体起源所涉及的蓝细菌一侧参照。本页没有直接讨论内共生。",
+          "status": "partial"
         }
       ]
     },
@@ -53,6 +63,16 @@
           "species_id": "dictyostelium-discoideum",
           "contribution_zh": "食物耗尽后，成千上万个细胞聚成子实体，合作与欺骗可以同时出现。它展示的是可逆的群体多细胞，不是动物身体的起源。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "salpingoeca-rosetta",
+          "contribution_zh": "能形成玫瑰花结状群体，发育受细菌脂类调节，rosetteless 为玫瑰花结形成所必需。它是动物近亲，但不能直接代表动物多细胞性的起源过程。",
+          "status": "partial"
+        },
+        {
+          "species_id": "trichoplax-adhaerens",
+          "contribution_zh": "身体结构极简单，但基因组保留复杂动物常用的转录因子和信号通路基因。它是否代表原始动物形态，仍是解释问题。",
+          "status": "partial"
         }
       ]
     },
@@ -202,6 +222,11 @@
           "species_id": "leptonychotes-weddellii",
           "contribution_zh": "南极深潜时依靠脾脏储存和释放红细胞。这是潜水缺氧下的血液调度，不是 DNA 修复。",
           "status": "partial"
+        },
+        {
+          "species_id": "adineta-vaga",
+          "contribution_zh": "蛭态轮虫能耐受干燥。本页主要依据的是 2013 年基因组论文，干燥修复的细节没有在本页展开。",
+          "status": "partial"
         }
       ]
     },
@@ -276,6 +301,16 @@
           "species_id": "saccharomyces-cerevisiae",
           "contribution_zh": "基因组保留古老全基因组加倍留下的重复基因。加倍之后哪些重复被保留，是基因组演化问题，也影响后来的基因功能分工。",
           "status": "partial"
+        },
+        {
+          "species_id": "ginkgo-biloba",
+          "contribution_zh": "精子鞭毛在种子植物中除银杏和苏铁外都已丢失。银杏保留了相关候选基因。",
+          "status": "partial"
+        },
+        {
+          "species_id": "adineta-vaga",
+          "contribution_zh": "基因组结构与常规减数分裂不相容。罕见的隐蔽有性生殖仍不能排除。",
+          "status": "partial"
         }
       ]
     },
@@ -322,6 +357,21 @@
         {
           "species_id": "chlamydomonas-reinhardtii",
           "contribution_zh": "保留来自植物和动物共同祖先的鞭毛，是细胞运动结构的参照。",
+          "status": "partial"
+        },
+        {
+          "species_id": "trypanosoma-brucei",
+          "contribution_zh": "线粒体 coxII 转录本经过 RNA 编辑，亚端粒区保存 VSG 基因库。这是基因表达和抗原变异的机制，对身体构型问题只是间接相关。",
+          "status": "partial"
+        },
+        {
+          "species_id": "trichoplax-adhaerens",
+          "contribution_zh": "没有中央神经系统，较大个体的集体运动更无序。",
+          "status": "partial"
+        },
+        {
+          "species_id": "daphnia-pulex",
+          "contribution_zh": "溞属特有基因对生态挑战反应最明显。这提示环境响应，但表型可塑性的因果还没有在本页闭合。",
           "status": "partial"
         }
       ]
@@ -444,6 +494,11 @@
           "species_id": "moloch-horridus",
           "contribution_zh": "皮肤输水是一种取水行为与结构的结合。感觉机制不是本页的结论。",
           "status": "partial"
+        },
+        {
+          "species_id": "phycomyces-blakesleeanus",
+          "contribution_zh": "单细胞子实体能对光作出反应。光受体 madA 的剂量影响向光反应。完整机制仍未全部阐明。",
+          "status": "partial"
         }
       ]
     },
@@ -500,6 +555,31 @@
         {
           "species_id": "octopus-bimaculoides",
           "contribution_zh": "没有全基因组加倍，基因家族扩增仍可发生。它提醒人们不要把形态复杂直接等同于全基因组加倍。",
+          "status": "partial"
+        },
+        {
+          "species_id": "cyanidioschyzon-merolae",
+          "contribution_zh": "第一个完整的藻类基因组，16,520,305 bp，绝大多数基因没有内含子。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ginkgo-biloba",
+          "contribution_zh": "9.87 Gb 基因组的扩张主要来自长末端重复序列插入，而不是最近的全基因组加倍。与先前报告不同，页面保留了这一分歧。",
+          "status": "contested"
+        },
+        {
+          "species_id": "phycomyces-blakesleeanus",
+          "contribution_zh": "基因组经历广泛重复，最可能是全基因组加倍，并扩大了信号转导基因家族。",
+          "status": "partial"
+        },
+        {
+          "species_id": "daphnia-pulex",
+          "contribution_zh": "基因组草案约 200 Mb，却含有至少 30,907 个基因，原因是基因重复率升高。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "prochlorococcus-marinus",
+          "contribution_zh": "不同光适应菌株的基因组大小不同。本页生命树节点是菌株 PAC2，已发表的最小基因组数字属于其他菌株。",
           "status": "partial"
         }
       ]
@@ -758,6 +838,40 @@
       "multicellularity",
       "sex-reproduction",
       "secondary-metabolism"
+    ],
+    "trypanosoma-brucei": [
+      "development-body-plan"
+    ],
+    "salpingoeca-rosetta": [
+      "multicellularity"
+    ],
+    "cyanidioschyzon-merolae": [
+      "eukaryote-organelles",
+      "genome-size"
+    ],
+    "ginkgo-biloba": [
+      "genome-size",
+      "sex-reproduction"
+    ],
+    "phycomyces-blakesleeanus": [
+      "sensory-behaviour",
+      "genome-size"
+    ],
+    "trichoplax-adhaerens": [
+      "multicellularity",
+      "development-body-plan"
+    ],
+    "adineta-vaga": [
+      "sex-reproduction",
+      "dna-repair-extremes"
+    ],
+    "daphnia-pulex": [
+      "genome-size",
+      "development-body-plan"
+    ],
+    "prochlorococcus-marinus": [
+      "genome-size",
+      "eukaryote-organelles"
     ]
   }
 }

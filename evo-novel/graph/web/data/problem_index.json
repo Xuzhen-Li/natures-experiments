@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T15:39:21Z",
+  "generated_at": "2026-12-31T16:15:34Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -62,6 +62,7 @@
         "welwitschia-mirabilis",
         "moloch-horridus",
         "ramazzottius-varieornatus",
+        "adineta-vaga",
         "deinococcus-radiodurans",
         "physcomitrium-patens"
       ],
@@ -69,10 +70,11 @@
         47947,
         116307,
         320817,
+        681215,
         563955,
         821359
       ],
-      "count": 5
+      "count": 6
     },
     {
       "id": "longevity",
@@ -86,7 +88,8 @@
         "neoceratodus-forsteri",
         "apis-mellifera",
         "ramazzottius-varieornatus",
-        "caenorhabditis-elegans"
+        "caenorhabditis-elegans",
+        "ginkgo-biloba"
       ],
       "species_otts": [
         47947,
@@ -95,9 +98,10 @@
         773500,
         461645,
         320817,
-        395048
+        395048,
+        994084
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "dormancy",
@@ -132,16 +136,18 @@
         "dionaea-muscipula",
         "rosa-canina",
         "ophioglossum-reticulatum",
-        "saccharomyces-cerevisiae"
+        "saccharomyces-cerevisiae",
+        "phycomyces-blakesleeanus"
       ],
       "species_otts": [
         47947,
         14971,
         333885,
         901720,
-        356221
+        356221,
+        735973
       ],
-      "count": 5
+      "count": 6
     },
     {
       "id": "genome_expansion",
@@ -152,15 +158,21 @@
         "neoceratodus-forsteri",
         "phyllobates-terribilis",
         "ophioglossum-reticulatum",
-        "tetrahymena-thermophila"
+        "daphnia-pulex",
+        "tetrahymena-thermophila",
+        "ginkgo-biloba",
+        "trypanosoma-brucei"
       ],
       "species_otts": [
         773500,
         451900,
         901720,
-        180195
+        59086,
+        180195,
+        994084,
+        494245
       ],
-      "count": 4
+      "count": 7
     },
     {
       "id": "genome_reduction",
@@ -170,16 +182,22 @@
       "species_slugs": [
         "sapria-himalayana",
         "photocorynus-spiniceps",
+        "trichoplax-adhaerens",
+        "prochlorococcus-marinus",
         "paulinella-chromatophora",
-        "tetrahymena-thermophila"
+        "tetrahymena-thermophila",
+        "cyanidioschyzon-merolae"
       ],
       "species_otts": [
         1053599,
         3630306,
+        570365,
+        4646,
         247676,
-        180195
+        180195,
+        85503
       ],
-      "count": 4
+      "count": 7
     },
     {
       "id": "extreme_metabolism",
@@ -196,6 +214,7 @@
         "calypte-anna",
         "apis-mellifera",
         "halobacterium-salinarum",
+        "prochlorococcus-marinus",
         "thalassiosira-pseudonana"
       ],
       "species_otts": [
@@ -208,9 +227,10 @@
         810756,
         461645,
         33192,
+        4646,
         753596
       ],
-      "count": 10
+      "count": 11
     },
     {
       "id": "hypoxia_tolerance",
@@ -257,15 +277,17 @@
         "riftia-pachyptila",
         "sapria-himalayana",
         "elysia-chlorotica",
-        "paulinella-chromatophora"
+        "paulinella-chromatophora",
+        "salpingoeca-rosetta"
       ],
       "species_otts": [
         954033,
         1053599,
         388568,
-        247676
+        247676,
+        1002450
       ],
-      "count": 4
+      "count": 5
     },
     {
       "id": "terrestrialization",
@@ -315,6 +337,7 @@
         "octopus-bimaculoides",
         "dionaea-muscipula",
         "halobacterium-salinarum",
+        "phycomyces-blakesleeanus",
         "chlamydomonas-reinhardtii"
       ],
       "species_otts": [
@@ -324,9 +347,10 @@
         609510,
         14971,
         33192,
+        735973,
         33153
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "appendage_innovation",
@@ -407,8 +431,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 42,
-    "emerging_model": 6,
+    "classic_solved": 49,
+    "emerging_model": 8,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"
