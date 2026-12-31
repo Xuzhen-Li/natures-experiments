@@ -1,0 +1,322 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ginkgo-biloba)
+
+# 银杏 · *Ginkgo biloba*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`994084` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3311` · **GBIF**：[`2687885`](https://www.gbif.org/species/2687885)  
+**遗传学问题标签**：`基因组扩增` · `长寿`
+**大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size) · [性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
+
+> 2021 年的银杏基因组组装为 9.87 Gb，注释 27,832 个蛋白编码基因。基因组扩张主要来自长末端重复序列的插入，而不是最近的全基因组加倍。银杏和苏铁是仍然保留精子鞭毛的种子植物。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Plantae` |
+| 门 Phylum | `Tracheophyta` |
+| 纲 Class | `Ginkgoopsida` |
+| 目 Order | `Ginkgoales` |
+| 科 Family | `Ginkgoaceae` |
+| 属 Genus | `Ginkgo` |
+| 种 Species | `Ginkgo biloba` |
+
+> **分类路径**：`Plantae > Tracheophyta > Ginkgoopsida > Ginkgoales > Ginkgoaceae > Ginkgo > Ginkgo biloba`（OneZoom 节点 OTT `994084`）。GBIF Backbone 路径为 Plantae / Tracheophyta / Ginkgoopsida / Ginkgoales / Ginkgoaceae。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg/960px-20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg" alt="银杏 Ginkgo biloba" width="100%" />
+</p>
+<p align="center"><sub>银杏（Ginkgo biloba），波兰卡托维兹 Panewniki 方济各会修道院花园。摄影：Abraham，许可协议：CC BY 4.0。</sub></p>
+
+---
+
+## 自然志 · 很大的基因组，以及仍然带鞭毛的精子
+
+银杏（*Ginkgo biloba*）是裸子植物。Liu 等（2021）指出，裸子植物因为基因组大、重复序列多，此前缺少高质量参考基因组。他们报道了接近完整的银杏基因组，大小为 9.87 Gb，contig N50 为 1.58 Mb，scaffold N50 为 775 Mb。[S1]
+
+作者注释了 27,832 个蛋白编码基因，并指出此前一份草图基因组注释的 41,840 个基因并不准确。基因组扩张伴随着内含子明显延长，主要原因是长末端重复序列的插入，而不是最近发生的全基因组加倍，这与先前一份报告的结论不同。[S1]
+
+作者还在中央对、内鞭毛运输和动力蛋白家族中找到候选基因，这些基因与精子鞭毛的形成有关。这种鞭毛在种子植物中除银杏和苏铁外都已丢失。[S1]
+
+NCBI Datasets 当前参考记录为 `GCA_024626585.2`，级别为 Scaffold，总长 2,638,010,630 bp。这个长度与 2021 年论文的 9.87 Gb 不同，引用时要注明出处。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `994084`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。银杏常被称为活化石，但这个称呼本身不是年代测定。
+
+---
+
+## 身体构造与关键表型
+
+种子植物。精子鞭毛的形成与中央对、内鞭毛运输和动力蛋白家族的候选基因有关。[S1]
+
+2021 年论文报道基因组 9.87 Gb，27,832 个蛋白编码基因。[S1] NCBI 参考记录 `GCA_024626585.2` 总长 2,638,010,630 bp，级别 Scaffold。[S2]
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 银杏<br/>Ginkgo biloba (OTT 994084)"]
+  B["远缘对照 · 百岁兰<br/>Welwitschia mirabilis (OTT 47947)"]
+  C["远缘对照 · 小立碗藓<br/>Physcomitrium patens (OTT 821359)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **银杏** *Ginkgo biloba* | `994084` | 裸子植物中的大基因组，精子仍保留鞭毛 |
+| 远缘对照 | 百岁兰 *Welwitschia mirabilis* | `47947` | 另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。 |
+| 远缘对照 | 小立碗藓 *Physcomitrium patens* | `821359` | 陆生植物中的苔藓参照。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+2021 年论文报道基因组 9.87 Gb，27,832 个蛋白编码基因。[S1] NCBI 参考记录 `GCA_024626585.2` 总长 2,638,010,630 bp，级别 Scaffold。[S2]
+
+### 2. 已阐明的核心分子机制
+
+9.87 Gb 基因组的扩张主要来自长末端重复序列插入。精子鞭毛相关候选基因仍保留在银杏中。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 长末端重复序列为什么在银杏中持续积累，而没有被清除？
+
+### 4. 待核实事项
+
+- 物种精确起源年代 [待确认]
+- NCBI 当前参考记录长度与 2021 年论文不一致，原因 [待确认]
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Liu H, Wang X, Wang G, et al. (2021). The nearly complete genome of Ginkgo biloba illuminates gymnosperm evolution. Nature Plants. [https://doi.org/10.1038/s41477-021-00933-x](https://doi.org/10.1038/s41477-021-00933-x) | 来源 | 9.87 Gb，27,832 个基因，LTR 插入 |
+| `S2` | `1` | NCBI Datasets v2 genome report for Ginkgo biloba (TaxID 3311). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3311/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3311/dataset_report) | 来源 | GCA_024626585.2，2,638,010,630 bp |
+| `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 2687885. [https://www.gbif.org/species/2687885](https://www.gbif.org/species/2687885) | 来源 | OTT 994084 |
+
+### 图片版权与署名
+
+- 主图：[File:20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg](https://commons.wikimedia.org/wiki/File:20240602_Ginkgo_biloba_Mi%C5%82orz%C4%85b_dwuklapowy_Katowice_Panewniki.jpg)。银杏（Ginkgo biloba），波兰卡托维兹 Panewniki 方济各会修道院花园。摄影：Abraham，许可协议：CC BY 4.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Ginkgo biloba",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2026-12-31",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "ginkgo-biloba",
+  "sci_name": "Ginkgo biloba",
+  "common_zh": "银杏",
+  "common_en": "Ginkgo biloba",
+  "kingdom_or_clade": "Plantae / Tracheophyta / Ginkgoopsida / Ginkgoales / Ginkgoaceae",
+  "synonyms": [],
+  "ncbi_taxid": 3311,
+  "oz_ott": 994084,
+  "oz_name": "Ginkgo biloba",
+  "oz_note": "OneZoom 节点 OTT 994084（ozid -172531）。",
+  "origin_source": "S3",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "银杏",
+  "hook_title": "裸子植物中的大基因组，精子仍保留鞭毛",
+  "documentary_story": "2021 年的银杏基因组组装为 9.87 Gb，注释 27,832 个蛋白编码基因。基因组扩张主要来自长末端重复序列的插入，而不是最近的全基因组加倍。银杏和苏铁是仍然保留精子鞭毛的种子植物。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `994084`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。银杏常被称为活化石，但这个称呼本身不是年代测定。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "ginkgo-biloba-trait",
+      "name_zh": "裸子植物中的大基因组，精子仍保留鞭毛",
+      "name_en": "Ginkgo biloba",
+      "description_zh": "9.87 Gb 基因组的扩张主要来自长末端重复序列插入。精子鞭毛相关候选基因仍保留在银杏中。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "genome_expansion",
+        "longevity"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "种子植物。精子鞭毛的形成与中央对、内鞭毛运输和动力蛋白家族的候选基因有关。[S1]",
+    "physiology_zh": "9.87 Gb 基因组的扩张主要来自长末端重复序列插入。精子鞭毛相关候选基因仍保留在银杏中。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCA_024626585.2",
+    "assembly_level": "Scaffold",
+    "genome_size": {
+      "status": "measured",
+      "value": 2638010630,
+      "unit": "bp",
+      "note": "2021 年论文报道基因组 9.87 Gb，27,832 个蛋白编码基因。[S1] NCBI 参考记录 `GCA_024626585.2` 总长 2,638,010,630 bp，级别 Scaffold。[S2]",
+      "source_id": "S3"
+    },
+    "chromosome_number": null,
+    "ploidy": "[待确认]",
+    "sequencing_note": "2021 年论文报道基因组 9.87 Gb，27,832 个蛋白编码基因。[S1] NCBI 参考记录 `GCA_024626585.2` 总长 2,638,010,630 bp，级别 Scaffold。[S2]",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3311/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Welwitschia mirabilis",
+      "common_zh": "百岁兰",
+      "oz_ott": 47947,
+      "oz_name": "Welwitschia mirabilis",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。",
+      "why_close_zh": "另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Welwitschia mirabilis",
+      "common_zh": "百岁兰",
+      "oz_ott": 47947,
+      "oz_name": "Welwitschia mirabilis",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。",
+      "independence_zh": "另一种裸子植物，经历过独立的古代全基因组加倍，适合对照银杏基因组扩张的原因。"
+    },
+    {
+      "sci_name": "Physcomitrium patens",
+      "common_zh": "小立碗藓",
+      "oz_ott": 821359,
+      "oz_name": "Physcomitrium patens",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "陆生植物中的苔藓参照。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "陆生植物中的苔藓参照。",
+      "independence_zh": "陆生植物中的苔藓参照。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "ginkgo-biloba-solved",
+      "title_zh": "很大的基因组，以及仍然带鞭毛的精子",
+      "genes_or_pathways": [],
+      "summary_zh": "9.87 Gb 基因组的扩张主要来自长末端重复序列插入。精子鞭毛相关候选基因仍保留在银杏中。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1038/s41477-021-00933-x",
+      "source_id": "S1",
+      "verbatim_quote": "expansion of the G. biloba genome, accompanied by the notable extension of introns, was mainly caused by the insertion of long terminal repeats rather than the recent occurrence of whole-genome duplication events"
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "ginkgo-biloba-open",
+      "question_zh": "[推测] 长末端重复序列为什么在银杏中持续积累，而没有被清除？",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 47947,
+      "convergent_ott": 821359,
+      "problem_tags": [
+        "genome_expansion",
+        "longevity"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "genome_expansion",
+    "longevity"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Liu H, Wang X, Wang G, et al. (2021). The nearly complete genome of Ginkgo biloba illuminates gymnosperm evolution. Nature Plants.",
+      "url": "https://doi.org/10.1038/s41477-021-00933-x"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report for Ginkgo biloba (TaxID 3311).",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3311/dataset_report"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "OneZoom public API and GBIF Backbone usageKey 2687885.",
+      "url": "https://www.gbif.org/species/2687885"
+    }
+  ],
+  "pending_notes": [
+    "物种精确起源年代 [待确认]",
+    "NCBI 当前参考记录长度与 2021 年论文不一致，原因 [待确认]"
+  ]
+}
+```
+
+</details>
