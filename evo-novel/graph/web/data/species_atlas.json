@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T18:55:31Z",
+  "generated_at": "2026-12-31T18:57:39Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 108,
   "species": [
@@ -12675,7 +12675,7 @@
         }
       ],
       "pending_notes": [
-        "Glick & Chang 1956 Poultry Science 原文 PMID / DOI / 逐字摘要 [待确认]",
+        "Crossref 记录 Glick, Chang 与 Jaap 1956 年论文 “The Bursa of Fabricius and Antibody Production”，Poultry Science 35(1):224-225，DOI 10.3382/ps.0350224。PubMed 按该 DOI 检索没有返回记录，因此没有 PMID。原文逐字摘要本轮没有取得，标 `[待确认]`。来源：Crossref（https://api.crossref.org/works/10.3382/ps.0350224）。",
         "发现年：Oláh 2013 写 1954，Ribatti 2006 写 1956 [待确认]",
         "字母 B 作为 B 细胞命名来源的逐字句 [待确认]",
         "Gallus lafayetii（OneZoom）与 Gallus lafayettii（GBIF）拼写边界",
@@ -15383,7 +15383,7 @@
       ],
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。",
-        "文献中 Ciona intestinalis 与 Ciona robusta 的对应关系本轮未逐篇核对，标 `[待确认]`。",
+        "Brunetti 等（2015）根据形态证据提出，分子上区分的 Ciona intestinalis type A 和 type B 是不同物种：type A 对应 Ciona robusta，type B 对应 Ciona intestinalis。来源：Brunetti et al. 2015, Journal of Zoological Systematics and Evolutionary Research 53:186-193, doi:10.1111/jzs.12101。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。"
       ],
       "source_file": "species/Animalia/Chordata/Ascidiacea/Phlebobranchia/Cionidae/Ciona/Ciona_intestinalis/README.md",
@@ -20297,7 +20297,7 @@
         }
       ],
       "pending_notes": [
-        "GBIF 将 Streptomyces coelicolor 作为 Streptomyces albidoflavus 的异名，这一处理与文献通用名的关系在本页注明，但仍标 `[待确认]` 以便后续统一。",
+        "GBIF Backbone 把 Streptomyces coelicolor (Müller, 1908) Waksman & Henrici, 1948 记为异名，接受名是 Streptomyces albidoflavus (Rossi Doria, 1891) Waksman & Henrici, 1948。本页仍按文献通用名 Streptomyces coelicolor 建档。来源：GBIF（https://api.gbif.org/v1/species/3223691）。",
         "主图 File:Streptomyces coelicolor.jpg 原图为 437 × 616 像素，页面使用的 960px 地址是由这张原图放大的。Commons 上标明 Streptomyces coelicolor 的其他文件是蛋白结构图和基因组三联体图，不是培养物照片；另两张 gif 只有 250 × 250 像素。没有更大的、标明本种且许可可用的照片。",
         "几个数字都保留：2002 年论文的线性染色体为 8,667,507 bp；NCBI `GCF_008931305.1` 为 8,667,664 bp；NCBI `GCF_000203835.1` 为 9,054,847 bp。本页不把它们合并成一个数字。",
         "TimeTree 的成对查询没有返回 Streptomyces coelicolor 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"

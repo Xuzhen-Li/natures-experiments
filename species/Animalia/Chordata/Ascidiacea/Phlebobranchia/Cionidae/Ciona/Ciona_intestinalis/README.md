@@ -97,7 +97,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_018327825.1`，Chromosome 级别�
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。
-- 文献里 Ciona intestinalis 跟 Ciona robusta 怎么对应，这轮没逐篇对，标 `[待确认]`。
+- Brunetti 等（2015）根据形态证据提出，分子上区分的 Ciona intestinalis type A 和 type B 是不同物种：type A 对应 Ciona robusta，type B 对应 Ciona intestinalis。来源：Brunetti et al. 2015, Journal of Zoological Systematics and Evolutionary Research 53:186-193, doi:10.1111/jzs.12101。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。
 
 ---
@@ -321,7 +321,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_018327825.1`，Chromosome 级别�
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。",
-    "文献中 Ciona intestinalis 与 Ciona robusta 的对应关系本轮未逐篇核对，标 `[待确认]`。",
+    "Brunetti 等（2015）根据形态证据提出，分子上区分的 Ciona intestinalis type A 和 type B 是不同物种：type A 对应 Ciona robusta，type B 对应 Ciona intestinalis。来源：Brunetti et al. 2015, Journal of Zoological Systematics and Evolutionary Research 53:186-193, doi:10.1111/jzs.12101。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。"
   ]
 }

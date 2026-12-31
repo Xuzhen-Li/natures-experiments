@@ -134,7 +134,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- Glick & Chang 1956 年 *Poultry Science* 原文的 PMID、DOI 与逐字摘要 `[待确认]`。
+- Crossref 记录 Glick, Chang 与 Jaap 1956 年论文 “The Bursa of Fabricius and Antibody Production”，Poultry Science 35(1):224-225，DOI 10.3382/ps.0350224。PubMed 按该 DOI 检索没有返回记录，因此没有 PMID。原文逐字摘要本轮没有取得，标 `[待确认]`。来源：Crossref（https://api.crossref.org/works/10.3382/ps.0350224）。
 - 法氏囊功能发现年份的文献口径差异：Oláh 2013 记为 1954 年，Ribatti 2006 记为 1956 年 `[待确认]`。
 - 字母 `B` 作为 B 细胞命名来源的原始逐字表述 `[待确认]`。
 - 斯里兰卡原鸡在 OneZoom 中的 `Gallus lafayetii` 与 GBIF 中的 `Gallus lafayettii` 拼写边界。
@@ -544,7 +544,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "Glick & Chang 1956 Poultry Science 原文 PMID / DOI / 逐字摘要 [待确认]",
+    "Crossref 记录 Glick, Chang 与 Jaap 1956 年论文 “The Bursa of Fabricius and Antibody Production”，Poultry Science 35(1):224-225，DOI 10.3382/ps.0350224。PubMed 按该 DOI 检索没有返回记录，因此没有 PMID。原文逐字摘要本轮没有取得，标 `[待确认]`。来源：Crossref（https://api.crossref.org/works/10.3382/ps.0350224）。",
     "发现年：Oláh 2013 写 1954，Ribatti 2006 写 1956 [待确认]",
     "字母 B 作为 B 细胞命名来源的逐字句 [待确认]",
     "Gallus lafayetii（OneZoom）与 Gallus lafayettii（GBIF）拼写边界",
