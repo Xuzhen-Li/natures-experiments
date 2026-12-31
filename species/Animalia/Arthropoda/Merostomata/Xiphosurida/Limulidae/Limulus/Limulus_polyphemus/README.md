@@ -33,6 +33,10 @@
 
 *Eyes and nervous system of the horseshoe crab. Battelle BA, Ryan JF, Kempler KE, et al. (2016). Opsin Repertoire and Expression Patterns in Horseshoe Crabs: Evidence from the Genome of Limulus polyphemus. Genome Biology and Evolution, Fig. 1. doi:10.1093/gbe/evw100 (PMC4898813). Licence: CC BY 4.0; reproduced unchanged.*
 
+![美洲鲎线粒体基因组图谱](../../../../../../../../figures/verified_20270101_wave14r/PMC5317147.jpg)
+
+美洲鲎线粒体基因组图谱。Simpson SD, et al. (2017). The Draft Genome and Transcriptome of the Atlantic Horseshoe Crab, Limulus polyphemus. International journal of genomics, Fig. 1. [doi:10.1155/2017/7636513](https://doi.org/10.1155/2017/7636513) ([PMC5317147](https://pmc.ncbi.nlm.nih.gov/articles/PMC5317147/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 复眼、中眼，以及视蛋白
@@ -110,10 +114,12 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6850 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report) | 来源 | GCF_000517525.1，1,828,256,766 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 1010610 [https://www.gbif.org/species/1010610](https://www.gbif.org/species/1010610) | 来源 | OTT 511973 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6850/6853](https://timetree.org/pairwise/6850/6853) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Simpson SD, et al. (2017). The Draft Genome and Transcriptome of the Atlantic Horseshoe Crab, Limulus polyphemus. International journal of genomics. [https://doi.org/10.1155/2017/7636513](https://doi.org/10.1155/2017/7636513) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Atlantic_horseshoe_crab_(Limulus_polyphemus)_(1).jpg](https://commons.wikimedia.org/wiki/File:Atlantic_horseshoe_crab_(Limulus_polyphemus)_(1).jpg)。水族箱中的美洲鲎（Limulus polyphemus）。摄影：domdomegg，许可协议：CC BY 4.0。
+- 论文配图：Simpson SD, et al. (2017). [The Draft Genome and Transcriptome of the Atlantic Horseshoe Crab, Limulus polyphemus](https://doi.org/10.1155/2017/7636513), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -310,6 +316,12 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/6850/6853"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Simpson SD, et al. (2017). The Draft Genome and Transcriptome of the Atlantic Horseshoe Crab, Limulus polyphemus. International journal of genomics.",
+      "url": "https://doi.org/10.1155/2017/7636513"
     }
   ],
   "pending_notes": [

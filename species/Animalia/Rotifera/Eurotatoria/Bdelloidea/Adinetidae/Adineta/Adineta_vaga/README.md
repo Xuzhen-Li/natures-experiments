@@ -33,6 +33,10 @@
 
 Adineta vaga 不同个体之间的遗传交换。Vakhrusheva OA, et al. (2020). Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga. Nature communications, Fig. 5. [doi:10.1038/s41467-020-19614-y](https://doi.org/10.1038/s41467-020-19614-y) ([PMC7749112](https://pmc.ncbi.nlm.nih.gov/articles/PMC7749112/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![Adineta vaga 中部分 Penelope 反转录转座子的结构](../../../../../../../../figures/verified_20270101_wave14r/PMC3846280.jpg)
+
+Adineta vaga 中部分 Penelope 反转录转座子的结构。Arkhipova IR, et al. (2013). Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families. Mobile DNA, Fig. 2. [doi:10.1186/1759-8753-4-19](https://doi.org/10.1186/1759-8753-4-19) ([PMC3846280](https://pmc.ncbi.nlm.nih.gov/articles/PMC3846280/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 长期无性，以及与减数分裂不相容的基因组
@@ -107,11 +111,13 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
 | `S2` | `1` | NCBI Datasets v2 genome report for Adineta vaga (TaxID 104782). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/104782/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/104782/dataset_report) | 来源 | GCA_021613535.1，100,824,805 bp，6 条染色体 |
 | `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 1000794. [https://www.gbif.org/species/1000794](https://www.gbif.org/species/1000794) | 来源 | OTT 681215 |
 | `S4` | `1` | Wang W, He Z, Wang Q, Yang Y (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology. [https://doi.org/10.3390/biology14111507](https://doi.org/10.3390/biology14111507) | 来源 | 主图来源 |
+| `S5` | `1` | Arkhipova IR, et al. (2013). Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families. Mobile DNA. [https://doi.org/10.1186/1759-8753-4-19](https://doi.org/10.1186/1759-8753-4-19) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[PMC12650600 Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12650600/)。游荡旋轮虫 Adineta vaga 的群体及其放大形态（右上）。Wang W, et al. (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology, Fig. 2. doi:10.3390/biology14111507 (PMC12650600). Licence: CC BY 4.0; reproduced unchanged.
 - 论文配图：Vakhrusheva OA, et al. (2020). [Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga](https://doi.org/10.1038/s41467-020-19614-y), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 论文配图：Arkhipova IR, et al. (2013). [Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families](https://doi.org/10.1186/1759-8753-4-19), Fig. 2. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -321,6 +327,12 @@ NCBI 参考记录 `GCA_021613535.1`，Chromosome，100,824,805 bp，6 条染色�
       "tier": 1,
       "citation": "Wang W, He Z, Wang Q, Yang Y (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology.",
       "url": "https://doi.org/10.3390/biology14111507"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Arkhipova IR, et al. (2013). Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families. Mobile DNA.",
+      "url": "https://doi.org/10.1186/1759-8753-4-19"
     }
   ],
   "pending_notes": [
