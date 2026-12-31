@@ -9,7 +9,7 @@
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
-### [打开互动生命树 ↗](https://xuzhen-li.github.io/natures-experiments/) · [浏览分类学图文库](species/README.md) · [脾脏·免疫起源与 DC 演化专题](research/topics/spleen-immunity-dc-evolution.md) · [项目架构与规范](research/rethink-2026/01-product-and-architecture.md)
+### [打开互动生命树 ↗](https://xuzhen-li.github.io/natures-experiments/) · [浏览分类学图文库](species/README.md) · [按大生物学问题浏览](species/questions.md) · [脾脏·免疫起源与 DC 演化专题](research/topics/spleen-immunity-dc-evolution.md) · [项目架构与规范](research/rethink-2026/01-product-and-architecture.md)
 
 </div>
 
