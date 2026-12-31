@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组扩增`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> 1986 年做研究时，有人在布氏锥虫线粒体 *coxII* 转录本里揪出 四个 DNA 没编码的核苷酸，顺势提出 RNA 编辑。到了 2005 年，基因组分析又报出 11 条兆碱基级染色体，还有亚端粒区那套变异表面糖蛋白基因库。
+> 1986 年的研究在布氏锥虫线粒体 coxII 转录本中发现四个并不由 DNA 编码的核苷酸，并据此提出 RNA 编辑。2005 年的基因组分析报道了 11 条兆碱基级染色体，以及亚端粒区的变异表面糖蛋白基因库。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Trypanosoma` |
 | 种 Species | `Trypanosoma brucei` |
 
-> **分类路径**：`Protozoa > Euglenozoa > Kinetoplastea > Trypanosomatida > Trypanosomatidae > Trypanosoma > Trypanosoma brucei`（OneZoom 节点 OTT `494245`）。GBIF Backbone 把界记成 Protozoa，路径是 Euglenozoa / Kinetoplastea / Trypanosomatida / Trypanosomatidae。
+> **分类路径**：`Protozoa > Euglenozoa > Kinetoplastea > Trypanosomatida > Trypanosomatidae > Trypanosoma > Trypanosoma brucei`（OneZoom 节点 OTT `494245`）。GBIF Backbone 将界记为 Protozoa，路径为 Euglenozoa / Kinetoplastea / Trypanosomatida / Trypanosomatidae。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/11820_lores.jpg/960px-11820_lores.jpg" alt="非洲锥虫病血涂片中的锥虫" width="100%" />
@@ -29,25 +29,25 @@
 
 ## 自然志 · RNA 编辑，以及亚端粒区的表面抗原基因库
 
-布氏锥虫（*Trypanosoma brucei*）是非洲锥虫。Benne 等（1986）盯上它线粒体里的细胞色素氧化酶亚基 II（*coxII*）基因，发现在第 170 位氨基酸那儿有个移码。这个基因在好几种锥虫里都高度保守，说明多半还在干活。[S1]
+布氏锥虫（*Trypanosoma brucei*）是非洲锥虫。Benne 等（1986）发现，锥虫线粒体细胞色素氧化酶亚基 II（*coxII*）基因在第 170 位氨基酸处有一个移码。这个基因在不同锥虫物种中高度保守，提示它仍然有功能。[S1]
 
-他们顺手测了 *T. brucei* 和 *Crithidia fasciculata* 的 *coxII* 转录本，结果移码位置多出 四个核苷酸，刚好能把阅读框接回来，可 DNA 序列里根本没写这 四个碱基。Southern 杂交也没翻出第二个 *coxII* 基因。于是他们提出，这 四个额外核苷酸是转录期间或者转录之后，靠 RNA 编辑补上去的。[S1]
+作者测定了 *T. brucei* 和 *Crithidia fasciculata* 的 *coxII* 转录本，发现移码位置有四个额外的、能够恢复阅读框的核苷酸，而这些核苷酸并不由 DNA 编码。Southern 杂交没有找到第二个 *coxII* 基因。作者因此提出，这些额外核苷酸是在转录期间或之后由 RNA 编辑加上的。[S1]
 
-Berriman 等（2005）拿出了布氏锥虫 11 条兆碱基级染色体的序列。基因组有 26 Mb，预测出 9068 个基因，里面掺着约 900 个假基因和约 1700 个布氏锥虫特有基因。亚端粒区那几块大阵列里，存着 806 个变异表面糖蛋白（VSG）基因，寄生虫靠换这套衣服躲哺乳动物的免疫系统。多数 VSG 基因都是假基因，搞不好就是靠异位重组拼出能表达的嵌合基因。[S2]
+Berriman 等（2005）报道了布氏锥虫 11 条兆碱基级染色体的序列。基因组为 26 Mb，预测 9068 个基因，其中包括约 900 个假基因和约 1700 个布氏锥虫特有基因。大型亚端粒阵列保存着 806 个变异表面糖蛋白（VSG）基因，寄生虫用它们逃避哺乳动物免疫系统。多数 VSG 基因是假基因，可能通过异位重组生成被表达的嵌合基因。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收了它的叶节点（OTT `494245`），不过节点本身不带年代。这物种到底哪会儿起源，目前标 `[待确认]`。
+OneZoom 生命树收录该物种叶节点（OTT `494245`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-血涂片里能看到锥鞭毛体。线粒体 *coxII* 转录本会走 RNA 编辑，亚端粒区也留着 VSG 基因库。[S1][S2]
+血涂片中可见锥鞭毛体。线粒体 *coxII* 转录本经过 RNA 编辑。亚端粒区保存 VSG 基因库。[S1][S2]
 
-NCBI Datasets 记的参考基因组是 `GCF_000002445.2`，Chromosome 级别，总长 26,075,494 bp，一共 11 条染色体。[S3] 2005 年那篇论文写的则是 26 Mb。[S2]
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000002445.2`，组装级别为 Chromosome，总长 26,075,494 bp，11 条染色体。[S3] 2005 年论文写的基因组大小是 26 Mb。[S2]
 
 ---
 
@@ -74,15 +74,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome 级别，长 26,075,494 bp，11 条染色体。[S3] 2005 年那篇论文报的基因组大小是 26 Mb。[S2]
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000002445.2`，组装级别为 Chromosome，总长 26,075,494 bp，11 条染色体。[S3] 2005 年论文写的基因组大小是 26 Mb。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-*coxII* 转录本里多出来的核苷酸不在 DNA 编码里，所以当年提出了 RNA 编辑。亚端粒区还压着 806 个 VSG 基因。
+coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA 编辑。亚端粒区保存 806 个 VSG 基因。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] VSG 假基因到底怎么靠异位重组拼出能表达的嵌合基因，得把重组过程和表达切换放在一起看。
+[推测] VSG 假基因怎样通过异位重组生成被表达的嵌合基因，仍需要把重组过程和表达转换放在一起看。
 
 ### 4. 待核实事项
 
