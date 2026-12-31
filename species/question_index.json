@@ -81,6 +81,11 @@
           "species_id": "cyanophora-paradoxa",
           "contribution_zh": "灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。",
           "status": "partial"
+        },
+        {
+          "species_id": "guillardia-theta",
+          "contribution_zh": "隐藻保留了被吞入的真核藻类的缩小细胞核，即类核体，可用于研究次级内共生中内共生体的残余基因组为什么没有完全消失。",
+          "status": "partial"
         }
       ]
     },
@@ -332,6 +337,11 @@
           "species_id": "thermoplasma-acidophilum",
           "contribution_zh": "这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。",
           "status": "partial"
+        },
+        {
+          "species_id": "thermotoga-maritima",
+          "contribution_zh": "高温厌氧发酵细菌，其基因组中有许多与古菌相似的基因，为不同域之间的水平基因转移提供了证据。",
+          "status": "partial"
         }
       ]
     },
@@ -471,6 +481,11 @@
           "species_id": "cryptococcus-neoformans",
           "contribution_zh": "异性交配和同性交配都能诱导酵母转变为菌丝。两条途径共用许多信号组分，但对交配型位点编码蛋白的依赖不同。",
           "status": "partial"
+        },
+        {
+          "species_id": "puccinia-graminis",
+          "contribution_zh": "双核真菌可通过体细胞杂交交换整个细胞核，在没有有性生殖的情况下产生新的遗传组合。",
+          "status": "partial"
         }
       ]
     },
@@ -573,6 +588,11 @@
           "species_id": "lingula-anatina",
           "contribution_zh": "腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。",
           "status": "partial"
+        },
+        {
+          "species_id": "aurelia-aurita",
+          "contribution_zh": "季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。",
+          "status": "partial"
         }
       ]
     },
@@ -634,6 +654,11 @@
         {
           "species_id": "podospora-anserina",
           "contribution_zh": "缺失线粒体复合体 I 组装因子 CIA30 会明显延长寿命，同时严重损害有性生殖。",
+          "status": "partial"
+        },
+        {
+          "species_id": "arctica-islandica",
+          "contribution_zh": "极长寿的双壳类，不同种群的最大寿命相差很大，同时具有较强的低氧耐受能力。",
           "status": "partial"
         }
       ]
@@ -982,6 +1007,11 @@
         {
           "species_id": "klebsormidium-nitens",
           "contribution_zh": "可在陆地生活的早期链型藻。强光下激活叶黄素循环和蛋白修复相关机制。",
+          "status": "partial"
+        },
+        {
+          "species_id": "strigamia-maritima",
+          "contribution_zh": "多足类独立于昆虫进入陆地生活。该种缺少昆虫的嗅觉受体基因家族，可能依靠其他受体家族的扩张在空气中感知气味。",
           "status": "partial"
         }
       ]
@@ -1494,6 +1524,24 @@
     ],
     "notospermus-geniculatus": [
       "secondary-metabolism"
+    ],
+    "aurelia-aurita": [
+      "development-body-plan"
+    ],
+    "arctica-islandica": [
+      "ageing"
+    ],
+    "thermotoga-maritima": [
+      "dna-repair-extremes"
+    ],
+    "guillardia-theta": [
+      "eukaryote-organelles"
+    ],
+    "puccinia-graminis": [
+      "sex-reproduction"
+    ],
+    "strigamia-maritima": [
+      "land-transition"
     ]
   }
 }

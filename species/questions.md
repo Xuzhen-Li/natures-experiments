@@ -8,18 +8,18 @@
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（15 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（16 个物种）
 - [多细胞个体怎样形成，合作怎样维持](#multicellularity)（13 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（15 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（16 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（11 个物种）
-- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（14 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（19 个物种）
-- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（11 个物种）
+- [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（15 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（20 个物种）
+- [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（12 个物种）
 - [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（14 个物种）
 - [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（14 个物种）
 - [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（24 个物种）
-- [植物和脊椎动物怎样进入陆地生活](#land-transition)（12 个物种）
+- [植物和脊椎动物怎样进入陆地生活](#land-transition)（13 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（12 个物种）
 
 <a id="eukaryote-organelles"></a>
@@ -45,6 +45,7 @@
 | [Encephalitozoon cuniculi · *Encephalitozoon cuniculi*](Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md) | 微孢子虫保留了线粒体退化而来的线粒体小体。2001 年的研究推测其存在，2024 年的研究描述了其生长和分裂。系统发育分析支持微孢子虫与真菌有亲缘关系。 | 只解决了问题的一部分 |
 | [细小裸藻 · *Euglena gracilis*](Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md) | 光合眼虫，核基因组中有来自多个光合谱系的基因，支持其质体获得过程涉及多个来源的假说。这不是初级质体起源本身。 | 只解决了问题的一部分 |
 | [Cyanophora paradoxa · *Cyanophora paradoxa*](Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md) | 灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。 | 只解决了问题的一部分 |
+| [Guillardia theta · *Guillardia theta*](Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md) | 隐藻保留了被吞入的真核藻类的缩小细胞核，即类核体，可用于研究次级内共生中内共生体的残余基因组为什么没有完全消失。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -118,6 +119,7 @@
 | [激烈火球菌 · *Pyrococcus furiosus*](Archaea/Methanobacteriota/Thermococci/Thermococcales/Thermococcaceae/Pyrococcus/Pyrococcus_furiosus/README.md) | 超嗜热古菌。本页引用的是基因组可塑性比较，没有专门的 DNA 修复实验。 | 关键环节仍待确认 |
 | [詹氏甲烷球菌 · *Methanocaldococcus jannaschii*](Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md) | 来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。 | 只解决了问题的一部分 |
 | [Thermoplasma acidophilum · *Thermoplasma acidophilum*](Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md) | 这种无刚性细胞壁的古菌生活在高温酸性环境中。其染色体依靠 HTa、Alba 等蛋白质组织，并在进入稳定期时变得更紧凑。 | 只解决了问题的一部分 |
+| [海栖热袍菌 · *Thermotoga maritima*](Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md) | 高温厌氧发酵细菌，其基因组中有许多与古菌相似的基因，为不同域之间的水平基因转移提供了证据。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -161,6 +163,7 @@
 | [Podospora anserina · *Podospora anserina*](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | 缺失 CIA30 后，有性发育停在子囊孢子形成之前。 | 只解决了问题的一部分 |
 | [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 从专性有性到专性无性有多次独立转变，表型相似的有性和无性类型共存。 | 只解决了问题的一部分 |
 | [新型隐球菌 · *Cryptococcus neoformans*](Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md) | 异性交配和同性交配都能诱导酵母转变为菌丝。两条途径共用许多信号组分，但对交配型位点编码蛋白的依赖不同。 | 只解决了问题的一部分 |
+| [禾柄锈菌 · *Puccinia graminis*](Fungi/Basidiomycota/Pucciniomycetes/Pucciniales/Pucciniaceae/Puccinia/Puccinia_graminis/README.md) | 双核真菌可通过体细胞杂交交换整个细胞核，在没有有性生殖的情况下产生新的遗传组合。 | 只解决了问题的一部分 |
 
 <a id="development-body-plan"></a>
 
@@ -189,6 +192,7 @@
 | [长牡蛎 · *Crassostrea gigas*](Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md) | 贝壳形成比当时的理解更复杂，有细胞及其外泌体的广泛参与。 | 只解决了问题的一部分 |
 | [Saccoglossus kowalevskii · *Saccoglossus kowalevskii*](Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md) | 半索动物、棘皮动物和脊索动物同属后口动物。该种的胚胎实验表明，经典 Wnt 信号抑制前端命运并促进中轴命运，但最末端的命运不受同样影响。 | 只解决了问题的一部分 |
 | [鸭嘴海豆芽 · *Lingula anatina*](Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md) | 腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。 | 只解决了问题的一部分 |
+| [海月水母 · *Aurelia aurita*](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md) | 季节性温度变化诱导水螅体转变为水母。这一过程同时涉及保守的视黄酸信号和响应温度变化的分泌蛋白。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -209,6 +213,7 @@
 | [非洲鳉 · *Nothobranchius furzeri*](Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md) | 可在实验室繁殖的寿命最短的脊椎动物。野生来源品系的实验室中位寿命为 20 到 23 周。短寿命由哪些遗传变化造成，本页没有写成已经解决。 | 只解决了问题的一部分 |
 | [粟酒裂殖酵母 · *Schizosaccharomyces pombe*](Fungi/Ascomycota/Schizosaccharomycetes/Schizosaccharomycetales/Schizosaccharomycetaceae/Schizosaccharomyces/Schizosaccharomyces_pombe/README.md) | 缺失 Atp12 会缩短裂殖酵母的时序寿命，并伴随线粒体碎片化。 | 只解决了问题的一部分 |
 | [Podospora anserina · *Podospora anserina*](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | 缺失线粒体复合体 I 组装因子 CIA30 会明显延长寿命，同时严重损害有性生殖。 | 只解决了问题的一部分 |
+| [北极蛤 · *Arctica islandica*](Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md) | 极长寿的双壳类，不同种群的最大寿命相差很大，同时具有较强的低氧耐受能力。 | 只解决了问题的一部分 |
 
 <a id="symbiosis"></a>
 
@@ -309,6 +314,7 @@
 | [布氏轮藻 · *Chara braunii*](Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md) | 陆生植物从轮藻植物演化而来。布氏轮藻基因组与陆生植物的比较，找出了细胞壁、细胞分裂和激素等方面的共同特征。 | 只解决了问题的一部分 |
 | [火炬松 · *Pinus taeda*](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | 松纲裸子植物。本页主要记录巨大基因组，没有单独讨论登陆过程。 | 只解决了问题的一部分 |
 | [Klebsormidium nitens · *Klebsormidium nitens*](Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md) | 可在陆地生活的早期链型藻。强光下激活叶黄素循环和蛋白修复相关机制。 | 只解决了问题的一部分 |
+| [Strigamia maritima · *Strigamia maritima*](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md) | 多足类独立于昆虫进入陆地生活。该种缺少昆虫的嗅觉受体基因家族，可能依靠其他受体家族的扩张在空气中感知气味。 | 只解决了问题的一部分 |
 
 <a id="secondary-metabolism"></a>
 
