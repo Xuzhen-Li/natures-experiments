@@ -6,7 +6,7 @@
 **遗传学问题标签**：`感觉极端`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
-> 团藻是拿来拆多细胞化和发育的绿藻。1999 年那篇工作克隆出 *regA*，它在体细胞里把生殖活动按死。到了 2010 年比基因组，团藻跟单细胞的莱茵衣藻居然有差不多的蛋白编码本事。
+> 团藻是研究多细胞化和发育的绿藻。1999 年的研究克隆了 regA，它在体细胞中抑制生殖活动。2010 年的基因组比较显示，团藻和单细胞的莱茵衣藻有相近的蛋白编码能力。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Volvox` |
 | 种 Species | `Volvox carteri` |
 
-> **分类路径**：`Plantae > Chlorophyta > Chlorophyceae > Volvocales > Volvocaceae > Volvox > Volvox carteri`（OneZoom 节点 OTT `391120`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Plantae / Chlorophyta / Chlorophyceae / Volvocales / Volvocaceae。NCBI 参考基因组记录挂在 forma Volvox carteri f. nagariensis 名下，TaxID 3068，不是物种 TaxID 3067。
+> **分类路径**：`Plantae > Chlorophyta > Chlorophyceae > Volvocales > Volvocaceae > Volvox > Volvox carteri`（OneZoom 节点 OTT `391120`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Chlorophyta / Chlorophyceae / Volvocales / Volvocaceae。NCBI 参考基因组记录属于 forma Volvox carteri f. nagariensis，TaxID 3068，不是物种 TaxID 3067。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg/960px-Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg" alt="团藻 Volvox carteri" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-这张图出自开放获取论文，走 CC BY 协议，来源和许可写图底了，原文件没动。
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
 
 ![团藻球体中的体细胞和生殖细胞](../../../../../../../../figures/verified_20270101/OA27_vonderheyde2023_fig1_volvox_spheroid.jpg)
 
@@ -37,23 +37,23 @@
 
 ## 自然志 · 两种细胞，以及体细胞中的生殖抑制
 
-团藻（*Volvox carteri*）是多细胞绿藻。Kirk、Stark 和 Miller（1999）说，它就分两种细胞：迟早会死的体细胞，还有不朽的生殖细胞。[S1]
+团藻（*Volvox carteri*）是多细胞绿藻。Kirk、Stark 和 Miller（1999）写道，团藻有两种细胞：终有一死的体细胞，以及不朽的生殖细胞。[S1]
 
-他们拿转座子标签克隆出 *regA*，摸清它是生殖跟体细胞分化的总闸，专门在体细胞里压着生殖活动。这段 12.5 kb 的转录单位会吐出 6,725 核苷酸的 mRNA，体细胞刚启动分化就冒头，编出来的 111 kDa RegA 蛋白也蹲在细胞核里。[S1]
+该研究用转座子标签克隆并描述了 *regA*。这个基因是团藻生殖—体细胞分化中的主要调控基因，作用是在体细胞中抑制生殖活动。12.5 kb 的 *regA* 转录单位产生 6,725 核苷酸的 mRNA，在体细胞分化开始时出现。它编码 111 kDa 的 RegA 蛋白，该蛋白定位于细胞核。[S1]
 
-Prochnik 等（2010）测完团藻 138 Mb 基因组，拿约 14,500 个预测蛋白跟单细胞近亲莱茵衣藻对账。哪怕个体复杂度和生活史差得挺远，两边的蛋白编码本事却差不离，团藻特有的蛋白编码基因预测也少得可怜。倒是团藻目特有的蛋白堆得不少，里面有跟扩增、高度分区的细胞外基质沾边的料。他们顺着这账算下来，个体变复杂不一定靠蛋白编码能力大跃进，改改谱系特有蛋白也行。[S2]
+Prochnik 等（2010）测定了团藻 138 Mb 的基因组，并把约 14,500 个预测蛋白与单细胞近缘种莱茵衣藻比较。尽管个体复杂程度和生活史差别很大，两个物种的蛋白编码能力相近，物种特有的蛋白编码基因预测也很少。团藻富含团藻目特有的蛋白，其中包括与扩增且高度分区的细胞外基质有关的蛋白。作者认为，个体复杂性的增加可以伴随谱系特有蛋白的修饰，而不一定伴随蛋白编码能力的大规模创新。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树挂了它的叶节点（OTT `391120`），不过节点上没带年代。这物种到底哪会儿冒出来的，标 `[待确认]`。
+OneZoom 生命树收录该物种叶节点（OTT `391120`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-圆滚滚的多细胞绿藻，外圈排着体细胞，里面包着生殖细胞。体细胞长鞭毛，生殖细胞个头更大。[S3]
+球形多细胞绿藻。球体由外周的体细胞和内部的生殖细胞组成。体细胞有鞭毛，生殖细胞较大。[S3]
 
 NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。
 
@@ -86,11 +86,11 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
 
 ### 2. 已阐明的核心分子机制
 
-*regA* 在体细胞里压住生殖活动。团藻跟莱茵衣藻的蛋白编码本事差不离，复杂性落差更多跟谱系特有蛋白怎么改有关。
+regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能力相近，复杂性差异更多与谱系特有蛋白的修饰有关。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 体细胞和生殖细胞的分工在团藻近亲里怎么反复冒头又丢掉，还得把 *regA* 跟它的旁系同源基因放进这些类群里挨个比。
+[推测] 体细胞和生殖细胞的分工怎样在团藻近缘类群中多次出现或丢失，还需要把 regA 及其旁系同源基因放到这些类群中比较。
 
 ### 4. 待核实事项
 

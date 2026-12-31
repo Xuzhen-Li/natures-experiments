@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> 嗜酸热硫化叶菌是认氧气的嗜热嗜酸古菌。2005 年那篇基因组论文报出，菌株 DSM 639 的环状基因组长 2,225,959 bp，还点出它缺活跃的自主和非自主移动元件。
+> 嗜酸热硫化叶菌是好氧的嗜热嗜酸古菌。2005 年的基因组论文报道，菌株 DSM 639 的环状基因组为 2,225,959 bp，并指出它缺少活跃的自主和非自主移动元件。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Sulfolobus` |
 | 种 Species | `Sulfolobus acidocaldarius` |
 
-> **分类路径**：`Archaea > Thermoproteota > Thermoproteia > Sulfolobales > Sulfolobaceae > Sulfolobus > Sulfolobus acidocaldarius`（OneZoom 节点 OTT `98118`）。GBIF Backbone 记的是 ACCEPTED，界写 Archaea，路线走 Thermoproteota / Thermoproteia / Sulfolobales / Sulfolobaceae。这库前面写过的古菌档案就只有盐杆菌。NCBI 参考基因组记录挂在菌株 DSM 639 名下，TaxID 330779。
+> **分类路径**：`Archaea > Thermoproteota > Thermoproteia > Sulfolobales > Sulfolobaceae > Sulfolobus > Sulfolobus acidocaldarius`（OneZoom 节点 OTT `98118`）。GBIF Backbone 将本种记为 ACCEPTED，界为 Archaea，路径为 Thermoproteota / Thermoproteia / Sulfolobales / Sulfolobaceae。本库此前的古菌档案只有盐杆菌。NCBI 参考基因组记录属于菌株 DSM 639，TaxID 330779。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/MW001-good_022-new.jpg/960px-MW001-good_022-new.jpg" alt="嗜酸热硫化叶菌细胞表面结构" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-这张图出自开放获取论文，走 CC BY 协议，来源和许可写图底了，原文件没动。
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
 
 ![嗜酸热硫化叶菌 S 层糖链结构](../../../../../../../../figures/verified_20270101/OA28_peyfoon2010_fig1_sulfolobus_slayer_glycan.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 高温强酸中的古菌，以及较稳定的基因组
 
-嗜酸热硫化叶菌（*Sulfolobus acidocaldarius*）是好氧的嗜热嗜酸泉古菌，泡在陆地硫磺温泉里时，最吃 80 °C 和 pH 2 那套。[S1]
+嗜酸热硫化叶菌（*Sulfolobus acidocaldarius*）是好氧的嗜热嗜酸泉古菌，在陆地硫磺温泉中最适生长条件为 80 °C 和 pH 2。[S1]
 
-Chen 等（2005）拆了菌株 DSM 639 的基因组，这株菌在古菌和泉古菌圈子里用得很熟。环状基因组长 2,225,959 bp，G+C 含量 37%，算下来 2,292 个蛋白编码基因，里头 305 个是它自家独门，866 个归硫化叶菌属，另标出 82 个非翻译 RNA 基因。[S1]
+Chen 等（2005）描述了菌株 DSM 639 的基因组序列。该菌株已被用于许多古菌和泉古菌生物学研究。环状基因组为 2,225,959 bp，G+C 含量 37%，预测 2,292 个蛋白编码基因。其中 305 个蛋白编码基因是嗜酸热硫化叶菌独有的，866 个是硫化叶菌属特有的。另外鉴定并注释了 82 个非翻译 RNA 基因。[S1]
 
-按作者的账算，它大概缺活跃的自主和非自主移动元件，所以基因组稳当程度和排布路数，跟 *Sulfolobus solfataricus*、*Sulfolobus tokodaii* 差得挺远。基因组里还嵌着一个整合的、可能被抓进来的 pARN 型接合质粒，说不定能帮细胞之间换染色体基因。[S1]
+作者写道，由于可能缺少活跃的自主和非自主移动元件，嗜酸热硫化叶菌的基因组稳定性和组织方式，与 *Sulfolobus solfataricus* 和 *Sulfolobus tokodaii* 明显不同。该基因组含有一个整合的、可能被捕获的 pARN 型接合质粒，这可能促进嗜酸热硫化叶菌细胞之间的染色体基因交换。[S1]
 
-Peyfoon 等（2010）盯的是它 S 层糖蛋白的糖基化，报出好几个位点都挂着跟壳二糖连上的 N-糖链。[S2]
+Peyfoon 等（2010）研究了该种 S 层糖蛋白的糖基化，报道它在多个位点带有与壳二糖连接的 N-糖链。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树挂了它的叶节点（OTT `98118`），不过节点上没带年代。这物种到底哪会儿冒出来的，标 `[待确认]`。
+OneZoom 生命树收录该物种叶节点（OTT `98118`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-古菌细胞，表面顶着 S 层糖蛋白，好几个位点都有糖基化。[S2] 它们蹲在高温、强酸的陆地硫磺温泉里。[S1]
+古菌细胞。细胞表面有 S 层糖蛋白，该糖蛋白在多个位点被糖基化。[S2] 生长在高温、强酸的陆地硫磺温泉。[S1]
 
-NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GCF_000012285.1`，Complete Genome 级别，全长 2,225,959 bp，1 条染色体。[S3] 这跟 2005 年论文报的 2,225,959 bp 对得上。[S1]
+NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GCF_000012285.1`，组装级别为 Complete Genome，总长 2,225,959 bp，1 条染色体。[S3] 这与 2005 年论文的 2,225,959 bp 一致。[S1]
 
 ---
 
@@ -84,20 +84,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 给菌株 DSM 639（TaxID 330779）的参考基因组记录是 `GCF_000012285.1`，Complete Genome 级别，全长 2,225,959 bp，1 条染色体。[S3] 这跟 2005 年论文报的 2,225,959 bp 对得上。[S1]
+NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GCF_000012285.1`，组装级别为 Complete Genome，总长 2,225,959 bp，1 条染色体。[S3] 这与 2005 年论文的 2,225,959 bp 一致。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-菌株 DSM 639 环状基因组长 2,225,959 bp，缺活跃移动元件，基因组排布跟另外两种硫化叶菌不一样，S 层糖蛋白也在多个位点做了 N-糖基化。
+菌株 DSM 639 的环状基因组为 2,225,959 bp。缺少活跃移动元件，与另外两种硫化叶菌的基因组组织不同。S 层糖蛋白在多个位点被 N-糖基化。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 高温和强酸底下，少了活跃移动元件到底怎么撑住长期稳定，还得拉着移动元件活跃的近亲直接比一比。
+[推测] 高温和强酸条件下，缺少活跃移动元件怎样影响基因组长期稳定，还需要和移动元件活跃的近缘种做直接比较。
 
 ### 4. 待核实事项
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。
-- 主图走的是 CC BY-SA 3.0，不是 CC BY。
+- 主图许可为 CC BY-SA 3.0，不是 CC BY。
 - 本页引用的 Sulfolobus acidocaldarius 来源是基因组和 S 层糖蛋白，不是 DNA 修复实验。本页没有与「DNA 损伤中怎样活下来」直接对应的实验证据。来源：Chen et al. 2005, doi:10.1128/JB.187.14.4992-4999.2005。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sulfolobus acidocaldarius 与 Saccharolobus solfataricus 的最近共同祖先中位分化时间为 866 MYA，区间 678.2 - 1053.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2285/2287）。
 
