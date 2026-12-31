@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-25T07:54:48Z",
+  "generated_at": "2026-12-31T15:00:50Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 36,
+  "species_count": 42,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -13916,6 +13916,1879 @@
         "Hippocampus_erectus"
       ],
       "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "dugesia-japonica",
+      "sci_name": "Dugesia japonica",
+      "display_species": "Dugesia japonica",
+      "common_zh": "日本三角涡虫",
+      "common_en": "Dugesia japonica",
+      "kingdom_or_clade": "Animalia / Platyhelminthes / Rhabditophora / Tricladida / Dugesiidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6161,
+      "oz_ott": 101220,
+      "oz_name": "Dugesia japonica",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 101220（leaf 921015）；纲级为 Rhabditophora（OTT 3669734）。GBIF Backbone 未给出纲名。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "OneZoom leaf node for Dugesia japonica has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "东亚淡水环境中的自由生活涡虫",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "切下的片段可以重新长出头和尾，再生依赖成体多能干细胞新母细胞",
+      "documentary_story": "日本三角涡虫广泛分布于东亚。躯干片段前端再生头、后端再生尾。再生由新母细胞推动，这些干细胞能自我更新，并产生缺失的细胞类型。[S1][S3] 2018 年草案基因组为 1.56 Gb，约 80% 由重复序列组成。[S1] 长期无性克隆品系中，有效开放阅读框基因的 74% 检测到非同义 SNP，但体形和行为仍正常。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 101220），叶节点不带年代。再生能力的精确起源时间仍 [待确认]。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "可通过自体断裂进行无性繁殖；实验室克隆品系无性繁殖超过 20 年。[S2]",
+        "migration_or_dormancy": "本页未核对休眠。[待确认]",
+        "diet_or_nutrition": "淡水涡虫；具体食性本页未核对。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "dugesia_whole_body_regeneration",
+          "name_zh": "片段再生出完整身体",
+          "name_en": "whole-body regeneration from fragments",
+          "description_zh": "躯干片段前端再生头、后端再生尾，恢复头尾极性。再生依赖新母细胞。",
+          "value": "head and tail regeneration",
+          "unit": null,
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "regeneration"
+          ]
+        },
+        {
+          "trait_id": "dugesia_neoblasts",
+          "name_zh": "成体多能干细胞新母细胞",
+          "name_en": "adult pluripotent stem cells neoblasts",
+          "description_zh": "新母细胞能自我更新，并在再生时产生所有缺失的细胞类型。",
+          "value": "neoblasts",
+          "unit": null,
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "regeneration"
+          ]
+        },
+        {
+          "trait_id": "dugesia_asexual_mutations",
+          "name_zh": "长期无性克隆中积累大量非同义突变",
+          "name_en": "nonsynonymous SNPs in a long-term asexual clone",
+          "description_zh": "无性繁殖超过 20 年的克隆品系中，有效开放阅读框基因的 74% 检测到非同义 SNP，但表型仍正常。",
+          "value": "74% of genes with valid ORFs",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "身体扁平，头部呈三角形。两叶脑，每侧有九条侧枝。[S4]",
+        "physiology_zh": "新母细胞推动再生。敲低 miR-8b 会导致头部再生中的眼和中枢神经系统缺陷。[S3][S7]",
+        "cost_zh": "维持成体干细胞以及在无性繁殖中积累突变后仍保持正常功能的具体代价 [待确认]。",
+        "sources": [
+          "S3",
+          "S4",
+          "S7"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": "GCA_001938525.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 854187087,
+          "unit": "bp",
+          "note": "NCBI reference_only 报告 GCA_001938525.1，scaffold N50 1,740。2018 年草案 1.56 Gb；2022 年组装 1.13 Gb。",
+          "source_id": "S8"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "BioProject PRJNA338117。三套组装长度不同。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6161/dataset_report",
+        "sources": [
+          "S8",
+          "S1",
+          "S5"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室以无性克隆品系维持。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "已有细胞和分子实验方法，可用于研究数千个基因的功能。[S1]",
+        "ethics_or_permit": "扁形动物，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Schmidtea polychroa",
+          "common_zh": "多色裂虫",
+          "oz_ott": 39561,
+          "oz_name": "Schmidtea polychroa",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同科涡虫。",
+          "source_id": "S9",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其再生能力的定量差异。",
+          "difference_zh": "适合比较涡虫科内部的再生和生殖方式。",
+          "why_close_zh": "同科对照。"
+        },
+        {
+          "sci_name": "Girardia tigrina",
+          "common_zh": "虎纹三角涡虫",
+          "oz_ott": 101228,
+          "oz_name": "Girardia tigrina",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同科涡虫。",
+          "source_id": "S9",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其再生能力的定量差异。",
+          "difference_zh": "适合比较再生过程的异同。",
+          "why_close_zh": "同科对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Caenorhabditis elegans",
+          "common_zh": "秀丽隐杆线虫",
+          "oz_ott": 395048,
+          "oz_name": "Caenorhabditis elegans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "发育谱系固定的模式动物。",
+          "source_id": "S3",
+          "has_full_dossier": false,
+          "shared_trait_zh": "成体全身再生能力有限，与涡虫不同。",
+          "independence_zh": "作为再生能力的远缘对照。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "dugesia-neoblast",
+          "title_zh": "新母细胞与脑再生",
+          "genes_or_pathways": [
+            "neoblast"
+          ],
+          "summary_zh": "新母细胞自我更新，并产生再生所需的缺失细胞类型。",
+          "evidence_type": "review",
+          "doi_or_url": "https://doi.org/10.1111/j.1460-9568.2011.07819.x",
+          "source_id": "S3",
+          "verbatim_quote": "they can regenerate a brain from somatic pluripotent stem cells called neoblasts, which have the ability to produce themselves (self-renew) and to give rise to all missing cell types during regeneration"
+        },
+        {
+          "mechanism_id": "dugesia-mir8b",
+          "title_zh": "miR-8b 参与脑和眼点再生",
+          "genes_or_pathways": [
+            "miR-8b"
+          ],
+          "summary_zh": "敲低 miR-8b 后，头部再生中的眼和中枢神经系统出现严重缺陷。",
+          "evidence_type": "knockdown",
+          "doi_or_url": "https://doi.org/10.1242/bio.058538",
+          "source_id": "S7",
+          "verbatim_quote": "Knockdown miR-8b by anti-MIRs method caused severe defects of eyes and CNS."
+        },
+        {
+          "mechanism_id": "dugesia-genome",
+          "title_zh": "片段化但覆盖转录组的草案基因组",
+          "genes_or_pathways": [
+            "Djndk"
+          ],
+          "summary_zh": "1.56 Gb 草案覆盖组装转录组中 19,543 个基因的 99.4%，约 80% 为重复序列。",
+          "evidence_type": "genome_sequencing",
+          "doi_or_url": "https://doi.org/10.1186/s40851-018-0102-2",
+          "source_id": "S1",
+          "verbatim_quote": "producing a 1.56 Gb genome sequence (DjGenome ver1.0, including 202,925 scaffolds and N50 length 27,741 bp) that covers 99.4% of all 19,543 genes in the assembled transcriptome"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "dugesia-mutation-buffer",
+          "question_zh": "[推测] 无性克隆品系积累大量非同义突变后，如何仍保持正常功能？",
+          "why_tractable_zh": "比较高突变基因在再生和稳态维持中的表达。",
+          "negative_ott": 39561,
+          "convergent_ott": 395048,
+          "problem_tags": [
+            "regeneration"
+          ]
+        },
+        {
+          "puzzle_id": "dugesia-brain-position",
+          "question_zh": "[推测] 头部再生时，新母细胞如何决定生成脑？",
+          "why_tractable_zh": "在再生片段中追踪新母细胞后代和脑特异性基因的表达。",
+          "negative_ott": 101228,
+          "convergent_ott": 395048,
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "An Y, Kawaguchi A, Zhao C, et al. (2018). Draft genome of Dugesia japonica provides insights into conserved regulatory elements of the brain restriction gene nou-darake in planarians. Zoological Letters.",
+          "url": "https://doi.org/10.1186/s40851-018-0102-2"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Nishimura O, Hosoda K, Kawaguchi E, et al. (2015). Unusually Large Number of Mutations in Asexually Reproducing Clonal Planarian Dugesia japonica. PLOS ONE.",
+          "url": "https://doi.org/10.1371/journal.pone.0143525"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Umesono Y, Tasaki J, Nishimura K, et al. (2011). Regeneration in an evolutionarily primitive brain – the planarian Dugesia japonica model. European Journal of Neuroscience.",
+          "url": "https://doi.org/10.1111/j.1460-9568.2011.07819.x"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Nishimura O, Hirao Y, Tarui H, et al. (2012). Comparative transcriptome analysis between planarian Dugesia japonica and other platyhelminth species. BMC Genomics.",
+          "url": "https://doi.org/10.1186/1471-2164-13-289"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Tian Q, Guo Q, Guo Y, et al. (2022). Whole-genome sequence of the planarian Dugesia japonica combining Illumina and PacBio data. Genomics.",
+          "url": "https://doi.org/10.1016/j.ygeno.2022.110293"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Sakai M, Sakaizumi M (2012). The Complete Mitochondrial Genome of Dugesia japonica (Platyhelminthes; Order Tricladida). Zoological Science.",
+          "url": "https://doi.org/10.2108/zsj.29.672"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Liu H, Song Q, Zhen H, et al. (2021). miR-8b is involved in brain and eye regeneration of Dugesia japonica in head regeneration. Biology Open.",
+          "url": "https://doi.org/10.1242/bio.058538"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Dugesia japonica (TaxID 6161): GCA_001938525.1 (scaffold, 854,187,087 bp, scaffold N50 1,740, PRJNA338117).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6161/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 921015, OTT 101220) and GBIF Backbone usageKey 5892108.",
+          "url": "https://www.gbif.org/species/5892108"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "三套基因组组装的对应关系未逐项比较 [待确认]",
+        "再生能力精确起源年代 [待确认]",
+        "对照物种中文译名 [待确认]"
+      ],
+      "source_file": "species/Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Platyhelminthes",
+        "Rhabditophora",
+        "Tricladida",
+        "Dugesiidae",
+        "Dugesia",
+        "Dugesia_japonica"
+      ],
+      "github_doc_path": "species/Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "halobacterium-salinarum",
+      "sci_name": "Halobacterium salinarum",
+      "display_species": "Halobacterium salinarum",
+      "common_zh": "盐生盐杆菌",
+      "common_en": "Halobacterium salinarum",
+      "kingdom_or_clade": "Archaea / Halobacteriota / Halobacteria / Halobacteriales / Halobacteriaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Halobacterium halobium"
+      ],
+      "ncbi_taxid": 2242,
+      "oz_ott": 33192,
+      "oz_name": "Halobacterium salinarum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 33192（leaf 60063）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "OneZoom leaf node for Halobacterium salinarum has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "接近或达到饱和的盐水，包括盐湖、盐场和盐渍环境",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "在接近饱和的盐水中生活，紫膜中的细菌视紫红质由光驱动把质子泵出细胞",
+      "documentary_story": "盐生盐杆菌生长在接近或达到饱和的盐浓度中。1971 年，研究者从当时称为 Halobacterium halobium 的菌株紫膜中报道了类似视紫红质的蛋白质，后来称为细菌视紫红质。[S1][S3] NRC-1 基因组总长 2,571,010 bp，带有 91 个插入序列。[S2] 这类嗜盐古菌还能在石盐流体包裹体中长期存活。[S4]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 33192），叶节点不带年代。细菌视紫红质的精确起源时间仍 [待确认]。[S7]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "hours",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "古菌，以细胞分裂繁殖。",
+        "migration_or_dormancy": "可在石盐流体包裹体中长期存活。[S4]",
+        "diet_or_nutrition": "NRC-1 基因组编码氨基酸摄取与利用系统。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "halobacterium_salt",
+          "name_zh": "在接近饱和的盐浓度中生长",
+          "name_en": "growth near salt saturation",
+          "description_zh": "嗜盐古菌，生长在接近或达到饱和的盐浓度中。",
+          "value": "near or at saturation",
+          "unit": "salt",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "salinity_tolerance",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "halobacterium_br",
+          "name_zh": "光驱动的质子泵细菌视紫红质",
+          "name_en": "light-driven proton pump bacteriorhodopsin",
+          "description_zh": "1971 年从紫膜中报道类似视紫红质的蛋白质。",
+          "value": "bacteriorhodopsin",
+          "unit": null,
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "extreme_metabolism"
+          ]
+        },
+        {
+          "trait_id": "halobacterium_is",
+          "name_zh": "基因组中插入序列数量多",
+          "name_en": "numerous insertion sequences",
+          "description_zh": "NRC-1 基因组带有 91 个插入序列，分属 12 个家族。",
+          "value": "91 insertion sequences",
+          "unit": "count",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "细胞呈杆状，某些条件下呈球形。紫膜含有细菌视紫红质。[S1][S4]",
+        "physiology_zh": "细菌视紫红质利用光能把质子泵出细胞。基因组编码钠质子逆向转运和钾摄取系统。[S2][S3]",
+        "cost_zh": "生活方式依赖高盐环境。盐度下降时的稳定机制仍有部分问题未解决。[S4]",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_004799605.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2429680,
+          "unit": "bp",
+          "note": "NCBI 参考组装 ASM479960v1，菌株 91-R6，注释 2,597 个基因。2000 年论文报道 NRC-1 总长 2,571,010 bp。",
+          "source_id": "S6"
+        },
+        "chromosome_number": 3,
+        "ploidy": "haploid",
+        "sequencing_note": "BioProject PRJNA530823。参考菌株与 NRC-1 不同。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2242/dataset_report",
+        "sources": [
+          "S6",
+          "S2"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "易于培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "已有基因敲除和替换等遗传操作方法。[S2]",
+        "ethics_or_permit": "古菌，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Haloferax volcanii",
+          "common_zh": "沃氏富盐菌",
+          "oz_ott": 1094192,
+          "oz_name": "Haloferax volcanii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同纲嗜盐古菌。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其是否具有细菌视紫红质。",
+          "difference_zh": "适合比较盐适应与光能利用。",
+          "why_close_zh": "同纲对照。"
+        },
+        {
+          "sci_name": "Haloquadratum walsbyi",
+          "common_zh": "沃氏嗜盐方形菌",
+          "oz_ott": 512625,
+          "oz_name": "Haloquadratum walsbyi",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同纲方形嗜盐古菌。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "细胞形态为方形，与杆状或球形的盐生盐杆菌不同。",
+          "difference_zh": "适合比较高盐环境中的细胞形态。",
+          "why_close_zh": "同纲形态对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Deinococcus radiodurans",
+          "common_zh": "耐辐射奇球菌",
+          "oz_ott": 563955,
+          "oz_name": "Deinococcus radiodurans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "细菌中耐干燥和耐辐射的代表。",
+          "source_id": "S4",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同样能应对干燥等极端条件。",
+          "independence_zh": "跨域比较极端环境适应。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "halobacterium-br",
+          "title_zh": "紫膜中的细菌视紫红质",
+          "genes_or_pathways": [
+            "bacteriorhodopsin"
+          ],
+          "summary_zh": "1971 年从紫膜中报道类似视紫红质的蛋白质。",
+          "evidence_type": "biochemistry",
+          "doi_or_url": "https://doi.org/10.1038/newbio233149a0",
+          "source_id": "S1",
+          "verbatim_quote": "Rhodopsin-like Protein from the Purple Membrane of Halobacterium halobium"
+        },
+        {
+          "mechanism_id": "halobacterium-genome",
+          "title_zh": "NRC-1 基因组",
+          "genes_or_pathways": [
+            "insertion sequences"
+          ],
+          "summary_zh": "NRC-1 基因组总长 2,571,010 bp，91 个插入序列，2,630 个预测蛋白。",
+          "evidence_type": "genome_sequencing",
+          "doi_or_url": "https://doi.org/10.1073/pnas.190337797",
+          "source_id": "S2",
+          "verbatim_quote": "The genome sequence of Halobacterium species NRC-1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "halobacterium-light-energy",
+          "question_zh": "[推测] 细菌视紫红质在自然环境中对生长的贡献有多大？",
+          "why_tractable_zh": "在控制光照和氧气的培养中比较光驱动质子泵与呼吸作用。",
+          "negative_ott": 1094192,
+          "convergent_ott": 563955,
+          "problem_tags": [
+            "extreme_metabolism",
+            "sensory_extreme"
+          ]
+        },
+        {
+          "puzzle_id": "halobacterium-inclusion-survival",
+          "question_zh": "[推测] 石盐包裹体中的细胞是进入休眠，还是维持低水平代谢？",
+          "why_tractable_zh": "比较包裹体细胞与液体培养细胞的蛋白质和代谢状态。",
+          "negative_ott": 512625,
+          "convergent_ott": 563955,
+          "problem_tags": [
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "salinity_tolerance",
+        "extreme_metabolism",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Oesterhelt D, Stoeckenius W (1971). Rhodopsin-like Protein from the Purple Membrane of Halobacterium halobium. Nature New Biology.",
+          "url": "https://doi.org/10.1038/newbio233149a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Ng WV, Kennedy SP, Mahairas GG, et al. (2000). Genome sequence of Halobacterium species NRC-1. PNAS.",
+          "url": "https://doi.org/10.1073/pnas.190337797"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Eichler J (2023). Halobacterium salinarum: Life with more than a grain of salt. Microbiology.",
+          "url": "https://doi.org/10.1099/mic.0.001327"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Stan-Lotter H, Fendrihan S (2015). Halophilic Archaea: Life with Desiccation, Radiation and Oligotrophy over Geological Times. Life.",
+          "url": "https://doi.org/10.3390/life5031487"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Favreau C, Tribondeau A, Marugan M, et al. (2023). Molecular acclimation of Halobacterium salinarum to halite brine inclusions. Frontiers in Microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2022.1075274"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Halobacterium salinarum (TaxID 2242): GCF_004799605.1 (ASM479960v1, 2,429,680 bp, 2,597 genes, PRJNA530823).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2242/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 60063, OTT 33192) and GBIF Backbone usageKey 7357253.",
+          "url": "https://www.gbif.org/species/7357253"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "NRC-1 与 91-R6 基因组差异未逐项比较 [待确认]",
+        "细菌视紫红质精确起源年代 [待确认]",
+        "Halobacterium halobium 命名史细节 [待确认]"
+      ],
+      "source_file": "species/Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md",
+      "taxonomy_path": [
+        "Archaea",
+        "Halobacteriota",
+        "Halobacteria",
+        "Halobacteriales",
+        "Halobacteriaceae",
+        "Halobacterium",
+        "Halobacterium_salinarum"
+      ],
+      "github_doc_path": "species/Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "deinococcus-radiodurans",
+      "sci_name": "Deinococcus radiodurans",
+      "display_species": "Deinococcus radiodurans",
+      "common_zh": "耐辐射奇球菌",
+      "common_en": "Deinococcus radiodurans",
+      "kingdom_or_clade": "Bacteria / Deinococcota / Deinococci / Deinococcales / Deinococcaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 1299,
+      "oz_ott": 563955,
+      "oz_name": "Deinococcus radiodurans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 563955（leaf 16799）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S9",
+      "origin_quote": "OneZoom leaf node for Deinococcus radiodurans has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "耐辐射、耐干燥的细菌；模式菌株在实验室培养",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "基因组被打断后仍能重新拼接，蛋白质保护与 DNA 修复一起支撑耐辐射和耐干燥",
+      "documentary_story": "耐辐射奇球菌可以在每小时 50 Gy 的持续 γ 辐射下生长，也能从超过 10 kGy 的急性剂量中恢复。[S3] 它的基因组由两条染色体、一个大质粒和一个小质粒组成。[S1] 对电离辐射敏感的菌株在干燥六周后的存活率也下降，因此耐辐射可能与适应干燥有关。[S5] 细胞内锰高、铁低，蛋白质氧化损伤被认为比 DNA 损伤更能预测存活。[S3][S4]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 563955），叶节点不带年代。精确起源时间仍 [待确认]。[S9]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S5"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "hours",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S5"
+        },
+        "reproduction": "细菌，以细胞分裂繁殖。",
+        "migration_or_dormancy": "可在干燥六周后重新加水时恢复繁殖。[S5]",
+        "diet_or_nutrition": "异养细菌；具体营养需求本页未逐项核对。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "deinococcus_radiation",
+          "name_zh": "急性电离辐射后恢复生长",
+          "name_en": "recovery after acute ionizing radiation",
+          "description_zh": "可在每小时 50 Gy 的持续 γ 辐射下生长，并从超过 10 kGy 的急性剂量中恢复。",
+          "value": ">10 kGy acute",
+          "unit": "kGy",
+          "quant_status": "measured",
+          "source_id": "S3",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "trait_id": "deinococcus_desiccation",
+          "name_zh": "干燥六周后仍能存活",
+          "name_en": "survival after six weeks of desiccation",
+          "description_zh": "41 株辐射敏感菌株在干燥六周后的存活率低于野生型，干燥过程中双链断裂增加。",
+          "value": "6 weeks desiccation",
+          "unit": "weeks",
+          "quant_status": "measured",
+          "source_id": "S5",
+          "problem_tags": [
+            "desiccation_tolerance",
+            "dormancy"
+          ]
+        },
+        {
+          "trait_id": "deinococcus_multicopy",
+          "name_zh": "每个细胞保存多份基因组拷贝",
+          "name_en": "multiple genome copies per cell",
+          "description_zh": "每个细胞有 4 到 10 份基因组拷贝。",
+          "value": "4 to 10 genome copies",
+          "unit": "copies",
+          "quant_status": "measured",
+          "source_id": "S7",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "球形细菌，细胞常成对或四个一组。基因组由两条染色体、一个大质粒和一个小质粒组成。[S1]",
+        "physiology_zh": "辐照后限制 DNA 降解和断片扩散；细胞内锰高、铁低，锰复合物可减少依赖铁的活性氧。[S2][S3][S4]",
+        "cost_zh": "维持多份基因组拷贝和修复系统需要物质投入，正常生长条件下的具体成本 [待确认]。",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_020546685.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 3279598,
+          "unit": "bp",
+          "note": "NCBI 参考组装 ASM2054668v1，菌株 ATCC 13939，注释 3,210 个基因。1999 年论文总长 3,284,156 bp。",
+          "source_id": "S8"
+        },
+        "chromosome_number": 4,
+        "ploidy": "haploid",
+        "sequencing_note": "BioProject PRJNA530377。NCBI 记录为 4 条染色体或复制子，对应两条染色体和两个质粒。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1299/dataset_report",
+        "sources": [
+          "S8",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "已有基因组工程和基因沉默方法的报道，本页未逐篇核对方法学文献。[待确认]",
+        "ethics_or_permit": "细菌，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S8"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Deinococcus geothermalis",
+          "common_zh": "嗜热奇球菌",
+          "oz_ott": 744354,
+          "oz_name": "Deinococcus geothermalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属耐辐射物种。",
+          "source_id": "S9",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其与耐辐射奇球菌的定量差异。",
+          "difference_zh": "适合比较奇球菌属内部抗逆基因组合。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Salmonella enterica",
+          "common_zh": "肠道沙门氏菌",
+          "oz_ott": 338023,
+          "oz_name": "Salmonella enterica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "常用的辐射敏感细菌。",
+          "source_id": "S2",
+          "has_full_dossier": false,
+          "trait_absent_zh": "不具备耐辐射奇球菌那样的极端辐射耐受。",
+          "difference_zh": "作为修复能力的敏感基线。",
+          "why_close_zh": "辐射敏感对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ramazzottius varieornatus",
+          "common_zh": "横纲水熊虫",
+          "oz_ott": 320817,
+          "oz_name": "Ramazzottius varieornatus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "动物中兼具耐辐射与耐干燥能力的代表。",
+          "source_id": "S3",
+          "has_full_dossier": false,
+          "shared_trait_zh": "独立演化出耐辐射和耐干燥能力。",
+          "independence_zh": "跨域比较 DNA 与蛋白质保护策略。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "deinococcus-genome",
+          "title_zh": "四个复制子组成的基因组",
+          "genes_or_pathways": [
+            "chromosome 1",
+            "chromosome 2",
+            "megaplasmid"
+          ],
+          "summary_zh": "基因组由两条染色体、一个大质粒和一个小质粒组成，总长 3,284,156 bp。",
+          "evidence_type": "genome_sequencing",
+          "doi_or_url": "https://doi.org/10.1126/science.286.5444.1571",
+          "source_id": "S1",
+          "verbatim_quote": "The complete genome sequence of the radiation-resistant bacterium Deinococcus radiodurans R1 is composed of two chromosomes (2,648,638 and 412,348 base pairs), a megaplasmid (177,466 base pairs), and a small plasmid (45,704 base pairs), yielding a total genome of 3,284,156 base pairs."
+        },
+        {
+          "mechanism_id": "deinococcus-desiccation",
+          "title_zh": "耐辐射与耐干燥共享部分功能",
+          "genes_or_pathways": [
+            "DNA double-strand break repair"
+          ],
+          "summary_zh": "41 株辐射敏感菌株在干燥六周后的存活率低于野生型。",
+          "evidence_type": "mutant_screen",
+          "doi_or_url": "https://doi.org/10.1128/jb.178.3.633-637.1996",
+          "source_id": "S5",
+          "verbatim_quote": "functions necessary to survive ionizing radiation are also necessary to survive prolonged desiccation"
+        },
+        {
+          "mechanism_id": "deinococcus-mn",
+          "title_zh": "锰积累与蛋白质保护",
+          "genes_or_pathways": [
+            "Mn(II)"
+          ],
+          "summary_zh": "细胞内锰高、铁低，抗辐射能力随外加氯化锰浓度变化。",
+          "evidence_type": "physiology",
+          "doi_or_url": "https://doi.org/10.1126/science.1103185",
+          "source_id": "S3",
+          "verbatim_quote": "Accumulation of Mn(II) in Deinococcus radiodurans facilitates gamma-radiation resistance."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "deinococcus-mechanism-weights",
+          "question_zh": "[推测] 锰复合物保护蛋白质、限制断片扩散和多拷贝模板，各自对存活的贡献有多大？",
+          "why_tractable_zh": "在野生型和锰摄取缺陷株中同时测量蛋白质氧化、双链断裂和修复完成时间。",
+          "negative_ott": 338023,
+          "convergent_ott": 320817,
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        },
+        {
+          "puzzle_id": "deinococcus-desiccation-origin",
+          "question_zh": "[推测] 耐辐射是否由耐干燥选择而来？",
+          "why_tractable_zh": "比较奇球菌属内不同耐干燥能力的物种在干燥和辐照下的修复基因表达。",
+          "negative_ott": 744354,
+          "convergent_ott": 320817,
+          "problem_tags": [
+            "desiccation_tolerance",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "White O, Eisen JA, Heidelberg JF, et al. (1999). Genome Sequence of the Radioresistant Bacterium Deinococcus radiodurans R1. Science.",
+          "url": "https://doi.org/10.1126/science.286.5444.1571"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Cox MM, Battista JR (2005). Deinococcus radiodurans — the consummate survivor. Nature Reviews Microbiology.",
+          "url": "https://doi.org/10.1038/nrmicro1264"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Daly MJ, Gaidamakova EK, Matrosova VY, et al. (2004). Accumulation of Mn(II) in Deinococcus radiodurans facilitates gamma-radiation resistance. Science.",
+          "url": "https://doi.org/10.1126/science.1103185"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Daly MJ (2009). A new perspective on radiation resistance based on Deinococcus radiodurans. Nature Reviews Microbiology.",
+          "url": "https://doi.org/10.1038/nrmicro2073"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Mattimore V, Battista JR (1996). Radioresistance of Deinococcus radiodurans: functions necessary to survive ionizing radiation are also necessary to survive prolonged desiccation. Journal of Bacteriology.",
+          "url": "https://doi.org/10.1128/jb.178.3.633-637.1996"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Slade D, Radman M (2011). Oxidative Stress Resistance in Deinococcus radiodurans. Microbiology and Molecular Biology Reviews.",
+          "url": "https://doi.org/10.1128/MMBR.00015-10"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Floc'h K, Lacroix F, Servant P, et al. (2019). Cell morphology and nucleoid dynamics in dividing Deinococcus radiodurans. Nature Communications.",
+          "url": "https://doi.org/10.1038/s41467-019-11725-5"
+        },
+        {
+          "id": "S8",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Deinococcus radiodurans (TaxID 1299): GCF_020546685.1 (ASM2054668v1, 3,279,598 bp, 3,210 genes, PRJNA530377).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1299/dataset_report"
+        },
+        {
+          "id": "S9",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 16799, OTT 563955) and GBIF Backbone usageKey 9797722.",
+          "url": "https://www.gbif.org/species/9797722"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "1999 年论文与 NCBI 参考组装总长不同，差异来源 [待确认]",
+        "精确起源年代 [待确认]",
+        "基因组工程方法学文献未逐篇核对 [待确认]"
+      ],
+      "source_file": "species/Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Deinococcota",
+        "Deinococci",
+        "Deinococcales",
+        "Deinococcaceae",
+        "Deinococcus",
+        "Deinococcus_radiodurans"
+      ],
+      "github_doc_path": "species/Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "tetrahymena-thermophila",
+      "sci_name": "Tetrahymena thermophila",
+      "display_species": "Tetrahymena thermophila",
+      "common_zh": "嗜热四膜虫",
+      "common_en": "Tetrahymena thermophila",
+      "kingdom_or_clade": "Chromista / Ciliophora / Oligohymenophorea / Hymenostomatida / Tetrahymenidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5911,
+      "oz_ott": 180195,
+      "oz_name": "Tetrahymena thermophila",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 180195（leaf 90965）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "OneZoom leaf node for Tetrahymena thermophila has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水中自由生活的纤毛虫",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "同一个细胞里有小核和大核，端粒酶和自我剪接 RNA 都先在四膜虫中被发现",
+      "documentary_story": "嗜热四膜虫同一个细胞里有小核和大核。小核保存用于有性生殖的基因组，大核负责基因表达。[S4] 大核分化时删除约 12,000 个内部删除序列，约占基因组的三分之一。[S5] Greider 与 Blackburn（1985）在四膜虫提取物中发现了向端粒引物添加 TTGGGG 重复的端粒末端转移酶。[S2] Kruger 等（1982）证明一段 413 bp 插入序列可以自我剪接。[S3]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 180195），叶节点不带年代。核二态性的精确起源时间仍 [待确认]。[S7]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S4"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "hours",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S4"
+        },
+        "reproduction": "营养充足时以二分裂进行无性繁殖；有性生殖时两个细胞配对。[S4][S5]",
+        "migration_or_dormancy": "本页未核对休眠阶段。[待确认]",
+        "diet_or_nutrition": "自由生活的捕食性单细胞生物。[S4]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "tetrahymena_nuclear_dimorphism",
+          "name_zh": "同一细胞中的小核与大核",
+          "name_en": "germline micronucleus and somatic macronucleus",
+          "description_zh": "小核保存有性生殖基因组，大核由小核基因组加工而来并负责基因表达。",
+          "value": "MIC and MAC",
+          "unit": null,
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        },
+        {
+          "trait_id": "tetrahymena_dna_elimination",
+          "name_zh": "大核发育时删除约三分之一基因组",
+          "name_en": "programmed DNA elimination",
+          "description_zh": "大核分化时删除约 12,000 个 IES，约占基因组的三分之一。",
+          "value": "about 12,000 IESs; about one-third of the genome",
+          "unit": "fraction",
+          "quant_status": "measured",
+          "source_id": "S5",
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        },
+        {
+          "trait_id": "tetrahymena_mac_chromosomes",
+          "name_zh": "大核基因组由约 225 条染色体组成",
+          "name_en": "macronuclear chromosomes",
+          "description_zh": "大核基因组长约 104 Mb，由约 225 条染色体组成，预测蛋白编码基因超过 27,000 个。",
+          "value": "approximately 225 chromosomes",
+          "unit": "chromosomes",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "全身覆盖纤毛，口器位于细胞前端。细胞内部有一个小核和一个大核。[S4]",
+        "physiology_zh": "端粒由 TTGGGG 重复组成，端粒酶可把这些重复加到端粒末端。大核 rRNA 基因插入序列可以自我剪接。[S2][S3]",
+        "cost_zh": "维持两套细胞核和大规模基因组重排的具体代价 [待确认]。",
+        "sources": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000189635.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 103014375,
+          "unit": "bp",
+          "note": "NCBI 参考组装 JCVI-TTA1-2.2，菌株 SB210，注释 26,996 个基因。2006 年论文给出大核基因组约 104 Mb。",
+          "source_id": "S6"
+        },
+        "chromosome_number": null,
+        "ploidy": "micronucleus diploid; macronucleus highly polyploid [待确认]",
+        "sequencing_note": "BioProject PRJNA12564。大核染色体数目约 225 条来自 2006 年估计。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5911/dataset_report",
+        "sources": [
+          "S6",
+          "S4"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "分子生物学和细胞生物学模式生物，已有遗传操作方法。[S4]",
+        "ethics_or_permit": "纤毛虫，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Tetrahymena pyriformis",
+          "common_zh": "梨形四膜虫",
+          "oz_ott": 754194,
+          "oz_name": "Tetrahymena pyriformis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属纤毛虫。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其端粒酶研究史。",
+          "difference_zh": "适合比较四膜虫属内部差异。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Paramecium tetraurelia",
+          "common_zh": "草履虫",
+          "oz_ott": 568130,
+          "oz_name": "Paramecium tetraurelia",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同纲纤毛虫，同样具有核二态性。",
+          "source_id": "S5",
+          "has_full_dossier": false,
+          "trait_absent_zh": "与嗜热四膜虫不是同一物种。",
+          "difference_zh": "适合比较程序性 DNA 删除的异同。",
+          "why_close_zh": "同纲核二态性对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "端粒研究中常用的真核模式生物。",
+          "source_id": "S2",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同样具有端粒，但没有纤毛虫的大小核分工。",
+          "independence_zh": "跨类群比较端粒维持方式。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "tetrahymena-telomerase",
+          "title_zh": "端粒末端转移酶",
+          "genes_or_pathways": [
+            "telomerase",
+            "TTGGGG"
+          ],
+          "summary_zh": "无细胞提取物能把串联的 TTGGGG 重复加到端粒引物上。",
+          "evidence_type": "biochemistry",
+          "doi_or_url": "https://doi.org/10.1016/0092-8674(85)90170-9",
+          "source_id": "S2",
+          "verbatim_quote": "Identification of a specific telomere terminal transferase activity in Tetrahymena extracts"
+        },
+        {
+          "mechanism_id": "tetrahymena-ribozyme",
+          "title_zh": "rRNA 插入序列自我剪接",
+          "genes_or_pathways": [
+            "group I intron"
+          ],
+          "summary_zh": "413 bp 插入序列可以在没有蛋白质的情况下自我剪接。",
+          "evidence_type": "biochemistry",
+          "doi_or_url": "https://doi.org/10.1016/0092-8674(82)90414-7",
+          "source_id": "S3",
+          "verbatim_quote": "Self-splicing RNA: Autoexcision and autocyclization of the ribosomal RNA intervening sequence of Tetrahymena"
+        },
+        {
+          "mechanism_id": "tetrahymena-elimination",
+          "title_zh": "小 RNA 介导的 DNA 删除",
+          "genes_or_pathways": [
+            "scnRNA",
+            "IES"
+          ],
+          "summary_zh": "删除约 12,000 个 IES，约占基因组三分之一。",
+          "evidence_type": "review",
+          "doi_or_url": "https://doi.org/10.1098/rsob.170172",
+          "source_id": "S5",
+          "verbatim_quote": "DNA elimination in Tetrahymena thermophila removes approximately 12 000 internal eliminated sequences (IESs), which correspond to one-third of the genome"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "tetrahymena-why-eliminate",
+          "question_zh": "[推测] 程序性 DNA 删除为什么要删除如此大量的序列？",
+          "why_tractable_zh": "比较不同纤毛虫中被删除序列的组成，以及删除失败对细胞的影响。",
+          "negative_ott": 568130,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "genome_reduction"
+          ]
+        },
+        {
+          "puzzle_id": "tetrahymena-mac-chromosomes",
+          "question_zh": "[推测] 大核中约 225 条染色体如何形成和维持？",
+          "why_tractable_zh": "结合长读长测序和端粒定位描述大核染色体边界和拷贝数。",
+          "negative_ott": 754194,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "genome_expansion"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction",
+        "genome_expansion"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Blackburn EH, Gall JG (1978). A tandemly repeated sequence at the termini of the extrachromosomal ribosomal RNA genes in Tetrahymena. Journal of Molecular Biology.",
+          "url": "https://doi.org/10.1016/0022-2836(78)90294-2"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Greider CW, Blackburn EH (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. Cell.",
+          "url": "https://doi.org/10.1016/0092-8674(85)90170-9"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Kruger K, Grabowski PJ, Zaug AJ, et al. (1982). Self-splicing RNA: Autoexcision and autocyclization of the ribosomal RNA intervening sequence of Tetrahymena. Cell.",
+          "url": "https://doi.org/10.1016/0092-8674(82)90414-7"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Eisen JA, Coyne RS, Wu M, et al. (2006). Macronuclear Genome Sequence of the Ciliate Tetrahymena thermophila, a Model Eukaryote. PLoS Biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.0040286"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Noto T, Mochizuki K (2017). Whats, hows and whys of programmed DNA elimination in Tetrahymena. Open Biology.",
+          "url": "https://doi.org/10.1098/rsob.170172"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Tetrahymena thermophila (TaxID 5911): GCF_000189635.1 (JCVI-TTA1-2.2, 103,014,375 bp, 26,996 genes, PRJNA12564).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5911/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 90965, OTT 180195) and GBIF Backbone usageKey 10229378.",
+          "url": "https://www.gbif.org/species/10229378"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "大核染色体精确数目 [待确认]",
+        "核二态性精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Ciliophora",
+        "Oligohymenophorea",
+        "Hymenostomatida",
+        "Tetrahymenidae",
+        "Tetrahymena",
+        "Tetrahymena_thermophila"
+      ],
+      "github_doc_path": "species/Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "physcomitrium-patens",
+      "sci_name": "Physcomitrium patens",
+      "display_species": "Physcomitrium patens",
+      "common_zh": "小立碗藓",
+      "common_en": "Physcomitrium patens",
+      "kingdom_or_clade": "Plantae / Bryophyta / Bryopsida / Funariales / Funariaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Physcomitrella patens"
+      ],
+      "ncbi_taxid": 3218,
+      "oz_ott": 821359,
+      "oz_name": "Physcomitrella patens",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 821359（leaf 142232），节点名称为异名 Physcomitrella patens；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "OneZoom leaf node is named Physcomitrella patens and has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary",
+        "devonian"
+      ],
+      "habitat_biome": "陆生苔藓，实验室中以配子体培养",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "单倍体配子体占优势，转入的 DNA 大多通过同源重组整合，基因打靶效率高于 90%",
+      "documentary_story": "小立碗藓的生活史以单倍体配子体为主。[S3] 1997 年的基因打靶实验测得效率高于 90%，与酵母处于同一范围。[S2] 2008 年的基因组比较显示，它与开花植物的分化时间超过 4 亿年，并记录了植物登陆相关的基因组变化。[S1] 外源脱落酸会诱导营养繁殖体形成。[S4]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 821359），名称为异名 Physcomitrella patens，叶节点不带年代。Rensing 等（2008）指出它与开花植物的分化时间超过 4 亿年。[S1] 物种本身的精确起源时间仍 [待确认]。[S7]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S3"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S3"
+        },
+        "reproduction": "世代交替，单倍体配子体占优势；单倍体组织可以无性繁殖。[S3]",
+        "migration_or_dormancy": "外源脱落酸诱导营养繁殖体，为条件合适时重新生长做准备。[S4]",
+        "diet_or_nutrition": "光合自养植物。"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "physcomitrium_gene_targeting",
+          "name_zh": "基因打靶效率高于 90%",
+          "name_en": "gene targeting efficiency above 90%",
+          "description_zh": "针对三个单拷贝位点的实验中，基因打靶效率高于 90%。",
+          "value": ">90%",
+          "unit": "%",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        },
+        {
+          "trait_id": "physcomitrium_aba_diaspores",
+          "name_zh": "脱落酸诱导营养繁殖体",
+          "name_en": "ABA-induced vegetative diaspores",
+          "description_zh": "外源脱落酸诱导圆形营养繁殖体，中央液泡消失，淀粉和脂质储存增加；早期有 1,030 个差异表达基因。",
+          "value": "1,030 differentially expressed genes",
+          "unit": "genes",
+          "quant_status": "measured",
+          "source_id": "S4",
+          "problem_tags": [
+            "desiccation_tolerance",
+            "dormancy"
+          ]
+        },
+        {
+          "trait_id": "physcomitrium_land_genome",
+          "name_zh": "基因组记录植物登陆相关变化",
+          "name_en": "genomic changes associated with land colonization",
+          "description_zh": "与开花植物分化超过 4 亿年；比较显示水生相关基因丢失、陆地胁迫耐受基因获得，以及脱落酸信号通路发展。",
+          "value": ">400 million years divergence from flowering plants",
+          "unit": "years",
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization",
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "配子体包括丝状原丝体和具叶的茎叶体。生活史以单倍体配子体为主。[S3]",
+        "physiology_zh": "转化 DNA 主要通过同源重组整合。外源脱落酸诱导营养繁殖体。[S2][S4]",
+        "cost_zh": "单倍体中隐性有害突变不能被另一套等位基因掩盖，自然种群中的具体表现 [待确认]。",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_059467195.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 481355555,
+          "unit": "bp",
+          "note": "NCBI 参考组装 ASM5946719v1，生态型 Gransden，26 条染色体，注释 27,567 个基因，发布于 2026-07-16。",
+          "source_id": "S6"
+        },
+        "chromosome_number": 26,
+        "ploidy": "haploid gametophyte dominant",
+        "sequencing_note": "BioProject PRJNA1356729。2008 年发表的是基因组草案。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3218/dataset_report",
+        "sources": [
+          "S6",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "原生质体可再生，已有基因打靶、RNAi 和 CRISPR-Cas9。[S3][S5]",
+        "ethics_or_permit": "苔藓，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S3",
+          "S5"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Funaria hygrometrica",
+          "common_zh": "葫芦藓",
+          "oz_ott": 765280,
+          "oz_name": "Funaria hygrometrica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同科苔藓。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其基因打靶效率。",
+          "difference_zh": "适合比较配子体发育和脱水响应。",
+          "why_close_zh": "同科对照。"
+        },
+        {
+          "sci_name": "Marchantia polymorpha",
+          "common_zh": "地钱",
+          "oz_ott": 56596,
+          "oz_name": "Marchantia polymorpha",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "苔类模式种。",
+          "source_id": "S7",
+          "has_full_dossier": false,
+          "trait_absent_zh": "属于苔类，不是藓类。",
+          "difference_zh": "适合比较苔藓与苔类的基因组和发育。",
+          "why_close_zh": "早期陆生植物对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "开花植物模式种。",
+          "source_id": "S2",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同为陆生植物，但基因打靶效率与小立碗藓不同。",
+          "independence_zh": "比较同源重组在不同植物类群中的地位。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "physcomitrium-targeting",
+          "title_zh": "高效同源重组基因打靶",
+          "genes_or_pathways": [
+            "homologous recombination"
+          ],
+          "summary_zh": "基因打靶效率高于 90%。",
+          "evidence_type": "gene targeting assay",
+          "doi_or_url": "https://doi.org/10.1046/j.1365-313x.1997.11061195.x",
+          "source_id": "S2",
+          "verbatim_quote": "The efficiency of gene targeting determined in these experiments is above 90%, which is in the range of that observed in yeast and several orders of magnitude higher than previous reports of gene targeting in plants."
+        },
+        {
+          "mechanism_id": "physcomitrium-land",
+          "title_zh": "登陆相关的基因组变化",
+          "genes_or_pathways": [
+            "auxin signaling",
+            "ABA signaling"
+          ],
+          "summary_zh": "基因家族复杂化，水生相关基因丢失，陆地胁迫耐受基因获得。",
+          "evidence_type": "comparative genomics",
+          "doi_or_url": "https://doi.org/10.1126/science.1150646",
+          "source_id": "S1",
+          "verbatim_quote": "acquisition of genes for tolerating terrestrial stresses (e.g., variation in temperature and water availability); and the development of the auxin and abscisic acid signaling pathways"
+        },
+        {
+          "mechanism_id": "physcomitrium-diaspore",
+          "title_zh": "脱落酸诱导营养繁殖体",
+          "genes_or_pathways": [
+            "ABA"
+          ],
+          "summary_zh": "外源脱落酸诱导营养繁殖体，并有 1,030 个差异表达基因。",
+          "evidence_type": "transcriptomics",
+          "doi_or_url": "https://doi.org/10.3389/fpls.2019.00315",
+          "source_id": "S4",
+          "verbatim_quote": "exogenous application of ABA triggers the formation of vegetative diaspores"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "physcomitrium-hr-cause",
+          "question_zh": "[推测] 高效同源重组为什么在这种单倍体苔藓中如此突出？",
+          "why_tractable_zh": "比较同源重组相关基因的表达和 DNA 修复途径的使用比例。",
+          "negative_ott": 56596,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        },
+        {
+          "puzzle_id": "physcomitrium-diaspore-field",
+          "question_zh": "[推测] 营养繁殖体在自然环境中如何形成并渡过不利条件？",
+          "why_tractable_zh": "追踪繁殖体在干燥后再湿润时的萌发。",
+          "negative_ott": 765280,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "desiccation_tolerance",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance",
+        "terrestrialization",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Rensing SA, Lang D, Zimmer AD, et al. (2008). The Physcomitrella Genome Reveals Evolutionary Insights into the Conquest of Land by Plants. Science.",
+          "url": "https://doi.org/10.1126/science.1150646"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Schaefer DG, Zryd JP (1997). Efficient gene targeting in the moss Physcomitrella patens. The Plant Journal.",
+          "url": "https://doi.org/10.1046/j.1365-313x.1997.11061195.x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Cove D (2005). The Moss Physcomitrella patens. Annual Review of Genetics.",
+          "url": "https://doi.org/10.1146/annurev.genet.39.073003.110214"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Arif MA, Hiss M, Tomek M, et al. (2019). ABA-Induced Vegetative Diaspore Formation in Physcomitrella patens. Frontiers in Plant Science.",
+          "url": "https://doi.org/10.3389/fpls.2019.00315"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Collonnier C, Epert A, Mara K, et al. (2016). CRISPR-Cas9-mediated efficient directed mutagenesis and RAD51-dependent and RAD51-independent gene targeting in the moss Physcomitrella patens. Plant Biotechnology Journal.",
+          "url": "https://doi.org/10.1111/pbi.12596"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Physcomitrium patens (TaxID 3218): GCF_059467195.1 (ASM5946719v1, 481,355,555 bp, 27,567 genes, PRJNA1356729).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3218/dataset_report"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 142232, OTT 821359, name Physcomitrella patens) and GBIF Backbone usageKey 8179907.",
+          "url": "https://www.gbif.org/species/8179907"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "2008 年草案与 NCBI 参考组装差异未逐项比较 [待确认]",
+        "物种本身精确起源年代 [待确认]",
+        "OneZoom 仍使用异名 Physcomitrella patens"
+      ],
+      "source_file": "species/Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Bryophyta",
+        "Bryopsida",
+        "Funariales",
+        "Funariaceae",
+        "Physcomitrium",
+        "Physcomitrium_patens"
+      ],
+      "github_doc_path": "species/Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "dictyostelium-discoideum",
+      "sci_name": "Dictyostelium discoideum",
+      "display_species": "Dictyostelium discoideum",
+      "common_zh": "盘基网柄菌",
+      "common_en": "Dictyostelium discoideum",
+      "kingdom_or_clade": "Protozoa / Mycetozoa / Dictyosteliomycetes / Dictyosteliales / Dictyosteliaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 44689,
+      "oz_ott": 160850,
+      "oz_name": "Dictyostelium discoideum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树叶节点 OTT 160850（leaf 543222）；叶节点无年代标注。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "OneZoom leaf node for Dictyostelium discoideum has no age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤和落叶层中的社会性变形虫",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2026-12-31",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "食物耗尽后成千上万个细胞聚成子实体，合作与欺骗可以同时出现",
+      "documentary_story": "盘基网柄菌在食物充足时以单细胞变形虫生活。饥饿后约 10^4 到 10^5 个细胞聚集，前端约 20% 的细胞形成柄。[S2] 不同克隆可以混合形成嵌合体，其中一半的混合组合出现欺骗者和受害者。[S2] lagB1 和 lagC1 参与亲缘识别。[S3] tgrB1 的激活带来利他，失活导致针对相同型别的欺骗。[S4]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 160850），叶节点不带年代。社会性聚合行为的精确起源时间仍 [待确认]。[S6]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S2"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "hours",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S2"
+        },
+        "reproduction": "单倍体变形虫通过分裂进行无性繁殖；饥饿后聚集形成子实体和孢子。[S2]",
+        "migration_or_dormancy": "孢子可以在条件合适时萌发；具体存活时间 [待确认]。",
+        "diet_or_nutrition": "吞噬细菌。[S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "dictyostelium_aggregation",
+          "name_zh": "饥饿后聚集成多细胞子实体",
+          "name_en": "aggregative multicellular development",
+          "description_zh": "饥饿后约 10^4 到 10^5 个细胞聚集，前端约 20% 形成柄。",
+          "value": "10^4 to 10^5 cells",
+          "unit": "cells",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "dormancy"
+          ]
+        },
+        {
+          "trait_id": "dictyostelium_cheating",
+          "name_zh": "嵌合体中的社会性欺骗",
+          "name_en": "social cheating in chimeras",
+          "description_zh": "野外不同克隆容易混合形成嵌合体，一半的混合组合出现欺骗者和受害者。",
+          "value": "half of chimeric mixtures",
+          "unit": "fraction",
+          "quant_status": "measured",
+          "source_id": "S2",
+          "problem_tags": [
+            "dormancy"
+          ]
+        },
+        {
+          "trait_id": "dictyostelium_secondary_metabolism",
+          "name_zh": "聚酮合酶和 ABC 转运蛋白基因较多",
+          "name_en": "polyketide synthase and ABC transporter genes",
+          "description_zh": "基因组中有较多聚酮合酶和 ABC 转运蛋白基因，提示较丰富的次生代谢。",
+          "value": "many polyketide synthase and ABC transporter genes",
+          "unit": null,
+          "quant_status": "measured",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞阶段是变形虫。子实体由柄和孢子团组成，柄细胞死亡。[S2]",
+        "physiology_zh": "不同克隆可以形成嵌合体。亲缘识别涉及 lagB1、lagC1 以及 tgrB1-tgrC1。[S2][S3][S4]",
+        "cost_zh": "部分细胞牺牲繁殖机会成为柄细胞；混入不同克隆时，这种代价可能被欺骗者利用。[S2]",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000004695.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 34149409,
+          "unit": "bp",
+          "note": "NCBI 参考组装 dicty_2.7，菌株 AX4，注释 13,961 个基因。2005 年论文预测蛋白约 12,500 个。",
+          "source_id": "S5"
+        },
+        "chromosome_number": 7,
+        "ploidy": "haploid",
+        "sequencing_note": "BioProject PRJNA201。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/44689/dataset_report",
+        "sources": [
+          "S5",
+          "S1"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+        "sampling_difficulty": "easy",
+        "genetic_tools": "单倍体生活史便于遗传筛选，已有基因敲除菌株。[S3][S4]",
+        "ethics_or_permit": "变形虫，IUCN 等级 [待确认]。",
+        "overall_score": "high",
+        "sources": [
+          "S3",
+          "S4"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Dictyostelium purpureum",
+          "common_zh": "紫网柄菌",
+          "oz_ott": 999663,
+          "oz_name": "Dictyostelium purpureum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属社会性变形虫。",
+          "source_id": "S6",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其欺骗行为的定量差异。",
+          "difference_zh": "适合比较聚合发育和识别系统。",
+          "why_close_zh": "同属对照。"
+        },
+        {
+          "sci_name": "Heterostelium album",
+          "common_zh": "白异柄菌",
+          "oz_ott": 591694,
+          "oz_name": "Heterostelium album",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同科社会性变形虫。",
+          "source_id": "S6",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较其子实体形态差异的定量数据。",
+          "difference_zh": "适合比较子实体形态。",
+          "why_close_zh": "同科对照。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrella patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "单倍体配子体占优势的植物模式种。",
+          "source_id": "S6",
+          "has_full_dossier": false,
+          "shared_trait_zh": "同样以单倍体阶段为主，但不是社会性变形虫。",
+          "independence_zh": "跨界比较单倍体生活史。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "dictyostelium-cheating",
+          "title_zh": "嵌合体中的利他与欺骗",
+          "genes_or_pathways": [
+            "developmental cheating"
+          ],
+          "summary_zh": "一半的嵌合混合组合出现欺骗者和受害者。",
+          "evidence_type": "microsatellite genotyping",
+          "doi_or_url": "https://doi.org/10.1038/35050087",
+          "source_id": "S2",
+          "verbatim_quote": "Altruism and social cheating in the social amoeba Dictyostelium discoideum"
+        },
+        {
+          "mechanism_id": "dictyostelium-kin",
+          "title_zh": "lagB1 和 lagC1 介导亲缘识别",
+          "genes_or_pathways": [
+            "lagB1",
+            "lagC1"
+          ],
+          "summary_zh": "这两个基因在自然种群中高度多态，删除后与野生型混合时发生菌株分离。",
+          "evidence_type": "gene deletion",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2009.02.037",
+          "source_id": "S3",
+          "verbatim_quote": "lagB1 and lagC1 are highly polymorphic in natural populations and their sequence dissimilarity correlates well with wild-strain segregation."
+        },
+        {
+          "mechanism_id": "dictyostelium-greenbeard",
+          "title_zh": "tgrB1 调节利他与欺骗",
+          "genes_or_pathways": [
+            "tgrB1",
+            "tgrC1"
+          ],
+          "summary_zh": "tgrB1 激活带来利他，失活导致只针对相同 tgrC1 型别的欺骗。",
+          "evidence_type": "mixing experiment",
+          "doi_or_url": "https://doi.org/10.1038/s41467-024-48380-4",
+          "source_id": "S4",
+          "verbatim_quote": "TgrB1 activation confers altruism whereas TgrB1 inactivation causes allotype-specific cheating"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "dictyostelium-cheater-persistence",
+          "question_zh": "[推测] 野外条件下欺骗者能否长期维持？",
+          "why_tractable_zh": "比较野外土壤中不同克隆的混合程度，以及亲缘识别的作用。",
+          "negative_ott": 999663,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "dormancy"
+          ]
+        },
+        {
+          "puzzle_id": "dictyostelium-stalk-fate",
+          "question_zh": "[推测] 识别信号如何影响一个细胞进入柄还是孢子？",
+          "why_tractable_zh": "在 tgrB1 和 lag 基因突变株中追踪细胞命运。",
+          "negative_ott": 591694,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Eichinger L, Pachebat JA, Glöckner G, et al. (2005). The genome of the social amoeba Dictyostelium discoideum. Nature.",
+          "url": "https://doi.org/10.1038/nature03481"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Strassmann JE, Zhu Y, Queller DC (2000). Altruism and social cheating in the social amoeba Dictyostelium discoideum. Nature.",
+          "url": "https://doi.org/10.1038/35050087"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Benabentos R, Hirose S, Sucgang R, et al. (2009). Polymorphic Members of the lag Gene Family Mediate Kin Discrimination in Dictyostelium. Current Biology.",
+          "url": "https://doi.org/10.1016/j.cub.2009.02.037"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Katoh-Kurasawa M, Lehmann P, Shaulsky G (2024). The greenbeard gene tgrB1 regulates altruism and cheating in Dictyostelium discoideum. Nature Communications.",
+          "url": "https://doi.org/10.1038/s41467-024-48380-4"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 Genome report for Dictyostelium discoideum (TaxID 44689): GCF_000004695.1 (dicty_2.7, AX4, 34,149,409 bp, 13,961 genes, PRJNA201).",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/44689/dataset_report"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "OneZoom public API (leaf 543222, OTT 160850) and GBIF Backbone usageKey 3212434.",
+          "url": "https://www.gbif.org/species/3212434"
+        }
+      ],
+      "pending_notes": [
+        "IUCN 评估状态 [待确认]",
+        "2005 年论文与 NCBI 注释的基因数不同，差异来源 [待确认]",
+        "社会性聚合行为精确起源年代 [待确认]"
+      ],
+      "source_file": "species/Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md",
+      "taxonomy_path": [
+        "Protozoa",
+        "Mycetozoa",
+        "Dictyosteliomycetes",
+        "Dictyosteliales",
+        "Dictyosteliaceae",
+        "Dictyostelium",
+        "Dictyostelium_discoideum"
+      ],
+      "github_doc_path": "species/Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md"
     }
   ],
   "by_ott": {
@@ -13954,7 +15827,13 @@
     "153563": "gallus-gallus",
     "813034": "rousettus-aegyptiacus",
     "906301": "vicugna-pacos",
-    "630161": "hippocampus-erectus"
+    "630161": "hippocampus-erectus",
+    "101220": "dugesia-japonica",
+    "33192": "halobacterium-salinarum",
+    "563955": "deinococcus-radiodurans",
+    "180195": "tetrahymena-thermophila",
+    "821359": "physcomitrium-patens",
+    "160850": "dictyostelium-discoideum"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -14101,7 +15980,31 @@
     "hippocampus-erectus": "hippocampus-erectus",
     "Hippocampus_erectus": "hippocampus-erectus",
     "Hippocampus-erectus": "hippocampus-erectus",
-    "hippocampus_erectus": "hippocampus-erectus"
+    "hippocampus_erectus": "hippocampus-erectus",
+    "dugesia-japonica": "dugesia-japonica",
+    "Dugesia_japonica": "dugesia-japonica",
+    "Dugesia-japonica": "dugesia-japonica",
+    "dugesia_japonica": "dugesia-japonica",
+    "halobacterium-salinarum": "halobacterium-salinarum",
+    "Halobacterium_salinarum": "halobacterium-salinarum",
+    "Halobacterium-salinarum": "halobacterium-salinarum",
+    "halobacterium_salinarum": "halobacterium-salinarum",
+    "deinococcus-radiodurans": "deinococcus-radiodurans",
+    "Deinococcus_radiodurans": "deinococcus-radiodurans",
+    "Deinococcus-radiodurans": "deinococcus-radiodurans",
+    "deinococcus_radiodurans": "deinococcus-radiodurans",
+    "tetrahymena-thermophila": "tetrahymena-thermophila",
+    "Tetrahymena_thermophila": "tetrahymena-thermophila",
+    "Tetrahymena-thermophila": "tetrahymena-thermophila",
+    "tetrahymena_thermophila": "tetrahymena-thermophila",
+    "physcomitrium-patens": "physcomitrium-patens",
+    "Physcomitrium_patens": "physcomitrium-patens",
+    "Physcomitrium-patens": "physcomitrium-patens",
+    "physcomitrium_patens": "physcomitrium-patens",
+    "dictyostelium-discoideum": "dictyostelium-discoideum",
+    "Dictyostelium_discoideum": "dictyostelium-discoideum",
+    "Dictyostelium-discoideum": "dictyostelium-discoideum",
+    "dictyostelium_discoideum": "dictyostelium-discoideum"
   },
   "by_period": {
     "hadean": [],
@@ -14141,7 +16044,8 @@
     "devonian": [
       "neoceratodus-forsteri",
       "scyliorhinus-canicula",
-      "danio-rerio"
+      "danio-rerio",
+      "physcomitrium-patens"
     ],
     "carboniferous": [
       "ophioglossum-reticulatum",
@@ -14264,7 +16168,13 @@
       "gallus-gallus",
       "rousettus-aegyptiacus",
       "vicugna-pacos",
-      "hippocampus-erectus"
+      "hippocampus-erectus",
+      "dugesia-japonica",
+      "halobacterium-salinarum",
+      "deinococcus-radiodurans",
+      "tetrahymena-thermophila",
+      "physcomitrium-patens",
+      "dictyostelium-discoideum"
     ]
   },
   "generator": "build_species_atlas.py"

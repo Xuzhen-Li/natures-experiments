@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-25T07:54:48Z",
+  "generated_at": "2026-12-31T15:00:50Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -11,13 +11,15 @@
       "description_zh": "损伤后器官或附肢如何重建，哪些近缘失去了这种能力",
       "species_slugs": [
         "turritopsis-dohrnii",
-        "xenopus-tropicalis"
+        "xenopus-tropicalis",
+        "dugesia-japonica"
       ],
       "species_otts": [
         566397,
-        940184
+        940184,
+        101220
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "cancer_resistance",
@@ -57,14 +59,18 @@
       "species_slugs": [
         "welwitschia-mirabilis",
         "moloch-horridus",
-        "ramazzottius-varieornatus"
+        "ramazzottius-varieornatus",
+        "deinococcus-radiodurans",
+        "physcomitrium-patens"
       ],
       "species_otts": [
         47947,
         116307,
-        320817
+        320817,
+        563955,
+        821359
       ],
-      "count": 3
+      "count": 5
     },
     {
       "id": "longevity",
@@ -97,14 +103,20 @@
       "species_slugs": [
         "turritopsis-dohrnii",
         "calypte-anna",
-        "ramazzottius-varieornatus"
+        "ramazzottius-varieornatus",
+        "deinococcus-radiodurans",
+        "physcomitrium-patens",
+        "dictyostelium-discoideum"
       ],
       "species_otts": [
         566397,
         810756,
-        320817
+        320817,
+        563955,
+        821359,
+        160850
       ],
-      "count": 3
+      "count": 6
     },
     {
       "id": "polyploidy",
@@ -133,14 +145,16 @@
       "species_slugs": [
         "neoceratodus-forsteri",
         "phyllobates-terribilis",
-        "ophioglossum-reticulatum"
+        "ophioglossum-reticulatum",
+        "tetrahymena-thermophila"
       ],
       "species_otts": [
         773500,
         451900,
-        901720
+        901720,
+        180195
       ],
-      "count": 3
+      "count": 4
     },
     {
       "id": "genome_reduction",
@@ -149,13 +163,15 @@
       "description_zh": "寄生、共生或极端精简导致的基因与内含子丢失",
       "species_slugs": [
         "sapria-himalayana",
-        "photocorynus-spiniceps"
+        "photocorynus-spiniceps",
+        "tetrahymena-thermophila"
       ],
       "species_otts": [
         1053599,
-        3630306
+        3630306,
+        180195
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "extreme_metabolism",
@@ -170,7 +186,8 @@
         "avicennia-marina",
         "elysia-chlorotica",
         "calypte-anna",
-        "apis-mellifera"
+        "apis-mellifera",
+        "halobacterium-salinarum"
       ],
       "species_otts": [
         768674,
@@ -180,9 +197,10 @@
         77591,
         388568,
         810756,
-        461645
+        461645,
+        33192
       ],
-      "count": 8
+      "count": 9
     },
     {
       "id": "hypoxia_tolerance",
@@ -244,13 +262,15 @@
       "description_zh": "从水生到陆生或二次回到极端陆地环境的结构与基因变化",
       "species_slugs": [
         "neoceratodus-forsteri",
-        "avicennia-marina"
+        "avicennia-marina",
+        "physcomitrium-patens"
       ],
       "species_otts": [
         773500,
-        77591
+        77591,
+        821359
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "secondary_metabolism",
@@ -259,13 +279,15 @@
       "description_zh": "毒素、防御化合物、药用分子的合成与调控",
       "species_slugs": [
         "amanita-phalloides",
-        "phyllobates-terribilis"
+        "phyllobates-terribilis",
+        "dictyostelium-discoideum"
       ],
       "species_otts": [
         545199,
-        451900
+        451900,
+        160850
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "sensory_extreme",
@@ -277,16 +299,18 @@
         "calypte-anna",
         "apis-mellifera",
         "octopus-bimaculoides",
-        "dionaea-muscipula"
+        "dionaea-muscipula",
+        "halobacterium-salinarum"
       ],
       "species_otts": [
         768674,
         810756,
         461645,
         609510,
-        14971
+        14971,
+        33192
       ],
-      "count": 5
+      "count": 6
     },
     {
       "id": "appendage_innovation",
@@ -311,12 +335,14 @@
       "label_en": "salinity tolerance",
       "description_zh": "高盐或快速盐度变化下的渗透调节",
       "species_slugs": [
-        "avicennia-marina"
+        "avicennia-marina",
+        "halobacterium-salinarum"
       ],
       "species_otts": [
-        77591
+        77591,
+        33192
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "immune_innovation",
@@ -363,7 +389,7 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 29,
+    "classic_solved": 35,
     "emerging_model": 5,
     "understudied_experiment": 2
   },
