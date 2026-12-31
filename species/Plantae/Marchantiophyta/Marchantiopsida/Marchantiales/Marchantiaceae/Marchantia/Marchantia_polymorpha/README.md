@@ -1,0 +1,378 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=marchantia-polymorpha)
+
+# 地钱 · *Marchantia polymorpha*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`56596` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3197` · **GBIF**：[`2688570`](https://www.gbif.org/species/2688570)  
+**遗传学问题标签**：`登陆 / 陆生适应`
+
+> 地钱是苔类模式植物。它的基因组在多数调控通路上遗传冗余较低，这一部分接近对祖先陆生植物的推测。叶状体上的胞芽杯里产生用于无性繁殖的胞芽。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Plantae` |
+| 门 Phylum | `Marchantiophyta` |
+| 纲 Class | `Marchantiopsida` |
+| 目 Order | `Marchantiales` |
+| 科 Family | `Marchantiaceae` |
+| 属 Genus | `Marchantia` |
+| 种 Species | `Marchantia polymorpha` |
+
+> **分类路径**：`Plantae > Marchantiophyta > Marchantiopsida > Marchantiales > Marchantiaceae > Marchantia > Marchantia polymorpha`（OneZoom 生命树叶节点 OTT `56596`；本库首份苔类深度档案）。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Brunnenlebermoos_Marchantia_polymorpha_1.jpg/960px-Brunnenlebermoos_Marchantia_polymorpha_1.jpg" alt="地钱 Marchantia polymorpha" width="100%" />
+</p>
+<p align="center"><sub>地钱（<em>Marchantia polymorpha</em>）。摄影：Holger Krisp，<a href="https://commons.wikimedia.org/wiki/File:Brunnenlebermoos_Marchantia_polymorpha_1.jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</sub></p>
+
+## 已核验配图
+
+以下配图来自本仓库的配图库新批次 `figures/verified_20261231/`，为 CC BY，来源和许可写在图下方。
+
+![MpGMFR 为胞芽杯和胞芽形成所必需。](../../../../../../../../figures/verified_20261231/OA21_takahashi2026_fig1_marchantia_gemmifer.jpg)
+
+*MpGMFR is essential for the formation of gemma cups and gemmae.* Takahashi G, Yamaya S, Romani F et al. (2026). Initiation of asexual reproduction by the AP2/ERF gene GEMMIFER in Marchantia polymorpha. Current Biology, Fig. 1. [doi:10.1016/j.cub.2026.03.083](https://doi.org/10.1016/j.cub.2026.03.083) (PMC13386412). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
+## 自然志 · 遗传冗余较低的苔类，以及胞芽杯里的无性繁殖
+
+地钱（*Marchantia polymorpha*）是苔类，属于基部陆生植物谱系。Bowman 等（2017）分析了它的基因组，用来讨论陆生植物的演化。陆生植物从祖先轮藻类获得了一些发育、生化和细胞生物学特征。对陆地的进一步生化与生理适应，以及单倍体和二倍体多细胞世代交替的生活史，则在祖先陆生植物中演化出来。世代交替有利于传播耐干燥的孢子。[S1]
+
+与轮藻类相比，陆生植物基因组具有编码新生化途径的基因、新的植物激素信号通路（尤其是生长素）、扩展的信号通路库，以及某些转录因子家族多样性的增加。与其他已测序陆生植物相比，地钱在多数调控通路上表现出较低的遗传冗余，这部分基因组接近对祖先陆生植物的推测。[S1]
+
+地钱可以产生称为胞芽的无性繁殖体，胞芽长在胞芽杯里。Takahashi 等（2026）报道 AP2/ERF 家族基因 GEMMIFER（MpGMFR）是地钱无性繁殖的关键调控因子。用基因组编辑或人工 microRNA 抑制 MpGMFR，会使胞芽和胞芽杯不能形成。用可被地塞米松诱导的系统激活 MpGMFR，则按诱导条件促进胞芽和/或胞芽杯形成。短暂激活 MpGMFR 会在分生组织诱导胞芽原始细胞，这些细胞发育成成熟胞芽，脱落后能长成新个体。[S2]
+
+---
+
+## 演化时间坐标
+
+这一支系的地质时代坐标锚定于 `第四纪（Quaternary）`，并与植物登陆相关的 `泥盆纪（Devonian）` 对照阅读。OneZoom 生命树收录了该物种叶节点（OTT `56596`），叶节点本身不带年代。地钱本身的精确起源时间仍为 `[待确认]`。现生植株延续至今。
+
+---
+
+## 身体构造与关键表型
+
+照片显示匍匐的绿色叶状体，表面可见杯状结构。胞芽杯中的胞芽用于无性繁殖。[S2]
+
+基因组方面，地钱在多数调控通路上遗传冗余较低。[S1] 发育方面，MpGMFR 为胞芽和胞芽杯形成所必需，短暂激活它可以在分生组织诱导胞芽原始细胞。[S2]
+
+油体是苔类积累特化代谢物的结构。本页没有把油体的分子细节作为已核验结论展开，相关机制标 `[待确认]`。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 地钱<br/>Marchantia polymorpha (OTT 56596)<br/>苔类 · 低遗传冗余 · 胞芽"]
+  B["近缘对照 · 蛇苔<br/>Conocephalum conicum (OTT 199292)<br/>同目苔类"]
+  C["近缘对照 · 小立碗藓<br/>Physcomitrium patens (OTT 821359)<br/>苔藓模式种"]
+  D["远缘对照 · 拟南芥<br/>Arabidopsis thaliana (OTT 309263)<br/>开花植物模式种"]
+  A ---|同目比较| B
+  A ---|苔类与苔藓比较| C
+  A -.-|与开花植物比较| D
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **地钱** *Marchantia polymorpha* | `56596` | 苔类模式种，调控通路遗传冗余较低，胞芽杯无性繁殖研究充分 |
+| 近缘对照 | **蛇苔** *Conocephalum conicum* | `199292` | 同目苔类，适合比较叶状体和繁殖结构 |
+| 近缘对照 | **小立碗藓** *Physcomitrium patens* | `821359` | 苔藓模式种，同属早期陆生植物，适合比较苔类与苔藓 |
+| 远缘对照 | **拟南芥** *Arabidopsis thaliana* | `309263` | 开花植物模式种，适合比较调控通路的遗传冗余 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 记录的组装为 `GCA_037833965.1`（`MpTak2_v7.1`，亚种 *ruderalis*，雌株 Takaragaike-2），组装级别为 Chromosome，发布于 `2024-03-27`，总长 `241,484,302 bp`，记录为 9 条染色体，注释 `18,391` 个基因，BioProject `PRJDB16711`。[S3] 这是 GenBank 组装，不是 RefSeq 参考基因组。2017 年基因组论文的组装与这套 7.1 版的差异，本页未逐项比较。[S1]
+
+整体实验可及性评估为 `high`。地钱可以在实验室培养，已有基因组编辑和人工 microRNA 等方法。[S2]
+
+### 2. 已阐明的核心分子机制
+
+登陆演化方面，Bowman 等（2017）通过基因组比较，指出陆生植物相对轮藻类出现了新的生化途径和植物激素信号通路，而地钱多数调控通路的遗传冗余较低。[S1]
+
+无性繁殖方面，Takahashi 等（2026）证明 MpGMFR 为胞芽和胞芽杯形成所必需，激活它可以诱导胞芽原始细胞。[S2]
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+低遗传冗余是祖先状态的保留，还是地钱这一支后来的简化，仍需要和更多苔类、苔藓及轮藻比较 `[推测]`。比较同一调控通路的基因拷贝数和功能分工，可以帮助区分这两种解释。
+
+MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的时空表达数据 `[推测]`。
+
+### 4. 待核实事项
+
+- 地钱没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 2017 年基因组与 `GCA_037833965.1` 的差异 `[待确认]`。
+- 物种本身的精确起源年代 `[待确认]`。
+- 油体特化代谢物的分子机制本页未展开 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Bowman JL, Kohchi T, Yamato KT, et al. (2017), *Cell*, [doi:10.1016/j.cell.2017.09.030](https://doi.org/10.1016/j.cell.2017.09.030) | 同行评议论文 | 基部陆生植物谱系；多数调控通路遗传冗余较低。文章为 CC BY-NC-ND，本页只引用文字，不转载其图 |
+| `S2` | `1` | Takahashi G, Yamaya S, Romani F, et al. (2026), *Current Biology*, [doi:10.1016/j.cub.2026.03.083](https://doi.org/10.1016/j.cub.2026.03.083)（PMC13386412，CC BY） | 同行评议论文 | MpGMFR 为胞芽和胞芽杯形成所必需 |
+| `S3` | `1` | [NCBI Datasets v2 Genome API（TaxID 3197）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3197/dataset_report) | 基因组数据库 | 组装 `GCA_037833965.1`（`MpTak2_v7.1`，`241,484,302 bp`，9 条染色体，`18,391` 个基因，PRJDB16711） |
+| `S4` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `2688570`](https://www.gbif.org/species/2688570) | 分类与系统树数据库 | OTT `56596`（leaf `131242`）；GBIF 分类路径 Plantae > Marchantiophyta > Marchantiopsida > Marchantiales > Marchantiaceae |
+
+### 图片版权与署名
+
+- 主图：[File:Brunnenlebermoos Marchantia polymorpha 1.jpg](https://commons.wikimedia.org/wiki/File:Brunnenlebermoos_Marchantia_polymorpha_1.jpg)，摄影：Holger Krisp，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- 论文配图：Takahashi 等（2026）Current Biology Fig. 1，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Marchantia polymorpha",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2026-12-31",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "marchantia-polymorpha",
+  "sci_name": "Marchantia polymorpha",
+  "common_zh": "地钱",
+  "common_en": "common liverwort",
+  "kingdom_or_clade": "Plantae / Marchantiophyta / Marchantiopsida / Marchantiales / Marchantiaceae",
+  "synonyms": [],
+  "ncbi_taxid": 3197,
+  "oz_ott": 56596,
+  "oz_name": "Marchantia polymorpha",
+  "oz_note": "OneZoom 生命树叶节点 OTT 56596（leaf 131242）；叶节点无年代标注。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary",
+    "devonian"
+  ],
+  "habitat_biome": "陆生苔类，实验室培养",
+  "hook_title": "苔类模式植物，多数调控通路遗传冗余较低，胞芽杯中产生无性繁殖的胞芽",
+  "documentary_story": "地钱属于基部陆生植物谱系。与其他已测序陆生植物相比，它在多数调控通路上遗传冗余较低。[S1] 胞芽杯中的胞芽用于无性繁殖，MpGMFR 为胞芽和胞芽杯形成所必需。[S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT 56596），叶节点不带年代。物种本身的精确起源时间仍 [待确认]。[S4]",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S2"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S2"
+    },
+    "reproduction": "世代交替；胞芽杯中的胞芽用于无性繁殖。[S2]",
+    "migration_or_dormancy": "耐干燥孢子的传播与世代交替有关。[S1]",
+    "diet_or_nutrition": "光合自养植物。"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "marchantia_low_redundancy",
+      "name_zh": "调控通路遗传冗余较低",
+      "name_en": "low genetic redundancy in regulatory pathways",
+      "description_zh": "与其他已测序陆生植物相比，多数调控通路遗传冗余较低。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "terrestrialization"
+      ]
+    },
+    {
+      "trait_id": "marchantia_gemmae",
+      "name_zh": "胞芽杯无性繁殖",
+      "name_en": "asexual reproduction by gemmae",
+      "description_zh": "MpGMFR 为胞芽和胞芽杯形成所必需。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S2",
+      "problem_tags": [
+        "terrestrialization"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "匍匐叶状体，表面有胞芽杯。胞芽用于无性繁殖。[S2]",
+    "physiology_zh": "多数调控通路遗传冗余较低。[S1]",
+    "cost_zh": "低遗传冗余的代价本页未核对，[待确认]。",
+    "sources": [
+      "S1",
+      "S2"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCA_037833965.1",
+    "assembly_level": "Chromosome",
+    "genome_size": {
+      "status": "measured",
+      "value": 241484302,
+      "unit": "bp",
+      "note": "NCBI 组装 MpTak2_v7.1，亚种 ruderalis，雌株 Tak-2，9 条染色体，注释 18,391 个基因，发布于 2024-03-27。",
+      "source_id": "S3"
+    },
+    "chromosome_number": 9,
+    "ploidy": "haploid",
+    "sequencing_note": "BioProject PRJDB16711。GenBank 组装。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3197/dataset_report",
+    "sources": [
+      "S3",
+      "S1"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "可在实验室培养。精确世代时间 [待确认]。",
+    "sampling_difficulty": "easy",
+    "genetic_tools": "已有基因组编辑和人工 microRNA。[S2]",
+    "ethics_or_permit": "苔类，IUCN 等级 [待确认]。",
+    "overall_score": "high",
+    "sources": [
+      "S2"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Conocephalum conicum",
+      "common_zh": "蛇苔",
+      "oz_ott": 199292,
+      "oz_name": "Conocephalum conicum",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同目苔类。",
+      "source_id": "S4",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "适合比较叶状体和繁殖结构。",
+      "why_close_zh": "同目对照。"
+    },
+    {
+      "sci_name": "Physcomitrium patens",
+      "common_zh": "小立碗藓",
+      "oz_ott": 821359,
+      "oz_name": "Physcomitrium patens",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "苔藓模式种。",
+      "source_id": "S4",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "适合比较苔类与苔藓。",
+      "why_close_zh": "早期陆生植物对照。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Arabidopsis thaliana",
+      "common_zh": "拟南芥",
+      "oz_ott": 309263,
+      "oz_name": "Arabidopsis thaliana",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "开花植物模式种。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "shared_trait_zh": "同为陆生植物。",
+      "independence_zh": "比较调控通路遗传冗余。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "marchantia-redundancy",
+      "title_zh": "调控通路遗传冗余较低",
+      "genes_or_pathways": [
+        "auxin signaling"
+      ],
+      "summary_zh": "多数调控通路遗传冗余较低。",
+      "evidence_type": "comparative genomics",
+      "doi_or_url": "https://doi.org/10.1016/j.cell.2017.09.030",
+      "source_id": "S1",
+      "verbatim_quote": "Compared with other sequenced land plants, M. polymorpha exhibits low genetic redundancy in most regulatory pathways"
+    },
+    {
+      "mechanism_id": "marchantia-gemmifer",
+      "title_zh": "GEMMIFER 启动胞芽形成",
+      "genes_or_pathways": [
+        "MpGMFR"
+      ],
+      "summary_zh": "抑制 MpGMFR 使胞芽和胞芽杯不能形成。",
+      "evidence_type": "genome editing",
+      "doi_or_url": "https://doi.org/10.1016/j.cub.2026.03.083",
+      "source_id": "S2",
+      "verbatim_quote": "Suppression of MpGMFR function using genome editing and artificial microRNA (amiRNA) results in the loss of gemma and gemma cup formation."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "marchantia-redundancy-origin",
+      "question_zh": "[推测] 低遗传冗余是祖先状态的保留，还是后来的简化？",
+      "why_tractable_zh": "比较更多苔类、苔藓和轮藻的调控基因拷贝数。",
+      "negative_ott": 821359,
+      "convergent_ott": 309263,
+      "problem_tags": [
+        "terrestrialization"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "terrestrialization"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Bowman JL, Kohchi T, Yamato KT, et al. (2017). Insights into Land Plant Evolution Garnered from the Marchantia polymorpha Genome. Cell.",
+      "url": "https://doi.org/10.1016/j.cell.2017.09.030"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Takahashi G, Yamaya S, Romani F, et al. (2026). Initiation of asexual reproduction by the AP2/ERF gene GEMMIFER in Marchantia polymorpha. Current Biology.",
+      "url": "https://doi.org/10.1016/j.cub.2026.03.083"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 Genome report for Marchantia polymorpha (TaxID 3197): GCA_037833965.1 (MpTak2_v7.1, 241,484,302 bp, 18,391 genes, PRJDB16711).",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3197/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom public API (leaf 131242, OTT 56596) and GBIF Backbone usageKey 2688570.",
+      "url": "https://www.gbif.org/species/2688570"
+    }
+  ],
+  "pending_notes": [
+    "IUCN 评估状态 [待确认]",
+    "2017 年基因组与 GCA_037833965.1 的差异 [待确认]",
+    "物种本身精确起源年代 [待确认]",
+    "油体机制本页未展开 [待确认]"
+  ]
+}
+```
+
+</details>
