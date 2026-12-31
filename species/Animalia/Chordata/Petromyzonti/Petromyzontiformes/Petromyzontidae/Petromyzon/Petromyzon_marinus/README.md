@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![VLRB 抗体的结构组成](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC11335541.jpg)
+
+VLRB 抗体的结构组成。Zia A, et al. (2024). High throughput long-read sequencing of circulating lymphocytes of the evolutionarily distant sea lamprey reveals diversity and common elements of the variable lymphocyte receptor B (VLRB) repertoire. Frontiers in immunology, Fig. 1. [doi:10.3389/fimmu.2024.1427075](https://doi.org/10.3389/fimmu.2024.1427075) ([PMC11335541](https://pmc.ncbi.nlm.nih.gov/articles/PMC11335541/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 没有脾脏和抗体基因，却做出了 B 细胞和两类 T 细胞
 
 海七鳃鳗是现存的无颌脊椎动物，没有上下颌，口部特化为吸盘状圆盘，成体常吸附在其他鱼类体表营寄生生活。从免疫解剖结构看，它同样停留在真正脾脏分化出现之前的阶段：幼体肠道中贯穿着一条称为盲道（typhlosole）的造血组织，其中分布着粒细胞、具长伪足的巨噬细胞、淋巴细胞样细胞以及浆细胞样细胞，后肾也共同参与淋巴造血活动。尽管学界并不将盲鳗的肠道造血巢直接视作原始脾，七鳃鳗的这条盲道却常被作为前脾造血组织用于比较对照。[S4][S11]
@@ -140,6 +148,7 @@ graph LR
 
 - 主图：[File:Petromyzon marinus.001 - Aquarium Finisterrae.jpg](https://commons.wikimedia.org/wiki/File:Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg)，摄影：Fernando Losada Rodríguez，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 口盘图：[File:Petromyzon marinus.002 - Aquarium Finisterrae.JPG](https://commons.wikimedia.org/wiki/File:Petromyzon_marinus.002_-_Aquarium_Finisterrae.JPG)，摄影：Fernando Losada Rodríguez，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文配图：Zia A, et al. (2024). [High throughput long-read sequencing of circulating lymphocytes of the evolutionarily distant sea lamprey reveals diversity and common elements of the variable lymphocyte receptor B (VLRB) repertoire](https://doi.org/10.3389/fimmu.2024.1427075), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

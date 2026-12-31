@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![埃及果蝠与人类 RIG-I 介导的抗病毒信号](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC10653997.jpg)
+
+埃及果蝠与人类 RIG-I 介导的抗病毒信号。Schoen A, et al. (2023). Functional comparisons of the virus sensor RIG-I from humans, the microbat Myotis daubentonii, and the megabat Rousettus aegyptiacus, and their response to SARS-CoV-2 infection. Journal of virology, Fig. 5. [doi:10.1128/jvi.00205-23](https://doi.org/10.1128/jvi.00205-23) ([PMC10653997](https://pmc.ncbi.nlm.nih.gov/articles/PMC10653997/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 带毒而不烧起来的储存宿主，以及必须分开写的姐妹属实验
 
 埃及果蝠属于旧大陆狐蝠科，是马尔堡病毒的自然储存宿主。2018 年，Pavlovich 等人为比较人类与蝙蝠抗病毒机制的差异，测序、组装并解析了 *Rousettus aegyptiacus* 基因组，并在文中写明，该物种是马尔堡病毒的自然储存宿主，也是当时已知唯一的丝状病毒储存宿主。基因组分析显示，其 NK 细胞受体 `KLRC/KLRD` 家族、MHC I 类基因与 I 型干扰素均经历了扩展与多样化，与其他哺乳动物的功能对应物差异明显。作者据此提出，蝙蝠无症状带毒的关键或许在于免疫耐受，而非更剧烈的抗病毒杀伤。[S1] PMC 全文核实该研究的测序对象确为 *Rousettus aegyptiacus*；不过，论文当年发布的组装编号与现行 `GCA_014176215.2` 是否属于同一版本，尚未从 2018 年论文补充材料与 Datasets 交叉核对，暂记 `[待确认]`。
@@ -167,6 +175,7 @@ graph LR
 
 - 主图：[File:Egyptian.fruitbat.arp.jpg](https://commons.wikimedia.org/wiki/File:Egyptian.fruitbat.arp.jpg)，摄影：Arpingstone，许可协议：Public domain（公有领域）。
 - 配图：[File:Em_-_Rousettus_aegyptiacus_-_1.jpg](https://commons.wikimedia.org/wiki/File:Em_-_Rousettus_aegyptiacus_-_1.jpg)，摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文配图：Schoen A, et al. (2023). [Functional comparisons of the virus sensor RIG-I from humans, the microbat Myotis daubentonii, and the megabat Rousettus aegyptiacus, and their response to SARS-CoV-2 infection](https://doi.org/10.1128/jvi.00205-23), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

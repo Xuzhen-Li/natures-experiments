@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![紫外照射对原绿球藻 PCC9511 细胞周期的影响](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC2921402.jpg)
+
+紫外照射对原绿球藻 PCC9511 细胞周期的影响。Kolowrat C, et al. (2010). Ultraviolet stress delays chromosome replication in light/dark synchronized cells of the marine cyanobacterium Prochlorococcus marinus PCC9511. BMC microbiology, Fig. 1. [doi:10.1186/1471-2180-10-204](https://doi.org/10.1186/1471-2180-10-204) ([PMC2921402](https://pmc.ncbi.nlm.nih.gov/articles/PMC2921402/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 很小的光合细菌，以及菌株之间的基因组差异
 
 Rocap 等（2003）说，海洋单细胞蓝细菌 *Prochlorococcus* 是已知最小的产氧自养生物。它在热带和亚热带海洋浮游植物里占大头，它也贡献了全球光合作用的相当一部分。[S1]
@@ -107,6 +115,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文里的最小基�
 ### 图片版权与署名
 
 - 主图：[File:Prochlorococcus_marinus.jpg](https://commons.wikimedia.org/wiki/File:Prochlorococcus_marinus.jpg)。Prochlorococcus marinus 透射电镜照片，带绿色叠加着色。文件说明没有写明菌株，因此不能把它当作 PAC2 的照片。作者：Luke Thompson（Chisholm Lab）与 Nikki Watson（Whitehead, MIT），许可协议：CC0。
+- 论文配图：Kolowrat C, et al. (2010). [Ultraviolet stress delays chromosome replication in light/dark synchronized cells of the marine cyanobacterium Prochlorococcus marinus PCC9511](https://doi.org/10.1186/1471-2180-10-204), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 

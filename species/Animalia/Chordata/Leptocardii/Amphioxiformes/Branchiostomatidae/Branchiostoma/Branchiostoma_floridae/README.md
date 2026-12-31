@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![文昌鱼与人类 G 蛋白偶联受体的比较。原图说明指出，树的形状和分类沿用了该文参考文献 [4]](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC2246102.jpg)
+
+文昌鱼与人类 G 蛋白偶联受体的比较。原图说明指出，树的形状和分类沿用了该文参考文献 [4]。Nordström KJ, et al. (2008). The amphioxus (Branchiostoma floridae) genome contains a highly diversified set of G protein-coupled receptors. BMC evolutionary biology, Fig. 1. [doi:10.1186/1471-2148-8-9](https://doi.org/10.1186/1471-2148-8-9) ([PMC2246102](https://pmc.ncbi.nlm.nih.gov/articles/PMC2246102/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 没有脾脏的脊索动物，却藏着抗体剪接机器的前身
 
 潜伏在浅海沙底的文昌鱼，形如一枚半透明的细小矛尖，与常见鱼类相去甚远。它没有上下颌，没有成对的偶鳍，也缺乏脊椎动物用来过滤血液和组织适应性免疫应答的真正脾脏。即便如此，这类最基部的现生脊索动物仍在基因组里保存了人类适应性免疫的远古前身。人类重排抗体基因与 T 细胞受体基因所依赖的 `RAG1/2`，在文昌鱼基因组里就能找到依然保有转座活性的亲缘元件，即 DNA 转座子家族 `ProtoRAG`。[S2]
@@ -137,6 +145,7 @@ graph LR
 
 - 主图（同属替补）：[File:Branchiostoma lanceolatum.jpg](https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg)，摄影：Hans Hillewaert，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。画面物种为 *Branchiostoma lanceolatum*，而非 *B. floridae*。
 - 第二图（同属替补）：[File:Branchiostoma (I1342) (29014085923).jpg](<https://commons.wikimedia.org/wiki/File:Branchiostoma_(I1342)_(29014085923).jpg>)，摄影：Smithsonian Environmental Research Center，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。画面物种为 *Branchiostoma* sp.，不能定种为 *B. floridae*。
+- 论文配图：Nordström KJ, et al. (2008). [The amphioxus (Branchiostoma floridae) genome contains a highly diversified set of G protein-coupled receptors](https://doi.org/10.1186/1471-2148-8-9), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 

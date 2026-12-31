@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![紫海胆 SpTrf 基因位点的结构](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC8634487.jpg)
+
+紫海胆 SpTrf 基因位点的结构。Barela Hudgell MA, et al. (2021). Sequence Diversity, Locus Structure, and Evolutionary History of the SpTransformer Genes in the Sea Urchin Genome. Frontiers in immunology, Fig. 1. [doi:10.3389/fimmu.2021.744783](https://doi.org/10.3389/fimmu.2021.744783) ([PMC8634487](https://pmc.ncbi.nlm.nih.gov/articles/PMC8634487/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 没有适应性免疫，却把先天识别受体扩成大家族
 
 紫海胆是加州沿岸常见的紫色海胆，也是发育生物学与系统生物学研究中的经典模式种。2006 年 *Science* 首次发表其基因组序列与分析，摘要报告的测序规模约 814 Mb，并将其定位为脊索动物的演化外群。[S1] 目前 NCBI 收录的参考组装为 2019 年发布的 Scaffold 级版本 `Spur_5.0`（`GCF_000002235.5`），总长 `921,840,143 bp`，与 2006 年论文中的 814 Mb 并不属于同一组装版本。[S8]
@@ -143,6 +151,7 @@ graph LR
 
 - 主图：[File:Purple Sea Urchins (7622488604).jpg](https://commons.wikimedia.org/wiki/File:Purple_Sea_Urchins_(7622488604).jpg)，摄影：Ed Bierman from CA, usa，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
 - 配图：[File:Fish4641 - Flickr - NOAA Photo Library.jpg](https://commons.wikimedia.org/wiki/File:Fish4641_-_Flickr_-_NOAA_Photo_Library.jpg)，摄影：Dr. Dwayne Meadows, NOAA/NMFS/OPR.，许可协议：Public domain。
+- 论文配图：Barela Hudgell MA, et al. (2021). [Sequence Diversity, Locus Structure, and Evolutionary History of the SpTransformer Genes in the Sea Urchin Genome](https://doi.org/10.3389/fimmu.2021.744783), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

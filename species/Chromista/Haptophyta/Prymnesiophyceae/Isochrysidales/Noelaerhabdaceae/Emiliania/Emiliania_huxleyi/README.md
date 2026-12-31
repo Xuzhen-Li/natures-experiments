@@ -27,6 +27,14 @@
 
 ---
 
+## 已核验配图
+
+![赫氏颗石藻 CCMP2090 在不同吲哚乙酸处理下的微分干涉相差显微照片](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC4896954.jpg)
+
+赫氏颗石藻 CCMP2090 在不同吲哚乙酸处理下的微分干涉相差显微照片。Labeeuw L, et al. (2016). Indole-3-Acetic Acid Is Produced by Emiliania huxleyi Coccolith-Bearing Cells and Triggers a Physiological Response in Bald Cells. Frontiers in microbiology, Fig. 5. [doi:10.3389/fmicb.2016.00828](https://doi.org/10.3389/fmicb.2016.00828) ([PMC4896954](https://pmc.ncbi.nlm.nih.gov/articles/PMC4896954/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 颗石，以及菌株之间的泛基因组
 
 赫氏颗石藻（*Emiliania huxleyi*）就是颗石藻。Read 等（2013）说，颗石藻影响全球气候超过 2 亿年了，个别海区里能占掉全部碳固定的 20%。它们一爆藻华能铺开几十万平方公里，白亮亮的碳酸钙壳子从太空都能拍到。[S1]
@@ -107,6 +115,7 @@ NCBI Datasets 给菌株 CCMP1516（TaxID 280463）的参考基因组记录是 `G
 ### 图片版权与署名
 
 - 主图：[File:Emiliania_huxleyi_coccolithophore_(PLoS).png](https://commons.wikimedia.org/wiki/File:Emiliania_huxleyi_coccolithophore_(PLoS).png)。赫氏颗石藻（Emiliania huxleyi）单个细胞的扫描电镜照片，可见碳酸钙颗石。作者：Alison R. Taylor, University of North Carolina Wilmington Microscopy Facility，许可协议：CC BY 2.5。
+- 论文配图：Labeeuw L, et al. (2016). [Indole-3-Acetic Acid Is Produced by Emiliania huxleyi Coccolith-Bearing Cells and Triggers a Physiological Response in Bald Cells](https://doi.org/10.3389/fmicb.2016.00828), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

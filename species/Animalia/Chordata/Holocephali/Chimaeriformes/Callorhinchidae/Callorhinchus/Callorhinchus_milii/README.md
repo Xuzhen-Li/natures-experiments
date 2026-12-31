@@ -28,6 +28,14 @@
 
 ---
 
+## 已核验配图
+
+![推测的有颌脊椎动物祖先中 CD4 阳性 T 细胞类群及相关基因。原图说明指出，该图参考了 Venkatesh 等的 Fig. 5](../../../../../../../../figures/verified_20270101_wave13_supplement/PMC6238376.jpg)
+
+推测的有颌脊椎动物祖先中 CD4 阳性 T 细胞类群及相关基因。原图说明指出，该图参考了 Venkatesh 等的 Fig. 5。Redmond AK, et al. (2018). Phylotranscriptomics suggests the jawed vertebrate ancestor could generate diverse helper and regulatory T cell subsets. BMC evolutionary biology, Fig. 1. [doi:10.1186/s12862-018-1290-2](https://doi.org/10.1186/s12862-018-1290-2) ([PMC6238376](https://pmc.ncbi.nlm.nih.gov/articles/PMC6238376/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
+
+---
+
 ## 自然志 · 演化最慢的基因组与一份不完整的辅助 T 细胞清单
 
 澳洲象鲨又称鬼鲨，隶属软骨鱼纲全头亚纲。活体最易辨认的特征是前端伸出的锄状吻、银白色体侧散布的深色斑纹，以及修长的歪尾；繁殖后留下的卵鞘呈黑色宽扁状，边缘带波浪起伏。它在比较基因组学中的地位，源自 2014 年发表于 *Nature* 的全基因组解析，研究指出象鲨拥有迄今已知演化速度最慢的脊椎动物基因组之一。[S1][S4]
@@ -130,6 +138,7 @@ graph LR
 
 - 主图：[File:Callorhinchus milii Sunshine.jpg](https://commons.wikimedia.org/wiki/File:Callorhinchus_milii_Sunshine.jpg)，摄影：Totti，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 卵鞘图：[File:Callorhinchus milii 104095567.jpg](https://commons.wikimedia.org/wiki/File:Callorhinchus_milii_104095567.jpg)，摄影：wild_wind，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- 论文配图：Redmond AK, et al. (2018). [Phylotranscriptomics suggests the jawed vertebrate ancestor could generate diverse helper and regulatory T cell subsets](https://doi.org/10.1186/s12862-018-1290-2), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
