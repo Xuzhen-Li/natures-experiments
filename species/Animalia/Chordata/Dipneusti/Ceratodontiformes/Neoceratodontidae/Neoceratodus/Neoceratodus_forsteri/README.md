@@ -116,7 +116,7 @@ flowchart LR
 
 - AnAge 记录的最大寿命为 85 年（样本来源：captivity；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Neoceratodus_forsteri）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - CITES 附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
-- 澳洲肺鱼基因组内含子长度分布的实测上限，以及体内转录延伸速率数据 `[待确认]`。
+- Meyer 等（2021）的摘要写明澳洲肺鱼基因组巨大，主要因为巨大的基因间区和富含重复序列的内含子，但摘要没有给出内含子长度分布的实测上限，也没有给出体内转录延伸速率。来源：Meyer et al. 2021, Nature, doi:10.1038/s41586-021-03198-8。
 
 ---
 

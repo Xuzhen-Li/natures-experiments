@@ -153,7 +153,7 @@ flowchart LR
 - AnAge 数据集中没有 Welwitschia mirabilis 的记录，因此没有可引用的世代时间。NCBI 参考组装 GCA_051453625.1 级别为 Scaffold，组装报告没有列出染色体数，也不给出倍性。来源：AnAge 数据集；NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051453625.1/）。单株种子产量级 [待确认]。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录 II，注释 #4。2025-02-07 起生效的植物附录转载本也把 Welwitschia mirabilis #4 列在附录 II。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。 植物附录转载：https://www.nargs.org/files/pages/cites_flora_e-appendices-2025-02-07.pdf。
 - 叶片是否能直接吸收海雾水分 `[待确认]`；CAM 与 C3 光合路径争议尚无最终定论。
-- NCBI Datasets 目前只列出 Welwitschia mirabilis 的一条组装 GCA_051453625.1（ASM5145362v1），级别 Scaffold，总长 6,274,573,688 bp。这条记录的名称不是 Wan 2021 或 Han 2022。2026 年 Cell Reports 性别决定论文全文细节 [待确认]。来源：NCBI Datasets genome taxon report。
+- NCBI Datasets 目前只列出 Welwitschia mirabilis 的一条组装 GCA_051453625.1（ASM5145362v1），级别 Scaffold，总长 6,274,573,688 bp。这条记录的名称不是 Wan 2021 或 Han 2022。2026 年 Cell Reports 性别决定论文的全文细节没有在本页引用的来源中核对，因此不写入该文的具体结论。来源：NCBI Datasets genome taxon report。
 
 ---
 

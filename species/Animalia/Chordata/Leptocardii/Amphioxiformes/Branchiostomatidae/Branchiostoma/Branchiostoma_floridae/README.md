@@ -114,7 +114,7 @@ graph LR
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5227670/iucnRedListCategory）。
 - AnAge 数据集中没有 Branchiostoma floridae 的记录，因此没有可引用的最大寿命或世代时间。精确栖息地定量数据 [待确认]。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 文昌鱼体内是否存在可界定为「类树突抗原呈递细胞」的专职 APC，仍有待证实 `[待确认]`。
-- 2026 年 *PNAS* 论文提及的 *Asymmetron lucayanum* 染色体级组装，目前尚未出现在 NCBI Datasets 的公开记录中 `[待确认]`。
+- NCBI Datasets 当前公开的 Asymmetron lucayanum 组装是 Scaffold 级 GCA_001663935.1。2026 年 PNAS 摘要所称的染色体锚定组装没有出现在这次 NCBI Datasets 记录中。来源：NCBI Datasets genome taxon report。
 
 ---
 

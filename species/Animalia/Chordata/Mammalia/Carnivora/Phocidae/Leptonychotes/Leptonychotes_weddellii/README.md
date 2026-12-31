@@ -121,7 +121,7 @@ graph LR
 
 - Qvist 等（1986）中关于动脉血红蛋白从 `15.1` 升至 `22.4 g/100 ml` 的数值仍 `[待确认]`（已查摘要未收录这组数字）。
 - Ilardo 相关文献中「无 EPO 依赖红系前体增殖」的表述仍 `[待确认]`（已查摘要引句未写出该说法）。
-- Noh 等（2022）论文对应的具体基因组组装 accession `[待确认]`。
+- Noh 等（2022）全文写明 LepWed1.0 组装的 GenBank 登录号是 GCA_000349705.1，RefSeq 登录号是 GCF_000349705.1。来源：Noh et al. 2022, Communications Biology, doi:10.1038/s42003-022-03089-2。
 - AnAge 有 Leptonychotes weddellii 的条目，但最大寿命一栏为空。世代时间也没有给出。潜水极限深度 [待确认]。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Leptonychotes_weddellii）。
 - 韦德尔氏海豹脾脏边缘区 / DC 的微解剖结构 `[待确认]`。
 

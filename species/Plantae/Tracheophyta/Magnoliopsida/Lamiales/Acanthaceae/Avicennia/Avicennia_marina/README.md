@@ -103,7 +103,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - AnAge 数据集中没有 Avicennia marina 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 两套染色体级组装分别锚定 31 条与 32 条染色体骨架的核型精确核对（`2n` 实测值与倍性史）`[待确认]`。
+- NCBI 记录 GCA_019155195.1 列出 31 条染色体，GCA_013168755.1 列出 32 条染色体。组装报告不给出细胞学 2n 实测值或倍性史。来源：NCBI Datasets genome taxon report。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
