@@ -36,6 +36,10 @@
 
 *Functional tests of ancestral taste receptors show that sugar responses arose early in the hummingbird radiation.* Cockburn G, Ko MC, Sadanandan KR et al. (2022). Synergism, bifunctionality, and the evolution of a gradual sensory trade-off in hummingbird taste receptors. Molecular Biology and Evolution 39, Fig. 2. [doi:10.1093/molbev/msab367](https://doi.org/10.1093/molbev/msab367) (PMC8826506). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![安氏蜂鸟白昼悬停依赖高糖花蜜，寒冷夜间可进入深度蛰眠。](../../../../../../../../figures/schematics_20261231/Calypte_anna_hovering_torpor.png)
+
+*Hovering by day, torpor by night: Anna's hummingbird.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 把糖水烧成悬停引擎的掌心飞鸟
