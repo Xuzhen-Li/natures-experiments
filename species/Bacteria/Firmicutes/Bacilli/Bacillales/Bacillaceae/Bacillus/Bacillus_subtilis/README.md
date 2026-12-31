@@ -33,6 +33,10 @@
 
 *Colony expansion and mutant phenotypes during Bacillus subtilis sliding motility. van Gestel J, Vlamakis H, Kolter R (2015). From cell differentiation to cell collectives: Bacillus subtilis uses division of labor to migrate. PLoS Biology, Fig. 1. doi:10.1371/journal.pbio.1002141 (PMC4403855). Licence: CC BY 4.0; reproduced unchanged.*
 
+![枯草芽孢杆菌母细胞与前孢子之间的 SpoIIIA–SpoIIQ 分泌复合体](../../../../../../../../figures/verified_20270101_wave14m/PMC2703783.jpg)
+
+枯草芽孢杆菌母细胞与前孢子之间的 SpoIIIA–SpoIIQ 分泌复合体。Doan T, et al. (2009). Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis. PLoS genetics, Fig. 8. [doi:10.1371/journal.pgen.1000566](https://doi.org/10.1371/journal.pgen.1000566) ([PMC2703783](https://pmc.ncbi.nlm.nih.gov/articles/PMC2703783/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 细胞分工，以及次生代谢基因
@@ -110,10 +114,12 @@ graph LR
 | `S2` | `1` | van Gestel J, Vlamakis H, Kolter R (2015). From cell differentiation to cell collectives: Bacillus subtilis uses division of labor to migrate. PLoS Biology. [https://doi.org/10.1371/journal.pbio.1002141](https://doi.org/10.1371/journal.pbio.1002141) | 来源 | 滑动运动中的细胞分工；CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 1423 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report) | 来源 | GCF_000009045.1，4,215,606 bp，菌株 168 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 10826006 [https://www.gbif.org/species/10826006](https://www.gbif.org/species/10826006) | 来源 | OTT 1084928 |
+| `S5` | `1` | Doan T, et al. (2009). Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis. PLoS genetics. [https://doi.org/10.1371/journal.pgen.1000566](https://doi.org/10.1371/journal.pgen.1000566) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Bacillus_subtilis_colonies_20200406_012836.jpg](https://commons.wikimedia.org/wiki/File:Bacillus_subtilis_colonies_20200406_012836.jpg)。枯草芽孢杆菌（Bacillus subtilis）菌落。摄影：Korinna，许可协议：CC BY 4.0。
+- 论文配图：Doan T, et al. (2009). [Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis](https://doi.org/10.1371/journal.pgen.1000566), Fig. 8. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -310,6 +316,12 @@ graph LR
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 10826006",
       "url": "https://www.gbif.org/species/10826006"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Doan T, et al. (2009). Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis. PLoS genetics.",
+      "url": "https://doi.org/10.1371/journal.pgen.1000566"
     }
   ],
   "pending_notes": [

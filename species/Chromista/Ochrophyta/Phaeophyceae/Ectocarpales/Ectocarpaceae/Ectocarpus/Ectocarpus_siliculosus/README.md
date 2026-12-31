@@ -33,6 +33,10 @@
 
 *Morphology of Ectocarpus sp. under axenic and non-axenic culture. Tapia JE, González B, Goulitquer S, Potin P, Correa JA (2016). Microbiota Influences Morphology and Reproduction of the Brown Alga Ectocarpus sp. Frontiers in Microbiology, Fig. 1. doi:10.3389/fmicb.2016.00197 (PMC4765120). Licence: CC BY 4.0; reproduced unchanged. The paper names the organism Ectocarpus sp., not necessarily Ectocarpus siliculosus.*
 
+![水云在短期氧化和盐胁迫下的主要转录变化](../../../../../../../../figures/verified_20270101_wave14m/PMC2718500.jpg)
+
+水云在短期氧化和盐胁迫下的主要转录变化。Dittami SM, et al. (2009). Global expression analysis of the brown alga Ectocarpus siliculosus (Phaeophyceae) reveals large-scale reprogramming of the transcriptome in response to abiotic stress. Genome biology, Fig. 6. [doi:10.1186/gb-2009-10-6-r66](https://doi.org/10.1186/gb-2009-10-6-r66) ([PMC2718500](https://pmc.ncbi.nlm.nih.gov/articles/PMC2718500/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 独立起源的褐藻多细胞性
@@ -111,10 +115,12 @@ graph LR
 | `S2` | `1` | Tapia JE, González B, Goulitquer S, Potin P, Correa JA (2016). Microbiota Influences Morphology and Reproduction of the Brown Alga Ectocarpus sp. Frontiers in Microbiology. [https://doi.org/10.3389/fmicb.2016.00197](https://doi.org/10.3389/fmicb.2016.00197) | 来源 | 无菌培养失去分枝形态；CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 2880 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report) | 来源 | GCA_964200065.2，200,168,972 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 3199521 [https://www.gbif.org/species/3199521](https://www.gbif.org/species/3199521) | 来源 | OTT 878345；GBIF 接受名 |
+| `S5` | `1` | Dittami SM, et al. (2009). Global expression analysis of the brown alga Ectocarpus siliculosus (Phaeophyceae) reveals large-scale reprogramming of the transcriptome in response to abiotic stress. Genome biology. [https://doi.org/10.1186/gb-2009-10-6-r66](https://doi.org/10.1186/gb-2009-10-6-r66) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Ectocarpus_siliculosus.jpg](https://commons.wikimedia.org/wiki/File:Ectocarpus_siliculosus.jpg)。长囊水云（Ectocarpus siliculosus）的历史图版，出自 Brockhaus and Efron Encyclopedic Dictionary（1890–1907）。作者：Brockhaus and Efron，许可协议：公有领域。这是图版，不是现代照片。
+- 论文配图：Dittami SM, et al. (2009). [Global expression analysis of the brown alga Ectocarpus siliculosus (Phaeophyceae) reveals large-scale reprogramming of the transcriptome in response to abiotic stress](https://doi.org/10.1186/gb-2009-10-6-r66), Fig. 6. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -311,6 +317,12 @@ graph LR
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 3199521",
       "url": "https://www.gbif.org/species/3199521"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Dittami SM, et al. (2009). Global expression analysis of the brown alga Ectocarpus siliculosus (Phaeophyceae) reveals large-scale reprogramming of the transcriptome in response to abiotic stress. Genome biology.",
+      "url": "https://doi.org/10.1186/gb-2009-10-6-r66"
     }
   ],
   "pending_notes": [

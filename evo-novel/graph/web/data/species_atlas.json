@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:55:03Z",
+  "generated_at": "2026-12-31T21:56:17Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 159,
   "species": [
@@ -25466,6 +25466,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 1000053",
           "url": "https://www.gbif.org/species/1000053"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wang K, et al. (2019). A TetR-family transcription factor regulates fatty acid metabolism in the archaeal model organism Sulfolobus acidocaldarius. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-019-09479-1"
         }
       ],
       "pending_notes": [
@@ -27117,6 +27123,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 10826006",
           "url": "https://www.gbif.org/species/10826006"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Doan T, et al. (2009). Novel secretion apparatus maintains spore integrity and developmental gene expression in Bacillus subtilis. PLoS genetics.",
+          "url": "https://doi.org/10.1371/journal.pgen.1000566"
         }
       ],
       "pending_notes": [
@@ -30097,6 +30109,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 5423960",
           "url": "https://www.gbif.org/species/5423960"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Green DH, et al. (2015). Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii. BioMed research international.",
+          "url": "https://doi.org/10.1155/2015/194540"
         }
       ],
       "pending_notes": [
@@ -30980,6 +30998,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 3199521",
           "url": "https://www.gbif.org/species/3199521"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Dittami SM, et al. (2009). Global expression analysis of the brown alga Ectocarpus siliculosus (Phaeophyceae) reveals large-scale reprogramming of the transcriptome in response to abiotic stress. Genome biology.",
+          "url": "https://doi.org/10.1186/gb-2009-10-6-r66"
         }
       ],
       "pending_notes": [
@@ -34307,6 +34331,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/588596/4837"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Tamayo E, et al. (2014). Genome-wide analysis of copper, iron and zinc transporters in the arbuscular mycorrhizal fungus Rhizophagus irregularis. Frontiers in plant science.",
+          "url": "https://doi.org/10.3389/fpls.2014.00547"
         }
       ],
       "pending_notes": [
@@ -36609,6 +36639,12 @@
           "tier": 1,
           "citation": "OneZoom public API (leaf 131242, OTT 56596) and GBIF Backbone usageKey 2688570.",
           "url": "https://www.gbif.org/species/2688570"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Schmid MW, et al. (2018). Extensive epigenetic reprogramming during the life cycle of Marchantia polymorpha. Genome biology.",
+          "url": "https://doi.org/10.1186/s13059-017-1383-z"
         }
       ],
       "pending_notes": [
@@ -37038,6 +37074,12 @@
           "tier": 1,
           "citation": "OneZoom public API and GBIF usageKey 179155952.",
           "url": "https://www.gbif.org/species/179155952"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science.",
+          "url": "https://doi.org/10.3389/fpls.2015.00657"
         }
       ],
       "pending_notes": [
@@ -39813,6 +39855,12 @@
           "tier": 1,
           "citation": "OneZoom public API and GBIF usageKey 165596636.",
           "url": "https://www.gbif.org/species/165596636"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0095577"
         }
       ],
       "pending_notes": [
