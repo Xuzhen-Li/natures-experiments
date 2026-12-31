@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:44:23Z",
+  "generated_at": "2026-12-31T21:45:23Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 151,
   "species": [
@@ -21276,8 +21276,7 @@
       ],
       "pending_notes": [
         "TimeTree 的成对查询没有返回 Trichoplax adhaerens 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。",
-        "2023 年论文作者名单本页未逐一核对",
-        "主图是历史插图，不是活体照片"
+        "2023 年论文作者名单本页未逐一核对"
       ],
       "source_file": "species/Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md",
       "taxonomy_path": [

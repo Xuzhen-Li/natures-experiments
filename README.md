@@ -481,7 +481,7 @@
       <p><a href="species/Fungi/Mucoromycota/Mucoromycetes/Mucorales/Phycomycetaceae/Phycomyces/Phycomyces_blakesleeanus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phycomyces-blakesleeanus">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg/960px-EB1911_Platyelmia_-_Trichoplax_adhaerens.jpg" alt="丝盘虫 Trichoplax adhaerens" width="100%" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Trichoplax_adhaerens_photograph.png/960px-Trichoplax_adhaerens_photograph.png" alt="丝盘虫 Trichoplax adhaerens" width="100%" />
       <p><strong>丝盘虫 <em>Trichoplax adhaerens</em></strong> · <code>扁盘动物门 · 丝盘虫科</code> · <code>已解经典</code></p>
       <p>身体简单，基因组仍保留复杂动物常用的转录因子和信号通路基因。</p>
       <p><a href="species/Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=trichoplax-adhaerens">在生命树中定位 ↗</a></p>
@@ -2148,3 +2148,4 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Paramecium tetraurelia* | DavidpBowman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Paramecia tetraurelia.jpeg](<https://commons.wikimedia.org/wiki/File:Paramecia_tetraurelia.jpeg>) |
 | 灰色拟鬼伞 *Coprinopsis cinerea* | Igor Yevdokimov, Mushroom Observer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:2015-05-30 Coprinopsis cinerea (Schaeff.- Fr.) Redhead, Vilgalys & Moncalvo 593470.jpg](<https://commons.wikimedia.org/wiki/File:2015-05-30_Coprinopsis_cinerea_(Schaeff.-_Fr.)_Redhead,_Vilgalys_%26_Moncalvo_593470.jpg>) |
 | *Chlorobaculum tepidum* | Marnocha CL, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC6398422 Figure 6](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6398422/>) |
+| 丝盘虫 *Trichoplax adhaerens* | Bernd Schierwater | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Trichoplax adhaerens photograph.png](<https://commons.wikimedia.org/wiki/File:Trichoplax_adhaerens_photograph.png>) |
