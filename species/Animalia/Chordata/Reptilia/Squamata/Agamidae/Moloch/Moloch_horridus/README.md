@@ -4,6 +4,7 @@
 
 **研究成熟度**：`待解天然实验`（`understudied_experiment`） · **OTT**：`116307` · **IUCN**：`LC` · **NCBI TaxID**：`52198` · **GBIF**：[`2466435`](https://www.gbif.org/species/2466435)  
 **遗传学问题标签**：`耐脱水 / 复苏`
+**大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes) · [没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
 > 从不低头喝水洼，却能用全身皮肤把雨水吸到嘴边。
 
