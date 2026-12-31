@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-36%20科%2036%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-42%20科%2042%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 7 大门类 29 科（首次纳入棘皮动物门 `Echinodermata`）、植物界 3 大纲 6 科以及真菌界担子菌门 1 科，共 36 个代表科，覆盖全部 19 个遗传学核心问题。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 8 大门类 30 科（含扁形动物门 `Platyhelminthes`）、植物界 7 科（含苔藓植物门 `Bryophyta`）以及真菌界担子菌门 1 科，并新增细菌界 `Bacteria`、古菌界 `Archaea`、`Chromista` 和 `Protozoa` 各 1 科，共 42 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 36 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 42 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（36 个代表科 · 动物 / 植物 / 真菌三界 · 19/19 遗传学问题全亮）
+## 已收录物种（42 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -334,6 +334,54 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Deinococcus_radiodurans.jpg/960px-Deinococcus_radiodurans.jpg" alt="耐辐射奇球菌 Deinococcus radiodurans" width="100%" />
+      <p><strong>耐辐射奇球菌 <em>Deinococcus radiodurans</em></strong> · <code>细菌界 · 奇球菌科</code> · <code>已解经典</code></p>
+      <p>能从超过 10 kGy 的急性电离辐射中恢复，也能在干燥六周后重新繁殖；保护蛋白质免受氧化损伤，和修复 DNA 同样重要。</p>
+      <p>对照：近缘 <strong>嗜热奇球菌 / 肠道沙门氏菌</strong>（OTT 744354 / 338023）；远缘 <strong>横纲水熊虫</strong>（OTT 320817）。</p>
+      <p><a href="species/Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=deinococcus-radiodurans">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Rod_and_sphere_forms_of_Halobacterium_salinarum_NRC-1_right.png/960px-Rod_and_sphere_forms_of_Halobacterium_salinarum_NRC-1_right.png" alt="盐生盐杆菌 Halobacterium salinarum" width="100%" />
+      <p><strong>盐生盐杆菌 <em>Halobacterium salinarum</em></strong> · <code>古菌界 · 盐杆菌科</code> · <code>已解经典</code></p>
+      <p>生活在接近饱和的盐水里，紫膜中的细菌视紫红质是由光驱动的质子泵。</p>
+      <p>对照：近缘 <strong>沃氏富盐菌 / 沃氏嗜盐方形菌</strong>（OTT 1094192 / 512625）；远缘 <strong>耐辐射奇球菌</strong>（OTT 563955）。</p>
+      <p><a href="species/Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=halobacterium-salinarum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Tetrahymena_thermophila.png/960px-Tetrahymena_thermophila.png" alt="嗜热四膜虫 Tetrahymena thermophila" width="100%" />
+      <p><strong>嗜热四膜虫 <em>Tetrahymena thermophila</em></strong> · <code>纤毛虫门 · 四膜虫科</code> · <code>已解经典</code></p>
+      <p>同一个细胞里有小核和大核；端粒酶和自我剪接的 RNA 都先在四膜虫中被发现。</p>
+      <p>对照：近缘 <strong>梨形四膜虫 / 草履虫</strong>（OTT 754194 / 568130）；远缘 <strong>酿酒酵母</strong>（OTT 356221）。</p>
+      <p><a href="species/Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=tetrahymena-thermophila">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Dictyostelium_discoideum_01.jpg/960px-Dictyostelium_discoideum_01.jpg" alt="盘基网柄菌 Dictyostelium discoideum" width="100%" />
+      <p><strong>盘基网柄菌 <em>Dictyostelium discoideum</em></strong> · <code>黏菌门 · 网柄菌科</code> · <code>已解经典</code></p>
+      <p>食物耗尽后成千上万个细胞聚成带柄的子实体；不同克隆混合时，合作与欺骗会同时出现。</p>
+      <p>对照：近缘 <strong>紫网柄菌 / 白异柄菌</strong>（OTT 999663 / 591694）；远缘 <strong>小立碗藓</strong>（OTT 821359）。</p>
+      <p><a href="species/Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dictyostelium-discoideum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Physcomitrium_patens_%28b%2C_144719-481022%29_7135.JPG/960px-Physcomitrium_patens_%28b%2C_144719-481022%29_7135.JPG" alt="小立碗藓 Physcomitrium patens" width="100%" />
+      <p><strong>小立碗藓 <em>Physcomitrium patens</em></strong> · <code>苔藓植物门 · 葫芦藓科</code> · <code>已解经典</code></p>
+      <p>单倍体配子体占优势，基因打靶效率高于 90%；基因组记录了植物登陆过程中的变化。</p>
+      <p>对照：近缘 <strong>葫芦藓 / 地钱</strong>（OTT 765280 / 56596）；远缘 <strong>拟南芥</strong>（OTT 309263）。</p>
+      <p><a href="species/Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=physcomitrium-patens">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Planaria1.JPG/960px-Planaria1.JPG" alt="日本三角涡虫 Dugesia japonica" width="100%" />
+      <p><strong>日本三角涡虫 <em>Dugesia japonica</em></strong> · <code>扁形动物门 · 三角涡虫科</code> · <code>已解经典</code></p>
+      <p>切下的片段可以重新长出头和尾，再生依赖成体中的多能干细胞新母细胞。</p>
+      <p>对照：近缘 <strong>多色裂虫 / 虎纹三角涡虫</strong>（OTT 39561 / 101228）；远缘 <strong>秀丽隐杆线虫</strong>（OTT 395048）。</p>
+      <p><a href="species/Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dugesia-japonica">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -350,7 +398,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 29 科）
+├── Animalia（动物界 · 30 科）
 │   ├── Annelida（环节动物门）
 │   │   └── Polychaeta / Sabellida / Siboglinidae / Riftia / Riftia_pachyptila（巨型管虫）
 │   ├── Arthropoda（节肢动物门）
@@ -385,19 +433,35 @@ species/
 │   ├── Mollusca（软体动物门）
 │   │   ├── Cephalopoda / Octopoda / Octopodidae / Octopus / Octopus_bimaculoides（加州双斑蛸）
 │   │   └── Gastropoda / Sacoglossa / Plakobranchidae / Elysia / Elysia_chlorotica（绿叶海天牛）
+│   ├── Platyhelminthes（扁形动物门）
+│   │   └── Rhabditophora / Tricladida / Dugesiidae / Dugesia / Dugesia_japonica（日本三角涡虫）
 │   └── Tardigrada（缓步动物门）
 │       └── Eutardigrada / Parachela / Ramazzottiidae / Ramazzottius / Ramazzottius_varieornatus（横纲水熊虫）
+├── Archaea（古菌界 · 1 科）
+│   └── Halobacteriota（盐杆菌门）
+│       └── Halobacteria / Halobacteriales / Halobacteriaceae / Halobacterium / Halobacterium_salinarum（盐生盐杆菌）
+├── Bacteria（细菌界 · 1 科）
+│   └── Deinococcota（奇球菌门）
+│       └── Deinococci / Deinococcales / Deinococcaceae / Deinococcus / Deinococcus_radiodurans（耐辐射奇球菌）
+├── Chromista（1 科）
+│   └── Ciliophora（纤毛虫门）
+│       └── Oligohymenophorea / Hymenostomatida / Tetrahymenidae / Tetrahymena / Tetrahymena_thermophila（嗜热四膜虫）
 ├── Fungi（真菌界 · 1 科）
 │   └── Basidiomycota（担子菌门）
 │       └── Agaricomycetes / Agaricales / Amanitaceae / Amanita / Amanita_phalloides（毒鹅膏）
-└── Plantae（植物界 · 6 科）
-    └── Tracheophyta（维管植物门）
-        ├── Gnetopsida / Welwitschiales / Welwitschiaceae / Welwitschia / Welwitschia_mirabilis（百岁兰）
-        ├── Magnoliopsida / Caryophyllales / Droseraceae / Dionaea / Dionaea_muscipula（捕蝇草）
-        ├── Magnoliopsida / Lamiales / Acanthaceae / Avicennia / Avicennia_marina（白骨壤）
-        ├── Magnoliopsida / Malpighiales / Rafflesiaceae / Sapria / Sapria_himalayana（喜马拉雅寄生花）
-        ├── Magnoliopsida / Rosales / Rosaceae / Rosa / Rosa_canina（狗蔷薇）
-        └── Polypodiopsida / Ophioglossales / Ophioglossaceae / Ophioglossum / Ophioglossum_reticulatum（网脉瓶尔小草）
+├── Protozoa（1 科）
+│   └── Mycetozoa（黏菌门）
+│       └── Dictyosteliomycetes / Dictyosteliales / Dictyosteliaceae / Dictyostelium / Dictyostelium_discoideum（盘基网柄菌）
+├── Plantae（植物界 · 7 科）
+│   ├── Bryophyta（苔藓植物门）
+│   │   └── Bryopsida / Funariales / Funariaceae / Physcomitrium / Physcomitrium_patens（小立碗藓）
+│   └── Tracheophyta（维管植物门）
+    │   ├── Gnetopsida / Welwitschiales / Welwitschiaceae / Welwitschia / Welwitschia_mirabilis（百岁兰）
+    │   ├── Magnoliopsida / Caryophyllales / Droseraceae / Dionaea / Dionaea_muscipula（捕蝇草）
+    │   ├── Magnoliopsida / Lamiales / Acanthaceae / Avicennia / Avicennia_marina（白骨壤）
+    │   ├── Magnoliopsida / Malpighiales / Rafflesiaceae / Sapria / Sapria_himalayana（喜马拉雅寄生花）
+    │   ├── Magnoliopsida / Rosales / Rosaceae / Rosa / Rosa_canina（狗蔷薇）
+    │   └── Polypodiopsida / Ophioglossales / Ophioglossaceae / Ophioglossum / Ophioglossum_reticulatum（网脉瓶尔小草）
 ```
 
 每份物种档案末尾都附有一段折叠的 41 键结构化元数据，并与互动网页保持同步。无论是直接在 GitHub 浏览图文页面，还是在网页端按生命树、地球史与遗传学问题检索，两端展示的内容均来源于同一份档案。
@@ -460,7 +524,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 36 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
+本页展示的 42 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -500,3 +564,9 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 埃及果蝠 *Rousettus aegyptiacus* | Arpingstone | Public domain | [File:Egyptian.fruitbat.arp.jpg](https://commons.wikimedia.org/wiki/File:Egyptian.fruitbat.arp.jpg) |
 | 羊驼 *Vicugna pacos* | Gouwenaar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:20191229_alpaca.jpg](https://commons.wikimedia.org/wiki/File:20191229_alpaca.jpg) |
 | 线纹海马 *Hippocampus erectus* | Yinan Chen | Public Domain | [File:Gfp-lined-seahorse.jpg](https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg) |
+| 耐辐射奇球菌 *Deinococcus radiodurans* | Michael Daly 实验室（美国国防医科大学） | Public domain | [File:Deinococcus radiodurans.jpg](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg) |
+| 盐生盐杆菌 *Halobacterium salinarum* | Helga Stan-Lotter、Sergiu Fendrihan；摄影 Chris Frethem | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Rod and sphere forms of Halobacterium salinarum NRC-1 right.png](https://commons.wikimedia.org/wiki/File:Rod_and_sphere_forms_of_Halobacterium_salinarum_NRC-1_right.png) |
+| 嗜热四膜虫 *Tetrahymena thermophila* | Robinson R（2006）PLoS Biology 4:e304 | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Tetrahymena thermophila.png](https://commons.wikimedia.org/wiki/File:Tetrahymena_thermophila.png) |
+| 盘基网柄菌 *Dictyostelium discoideum* | Usman Bashir | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Dictyostelium discoideum 01.jpg](https://commons.wikimedia.org/wiki/File:Dictyostelium_discoideum_01.jpg) |
+| 小立碗藓 *Physcomitrium patens* | HermannSchachner | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Physcomitrium patens (b, 144719-481022) 7135.JPG](<https://commons.wikimedia.org/wiki/File:Physcomitrium_patens_(b,_144719-481022)_7135.JPG>) |
+| 日本三角涡虫 *Dugesia japonica* | Imuzak | Public domain | [File:Planaria1.JPG](https://commons.wikimedia.org/wiki/File:Planaria1.JPG) |
