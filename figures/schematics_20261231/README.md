@@ -1,0 +1,149 @@
+# Original schematics for this repository, 2026-12-31
+
+These 18 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+
+Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
+
+## Riftia pachyptila
+
+[Species page](../../species/Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md)
+
+![Gut loss and the trophosome in the giant tubeworm Riftia pachyptila.](Riftia_pachyptila_gut_loss.png)
+
+*Gut loss and the trophosome in the giant tubeworm Riftia pachyptila.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Apis mellifera
+
+[Species page](../../species/Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md)
+
+![Queen and worker fates from one diploid genome in the honey bee Apis mellifera.](Apis_mellifera_queen_worker.png)
+
+*Queen and worker fates from one diploid genome in the honey bee Apis mellifera.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Danio rerio
+
+[Species page](../../species/Animalia/Chordata/Actinopterygii/Cypriniformes/Danionidae/Danio/Danio_rerio/README.md)
+
+![tlx1 and spleen development in zebrafish.](Danio_rerio_tlx1_asplenia.png)
+
+*tlx1 and spleen development in zebrafish.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Gadus morhua
+
+[Species page](../../species/Animalia/Chordata/Actinopterygii/Gadiformes/Gadidae/Gadus/Gadus_morhua/README.md)
+
+![Atlantic cod without the MHC II helper T cell axis.](Gadus_morhua_mhc2_loss.png)
+
+*Atlantic cod without the MHC II helper T cell axis.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Photocorynus spiniceps
+
+[Species page](../../species/Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md)
+
+![Sexual parasitism and loss of RAG immunity in a deep-sea anglerfish.](Photocorynus_spiniceps_sexual_parasitism.png)
+
+*Sexual parasitism and loss of RAG immunity in a deep-sea anglerfish.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Chaenocephalus aceratus
+
+[Species page](../../species/Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/Chaenocephalus_aceratus/README.md)
+
+![The Antarctic icefish with transparent blood.](Chaenocephalus_aceratus_white_blood.png)
+
+*The Antarctic icefish with transparent blood.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Hippocampus erectus
+
+[Species page](../../species/Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md)
+
+![Male pregnancy and the missing spleen in the lined seahorse.](Hippocampus_erectus_male_pregnancy.png)
+
+*Male pregnancy and the missing spleen in the lined seahorse.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Phyllobates terribilis
+
+[Species page](../../species/Animalia/Chordata/Amphibia/Anura/Dendrobatidae/Phyllobates/Phyllobates_terribilis/README.md)
+
+![Dietary origin of batrachotoxin in the golden poison frog.](Phyllobates_terribilis_toxin_diet.png)
+
+*Dietary origin of batrachotoxin in the golden poison frog.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Xenopus tropicalis
+
+[Species page](../../species/Animalia/Chordata/Amphibia/Anura/Pipidae/Xenopus/Xenopus_tropicalis/README.md)
+
+![RPSA knockdown and asplenia in Xenopus tropicalis.](Xenopus_tropicalis_rpsa_asplenia.png)
+
+*RPSA knockdown and asplenia in Xenopus tropicalis.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Calypte anna
+
+[Species page](../../species/Animalia/Chordata/Aves/Apodiformes/Trochilidae/Calypte/Calypte_anna/README.md)
+
+![Hovering by day, torpor by night: Anna's hummingbird.](Calypte_anna_hovering_torpor.png)
+
+*Hovering by day, torpor by night: Anna's hummingbird.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Gallus gallus
+
+[Species page](../../species/Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md)
+
+![The bursa of Fabricius and antibody production in the chicken.](Gallus_gallus_bursa_antibody.png)
+
+*The bursa of Fabricius and antibody production in the chicken.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Neoceratodus forsteri
+
+[Species page](../../species/Animalia/Chordata/Dipneusti/Ceratodontiformes/Neoceratodontidae/Neoceratodus/Neoceratodus_forsteri/README.md)
+
+![The Australian lungfish, closest living fish relative of land vertebrates.](Neoceratodus_forsteri_living_fossil.png)
+
+*The Australian lungfish, closest living fish relative of land vertebrates.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Scyliorhinus canicula
+
+[Species page](../../species/Animalia/Chordata/Elasmobranchii/Carcharhiniformes/Scyliorhinidae/Scyliorhinus/Scyliorhinus_canicula/README.md)
+
+![Immune organ timing in the small-spotted catshark egg case.](Scyliorhinus_canicula_spleen_timing.png)
+
+*Immune organ timing in the small-spotted catshark egg case.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Ginglymostoma cirratum
+
+[Species page](../../species/Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md)
+
+![The nurse shark spleen and its white pulp.](Ginglymostoma_cirratum_spleen_white_pulp.png)
+
+*The nurse shark spleen and its white pulp.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Deinococcus radiodurans
+
+[Species page](../../species/Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md)
+
+![Deinococcus radiodurans: genome reassembly and protein protection.](deinococcus_repair_schematic.png)
+
+*Deinococcus radiodurans: genome reassembly and protein protection.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Halobacterium salinarum
+
+[Species page](../../species/Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md)
+
+![Bacteriorhodopsin, a light-driven proton pump.](halobacterium_bacteriorhodopsin_pump.png)
+
+*Bacteriorhodopsin, a light-driven proton pump.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Tetrahymena thermophila
+
+[Species page](../../species/Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md)
+
+![DNA elimination in Tetrahymena thermophila.](tetrahymena_dna_elimination.png)
+
+*DNA elimination in Tetrahymena thermophila.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Dictyostelium discoideum
+
+[Species page](../../species/Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md)
+
+![Dictyostelium discoideum from amoeba to fruiting body.](dictyostelium_life_cycle.png)
+
+*Dictyostelium discoideum from amoeba to fruiting body.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
