@@ -33,6 +33,10 @@
 
 *Metabolic pathways for target 1-propanol and off-target ethanol in P. furiosus. O'Quinn H, et al. (2025). Engineering the hyperthermophilic archaeon Pyrococcus furiosus for 1-propanol production. Applied and Environmental Microbiology, Fig. 1. doi:10.1128/aem.00471-25 (PMC12094016). Licence: CC BY 4.0; reproduced unchanged.*
 
+![激烈火球菌 III-B 型 CRISPR–Cas 系统抗病毒作用的调节模型](../../../../../../../../figures/verified_20270101_wave14e/PMC7192623.jpg)
+
+激烈火球菌 III-B 型 CRISPR–Cas 系统抗病毒作用的调节模型。Foster K, et al. (2020). Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity. Nucleic acids research, Fig. 7. [doi:10.1093/nar/gkaa176](https://doi.org/10.1093/nar/gkaa176) ([PMC7192623](https://pmc.ncbi.nlm.nih.gov/articles/PMC7192623/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 超嗜热古菌的基因组可塑性
@@ -110,10 +114,12 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
 | `S2` | `1` | O'Quinn H, et al. (2025). Engineering the hyperthermophilic archaeon Pyrococcus furiosus for 1-propanol production. Applied and Environmental Microbiology. [https://doi.org/10.1128/aem.00471-25](https://doi.org/10.1128/aem.00471-25) | 来源 | 工程菌株的丙醇途径；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 2261 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2261/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2261/dataset_report) | 来源 | GCF_008245085.1，1,889,914 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 1000309 [https://www.gbif.org/species/1000309](https://www.gbif.org/species/1000309) | 来源 | OTT 1043510；GBIF 接受名 |
+| `S5` | `1` | Foster K, et al. (2020). Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity. Nucleic acids research. [https://doi.org/10.1093/nar/gkaa176](https://doi.org/10.1093/nar/gkaa176) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png](https://commons.wikimedia.org/wiki/File:Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png)。着色扫描电镜图，说明文字为相互连接并附着在固体表面的鞭毛。摄影：Servé Kengen，许可协议：CC BY 4.0。
+- 论文配图：Foster K, et al. (2020). [Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity](https://doi.org/10.1093/nar/gkaa176), Fig. 7. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -310,6 +316,12 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 1000309",
       "url": "https://www.gbif.org/species/1000309"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Foster K, et al. (2020). Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity. Nucleic acids research.",
+      "url": "https://doi.org/10.1093/nar/gkaa176"
     }
   ],
   "pending_notes": [
