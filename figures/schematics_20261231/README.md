@@ -1,6 +1,6 @@
 # Original schematics for this repository, 2026-12-31
 
-These 20 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+These 22 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
 
 Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
 
@@ -163,3 +163,19 @@ Each image was checked against the species page before it was placed there. Spel
 ![Physcomitrium patens: haploid life cycle and gene targeting.](physcomitrium_haploid_targeting.png)
 
 *Physcomitrium patens: haploid life cycle and gene targeting.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Chlamydomonas reinhardtii
+
+[Species page](../../species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md)
+
+![Chlamydomonas reinhardtii. 莱茵衣藻（Chlamydomonas reinhardtii）的细胞结构，以及鞭毛的起源和在陆生植物中的丢失。](chlamydomonas_cell_flagella.png)
+
+*Chlamydomonas reinhardtii. 莱茵衣藻（Chlamydomonas reinhardtii）的细胞结构，以及鞭毛的起源和在陆生植物中的丢失。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Paulinella chromatophora
+
+[Species page](../../species/Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md)
+
+![Paulinella chromatophora. Paulinella chromatophora 的色素体来自一次独立的初级内共生，其基因组已经大幅缩减。](paulinella_chromatophore.png)
+
+*Paulinella chromatophora. Paulinella chromatophora 的色素体来自一次独立的初级内共生，其基因组已经大幅缩减。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
