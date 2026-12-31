@@ -489,7 +489,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p>本种实拍照片本轮未找到可确认到种的 Wikimedia Commons 文件，标 [待确认]。</p>
+      <img src="figures/verified_20270101_adineta/PMC12650600_photo.jpg" alt="游荡旋轮虫 Adineta vaga" width="100%" />
       <p><strong>游荡旋轮虫 <em>Adineta vaga</em></strong> · <code>轮虫动物门 · Adinetidae</code> · <code>新兴模式</code></p>
       <p>基因组结构与常规减数分裂不相容。</p>
       <p><a href="species/Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=adineta-vaga">在生命树中定位 ↗</a></p>
@@ -1983,3 +1983,4 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 嗜黏蛋白阿克曼菌 *Akkermansia muciniphila* | Zhang T, Li Q, Cheng L, Buch H, Zhang F (2019), doi:10.1111/1751-7915.13410, Fig. 1 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC6801136 Figure 1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6801136/>) |
 | *Porphyra umbilicalis* | Gabriele Kothe-Heinrich | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Porphyra umbilicalis Helgoland.JPG](<https://commons.wikimedia.org/wiki/File:Porphyra_umbilicalis_Helgoland.JPG>) |
 | 曼森氏裂体吸虫 *Schistosoma mansoni* | CDC | Public domain | [File:Schistosoma mansoni trematodes.jpg](<https://commons.wikimedia.org/wiki/File:Schistosoma_mansoni_trematodes.jpg>) |
+| 游荡旋轮虫 *Adineta vaga* | Wang W, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC12650600 Figure 2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12650600/>) |
