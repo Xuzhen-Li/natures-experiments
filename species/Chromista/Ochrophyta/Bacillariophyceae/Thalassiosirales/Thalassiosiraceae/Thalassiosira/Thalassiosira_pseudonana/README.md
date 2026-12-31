@@ -49,6 +49,8 @@
 
 这支的地质时代坐标定在 `第四纪（Quaternary）`。OneZoom 生命树收了它的叶节点（OTT `753596`），但叶节点本身不带年代。硅藻这个类群什么时候起源、这个种自己具体什么时候出现，这页都没核对，标 `[待确认]`。现生细胞一直活到现在。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -108,7 +110,7 @@ dAnk 蛋白怎么把硅供应的波动转成壳面孔纹的变化，还得把基
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 参考组装记录 23 条染色体。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。[S5]
 
 ---
 
@@ -120,6 +122,7 @@ dAnk 蛋白怎么把硅供应的波动转成壳面孔纹的变化，还得把基
 | `S2` | `1` | Aram L, Varsano N, Brontvein O, et al. (2026), *Communications Biology*, [doi:10.1038/s42003-026-10583-4](https://doi.org/10.1038/s42003-026-10583-4)（PMC13652820，CC BY） | 同行评议论文 | dAnk 敲除株壳面形态对硅供应敏感 |
 | `S3` | `1` | [NCBI Datasets v2 Genome API（TaxID 35128）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35128/dataset_report) | 基因组数据库 | 参考组装 `GCF_000149405.2`（`ASM14940v2`，CCMP1335，`32,437,365 bp`，23 条染色体，`11,771` 个基因，PRJNA191） |
 | `S4` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `3193414`](https://www.gbif.org/species/3193414) | 分类与系统树数据库 | OTT `753596`（leaf `105806`）；GBIF 分类路径 Chromista > Ochrophyta > Bacillariophyceae > Thalassiosirales > Thalassiosiraceae |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/35128/2850](https://timetree.org/pairwise/35128/2850) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -157,8 +160,8 @@ dAnk 蛋白怎么把硅供应的波动转成壳面孔纹的变化，还得把基
   "oz_ott": 753596,
   "oz_name": "Thalassiosira pseudonana",
   "oz_note": "OneZoom 生命树叶节点 OTT 753596（leaf 105806）；叶节点无年代标注。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -366,13 +369,19 @@ dAnk 蛋白怎么把硅供应的波动转成壳面孔纹的变化，还得把基
       "tier": 1,
       "citation": "OneZoom public API (leaf 105806, OTT 753596) and GBIF Backbone usageKey 3193414.",
       "url": "https://www.gbif.org/species/3193414"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/35128/2850"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 记录 23 条染色体。两者都注明各自来源，不互相替换。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。[S5]"
   ]
 }
 ```

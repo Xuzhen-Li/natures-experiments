@@ -51,6 +51,8 @@ Yamamoto 等（2026）用附肢模型研究墨西哥钝口螈的断肢再生，�
 
 OneZoom 生命树挂了它的叶节点（OTT `984726`），不过节点没带年代。这物种具体在何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_040938575.1`，Chromosome �
 
 - 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。
 - 两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。[S5]
 
 ---
 
@@ -110,6 +112,7 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_040938575.1`，Chromosome �
 | `S2` | `1` | Yamamoto S, Furukawa S, Ohashi A, et al. (2026). Dorsoventral-mediated Shh induction is required for axolotl limb regeneration. eLife. [https://doi.org/10.7554/elife.106917](https://doi.org/10.7554/elife.106917) | 来源 | 附肢模型与 Shh，CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 8296 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8296/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8296/dataset_report) | 来源 | 参考组装 GCF_040938575.1，29,117,848,270 bp，21 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2431950 [https://www.gbif.org/species/2431950](https://www.gbif.org/species/2431950) | 来源 | OTT 984726 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/8296/8297](https://timetree.org/pairwise/8296/8297) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_040938575.1`，Chromosome �
   "oz_ott": 984726,
   "oz_name": "Ambystoma mexicanum",
   "oz_note": "OneZoom 节点 OTT 984726（ozid -876984）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,12 +316,18 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_040938575.1`，Chromosome �
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2431950",
       "url": "https://www.gbif.org/species/2431950"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/8296/8297"
     }
   ],
   "pending_notes": [
     "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。",
     "两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。[S5]"
   ]
 }
 ```

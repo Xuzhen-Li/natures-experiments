@@ -55,6 +55,8 @@ Booth 与 King（2020）在这虫子上跑通了 CRISPR/Cas9 基因组编辑，�
 
 OneZoom 生命树收了它的叶节点（OTT `1002450`），但节点不带年代。这物种到底哪会儿起源，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -102,7 +104,7 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - NCBI 参考组装 GCF_000188695.1 的组装名是 Proterospongia_sp_ATCC50818，organism name 记为 Salpingoeca rosetta，级别 Scaffold，总长 55,440,309 bp。名称不一致来自组装记录本身。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000188695.1/）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。[S7]
 - GBIF 物种记录的纲和目名称不一致
 
 ---
@@ -117,6 +119,7 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
 | `S4` | `1` | NCBI Datasets v2 genome report for Salpingoeca rosetta (TaxID 946362). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/946362/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/946362/dataset_report) | 来源 | 参考记录组装名为 Proterospongia sp. ATCC 50818 |
 | `S5` | `1` | OneZoom public API and GBIF usageKey 165596636. [https://www.gbif.org/species/165596636](https://www.gbif.org/species/165596636) | 来源 | OTT 1002450 |
 | `S6` | `1` | Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one. [https://doi.org/10.1371/journal.pone.0095577](https://doi.org/10.1371/journal.pone.0095577) | 来源 | 补充论文配图 |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/946362/81824](https://timetree.org/pairwise/946362/81824) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -155,8 +158,8 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
   "oz_ott": 1002450,
   "oz_name": "Salpingoeca rosetta",
   "oz_note": "OneZoom 节点 OTT 1002450（ozid -806611）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。[S7]",
   "earth_periods": [
     "quaternary"
   ],
@@ -346,12 +349,18 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
       "tier": 1,
       "citation": "Dayel MJ, et al. (2014). Prey capture and phagocytosis in the choanoflagellate Salpingoeca rosetta. PloS one.",
       "url": "https://doi.org/10.1371/journal.pone.0095577"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/946362/81824"
     }
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "NCBI 参考组装 GCF_000188695.1 的组装名是 Proterospongia_sp_ATCC50818，organism name 记为 Salpingoeca rosetta，级别 Scaffold，总长 55,440,309 bp。名称不一致来自组装记录本身。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000188695.1/）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Salpingoeca rosetta 与 Monosiga brevicollis 的最近共同祖先中位分化时间为 506 MYA，区间 479.9 - 532.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/946362/81824）。[S7]",
     "GBIF 物种记录的纲和目名称不一致"
   ]
 }

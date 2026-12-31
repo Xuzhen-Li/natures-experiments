@@ -49,6 +49,8 @@ Zeng 等（2026）研究了仿刺参肠道再生。作者写道，TEA 结构域�
 
 OneZoom 生命树收录该物种叶节点（OTT `721060`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
 
 - 中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。
 - 主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]
 
 ---
 
@@ -108,6 +110,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
 | `S2` | `1` | Sun L, Jiang C, Su F, et al. (2023). Chromosome-level genome assembly of the sea cucumber Apostichopus japonicus. Scientific Data. [https://doi.org/10.1038/s41597-023-02368-9](https://doi.org/10.1038/s41597-023-02368-9) | 来源 | 671.60 Mb，23 条染色体；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 307972 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/307972/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/307972/dataset_report) | 来源 | GCF_037975245.1，671,643,915 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2279100 [https://www.gbif.org/species/2279100](https://www.gbif.org/species/2279100) | 来源 | OTT 721060；GBIF 接受名 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/307972/1902835](https://timetree.org/pairwise/307972/1902835) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -144,8 +147,8 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
   "oz_ott": 721060,
   "oz_name": "Apostichopus japonicus",
   "oz_note": "OneZoom 节点 OTT 721060（ozid -836653）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -308,12 +311,18 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2279100",
       "url": "https://www.gbif.org/species/2279100"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/307972/1902835"
     }
   ],
   "pending_notes": [
     "中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。",
     "主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]"
   ]
 }
 ```

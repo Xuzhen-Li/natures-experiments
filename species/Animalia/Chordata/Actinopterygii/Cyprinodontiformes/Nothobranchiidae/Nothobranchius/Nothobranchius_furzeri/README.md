@@ -49,6 +49,8 @@ Reichwald 等（2015）写道，它是可在实验室繁殖的寿命最短的脊
 
 OneZoom 生命树收录该物种叶节点（OTT `513643`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -97,7 +99,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
 - 中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。
 - NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 - 主图许可为 CC BY-SA 3.0，原图较小。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。[S5]
 
 ---
 
@@ -109,6 +111,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
 | `S2` | `1` | Reichwald K, Petzold A, Koch P, et al. (2015). Insights into Sex Chromosome Evolution and Aging from the Genome of a Short-Lived Fish. Cell. [https://doi.org/10.1016/j.cell.2015.10.071](https://doi.org/10.1016/j.cell.2015.10.071) | 来源 | 最短寿的可实验室繁殖脊椎动物；基因组草图 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 105023 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105023/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105023/dataset_report) | 来源 | GCF_043380555.1，1,479,182,959 bp，19 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2348706 [https://www.gbif.org/species/2348706](https://www.gbif.org/species/2348706) | 来源 | OTT 513643 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/105023/1143688](https://timetree.org/pairwise/105023/1143688) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -145,8 +148,8 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
   "oz_ott": 513643,
   "oz_name": "Nothobranchius furzeri",
   "oz_note": "OneZoom 节点 OTT 513643（ozid -868804）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -309,13 +312,19 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2348706",
       "url": "https://www.gbif.org/species/2348706"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/105023/1143688"
     }
   ],
   "pending_notes": [
     "中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。",
     "NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
     "主图许可为 CC BY-SA 3.0，原图较小。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。[S5]"
   ]
 }
 ```

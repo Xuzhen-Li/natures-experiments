@@ -63,6 +63,8 @@
 
 本地 OneZoom 生命树收录了多个关键上级节点的估算年代：辐鳍鱼纲（`Actinopterygii`，OTT `773483`）为 `382.6 Ma`，真骨鱼（`Teleostei`，OTT `212201`）为 `283.3 Ma`，`Gadariae`（OTT `5553758`）为 `81.5 Ma`，而鳕形目（`Gadiformes`，OTT `114162`）目前没有年代标注。物种层面上，大西洋鳕的精确起源年代尚 `[待确认]`。Malmstrøm et al., 2016 已指出 MHC II 在鳕形目共同祖先中一次性丢失，但要将该事件精确锚定到具体的百万年节点仍 `[待确认]`。现生种群分布于北大西洋冷水海域并延续至第四纪。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gadus morhua 与 Gadus chalcogrammus 的最近共同祖先中位分化时间为 4.00 MYA，区间 2.4 - 5.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8049/1042646）。[S12]
+
 ---
 
 ## 身体构造与关键表型
@@ -159,6 +161,7 @@ graph LR
 | `S9` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `8084280`](https://www.gbif.org/species/8084280) | 分类与系统树数据库 | OTT `114170`（leaf `857158`，IUCN `VU`）；`Gadiformes` `114162`；`Gadariae` `5553758` / `81.5 Ma`；`Actinopterygii` `773483` / `382.6 Ma` |
 | `S10` | `1` | Dubin et al. 2019, *Biology Letters*, [doi:10.1098/rsbl.2019.0594](https://doi.org/10.1098/rsbl.2019.0594)（PMID `31594494`） | 同行评议论文 | 鮟鱇 *Lophius piscatorius* 丢失 MHC II 通路全部组分基因 |
 | `S11` | `1` | Swann et al. 2020, *Science*, [doi:10.1126/science.aaz9445](https://doi.org/10.1126/science.aaz9445)（PMID `32732279`） | 同行评议论文 | *P. spiniceps* 与 *H. mollis* 丢失 RAG 介导适应性免疫的全部定义特征 |
+| `S12` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/8049/1042646](https://timetree.org/pairwise/8049/1042646) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -190,8 +193,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 114170（leaf 857158，IUCN VU，俗名 Atlantic Cod）；最近有名上级 Gadiformes OTT 114162 无年代；最近有年代上级 Gadariae OTT 5553758 / 81.5 Ma；Actinopterygii OTT 773483 / 382.6 Ma。本地无 Gadidae、无 Gadus 有名节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gadus morhua 与 Gadus chalcogrammus 的最近共同祖先中位分化时间为 4.00 MYA，区间 2.4 - 5.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8049/1042646）。",
+  "origin_source": "S12",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gadus morhua 与 Gadus chalcogrammus 的最近共同祖先中位分化时间为 4.00 MYA，区间 2.4 - 5.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8049/1042646）。[S12]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -585,6 +588,12 @@ graph LR
       "tier": 1,
       "citation": "Swann JB, Holland SJ, Petersen M, Pietsch TW, Boehm T (2020). Science. PMID: 32732279.",
       "url": "https://doi.org/10.1126/science.aaz9445"
+    },
+    {
+      "id": "S12",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/8049/1042646"
     }
   ],
   "pending_notes": [

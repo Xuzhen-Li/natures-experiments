@@ -59,6 +59,8 @@
 
 这一支系的地质时代坐标锚定在 `第四纪（Quaternary）`。OneZoom 生命树收录了 *Tetrahymena thermophila* 叶节点（OTT `180195`），但叶节点本身没有年代标注。嗜热四膜虫以及纤毛虫核二态性的确切起源时间目前仍为 `[待确认]`。现生种群生活在淡水里，一直延续至今。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetrahymena thermophila 与 Tetrahymena pyriformis 的最近共同祖先中位分化时间为 5.0 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5911/5908）。[S8]
+
 ---
 
 ## 身体构造与关键表型
@@ -136,6 +138,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
 | `S5` | `1` | Noto T, Mochizuki K (2017), *Open Biology*, [doi:10.1098/rsob.170172](https://doi.org/10.1098/rsob.170172)（PMC5666084，CC BY 4.0） | 同行评议综述 | 约 12,000 个 IES，约占基因组三分之一 |
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 5911）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5911/dataset_report) | 基因组数据库 | 参考组装 `GCF_000189635.1`（`JCVI-TTA1-2.2`，`103,014,375 bp`，`26,996` 个基因，PRJNA12564） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `10229378`](https://www.gbif.org/species/10229378) | 分类与系统树数据库 | OTT `180195`（leaf `90965`）；GBIF 分类路径 Chromista > Ciliophora > Oligohymenophorea > Hymenostomatida > Tetrahymenidae |
+| `S8` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5911/5908](https://timetree.org/pairwise/5911/5908) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -174,8 +177,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
   "oz_ott": 180195,
   "oz_name": "Tetrahymena thermophila",
   "oz_note": "OneZoom 生命树叶节点 OTT 180195（leaf 90965）；叶节点无年代标注。",
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetrahymena thermophila 与 Tetrahymena pyriformis 的最近共同祖先中位分化时间为 5.0 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5911/5908）。",
+  "origin_source": "S8",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Tetrahymena thermophila 与 Tetrahymena pyriformis 的最近共同祖先中位分化时间为 5.0 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5911/5908）。[S8]",
   "earth_periods": [
     "quaternary"
   ],
@@ -439,6 +442,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
       "tier": 1,
       "citation": "OneZoom public API (leaf 90965, OTT 180195) and GBIF Backbone usageKey 10229378.",
       "url": "https://www.gbif.org/species/10229378"
+    },
+    {
+      "id": "S8",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/5911/5908"
     }
   ],
   "pending_notes": [

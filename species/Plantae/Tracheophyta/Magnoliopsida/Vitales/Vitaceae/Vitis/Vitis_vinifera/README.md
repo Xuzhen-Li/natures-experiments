@@ -51,6 +51,8 @@ Umberath 等（2026）写道，葡萄的酚类化合物在植物防御和葡萄�
 
 OneZoom 生命树收录该物种叶节点（OTT `756728`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。
 - NCBI 当前参考组装 GCF_030704535.1（ASM3070453v1，Complete Genome）总长 494,873,210 bp；scaffold N50 26,899,771 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 
@@ -111,6 +113,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 29760 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/29760/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/29760/dataset_report) | 来源 | GCF_030704535.1，494,873,210 bp，19 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5372392 [https://www.gbif.org/species/5372392](https://www.gbif.org/species/5372392) | 来源 | OTT 756728；GBIF 接受名 |
 | `S5` | `1` | 中文维基百科：葡萄 (物种) [https://zh.wikipedia.org/wiki/葡萄_(物种)](https://zh.wikipedia.org/wiki/葡萄_(物种)) | 来源 | 中文名称呼为葡萄 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/29760/96939](https://timetree.org/pairwise/29760/96939) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,8 +150,8 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
   "oz_ott": 756728,
   "oz_name": "Vitis vinifera",
   "oz_note": "OneZoom 节点 OTT 756728（ozid -283663）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -317,10 +320,16 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
       "tier": 1,
       "citation": "中文维基百科：葡萄 (物种)",
       "url": "https://zh.wikipedia.org/wiki/葡萄_(物种)"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/29760/96939"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]",
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。",
     "NCBI 当前参考组装 GCF_030704535.1（ASM3070453v1，Complete Genome）总长 494,873,210 bp；scaffold N50 26,899,771 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。"
   ]

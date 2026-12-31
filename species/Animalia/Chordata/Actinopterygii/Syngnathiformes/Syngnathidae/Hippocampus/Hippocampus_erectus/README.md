@@ -63,6 +63,8 @@
 
 本地 OneZoom 生命树收录了海龙科（`Syngnathidae`，OTT `1007057`）与海马亚科（`Hippocampinae`，OTT `145129`），但二者均无年代标注，属 `Hippocampus` 与目 `Syngnathiformes` 在本轮核验中则为 MISS。最近的有年代上级节点为 `Percomorphaceae`（OTT `5551466`，年代 `135.5 Ma`），再往上依次为真骨鱼 `Teleostei`（年代 `283.3 Ma`）与辐鳍鱼纲 `Actinopterygii`（年代 `382.6 Ma`）。物种层面上，*Hippocampus erectus* 的精确起源时间，以及无脾表型与 `tlx1` 替换的分子钟年代目前仍 `[待确认]`；Liu 等人 2022 年的祖先状态重建显示，无脾与雄性妊娠在 *Hippocampus* 与 *Syngnathus* 支系上共同出现。[S1] 现生种群延续至第四纪，IUCN 评级为 `VU`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。[S13]
+
 ---
 
 ## 身体构造与关键表型
@@ -147,7 +149,7 @@ graph LR
 - NCBI Datasets 按学名 Hippocampus erectus 查询，当前没有返回基因组组装。论文是否另有组装、何时入库，组装报告本身没有说明。来源：NCBI Datasets genome taxon report。
 - GBIF 记录的纲级字段为空，本地 OneZoom 亦缺少属级与目级节点。
 - sqlite 的 `vern_ott` 表中未收录中文俗名。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。[S13] AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - Roth 等（2020）Table 1 列出的海马是 Hippocampus comes、Hippocampus kuda 和 Hippocampus whitei，没有 Hippocampus erectus。Luo 等（2016）摘要写明 H. erectus 的 MHC IIα 与 IIβ 各 1 个拷贝，但没有给出本种 MHC II 基因座位的逐条清单。来源：Roth et al. 2020, PNAS, doi:10.1073/pnas.1916251117；Luo et al. 2016, Fish & Shellfish Immunology, doi:10.1016/j.fsi.2016.09.057。
 
 ---
@@ -168,6 +170,7 @@ graph LR
 | `S10` | `1` | [NCBI Datasets v2 Genome API（TaxID 161592）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/161592/dataset_report) | 基因组数据库 | *S. typhle* 参考基因组 `GCF_033458585.1` |
 | `S11` | `1` | 2023, *Ecotoxicology and Environmental Safety*, [doi:10.1016/j.ecoenv.2023.114711](https://doi.org/10.1016/j.ecoenv.2023.114711)（PMID `36868035`） | 同行评议论文 | 摘要写 lined seahorse 丢失 GALT 与脾脏 |
 | `S12` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `5201075`](https://www.gbif.org/species/5201075) | 分类与系统树数据库 | OTT `630161`（leaf `862388`，IUCN `VU`）；`Syngnathidae` `1007057`；`Hippocampinae` `145129`；`Percomorphaceae` `5551466` / `135.5 Ma` |
+| `S13` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/109281/103715](https://timetree.org/pairwise/109281/103715) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -199,8 +202,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 630161（leaf 862388，IUCN VU）；sqlite vern_ott 俗名 lined seahorse。亚科 Hippocampinae OTT 145129 无年代；科 Syngnathidae OTT 1007057 无年代。属 Hippocampus OTT 1007058 与目 Syngnathiformes OTT 145120 本轮 MISS。最近有年代上级 Percomorphaceae OTT 5551466 / 135.5 Ma。NCBI class Actinopteri；GBIF class 空。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S12",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。",
+  "origin_source": "S13",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。[S13]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -579,6 +582,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 862388, OTT 630161, IUCN VU; Syngnathidae 1007057; Hippocampinae 145129; Percomorphaceae 5551466 age 135.5) & GBIF Backbone usageKey 5201075.",
       "url": "https://www.gbif.org/species/5201075"
+    },
+    {
+      "id": "S13",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/109281/103715"
     }
   ],
   "pending_notes": [
@@ -588,7 +597,7 @@ graph LR
     "本轮 NCBI Assembly 对本种组装数为 0；论文组装何时进入 NCBI [待确认]",
     "GBIF 纲级为空；本地 OneZoom 缺属、目节点",
     "sqlite vern_ott 无中文俗名",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。[S13] AnAge 记录的最大寿命为 4.7 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Hippocampus_erectus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。",
     "Roth 2020 Table 1 未含 H. erectus；本种 MHC II 基因座位的逐条清单 [待确认]"
   ]
 }

@@ -52,6 +52,8 @@
 
 从地质时代跨度看，这一支系的演化坐标锚定在 `白垩纪（Cretaceous）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）`。在系统发育位置上，西伯加虫科（`Siboglinidae`，本地 OneZoom 节点 OTT `1057367`）隶属环节动物门多毛纲；基于线粒体基因组的系统发育分析表明，*Riftia pachyptila* 在深海管虫（Vestimentifera）分支中与其他热液特有类群明显分开。目前，本地 OneZoom 数据库中 `Siboglinidae` 与 `Annelida` 节点均未标注年代，巨型管虫精确的种级分歧时间仍为 `[待确认]`，其现生群落则持续繁荣于东太平洋深海热液喷口直至今日的第四纪。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -117,7 +119,7 @@ flowchart LR
 
 - NCBI Datasets 按学名 Riftia pachyptila 查询，当前没有返回基因组组装，因此没有可引用的总长、Scaffold N50 或染色体数。倍性也不能从组装报告读出。来源：NCBI Datasets genome taxon report。
 - AnAge 数据集中没有 Riftia pachyptila 的记录，因此没有可引用的最大寿命。野外生长速率与平均世代时间也没有在 AnAge 中给出。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。[S7] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -131,6 +133,7 @@ flowchart LR
 | S4 | 1 | Klose et al. (2016), *PLoS ONE*, [doi:10.1371/journal.pone.0146446](https://doi.org/10.1371/journal.pone.0146446)（PMID `26730960`） | 同行评议论文 | 营养体抗菌溶血磷脂与游离脂肪酸（棕榈油酸/棕榈酸/油酸）抑制革兰氏阳性菌 |
 | S5 | 1 | McCowin et al. (2023), *Molecular Phylogenetics and Evolution*, [doi:10.1016/j.ympev.2023.107872](https://doi.org/10.1016/j.ympev.2023.107872)（PMID `37451325`） | 同行评议论文 | Vestimentifera 线粒体基因组系统发育，*Riftia pachyptila* 与其他热液管虫分离 |
 | S6 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）、[GBIF 2329590](https://www.gbif.org/species/2329590) 与 NCBI BioProject `PRJNA754493` | 数据库核验 | OTT `954033`（leaf `958592`）；BioProject `PRJNA754493`；NCBI Datasets TaxID `6426` 暂无注册组装 |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6426/53619](https://timetree.org/pairwise/6426/53619) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -162,8 +165,8 @@ flowchart LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 954033（leaf 958592，俗名 Hydrothermal Vent Worm）；西伯加虫科 Siboglinidae 节点 OTT 1057367 无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。[S7]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -432,12 +435,18 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 958592, OTT 954033, Siboglinidae node 1057367), GBIF Backbone usageKey 2329590, and NCBI BioProject PRJNA754493.",
       "url": "https://www.gbif.org/species/2329590"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6426/53619"
     }
   ],
   "pending_notes": [
     "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
     "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Riftia pachyptila 与 Oasisia alvinae 的最近共同祖先中位分化时间为 160 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6426/53619）。[S7] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

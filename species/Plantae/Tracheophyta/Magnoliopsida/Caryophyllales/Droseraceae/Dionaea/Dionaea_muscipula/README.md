@@ -51,6 +51,8 @@
 
 该谱系锚定的地质时代包括 `第四纪（Quaternary）`、`新近纪（Neogene）` 与 `古近纪（Paleogene）`。本地 OneZoom 生命树收录了石竹目（`Caryophyllales`，OTT `216628`）和茅膏菜科（`Droseraceae`，OTT `14966`），但这两个节点在本地库中均无年代标注。茅膏菜科早期全基因组加倍以及捕蝇草单种属的精确分化年代目前仍 `[待确认]`；其现生自然种群局限于北美东南沿海的贫瘠湿地，延续至第四纪，被 IUCN 评定为易危（`VU`）。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dionaea muscipula 与 Drosera capensis 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4362/4366）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -129,6 +131,7 @@ graph LR
 | `S4` | `1` | Suda H, Asakawa H, Hagihara T, et al. (2025), *Nature Communications*, [doi:10.1038/s41467-025-63419-w](https://doi.org/10.1038/s41467-025-63419-w)（PMID `41028735`） | 同行评议论文 | 同步胞内钙与电记录 + `dmmsl10` 敲除证实 `DmMSL10/FLYC1` 为高灵敏机械感受器，确立两步式感知与两次钙信号闭夹机制 |
 | `S5` | `1` | [NCBI Datasets v2 Genome API（TaxID 4362）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4362/dataset_report) | 基因组数据库 | 维尔茨堡大学 2025-07-17 参考组装 `GCA_054771495.1`（`Diomu_v2.1`，`2.55 Gb`，Scaffold N50 `144.51 Mb`，`38,887` 基因，PRJDB15741） |
 | `S6` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `5421410`](https://www.gbif.org/species/5421410) | 分类与系统树数据库 | OTT `14971`（leaf `390209`，IUCN `VU`）；`Droseraceae` `14966`；`Caryophyllales` `216628` |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/4362/4366](https://timetree.org/pairwise/4362/4366) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -160,8 +163,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 14971（leaf 390209，IUCN VU）；茅膏菜科（14966）与石竹目（216628）节点均无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dionaea muscipula 与 Drosera capensis 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4362/4366）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dionaea muscipula 与 Drosera capensis 的最近共同祖先中位分化时间为 59 MYA，区间 51.0 - 66.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4362/4366）。[S7]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -436,6 +439,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 390209, OTT 14971, IUCN VU; Droseraceae node 14966; Caryophyllales node 216628) & GBIF Backbone usageKey 5421410.",
       "url": "https://www.gbif.org/species/5421410"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/4362/4366"
     }
   ],
   "pending_notes": [

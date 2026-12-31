@@ -54,6 +54,8 @@ VLRB 抗体的结构组成。Zia A, et al. (2024). High throughput long-read seq
 
 就物种层面而言，海七鳃鳗自身的确切起源时间仍 `[待确认]`。类似 `Ginglymostomatidae` 节点的年龄占位问题并不适用于本种，因此本档案直接采用目级节点的 `150.0 Ma` 与圆口类节点的 `482.0 Ma` 作为近似时间坐标。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Petromyzon marinus 与 Lampetra fluviatilis 的最近共同祖先中位分化时间为 16.0 MYA，区间 9.1 - 22.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7757/7748）。[S14]
+
 ---
 
 ## 身体构造与关键表型
@@ -143,6 +145,7 @@ graph LR
 | `S11` | `1` | Tanaka Y et al. (1981), *Journal of Morphology*, [doi:10.1002/jmor.1051700106](https://doi.org/10.1002/jmor.1051700106)（PMID `7288887`） | 同行评议论文 | 盲鳗肠道造血巢不宜称为原始脾；比较 *Eptatretus burgeri* 与 *Entosphenus reissneri* |
 | `S12` | `1` | [NCBI Datasets v2 Genome API（TaxID 7757）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7757/dataset_report) | 基因组数据库 | 参考组装 `GCF_048934315.1`，Chromosome，84 条，`1,808,332,251 bp` |
 | `S13` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `8236498`](https://www.gbif.org/species/8236498) | 分类与系统树数据库 | OTT `227494`（leaf `840790`）；IUCN `LC`；`Petromyzontiformes` `1067466`（`150.0 Ma`）；`CYCLOSTOMATA` `5424564`（`482.0 Ma`） |
+| `S14` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7757/7748](https://timetree.org/pairwise/7757/7748) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -175,8 +178,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 227494（leaf 840790，IUCN LC）；Petromyzontiformes（1067466）age 150.0；CYCLOSTOMATA（5424564）age 482.0。本地无 Petromyzonti / Petromyzontidae 节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S13",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Petromyzon marinus 与 Lampetra fluviatilis 的最近共同祖先中位分化时间为 16.0 MYA，区间 9.1 - 22.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7757/7748）。",
+  "origin_source": "S14",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Petromyzon marinus 与 Lampetra fluviatilis 的最近共同祖先中位分化时间为 16.0 MYA，区间 9.1 - 22.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7757/7748）。[S14]",
   "earth_periods": [
     "ordovician",
     "jurassic",
@@ -504,6 +507,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 840790, OTT 227494, IUCN LC; Petromyzontiformes node 1067466 age 150.0; CYCLOSTOMATA node 5424564 age 482.0) & GBIF Backbone usageKey 8236498.",
       "url": "https://www.gbif.org/species/8236498"
+    },
+    {
+      "id": "S14",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7757/7748"
     }
   ],
   "pending_notes": [

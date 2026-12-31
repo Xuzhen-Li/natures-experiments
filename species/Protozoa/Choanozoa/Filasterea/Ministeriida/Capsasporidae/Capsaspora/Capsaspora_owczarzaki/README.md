@@ -51,6 +51,8 @@ NCBI Datasets 参考记录为 `GCF_000151315.2`，菌株 ATCC 30864，级别 Sca
 
 OneZoom 生命树收录该物种叶节点（OTT `1053060`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。
 - 原图较小，960 像素缩略图由原图放大
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
@@ -110,6 +112,7 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
 | `S1` | `1` | Phillips JE, Santos M, Konchwala M, Xing C, Pan D (2022). Genome editing in the unicellular holozoan Capsaspora owczarzaki suggests a premetazoan role for the Hippo pathway in multicellular morphogenesis. eLife. [https://doi.org/10.7554/eLife.77598](https://doi.org/10.7554/eLife.77598) | 来源 | coYki 调节聚集体三维形状；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 192875 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/192875/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/192875/dataset_report) | 来源 | GCF_000151315.2，27,967,784 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 165596780 [https://www.gbif.org/species/165596780](https://www.gbif.org/species/165596780) | 来源 | OTT 1053060；GBIF 接受名 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/192875/946362](https://timetree.org/pairwise/192875/946362) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
   "oz_ott": 1053060,
   "oz_name": "Capsaspora owczarzaki",
   "oz_note": "OneZoom 节点 OTT 1053060（ozid -806425）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -306,10 +309,16 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 165596780",
       "url": "https://www.gbif.org/species/165596780"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/192875/946362"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。",
     "原图较小，960 像素缩略图由原图放大",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"

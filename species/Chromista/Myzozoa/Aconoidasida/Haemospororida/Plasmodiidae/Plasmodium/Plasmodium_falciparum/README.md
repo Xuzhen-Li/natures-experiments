@@ -49,6 +49,8 @@ Gardner 等（2002）分析了克隆 3D7 的基因组。23 Mb 的核基因组分
 
 OneZoom 生命树挂了它的叶节点（OTT `201128`），不过节点上没带年代。这物种具体在何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。
 - 本页引用的恶性疟原虫来源是核基因组、var 基因和红内期转录组，没有讨论顶质体起源的原始文献。本页不写顶质体的具体来源。来源：本页来源表 S1–S3。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。[S6]
 
 ---
 
@@ -109,6 +111,7 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
 | `S3` | `1` | Bozdech Z, Llinás M, Pulliam BL, et al. (2003). The Transcriptome of the Intraerythrocytic Developmental Cycle of Plasmodium falciparum. PLoS Biology. [https://doi.org/10.1371/journal.pbio.0000005](https://doi.org/10.1371/journal.pbio.0000005) | 来源 | 红细胞内发育周期主要形态阶段图，CC BY |
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 5833 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report) | 来源 | 参考组装 GCF_000002765.6，23,292,622 bp，3D7 |
 | `S5` | `1` | OneZoom 生命树与 GBIF 10540993 [https://www.gbif.org/species/10540993](https://www.gbif.org/species/10540993) | 来源 | OTT 201128 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5833/5855](https://timetree.org/pairwise/5833/5855) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -145,8 +148,8 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
   "oz_ott": 201128,
   "oz_name": "Plasmodium falciparum",
   "oz_note": "OneZoom 节点 OTT 201128（ozid -80371）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,12 +318,18 @@ NCBI Datasets 档里的参考基因组是 `GCF_000002765.6`，Complete Genome �
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 10540993",
       "url": "https://www.gbif.org/species/10540993"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/5833/5855"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。",
     "顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。[S6]"
   ]
 }
 ```

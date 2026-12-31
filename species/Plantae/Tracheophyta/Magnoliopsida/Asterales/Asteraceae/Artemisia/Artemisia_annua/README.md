@@ -51,6 +51,8 @@ Shu 等（2026）写道，青蒿素是黄花蒿产生的倍半萜内酯，是抗
 
 OneZoom 生命树收录该物种叶节点（OTT `637444`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。
 - AnAge 数据集中没有 Artemisia annua 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 
@@ -110,6 +112,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
 | `S2` | `1` | NCBI Datasets v2 genome report, TaxID 35608 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35608/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/35608/dataset_report) | 来源 | GCA_014162995.1，1,793,396,406 bp |
 | `S3` | `1` | OneZoom 生命树与 GBIF 8373355 [https://www.gbif.org/species/8373355](https://www.gbif.org/species/8373355) | 来源 | OTT 637444；GBIF 接受名 |
 | `S5` | `1` | 中文维基百科：黄花蒿 [https://zh.wikipedia.org/wiki/黄花蒿](https://zh.wikipedia.org/wiki/黄花蒿) | 来源 | 中文名黄花蒿；药材名青蒿 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/35608/72332](https://timetree.org/pairwise/35608/72332) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
   "oz_ott": 637444,
   "oz_name": "Artemisia annua",
   "oz_note": "OneZoom 节点 OTT 637444（ozid -463056）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,10 +316,16 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
       "tier": 1,
       "citation": "中文维基百科：黄花蒿",
       "url": "https://zh.wikipedia.org/wiki/黄花蒿"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/35608/72332"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。",
     "AnAge 数据集中没有 Artemisia annua 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。"
   ]

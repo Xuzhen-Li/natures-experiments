@@ -55,6 +55,8 @@
 
 在物种尺度上，韦德尔氏海豹自身的起源年代仍为 `[待确认]`。现生种群分布于南极海冰区，延续至第四纪，IUCN 评级为 `LC`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptonychotes weddellii 与 Ommatophoca rossii 的最近共同祖先中位分化时间为 5.8 MYA，区间 5.0 - 6.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9713/207342）。[S10]
+
 ---
 
 ## 身体构造与关键表型
@@ -148,6 +150,7 @@ graph LR
 | `S7` | `1` | [NCBI Datasets v2 Genome API（TaxID 9713）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9713/dataset_report) | 基因组数据库 | 参考组装 `GCF_054177405.1` / `GCA_054177405.2`，17 条染色体，发布 2025-12-24 |
 | `S8` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2434784`](https://www.gbif.org/species/2434784) | 分类与系统树数据库 | OTT `175259`（leaf `886641`，IUCN `LC`）；`Phocidae` `749626` / `18.296297 Ma`；`Mammalia` `244265` / `180.0 Ma` |
 | `S9` | `1` | Schipke et al. 2026, *Diving and Hyperbaric Medicine*, [doi:10.28920/dhm56.3.365-370](https://doi.org/10.28920/dhm56.3.365-370)（PMID `42743578`） | 同行评议论文 | 屏息时脾脏增大与收缩增强循环血红蛋白与氧储备；巴瑶族巨脾连到 PDE10A 附近变异 |
+| `S10` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/9713/207342](https://timetree.org/pairwise/9713/207342) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -182,8 +185,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 175259（leaf 886641，IUCN LC，俗名 Weddell Seal / Weddell seal）；直接父节点 age 6.660496 但无名无 OTT；最近有名上级 Phocidae OTT 749626 / 18.296297 Ma；Mammalia OTT 244265 / 180.0 Ma。本地无 Leptonychotes、无 Pinnipedia 有名节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S8",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptonychotes weddellii 与 Ommatophoca rossii 的最近共同祖先中位分化时间为 5.8 MYA，区间 5.0 - 6.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9713/207342）。",
+  "origin_source": "S10",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptonychotes weddellii 与 Ommatophoca rossii 的最近共同祖先中位分化时间为 5.8 MYA，区间 5.0 - 6.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9713/207342）。[S10]",
   "earth_periods": [
     "quaternary",
     "neogene"
@@ -531,6 +534,12 @@ graph LR
       "tier": 1,
       "citation": "Schipke JD et al. (2026). Diving and Hyperbaric Medicine. PMID: 42743578.",
       "url": "https://doi.org/10.28920/dhm56.3.365-370"
+    },
+    {
+      "id": "S10",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/9713/207342"
     }
   ],
   "pending_notes": [

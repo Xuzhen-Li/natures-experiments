@@ -51,6 +51,8 @@ NCBI Datasets 现在收的参考组装是 `GCF_021134715.1`，级别 Chromosome�
 
 OneZoom 生命树收了这支的叶节点（OTT `59086`），叶节点不带年代。物种自己的精确起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。[S4]
+
 ---
 
 ## 身体构造与关键表型
@@ -97,7 +99,7 @@ graph LR
 ### 4. 待核实事项
 
 - 中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。[S4]
 
 ---
 
@@ -108,6 +110,7 @@ graph LR
 | `S1` | `1` | Colbourne JK, Pfrender ME, Gilbert D, et al. (2011). The ecoresponsive genome of Daphnia pulex. Science. [https://doi.org/10.1126/science.1197761](https://doi.org/10.1126/science.1197761) | 来源 | 约 200 Mb，至少 30,907 个基因 |
 | `S2` | `1` | NCBI Datasets v2 genome report for Daphnia pulex (TaxID 6669). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6669/dataset_report) | 来源 | GCF_021134715.1，133,181,052 bp，12 条染色体 |
 | `S3` | `1` | OneZoom public API and GBIF Backbone usageKey 2234840. [https://www.gbif.org/species/2234840](https://www.gbif.org/species/2234840) | 来源 | OTT 59086 |
+| `S4` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6669/743457](https://timetree.org/pairwise/6669/743457) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -145,8 +148,8 @@ graph LR
   "oz_ott": 59086,
   "oz_name": "Daphnia pulex",
   "oz_note": "OneZoom 节点 OTT 59086（ozid -1247243）。",
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。",
+  "origin_source": "S4",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。[S4]",
   "earth_periods": [
     "quaternary"
   ],
@@ -316,11 +319,17 @@ graph LR
       "tier": 1,
       "citation": "OneZoom public API and GBIF Backbone usageKey 2234840.",
       "url": "https://www.gbif.org/species/2234840"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6669/743457"
     }
   ],
   "pending_notes": [
     "中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。[S4]"
   ]
 }
 ```

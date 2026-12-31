@@ -54,6 +54,8 @@
 
 就物种层面而言，小斑猫鲨自身的精确种级分歧年代仍 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。[S9]
+
 ---
 
 ## 身体构造与关键表型
@@ -119,7 +121,7 @@ graph LR
 - 本页引用的小斑猫鲨文献包括淋巴器官发育、TCR/CD3、MHC IIβ 和抗原特异 IgM，没有脾原基 Nkx2-5 或 Tlx1 的表达或功能验证论文。此前 PubMed 检索为 0 条。来源：本页来源表 S1–S5。
 - 本页引用的小斑猫鲨来源没有脾脏 DC 或 FDC 的单细胞图谱。来源：本页来源表 S1–S5。
 - AnAge 记录的最大寿命为 12 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Scyliorhinus_canicula）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。本页引用的来源没有给出完整地理分布。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。[S9]
 - NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。
 
 ---
@@ -136,6 +138,7 @@ graph LR
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 7830）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7830/dataset_report) | 基因组数据库 | `GCF_902713615.2`（`sScyCan1.2`，31 条染色体，`4,220,389,930 bp`，Scaffold N50 `198,790,641`，PRJEB35945） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2418684`](https://www.gbif.org/species/2418684) | 分类与系统树数据库 | OTT `1026500`（leaf `841192`，IUCN `LC`）；`CHONDRICHTHYES` `278108` age `420.0`；`Gnathostomata` `278114` age `460.0` |
 | `S8` | `1` | Wikimedia Commons A4 核验图（2026-12-23 HEAD 200） | 影像与许可 | 成体图与卵鞘内胚胎图，均为 `upload.wikimedia.org/.../960px-...` |
+| `S9` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7830/68454](https://timetree.org/pairwise/7830/68454) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -167,8 +170,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 1026500（leaf 841192，IUCN LC）。属 Scyliorhinus、科 Scyliorhinidae、目 Carcharhiniformes、纲 Elasmobranchii 在本地库均为 MISS。可挂靠最近已核上级：CHONDRICHTHYES OTT 278108 age 420.0；Gnathostomata OTT 278114 age 460.0。GBIF 纲名 Elasmobranchii；NCBI 纲名 Chondrichthyes。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。",
+  "origin_source": "S9",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。[S9]",
   "earth_periods": [
     "silurian",
     "devonian",
@@ -464,13 +467,19 @@ graph LR
       "tier": 1,
       "citation": "Wikimedia Commons verified 960px images A4 (2026-12-23 HEAD 200): File:Ecomare - hondshaai (hondshaai-zeeaquarium-1108-sd).jpg and File:Ecomare - hondshaai in eikapsel (hondshaai-in-eikapsel-sdw).jpg.",
       "url": "https://commons.wikimedia.org/wiki/File:Ecomare_-_hondshaai_(hondshaai-zeeaquarium-1108-sd).jpg"
+    },
+    {
+      "id": "S9",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7830/68454"
     }
   ],
   "pending_notes": [
     "猫鲨脾原基 Nkx2-5/Tlx1 表达或功能论文 [待确认]",
     "小斑猫鲨脾脏 DC/FDC 单细胞图谱 [待确认]",
     "野生自然最大寿命、世代时间与完整地理分布 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。 NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。[S9] NCBI 参考组装 GCF_902713615.2 级别为 Chromosome，总长 4,220,389,930 bp，组装报告列出染色体数 31。组装报告不给出倍性。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902713615.2/）。"
   ]
 }
 ```

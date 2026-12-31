@@ -53,6 +53,8 @@ NCBI Datasets 的参考组装是 `GCF_000091205.1`，级别为 Complete Genome�
 
 OneZoom 生命树收了这支的叶节点（OTT `85503`），但叶节点不带年代。物种自己的精确起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -100,7 +102,7 @@ graph LR
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - GBIF 纲名记录对不上
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。[S5]
 
 ---
 
@@ -112,6 +114,7 @@ graph LR
 | `S2` | `1` | NCBI Datasets v2 genome report for Cyanidioschyzon merolae (TaxID 45157). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45157/dataset_report) | 来源 | GCF_000091205.1，16,546,747 bp |
 | `S3` | `1` | OneZoom public API and GBIF usageKey 179155952. [https://www.gbif.org/species/179155952](https://www.gbif.org/species/179155952) | 来源 | OTT 85503 |
 | `S4` | `1` | Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science. [https://doi.org/10.3389/fpls.2015.00657](https://doi.org/10.3389/fpls.2015.00657) | 来源 | 补充论文配图 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/45157/130081](https://timetree.org/pairwise/45157/130081) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -150,8 +153,8 @@ graph LR
   "oz_ott": 85503,
   "oz_name": "Cyanidioschyzon merolae",
   "oz_note": "OneZoom 节点 OTT 85503（ozid -112672）。",
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -327,12 +330,18 @@ graph LR
       "tier": 1,
       "citation": "Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science.",
       "url": "https://doi.org/10.3389/fpls.2015.00657"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/45157/130081"
     }
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "GBIF 纲名记录不一致",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanidioschyzon merolae 与 Galdieria sulphuraria 的最近共同祖先中位分化时间为 989 MYA，区间 696.5 - 1281.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45157/130081）。[S5]"
   ]
 }
 ```

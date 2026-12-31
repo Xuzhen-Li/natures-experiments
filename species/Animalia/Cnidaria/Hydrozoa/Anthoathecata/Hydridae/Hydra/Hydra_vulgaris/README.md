@@ -49,6 +49,8 @@ Campos 等（2025）比了比水螅属里的再生。多数种全身再生都很
 
 OneZoom 生命树挂着它的叶节点（OTT `111442`），但叶节点没带年代。这物种具体何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -97,7 +99,7 @@ NCBI Datasets 记录的 Hydra vulgaris 参考基因组为 `GCF_037890685.1`，�
 - Martínez（1998）摘要和 PubMed 记录都只写 hydra，没有写明实验群体是 Hydra vulgaris。因此不能把该文的四年观察直接限定为本种。来源：Martínez 1998, Experimental Gerontology, doi:10.1016/s0531-5565(97)00113-7，PMID 9615920。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。
 - NCBI Taxonomy 把 TaxID 6085 解析为 Hydra vulgaris，TaxID 6087，等级 species。6085 是并入 6087 的旧编号，不是另一个等级。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6085）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。[S5]
 
 ---
 
@@ -109,6 +111,7 @@ NCBI Datasets 记录的 Hydra vulgaris 参考基因组为 `GCF_037890685.1`，�
 | `S2` | `1` | Campos SE, Naziri S, Crane J, et al. (2025). Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra. Nature Communications. [https://doi.org/10.1038/s41467-025-66299-2](https://doi.org/10.1038/s41467-025-66299-2) | 来源 | 水螅属足部再生比较，CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6085 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report) | 来源 | 参考组装 GCF_037890685.1，834,212,037 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5185782 [https://www.gbif.org/species/5185782](https://www.gbif.org/species/5185782) | 来源 | OTT 111442 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6087/798223](https://timetree.org/pairwise/6087/798223) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -145,8 +148,8 @@ NCBI Datasets 记录的 Hydra vulgaris 参考基因组为 `GCF_037890685.1`，�
   "oz_ott": 111442,
   "oz_name": "Hydra vulgaris",
   "oz_note": "OneZoom 节点 OTT 111442（ozid -816596）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -312,13 +315,19 @@ NCBI Datasets 记录的 Hydra vulgaris 参考基因组为 `GCF_037890685.1`，�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 5185782",
       "url": "https://www.gbif.org/species/5185782"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6087/798223"
     }
   ],
   "pending_notes": [
     "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。",
     "NCBI Taxonomy 把 TaxID 6085 解析为 Hydra vulgaris，TaxID 6087，等级 species。6085 是并入 6087 的旧编号，不是另一个等级。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6085）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydra vulgaris 与 Hydra polymorphus 的最近共同祖先中位分化时间为 62 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6087/798223）。[S5]"
   ]
 }
 ```

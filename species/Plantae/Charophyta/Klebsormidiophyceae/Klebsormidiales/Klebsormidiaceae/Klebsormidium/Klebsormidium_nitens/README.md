@@ -51,6 +51,8 @@ Tounosu 等（2023）写道，生长素影响陆生植物的许多过程。核�
 
 OneZoom 生命树收录该物种叶节点（OTT `899673`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
@@ -110,6 +112,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
 | `S2` | `1` | Tounosu N, Sesoko K, Hori K, Shimojima M, Ohta H (2023). Cis-regulatory elements and transcription factors related to auxin signaling in the streptophyte algae Klebsormidium nitens. Scientific Reports. [https://doi.org/10.1038/s41598-023-36500-x](https://doi.org/10.1038/s41598-023-36500-x) | 来源 | KnRAV 与生长素诱导基因；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 105231 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105231/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105231/dataset_report) | 来源 | GCA_000708835.1，103,921,766 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2638365 [https://www.gbif.org/species/2638365](https://www.gbif.org/species/2638365) | 来源 | OTT 899673；GBIF 接受名 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/105231/3175](https://timetree.org/pairwise/105231/3175) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
   "oz_ott": 899673,
   "oz_name": "Klebsormidium nitens",
   "oz_note": "OneZoom 节点 OTT 899673（ozid -128347）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,10 +316,16 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2638365",
       "url": "https://www.gbif.org/species/2638365"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/105231/3175"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]

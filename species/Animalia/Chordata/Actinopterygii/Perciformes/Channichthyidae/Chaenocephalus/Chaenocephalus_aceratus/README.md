@@ -50,6 +50,8 @@
 
 系统发育基因组学分析表明，包含鳄冰鱼在内的南极鱼亚目（Notothenioidei）约在 `77 Ma` 的晚白垩世与三刺鱼支系分歧。随后，在古近纪至新近纪南大洋持续降温直至进入零下环境的过程中，该类群辐射演化出一系列耐寒与极寒适应表型，现存种群栖息于南极水域并延续至第四纪。不过，南极鳄冰鱼自身的精确种级起源年代目前仍 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -114,7 +116,7 @@ flowchart LR
 
 - 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。
 - AnAge 数据集中没有 Chaenocephalus aceratus 的记录，因此没有可引用的最大寿命、性成熟年龄或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。[S6] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -127,6 +129,7 @@ flowchart LR
 | S3 | 1 | Urschel & O'Brien (2008), *Journal of Experimental Biology*, [doi:10.1242/jeb.018598](https://doi.org/10.1242/jeb.018598)（PMID `18689417`） | 同行评议论文 | 心肌高线粒体密度来自细胞器增大；黑头南极鱼线粒体表面积/体积比为其 1.9 倍 |
 | S4 | 1 | [NCBI Datasets v2 Genome API（TaxID 36190）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report) | 基因组数据库 | `GCA_023974075.1`（`KU_Ca_2.0`，1.07 Gb，24 条染色体，`PRJNA420419`） |
 | S5 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 5210343](https://www.gbif.org/species/5210343) | 分类与系统树数据库 | OTT `708977`（leaf `874380`）；`Channichthyidae` 节点 `668238`；`Actinopterygii` `773483` |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/36190/52237](https://timetree.org/pairwise/36190/52237) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -159,7 +162,7 @@ flowchart LR
   "origin_ma": 77.0,
   "origin_kind": "text",
   "origin_source": "S1",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。[S6]",
   "earth_periods": [
     "neogene",
     "paleogene",
@@ -418,12 +421,18 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 874380, OTT 708977, Channichthyidae node 668238, Actinopterygii node 773483 age 382.6 Ma) & GBIF Backbone usageKey 5210343.",
       "url": "https://www.gbif.org/species/5210343"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/36190/52237"
     }
   ],
   "pending_notes": [
     "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。",
     "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chaenocephalus aceratus 与 Champsocephalus gunnari 的最近共同祖先中位分化时间为 6.8 MYA，区间 5.7 - 7.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/36190/52237）。[S6] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

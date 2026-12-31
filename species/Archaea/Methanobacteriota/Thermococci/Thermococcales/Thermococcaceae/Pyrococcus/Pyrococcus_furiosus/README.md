@@ -55,6 +55,8 @@ O'Quinn 等（2025）把激烈火球菌改造为生产 1-丙醇的菌株，并�
 
 OneZoom 生命树收录该物种叶节点（OTT `1043510`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -102,7 +104,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
 
 - 中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。
 - 把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]
 
 ---
 
@@ -115,6 +117,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 2261 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2261/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2261/dataset_report) | 来源 | GCF_008245085.1，1,889,914 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 1000309 [https://www.gbif.org/species/1000309](https://www.gbif.org/species/1000309) | 来源 | OTT 1043510；GBIF 接受名 |
 | `S5` | `1` | Foster K, et al. (2020). Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity. Nucleic acids research. [https://doi.org/10.1093/nar/gkaa176](https://doi.org/10.1093/nar/gkaa176) | 来源 | 补充论文配图 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/2261/29292](https://timetree.org/pairwise/2261/29292) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -152,8 +155,8 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
   "oz_ott": 1043510,
   "oz_name": "Pyrococcus furiosus",
   "oz_note": "OneZoom 节点 OTT 1043510（ozid -59665）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -322,12 +325,18 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
       "tier": 1,
       "citation": "Foster K, et al. (2020). Regulation of the RNA and DNA nuclease activities required for Pyrococcus furiosus Type III-B CRISPR-Cas immunity. Nucleic acids research.",
       "url": "https://doi.org/10.1093/nar/gkaa176"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/2261/29292"
     }
   ],
   "pending_notes": [
     "中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。",
     "把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]"
   ]
 }
 ```

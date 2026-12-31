@@ -44,6 +44,8 @@
 
 该谱系锚定的地质时代跨越 `古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）`。白骨壤隶属唇形目爵床科（`Acanthaceae`，本地 OneZoom 节点 OTT `504642`），是由陆生祖先独立二次进入海陆交界潮间带、且分布最广的红树植物之一，现今跨越印度洋至西太平洋多种气候带延续至第四纪。在起源年代方面，本地 OneZoom 数据中 `Acanthaceae` 与 `Lamiales` 节点的年代字段均为空，白骨壤自身的精确种级分歧年代仍 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -112,7 +114,7 @@ flowchart LR
 
 - AnAge 数据集中没有 Avicennia marina 的记录，因此没有可引用的最大寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI 记录 GCA_019155195.1 列出 31 条染色体，GCA_013168755.1 列出 32 条染色体。组装报告不给出细胞学 2n 实测值或倍性史。来源：NCBI Datasets genome taxon report。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。[S6] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
 
 ---
 
@@ -125,6 +127,7 @@ flowchart LR
 | S3 | 1 | Friis et al. (2021), *G3*, [doi:10.1093/g3journal/jkaa025](https://doi.org/10.1093/g3journal/jkaa025)（PMID `33561229`） | 同行评议论文 | 456.5 Mb Hi-C 染色体级基因组、45,032 蛋白编码基因、BUSCO 96.7%、阿拉伯湾温度梯度 `FST` |
 | S4 | 1 | [NCBI Datasets v2 Genome API（TaxID 82927）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/82927/dataset_report) | 基因组数据库 | 参考组装 `GCA_019155195.1`（456.61 Mb，31 条染色体，`PRJNA392013`）及 `GCA_013168755.1` |
 | S5 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 2925403](https://www.gbif.org/species/2925403) | 分类与系统树数据库 | OTT `77591`（leaf `526213`）；IUCN `LC`；`Acanthaceae` `504642` |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/82927/1134458](https://timetree.org/pairwise/82927/1134458) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -157,8 +160,8 @@ flowchart LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 77591（leaf 526213，俗名 white mangrove，IUCN LC）；爵床科 Acanthaceae 节点 OTT 504642 无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S3",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。[S6]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -403,12 +406,18 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 526213, OTT 77591, IUCN LC, Acanthaceae node 504642) & GBIF Backbone usageKey 2925403.",
       "url": "https://www.gbif.org/species/2925403"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/82927/1134458"
     }
   ],
   "pending_notes": [
     "自然野生群体最大寿命与平均世代时间实测值 [待确认]",
     "两套染色体级组装 31 vs 32 条骨架对应的精确二倍体核型与古多倍化史 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Avicennia marina 与 Avicennia officinalis 的最近共同祖先中位分化时间为 10.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/82927/1134458）。[S6] 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"
   ]
 }
 ```

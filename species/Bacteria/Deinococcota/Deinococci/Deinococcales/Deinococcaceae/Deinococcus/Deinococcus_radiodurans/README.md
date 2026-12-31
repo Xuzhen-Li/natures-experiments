@@ -61,6 +61,8 @@
 
 这一支系的地质时代坐标锚定在 `第四纪（Quaternary）`。OneZoom 生命树收录了 *Deinococcus radiodurans* 叶节点（OTT `563955`），但叶节点本身不带年代。耐辐射奇球菌以及奇球菌属抗逆机制的精确起源时间目前仍为 `[待确认]`。现生菌株分布于多种环境，一直延续至今。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Deinococcus radiodurans 与 Thermus thermophilus 的最近共同祖先中位分化时间为 1797 MYA，区间 989.9 - 2604.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1299/274）。[S10]
+
 ---
 
 ## 身体构造与关键表型
@@ -143,6 +145,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
 | `S7` | `1` | Floc'h K, Lacroix F, Servant P, et al. (2019), *Nature Communications*, [doi:10.1038/s41467-019-11725-5](https://doi.org/10.1038/s41467-019-11725-5)（PMC6707255，CC BY 4.0） | 同行评议论文 | 拟核动态变化；`oriC` 径向分布；4 到 10 份基因组拷贝 |
 | `S8` | `1` | [NCBI Datasets v2 Genome API（TaxID 1299）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1299/dataset_report) | 基因组数据库 | 参考组装 `GCF_020546685.1`（`ASM2054668v1`，`3,279,598 bp`，`3,210` 个基因，PRJNA530377） |
 | `S9` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `9797722`](https://www.gbif.org/species/9797722) | 分类与系统树数据库 | OTT `563955`（leaf `16799`）；GBIF 分类路径 Bacteria > Deinococcota > Deinococci > Deinococcales > Deinococcaceae |
+| `S10` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/1299/274](https://timetree.org/pairwise/1299/274) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -180,8 +183,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
   "oz_ott": 563955,
   "oz_name": "Deinococcus radiodurans",
   "oz_note": "OneZoom 生命树叶节点 OTT 563955（leaf 16799）；叶节点无年代标注。",
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Deinococcus radiodurans 与 Thermus thermophilus 的最近共同祖先中位分化时间为 1797 MYA，区间 989.9 - 2604.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1299/274）。",
+  "origin_source": "S10",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Deinococcus radiodurans 与 Thermus thermophilus 的最近共同祖先中位分化时间为 1797 MYA，区间 989.9 - 2604.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1299/274）。[S10]",
   "earth_periods": [
     "quaternary"
   ],
@@ -459,12 +462,18 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
       "tier": 1,
       "citation": "OneZoom public API (leaf 16799, OTT 563955) and GBIF Backbone usageKey 9797722.",
       "url": "https://www.gbif.org/species/9797722"
+    },
+    {
+      "id": "S10",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/1299/274"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9797722/iucnRedListCategory）。",
     "两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 GCF_020546685.1 总长 3,279,598 bp。两者都注明各自来源，不互相替换。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Deinococcus radiodurans 与 Thermus thermophilus 的最近共同祖先中位分化时间为 1797 MYA，区间 989.9 - 2604.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1299/274）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Deinococcus radiodurans 与 Thermus thermophilus 的最近共同祖先中位分化时间为 1797 MYA，区间 989.9 - 2604.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1299/274）。[S10]",
     "基因组工程方法学文献未逐篇核对 [待确认]"
   ]
 }

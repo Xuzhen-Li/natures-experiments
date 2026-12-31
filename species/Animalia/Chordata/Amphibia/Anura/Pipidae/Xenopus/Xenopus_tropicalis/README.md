@@ -54,6 +54,8 @@
 
 这一谱系的演化时间坐标锚定在 `石炭纪（Carboniferous）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，两栖纲节点 `Amphibia`（OTT `544595`）记录的年代为 age `310.0`，无尾目 `Anura` 与负子蟾科 `Pipidae` 的节点年代均为 age `null`，爪蟾属 `Xenopus` 在本地树中处于缺失状态（MISS）。热带爪蟾自身的精确物种级分歧年代目前仍 `[待确认]`；馆藏标本标签记录其曾于 1969 年采自塞拉利昂，完整的自然地理分布同样 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。[S12]
+
 ---
 
 ## 身体构造与关键表型
@@ -122,7 +124,7 @@ graph LR
 - Zangen 等（2014，Journal of Clinical Investigation）报道一名同时有严重 46,XY 性发育障碍和无脾的患儿，SF1 R103Q 突变降低了 SF-1 对 TLX1 的反式激活，并据此认为 SF-1 通过激活 TLX1 参与人类脾发育。这不是 TLX1 编码突变本身。Koss 等（2012）报道的是 ICA 家系的 NKX2-5 杂合错义突变。本页没有核到一篇把 TLX1 编码突变写成人类 ICA 主因的文献，草稿中的 JCI 2016 文献也没有核到。来源：Zangen et al. 2014, doi:10.1172/JCI73186；Koss et al. 2012, doi:10.1016/j.devcel.2012.02.009。
 - 本页引用的 Xenopus tropicalis 实验文献是 Griffin 等（2018）关于 RPSA 与脾发育的研究，不是再生机制研究。本页引用的来源中没有把本种再生机制作为独立遗传学问题的一手文献。来源：Griffin et al. 2018, Development, doi:10.1242/dev.166181。
 - AnAge 数据集中没有 Xenopus tropicalis 的记录，因此没有可引用的最大寿命或世代时间。本页引用的来源没有给出完整地理分布。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。[S12]
 
 ---
 
@@ -141,6 +143,7 @@ graph LR
 | `S9` | `1` | Neely HR et al. (2018), *Eur J Immunol*, [doi:10.1002/eji.201747260](https://doi.org/10.1002/eji.201747260)（PMID `29235109`） | 同行评议论文 | 爪蟾单一 DC 兼具 cDC 与 FDC 属性；实验主体按后续文献为 *X. laevis* |
 | `S10` | `1` | Flowers EM et al. (2026), *Mol Immunol*, [doi:10.1016/j.molimm.2025.11.008](https://doi.org/10.1016/j.molimm.2025.11.008)（PMID `41337938`） | 同行评议论文 | XL 细胞见于 *X. laevis* 脾 B 滤泡；抗原约第 30 天消失 |
 | `S11` | `1` | [OneZoom](https://www.onezoom.org/) 本地核验、[GBIF `8784293`](https://www.gbif.org/species/8784293)、Wikimedia A6；Robert 2018 评论 [doi:10.1002/eji.201747459](https://doi.org/10.1002/eji.201747459) | 分类库、影像与评论 | OTT `940184`；XL 命名评论；活体图与馆藏图 HEAD 200 |
+| `S12` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/8364/288555](https://timetree.org/pairwise/8364/288555) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -174,8 +177,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 940184（leaf 877685，IUCN LC）。属 Xenopus 本地 MISS。科 Pipidae OTT 465087 age null；目 Anura OTT 991547 age null；纲 Amphibia OTT 544595 age 310.0。另有 node Silurana OTT 940175。近缘叶 Xenopus laevis OTT 465096。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S11",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。",
+  "origin_source": "S12",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。[S12]",
   "earth_periods": [
     "carboniferous",
     "quaternary"
@@ -505,13 +508,19 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 877685, OTT 940184, IUCN LC; Amphibia node 544595 age 310.0) & GBIF Backbone usageKey 8784293; Wikimedia Commons A6 960px images HEAD 200; Robert J (2018) Eur J Immunol comment naming XL cells, PMID 29522243.",
       "url": "https://www.gbif.org/species/8784293"
+    },
+    {
+      "id": "S12",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/8364/288555"
     }
   ],
   "pending_notes": [
     "热带爪蟾脾是否具有与 Xenopus laevis 相同的 XL 细胞 [待确认]",
     "人类 ICA 以 TLX1 编码突变为主因的证据 [待确认]；任务草稿 JCI 2016 本轮真源包未核到",
     "本种再生机制作为独立遗传学问题的一手文献 [待确认]",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。 自然寿命与AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xenopus tropicalis 与 Xenopus petersii 的最近共同祖先中位分化时间为 67 MYA，区间 48.7 - 85.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8364/288555）。[S12] 自然寿命与AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。"
   ]
 }
 ```

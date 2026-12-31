@@ -64,6 +64,8 @@ STING 信号通路同样不能跨属混用。2018 年，Xie 等人证实，蝙�
 
 就物种尺度而言，埃及果蝠自身的精确起源年代目前仍为 `[待确认]`。现生个体延续至第四纪，IUCN 评级为 `LC`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rousettus aegyptiacus 与 Rousettus obliviosus 的最近共同祖先中位分化时间为 5.9 MYA，区间 3.7 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9407/705079）。[S359]
+
 ---
 
 ## 身体构造与关键表型
@@ -170,6 +172,7 @@ graph LR
 | `S8` | `1` | [NCBI Datasets v2 Genome API（TaxID 9407）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9407/dataset_report) | 基因组数据库 | 两条 reference：`GCA_014176215.2` Chromosome 与 `GCF_014176215.1` Scaffold |
 | `S9` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2432953`](https://www.gbif.org/species/2432953) | 分类与系统树数据库 | OTT `813034`（leaf `886790`，IUCN `LC`）；`Pteropodidae` `574742` / `20.818925 Ma`；`CHIROPTERA` `574724` / `59.056075 Ma`；`Mammalia` `244265` / `180.0 Ma` |
 | `S10` | `1` | Elbert JA et al. (2026), *Veterinary Research*, [doi:10.1186/s13567-026-01786-y](https://doi.org/10.1186/s13567-026-01786-y)（PMID `42661222`） | 同行评议论文 | 本种淋巴系统图谱；摘要写脾边缘区发达；马尔堡与 Ravn 病毒唯一确认自然储存宿主 |
+| `S359` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/9407/705079](https://timetree.org/pairwise/9407/705079) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -202,8 +205,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 813034（leaf 886790，IUCN LC）。Pteropodidae（574742）age 20.818925；目节点实名 CHIROPTERA（574724）age 59.056075；Mammalia（244265）age 180.0。库内无 Rousettus 属有名节点，无 Chiroptera 节点。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S9",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rousettus aegyptiacus 与 Rousettus obliviosus 的最近共同祖先中位分化时间为 5.9 MYA，区间 3.7 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9407/705079）。",
+  "origin_source": "S359",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rousettus aegyptiacus 与 Rousettus obliviosus 的最近共同祖先中位分化时间为 5.9 MYA，区间 3.7 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9407/705079）。[S359]",
   "earth_periods": [
     "jurassic",
     "paleogene",
@@ -555,6 +558,12 @@ graph LR
       "tier": 1,
       "citation": "Elbert JA et al. (2026). Atlas of gross, histologic, and immunohistologic anatomy of the lymphoid system in Egyptian rousettes (Rousettus aegyptiacus). Veterinary Research. PMID: 42661222.",
       "url": "https://doi.org/10.1186/s13567-026-01786-y"
+    },
+    {
+      "id": "S359",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/9407/705079"
     }
   ],
   "pending_notes": [

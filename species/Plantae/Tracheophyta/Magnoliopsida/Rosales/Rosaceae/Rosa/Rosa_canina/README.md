@@ -49,6 +49,8 @@
 
 该谱系锚定的地质时代包括 `第四纪（Quaternary）` 与 `新近纪（Neogene）`。本地 OneZoom 生命树收录了蔷薇目（`Rosales`，OTT `208031`）和蔷薇属（`Rosa`，OTT `259066`），但这两个节点在本地库中均无年代标注。*Rosa* 属犬蔷薇组（sect. *Caninae*）五倍体不对称减数分裂系统的精确起源年代目前仍 `[待确认]`；早期 rDNA 降解分析曾推测其起源相对较晚（Lim et al., 2005），而 2025 年的全基因组比较证实，这五套亚基因组源自蔷薇属内两个深度分歧支系的多次杂交多倍化事件。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rosa canina 与 Rosa rugosa 的最近共同祖先中位分化时间为 6.0 MYA，区间 4.3 - 7.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/74635/74645）。[S8]
+
 ---
 
 ## 身体构造与关键表型
@@ -132,6 +134,7 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
 | `S5` | `1` | Bureš P, Vejvodová K, Zedek F, Elliott TL, et al. (2026), *The New Phytologist*, [doi:10.1111/nph.71458](https://doi.org/10.1111/nph.71458)（PMID `42504640`） | 同行评议论文 | 对比 1,100+ 种蕨类与被子植物：提出被子植物减数分裂不对称性/着丝粒驱动与蕨类对称减数分裂的深层演化分岔 |
 | `S6` | `1` | [NCBI Datasets v2 Genome API（TaxID 74635）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/74635/dataset_report) | 基因组数据库 | 马普所 `GCA_051942975.1`（35 条染色体，`2.49 Gb`，Scaffold N50 `71.04 Mb`）与桑格 `GCA_965119335.1`（7 chr）/ `GCA_965119325.1`（28 chr） |
 | `S7` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `3002461`](https://www.gbif.org/species/3002461) | 分类与系统树数据库 | OTT `333885`（leaf `352422`）；`Rosa` `259066`；`Rosales` `208031` |
+| `S8` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/74635/74645](https://timetree.org/pairwise/74635/74645) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -163,8 +166,8 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 333885（leaf 352422，本地库无 IUCN 记录）；蔷薇属（259066）与蔷薇目（208031）节点均无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rosa canina 与 Rosa rugosa 的最近共同祖先中位分化时间为 6.0 MYA，区间 4.3 - 7.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/74635/74645）。",
+  "origin_source": "S8",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rosa canina 与 Rosa rugosa 的最近共同祖先中位分化时间为 6.0 MYA，区间 4.3 - 7.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/74635/74645）。[S8]",
   "earth_periods": [
     "quaternary",
     "neogene"
@@ -443,6 +446,12 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 352422, OTT 333885; Rosa node 259066; Rosales node 208031) & GBIF Backbone usageKey 3002461.",
       "url": "https://www.gbif.org/species/3002461"
+    },
+    {
+      "id": "S8",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/74635/74645"
     }
   ],
   "pending_notes": [

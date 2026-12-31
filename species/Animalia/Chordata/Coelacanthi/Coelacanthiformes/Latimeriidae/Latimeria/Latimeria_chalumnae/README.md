@@ -47,6 +47,8 @@
 
 OneZoom 生命树挂着它的叶节点（OTT `773491`），没带年代。这物种具体何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -94,7 +96,7 @@ NCBI Datasets 给它记的参考基因组是 `GCF_037176945.1`，Chromosome 级�
 
 - 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。
 - NCBI 当前参考组装 GCF_037176945.1（fLatCha1.pri，Chromosome）总长 2,947,609,019 bp；scaffold N50 188,107,785 bp；组装报告列出染色体数 30。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176945.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。[S5]
 
 ---
 
@@ -106,6 +108,7 @@ NCBI Datasets 给它记的参考基因组是 `GCF_037176945.1`，Chromosome 级�
 | `S2` | `1` | Lauridsen H, Pedersen M, Ringgaard S, et al. (2022). Buoyancy and hydrostatic balance in a West Indian Ocean coelacanth Latimeria chalumnae. BMC Biology. [https://doi.org/10.1186/s12915-022-01354-8](https://doi.org/10.1186/s12915-022-01354-8) | 来源 | 体内组织分布图，CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 7897 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7897/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7897/dataset_report) | 来源 | 参考组装 GCF_037176945.1，2,947,609,019 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2441273 [https://www.gbif.org/species/2441273](https://www.gbif.org/species/2441273) | 来源 | OTT 773491 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7897/106881](https://timetree.org/pairwise/7897/106881) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -142,8 +145,8 @@ NCBI Datasets 给它记的参考基因组是 `GCF_037176945.1`，Chromosome 级�
   "oz_ott": 773491,
   "oz_name": "Latimeria chalumnae",
   "oz_note": "OneZoom 节点 OTT 773491（ozid -876628）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -306,12 +309,18 @@ NCBI Datasets 给它记的参考基因组是 `GCF_037176945.1`，Chromosome 级�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2441273",
       "url": "https://www.gbif.org/species/2441273"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7897/106881"
     }
   ],
   "pending_notes": [
     "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。",
     "NCBI 当前参考组装 GCF_037176945.1（fLatCha1.pri，Chromosome）总长 2,947,609,019 bp；scaffold N50 188,107,785 bp；组装报告列出染色体数 30。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176945.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。[S5]"
   ]
 }
 ```

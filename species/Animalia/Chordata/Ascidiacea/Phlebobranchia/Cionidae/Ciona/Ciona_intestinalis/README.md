@@ -51,6 +51,8 @@ Katikala 等（2013）盯的是玻璃海鞘脊索里 Brachyury 靶基因怎么�
 
 OneZoom 生命树挂了它的叶节点（OTT `744224`），不过节点不带年代。这物种到底何时出现的，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。
 - Brunetti 等（2015）根据形态证据提出，分子上区分的 Ciona intestinalis type A 和 type B 是不同物种：type A 对应 Ciona robusta，type B 对应 Ciona intestinalis。来源：Brunetti et al. 2015, Journal of Zoological Systematics and Evolutionary Research 53:186-193, doi:10.1111/jzs.12101。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。[S6]
 
 ---
 
@@ -111,6 +113,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
 | `S3` | `1` | Katikala L, Aihara H, Passamaneck YJ, et al. (2013). Functional Brachyury Binding Sites Establish a Temporal Read-out of Gene Expression in the Ciona Notochord. PLoS Biology. [https://doi.org/10.1371/journal.pbio.1001697](https://doi.org/10.1371/journal.pbio.1001697) | 来源 | 脊索中 Brachyury 靶基因的依次激活，CC BY |
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 7719 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7719/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7719/dataset_report) | 来源 | 参考组装 GCF_018327825.1，140,258,035 bp，14 条染色体 |
 | `S5` | `1` | OneZoom 生命树与 GBIF 2329622 [https://www.gbif.org/species/2329622](https://www.gbif.org/species/2329622) | 来源 | OTT 744224 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7719/51511](https://timetree.org/pairwise/7719/51511) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,8 +150,8 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
   "oz_ott": 744224,
   "oz_name": "Ciona intestinalis",
   "oz_note": "OneZoom 节点 OTT 744224（ozid -838945）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -317,12 +320,18 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2329622",
       "url": "https://www.gbif.org/species/2329622"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7719/51511"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。",
     "Brunetti 等（2015）根据形态证据提出，分子上区分的 Ciona intestinalis type A 和 type B 是不同物种：type A 对应 Ciona robusta，type B 对应 Ciona intestinalis。来源：Brunetti et al. 2015, Journal of Zoological Systematics and Evolutionary Research 53:186-193, doi:10.1111/jzs.12101。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ciona intestinalis 与 Ciona savignyi 的最近共同祖先中位分化时间为 111 MYA，区间 97.2 - 125.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7719/51511）。[S6]"
   ]
 }
 ```

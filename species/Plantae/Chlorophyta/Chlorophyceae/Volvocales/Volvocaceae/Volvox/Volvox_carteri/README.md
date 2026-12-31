@@ -53,6 +53,8 @@ Prochnik 等（2010）测定了团藻的 138 Mb 基因组，并将约 14,500 个
 
 OneZoom 生命树挂了它的叶节点（OTT `391120`），不过节点上没带年代。这物种具体在何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -101,7 +103,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。
 - NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。
 - 原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]
 
 ---
 
@@ -115,6 +117,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 3068 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report) | 来源 | forma nagariensis 参考组装 GCF_000143455.1，137,684,403 bp |
 | `S5` | `1` | OneZoom 生命树与 GBIF 2639377 [https://www.gbif.org/species/2639377](https://www.gbif.org/species/2639377) | 来源 | OTT 391120 |
 | `S6` | `1` | Matt GY, et al. (2018). Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs. G3 (Bethesda, Md.). [https://doi.org/10.1534/g3.117.300253](https://doi.org/10.1534/g3.117.300253) | 来源 | 补充论文配图 |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3067/51717](https://timetree.org/pairwise/3067/51717) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -152,8 +155,8 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
   "oz_ott": 391120,
   "oz_name": "Volvox carteri",
   "oz_note": "OneZoom 节点 OTT 391120（ozid -125892）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。",
+  "origin_source": "S7",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]",
   "earth_periods": [
     "quaternary"
   ],
@@ -328,13 +331,19 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
       "tier": 1,
       "citation": "Matt GY, et al. (2018). Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs. G3 (Bethesda, Md.).",
       "url": "https://doi.org/10.1534/g3.117.300253"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3067/51717"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
     "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
     "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]"
   ]
 }
 ```

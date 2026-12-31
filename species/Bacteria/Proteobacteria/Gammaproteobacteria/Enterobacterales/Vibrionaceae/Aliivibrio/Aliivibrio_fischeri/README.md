@@ -51,6 +51,8 @@ Pérez 和 Hagen（2010）在单细胞水平测量了它对群体感应信号的
 
 OneZoom 生命树挂着它的叶节点（OTT `79581`），名是 Aliivibrio fischeri，没带年代。这物种具体何时出现，标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ ain 和 lux 接力催动发光基因，跟共生定殖以及细菌在宿主里�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。
 - NCBI 参考组装 GCF_000011805.1（ASM1180v1）属于 Aliivibrio fischeri ES114，级别 Complete Genome，总长 4,273,718 bp，组装报告列出染色体数 3。这里给出的是组装报告，不是对 ES114 基因组论文正文的重新核对。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011805.1/）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。[S5]
 
 ---
 
@@ -110,6 +112,7 @@ ain 和 lux 接力催动发光基因，跟共生定殖以及细菌在宿主里�
 | `S2` | `1` | Pérez PD, Hagen SJ (2010). Heterogeneous Response to a Quorum-Sensing Signal in the Luminescence of Individual Vibrio fischeri. PLoS ONE. [https://doi.org/10.1371/journal.pone.0015473](https://doi.org/10.1371/journal.pone.0015473) | 来源 | 群体感应与发光，CC BY 4.0 |
 | `S3` | `1` | NCBI Datasets v2 genome report [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/312309/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/312309/dataset_report) | 来源 | ES114 组装 GCF_000011805.1，4,273,718 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5908955 [https://www.gbif.org/species/5908955](https://www.gbif.org/species/5908955) | 来源 | OTT 79581 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/668/666](https://timetree.org/pairwise/668/666) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ ain 和 lux 接力催动发光基因，跟共生定殖以及细菌在宿主里�
   "oz_ott": 79581,
   "oz_name": "Aliivibrio fischeri",
   "oz_note": "OneZoom 节点 OTT 79581（ozid -53916）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -310,12 +313,18 @@ ain 和 lux 接力催动发光基因，跟共生定殖以及细菌在宿主里�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 5908955",
       "url": "https://www.gbif.org/species/5908955"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/668/666"
     }
   ],
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。",
     "NCBI 参考组装 GCF_000011805.1（ASM1180v1）属于 Aliivibrio fischeri ES114，级别 Complete Genome，总长 4,273,718 bp，组装报告列出染色体数 3。这里给出的是组装报告，不是对 ES114 基因组论文正文的重新核对。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011805.1/）。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aliivibrio fischeri 与 Vibrio cholerae 的最近共同祖先中位分化时间为 24.3 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/668/666）。[S5]"
   ]
 }
 ```

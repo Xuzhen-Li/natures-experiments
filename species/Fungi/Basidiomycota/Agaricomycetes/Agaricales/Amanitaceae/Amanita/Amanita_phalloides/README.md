@@ -46,6 +46,8 @@
 
 在物种尺度上，毒鹅膏及剧毒鹅膏组（section *Phalloidae*）核糖体环肽毒素基因家族的精确起源年代仍 `[待确认]`；现生种群则伴随温带阔叶林外生菌根树种广泛分布，延续至第四纪。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amanita phalloides 与 Amanita muscaria 的最近共同祖先中位分化时间为 88 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/67723/41956）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -125,6 +127,7 @@ flowchart LR
 | S3 | 1 | Garcia et al. (2015), *Food and Chemical Toxicology*, [doi:10.1016/j.fct.2015.09.008](https://doi.org/10.1016/j.fct.2015.09.008)（PMID `26375431`） | 同行评议综述 | 三类毒素（amatoxins/phallotoxins/virotoxins）、α-鹅膏蕈碱抑制 RNA 聚合酶 II、肝肾靶器官 |
 | S4 | 1 | [NCBI Datasets v2 Genome API（TaxID 67723）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/67723/dataset_report) | 基因组数据库 | Wellcome Sanger `GCA_986918535.1`（39.13 Mb，12 条染色体，Scaffold N50 3.40 Mb，`PRJEB121076`） |
 | S5 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 5240325](https://www.gbif.org/species/5240325) | 分类与系统树数据库 | OTT `545199`（leaf `612825`）；`Amanitaceae` `445863`；`Fungi` `352914`（`950.0 Ma`） |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/67723/41956](https://timetree.org/pairwise/67723/41956) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -156,8 +159,8 @@ flowchart LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 545199（leaf 612825，俗名 The Death Cap）；鹅膏科 Amanitaceae 节点 OTT 445863 无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amanita phalloides 与 Amanita muscaria 的最近共同祖先中位分化时间为 88 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/67723/41956）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amanita phalloides 与 Amanita muscaria 的最近共同祖先中位分化时间为 88 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/67723/41956）。[S6]",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -395,6 +398,12 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 612825, OTT 545199, Amanitaceae node 445863, Fungi node 352914 age 950.0 Ma) & GBIF Backbone usageKey 5240325.",
       "url": "https://www.gbif.org/species/5240325"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/67723/41956"
     }
   ],
   "pending_notes": [

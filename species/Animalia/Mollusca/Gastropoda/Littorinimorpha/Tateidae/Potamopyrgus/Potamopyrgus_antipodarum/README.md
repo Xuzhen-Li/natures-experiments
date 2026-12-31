@@ -51,6 +51,8 @@ Jalinsky 等（2025）写道，生物学中尚未回答的问题包括有性生�
 
 OneZoom 生命树收录该物种叶节点（OTT `1096310`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -96,7 +98,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。
 - 原图较小，960 像素缩略图由原图放大
 
@@ -110,6 +112,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 145637 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145637/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145637/dataset_report) | 来源 | GCA_058095495.1，992,749,941 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5192470 [https://www.gbif.org/species/5192470](https://www.gbif.org/species/5192470) | 来源 | OTT 1096310；GBIF 接受名 |
 | `S5` | `1` | 中文维基百科：新西兰泥蜗 [https://zh.wikipedia.org/wiki/新西兰泥蜗](https://zh.wikipedia.org/wiki/新西兰泥蜗) | 来源 | 中文名新西兰泥蜗 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/145637/268618](https://timetree.org/pairwise/145637/268618) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -146,8 +149,8 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录
   "oz_ott": 1096310,
   "oz_name": "Potamopyrgus antipodarum",
   "oz_note": "OneZoom 节点 OTT 1096310（ozid -1039943）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
@@ -310,10 +313,16 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录
       "tier": 1,
       "citation": "中文维基百科：新西兰泥蜗",
       "url": "https://zh.wikipedia.org/wiki/新西兰泥蜗"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/145637/268618"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]",
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。",
     "原图较小，960 像素缩略图由原图放大"
   ]

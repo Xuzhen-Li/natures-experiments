@@ -52,6 +52,8 @@
 
 比较基因组学研究同时指出，澳洲肺鱼的类肢偶鳍形态已稳定延续约 `100 Ma`（自白垩纪至今）。其现生野生种群仅局限分布于澳大利亚昆士兰州的少数河流，已被 IUCN 列为濒危（`EN`）。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Neoceratodus forsteri 与 Protopterus annectens 的最近共同祖先中位分化时间为 224 MYA，区间 136.6 - 312.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7892/7888）。[S7]
+
 ---
 
 ## 身体构造与关键表型
@@ -130,6 +132,7 @@ flowchart LR
 | S4 | 1 | Mayne et al. (2021), *Molecular Ecology Resources*, [doi:10.1111/1755-0998.13440](https://doi.org/10.1111/1755-0998.13440)（PMID `34161658`） | 同行评议论文 | 斑马鱼迁移而来的肺鱼 DNA 甲基化非致死表观时钟（cor = 0.98，MAE = 0.86 年） |
 | S5 | 1 | [NCBI Datasets v2 Genome API（TaxID 7892）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7892/dataset_report) | 基因组数据库 | `GCA_016271365.2`（`neoFor_v3.1`，34.56 Gb，21 条染色体，Scaffold N50 1.49 Gb，`PRJNA644903`） |
 | S6 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 2441266](https://www.gbif.org/species/2441266) | 分类与系统树数据库 | OTT `773500`；`Dipnoi` 节点 `29500`（`277.0 Ma`）；`Sarcopterygii` `458402`（`420.0 Ma`）；IUCN `EN` |
+| `S7` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/7892/7888](https://timetree.org/pairwise/7892/7888) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -162,7 +165,7 @@ flowchart LR
   "origin_ma": 277.0,
   "origin_kind": "oz_node",
   "origin_source": "S6",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Neoceratodus forsteri 与 Protopterus annectens 的最近共同祖先中位分化时间为 224 MYA，区间 136.6 - 312.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7892/7888）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Neoceratodus forsteri 与 Protopterus annectens 的最近共同祖先中位分化时间为 224 MYA，区间 136.6 - 312.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7892/7888）。[S7]",
   "earth_periods": [
     "devonian",
     "permian",
@@ -428,6 +431,12 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 876630, OTT 773500, Dipnoi node 29500 age 277.0 Ma, Sarcopterygii node 458402 age 420.0 Ma, IUCN EN) & GBIF Backbone usageKey 2441266.",
       "url": "https://www.gbif.org/species/2441266"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/7892/7888"
     }
   ],
   "pending_notes": [

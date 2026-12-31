@@ -52,6 +52,8 @@
 
 在物种尺度上，裸鼹鼠自身精确的种级分歧年代目前仍为 `[待确认]`。现生群体主要栖息于东非干旱草原的地下隧洞中，并延续至第四纪。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。[S8]
+
 ---
 
 ## 身体构造与关键表型
@@ -121,7 +123,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。[S8]
 - AnAge 记录的最大寿命为 31 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Heterocephalus_glaber）。 AnAge 的 31 年记录来自圈养样本，不是野外实测。AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - NCBI 参考组装 GCF_053883595.1 级别为 Scaffold，总长 2,561,259,134 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053883595.1/）。
 - 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
@@ -139,6 +141,7 @@ flowchart LR
 | S5 | 1 | Kim et al. (2011), *Nature*, [doi:10.1038/nature10533](https://doi.org/10.1038/nature10533)（PMID `21993625`） | 同行评议论文 | 首版裸鼹鼠基因组、真社会性单女王繁殖、变温与无毛适应 |
 | S6 | 1 | [NCBI Datasets v2 Genome API（TaxID 10181）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10181/dataset_report) | 基因组数据库 | 参考组装 `GCF_053883595.1`（2.56 Gb，Scaffold N50 35.06 Mb，`PRJDB14267`） |
 | S7 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 5219654](https://www.gbif.org/species/5219654) | 分类与系统树数据库 | OTT `1048195`；`Bathyergidae` 节点 `692682`（`26.855142 Ma`）；IUCN `LC` |
+| `S8` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/10181/885580](https://timetree.org/pairwise/10181/885580) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -171,7 +174,7 @@ flowchart LR
   "origin_ma": 26.86,
   "origin_kind": "oz_node",
   "origin_source": "S7",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。[S8]",
   "earth_periods": [
     "neogene",
     "paleogene",
@@ -468,10 +471,16 @@ flowchart LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 888716, OTT 1048195, Bathyergidae node 692682 age 26.855142 Ma, IUCN LC) & GBIF Backbone usageKey 5219654.",
       "url": "https://www.gbif.org/species/5219654"
+    },
+    {
+      "id": "S8",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/10181/885580"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Heterocephalus glaber 与 Fukomys damarensis 的最近共同祖先中位分化时间为 31 MYA，区间 27.9 - 34.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10181/885580）。[S8]",
     "野外自然种群最大寿命与平均世代时间实测值 [待确认]",
     "2025 年 RefSeq 参考组装 GCF_053883595.1 对应的染色体锚定数 [待确认]",
     "未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。"

@@ -49,6 +49,8 @@ Berriman 等（2005）拿出了布氏锥虫 11 条兆碱基级染色体的序列
 
 OneZoom 生命树收了它的叶节点（OTT `494245`），不过节点本身不带年代。这物种到底哪会儿起源，目前标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -94,7 +96,7 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。[S5]
 
 ---
 
@@ -106,6 +108,7 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
 | `S2` | `1` | Berriman M, Ghedin E, Hertz-Fowler C, et al. (2005). The genome of the African trypanosome Trypanosoma brucei. Science. [https://doi.org/10.1126/science.1112642](https://doi.org/10.1126/science.1112642) | 来源 | 26 Mb，9068 个预测基因，806 个 VSG 基因 |
 | `S3` | `1` | NCBI Datasets v2 genome report for Trypanosoma brucei (TaxID 5691). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5691/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5691/dataset_report) | 来源 | GCF_000002445.2，26,075,494 bp，11 条染色体 |
 | `S4` | `1` | OneZoom public API and GBIF Backbone usageKey 7822322. [https://www.gbif.org/species/7822322](https://www.gbif.org/species/7822322) | 来源 | OTT 494245 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5691/5693](https://timetree.org/pairwise/5691/5693) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -143,8 +146,8 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
   "oz_ott": 494245,
   "oz_name": "Trypanosoma brucei",
   "oz_note": "OneZoom 节点 OTT 494245（ozid -61584）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -307,10 +310,16 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
       "tier": 1,
       "citation": "OneZoom public API and GBIF Backbone usageKey 7822322.",
       "url": "https://www.gbif.org/species/7822322"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/5691/5693"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Trypanosoma brucei 与 Trypanosoma cruzi 的最近共同祖先中位分化时间为 118 MYA，区间 109.7 - 126.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5691/5693）。[S5]"
   ]
 }
 ```

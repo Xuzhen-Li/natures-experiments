@@ -47,6 +47,8 @@
 
 这一支系的地质时代坐标锚定在 `第四纪（Quaternary）`、`白垩纪（Cretaceous）` 与 `侏罗纪（Jurassic）`。本地 OneZoom 生命树已收录头足纲（`Cephalopoda`，OTT `7368`），但头足纲与蛸科在本地库中均缺乏节点年代标注。加州双斑蛸精确的种级分化年代目前仍为 `[待确认]`；无壳鞘亚纲头足类（涵盖章鱼、鱿鱼和墨鱼）神经系统高强度的 RNA 重编码格局，是在与古老带壳的鹦鹉螺分化之后逐步确立的，其现生种群持续繁盛于太平洋东岸浅海，一直延续至今的第四纪。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Octopus bimaculoides 与 Octopus vulgaris 的最近共同祖先中位分化时间为 9.2 MYA，区间 1.6 - 16.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37653/6645）。[S6]
+
 ---
 
 ## 身体构造与关键表型
@@ -124,6 +126,7 @@ graph LR
 | `S3` | `1` | Rangan KJ, Reck-Peterson SL (2023), *Cell*, [doi:10.1016/j.cell.2023.04.032](https://doi.org/10.1016/j.cell.2023.04.032)（PMID `37295401`） | 同行评议论文 | 头足类响应海洋温度变化动态重编码驱动蛋白与动力蛋白，增强低温下微管马达运动性能 |
 | `S4` | `1` | [NCBI Datasets v2 Genome API（TaxID 37653）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37653/dataset_report) | 基因组数据库 | 俄勒冈大学 2025-01-22 染色体级参考组装 `GCA_046866305.1`（`2.35 Gb`，`30` 条染色体，Scaffold N50 `101.05 Mb`，PRJNA1076263） |
 | `S5` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2289644`](https://www.gbif.org/species/2289644) | 分类与系统树数据库 | OTT `609510`（leaf `974260`，IUCN `LC`）；`Cephalopoda` `7368` |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/37653/6645](https://timetree.org/pairwise/37653/6645) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -155,8 +158,8 @@ graph LR
   "oz_note": "本地 OneZoom 生命树叶节点 OTT 609510（leaf 974260，IUCN LC）；头足纲 Cephalopoda 节点 OTT 7368 无年代标注。",
   "origin_ma": null,
   "origin_kind": null,
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Octopus bimaculoides 与 Octopus vulgaris 的最近共同祖先中位分化时间为 9.2 MYA，区间 1.6 - 16.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37653/6645）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Octopus bimaculoides 与 Octopus vulgaris 的最近共同祖先中位分化时间为 9.2 MYA，区间 1.6 - 16.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37653/6645）。[S6]",
   "earth_periods": [
     "quaternary",
     "cretaceous",
@@ -423,6 +426,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 974260, OTT 609510, IUCN LC; Cephalopoda node 7368) & GBIF Backbone usageKey 2289644.",
       "url": "https://www.gbif.org/species/2289644"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/37653/6645"
     }
   ],
   "pending_notes": [

@@ -49,6 +49,8 @@ Lupp 等（2003）也将费氏弧菌视为其共生体，并研究了群体感�
 
 OneZoom 生命树挂了它的叶节点（OTT `528814`），节点没带年代。物种精确起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -95,7 +97,7 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome �
 ### 4. 待核实事项
 
 - 数据缺乏（Data Deficient）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2289092/iucnRedListCategory），IUCN 类群编号 162598。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。[S5]
 
 ---
 
@@ -107,6 +109,7 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome �
 | `S2` | `1` | Lupp C, Urbanowski M, Greenberg EP, Ruby EG (2003). The Vibrio fischeri quorum-sensing systems ain and lux sequentially induce luminescence gene expression and are important for persistence in the squid host. Molecular Microbiology. [https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x](https://doi.org/10.1046/j.1365-2958.2003.t01-1-03585.x) | 来源 | 费氏弧菌是夏威夷短尾乌贼的共生伙伴 |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6613 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6613/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6613/dataset_report) | 来源 | 参考组装 GCF_053919585.1，5,899,119,343 bp，46 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2289092 [https://www.gbif.org/species/2289092](https://www.gbif.org/species/2289092) | 来源 | OTT 528814 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6613/70204](https://timetree.org/pairwise/6613/70204) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -143,8 +146,8 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome �
   "oz_ott": 528814,
   "oz_name": "Euprymna scolopes",
   "oz_note": "OneZoom 节点 OTT 528814（ozid -974567）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -307,11 +310,17 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome �
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2289092",
       "url": "https://www.gbif.org/species/2289092"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/6613/70204"
     }
   ],
   "pending_notes": [
     "数据缺乏（Data Deficient）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2289092/iucnRedListCategory），IUCN 类群编号 162598。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euprymna scolopes 与 Euprymna morsei 的最近共同祖先中位分化时间为 13.8 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6613/70204）。[S5]"
   ]
 }
 ```

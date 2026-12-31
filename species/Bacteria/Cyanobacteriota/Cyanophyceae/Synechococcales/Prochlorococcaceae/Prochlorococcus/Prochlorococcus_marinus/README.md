@@ -51,6 +51,8 @@ Dufresne 等（2003）报了极端适应低光的 *P. marinus* SS120 完整基�
 
 OneZoom 生命树能定位菌株 PAC2（OTT `4646`），这个节点不带年代。物种节点 OTT `771087` 没有可定位的 ozid。物种或菌株的精确起源时间标 `[待确认]`。
 
+这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。[S5]
+
 ---
 
 ## 身体构造与关键表型
@@ -98,7 +100,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文里的最小基�
 
 - NCBI Datasets 在 Prochlorococcus marinus 的 343 条组装记录中，没有 organism name 含 PAC2 的组装。物种参考组装属于菌株 MIT 9515（GCF_000015665.1，总长 1,704,176 bp），不是 PAC2。来源：NCBI Datasets genome taxon report。
 - 主图 File:Prochlorococcus marinus.jpg 的文件说明只写 Prochlorococcus marinus，没有写菌株，因此不能当作 PAC2 的照片。Commons 上有标明菌株的照片，例如 MIT9215 和 MED4，但没有标明 PAC2 的照片。主图保留为物种照片，并在图注中说明菌株未标明。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。[S5]
 - GBIF 和 NCBI 的门、纲、科名称对不上
 
 ---
@@ -111,6 +113,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文里的最小基�
 | `S2` | `1` | Dufresne A, Salanoubat M, Partensky F, et al. (2003). Genome sequence of the cyanobacterium Prochlorococcus marinus SS120, a nearly minimal oxyphototrophic genome. PNAS. [https://doi.org/10.1073/pnas.1733211100](https://doi.org/10.1073/pnas.1733211100) | 来源 | SS120 基因组 1,751,080 bp |
 | `S3` | `1` | NCBI Datasets v2 genome report for Prochlorococcus marinus (TaxID 1219) and taxonomy record for PAC2 (TaxID 115337). [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1219/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1219/dataset_report) | 来源 | 物种参考基因组属于 MIT 9515；PAC2 无组装报告 |
 | `S4` | `1` | OneZoom public API for strain OTT 4646, and GBIF Backbone usageKey 3215941. [https://www.gbif.org/species/3215941](https://www.gbif.org/species/3215941) | 来源 | 菌株 PAC2 可定位；物种节点不可定位 |
+| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/1219/32046](https://timetree.org/pairwise/1219/32046) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -150,8 +153,8 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文里的最小基�
   "oz_ott": 4646,
   "oz_name": "Prochlorococcus marinus str. PAC2",
   "oz_note": "OneZoom 节点 OTT 4646（ozid -18668）。",
-  "origin_source": "S4",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
+  "origin_source": "S5",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
@@ -330,12 +333,18 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文里的最小基�
       "tier": 1,
       "citation": "OneZoom public API for strain OTT 4646, and GBIF Backbone usageKey 3215941.",
       "url": "https://www.gbif.org/species/3215941"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/1219/32046"
     }
   ],
   "pending_notes": [
     "NCBI Datasets 在 Prochlorococcus marinus 的 343 条组装记录中，没有 organism name 含 PAC2 的组装。物种参考组装属于菌株 MIT 9515（GCF_000015665.1，总长 1,704,176 bp），不是 PAC2。来源：NCBI Datasets genome taxon report。",
     "主图 File:Prochlorococcus marinus.jpg 的文件说明只写 Prochlorococcus marinus，没有写菌株，因此不能当作 PAC2 的照片。Commons 上有标明菌株的照片，例如 MIT9215 和 MED4，但没有标明 PAC2 的照片。主图保留为物种照片，并在图注中说明菌株未标明。",
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。[S5]",
     "GBIF 与 NCBI 的门、纲、科名称不一致"
   ]
 }
