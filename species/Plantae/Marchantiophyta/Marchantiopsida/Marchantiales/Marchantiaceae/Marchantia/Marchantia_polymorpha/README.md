@@ -2,7 +2,7 @@
 
 # 地钱 · *Marchantia polymorpha*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`56596` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3197` · **GBIF**：[`2688570`](https://www.gbif.org/species/2688570)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`56596` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`3197` · **GBIF**：[`2688570`](https://www.gbif.org/species/2688570)  
 **遗传学问题标签**：`登陆 / 陆生适应`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -105,7 +105,7 @@ MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的�
 
 ### 4. 待核实事项
 
-- 地钱没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2688570/iucnRedListCategory）。
 - 两套记录都保留：2017 年基因组论文的组装，与 NCBI `GCA_037833965.1`（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。
 - 物种本身的精确起源年代 `[待确认]`。
 - 油体特化代谢物的分子机制本页未展开 `[待确认]`。
@@ -141,7 +141,7 @@ MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -368,7 +368,7 @@ MpGMFR 如何把诱导强度转换成胞芽或胞芽杯，也还需要更细的�
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2688570/iucnRedListCategory）。",
     "两套记录都保留：2017 年基因组论文的组装，与 NCBI GCA_037833965.1（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。",
     "物种本身精确起源年代 [待确认]",
     "油体机制本页未展开 [待确认]"

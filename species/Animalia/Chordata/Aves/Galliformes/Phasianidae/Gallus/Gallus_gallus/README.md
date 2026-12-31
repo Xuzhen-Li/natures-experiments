@@ -185,7 +185,10 @@ graph LR
   "common_en": "Red junglefowl",
   "kingdom_or_clade": "Animalia / Chordata / Aves / Galliformes / Phasianidae",
   "intake_type": "classic_solved",
-  "synonyms": ["Gallus gallus domesticus", "Gallus gallus f. domesticus"],
+  "synonyms": [
+    "Gallus gallus domesticus",
+    "Gallus gallus f. domesticus"
+  ],
   "ncbi_taxid": 9031,
   "oz_ott": 153563,
   "oz_name": "Gallus gallus",
@@ -197,11 +200,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Aves node 81461 age 113.25 Ma, GALLIFORMES node 837585 age 56.581004 Ma, Phasianidae node 728070 age 23.766269 Ma and GALLUS node 153562 age 2.938989 Ma in local oz.sqlite; species-level origin of Gallus gallus [待确认].",
-  "earth_periods": ["cretaceous", "paleogene", "neogene", "quaternary"],
+  "earth_periods": [
+    "cretaceous",
+    "paleogene",
+    "neogene",
+    "quaternary"
+  ],
   "habitat_biome": "南亚与东南亚林缘及灌丛；本轮配图拍摄于泰国 Kaeng Krachan 野生个体。精确分布定量 [待确认]。",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "法氏囊把抗体产生从胸腺叙事中拆出；轻链库靠单一 Vλ1–J 重排加片段基因转换多样化；MHC 压缩为 92 kb、19 基因的最小必需集；禽类 FDC 已在生发中心呈递抗原，鸡 FDC 髓系起源主张与经典基质定义仍待对齐",
   "documentary_story": "原鸡是家鸡的野生祖先种，也是免疫学把 B 细胞发育场所单独拿出来的经典鸟。Glick 与 Chang 1956 年 Poultry Science 原文，本轮 PubMed 未检出，PMID 与 DOI 仍待确认。Ribatti 2006 年综述写明：1956 年 Bruce Glick 与 Timothy Chang 报道法氏囊在抗体产生中起重要作用；切除法氏囊后多数鸡抗体应答受抑，这一结果成为现代免疫学基石。[S1] Oláh 2013 年回顾把发现年写成 1954，与 1956 不一致。[S10] 鸡免疫球蛋白轻链库完全来自单一 Vλ1–J 重排，个体发育中通过假基因库与唯一功能性 V 基因之间的片段基因转换实现多样化。[S2] 鸡 B 座位 92 kb 只含 19 个基因，约为人 MHC 的二十分之一，定义了鸟类与哺乳动物分异后仍保守的最小必需 MHC 基因集。[S3] 功能性 FDC 已从感染 Eimeria tenella 的鸡盲肠扁桃体分离；禽类 FDC 在生发中心呈递抗原。[S4][S5] 2026 年单细胞图谱鉴定胸腺、法氏囊和脾脏中的 24 种免疫与基质细胞；另一图谱主张鸡 FDC 具有髓系而非基质起源，细胞定义仍待确认。[S6][S7] 当前参考基因组 GRCg7b 来自家鸡杂交样本，挂在 Gallus gallus TaxID 9031 下。[S8]",
   "earth_context": "本地 OneZoom 叶节点 Gallus gallus（OTT 153563）无年代。属 GALLUS（OTT 153562）age 2.938989 Ma，科 Phasianidae age 23.766269 Ma，目 GALLIFORMES age 56.581004 Ma，纲 Aves age 113.25 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S9]",
@@ -234,7 +244,9 @@ graph LR
       "unit": "lymphoid_anatomy",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "gallus_gallus_light_chain_gene_conversion",
@@ -245,7 +257,9 @@ graph LR
       "unit": "gene_conversion_per_cell_generation",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "gallus_gallus_minimal_mhc_b_locus",
@@ -256,14 +270,23 @@ graph LR
       "unit": "mhc_architecture",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "雉科鸟，具法氏囊、胸腺与脾脏。法氏囊是抗体产生相关 B 细胞发育场所。盲肠扁桃体可分离功能性 FDC。是否缺乏经典淋巴结 [待确认]。",
     "physiology_zh": "轻链多样性主要靠片段基因转换。MHC 为最小必需基因集。禽类 FDC 在生发中心呈递抗原。2026 年摘要主张鸡 FDC 为髓系起源，与经典基质 FDC 定义如何对齐 [待确认]。",
     "cost_zh": "参考基因组来自家鸡杂交样本，不能直接写成野生红原鸡专属组装。1956 年法氏囊原文未在本轮 PubMed 检出。",
-    "sources": ["S1", "S2", "S3", "S4", "S5", "S7"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -281,7 +304,9 @@ graph LR
     "sequencing_note": "染色体级组装；annotation NCBI Gallus gallus Annotation Release 106。测序技术 PacBio Sequel I CLR; Illumina NovaSeq; Arima Genomics Hi-C; Bionano Genomics DLS。Datasets number_of_chromosomes 为 null，染色体数取 total_number_of_chromosomes=41。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9031/dataset_report",
-    "sources": ["S8"]
+    "sources": [
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -290,7 +315,11 @@ graph LR
     "genetic_tools": "拥有染色体级参考基因组、法氏囊切除与基因转换经典实验、FDC 分离与单细胞图谱。参考组装样本为家鸡杂交。",
     "ethics_or_permit": "IUCN LC；实验用鸡须遵循当地实验动物规范。野生原鸡采样须遵循当地野生动物规范。",
     "overall_score": "high",
-    "sources": ["S1", "S2", "S8"]
+    "sources": [
+      "S1",
+      "S2",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -382,7 +411,11 @@ graph LR
     {
       "mechanism_id": "gallus-bursa-antibody-production-ribatti-2006",
       "title_zh": "法氏囊在抗体产生中的作用（2006 综述回顾 1956）",
-      "genes_or_pathways": ["bursa of Fabricius", "antibody production", "B cell lineage"],
+      "genes_or_pathways": [
+        "bursa of Fabricius",
+        "antibody production",
+        "B cell lineage"
+      ],
       "summary_zh": "Ribatti 2006 写明 1956 年 Glick 与 Chang 报道法氏囊在抗体产生中起重要作用；切除法氏囊后多数鸡抗体应答受抑。1956 原文未在本轮 PubMed 检出。",
       "evidence_type": "historical_review",
       "doi_or_url": "https://doi.org/10.1111/j.1365-2249.2006.03131.x",
@@ -392,7 +425,11 @@ graph LR
     {
       "mechanism_id": "gallus-light-chain-gene-conversion",
       "title_zh": "轻链库由片段基因转换多样化",
-      "genes_or_pathways": ["V lambda 1", "gene conversion", "bursa of Fabricius"],
+      "genes_or_pathways": [
+        "V lambda 1",
+        "gene conversion",
+        "bursa of Fabricius"
+      ],
       "summary_zh": "鸡免疫球蛋白轻链库完全来自单一 Vλ1–J 重排；个体发育中通过假基因库与唯一功能性 V 基因之间的片段基因转换多样化，频率为每细胞世代 0.05–0.1。",
       "evidence_type": "molecular_repertoire_sequencing",
       "doi_or_url": "https://doi.org/10.1016/0092-8674(87)90189-9",
@@ -402,7 +439,10 @@ graph LR
     {
       "mechanism_id": "gallus-minimal-essential-mhc",
       "title_zh": "鸡 MHC 是最小必需基因集",
-      "genes_or_pathways": ["B locus", "MHC"],
+      "genes_or_pathways": [
+        "B locus",
+        "MHC"
+      ],
       "summary_zh": "鸡 B 座位 92 kb 只含 19 个基因，约为人 MHC 的 1/20；几乎所有基因都能在人 MHC 中找到对应。",
       "evidence_type": "mhc_locus_sequencing",
       "doi_or_url": "https://doi.org/10.1038/44856",
@@ -417,7 +457,9 @@ graph LR
       "why_tractable_zh": "Wang 2026 摘要主张髓系起源；Nagy 2016 与 Del Cacho 2008 支持禽类 FDC 抗原呈递。可在脾脏与法氏囊把 FDC 标记与髓系/基质标记共定位，并与护士鲨（OTT 400227）对照。",
       "negative_ott": 153560,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "gallus-splenic-stromal-fdc-network",
@@ -425,7 +467,9 @@ graph LR
       "why_tractable_zh": "Del Cacho 2008 分离的是盲肠扁桃体 FDC。脾脏基质型 FDC 一手功能论文本轮未闭环。可与安氏蜂鸟（OTT 810756）等同纲鸟对照。",
       "negative_ott": 446482,
       "convergent_ott": 810756,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

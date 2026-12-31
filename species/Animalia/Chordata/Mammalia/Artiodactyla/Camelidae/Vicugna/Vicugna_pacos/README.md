@@ -2,7 +2,7 @@
 
 # 羊驼 · *Vicugna pacos*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`906301` · **IUCN**：`本地库无记录` · **NCBI TaxID**：`30538` · **GBIF**：[`7515593`](https://www.gbif.org/species/7515593)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`906301` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`30538` · **GBIF**：[`7515593`](https://www.gbif.org/species/7515593)  
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
@@ -177,7 +177,9 @@ graph LR
   "common_en": "Alpaca",
   "kingdom_or_clade": "Animalia / Chordata / Mammalia / Artiodactyla / Camelidae",
   "intake_type": "classic_solved",
-  "synonyms": ["Lama pacos"],
+  "synonyms": [
+    "Lama pacos"
+  ],
   "ncbi_taxid": 30538,
   "oz_ott": 906301,
   "oz_name": "Vicugna pacos",
@@ -189,11 +191,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S10",
   "origin_quote": "Vicugna node 906305 age 8.551263 Ma, Camelidae node 510775 age 18.09879 Ma, Cetartiodactyla node 622916 age 54.628458 Ma and Mammalia node 244265 age 180.0 Ma in local oz.sqlite; species-level origin of Vicugna pacos [待确认].",
-  "earth_periods": ["jurassic", "paleogene", "neogene", "quaternary"],
+  "earth_periods": [
+    "jurassic",
+    "paleogene",
+    "neogene",
+    "quaternary"
+  ],
   "habitat_biome": "南美骆驼科家养种；精确海拔与分布定量 [待确认]。本轮配图为草地全身与头部近景。",
-  "iucn_status": "本地库无记录",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "羊驼单一 IgH 座位同时产生四聚体 IgG 与无轻链同源二聚体 IgG，V 区含 VHH 与 VH。无轻链重链抗体的血清发现来自单峰驼 1993；VHH 与护士鲨 NAR/IgNAR 的共享特征被解释为分子趋同",
   "documentary_story": "羊驼是南美骆驼科家养种，也是单域抗体走进临床的分子源头之一。Hamers-Casterman 1993 在单峰驼 Camelus dromedarius 血清中发现约 100 kDa、由重链二聚体组成、无轻链的 IgG，并写明重链 IgG 是所有骆驼科的特征；原论文实验物种是单峰驼。[S1] Achour 2008 用羊驼基因组粘粒文库证明，4 号染色体上的单一 IgH 座位包含产生四聚体 IgG 与无轻链同源二聚体 IgG 所需的全部遗传元件；摘要种名写作 Lama pacos。[S2] Poullin 2019 写明 caplacizumab 是靶向 vWF 的 nanobody，已在欧盟和美国获批用于成人 iTTP；Kaplon 2019 只把该药列入 2018 年首次批准名单，摘要未写纳米抗体字样。[S3][S4] Tanaka 2023 写明 ozoralizumab 于 2022 年 9 月在日本首次获批用于类风湿关节炎，分子量 38 kDa。[S5] Mendoza Cerna 2026 报道 VicPac4 染色体级参考基因组。[S6] Roux 1998 分析护士鲨 NAR 可变区，指出其不与轻链形成二聚体的特征类似于骆驼科 IgG，并将共享特征解释为分子水平趋同；摘要用 NAR，未用 IgNAR。[S7] 跨 4.5 亿年这一数字本轮摘要未出现，仍待确认。站内护士鲨档案提供 IgNAR 位点与脾脏免疫远缘锚点。",
   "earth_context": "本地 OneZoom 叶节点 Vicugna pacos（OTT 906301）无年代。属 Vicugna age 8.551263 Ma，科 Camelidae age 18.09879 Ma，Cetartiodactyla age 54.628458 Ma，纲 Mammalia age 180.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪。本地 iucn 表无本种记录。[S10]",
@@ -226,7 +235,9 @@ graph LR
       "unit": "immunoglobulin_locus",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "vicugna_pacos_vhh_clinical_nanobodies",
@@ -237,7 +248,9 @@ graph LR
       "unit": "therapeutic_antibody",
       "quant_status": "measured",
       "source_id": "S5",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "vicugna_pacos_vhh_nar_molecular_convergence",
@@ -248,14 +261,21 @@ graph LR
       "unit": "convergent_antibody_architecture",
       "quant_status": "measured",
       "source_id": "S7",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "南美骆驼科家养偶蹄类。免疫学关键结构是 4 号染色体上的单一 IgH 座位，V 区同时含 VHH 与 VH。",
     "physiology_zh": "可产生带轻链的四聚体 IgG 与无轻链同源二聚体 IgG。重链抗体血清发现来自单峰驼 1993，羊驼座位证据来自 Achour 2008。单域 VHH 与护士鲨 NAR 被解释为分子趋同。",
     "cost_zh": "若把单峰驼血清发现直接写成羊驼结果，会抹掉物种边界。当前参考基因组是 VicPac4，不能回写成 VicPac3.1。IUCN 本地库无记录。",
-    "sources": ["S1", "S2", "S6", "S7"]
+    "sources": [
+      "S1",
+      "S2",
+      "S6",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -273,7 +293,11 @@ graph LR
     "sequencing_note": "染色体级 VicPac4。历史组装 VicPac3.2 / GCA_000164845.5 为 Scaffold，非当前 reference；配对 RefSeq GCF_000164845.4 状态 suppressed。Richardson 2019 使用 VicPac3.1，与 NCBI VicPac3.2 对应关系 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/30538/dataset_report",
-    "sources": ["S6", "S9", "S11"]
+    "sources": [
+      "S6",
+      "S9",
+      "S11"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
@@ -282,7 +306,11 @@ graph LR
     "genetic_tools": "拥有染色体级参考基因组 VicPac4、IgH 粘粒图谱与临床纳米抗体文献。本体基因编辑本轮未核到 [待确认]。",
     "ethics_or_permit": "本地 iucn 表无记录；家养羊驼采样与实验须遵循当地动物规范。",
     "overall_score": "medium",
-    "sources": ["S2", "S6", "S9"]
+    "sources": [
+      "S2",
+      "S6",
+      "S9"
+    ]
   },
   "close_negative_controls": [
     {
@@ -387,7 +415,10 @@ graph LR
     {
       "mechanism_id": "camelid-hcig-discovery-dromedary-1993",
       "title_zh": "单峰驼血清中的无轻链重链抗体（物种边界）",
-      "genes_or_pathways": ["heavy-chain IgG", "camelid Ig"],
+      "genes_or_pathways": [
+        "heavy-chain IgG",
+        "camelid Ig"
+      ],
       "summary_zh": "Hamers-Casterman 1993 在单峰驼血清中发现约 100 kDa、重链二聚体、无轻链的 IgG。实验物种是 Camelus dromedarius。作者写重链 IgG 是所有骆驼科的特征。",
       "evidence_type": "serum_protein_characterization",
       "doi_or_url": "https://doi.org/10.1038/363446a0",
@@ -397,7 +428,11 @@ graph LR
     {
       "mechanism_id": "vicugna-single-igh-locus-two-igg-types",
       "title_zh": "羊驼单一 IgH 座位产生四聚体与同源二聚体 IgG",
-      "genes_or_pathways": ["IgH", "VHH", "VH"],
+      "genes_or_pathways": [
+        "IgH",
+        "VHH",
+        "VH"
+      ],
       "summary_zh": "Achour 2008 用羊驼（摘要作 Lama pacos）粘粒文库证明，4 号染色体单一 IgH 座位包含产生两类 IgG 的全部遗传元件。",
       "evidence_type": "genomic_cosmid_mapping",
       "doi_or_url": "https://doi.org/10.4049/jimmunol.181.3.2001",
@@ -407,7 +442,11 @@ graph LR
     {
       "mechanism_id": "nurse-shark-nar-camelid-igg-convergence",
       "title_zh": "护士鲨 NAR 与骆驼科 IgG 的分子趋同",
-      "genes_or_pathways": ["NAR", "camelid IgG", "VH"],
+      "genes_or_pathways": [
+        "NAR",
+        "camelid IgG",
+        "VH"
+      ],
       "summary_zh": "Roux 1998 写 NAR 可变区特征类似于骆驼科 IgG；共享特征最可能来自分子水平趋同。摘要用 NAR，未用 IgNAR。",
       "evidence_type": "structural_comparison",
       "doi_or_url": "https://doi.org/10.1073/pnas.95.20.11804",
@@ -422,7 +461,9 @@ graph LR
       "why_tractable_zh": "Roux 1998 与 Nguyen 2002 给出趋同解释。VicPac4 与护士鲨 IgNAR 位点论文已可引用。护士鲨 OTT 400227。",
       "negative_ott": 986959,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "vicugna-homodimeric-igg-serum-fraction",
@@ -430,7 +471,9 @@ graph LR
       "why_tractable_zh": "Hamers-Casterman 1993 定量来自单峰驼血清。羊驼比例本轮摘要未给出。可与小羊驼（OTT 986959）对照。",
       "negative_ott": 510752,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

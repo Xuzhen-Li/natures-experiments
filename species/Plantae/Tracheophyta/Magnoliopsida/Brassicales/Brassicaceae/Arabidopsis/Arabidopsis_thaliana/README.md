@@ -2,7 +2,7 @@
 
 # 拟南芥 · *Arabidopsis thaliana*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`309263` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3702` · **GBIF**：[`3052436`](https://www.gbif.org/species/3052436)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`309263` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`3702` · **GBIF**：[`3052436`](https://www.gbif.org/species/3052436)  
 **遗传学问题标签**：`多倍体`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级
 
 ### 4. 待核实事项
 
-- 拟南芥没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。
 - 两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种精确起源年代 `[待确认]`。
 
@@ -132,7 +132,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -327,7 +327,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级
     }
   ],
   "pending_notes": [
-    "拟南芥没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。",
     "两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
     "物种精确起源年代 `[待确认]`。"
   ]

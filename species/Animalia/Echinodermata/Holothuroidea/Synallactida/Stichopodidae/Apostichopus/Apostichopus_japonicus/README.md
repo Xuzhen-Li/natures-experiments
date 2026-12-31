@@ -2,7 +2,7 @@
 
 # 仿刺参 · *Apostichopus japonicus*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`721060` · **IUCN**：`[待确认]` · **NCBI TaxID**：`307972` · **GBIF**：[`2279100`](https://www.gbif.org/species/2279100)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`721060` · **IUCN**：`EN` · **NCBI TaxID**：`307972` · **GBIF**：[`2279100`](https://www.gbif.org/species/2279100)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
@@ -128,7 +128,7 @@ Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "EN",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

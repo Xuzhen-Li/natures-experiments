@@ -2,7 +2,7 @@
 
 # 刚地弓形虫 · *Toxoplasma gondii*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`252145` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5811` · **GBIF**：[`8014281`](https://www.gbif.org/species/8014281)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`252145` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5811` · **GBIF**：[`8014281`](https://www.gbif.org/species/8014281)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -128,7 +128,7 @@ NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosom
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

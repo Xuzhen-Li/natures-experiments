@@ -2,7 +2,7 @@
 
 # 淡海栉水母 · *Mnemiopsis leidyi*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`161877` · **IUCN**：`[待确认]` · **NCBI TaxID**：`27923` · **GBIF**：[`2501248`](https://www.gbif.org/species/2501248)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`161877` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`27923` · **GBIF**：[`2501248`](https://www.gbif.org/species/2501248)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
@@ -107,7 +107,7 @@ NCBI Datasets 记录的组装为 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
 
 ### 4. 待核实事项
 
-- 该物种没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501248/iucnRedListCategory）。
 - 两个数字都保留：NCBI 组装长度为 208,176,570 bp，2025 年论文写作 247.97 Mb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种本身的精确起源年代 `[待确认]`。
 
@@ -143,7 +143,7 @@ NCBI Datasets 记录的组装为 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -351,7 +351,7 @@ NCBI Datasets 记录的组装为 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501248/iucnRedListCategory）。",
     "两个数字都保留：NCBI 组装长度为 208,176,570 bp，2025 年论文写作 247.97 Mb。两者都注明各自来源，不互相替换。",
     "物种本身精确起源年代 [待确认]"
   ]

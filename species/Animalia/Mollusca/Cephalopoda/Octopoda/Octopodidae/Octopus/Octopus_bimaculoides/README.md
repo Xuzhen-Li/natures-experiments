@@ -157,11 +157,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S5",
   "origin_quote": "Cephalopoda node 7368 has no age annotation in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "cretaceous", "jurassic"],
+  "earth_periods": [
+    "quaternary",
+    "cretaceous",
+    "jurassic"
+  ],
   "habitat_biome": "东太平洋加州至下加利福尼亚浅海岩礁与潮间带",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "没有全基因组加倍却靠原钙黏蛋白暴涨与海量神经 mRNA 实时重编码，在软体动物里独立演化出庞大大脑与瞬间变色皮肤",
   "documentary_story": "在加州浅海岩缝间，眼下方嵌着两枚蓝环假眼的加州双斑蛸能在瞬息间变换全身斑纹，用八条灵巧吸盘腕足拆解岩隙猎物。[S1] 它与脊椎动物早在五亿多年前分家，却在软体动物支系里独立点亮了无脊椎动物最庞大的神经系统、照相机式复眼与自适应色素胞皮肤。[S1] 2015 年基因组测序打破了「复杂大脑必靠全基因组加倍」的猜想：章鱼并未经历全基因组加倍，而是伴随转座子驱动的大规模基因组重排，独立扩增了原钙黏蛋白和 C2H2 锌指转录因子这两个曾被以为只在脊椎动物里暴涨的基因家族。[S1] 更奇特的是，鞘亚纲头足类在神经系统里大面积启用 mRNA 重编码，保留数以万计演化保守编辑位点——它们甚至能随海水温度变化动态重编码微管马达蛋白以适应低温，但为维系编辑所需的 RNA 结构，侧翼 DNA 被迫高度保守，换来了编码区 DNA 演化显著减速的独特权衡。[S2][S3]",
   "earth_context": "本地 OneZoom 生命树收有头足纲（OTT 7368），但头足纲与蛸科均无节点年代标注。鞘亚纲海量神经 RNA 编辑在同带壳鹦鹉螺分化后确立，加州双斑蛸精确种级起源年代仍 [待确认]。[S2][S5]",
@@ -194,7 +200,10 @@ graph LR
       "unit": "gene_family",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["sensory_extreme", "appendage_innovation"]
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation"
+      ]
     },
     {
       "trait_id": "coleoid_neural_rna_editing_tradeoff",
@@ -205,7 +214,9 @@ graph LR
       "unit": "editing_sites",
       "quant_status": "reported_range",
       "source_id": "S2",
-      "problem_tags": ["sensory_extreme"]
+      "problem_tags": [
+        "sensory_extreme"
+      ]
     },
     {
       "trait_id": "cold_adaptive_motor_recoding",
@@ -216,14 +227,20 @@ graph LR
       "unit": "motility_shift",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["cold_tolerance"]
+      "problem_tags": [
+        "cold_tolerance"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "具八条布满吸盘的高自由度腕足、无脊椎动物中最大的神经系统、照相机式复眼与高度特化的自适应变色色素胞皮肤；眼下具一对标志性蓝环假眼斑。",
     "physiology_zh": "依托原钙黏蛋白组合与海量神经 A-to-I RNA 重编码实现高度可塑的神经兴奋性与行为调控；可随水温变化动态重编码微管马达蛋白维持低温轴突运输。",
     "cost_zh": "为保住数以万计 RNA 编辑位点所需的双链 RNA 折叠结构，编辑位点两侧基因组 DNA 受到强烈纯化选择约束，显著压低了编码区 DNA 常规演化速度。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -241,7 +258,9 @@ graph LR
     "sequencing_note": "BioProject PRJNA1076263，Scaffold N50 101.05 Mb，Contig N50 854.97 kb；NCBI Datasets 收录 5 份该物种组装。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37653/dataset_report",
-    "sources": ["S4"]
+    "sources": [
+      "S4"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "marine_lab",
@@ -250,7 +269,10 @@ graph LR
     "genetic_tools": "拥有 2025 年 30 条染色体参考基因组、海量神经/发育转录组与行为神经药理模型；直接发育大型底栖幼体使其成为最易实验室饲养的章鱼之一，稳定基因编辑仍在发展中。",
     "ethics_or_permit": "IUCN 为无危（LC）；头足类具有高度发达的神经系统与痛觉感知能力，欧美多地已将其纳入高标准动物实验伦理监管。",
     "overall_score": "medium",
-    "sources": ["S1", "S4"]
+    "sources": [
+      "S1",
+      "S4"
+    ]
   },
   "close_negative_controls": [
     {
@@ -302,7 +324,11 @@ graph LR
     {
       "mechanism_id": "octopus-protocadherin-c2h2",
       "title_zh": "无 WGD 下的原钙黏蛋白与 C2H2 锌指基因家族暴涨",
-      "genes_or_pathways": ["protocadherins", "C2H2 zinc-finger TFs", "transposable elements"],
+      "genes_or_pathways": [
+        "protocadherins",
+        "C2H2 zinc-finger TFs",
+        "transposable elements"
+      ],
       "summary_zh": "加州双斑蛸未经历全基因组加倍，但其原钙黏蛋白（调控神经发育）和 C2H2 锌指转录因子发生大规模独立扩张，伴随数百个皮肤/吸盘/神经特异基因与转座子驱动的重排。",
       "evidence_type": "comparative_genomics_and_transcriptomics",
       "doi_or_url": "https://doi.org/10.1038/nature14668",
@@ -312,7 +338,11 @@ graph LR
     {
       "mechanism_id": "coleoid-rna-editing-tradeoff",
       "title_zh": "神经海量 A-to-I RNA 重编码与 DNA 演化减速权衡",
-      "genes_or_pathways": ["ADAR", "A-to-I RNA recoding", "neural excitability"],
+      "genes_or_pathways": [
+        "ADAR",
+        "A-to-I RNA recoding",
+        "neural excitability"
+      ],
       "summary_zh": "鞘亚纲头足类在神经兴奋性与神经元形态基因中保有数以万计演化保守的 RNA 编辑位点，侧翼序列的高保守需求大幅压低了蛋白编码区的 DNA 突变与多态性。",
       "evidence_type": "comparative_transcriptome_editome",
       "doi_or_url": "https://doi.org/10.1016/j.cell.2017.03.025",
@@ -322,7 +352,11 @@ graph LR
     {
       "mechanism_id": "cephalopod-cold-motor-recoding",
       "title_zh": "温敏动态 RNA 重编码定制微管马达蛋白功能",
-      "genes_or_pathways": ["kinesin", "dynein", "temperature-responsive RNA recoding"],
+      "genes_or_pathways": [
+        "kinesin",
+        "dynein",
+        "temperature-responsive RNA recoding"
+      ],
       "summary_zh": "头足类响应海水温度变化动态重编码微管马达蛋白驱动蛋白与动力蛋白，冷海水中生成的驱动蛋白变体在低温单分子实验中展现更强运动活性。",
       "evidence_type": "temperature_shift_and_single_molecule_biophysics",
       "doi_or_url": "https://doi.org/10.1016/j.cell.2023.04.032",
@@ -337,7 +371,10 @@ graph LR
       "why_tractable_zh": "依托 2025 年 30 条染色体组装（GCA_046866305.1），绘制中央脑与腕足轴向神经节的单细胞原钙黏蛋白组合表达图谱，并与带壳基部对照鹦鹉螺（OTT 616359）比对即可解码。",
       "negative_ott": 616359,
       "convergent_ott": null,
-      "problem_tags": ["sensory_extreme", "appendage_innovation"]
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation"
+      ]
     },
     {
       "puzzle_id": "octopus-temperature-adar-gating",
@@ -345,7 +382,10 @@ graph LR
       "why_tractable_zh": "对比冷暖水温驯化下加州双斑蛸与低编辑近亲鹦鹉螺（OTT 616359）的 ADAR 结合结构、双链 RNA 二级结构折叠能与全转录组编辑动力学即可拆解。",
       "negative_ott": 616359,
       "convergent_ott": null,
-      "problem_tags": ["cold_tolerance", "sensory_extreme"]
+      "problem_tags": [
+        "cold_tolerance",
+        "sensory_extreme"
+      ]
     }
   ],
   "problem_tags": [

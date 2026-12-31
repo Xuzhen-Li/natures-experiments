@@ -2,7 +2,7 @@
 
 # 新西兰泥蜗 · *Potamopyrgus antipodarum*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`1096310` · **IUCN**：`[待确认]` · **NCBI TaxID**：`145637` · **GBIF**：[`5192470`](https://www.gbif.org/species/5192470)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`1096310` · **IUCN**：`LC` · **NCBI TaxID**：`145637` · **GBIF**：[`5192470`](https://www.gbif.org/species/5192470)  
 **遗传学问题标签**：`繁殖方式`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -97,7 +97,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。
 - 原图较小，960 像素缩略图由原图放大
 
 ---
@@ -130,7 +130,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "LC",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -314,7 +314,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。",
     "原图较小，960 像素缩略图由原图放大"
   ]
 }

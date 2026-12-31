@@ -2,7 +2,7 @@
 
 # 日本三角涡虫 · *Dugesia japonica*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`101220` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6161` · **GBIF**：[`5892108`](https://www.gbif.org/species/5892108)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`101220` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`6161` · **GBIF**：[`5892108`](https://www.gbif.org/species/5892108)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
@@ -125,7 +125,7 @@ NCBI Datasets 记录的基因组为 `GCA_001938525.1`，属于 reference_only �
 
 ### 4. 待核实事项
 
-- 日本三角涡虫没有 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5892108/iucnRedListCategory）。
 - NCBI `GCA_001938525.1`、2018 年 1.56 Gb 草案和 2022 年 1.13 Gb 组装的对应关系本页未逐项比较，标 `[待确认]`。
 - 涡虫再生能力的精确起源年代 `[待确认]`。
 - GBIF Backbone 未给出纲名，本页纲级目录使用 OneZoom 的 `Rhabditophora`。
@@ -168,7 +168,7 @@ NCBI Datasets 记录的基因组为 `GCA_001938525.1`，属于 reference_only �
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -461,7 +461,7 @@ NCBI Datasets 记录的基因组为 `GCA_001938525.1`，属于 reference_only �
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5892108/iucnRedListCategory）。",
     "三套基因组组装的对应关系未逐项比较 [待确认]",
     "再生能力精确起源年代 [待确认]",
     "对照物种中文译名 [待确认]"

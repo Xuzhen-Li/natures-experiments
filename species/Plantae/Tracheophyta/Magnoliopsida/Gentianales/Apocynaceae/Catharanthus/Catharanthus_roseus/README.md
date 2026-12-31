@@ -2,7 +2,7 @@
 
 # 长春花 · *Catharanthus roseus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`524094` · **IUCN**：`[待确认]` · **NCBI TaxID**：`4058` · **GBIF**：[`3169830`](https://www.gbif.org/species/3169830)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`524094` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`4058` · **GBIF**：[`3169830`](https://www.gbif.org/species/3169830)  
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -97,7 +97,7 @@ CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避�
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3169830/iucnRedListCategory）。
 - 寿命和世代时间 [待确认]
 
 ---
@@ -131,7 +131,7 @@ CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -324,7 +324,7 @@ CrLHP1 怎样通过茉莉酸信号改变生物碱合成，以及植物怎样避�
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3169830/iucnRedListCategory）。",
     "寿命和世代时间 [待确认]"
   ]
 }

@@ -2,7 +2,7 @@
 
 # Holothuria glaberrima · *Holothuria glaberrima*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`887212` · **IUCN**：`[待确认]` · **NCBI TaxID**：`31192` · **GBIF**：[`2279157`](https://www.gbif.org/species/2279157)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`887212` · **IUCN**：`LC` · **NCBI TaxID**：`31192` · **GBIF**：[`2279157`](https://www.gbif.org/species/2279157)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
@@ -97,7 +97,7 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。
 - 原图较小，960 像素缩略图由原图放大
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
@@ -131,7 +131,7 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "LC",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -315,7 +315,7 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。",
     "原图较小，960 像素缩略图由原图放大",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]

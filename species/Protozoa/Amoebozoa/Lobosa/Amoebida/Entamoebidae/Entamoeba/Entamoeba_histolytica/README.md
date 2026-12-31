@@ -2,7 +2,7 @@
 
 # 溶组织内阿米巴 · *Entamoeba histolytica*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`120250` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5759` · **GBIF**：[`3210505`](https://www.gbif.org/species/3210505)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`120250` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5759` · **GBIF**：[`3210505`](https://www.gbif.org/species/3210505)  
 **遗传学问题标签**：`基因组缩减`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
@@ -129,7 +129,7 @@ NCBI Datasets 参考记录为 `GCF_000208925.1`，株系 HM-1:IMSS，级别 Scaf
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

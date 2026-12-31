@@ -2,7 +2,7 @@
 
 # 紫海胆 · *Strongylocentrotus purpuratus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`564702` · **IUCN**：`未评定（本地库无记录）` · **NCBI TaxID**：`7668` · **GBIF**：[`2278852`](https://www.gbif.org/species/2278852)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`564702` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`7668` · **GBIF**：[`2278852`](https://www.gbif.org/species/2278852)  
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
@@ -171,11 +171,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Echinodermata node 451020 age 509.0 Ma, Eleutherozoa node 317277 age 480.0 Ma, and Deuterostomia node 147604 age 550.0 Ma in local oz.sqlite; family, genus, and class ages are None; species-level origin of Strongylocentrotus purpuratus [待确认].",
-  "earth_periods": ["ediacaran", "cambrian", "ordovician", "quaternary"],
+  "earth_periods": [
+    "ediacaran",
+    "cambrian",
+    "ordovician",
+    "quaternary"
+  ],
   "habitat_biome": "加州近海水下；本轮配图拍摄于 Ventura 与 Monterey。精确分布定量 [待确认]。",
-  "iucn_status": null,
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "后口动物无脊椎对照：只靠先天免疫，却把 Toll 样受体扩到 222 个，并保留连锁的 SpRag1L/SpRag2L；棘皮动物未见 V(D)J 重组",
   "documentary_story": "紫海胆是加州沿岸的紫色海胆，也是发育生物学的经典模式种。2006 年基因组论文把它写成脊索动物的演化外群。[S1] 它只靠先天免疫系统应付海洋病原。[S7] 同年另一篇 Science 论文写明，海胆先天免疫识别受体的复杂度前所未见：222 个 Toll 样受体、超过 200 个 NACHT 结构域–亮氨酸丰富重复蛋白，以及庞大的清道夫受体半胱氨酸丰富蛋白家族。[S2] 精确计数 203 NLR 与 218 SRCR 未出现在该文摘要中，目前待确认。紫海胆还有紧密连锁的 SpRag1L 与 SpRag2L，序列和基因组组织都与脊椎动物 Rag1、Rag2 相似；棘皮动物中未见 V(D)J 重组。[S3] 2016 年实验证明，紫海胆 RAG1-like 蛋白在与 RAG2 共表达时具有启动 V(D)J 重组的潜在能力。[S4] 免疫挑战后上调的 SpTransformer 家族，在测序基因组里有 4 个基因簇、共 17 个基因。[S5] 重组 SpTrf 蛋白能改变三种吞噬细胞亚型的表面结合与吞噬。[S7] 2024 与 2026 年若干先天免疫论文的实验种是同属中间球海胆，2025 年幼体免疫主材料是同纲彩绘海胆，这些结果不能写成紫海胆本种事实。",
   "earth_context": "本地 OneZoom 叶节点 Strongylocentrotus purpuratus（OTT 564702）无年代。属、科、纲 age 为 None。门 Echinodermata（OTT 451020）age 509.0 Ma，Eleutherozoa（OTT 317277）age 480.0 Ma，Deuterostomia（OTT 147604）age 550.0 Ma。物种级起源仍 [待确认]。现生个体存续至第四纪。[S9]",
@@ -208,7 +215,9 @@ graph LR
       "unit": "gene_family_count",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "strongylocentrotus_purpuratus_sprag_linked_no_vdj",
@@ -219,7 +228,9 @@ graph LR
       "unit": "immune_gene_organization",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "strongylocentrotus_purpuratus_sptransformer_phagocytosis",
@@ -230,14 +241,22 @@ graph LR
       "unit": "gene_count",
       "quant_status": "measured",
       "source_id": "S5",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "棘皮动物海胆纲，具钙质壳与棘刺。本轮真源未给出经典树突状细胞或脾脏同源器官的本种组织学证据 [待确认]。",
     "physiology_zh": "只靠先天免疫。识别受体包括 222 个 TLR、超过 200 个 NACHT-LRR 与 SRCR 大家族。SpTransformer 蛋白在免疫挑战后上调并与病原相互作用；重组 SpTrf 可改变吞噬细胞结合与吞噬。5 个 SpMyD88 中仅 SpMyD88A 与 SpMyD88B 能在哺乳动物细胞中推动 NF-κB 激活。",
     "cost_zh": "没有适应性免疫受体系统。参考基因组仅为 Scaffold 级，染色体条数 Datasets 未返回。2006 年论文的 814 Mb 与当前 921840143 bp 组装不是同一版本。",
-    "sources": ["S2", "S3", "S5", "S6", "S7"]
+    "sources": [
+      "S2",
+      "S3",
+      "S5",
+      "S6",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -255,7 +274,10 @@ graph LR
     "sequencing_note": "Scaffold 级组装 Spur_5.0；测序技术 PacBio Sequel；注释 NCBI Annotation Release 102，基因总数 33503，蛋白编码 27447。样本为雄性精子 isolate Spur 01。本轮该 TaxID 仅见 Scaffold 记录。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7668/dataset_report",
-    "sources": ["S1", "S8"]
+    "sources": [
+      "S1",
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -264,7 +286,11 @@ graph LR
     "genetic_tools": "拥有参考基因组、先天免疫受体注释、SpTrf 重组蛋白与 MyD88 哺乳动物细胞功能实验。本体基因编辑流程本轮未核到 [待确认]。",
     "ethics_or_permit": "本地库无 IUCN 记录；海胆采样与饲养须遵循当地渔业与实验动物规范。",
     "overall_score": "high",
-    "sources": ["S1", "S7", "S8"]
+    "sources": [
+      "S1",
+      "S7",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -343,7 +369,11 @@ graph LR
     {
       "mechanism_id": "strongylocentrotus-innate-receptor-complexity",
       "title_zh": "先天免疫识别受体复杂度前所未见",
-      "genes_or_pathways": ["Toll-like receptors", "NACHT-LRR", "SRCR"],
+      "genes_or_pathways": [
+        "Toll-like receptors",
+        "NACHT-LRR",
+        "SRCR"
+      ],
       "summary_zh": "紫海胆有 222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白，以及庞大的 SRCR 家族。203 NLR 与 218 SRCR 精确计数待确认。",
       "evidence_type": "genome_annotation",
       "doi_or_url": "https://doi.org/10.1126/science.1134301",
@@ -353,7 +383,12 @@ graph LR
     {
       "mechanism_id": "strongylocentrotus-sprag-linked-no-vdj",
       "title_zh": "连锁 SpRag1L/SpRag2L，棘皮动物未见 V(D)J 重组",
-      "genes_or_pathways": ["SpRag1L", "SpRag2L", "Rag1", "Rag2"],
+      "genes_or_pathways": [
+        "SpRag1L",
+        "SpRag2L",
+        "Rag1",
+        "Rag2"
+      ],
       "summary_zh": "紫海胆紧密连锁的 SpRag1L 与 SpRag2L 在序列和基因组组织上与脊椎动物 Rag1/Rag2 相似；棘皮动物中未见 V(D)J 重组。",
       "evidence_type": "gene_identification_and_genomic_organization",
       "doi_or_url": "https://doi.org/10.1073/pnas.0509720103",
@@ -363,7 +398,11 @@ graph LR
     {
       "mechanism_id": "strongylocentrotus-sptrf-17-genes-phagocytosis",
       "title_zh": "SpTransformer 家族 17 个基因并调节吞噬细胞结合",
-      "genes_or_pathways": ["SpTransformer", "SpTrf", "Sp185/333"],
+      "genes_or_pathways": [
+        "SpTransformer",
+        "SpTrf",
+        "Sp185/333"
+      ],
       "summary_zh": "测序基因组有 4 个 SpTrf 基因簇、共 17 个基因。重组 SpTrf 蛋白在三种吞噬细胞亚型上表现不同的表面结合与吞噬增强。",
       "evidence_type": "genome_annotation_and_phagocyte_binding_assay",
       "doi_or_url": "https://doi.org/10.3389/fimmu.2021.744783",
@@ -378,7 +417,9 @@ graph LR
       "why_tractable_zh": "PubMed 摘要只核到 more than 200 NACHT-LRR 与 large family of SRCR。可回读 PMC3707132 正文与补充表，并与当前 Spur_5.0 注释重计。",
       "negative_ott": 564715,
       "convergent_ott": 176532,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "strongylocentrotus-cdc-or-spleen-homolog",
@@ -386,7 +427,9 @@ graph LR
       "why_tractable_zh": "本种已有 Scaffold 级基因组与吞噬细胞分型。可做体腔细胞单细胞图谱，并与护士鲨（OTT 400227）脾脏髓系 APC、文昌鱼（OTT 176532）吞噬细胞基线对照。",
       "negative_ott": 176532,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

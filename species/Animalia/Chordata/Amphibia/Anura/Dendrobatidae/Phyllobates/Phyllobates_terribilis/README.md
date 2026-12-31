@@ -164,11 +164,17 @@ flowchart LR
   "origin_kind": null,
   "origin_source": "S6",
   "origin_quote": "Amphibia node 544595 age 310.0 Ma in local oz.sqlite; Dendrobatidae and species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "哥伦比亚太平洋沿岸低地湿热热带雨林林下地面",
   "iucn_status": "EN",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "皮肤蓄满致命箭毒蛙毒素，圈养无毒子代却天生免毒——钠通道突变还是「毒素海绵」悬而未决",
   "documentary_story": "在哥伦比亚潮湿的热带雨林地面，通体亮如纯金的金色箭毒蛙毫不避讳掠食者的目光。野生个体皮肤里蓄积着自然界最凶险的甾体生物碱之一——箭毒蛙毒素（BTX），即便离开雨林圈养长达 6 年，它的毒性依然至少是同属其他吹箭用毒蛙的 5 倍；而人工繁殖的 F1 子代皮肤里却完全测不出 BTX，说明毒素来自雨林食谱富集。[S1] 耐人寻味的是，这些天生无毒的圈养子蛙同样对 BTX 百毒不侵。[S1] BTX 会强行撬开神经与肌肉的电压门控钠通道；2017 年研究在大鼠钠通道引入 N1584T 突变复现了完全抗性，但 2021 年研究却发现该变异并不存在于真实箭毒蛙通道中，且带有敏感通道的圈养蛙依然耐毒，指出真正护身的可能是类似 saxiphilin 的「毒素海绵」蛋白。[S2][S3] 随着 2024 年底 10.57 Gb 参考基因组发布，这场动物自抗性悬案正迎来正面破局。[S5]",
   "earth_context": "两栖纲在本地 OneZoom 生命树中标定于约 310 Ma，箭毒蛙科（Dendrobatidae）则伴随新生代南美热带雨林生态系辐射演化出高度多样的警戒色与食源生物碱化学防御，现生金色箭毒蛙狭域分布于哥伦比亚雨林（第四纪，IUCN EN）。其种级精确分歧年代仍 [待确认]。[S4][S6]",
@@ -201,7 +207,9 @@ flowchart LR
       "unit": "fold",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     },
     {
       "trait_id": "innate_btx_autoresistance",
@@ -212,7 +220,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S3",
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     },
     {
       "trait_id": "large_10gb_amphibian_genome",
@@ -223,14 +233,20 @@ flowchart LR
       "unit": "Gb",
       "quant_status": "measured",
       "source_id": "S5",
-      "problem_tags": ["genome_expansion"]
+      "problem_tags": [
+        "genome_expansion"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "通体明黄色警戒色的小型陆栖无尾两栖动物，皮肤颗粒腺高度特化以长期富集并分泌甾体生物碱。",
     "physiology_zh": "神经与肌肉对极高致死率钠通道激活剂 BTX 具先天耐受，却对自然不接触的藜芦碱等激活剂保持敏感；2021 年证据显示其耐毒能力不能单纯由 DIVS6 N→T 突变解释，可能依托高亲和力毒素结合「海绵」蛋白隔离游离毒素。",
     "cost_zh": "防御毒素完全依赖雨林特定节肢动物食源，离开原生地即丧失新毒补给；狭域分布使其极易受热带雨林砍伐威胁（IUCN EN）。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -248,7 +264,9 @@ flowchart LR
     "sequencing_note": "高质量长读长 RefSeq 组装 GCF_046119375.1（Contig N50 12.57 Mb，Scaffold N50 657.08 Mb，BioProject PRJNA1073876）；染色体精确锚定数目 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/111132/dataset_report",
-    "sources": ["S5"]
+    "sources": [
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "zoo_or_botanic",
@@ -257,7 +275,12 @@ flowchart LR
     "genetic_tools": "已拥有 2024 年 10.57 Gb 高连续度 RefSeq 参考基因组及成熟的异源钠通道/毒素结合蛋白电生理验证平台（HEK293t / 爪蟾卵母细胞）。",
     "ethics_or_permit": "IUCN 濒危（EN）；CITES 附录级别 [待确认]。实验取材须使用合法人工繁育群并遵守两栖类伦理与濒危物种许可。",
     "overall_score": "medium",
-    "sources": ["S1", "S3", "S5", "S6"]
+    "sources": [
+      "S1",
+      "S3",
+      "S5",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -322,7 +345,11 @@ flowchart LR
     {
       "mechanism_id": "terribilis-nav14-vs-toxin-sponge-debate",
       "title_zh": "BTX 自抗性的两大竞争假说：Nav1.4 N1584T 突变 vs 「毒素海绵」隔离蛋白",
-      "genes_or_pathways": ["Nav1.4 (N1584T)", "NaV DIVS6", "saxiphilin-like toxin sponge"],
+      "genes_or_pathways": [
+        "Nav1.4 (N1584T)",
+        "NaV DIVS6",
+        "saxiphilin-like toxin sponge"
+      ],
       "summary_zh": "2017 年 PNAS 证明在大鼠 Nav1.4 引入 N1584T 单点突变可抵抗 5 µM BTX；但 2021 年 JGP 复核发现真实箭毒蛙与毒鸟通道并不携带该变异，而具备敏感通道的圈养蛙仍耐受 BTX/STX，提示类似 saxiphilin 的毒素隔离蛋白可能是真正核心（因果机制尚未闭合）。",
       "evidence_type": "electrophysiology_and_comparative_debate",
       "doi_or_url": "https://doi.org/10.1085/jgp.202112872",
@@ -337,7 +364,9 @@ flowchart LR
       "why_tractable_zh": "可结合无毒 F1 圈养个体的肝脏/血浆/皮肤转录组与蛋白组，对照热带爪蟾（OTT 940184）筛选特异扩张的转铁蛋白样/saxiphilin 同源家族并做体外 BTX 结合与电生理拯救测定。",
       "negative_ott": 940184,
       "convergent_ott": 65341,
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     },
     {
       "puzzle_id": "terribilis-10gb-genome-expansion",
@@ -345,7 +374,10 @@ flowchart LR
       "why_tractable_zh": "借助高连续度（Scaffold N50 657 Mb）参考基因组 GCF_046119375.1 与热带爪蟾、林蛙做重复序列与基因家族拷贝数直比即可直接评估。",
       "negative_ott": 940184,
       "convergent_ott": 65341,
-      "problem_tags": ["genome_expansion", "secondary_metabolism"]
+      "problem_tags": [
+        "genome_expansion",
+        "secondary_metabolism"
+      ]
     }
   ],
   "problem_tags": [

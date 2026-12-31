@@ -2,7 +2,7 @@
 
 # 绿叶海天牛 · *Elysia chlorotica*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`388568` · **IUCN**：`[待确认]` · **NCBI TaxID**：`188477` · **GBIF**：[5192082](https://www.gbif.org/species/5192082)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`388568` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`188477` · **GBIF**：[5192082](https://www.gbif.org/species/5192082)  
 **遗传学问题标签**：`特殊共生` · `极端代谢`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -112,7 +112,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - 绿叶海天牛核基因组染色体数目与倍性 `[待确认]`。
-- IUCN 红色名录状态、CITES 附录级别与种级精确起源年代 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192082/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。
 - 成体中偶见藻类核基因 PCR 阳性信号是否源自染色体外 DNA 的定量核实 `[待确认]`。
 
 ---
@@ -160,11 +160,17 @@ flowchart LR
   "origin_kind": null,
   "origin_source": "S6",
   "origin_quote": "Plakobranchidae node 322152 and Sacoglossa node 322155 have no node age in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "北美大西洋沿岸浅海潮间带盐沼（与黄藻 Vaucheria litorea 共存）",
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "吞下藻类却专挑叶绿体偷藏进细胞里晒太阳，不靠生殖系水平基因转移也能光合存活一整年",
   "documentary_story": "在美国大西洋沿岸的盐沼浅水里，绿叶海天牛展开两侧宽阔的翠绿疣足，宛如一片漂在水中的嫩叶。幼体刚孵化时并不绿，必须先吸食黄藻 Vaucheria litorea 的细胞汁液，消化掉藻类细胞核，唯独把完好的叶绿体（盗质体）完整收进自己消化盲囊的上皮细胞里。[S2][S3] 一旦完成进货，它就能彻底停食，只靠阳光和空气里的二氧化碳进行光合作用，一路撑过长达 10 至 12 个月——几乎覆盖它约 10 个月的整个生命。[S1][S3] 棘手的是，叶绿体自身基因组远不够用，正常运转需要 90% 以上由细胞核供应的蛋白，而海天牛体内没有藻类细胞核。[S4] 早期研究曾怀疑海天牛把藻类核基因 psbO 整合进了基因组，但 2013 年对虫卵生殖系 DNA 的全基因组测序否决了生殖系水平基因转移假说；2019 年 557 Mb 参考基因组公布后，如何让孤儿叶绿体在动物细胞里工作一整年仍是激动人心的未解前沿。[S1][S2]",
   "earth_context": "绿叶海天牛隶属软体动物门腹足纲囊舌目扁海天牛科（Plakobranchidae），在新生代海洋吸食藻类腹足类中演化出最极端的长效盗质体体制，现生种群分布于北美大西洋沿岸盐沼至今（第四纪）。本地 OneZoom 生命树中该科及软体动物门节点未提供年代，种级精确起源年代仍 [待确认]。[S1][S6]",
@@ -197,7 +203,10 @@ flowchart LR
       "unit": "months",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["symbiosis", "extreme_metabolism"]
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "germline_hgt_free_plastid_persistence",
@@ -208,14 +217,20 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S2",
-      "problem_tags": ["symbiosis"]
+      "problem_tags": [
+        "symbiosis"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "身体两侧延展为宽大翠绿的叶状疣足，内部遍布高度分枝的消化盲囊，盲囊上皮细胞直接包裹并密集陈列窃取而来的藻类叶绿体。",
     "physiology_zh": "盗质体在无藻类细胞核、不分裂且不遗传给虫卵的前提下，于动物胞内持续开展放氧光合作用并固定碳源长达 10–12 个月；期间仍有新蛋白合成，但宿主卵 DNA 基因组不含藻类核基因水平转移。",
     "cost_zh": "幼体发育严格绑定单一黄藻猎物 Vaucheria litorea，无法将叶绿体垂直传给后代，且整代成体寿命受限于盗质体功能上限（约 10–12 个月）。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -233,7 +248,10 @@ flowchart LR
     "sequencing_note": "参考组装 GCA_003991915.1（ElyChl2.0，BioProject PRJNA484060）含 176 Mb（32.6%）重复序列与 24,980 个蛋白编码基因；核染色体精确数目 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/188477/dataset_report",
-    "sources": ["S1", "S5"]
+    "sources": [
+      "S1",
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab_and_field",
@@ -242,7 +260,11 @@ flowchart LR
     "genetic_tools": "具备 557 Mb 高完整度基因组草图（BUSCO 93.3%）、24,980 基因注释与成熟卵/成体 DNA/RNA 比较方案；尚缺常规本体基因编辑品系。",
     "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。作为无脊椎软体动物，潮间带盐沼采样按常规海洋科研采集规范执行。",
     "overall_score": "medium",
-    "sources": ["S1", "S2", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S5"
+    ]
   },
   "close_negative_controls": [
     {
@@ -280,7 +302,12 @@ flowchart LR
     {
       "mechanism_id": "elysia-no-germline-hgt",
       "title_zh": "虫卵生殖系全基因组测序排除藻类核基因生殖系 HGT 主导假说",
-      "genes_or_pathways": ["psbO", "germline egg DNA", "extrachromosomal DNA", "kleptoplast"],
+      "genes_or_pathways": [
+        "psbO",
+        "germline egg DNA",
+        "extrachromosomal DNA",
+        "kleptoplast"
+      ],
       "summary_zh": "尽管早期靶向研究报道藻类核基因 psbO 发生 HGT，但对绿叶海天牛虫卵生殖系 DNA 与猎物藻 V. litorea 的全基因组联合分析未检出任何藻类核基因生殖系整合证据，表明长效光合维持另有尚未阐明的细胞机制。",
       "evidence_type": "comparative_genomics",
       "doi_or_url": "https://doi.org/10.1093/molbev/mst084",
@@ -295,7 +322,10 @@ flowchart LR
       "why_tractable_zh": "可基于 557 Mb 基因组（GCA_003991915.1）在幼体首次取食 V. litorea 前后做消化盲囊单细胞转录组时序追踪，并以常规消化藻类的加州海兔（OTT 51009）作阴性基线。",
       "negative_ott": 51009,
       "convergent_ott": 954033,
-      "problem_tags": ["symbiosis", "extreme_metabolism"]
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ]
     },
     {
       "puzzle_id": "elysia-extrachromosomal-or-plastid-autonomy",
@@ -303,7 +333,9 @@ flowchart LR
       "why_tractable_zh": "对禁食 1、3、6、9 个月的成体做无藻污染的单细胞核/质体多组学与新生蛋白质谱（BONCAT），可直接区分新合成蛋白的基因组来源。",
       "negative_ott": 51009,
       "convergent_ott": 954033,
-      "problem_tags": ["symbiosis"]
+      "problem_tags": [
+        "symbiosis"
+      ]
     }
   ],
   "problem_tags": [
@@ -350,7 +382,7 @@ flowchart LR
   ],
   "pending_notes": [
     "核基因组染色体数目与倍性 [待确认]",
-    "IUCN 红色名录状态、CITES 附录级别与种级精确起源年代 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192082/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。",
     "成体样本中偶见藻类核基因片段是否源自染色体外暂留 DNA [待确认]"
   ]
 }

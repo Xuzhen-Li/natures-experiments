@@ -2,7 +2,7 @@
 
 # 毒鹅膏 · *Amanita phalloides*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`545199` · **IUCN**：`[待确认]` · **NCBI TaxID**：`67723` · **GBIF**：[5240325](https://www.gbif.org/species/5240325)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`545199` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`67723` · **GBIF**：[5240325](https://www.gbif.org/species/5240325)  
 **遗传学问题标签**：`特殊次生代谢`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis) · [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -111,7 +111,7 @@ flowchart LR
 ### 4. 待核实事项
 
 - 毒鹅膏野生菌丝体自然寿命与世代周期 `[待确认]`。
-- IUCN 红色名录状态与 CITES 附录级别 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。
 - 剧毒鹅膏组（section *Phalloidae*）的精确起源地质年代 `[待确认]`。
 
 ---
@@ -158,11 +158,17 @@ flowchart LR
   "origin_kind": null,
   "origin_source": "S5",
   "origin_quote": "Fungi node 352914 age 950.0 Ma in local oz.sqlite; Amanitaceae and species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "温带阔叶林与混交林下腐殖土（外生菌根真菌）",
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "靠核糖体直接编织双环八肽 α-鹅膏蕈碱，独自造成全球约九成蘑菇致死案",
   "documentary_story": "在温带阔叶林的落叶层间，毒鹅膏撑着淡橄榄绿色的伞盖和白色菌褶，外表朴素得像普通野菇，却独自背负着全球约 90% 的蘑菇中毒致死事件。[S2] 它体内最致命的武器是双环八肽 α-鹅膏蕈碱，能精准锁死真核生物细胞核里的 RNA 聚合酶 II、切断蛋白质合成并引发急性肝肾衰竭。[S3] 令人意外的是，这类强效环肽并不是靠庞大笨重的非核糖体合成酶装配，而是由核糖体直接翻译 AMA1、PHA1 等基因编码的 34 至 35 氨基酸前体，再经脯氨酰寡肽酶切割成环；这套基因家族带有 7 至 10 氨基酸超可变毒素核心区，像一座天然的核糖体环肽组合工厂。[S1] 2023 年全基因组 CRISPR 筛选还发现，人体 N-糖基化关键酶 STT3B 是 α-鹅膏蕈碱致毒的必需帮手，临床染料吲哚菁绿（ICG）可通过抑制 STT3B 在肝类器官与小鼠体内有效解毒。[S2]",
   "earth_context": "真菌界在本地 OneZoom 生命树中标定于约 950 Ma，但担子菌门伞菌目及鹅膏科（Amanitaceae）在本地库中缺乏精细节点年代。毒鹅膏所属剧毒鹅膏组（section Phalloidae）伴随新生代温带阔叶林外生菌根生态系繁盛至今（第四纪），其精确种级起源年代仍 [待确认]。[S1][S5]",
@@ -195,7 +201,9 @@ flowchart LR
       "unit": "aa",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     },
     {
       "trait_id": "rnapii_lethal_potency",
@@ -206,14 +214,20 @@ flowchart LR
       "unit": "%",
       "quant_status": "reported_range",
       "source_id": "S2",
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "典型伞菌子实体形态，具淡橄榄绿至黄绿色菌盖、白色离生菌褶、膜质菌环与基部杯状菌托；营养主体为与林木共生的地下菌丝网络。",
     "physiology_zh": "在核糖体上批量合成双环肽前体并经脯氨酰寡肽酶加工成熟，积累高稳定性鹅膏毒肽与鬼笔毒肽；其 α-鹅膏蕈碱在哺乳动物肝肾细胞中依赖 STT3B 介导毒性并强力阻断 RNA 聚合酶 II。",
     "cost_zh": "专性外生菌根生态位使其难以脱离宿主林木在纯实验室介质中稳定完成出菇生活史，制约了本体遗传育种操作。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -231,7 +245,9 @@ flowchart LR
     "sequencing_note": "Wellcome Sanger 研究所提供双单倍型组装（主参考染色体级 GCA_986918535.1，Scaffold N50 3.40 Mb，BioProject PRJEB121076；第二单倍型 GCA_986918555.1，39.71 Mb）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/67723/dataset_report",
-    "sources": ["S4"]
+    "sources": [
+      "S4"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_heterologous",
@@ -240,7 +256,11 @@ flowchart LR
     "genetic_tools": "具备 2026 年双单倍型染色体级基因组、成熟的核糖体环肽基因识别体系及哺乳动物 CRISPR 毒理筛选框架；本体遗传转化受外生菌根培养限制。",
     "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。子实体与纯化 α-鹅膏蕈碱具极高剧毒风险，实验须遵守剧毒生物毒素安全规范。",
     "overall_score": "medium",
-    "sources": ["S1", "S2", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4"
+    ]
   },
   "close_negative_controls": [
     {
@@ -292,7 +312,12 @@ flowchart LR
     {
       "mechanism_id": "amanita-ribosomal-ama1-pha1",
       "title_zh": "AMA1 / PHA1 核糖体合成双环肽与超可变毒素核心家族",
-      "genes_or_pathways": ["AMA1", "PHA1", "prolyl oligopeptidase", "MSDIN family"],
+      "genes_or_pathways": [
+        "AMA1",
+        "PHA1",
+        "prolyl oligopeptidase",
+        "MSDIN family"
+      ],
       "summary_zh": "剧毒鹅膏属物种并非依靠非核糖体肽合成酶，而是由核糖体直接翻译 AMA1（35 aa）与 PHA1（34 aa）前体蛋白并经脯氨酰寡肽酶切割形成双环八肽/七肽；毒鹅膏基因组保有多个具 7–10 aa 超可变核心区的同源基因。",
       "evidence_type": "comparative_genomics_and_biochemistry",
       "doi_or_url": "https://doi.org/10.1073/pnas.0707340104",
@@ -302,7 +327,12 @@ flowchart LR
     {
       "mechanism_id": "amanita-stt3b-icg-antidote",
       "title_zh": "STT3B 介导 α-鹅膏蕈碱细胞毒性及 ICG 靶向解毒",
-      "genes_or_pathways": ["RNA polymerase II", "STT3B", "N-glycan biosynthesis", "indocyanine green"],
+      "genes_or_pathways": [
+        "RNA polymerase II",
+        "STT3B",
+        "N-glycan biosynthesis",
+        "indocyanine green"
+      ],
       "summary_zh": "全基因组 CRISPR 筛选结合肝类器官与小鼠活体验证表明，N-糖基化通路关键组分 STT3B 是 α-鹅膏蕈碱致毒所必需，而临床分子吲哚菁绿（ICG）作为 STT3B 抑制剂可显著阻断毒杀并提高存活率。",
       "evidence_type": "functional_screen_and_in_vivo",
       "doi_or_url": "https://doi.org/10.1038/s41467-023-37714-3",
@@ -317,7 +347,9 @@ flowchart LR
       "why_tractable_zh": "39 Mb 染色体级双单倍型基因组（GCA_986918535.1）已公开，对照同属阴性毒蝇鹅膏（OTT 75257）可批量提取全部超可变核心序列并在酵母中异源重构筛选。",
       "negative_ott": 75257,
       "convergent_ott": 451900,
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     },
     {
       "puzzle_id": "amanita-self-resistance-rnapii",
@@ -325,7 +357,9 @@ flowchart LR
       "why_tractable_zh": "将毒鹅膏 12 条染色体基因组中的 RNA 聚合酶 II 催化亚基序列与双孢蘑菇（OTT 564405）及毒蝇鹅膏（OTT 75257）逐位比对并做体外转录抑制实验即可直接拆解。",
       "negative_ott": 564405,
       "convergent_ott": 451900,
-      "problem_tags": ["secondary_metabolism"]
+      "problem_tags": [
+        "secondary_metabolism"
+      ]
     }
   ],
   "problem_tags": [
@@ -365,7 +399,7 @@ flowchart LR
   ],
   "pending_notes": [
     "地下菌丝体自然最大寿命与世代周期实测值 [待确认]",
-    "IUCN 红色名录等级与 CITES 附录状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
     "剧毒鹅膏组（section Phalloidae）精确起源年代 [待确认]"
   ]
 }

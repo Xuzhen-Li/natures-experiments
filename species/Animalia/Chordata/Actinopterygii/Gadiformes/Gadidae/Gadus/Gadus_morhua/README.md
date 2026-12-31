@@ -192,11 +192,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "Gadiformes node 114162 has no age annotation in local oz.sqlite; nearest dated ancestor Gadariae node 5553758 age 81.5 Ma; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene", "cretaceous"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene",
+    "cretaceous"
+  ],
   "habitat_biome": "北大西洋冷水陆架与近海海域",
   "iucn_status": "VU",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "天然丢失 MHC II、CD4 与不变链 Ii，靠扩张的 MHC I 内体呈递、胞内 TLR 与 TI-2 IgM 继续存活",
   "documentary_story": "经典免疫学认为，有颌脊椎动物识别体外病原几乎都要走 MHC II 把外源肽交给 CD4 辅助 T 细胞这条主轴，不变链 Ii 负责护送 MHC II 进入正确区室。大西洋鳕却在 2011 年 Nature 基因组论文里被写成天然例外：它丢失了 MHC II、CD4 与不变链 Ii。[S1] 2016 年对 66 种真骨鱼的比较进一步表明，MHC II 在整个鳕形目谱系中缺失，是在共同祖先里一次丢失的。[S2] 丢掉主轴后，鳕鱼并没有在自然条件下显得格外容易生病。它的 MHC I 基因数目高度扩增，TLR 家族组成独特；后续细胞学把所测 MHC I 变体定位到内体溶酶体，并提出它可能交叉呈递外源肽以补偿 MHC II 缺失。[S1][S3][S4] 2025 年实验证实，鳕鱼对 TI-2 抗原仍能产生强烈半抗原特异 IgM；2026 年则看到胞内 TLR25 在感染后迁到核周并上调 IL-6 与 IL-18。[S5][S6] 单细胞研究找到了可能代表树突状细胞的簇，但失去 MHC II 后 cDC1 与 cDC2 的精确功能重塑仍属待确认前沿，这也使它成为研究人类 CD4 阳性 T 细胞缺陷后代偿免疫的天然模型。[S7]",
   "earth_context": "本地 OneZoom 将 Gadariae 节点年代标为 81.5 Ma，Teleostei 为 283.3 Ma，Actinopterygii 为 382.6 Ma。MHC II 在鳕形目共同祖先一次丢失见 2016 年比较基因组；种级起源与丢失事件的精确百万年锚定仍 [待确认]。现生种群栖息北大西洋冷水并延续至第四纪（IUCN VU）。[S2][S9]",
@@ -229,7 +236,9 @@ graph LR
       "unit": "immune_pathway",
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "gadus_morhua_mhc1_endosome_tlr",
@@ -240,7 +249,9 @@ graph LR
       "unit": "immune_compensation",
       "quant_status": "qualitative",
       "source_id": "S6",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "gadus_morhua_ti2_igm",
@@ -251,14 +262,22 @@ graph LR
       "unit": "antibody_response",
       "quant_status": "qualitative",
       "source_id": "S5",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "典型鳕形目体型：三枚背鳍、颏须与明显侧线；水族箱活体可见斑驳体色。脾脏与外周血单细胞图谱已发表，DC 样簇的精确同源身份仍 [待确认]。",
     "physiology_zh": "丢失 MHC II / CD4 / Ii 后，依赖扩增的 MHC I 内体区室、胞内 TLR 与 TI-2 IgM 维持免疫监视；冷水栖息，但抗冻糖蛋白等定量冷适应参数本轮笔记未给出。",
     "cost_zh": "外源抗原呈递与辅助 T 细胞主轴缺失后，亲和力成熟与疫苗保护机制仍不清楚；交叉呈递是否已功能闭环亦未证实，构成对病原与免疫接种研究的持续约束。",
-    "sources": ["S1", "S4", "S5", "S6", "S7"]
+    "sources": [
+      "S1",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -276,7 +295,9 @@ graph LR
     "sequencing_note": "RefSeq 注释 GCF_902167405.1-RS_2025_07：基因 33114，BUSCO actinopterygii complete 0.96236265。另有 2026-09-14 单倍型组装 GCA_988265285.1，非当前 reference 标签。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8049/dataset_report",
-    "sources": ["S8"]
+    "sources": [
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_and_lab",
@@ -285,7 +306,12 @@ graph LR
     "genetic_tools": "染色体级参考基因组、脾脏/外周血单细胞、MHC I 区室细胞学与 TI-2 免疫实验已建立；本体基因编辑 [待确认]。",
     "ethics_or_permit": "本地库 IUCN 为 VU；渔业与实验采样须遵守当地海洋生物伦理与捕捞许可。",
     "overall_score": "medium",
-    "sources": ["S1", "S5", "S8", "S9"]
+    "sources": [
+      "S1",
+      "S5",
+      "S8",
+      "S9"
+    ]
   },
   "close_negative_controls": [
     {
@@ -391,7 +417,13 @@ graph LR
     {
       "mechanism_id": "gadus-morhua-mhc2-cd4-ii-loss",
       "title_zh": "天然丢失 MHC II、CD4 与不变链 Ii，并扩增 MHC I 与重塑 TLR",
-      "genes_or_pathways": ["MHC II", "CD4", "invariant chain (Ii)", "MHC I", "TLR"],
+      "genes_or_pathways": [
+        "MHC II",
+        "CD4",
+        "invariant chain (Ii)",
+        "MHC I",
+        "TLR"
+      ],
       "summary_zh": "大西洋鳕丢失 MHC II 通路必需基因，同时 MHC I 基因数目高度扩增，TLR 家族组成独特。",
       "evidence_type": "genome_sequencing_and_comparative_immunogenomics",
       "doi_or_url": "https://doi.org/10.1038/nature10342",
@@ -401,7 +433,10 @@ graph LR
     {
       "mechanism_id": "gadus-morhua-gadiformes-mhc2-loss",
       "title_zh": "MHC II 在鳕形目共同祖先一次丢失",
-      "genes_or_pathways": ["MHC II", "Gadiformes"],
+      "genes_or_pathways": [
+        "MHC II",
+        "Gadiformes"
+      ],
       "summary_zh": "对 66 种真骨鱼的低覆盖度测序比较表明，MHC II 在整个鳕形目谱系中缺失，因此是在共同祖先里一次丢失的。",
       "evidence_type": "comparative_genomics_66_teleosts",
       "doi_or_url": "https://doi.org/10.1038/ng.3645",
@@ -411,7 +446,13 @@ graph LR
     {
       "mechanism_id": "gadus-morhua-mhc1-endolysosome",
       "title_zh": "MHC I 变体定位于内体溶酶体，指向潜在交叉呈递",
-      "genes_or_pathways": ["MHC I", "endolysosomal compartments", "cMIC", "Hsp90b1/grp94", "LRP1/CD91"],
+      "genes_or_pathways": [
+        "MHC I",
+        "endolysosomal compartments",
+        "cMIC",
+        "Hsp90b1/grp94",
+        "LRP1/CD91"
+      ],
       "summary_zh": "所测 MHC I 变体定位于内体溶酶体；cMIC 具备交叉呈递相关区室特征，作者提出鳕鱼 MHC I 可能呈递外源肽以补偿 MHC II 缺失。",
       "evidence_type": "cell_biology_and_proteomics",
       "doi_or_url": "https://doi.org/10.1038/s41598-024-76225-z",
@@ -421,7 +462,12 @@ graph LR
     {
       "mechanism_id": "gadus-morhua-ti2-igm",
       "title_zh": "对 TI-2 抗原仍产生强烈半抗原特异 IgM",
-      "genes_or_pathways": ["IgM", "TI-2", "ficoll", "dextran"],
+      "genes_or_pathways": [
+        "IgM",
+        "TI-2",
+        "ficoll",
+        "dextran"
+      ],
       "summary_zh": "在丢失 MHC II 与 CD4 的背景下，鳕鱼对连接在 ficoll 或 dextran 上的半抗原产生强烈半抗原特异 IgM。",
       "evidence_type": "immunization_serology",
       "doi_or_url": "https://doi.org/10.1016/j.dci.2025.105330",
@@ -431,7 +477,15 @@ graph LR
     {
       "mechanism_id": "gadus-morhua-tlr25-perinuclear",
       "title_zh": "TLR25 感染后核周重定位并上调 IL-6 与 IL-18",
-      "genes_or_pathways": ["TLR14", "TLR25", "TLR7", "TLR8", "TLR9", "IL-6", "IL-18"],
+      "genes_or_pathways": [
+        "TLR14",
+        "TLR25",
+        "TLR7",
+        "TLR8",
+        "TLR9",
+        "IL-6",
+        "IL-18"
+      ],
       "summary_zh": "感染后 TLR14 与 TLR25 更多定位到晚期内体，但只有 TLR25 迁到核周并上调促炎细胞因子 IL-6 与 IL-18。",
       "evidence_type": "infection_cell_biology",
       "doi_or_url": "https://doi.org/10.3389/fimmu.2026.1798290",
@@ -446,7 +500,9 @@ graph LR
       "why_tractable_zh": "已有脾脏单细胞图谱与 MHC I 区室细胞学；与保留 MHC II 的斑马鱼（OTT 1005914）对照，可检验交叉呈递是否改由某一专职亚群执行。",
       "negative_ott": 1005914,
       "convergent_ott": 583649,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "gadus-morhua-cdc1-cdc2-remodeling",
@@ -454,7 +510,9 @@ graph LR
       "why_tractable_zh": "Worker C 笔记写明该问题仍属 [待确认]；可用染色体级基因组与单细胞图谱，对照护士鲨（OTT 400227）MHC II+ DC 网络，检查 XCR1、CLEC9A、ZBTB46、BATF3 同源标记。",
       "negative_ott": 1005914,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

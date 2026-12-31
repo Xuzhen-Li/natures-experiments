@@ -2,7 +2,7 @@
 
 # 长牡蛎 · *Crassostrea gigas*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`987409` · **IUCN**：`[待确认]` · **NCBI TaxID**：`29159` · **GBIF**：[`2286069`](https://www.gbif.org/species/2286069)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`987409` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`29159` · **GBIF**：[`2286069`](https://www.gbif.org/species/2286069)  
 **遗传学问题标签**：`基因组扩张`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
@@ -130,7 +130,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

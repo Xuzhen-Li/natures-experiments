@@ -204,7 +204,9 @@ flowchart LR
   "common_en": "Immortal jellyfish",
   "kingdom_or_clade": "Metazoa",
   "intake_type": "emerging_model",
-  "synonyms": ["Dendroclava dohrnii"],
+  "synonyms": [
+    "Dendroclava dohrnii"
+  ],
   "ncbi_taxid": 308579,
   "oz_ott": 566397,
   "oz_name": "Turritopsis dohrnii",
@@ -216,11 +218,16 @@ flowchart LR
   "origin_kind": null,
   "origin_source": null,
   "origin_quote": null,
-  "earth_periods": ["quaternary", "cambrian"],
+  "earth_periods": [
+    "quaternary",
+    "cambrian"
+  ],
   "habitat_biome": "marine",
-  "iucn_status": null,
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-19",
-  "authors": ["R2c"],
+  "authors": [
+    "R2c"
+  ],
   "hook_title": "受伤或衰老后，成熟水母体能退回幼年水螅体",
   "documentary_story": "原产地中海的灯塔水母，平时走的是最标准的水螅虫人生：附着在海底的水螅群体通过无性出芽放出自由游泳的水母体，成熟水母体只有几毫米大小，排精产卵后便步入衰老。[S1][S4] 让生物学界震动的是它在绝境里的「倒车」能力：当成熟水母体遭遇损伤、饥饿、温盐剧变或衰老时，它会失去游泳能力，缩成一团沉降到附着基上，化作看不出触手与伞胶的囊状中间期；[S2][S4] 随后原有水母体结构彻底解体，细胞转分化并重组，长出匍匐茎与水螅芽，重新变回年轻的底栖水螅体。[S2][S3] 在实验室中，氯化铯、热激或针刺都能触发这种生活史逆转，同一谱系甚至可以反复重演。[S1] 但它绝非刀枪不入——逆转一旦失败，水母体同样会退化、死亡并分解。[S5] 在实验室里维持它也绝非易事：水螅体需要每天投喂丰年虾，单只水母体微小到提不出足够 DNA，克隆扩繁门槛很高。[S1][S3] 同属近亲是否具备成熟后反复返幼能力仍有争议，而远缘的水螅则走的是另一条路：依靠持续活跃的成体干细胞维持身体不老。[S2][S16]",
   "earth_context": "生命树上，刺胞动物门冠群的分化节点估计位于约 5.2 亿年前的寒武纪——那时浅海动物门类大爆发，生命几乎全部栖身海洋。[S10][S24] Turritopsis 属在本地树中无年代标注，灯塔水母自身的精确起源时间仍 [待确认]；现存种群以地中海及部分大西洋、太平洋沿岸为分布区，延续至今（第四纪）。[S11]",
@@ -242,7 +249,12 @@ flowchart LR
     "reproduction": "典型水螅虫世代交替：成熟水母体体外受精产生寿命较短的浮游浮浪幼虫，沉底变态为底栖水螅群体，再经无性出芽放出新水母体。[S4]",
     "migration_or_dormancy": "无季节性迁徙报道。胁迫下形成的囊期是可逆重编程中间态：水母体沉降附着并裹上光滑黄橙色几丁质围鞘，约 24–72 小时变态回幼水螅体（随后约 24–36 小时显现水螅特征）。[S3][S4]",
     "diet_or_nutrition": "实验室水螅体每日投喂刚孵化的丰年虾 [S1]，浮浪幼虫属浮游摄食型 [S4]；野外自然食谱定量记录 [待确认]。",
-    "sources": ["S1", "S2", "S3", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
   },
   "extreme_traits": [
     {
@@ -254,7 +266,10 @@ flowchart LR
       "unit": "%",
       "quant_status": "reported_range",
       "source_id": "S2",
-      "problem_tags": ["regeneration", "longevity"]
+      "problem_tags": [
+        "regeneration",
+        "longevity"
+      ]
     },
     {
       "trait_id": "cyst_transdifferentiation",
@@ -265,7 +280,10 @@ flowchart LR
       "unit": "h",
       "quant_status": "reported_range",
       "source_id": "S3",
-      "problem_tags": ["regeneration", "dormancy"]
+      "problem_tags": [
+        "regeneration",
+        "dormancy"
+      ]
     },
     {
       "trait_id": "repeatable_rejuvenation",
@@ -276,7 +294,10 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S15",
-      "problem_tags": ["longevity", "regeneration"]
+      "problem_tags": [
+        "longevity",
+        "regeneration"
+      ]
     },
     {
       "trait_id": "minute_medusa",
@@ -287,14 +308,25 @@ flowchart LR
       "unit": "mm",
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["regeneration"]
+      "problem_tags": [
+        "regeneration"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "具备两套可互相切换的体制：底栖水螅群体由匍匐茎、螅茎与螅头组成；自由游泳的水母体拥有缘膜下横纹肌、神经环与单眼。逆转经囊期时，触手与中胶层完全消失，体表形成黄橙色几丁质围鞘，随后萌发匍匐茎与水螅芽。",
     "physiology_zh": "实验群体维持在 25°C、盐度 28 ppt 的人工海水循环槽中；逆转可由氯化铯、热激、针刺、饥饿、温盐剧变及衰老诱发。与同域隐存种形态极难区分，须借助 rDNA 分子鉴定；单只个体无法提取微克级 DNA，测序需汇集约 1,500 只同克隆幼水母体。循环、呼吸与神经生理极限 [待确认]。",
     "cost_zh": "逆转必须彻底拆毁原有水母体结构；人工海水恒温保种与每日丰年虾投喂耗时耗力，隐存种极易误判；逆转失败则不可逆地退化、死亡并分解。",
-    "sources": ["S1", "S2", "S3", "S4", "S5", "S6", "S11", "S15"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S11",
+      "S15"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -312,7 +344,12 @@ flowchart LR
     "sequencing_note": "采用 PacBio 长读长 + Illumina 混合测序（同一克隆约 1,500 只幼水母体，注释 23,314 个高置信基因）。NCBI 另收录 Scaffold 级组装 GCA_025167195.1（400.1 Mb）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Turritopsis%20dohrnii/dataset_report",
-    "sources": ["S1", "S2", "S8", "S9"]
+    "sources": [
+      "S1",
+      "S2",
+      "S8",
+      "S9"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab_colony",
@@ -321,7 +358,12 @@ flowchart LR
     "genetic_tools": "已建立生活史逆转诱导、时间序列转录组（RNA-Seq）与比较基因组基础；尚无已核验的本种 CRISPR、稳定转基因或遗传图谱。2026 Cell 摘要报道了化学遗传学体系，但全文未开放 [待确认]。",
     "ethics_or_permit": "本地 IUCN 数据库无记录；具体野外采集许可与保护名录 [待确认]。",
     "overall_score": "low",
-    "sources": ["S1", "S3", "S8", "S20"]
+    "sources": [
+      "S1",
+      "S3",
+      "S8",
+      "S20"
+    ]
   },
   "close_negative_controls": [
     {
@@ -426,7 +468,9 @@ flowchart LR
       "doi_or_url": "https://doi.org/10.1073/pnas.2118763119",
       "verbatim_quote": "In this context, we found in T. dohrnii a duplication of GLI3 (GLI family zinc finger 3), a gene encoding a transcription factor involved in Sonic hedgehog signaling. In contrast, T. rubra only exhibits a single GLI3 copy, and this gene was absent in H. vulgaris, C. hemisphaerica, and A. aurita. In addition, all copies of GLI3 were transcriptionally active during LCR of T. dohrnii (SI Appendix, Table S4 and Fig. S5). Altogether, these results suggest some improvement in the molecular mechanisms and pathways related to stem cell function in T. dohrnii compared to T. rubra.",
       "quote_location": "fulltext_oa",
-      "genes_or_pathways": ["GLI3"],
+      "genes_or_pathways": [
+        "GLI3"
+      ],
       "applies_to_trait": "life_cycle_reversion"
     },
     {
@@ -448,7 +492,10 @@ flowchart LR
       "doi_or_url": "https://doi.org/10.1016/j.cell.2026.10.048",
       "verbatim_quote": "Using chemical genetics, we found that ROT is directly triggered by the inhibition of the RAS pathway, particularly the PI3K/AKT axis, which connects it to conserved signal transduction mechanisms.",
       "quote_location": "abstract",
-      "genes_or_pathways": ["RAS", "PI3K/AKT"],
+      "genes_or_pathways": [
+        "RAS",
+        "PI3K/AKT"
+      ],
       "applies_to_trait": "life_cycle_reversion"
     },
     {
@@ -472,7 +519,13 @@ flowchart LR
       "convergent_ott": 111442,
       "recommended_strategy_zh": "[推测] 将机械损伤、饥饿、温盐波动与氯化铯处理做成定量剂量曲线，严格区分并统计逆转、停滞与死亡分解三种结局。",
       "bottleneck_zh": "克隆保种与隐存种鉴定难度大；遗传操作工具尚未建立。",
-      "depends_on_source_ids": ["S1", "S2", "S3", "S4", "S5"],
+      "depends_on_source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
       "speculation": true
     },
     {
@@ -483,7 +536,12 @@ flowchart LR
       "convergent_ott": 161877,
       "recommended_strategy_zh": "[推测] 升级参考基因组至染色体级，并结合囊期时间序列单细胞/单核转录组绘制细胞命运重编程图谱。",
       "bottleneck_zh": "现有组装仍为 Contig 级；T. rubra 阴性界定仍有学术争议 [待确认]。",
-      "depends_on_source_ids": ["S2", "S3", "S4", "S8"],
+      "depends_on_source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S8"
+      ],
       "speculation": true
     },
     {
@@ -494,7 +552,11 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 在同一实验室、统一分子鉴定与同一诱导方案下横向比较同属多个物种的逆转率，再决定是否开展群体遗传解析。",
       "bottleneck_zh": "同属隐存种在形态上极易混淆。",
-      "depends_on_source_ids": ["S1", "S2", "S6"],
+      "depends_on_source_ids": [
+        "S1",
+        "S2",
+        "S6"
+      ],
       "speculation": true
     },
     {
@@ -505,7 +567,9 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 先完成 T. lata 的生活史与逆转诱导生理测定，明确其表型归属后再决定是否投入基因组测序。",
       "bottleneck_zh": "T. lata 逆转能力 [待确认]，且目前在 NCBI 尚无基因组。",
-      "depends_on_source_ids": ["S14"],
+      "depends_on_source_ids": [
+        "S14"
+      ],
       "speculation": true
     },
     {
@@ -516,7 +580,14 @@ flowchart LR
       "convergent_ott": 111442,
       "recommended_strategy_zh": "[推测] 聚焦 DNA 修复、转座子沉默与干细胞维持通路开展跨科比较基因组分析，检验同源基因是否服务于相同机制。",
       "bottleneck_zh": "水螅已具备完整基因组，而灯塔水母目前仍停留在 Contig 级。",
-      "depends_on_source_ids": ["S3", "S4", "S16", "S17", "S8", "S18"],
+      "depends_on_source_ids": [
+        "S3",
+        "S4",
+        "S16",
+        "S17",
+        "S8",
+        "S18"
+      ],
       "speculation": true
     },
     {
@@ -527,7 +598,12 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 优先把人工海水培养、分子条形码质控与可重复逆转诱导整理成标准流程，再逐步拓展杂交与基因编辑。",
       "bottleneck_zh": "开放遗传工具尚未建立；2026 Cell 论文全文未开放 [待确认]。",
-      "depends_on_source_ids": ["S1", "S3", "S19", "S20"],
+      "depends_on_source_ids": [
+        "S1",
+        "S3",
+        "S19",
+        "S20"
+      ],
       "speculation": true
     },
     {
@@ -538,11 +614,18 @@ flowchart LR
       "convergent_ott": null,
       "recommended_strategy_zh": "[推测] 开展个体级时序追踪，将尚未逆转、停滞与死亡分解严格分流记录并比较早期转录响应。",
       "bottleneck_zh": "自然种群中的捕食与死亡率仍 [待确认]。",
-      "depends_on_source_ids": ["S5", "S6"],
+      "depends_on_source_ids": [
+        "S5",
+        "S6"
+      ],
       "speculation": true
     }
   ],
-  "problem_tags": ["regeneration", "longevity", "dormancy"],
+  "problem_tags": [
+    "regeneration",
+    "longevity",
+    "dormancy"
+  ],
   "sources": [
     {
       "source_id": "S1",
@@ -552,7 +635,13 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Only two hydromedusan species, Turritopsis dohrnii and T. sp., have exhibited experimental multiple-repeat life cycle reversion in the laboratory, which can be artificially induced by various means such as incubation with CsCl, heat shock, and mechanical damage with needles.",
-      "used_for": ["extreme_traits[3]", "genome_profile", "experimental_tractability", "solved_mechanisms[0]", "documentary_story"]
+      "used_for": [
+        "extreme_traits[3]",
+        "genome_profile",
+        "experimental_tractability",
+        "solved_mechanisms[0]",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S2",
@@ -562,7 +651,13 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Here, we report the genome assembly of T. dohrnii and its congeneric species Turritopsis rubra, incapable of rejuvenating at mature stages.",
-      "used_for": ["close_negative_controls[0]", "solved_mechanisms[1]", "solved_mechanisms[2]", "solved_mechanisms[3]", "documentary_story"]
+      "used_for": [
+        "close_negative_controls[0]",
+        "solved_mechanisms[1]",
+        "solved_mechanisms[2]",
+        "solved_mechanisms[3]",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S3",
@@ -572,7 +667,12 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "whose medusae respond to damage or senescence by metamorphosing into a juvenile stage (the polyp), briefly passing through an intermediate and uncharacterized stage (the cyst), where cellular transdifferentiation occurs.",
-      "used_for": ["life_history.migration_or_dormancy", "experimental_tractability", "solved_mechanisms[4]", "documentary_story"]
+      "used_for": [
+        "life_history.migration_or_dormancy",
+        "experimental_tractability",
+        "solved_mechanisms[4]",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S4",
@@ -582,7 +682,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Medusae of Turritopsis dohrnii undergo reverse development in response to physical damage, adverse environmental conditions, or aging.",
-      "used_for": ["life_history.reproduction", "anatomy_physiology", "documentary_story"]
+      "used_for": [
+        "life_history.reproduction",
+        "anatomy_physiology",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S5",
@@ -592,7 +696,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The assertion that T. rubra is incapable of postreproductive regeneration is incorrect.",
-      "used_for": ["close_negative_controls[0].difference_zh", "documentary_story", "anatomy_physiology.cost_zh"]
+      "used_for": [
+        "close_negative_controls[0].difference_zh",
+        "documentary_story",
+        "anatomy_physiology.cost_zh"
+      ]
     },
     {
       "source_id": "S6",
@@ -602,7 +710,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Results of ontogeny reversal trial in 53 T. rubra medusae induced by mechanical damage: None of them reverted and 74% degenerated by day 50 of the experiment (Top).",
-      "used_for": ["close_negative_controls[0].trait_absent_zh", "open_genetic_puzzles.p7"]
+      "used_for": [
+        "close_negative_controls[0].trait_absent_zh",
+        "open_genetic_puzzles.p7"
+      ]
     },
     {
       "source_id": "S7",
@@ -612,7 +723,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "The authors note that to further facilitate the comparison of molecular characteristics of both Turritopsis species, the authors have added information about species identification in a file called “Species ID” that was uploaded to the folder https://github.com/vqf/turritopsis.",
-      "used_for": ["pending_notes"]
+      "used_for": [
+        "pending_notes"
+      ]
     },
     {
       "source_id": "S8",
@@ -622,7 +735,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"accession\":\"GCA_027922465.2\" ；\"assembly_level\":\"Contig\" ；\"refseq_category\":\"reference genome\" ；\"total_sequence_length\":\"435923997\"",
-      "used_for": ["genome_profile.assembly_accession", "genome_profile.assembly_level", "genome_profile.genome_size"]
+      "used_for": [
+        "genome_profile.assembly_accession",
+        "genome_profile.assembly_level",
+        "genome_profile.genome_size"
+      ]
     },
     {
       "source_id": "S9",
@@ -632,7 +749,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"tax_id\":308579,\"organism_name\":\"Turritopsis dohrnii\"",
-      "used_for": ["ncbi_taxid"]
+      "used_for": [
+        "ncbi_taxid"
+      ]
     },
     {
       "source_id": "S10",
@@ -642,7 +761,11 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "Turritopsis dohrnii",
-      "used_for": ["oz_ott", "oz_name", "earth_context"]
+      "used_for": [
+        "oz_ott",
+        "oz_name",
+        "earth_context"
+      ]
     },
     {
       "source_id": "S11",
@@ -652,7 +775,12 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"family\":\"Oceaniidae\"",
-      "used_for": ["habitat_biome", "synonyms", "earth_context", "anatomy_physiology"]
+      "used_for": [
+        "habitat_biome",
+        "synonyms",
+        "earth_context",
+        "anatomy_physiology"
+      ]
     },
     {
       "source_id": "S12",
@@ -662,7 +790,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"scientificName\":\"Turritopsis dohrnii\"",
-      "used_for": ["sci_name", "habitat_biome"]
+      "used_for": [
+        "sci_name",
+        "habitat_biome"
+      ]
     },
     {
       "source_id": "S13",
@@ -672,7 +803,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"vernacularName\":\"Immortal Jellyfish\"",
-      "used_for": ["common_en"]
+      "used_for": [
+        "common_en"
+      ]
     },
     {
       "source_id": "S14",
@@ -682,7 +815,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "our molecular phylogenetic analysis using 13 PCGs within hydrozoans showed that T. lata was the closest to Turritopsis dohrnii.",
-      "used_for": ["open_genetic_puzzles.p4"]
+      "used_for": [
+        "open_genetic_puzzles.p4"
+      ]
     },
     {
       "source_id": "S15",
@@ -692,7 +827,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "whose sexually mature medusa can return to the polyp stage through an intermediate cyst stage multiple times in the same animal, without any noticeable limits",
-      "used_for": ["extreme_traits[2]", "anatomy_physiology.physiology_zh"]
+      "used_for": [
+        "extreme_traits[2]",
+        "anatomy_physiology.physiology_zh"
+      ]
     },
     {
       "source_id": "S16",
@@ -702,7 +840,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "It is well established that Hydra polyps exhibit continuous tissue dynamics: cells proliferate intensively in the mid-body (Campbell, 1967), migrate toward the periphery (tentacles and foot), differentiate into various cell types, and are eventually shed at the extremities (Holstein and Hobmayer, 1991).",
-      "used_for": ["distant_convergent_peers[0]", "documentary_story"]
+      "used_for": [
+        "distant_convergent_peers[0]",
+        "documentary_story"
+      ]
     },
     {
       "source_id": "S17",
@@ -712,7 +853,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Today, Hydra is an important model for studies of axial patterning3, stem cell biology4 and regeneration5.",
-      "used_for": ["distant_convergent_peers[0].mechanism_note_zh"]
+      "used_for": [
+        "distant_convergent_peers[0].mechanism_note_zh"
+      ]
     },
     {
       "source_id": "S18",
@@ -722,7 +865,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"accession\":\"GCF_037890685.1\"",
-      "used_for": ["genome_profile sequencing_note comparative"]
+      "used_for": [
+        "genome_profile sequencing_note comparative"
+      ]
     },
     {
       "source_id": "S19",
@@ -732,7 +877,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"accession\":\"GCA_039566895.2\"",
-      "used_for": ["close_negative_controls[0].difference_zh"]
+      "used_for": [
+        "close_negative_controls[0].difference_zh"
+      ]
     },
     {
       "source_id": "S20",
@@ -742,7 +889,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "Using chemical genetics, we found that ROT is directly triggered by the inhibition of the RAS pathway, particularly the PI3K/AKT axis, which connects it to conserved signal transduction mechanisms.",
-      "used_for": ["solved_mechanisms[5]", "experimental_tractability.genetic_tools"]
+      "used_for": [
+        "solved_mechanisms[5]",
+        "experimental_tractability.genetic_tools"
+      ]
     },
     {
       "source_id": "S21",
@@ -752,7 +902,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "does not possess this capability, suggesting distinct life cycle characteristics.",
-      "used_for": ["close_negative_controls[1]"]
+      "used_for": [
+        "close_negative_controls[1]"
+      ]
     },
     {
       "source_id": "S22",
@@ -762,7 +914,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Here, we demonstrate that the ctenophore Mnemiopsis leidyi is capable of reversal from mature lobate to early cydippid when fed following a period of stress.",
-      "used_for": ["distant_convergent_peers[1]"]
+      "used_for": [
+        "distant_convergent_peers[1]"
+      ]
     },
     {
       "source_id": "S23",
@@ -772,7 +926,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "For the first time, we show here that exposure to cesium chloride (CsCl), an inducer of larval metamorphosis, may also induce RD, highlighting similarities and differences between these two master ontogenetic processes in cnidarians.",
-      "used_for": ["anatomy_physiology.physiology_zh"]
+      "used_for": [
+        "anatomy_physiology.physiology_zh"
+      ]
     },
     {
       "source_id": "S24",
@@ -782,7 +938,10 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"id\": \"cambrian\"",
-      "used_for": ["earth_periods", "earth_context"]
+      "used_for": [
+        "earth_periods",
+        "earth_context"
+      ]
     },
     {
       "source_id": "S25",
@@ -792,7 +951,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "fulltext_oa",
       "verbatim_quote": "Turritopsis dohrnii, when stressed or damaged, reverts from a medusa to a polyp stage through cell transdifferentiation and changes in expression of genes associated with aging, development, tissue differentiation, transposable elements (TEs), and undescribed functions (Matsumoto et al. 2019).",
-      "used_for": ["experimental_tractability.genetic_tools"]
+      "used_for": [
+        "experimental_tractability.genetic_tools"
+      ]
     },
     {
       "source_id": "S26",
@@ -802,7 +963,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "database_field",
       "verbatim_quote": "\"family\":\"Hydridae\"",
-      "used_for": ["distant_convergent_peers[0].independence_zh"]
+      "used_for": [
+        "distant_convergent_peers[0].independence_zh"
+      ]
     },
     {
       "source_id": "S27",
@@ -812,7 +975,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "The total length of the draft genome sequence of T. dohrnii was 435.9 Mb (N50 length 747.2 kb).",
-      "used_for": ["genome_profile"]
+      "used_for": [
+        "genome_profile"
+      ]
     },
     {
       "source_id": "S28",
@@ -822,7 +987,9 @@ flowchart LR
       "accessed_on": "2026-12-19",
       "read_scope": "abstract",
       "verbatim_quote": "is the only metazoan able to rejuvenate repeatedly after its medusae reproduce, hinting at biological immortality and challenging our understanding of aging.",
-      "used_for": ["solved_mechanisms context"]
+      "used_for": [
+        "solved_mechanisms context"
+      ]
     }
   ],
   "pending_notes": [

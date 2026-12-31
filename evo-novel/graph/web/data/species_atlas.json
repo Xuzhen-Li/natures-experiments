@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T18:06:53Z",
+  "generated_at": "2026-12-31T18:19:13Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 108,
   "species": [
@@ -654,7 +654,7 @@
         "quaternary"
       ],
       "habitat_biome": "namib_desert",
-      "iucn_status": null,
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-19",
       "authors": [
         "R2b"
@@ -1371,7 +1371,7 @@
       "pending_notes": [
         "世代时间 [待确认]",
         "个体倍性与细胞学染色体计数 [待确认]",
-        "IUCN 受威胁等级与 CITES 附录级别 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275521/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
         "叶片是否能直接吸收海雾水分 [待确认]",
         "单株球果与种子产量级 [待确认]",
         "CAM 与 C3 光合路径文献争议尚无定论",
@@ -1418,7 +1418,7 @@
         "cambrian"
       ],
       "habitat_biome": "marine",
-      "iucn_status": null,
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-19",
       "authors": [
         "R2c"
@@ -3606,7 +3606,7 @@
         "quaternary"
       ],
       "habitat_biome": "南极南大洋零下低温、高溶解氧深寒海水",
-      "iucn_status": "[待确认]",
+      "iucn_status": "VU",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -3860,7 +3860,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 红色名录受威胁等级 [待确认]",
+        "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。",
         "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
         "南极鳄冰鱼种级精确起源年代与 CITES 附录等级 [待确认]"
       ],
@@ -3904,7 +3904,7 @@
         "cretaceous"
       ],
       "habitat_biome": "深海热液喷口高压、无光、富硫化氢极端化能生态系",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -4170,7 +4170,7 @@
       "pending_notes": [
         "NCBI Datasets v2 Genome 接口在 TaxID 6426 下暂无注册组装号，宿主草图精确长度、染色体数与倍性 [待确认]",
         "自然最大寿命、生长速率与平均世代时间实测值 [待确认]",
-        "IUCN 红色名录等级、CITES 附录状态与种级精确起源年代 [待确认]"
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329590/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。"
       ],
       "source_file": "species/Animalia/Annelida/Polychaeta/Sabellida/Siboglinidae/Riftia/Riftia_pachyptila/README.md",
       "taxonomy_path": [
@@ -4212,7 +4212,7 @@
         "cretaceous"
       ],
       "habitat_biome": "南亚至东南亚热带与亚热带山地森林（专性内寄生于葡萄科崖爬藤属藤本）",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -4485,7 +4485,7 @@
       "pending_notes": [
         "核基因组染色体数目与倍性 [待确认]",
         "寄主体内潜伏年限、最大寿命与平均世代时间实测值 [待确认]",
-        "传粉生态定量参数、IUCN 受威胁等级、CITES 附录级别与种级精确起源年代 [待确认]"
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7279689/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Rafflesiaceae/Sapria/Sapria_himalayana/README.md",
       "taxonomy_path": [
@@ -4526,7 +4526,7 @@
         "paleogene"
       ],
       "habitat_biome": "温带阔叶林与混交林下腐殖土（外生菌根真菌）",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -4761,7 +4761,7 @@
       ],
       "pending_notes": [
         "地下菌丝体自然最大寿命与世代周期实测值 [待确认]",
-        "IUCN 红色名录等级与 CITES 附录状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 CITES 附录级别 [待确认]。",
         "剧毒鹅膏组（section Phalloidae）精确起源年代 [待确认]"
       ],
       "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md",
@@ -5383,7 +5383,7 @@
         "paleogene"
       ],
       "habitat_biome": "北美大西洋沿岸浅海潮间带盐沼（与黄藻 Vaucheria litorea 共存）",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -5599,7 +5599,7 @@
       ],
       "pending_notes": [
         "核基因组染色体数目与倍性 [待确认]",
-        "IUCN 红色名录状态、CITES 附录级别与种级精确起源年代 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192082/iucnRedListCategory）。 CITES 附录级别 [待确认]；物种精确起源年代 [待确认]。",
         "成体样本中偶见藻类核基因片段是否源自染色体外暂留 DNA [待确认]"
       ],
       "source_file": "species/Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md",
@@ -5953,7 +5953,7 @@
         "paleogene"
       ],
       "habitat_biome": "温带至热带开花植物群落（全球广泛分布及驯养）",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -6238,7 +6238,7 @@
         }
       ],
       "pending_notes": [
-        "西方蜜蜂 IUCN 红色名录正式评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。",
         "蜂王与夏季/冬季工蜂精确平均寿命对比实测值及世代周期 [待确认]",
         "蜜蜂科与 csd 系统精确起源地质年代 [待确认]"
       ],
@@ -6281,7 +6281,7 @@
         "cambrian"
       ],
       "habitat_biome": "干湿剧烈交替的陆生苔藓与地衣微水膜",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-21",
       "authors": [
         "main-assistant"
@@ -6545,7 +6545,7 @@
         }
       ],
       "pending_notes": [
-        "横纲水熊虫 IUCN 评估状态、活跃态寿命与室内世代周期精确值 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 寿命精确统计 [待确认]。",
         "染色体级参考组装与单倍染色体数目 [待确认]",
         "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
       ],
@@ -7206,7 +7206,7 @@
         "neogene"
       ],
       "habitat_biome": "欧洲、西亚与北非温带林缘、灌丛与开阔坡地",
-      "iucn_status": null,
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-22",
       "authors": [
         "main-assistant"
@@ -7483,7 +7483,7 @@
       ],
       "pending_notes": [
         "狗蔷薇野生灌木自然最大寿命与实生苗首次开花精确世代时间 [待确认]",
-        "狗蔷薇在全球 IUCN 红色名录中的正式受威胁等级（本地 oz.sqlite 无记录）[待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3002461/iucnRedListCategory）。",
         "犬蔷薇组五倍体不对称减数分裂系统的精确分子钟起源年代 [待确认]"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Rosales/Rosaceae/Rosa/Rosa_canina/README.md",
@@ -7855,7 +7855,7 @@
         "quaternary"
       ],
       "habitat_biome": "[待确认] 本轮真源笔记未给出佛罗里达文昌鱼精确栖息地描述；本地 OneZoom 俗名 Florida lancelet。",
-      "iucn_status": null,
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-23",
       "authors": [
         "grok-4.7-high"
@@ -8160,7 +8160,7 @@
         }
       ],
       "pending_notes": [
-        "佛罗里达文昌鱼 IUCN 正式评估（本地 oz.sqlite 无记录）[待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5227670/iucnRedListCategory）。",
         "本种自然寿命、世代时间与精确栖息地定量描述 [待确认]",
         "文昌鱼是否存在可称为类树突抗原呈递细胞的专职 APC [待确认]",
         "2016/2019 ProtoRAG 功能实验主材料为 B. belcheri，不得写成只在 B. floridae 活体完成",
@@ -11196,7 +11196,7 @@
         "quaternary"
       ],
       "habitat_biome": "加州近海水下；本轮配图拍摄于 Ventura 与 Monterey。精确分布定量 [待确认]。",
-      "iucn_status": null,
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-23",
       "authors": [
         "grok-4.7-high"
@@ -13122,7 +13122,7 @@
         "quaternary"
       ],
       "habitat_biome": "南美骆驼科家养种；精确海拔与分布定量 [待确认]。本轮配图为草地全身与头部近景。",
-      "iucn_status": "本地库无记录",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-23",
       "authors": [
         "grok-4.7-high"
@@ -13942,7 +13942,7 @@
         "quaternary"
       ],
       "habitat_biome": "蚤状溞",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -14156,7 +14156,7 @@
         "quaternary"
       ],
       "habitat_biome": "与人类居住环境相关的小型双翅目昆虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -14335,7 +14335,7 @@
         }
       ],
       "pending_notes": [
-        "黑腹果蝇没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5073713/iucnRedListCategory）。",
         "2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -14376,7 +14376,7 @@
         "quaternary"
       ],
       "habitat_biome": "大西洋沿岸海域",
-      "iucn_status": "[待确认]",
+      "iucn_status": "VU",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -14539,7 +14539,7 @@
       "pending_notes": [
         "2016 年论文的基因组总长本轮未核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。",
-        "IUCN 等级本轮未核对，记为 `[待确认]`。"
+        "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。"
       ],
       "source_file": "species/Animalia/Arthropoda/Merostomata/Xiphosurida/Limulidae/Limulus/Limulus_polyphemus/README.md",
       "taxonomy_path": [
@@ -14578,7 +14578,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋群体苔藓动物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -14789,7 +14789,7 @@
         "quaternary"
       ],
       "habitat_biome": "非洲季节性水体中的一年生鱼类",
-      "iucn_status": "[待确认]",
+      "iucn_status": "LC",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -14998,7 +14998,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水有尾两栖动物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "CR",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -15168,7 +15168,7 @@
         }
       ],
       "pending_notes": [
-        "墨西哥钝口螈 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。",
         "两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -15209,7 +15209,7 @@
         "quaternary"
       ],
       "habitat_biome": "海水中固着生活的海鞘",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -15382,7 +15382,7 @@
         }
       ],
       "pending_notes": [
-        "玻璃海鞘 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。",
         "文献中 Ciona intestinalis 与 Ciona robusta 的对应关系本轮未逐篇核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -15423,7 +15423,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋群体海鞘",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -15634,7 +15634,7 @@
         "quaternary"
       ],
       "habitat_biome": "西印度洋深水",
-      "iucn_status": "[待确认]",
+      "iucn_status": "CR",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -15801,7 +15801,7 @@
         }
       ],
       "pending_notes": [
-        "西印度洋矛尾鱼 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。",
         "2013 年论文的基因组总长本轮未核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -15842,7 +15842,7 @@
         "quaternary"
       ],
       "habitat_biome": "海水中的海葵",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -16009,7 +16009,7 @@
         }
       ],
       "pending_notes": [
-        "透明艾普塔海葵 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。",
         "OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -16050,7 +16050,7 @@
         "quaternary"
       ],
       "habitat_biome": "河口和沿岸咸淡水环境中的海葵",
-      "iucn_status": "[待确认]",
+      "iucn_status": "VU",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -16223,7 +16223,7 @@
         }
       ],
       "pending_notes": [
-        "星状海葵 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2255972/iucnRedListCategory），IUCN 类群编号 14500。",
         "2007 年基因组草图的总长本轮未从正文核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -16264,7 +16264,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋群体刺胞动物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -16473,7 +16473,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -16644,7 +16644,7 @@
       ],
       "pending_notes": [
         "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
-        "普通水螅 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。",
         "参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -16686,7 +16686,7 @@
         "ediacaran"
       ],
       "habitat_biome": "海洋栉水母",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -16877,7 +16877,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501248/iucnRedListCategory）。",
         "两个数字都保留：NCBI 组装长度为 208,176,570 bp，2025 年论文写作 247.97 Mb。两者都注明各自来源，不互相替换。",
         "物种本身精确起源年代 [待确认]"
       ],
@@ -16918,7 +16918,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋",
-      "iucn_status": "[待确认]",
+      "iucn_status": "LC",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -17086,7 +17086,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。",
         "原图较小，960 像素缩略图由原图放大",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
       ],
@@ -17127,7 +17127,7 @@
         "quaternary"
       ],
       "habitat_biome": "海参",
-      "iucn_status": "[待确认]",
+      "iucn_status": "EN",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -17337,7 +17337,7 @@
         "quaternary"
       ],
       "habitat_biome": "潮间带双壳类",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -17545,7 +17545,7 @@
         "quaternary"
       ],
       "habitat_biome": "夏威夷沿岸海水",
-      "iucn_status": "[待确认]",
+      "iucn_status": "DD",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -17712,7 +17712,7 @@
         }
       ],
       "pending_notes": [
-        "夏威夷短尾乌贼 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "数据缺乏（Data Deficient）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2289092/iucnRedListCategory），IUCN 类群编号 162598。",
         "物种精确起源年代 `[待确认]`。"
       ],
       "source_file": "species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiolidae/Euprymna/Euprymna_scolopes/README.md",
@@ -17752,7 +17752,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋腹足类",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -17960,7 +17960,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水",
-      "iucn_status": "[待确认]",
+      "iucn_status": "LC",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -18128,7 +18128,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。",
         "原图较小，960 像素缩略图由原图放大"
       ],
       "source_file": "species/Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md",
@@ -18168,7 +18168,7 @@
         "quaternary"
       ],
       "habitat_biome": "自由生活线虫，实验室培养",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -18384,7 +18384,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。",
         "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
         "寿命数值 [待确认]",
         "物种本身精确起源年代 [待确认]"
@@ -18426,7 +18426,7 @@
         "quaternary"
       ],
       "habitat_biome": "丝盘虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -18647,7 +18647,7 @@
         "quaternary"
       ],
       "habitat_biome": "东亚淡水环境中的自由生活涡虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -18924,7 +18924,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5892108/iucnRedListCategory）。",
         "三套基因组组装的对应关系未逐项比较 [待确认]",
         "再生能力精确起源年代 [待确认]",
         "对照物种中文译名 [待确认]"
@@ -18967,7 +18967,7 @@
         "ediacaran"
       ],
       "habitat_biome": "大堡礁海洋寻常海绵",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -19154,7 +19154,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2245332/iucnRedListCategory）。",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "遗传操作工具 [待确认]",
         "物种本身精确起源年代 [待确认]"
@@ -19196,7 +19196,7 @@
         "quaternary"
       ],
       "habitat_biome": "游荡旋轮虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -19413,7 +19413,7 @@
         "quaternary"
       ],
       "habitat_biome": "接近或达到饱和的盐水，包括盐湖、盐场和盐渍环境",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -19671,7 +19671,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7357253/iucnRedListCategory）。",
         "NRC-1 与 91-R6 基因组差异未逐项比较 [待确认]",
         "细菌视紫红质精确起源年代 [待确认]",
         "Halobacterium halobium 命名史细节 [待确认]"
@@ -19713,7 +19713,7 @@
         "quaternary"
       ],
       "habitat_biome": "超嗜热古菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -19921,7 +19921,7 @@
         "quaternary"
       ],
       "habitat_biome": "陆地硫磺温泉，高温强酸",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -20088,7 +20088,7 @@
         }
       ],
       "pending_notes": [
-        "嗜酸热硫化叶菌 IUCN 等级不适用或未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000053/iucnRedListCategory）。",
         "主图许可为 CC BY-SA 3.0，不是 CC BY。",
         "本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
@@ -20130,7 +20130,7 @@
         "quaternary"
       ],
       "habitat_biome": "土壤中的丝状细菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -20341,7 +20341,7 @@
         "quaternary"
       ],
       "habitat_biome": "原绿球藻",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -20566,7 +20566,7 @@
         "quaternary"
       ],
       "habitat_biome": "耐辐射、耐干燥的细菌；模式菌株在实验室培养",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -20848,7 +20848,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9797722/iucnRedListCategory）。",
         "两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 GCF_020546685.1 总长 3,279,598 bp。两者都注明各自来源，不互相替换。",
         "精确起源年代 [待确认]",
         "基因组工程方法学文献未逐篇核对 [待确认]"
@@ -20890,7 +20890,7 @@
         "quaternary"
       ],
       "habitat_biome": "土壤细菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -21098,7 +21098,7 @@
         "quaternary"
       ],
       "habitat_biome": "土壤中的社会性细菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -21265,7 +21265,7 @@
         }
       ],
       "pending_notes": [
-        "黄色粘球菌 IUCN 等级不适用或未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/134279235/iucnRedListCategory）。",
         "OneZoom 物种节点没有 ozid，定位使用菌株 DK 1622。",
         "GBIF 物种匹配曾返回属级记录，物种级记录另见 usageKey 134279235。",
         "物种精确起源年代 `[待确认]`。"
@@ -21307,7 +21307,7 @@
         "quaternary"
       ],
       "habitat_biome": "人和动物肠道，以及实验室培养",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -21480,7 +21480,7 @@
         }
       ],
       "pending_notes": [
-        "大肠杆菌 IUCN 等级不适用，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/232209463/iucnRedListCategory）。",
         "GBIF 有一条记录将本种标为 DOUBTFUL。",
         "OneZoom 物种节点没有 ozid，定位使用菌株 W3110。",
         "1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。",
@@ -21523,7 +21523,7 @@
         "quaternary"
       ],
       "habitat_biome": "海水，以及夏威夷短尾乌贼的发光器",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -21690,7 +21690,7 @@
         }
       ],
       "pending_notes": [
-        "费氏弧菌 IUCN 等级不适用，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。",
         "ES114 基因组论文本轮未核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -21732,7 +21732,7 @@
         "cretaceous"
       ],
       "habitat_biome": "有壳的丝状伪足变形虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -21932,7 +21932,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425552/iucnRedListCategory）。",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "宿主核基因组是否已有公开组装 [待确认]",
         "GBIF 未给出纲和目",
@@ -21975,7 +21975,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水中自由生活的纤毛虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -22243,7 +22243,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10229378/iucnRedListCategory）。",
         "大核染色体精确数目 [待确认]",
         "核二态性精确起源年代 [待确认]"
       ],
@@ -22284,7 +22284,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋浮游植物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -22451,7 +22451,7 @@
         }
       ],
       "pending_notes": [
-        "赫氏颗石藻 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5423960/iucnRedListCategory）。",
         "本轮没有找到合适的 CC BY 机制配图，颗石形成过程的示意图留给后续示意图任务。",
         "2013 年论文在 Europe PMC 的许可记录为 cc by-nc-sa，因此没有转载该文插图。",
         "物种精确起源年代 `[待确认]`。"
@@ -22493,7 +22493,7 @@
         "quaternary"
       ],
       "habitat_biome": "人类红细胞和按蚊之间的寄生生活",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -22666,7 +22666,7 @@
         }
       ],
       "pending_notes": [
-        "恶性疟原虫没有 IUCN 评估的核对结果，状态记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。",
         "顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -22707,7 +22707,7 @@
         "quaternary"
       ],
       "habitat_biome": "顶复门寄生虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -22913,7 +22913,7 @@
         "quaternary"
       ],
       "habitat_biome": "海洋硅藻，实验室培养株 CCMP1335 用于参考基因组",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -23125,7 +23125,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
         "两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 记录 23 条染色体。两者都注明各自来源，不互相替换。",
         "物种本身精确起源年代 [待确认]"
@@ -23167,7 +23167,7 @@
         "quaternary"
       ],
       "habitat_biome": "岩岸海域的丝状褐藻",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -23376,7 +23376,7 @@
         "quaternary"
       ],
       "habitat_biome": "丝状真菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -23584,7 +23584,7 @@
         "quaternary"
       ],
       "habitat_biome": "酵母，实验室培养和发酵",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -23781,7 +23781,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。",
         "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
         "全基因组加倍的具体年代 [待确认]",
         "物种本身精确起源年代 [待确认]"
@@ -23823,7 +23823,7 @@
         "quaternary"
       ],
       "habitat_biome": "裂殖酵母",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -24034,7 +24034,7 @@
         "quaternary"
       ],
       "habitat_biome": "粪生子囊菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -24211,7 +24211,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5254074/iucnRedListCategory）。",
         "原图较小，960 像素缩略图由原图放大",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
       ],
@@ -24252,7 +24252,7 @@
         "quaternary"
       ],
       "habitat_biome": "布拉克须霉",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -24470,7 +24470,7 @@
         "quaternary"
       ],
       "habitat_biome": "陆生角苔",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -24675,7 +24675,7 @@
         "devonian"
       ],
       "habitat_biome": "陆生苔藓，实验室中以配子体培养",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -24946,7 +24946,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。",
         "两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 GCF_059467195.1 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。",
         "物种本身精确起源年代 [待确认]",
         "OneZoom 仍使用异名 Physcomitrella patens"
@@ -24988,7 +24988,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水轮藻",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -25196,7 +25196,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水和陆地表面",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -25367,7 +25367,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
       ],
       "source_file": "species/Plantae/Charophyta/Klebsormidiophyceae/Klebsormidiales/Klebsormidiaceae/Klebsormidium/Klebsormidium_nitens/README.md",
@@ -25407,7 +25407,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水单细胞绿藻，实验室培养",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -25593,7 +25593,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。",
         "两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。",
         "物种本身精确起源年代 [待确认]",
         "眼点趋光通路 [待确认]"
@@ -25635,7 +25635,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水中的多细胞绿藻",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -25808,7 +25808,7 @@
         }
       ],
       "pending_notes": [
-        "团藻 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
         "参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。",
         "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
@@ -25851,7 +25851,7 @@
         "devonian"
       ],
       "habitat_biome": "陆生苔类，实验室培养",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -26061,7 +26061,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2688570/iucnRedListCategory）。",
         "两套记录都保留：2017 年基因组论文的组装，与 NCBI GCA_037833965.1（总长 241,484,302 bp）不是同一套组装。本页不把它们合成一个数字。",
         "物种本身精确起源年代 [待确认]",
         "油体机制本页未展开 [待确认]"
@@ -26103,7 +26103,7 @@
         "quaternary"
       ],
       "habitat_biome": "温泉红藻",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -26318,7 +26318,7 @@
         "quaternary"
       ],
       "habitat_biome": "银杏",
-      "iucn_status": "[待确认]",
+      "iucn_status": "EN",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -26535,7 +26535,7 @@
         "quaternary"
       ],
       "habitat_biome": "栽培的禾本科作物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -26749,7 +26749,7 @@
         "quaternary"
       ],
       "habitat_biome": "陆生石松类植物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -26919,7 +26919,7 @@
         }
       ],
       "pending_notes": [
-        "江南卷柏 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5836522/iucnRedListCategory）。",
         "2011 年论文的基因组总长本轮未核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -26960,7 +26960,7 @@
         "quaternary"
       ],
       "habitat_biome": "陆地草本",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -27131,7 +27131,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。",
         "寿命和世代时间 [待确认]"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md",
@@ -27171,7 +27171,7 @@
         "quaternary"
       ],
       "habitat_biome": "温带小型开花植物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -27350,7 +27350,7 @@
         }
       ],
       "pending_notes": [
-        "拟南芥没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。",
         "两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -27391,7 +27391,7 @@
         "quaternary"
       ],
       "habitat_biome": "地中海地区的豆科草本",
-      "iucn_status": "[待确认]",
+      "iucn_status": "LC",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -27558,7 +27558,7 @@
         }
       ],
       "pending_notes": [
-        "蒺藜苜蓿 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2965280/iucnRedListCategory），IUCN 类群编号 176489。",
         "2011 年草图的基因组总长本轮未从正文核对，标 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -27599,7 +27599,7 @@
         "quaternary"
       ],
       "habitat_biome": "陆地开花植物",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -27776,7 +27776,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3169830/iucnRedListCategory）。",
         "寿命和世代时间 [待确认]"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Gentianales/Apocynaceae/Catharanthus/Catharanthus_roseus/README.md",
@@ -27816,7 +27816,7 @@
         "quaternary"
       ],
       "habitat_biome": "陆地藤本",
-      "iucn_status": "[待确认]",
+      "iucn_status": "LC",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -27990,7 +27990,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。",
         "2007 年基因组论文的长度本页未摘录 [待确认]"
       ],
       "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md",
@@ -28030,7 +28030,7 @@
         "quaternary"
       ],
       "habitat_biome": "松科针叶树",
-      "iucn_status": "[待确认]",
+      "iucn_status": "LC",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -28232,7 +28232,7 @@
         "quaternary"
       ],
       "habitat_biome": "淡水水面漂浮的蕨类",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -28393,7 +28393,7 @@
         }
       ],
       "pending_notes": [
-        "细叶满江红 IUCN 等级本轮未核对，记为 `[待确认]`。",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。",
         "NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。",
         "物种精确起源年代 `[待确认]`。"
       ],
@@ -28434,7 +28434,7 @@
         "quaternary"
       ],
       "habitat_biome": "肠道寄生阿米巴",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -28641,7 +28641,7 @@
         "quaternary"
       ],
       "habitat_biome": "玫瑰领鞭毛虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -28871,7 +28871,7 @@
         "quaternary"
       ],
       "habitat_biome": "单细胞",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -29035,7 +29035,7 @@
       ],
       "pending_notes": [
         "物种精确起源年代 [待确认]",
-        "IUCN 等级 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。",
         "原图较小，960 像素缩略图由原图放大",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
       ],
@@ -29076,7 +29076,7 @@
         "quaternary"
       ],
       "habitat_biome": "布氏锥虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -29285,7 +29285,7 @@
         "quaternary"
       ],
       "habitat_biome": "肠道寄生原虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"
@@ -29493,7 +29493,7 @@
         "quaternary"
       ],
       "habitat_biome": "土壤和落叶层中的社会性变形虫",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2026-12-31",
       "authors": [
         "Xuzhen Li"
@@ -29755,7 +29755,7 @@
         }
       ],
       "pending_notes": [
-        "IUCN 评估状态 [待确认]",
+        "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3212434/iucnRedListCategory）。",
         "两个数字都保留：2005 年论文预测蛋白约 12,500 个，NCBI 注释为 13,961 个基因。两者都注明各自来源，不互相替换。",
         "社会性聚合行为精确起源年代 [待确认]"
       ],
@@ -29796,7 +29796,7 @@
         "quaternary"
       ],
       "habitat_biome": "潮湿环境中的黏菌",
-      "iucn_status": "[待确认]",
+      "iucn_status": "未评估 (IUCN 无记录)",
       "retrieved_on": "2027-01-01",
       "authors": [
         "Xuzhen Li"

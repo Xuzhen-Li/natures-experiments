@@ -161,7 +161,9 @@ graph LR
   "common_en": "Weddell seal",
   "kingdom_or_clade": "Animalia / Chordata / Mammalia / Carnivora / Phocidae",
   "intake_type": "classic_solved",
-  "synonyms": ["Leptonychotes weddelli"],
+  "synonyms": [
+    "Leptonychotes weddelli"
+  ],
   "ncbi_taxid": 9713,
   "oz_ott": 175259,
   "oz_name": "Leptonychotes weddellii",
@@ -173,11 +175,16 @@ graph LR
   "origin_kind": null,
   "origin_source": "S8",
   "origin_quote": "Phocidae node 749626 age 18.296297 Ma in local oz.sqlite; species-level origin of Leptonychotes weddellii [待确认].",
-  "earth_periods": ["quaternary", "neogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene"
+  ],
   "habitat_biome": "南极海冰边缘与冰下海水",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "南极深潜海豹把巨大收缩性脾脏当成红髓储血库，安静时扣押约 20.1 升红细胞",
   "documentary_story": "韦德尔氏海豹在南极海冰下长时间屏息。对陆生哺乳动物，脾脏首先是滤血和免疫器官；对这种深潜者，脾脏还是一座可随时开闸的红细胞仓库，像随身携带的生物水肺。1986 年生理学论文推测，潜水反射中交感神经输出的延伸可能导致其非常巨大的脾脏深刻收缩，尸检时脾脏占体重 0.89%，作者同时写明没有直接证据。[S1] 1996 年研究估计安静时有 20.1 升红细胞被扣押，推测位于脾脏，并在注射肾上腺素或潜水时释放回外周循环。[S2] 同科北象海豹的磁共振成像则直接看到强迫潜水时脾脏迅速收缩、肝血窦同步充盈。[S3] 人类东南亚巴瑶族的比较基因组研究显示，PDE10A 变异上的自然选择增大了脾脏，提供更大的氧合红细胞储库，为缺氧、失血与贫血医学提供人群对照。[S4][S5] 2025 年 12 月 24 日发布的 17 条染色体参考组装，为把这条红髓储血极限接到基因组层面提供了新底座。[S7]",
   "earth_context": "本地 OneZoom 将 Phocidae 节点年代标为 18.296297 Ma，CARNIVORA 为 51.438272 Ma，Mammalia 为 180.0 Ma。韦德尔氏海豹种级起源年代仍 [待确认]。现生种群栖息南极海冰区并延续至第四纪（IUCN LC）。[S8]",
@@ -210,7 +217,10 @@ graph LR
       "unit": "physiological_store",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["hypoxia_tolerance", "cardiovascular_extreme"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "cardiovascular_extreme"
+      ]
     },
     {
       "trait_id": "weddell_chromosome_assembly_2025",
@@ -221,7 +231,9 @@ graph LR
       "unit": "chromosomes",
       "quant_status": "measured",
       "source_id": "S7",
-      "problem_tags": ["hypoxia_tolerance"]
+      "problem_tags": [
+        "hypoxia_tolerance"
+      ]
     },
     {
       "trait_id": "bajau_pde10a_spleen_translation",
@@ -232,14 +244,22 @@ graph LR
       "unit": "human_translation",
       "quant_status": "qualitative",
       "source_id": "S4",
-      "problem_tags": ["hypoxia_tolerance", "immune_innovation"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "圆头短吻、灰白斑驳被毛的南极海豹；脾脏相对体重巨大（尸检 0.89%）。脾脏内部红髓 / 白髓微解剖本轮笔记未给出，标 [待确认]。",
     "physiology_zh": "安静时把大量红细胞扣押在脾脏，潜水或肾上腺素刺激后释放回外周循环；同科北象海豹 MRI 显示脾收缩与肝血窦充盈同步。深潜缺氧耐受还涉及 2022 年基因组论文讨论的缺氧相关基因。",
     "cost_zh": "巨大储血脾脏增加腹部器官体积与收缩调控负担；屏息潜水依赖精确的脾收缩时序，具体能量代价本轮笔记未定量，标 [待确认]。",
-    "sources": ["S1", "S2", "S3", "S6"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S6"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -257,7 +277,10 @@ graph LR
     "sequencing_note": "RefSeq 注释 GCF_054177405.1-RS_2026_04：基因 34501，BUSCO carnivora complete 0.9117363。旧组装 GCA_000349705.1 为 Scaffold 并已被取代。Noh 2022 论文组装 accession [待确认]，与 2025 参考组装分开写。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9713/dataset_report",
-    "sources": ["S6", "S7"]
+    "sources": [
+      "S6",
+      "S7"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_only",
@@ -266,7 +289,11 @@ graph LR
     "genetic_tools": "2025 年染色体级参考基因组与 2022 年注释论文可用；本体遗传操作 [待确认]。",
     "ethics_or_permit": "本地库 IUCN 为 LC；南极采样须遵循《南极条约》环保议定书及海洋哺乳动物伦理审批。",
     "overall_score": "low",
-    "sources": ["S1", "S7", "S8"]
+    "sources": [
+      "S1",
+      "S7",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -346,7 +373,11 @@ graph LR
     {
       "mechanism_id": "weddell-large-spleen-contraction-hypothesis",
       "title_zh": "巨大脾脏与潜水相关收缩假说",
-      "genes_or_pathways": ["diving reflex", "sympathetic outflow", "spleen contraction"],
+      "genes_or_pathways": [
+        "diving reflex",
+        "sympathetic outflow",
+        "spleen contraction"
+      ],
       "summary_zh": "1986 年作者推测潜水反射交感输出延伸可能导致韦德尔氏海豹巨大脾脏深刻收缩，脾脏占体重 0.89%，同时声明无直接证据。",
       "evidence_type": "diving_physiology",
       "doi_or_url": "https://doi.org/10.1152/jappl.1986.61.4.1560",
@@ -356,7 +387,11 @@ graph LR
     {
       "mechanism_id": "weddell-20-1-liters-rbc-sequestration",
       "title_zh": "安静时扣押约 20.1 升红细胞并在潜水时释放",
-      "genes_or_pathways": ["splenic erythrocyte sequestration", "epinephrine", "diving"],
+      "genes_or_pathways": [
+        "splenic erythrocyte sequestration",
+        "epinephrine",
+        "diving"
+      ],
       "summary_zh": "估计安静时有 20.1 升红细胞被扣押，推测位于脾脏，并在注射肾上腺素或潜水时释放。",
       "evidence_type": "hematocrit_and_diving_physiology",
       "doi_or_url": "https://doi.org/10.1152/jappl.1996.80.1.298",
@@ -366,7 +401,10 @@ graph LR
     {
       "mechanism_id": "elephant-seal-mri-spleen-hepatic-sinus",
       "title_zh": "北象海豹 MRI 证实脾收缩与肝血窦充盈同步",
-      "genes_or_pathways": ["spleen contraction", "hepatic sinus"],
+      "genes_or_pathways": [
+        "spleen contraction",
+        "hepatic sinus"
+      ],
       "summary_zh": "同科北象海豹强迫潜水时脾脏迅速收缩，同时肝血窦充盈，为鳍足类红髓储血提供直接影像证据。",
       "evidence_type": "magnetic_resonance_imaging",
       "doi_or_url": "https://doi.org/10.1073/pnas.151192098",
@@ -376,7 +414,11 @@ graph LR
     {
       "mechanism_id": "bajau-pde10a-spleen-size",
       "title_zh": "巴瑶族 PDE10A 自然选择增大脾脏",
-      "genes_or_pathways": ["PDE10A", "spleen size", "oxygenated red blood cells"],
+      "genes_or_pathways": [
+        "PDE10A",
+        "spleen size",
+        "oxygenated red blood cells"
+      ],
       "summary_zh": "比较基因组研究表明 PDE10A 遗传变异上的自然选择增大巴瑶人脾脏，提供更大氧合红细胞储库。",
       "evidence_type": "comparative_genomics_human_population",
       "doi_or_url": "https://doi.org/10.1016/j.cell.2018.03.054",
@@ -386,7 +428,10 @@ graph LR
     {
       "mechanism_id": "weddell-genome-hypoxia-lipid",
       "title_zh": "韦德尔氏海豹基因组用于缺氧耐受与脂质代谢研究",
-      "genes_or_pathways": ["hypoxia tolerance", "lipid-based metabolism"],
+      "genes_or_pathways": [
+        "hypoxia tolerance",
+        "lipid-based metabolism"
+      ],
       "summary_zh": "2022 年论文生成韦德尔氏海豹基因组组装与高质量注释，研究缺氧耐受与脂质代谢相关基因的全基因组演化压力。该论文组装 accession 与 2025 参考组装分开，前者 [待确认]。",
       "evidence_type": "genome_assembly_and_annotation",
       "doi_or_url": "https://doi.org/10.1038/s42003-022-03089-2",
@@ -401,7 +446,10 @@ graph LR
       "why_tractable_zh": "1986 年作者声明无直接证据；同科北象海豹已有 MRI。可对照浅潜斑海豹（OTT 698422），并先回 Qvist 原文核对动脉血红蛋白数字。",
       "negative_ott": 698422,
       "convergent_ott": 770315,
-      "problem_tags": ["hypoxia_tolerance", "cardiovascular_extreme"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "cardiovascular_extreme"
+      ]
     },
     {
       "puzzle_id": "weddell-bajau-shared-erythroid-switch",
@@ -409,7 +457,10 @@ graph LR
       "why_tractable_zh": "已有 2025 染色体级海豹基因组与 Ilardo 2018/2021 人类遗传证据；人类 OTT 770315。无 EPO 依赖表述须回原文核对。",
       "negative_ott": 247341,
       "convergent_ott": 770315,
-      "problem_tags": ["hypoxia_tolerance", "immune_innovation"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

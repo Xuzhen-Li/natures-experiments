@@ -158,11 +158,16 @@ graph LR
   "origin_kind": null,
   "origin_source": "S6",
   "origin_quote": "Holocephali node 550652 age 170.0; Callorhinchidae node 550645 age null; Chimaeriformes and Callorhinchus nodes MISS; species-level origin [待确认].",
-  "earth_periods": ["jurassic", "quaternary"],
+  "earth_periods": [
+    "jurassic",
+    "quaternary"
+  ],
   "habitat_biome": "水族箱活体与海滩卵鞘已核验实拍；完整地理分布与水深 [待确认]",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "全头亚纲慢演化基因组代表：缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II",
   "documentary_story": "澳洲象鲨又称鬼鲨，是软骨鱼纲全头亚纲代表。活体最醒目的是锄状吻、银白体侧深色斑和歪尾，繁殖时留下黑色宽扁、边缘波状的卵鞘。[S6] 2014 年 Nature 报告其全基因组，并把它写成已知演化最慢的脊椎动物基因组之一，使它成为有颌类比较基因组的慢演化标尺。[S1][S4] 同一篇论文对免疫的原话必须照录：软骨鱼适应性免疫缺少经典 CD4 共受体，以及多数与 CD4 谱系相关的转录因子、细胞因子和细胞因子受体，尽管存在多态 MHC II。[S1] 这就是本档案所说的缺失部分经典辅助 T 细胞基因模块，用来界定人类适应性免疫还剩下哪些必需零件。RAG、Ig、TCR 是否构成与人类一一对应的完整骨架，本轮象鲨摘要未逐项核到，不能写成已核事实。[S1] 2018 年再分析又指出软骨鱼能够产生与哺乳动物相当的一系列 CD4+ T 细胞亚群，但实验主体是小斑猫鲨，象鲨部分只是基因组再分析。[S2] 2012 年全长 cDNA 已覆盖包括脾脏在内的六个组织。近五年未见新的象鲨脾脏或辅助 T 细胞专题一手论文，脾脏 DC 鉴定仍待确认。[S1][S3]",
   "earth_context": "本地 OneZoom 纲节点 Holocephali（OTT 550652）age 170.0，科 Callorhinchidae age null，目与属节点 MISS。物种级起源年代仍 [待确认]。核验影像包括水族馆活体与海滩卵鞘，完整野生分布 [待确认]。[S6]",
@@ -195,7 +200,9 @@ graph LR
       "unit": "genome_evolutionary_rate",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "callorhinchus_milii_missing_canonical_cd4_module",
@@ -206,14 +213,21 @@ graph LR
       "unit": "immune_gene_module",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "全头亚纲软骨鱼，锄状吻、银白体侧深色斑、背鳍与歪尾；卵生，卵鞘黑色宽扁、边缘波状。2012 年转录组取样组织包括脾脏。",
     "physiology_zh": "按 2014 原文，软骨鱼适应性免疫缺少经典 CD4 共受体及多数相关辅助模块，但仍有多态 MHC II。2018 再分析认为软骨鱼能够产生多样 CD4+ T 细胞亚群相关程序。脾脏 DC/FDC 身份本轮未核到。",
     "cost_zh": "当前参考组装为 Scaffold 级并带 contaminated 警告；近五年缺少脾脏与辅助 T 细胞专题一手跟进，限制了把基因组结论直接写成活体细胞机制。",
-    "sources": ["S1", "S2", "S3", "S6"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S6"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -231,7 +245,10 @@ graph LR
     "sequencing_note": "当前参考组装为 Scaffold 级；2014 论文使用历史组装 Callorhinchus_milii-6.1.3（GCA_000165045.2）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7868/dataset_report",
-    "sources": ["S1", "S5"]
+    "sources": [
+      "S1",
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -240,7 +257,11 @@ graph LR
     "genetic_tools": "已有 2014 全基因组、2021 Scaffold 级参考组装、含脾脏的全长 cDNA 与免疫基因注释。脾脏单细胞与辅助 T 细胞活体分型 [待确认]。本体基因编辑流程 [待确认]。",
     "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验取材仍须遵守软骨鱼伦理与当地采样许可；具体许可条款 [待确认]。",
     "overall_score": "medium",
-    "sources": ["S1", "S3", "S5"]
+    "sources": [
+      "S1",
+      "S3",
+      "S5"
+    ]
   },
   "close_negative_controls": [
     {
@@ -306,7 +327,9 @@ graph LR
     {
       "mechanism_id": "callorhinchus-milii-genome-2014",
       "title_zh": "象鲨全基因组分析奠定慢演化软骨鱼参考",
-      "genes_or_pathways": ["Callorhinchus milii whole genome"],
+      "genes_or_pathways": [
+        "Callorhinchus milii whole genome"
+      ],
       "summary_zh": "2014 年 Nature 报告象鲨全基因组分析，为有颌类比较基因组提供全头亚纲参考。调研笔记据此将其写成已知演化最慢的脊椎动物基因组之一。",
       "evidence_type": "whole_genome_analysis",
       "doi_or_url": "https://doi.org/10.1038/nature12826",
@@ -316,7 +339,13 @@ graph LR
     {
       "mechanism_id": "callorhinchus-milii-missing-canonical-cd4-module",
       "title_zh": "软骨鱼缺少经典 CD4 共受体及多数相关辅助模块",
-      "genes_or_pathways": ["CD4", "MHC class II", "CD4-lineage transcription factors", "cytokines", "cytokine receptors"],
+      "genes_or_pathways": [
+        "CD4",
+        "MHC class II",
+        "CD4-lineage transcription factors",
+        "cytokines",
+        "cytokine receptors"
+      ],
       "summary_zh": "2014 原文写明软骨鱼适应性免疫缺少经典 CD4 共受体及多数 CD4 谱系相关转录因子、细胞因子与受体，尽管存在多态 MHC II。不得外推为缺少全部辅助 T 细胞或缺少 RAG/Ig/TCR。",
       "evidence_type": "comparative_immunogenomics",
       "doi_or_url": "https://doi.org/10.1038/nature12826",
@@ -326,7 +355,11 @@ graph LR
     {
       "mechanism_id": "callorhinchus-milii-cd4-subset-transcriptomes",
       "title_zh": "软骨鱼转录组支持多样 CD4+ T 细胞亚群能力",
-      "genes_or_pathways": ["CD4+ T cell subsets", "helper T cells", "regulatory T cells"],
+      "genes_or_pathways": [
+        "CD4+ T cell subsets",
+        "helper T cells",
+        "regulatory T cells"
+      ],
       "summary_zh": "2018 年系统转录组分析认为软骨鱼能够产生与哺乳动物相当的一系列 CD4+ T 细胞亚群。实验主体是小斑猫鲨，象鲨部分是对已发表基因组的再分析。",
       "evidence_type": "phylotranscriptomics",
       "doi_or_url": "https://doi.org/10.1186/s12862-018-1290-2",
@@ -341,7 +374,9 @@ graph LR
       "why_tractable_zh": "可与小斑猫鲨（OTT 1026500，TCR/MHC 文献更完整）和大西洋鳕（OTT 114170，MHC II 与 CD4 一起丢失）对照；象鲨脾脏 DC 鉴定仍缺。",
       "negative_ott": 1026500,
       "convergent_ott": 114170,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "callorhinchus-milii-live-cd4-subsets",
@@ -349,7 +384,9 @@ graph LR
       "why_tractable_zh": "已有含脾脏的 cDNA 与参考基因组；缺的是象鲨脾脏单细胞或蛋白水平分型，不能把猫鲨实验直接写成象鲨活体事实。",
       "negative_ott": 400227,
       "convergent_ott": 114170,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

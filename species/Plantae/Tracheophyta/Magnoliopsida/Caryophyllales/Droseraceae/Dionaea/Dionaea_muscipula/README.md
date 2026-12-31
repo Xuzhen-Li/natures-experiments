@@ -162,11 +162,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S6",
   "origin_quote": "Droseraceae node 14966 and Caryophyllales node 216628 have no age annotation in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "北美东南沿海酸性贫瘠潮湿沼泽沙地",
   "iucn_status": "VU",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "没有神经元却靠触发毛离子通道 DmMSL10/FLYC1 发出动作电位与钙波、连数两次才迅猛合夹，并借早期 WGD 把根部基因征召进了捕虫叶",
   "documentary_story": "在北美贫瘠湿酸的沼泽沙地里，捕蝇草把叶片改造成了带刺的贝壳状捕虫夹，反过来靠猎杀昆虫补氮补磷。[S1] 它既没有大脑也没有神经元，却演化出了植物界最迅猛的触觉电生理回路：碰一次触发毛夹子纹丝不动，只有活体猎物连续触发两次动作电位与长程钙离子波传遍叶片，两片叶瓣才会瞬间弹扣合拢。[S4] 2020 年的比较基因组学发现，茅膏菜科祖先曾经历一次全基因组加倍为食虫性状提供基因素材，随后把原本在根部工作的养分吸收与防御基因大举征召到捕虫叶中，同时精简成已测序陆生植物中基因最贫瘠的类群之一。[S1] 2021 至 2025 年，科学家先在触发毛感觉细胞里锁定了拉伸激活离子通道 DmMSL10/FLYC1，又在捕蝇草本体里跑通 CRISPR-Cas9 基因敲除与同步胞内钙—电记录，最终坐实了它把机械弯曲转化为感受器电位并触发全叶动作电位与钙波的因果机制。[S2][S3][S4]",
   "earth_context": "本地 OneZoom 生命树收有石竹目（OTT 216628）与茅膏菜科（OTT 14966），但均无节点年代标注。茅膏菜科早期全基因组加倍及捕蝇草单种属精确起源年代仍 [待确认]，现生种群局限于北美东南沿海贫瘠湿地（第四纪）。[S1][S6]",
@@ -199,7 +205,10 @@ graph LR
       "unit": "action_potentials",
       "quant_status": "measured",
       "source_id": "S4",
-      "problem_tags": ["sensory_extreme", "appendage_innovation"]
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation"
+      ]
     },
     {
       "trait_id": "droseraceae_wgd_root_recruitment",
@@ -210,14 +219,21 @@ graph LR
       "unit": "genome_evolution",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["polyploidy", "appendage_innovation"]
+      "problem_tags": [
+        "polyploidy",
+        "appendage_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "莲座状叶片末端特化为具边缘刺齿的双瓣贝壳状捕虫夹，内表面具鲜红消化腺与数根高灵敏度机械感觉触发毛。",
     "physiology_zh": "触发毛弯曲激活机械门控通道 DmMSL10/FLYC1 产生局部感受器电位，达阈值后发放沿叶面扩布的动作电位与长程钙离子波；两次相继钙信号触发叶瓣瞬间闭合，继而分泌消化酶吸收猎物养分。",
     "cost_zh": "高度特化的捕虫夹建造与开闭耗能大、光合效率受限，且依赖狭域酸性贫瘠湿地微生境，导致其自然种群范围极窄并被 IUCN 评定为易危（VU）。",
-    "sources": ["S1", "S2", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -235,7 +251,9 @@ graph LR
     "sequencing_note": "BioProject PRJDB15741，Contig N50 432.93 kb；在茅膏菜科早期经历过一次古全基因组加倍（WGD）。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4362/dataset_report",
-    "sources": ["S5"]
+    "sources": [
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "greenhouse_and_lab",
@@ -244,7 +262,11 @@ graph LR
     "genetic_tools": "具备 2025 年 2.55 Gb 高连续性参考基因组、成熟组培快繁、活体胞内电生理/钙成像，以及 2023–2025 年已打通的本体 CRISPR-Cas9 敲除体系。",
     "ethics_or_permit": "IUCN 为易危（VU），野生种群严禁盗采；科研材料应全部来源于合法商业组织培养无性系或植物园保育种质。",
     "overall_score": "high",
-    "sources": ["S3", "S4", "S5"]
+    "sources": [
+      "S3",
+      "S4",
+      "S5"
+    ]
   },
   "close_negative_controls": [
     {
@@ -310,7 +332,11 @@ graph LR
     {
       "mechanism_id": "droseraceae-wgd-root-recruitment",
       "title_zh": "茅膏菜科早期全基因组加倍与根部基因向捕虫夹征召",
-      "genes_or_pathways": ["early family WGD", "root-to-trap gene recruitment", "gene repertoire contraction"],
+      "genes_or_pathways": [
+        "early family WGD",
+        "root-to-trap gene recruitment",
+        "gene repertoire contraction"
+      ],
       "summary_zh": "比较捕蝇草、水生姊妹种貉藻与匙叶茅膏菜基因组，证实茅膏菜科早期全基因组加倍提供了食虫基因原料，根系基因被大规模征召进捕虫叶，同时该科成为已测序陆生植物中基因最贫瘠的类群之一。",
       "evidence_type": "comparative_genomics",
       "doi_or_url": "https://doi.org/10.1016/j.cub.2020.04.051",
@@ -320,7 +346,11 @@ graph LR
     {
       "mechanism_id": "dionaea-flyc1-flyc2-crispr",
       "title_zh": "触发毛拉伸激活离子通道 FLYC1/FLYC2 的识别与本体 CRISPR 敲除",
-      "genes_or_pathways": ["FLYC1 (DmMSL10)", "FLYC2", "MscS-like mechanosensitive channel"],
+      "genes_or_pathways": [
+        "FLYC1 (DmMSL10)",
+        "FLYC2",
+        "MscS-like mechanosensitive channel"
+      ],
       "summary_zh": "MscS 样通道 FLYC1 特异性富集表达于触发毛机械感觉细胞并介导拉伸激活氯离子流；CRISPR-Cas9 敲除 FLYC1/FLYC2 双突变体对机械超声波刺激的闭夹反应显著减弱。",
       "evidence_type": "electrophysiology_and_crispr_knockout",
       "doi_or_url": "https://doi.org/10.1016/j.cub.2023.06.048",
@@ -330,7 +360,12 @@ graph LR
     {
       "mechanism_id": "dionaea-dmmsl10-two-step-ca-ap",
       "title_zh": "DmMSL10/FLYC1 介导两步式触觉感知与两次钙波闭夹",
-      "genes_or_pathways": ["DmMSL10", "receptor potential", "action potential", "Ca2+ wave"],
+      "genes_or_pathways": [
+        "DmMSL10",
+        "receptor potential",
+        "action potential",
+        "Ca2+ wave"
+      ],
       "summary_zh": "同步胞内钙与电生理记录叠加 dmmsl10 敲除证实，触发毛先在受激细胞内由 DmMSL10 产生感受器电位，达阈值后激发动作电位与长程钙波扩布至叶瓣，连续两次钙信号触发闭夹；敲除体活体捕虫显著受损。",
       "evidence_type": "simultaneous_ca_electrophysiology_and_knockout",
       "doi_or_url": "https://doi.org/10.1038/s41467-025-63419-w",
@@ -345,7 +380,9 @@ graph LR
       "why_tractable_zh": "在 Diomu_v2.1 基因组框架下，利用单细胞钙成像联合已打通的本体 CRISPR 敲除捕虫叶特异表达的 CDPK 与钙通道候选基因，即可定量测定计数窗口漂移。",
       "negative_ott": 273185,
       "convergent_ott": 984027,
-      "problem_tags": ["sensory_extreme"]
+      "problem_tags": [
+        "sensory_extreme"
+      ]
     },
     {
       "puzzle_id": "dionaea-snap-buckling-mechanics",
@@ -353,7 +390,9 @@ graph LR
       "why_tractable_zh": "对捕蝇草、水生姊妹夹捕种貉藻（OTT 857648）及慢卷亲戚好望角茅膏菜（OTT 14963）的幼叶分化期做空间转录组与细胞壁组学比对即可锁定力学开关。",
       "negative_ott": 14963,
       "convergent_ott": 984027,
-      "problem_tags": ["appendage_innovation"]
+      "problem_tags": [
+        "appendage_innovation"
+      ]
     }
   ],
   "problem_tags": [

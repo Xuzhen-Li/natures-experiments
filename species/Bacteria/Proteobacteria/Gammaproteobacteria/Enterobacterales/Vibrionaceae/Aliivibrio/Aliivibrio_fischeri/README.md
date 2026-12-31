@@ -2,7 +2,7 @@
 
 # 费氏弧菌 · *Aliivibrio fischeri*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`79581` · **IUCN**：`[待确认]` · **NCBI TaxID**：`668` · **GBIF**：[`5908955`](https://www.gbif.org/species/5908955)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`79581` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`668` · **GBIF**：[`5908955`](https://www.gbif.org/species/5908955)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -96,7 +96,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
 
 ### 4. 待核实事项
 
-- 费氏弧菌 IUCN 等级不适用，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。
 - ES114 基因组论文本轮未核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -130,7 +130,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -313,7 +313,7 @@ ain 和 lux 两套群体感应系统依次诱导发光基因表达，并与共�
     }
   ],
   "pending_notes": [
-    "费氏弧菌 IUCN 等级不适用，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5908955/iucnRedListCategory）。",
     "ES114 基因组论文本轮未核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

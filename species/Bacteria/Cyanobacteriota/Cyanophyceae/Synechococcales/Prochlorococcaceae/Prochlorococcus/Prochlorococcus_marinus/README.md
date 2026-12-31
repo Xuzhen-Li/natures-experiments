@@ -2,7 +2,7 @@
 
 # 原绿球藻 · *Prochlorococcus marinus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`4646` · **IUCN**：`[待确认]` · **NCBI TaxID**：`1219` · **GBIF**：[`3215941`](https://www.gbif.org/species/3215941)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`4646` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`1219` · **GBIF**：[`3215941`](https://www.gbif.org/species/3215941)  
 **遗传学问题标签**：`基因组缩减` · `极端代谢`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size) · [真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
@@ -123,7 +123,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文中的最小基�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"

@@ -2,7 +2,7 @@
 
 # 玻璃海鞘 · *Ciona intestinalis*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`744224` · **IUCN**：`[待确认]` · **NCBI TaxID**：`7719` · **GBIF**：[`2329622`](https://www.gbif.org/species/2329622)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`744224` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`7719` · **GBIF**：[`2329622`](https://www.gbif.org/species/2329622)  
 **遗传学问题标签**：`附肢创新`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
@@ -96,7 +96,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_018327825.1`，组装级
 
 ### 4. 待核实事项
 
-- 玻璃海鞘 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。
 - 文献中 Ciona intestinalis 与 Ciona robusta 的对应关系本轮未逐篇核对，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -131,7 +131,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_018327825.1`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -320,7 +320,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_018327825.1`，组装级
     }
   ],
   "pending_notes": [
-    "玻璃海鞘 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2329622/iucnRedListCategory）。",
     "文献中 Ciona intestinalis 与 Ciona robusta 的对应关系本轮未逐篇核对，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

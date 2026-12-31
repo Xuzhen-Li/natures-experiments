@@ -2,7 +2,7 @@
 
 # 秀丽隐杆线虫 · *Caenorhabditis elegans*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`395048` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6239` · **GBIF**：[`2283683`](https://www.gbif.org/species/2283683)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`395048` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`6239` · **GBIF**：[`2283683`](https://www.gbif.org/species/2283683)  
 **遗传学问题标签**：`寿命调控`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan) · [有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
@@ -113,7 +113,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
 
 ### 4. 待核实事项
 
-- 该物种没有可引用的 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。
 - 两个数字都保留：1998 年论文写作超过 19,000 个基因，NCBI 注释为 46,926 个基因。两者都注明各自来源，不互相替换。
 - 寿命数值本页未核对 `[待确认]`。
 - 物种本身的精确起源年代 `[待确认]`。
@@ -152,7 +152,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -384,7 +384,7 @@ RNA 干扰方面，Fire 等（1998）证明双链 RNA 比单链更能引起特�
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2283683/iucnRedListCategory）。",
     "两个基因数都保留，并分别注明论文和 NCBI 注释的来源，不互相替换。",
     "寿命数值 [待确认]",
     "物种本身精确起源年代 [待确认]"

@@ -2,7 +2,7 @@
 
 # 粟酒裂殖酵母 · *Schizosaccharomyces pombe*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`990004` · **IUCN**：`[待确认]` · **NCBI TaxID**：`4896` · **GBIF**：[`2586935`](https://www.gbif.org/species/2586935)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`990004` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`4896` · **GBIF**：[`2586935`](https://www.gbif.org/species/2586935)  
 **遗传学问题标签**：`长寿`
 **大生物学问题**：[有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
@@ -130,7 +130,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

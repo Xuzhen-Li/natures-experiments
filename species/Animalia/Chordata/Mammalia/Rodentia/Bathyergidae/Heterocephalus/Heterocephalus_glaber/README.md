@@ -172,11 +172,17 @@ flowchart LR
   "origin_kind": "oz_node",
   "origin_source": "S7",
   "origin_quote": "Bathyergidae node 692682 age 26.855142 Ma in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["neogene", "paleogene", "quaternary"],
+  "earth_periods": [
+    "neogene",
+    "paleogene",
+    "quaternary"
+  ],
   "habitat_biome": "东非干旱草原地下密闭隧洞（低氧、高二氧化碳、终年黑暗）",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "小鼠体型活过三十年却几乎不生肿瘤，断氧十八分钟还能靠果糖护脑",
   "documentary_story": "在东非干旱草原的地表之下，终年不见阳光、空气闷热的迷宫隧洞里，生活着哺乳动物中极罕见的真社会化居民——裸鼹鼠。它们体型与小鼠相仿，全身几乎无毛、皮肤松弛起皱，一对醒目的大门齿长在嘴唇外侧，专门啃掘坚硬泥土；整个地下群体只由一只女王繁殖，其余成员专职挖洞、觅食和守卫。[S5] 挤在密闭地洞里的生活把氧气压到极低，却锻造出两套震动生物医学界的生理绝技。第一套是极致抗癌与不老：同样体型的家鼠最多活 4 年，裸鼹鼠最高寿限却超过 30 年，超过 3,000 条寿命记录表明其成年死亡风险不随年龄攀升，而且大群体长期观察几乎不见自发肿瘤，背后依托超高分子量透明质酸与特有的 INK4 融合抑癌蛋白。[S1][S3][S4] 第二套是无氧切换：面对完全断氧，它能撑过 18 分钟而不留明显脑损伤，把大脑代谢切入果糖驱动的无氧糖酵解，绕开常规限速锁死，为人类抗癌、抗衰老与缺血保护提供了活体样本。[S2]",
   "earth_context": "本地 OneZoom 生命树中，滨鼠科（Bathyergidae）冠群节点估计约为 26.86 Ma，落在古近纪渐新世晚期；随着新近纪东非气候趋于干旱与草原扩张，地下掘洞群居生态位进一步固化并延续至第四纪。裸鼹鼠自身的种级精确分歧年代仍 [待确认]。[S7]",
@@ -209,7 +215,9 @@ flowchart LR
       "unit": "fold",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["cancer_resistance"]
+      "problem_tags": [
+        "cancer_resistance"
+      ]
     },
     {
       "trait_id": "anoxia_fructose_glycolysis",
@@ -220,7 +228,10 @@ flowchart LR
       "unit": "minutes",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["hypoxia_tolerance", "extreme_metabolism"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "non_gompertzian_longevity",
@@ -231,14 +242,20 @@ flowchart LR
       "unit": "years",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["longevity"]
+      "problem_tags": [
+        "longevity"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "小鼠体型、全身几乎无毛、皮肤松弛富有弹性，外露大型门齿适应硬土掘洞，视觉器官退化以适应黑暗地下环境。",
     "physiology_zh": "组织富含超高分子量透明质酸；高氧化应激下蛋白质组仍不出现随年龄加剧的氧化损伤积累；断氧时依靠 GLUT5 与酮己糖激酶启动果糖无氧糖酵解；呈近似变温特征，难以独立维持恒定高体温，且对特定痛觉刺激不敏感。",
     "cost_zh": "高度适应地下恒温低氧巢穴换来了产热能力丧失、视觉退化及极端依赖群居巢穴微环境；单女王生殖抑制也让群体扩繁与遗传育种节奏远慢于小鼠。",
-    "sources": ["S1", "S2", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S5"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -256,7 +273,10 @@ flowchart LR
     "sequencing_note": "熊本大学老龄与长寿研究团队于 2025-07-18 发布 RefSeq 参考基因组 GCF_053883595.1（382 条序列，Contig N50 32.55 Mb，BioProject PRJDB14267）；染色体锚定数 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10181/dataset_report",
-    "sources": ["S5", "S6"]
+    "sources": [
+      "S5",
+      "S6"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab_colony",
@@ -265,7 +285,12 @@ flowchart LR
     "genetic_tools": "高质量参考基因组、转录组、原代成纤维细胞 RNAi/过表达与小鼠异源功能验证体系均已成熟；本体品系化基因编辑仍受真社会繁殖体制限制。",
     "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。实验群落与动物实验按常规哺乳动物实验伦理审批。",
     "overall_score": "high",
-    "sources": ["S1", "S2", "S6", "S7"]
+    "sources": [
+      "S1",
+      "S2",
+      "S6",
+      "S7"
+    ]
   },
   "close_negative_controls": [
     {
@@ -330,7 +355,11 @@ flowchart LR
     {
       "mechanism_id": "nmr-hmm-ha-has2",
       "title_zh": "超高分子量透明质酸（HMM-HA）介导肿瘤抑制",
-      "genes_or_pathways": ["HAS2", "HYAL2", "hyaluronan"],
+      "genes_or_pathways": [
+        "HAS2",
+        "HYAL2",
+        "hyaluronan"
+      ],
       "summary_zh": "裸鼹鼠因独特的 HAS2 序列与较低的降解酶活性，在组织中富集分子量超人/鼠 5 倍以上的透明质酸；敲低 HAS2 或过表达 HYAL2 去除 HMM-HA 后，其细胞转为易恶性转化并在小鼠体内成瘤。",
       "evidence_type": "functional_perturbation",
       "doi_or_url": "https://doi.org/10.1038/nature12234",
@@ -340,7 +369,12 @@ flowchart LR
     {
       "mechanism_id": "nmr-palt-ink4ab",
       "title_zh": "INK4a/b 基因座特异融合剪接产物 pALT(INK4a/b)",
-      "genes_or_pathways": ["INK4a/b", "p15(INK4b)", "p16(INK4a)", "pALT(INK4a/b)"],
+      "genes_or_pathways": [
+        "INK4a/b",
+        "p15(INK4b)",
+        "p16(INK4a)",
+        "pALT(INK4a/b)"
+      ],
       "summary_zh": "裸鼹鼠 INK4a/b 基因座额外表达由 p15 外显子 1 与 p16 外显子 2、3 拼接而成的第四种产物 pALT(INK4a/b)，在早期接触抑制及多种致癌/辐射应激下被诱导，并产生强于 p15 或 p16 的细胞周期阻滞。",
       "evidence_type": "functional_perturbation",
       "doi_or_url": "https://doi.org/10.1073/pnas.1418203112",
@@ -350,7 +384,11 @@ flowchart LR
     {
       "mechanism_id": "nmr-fructose-anoxia",
       "title_zh": "GLUT5 与酮己糖激酶驱动的无氧果糖糖酵解",
-      "genes_or_pathways": ["GLUT5", "ketohexokinase", "phosphofructokinase"],
+      "genes_or_pathways": [
+        "GLUT5",
+        "ketohexokinase",
+        "phosphofructokinase"
+      ],
       "summary_zh": "完全无氧 18 分钟内，裸鼹鼠大脑依靠广泛表达的 GLUT5 转运果糖并经高水平酮己糖激酶代谢为乳酸，绕过磷酸果糖激酶的负反馈抑制从而维持细胞活力。",
       "evidence_type": "physiological_and_molecular",
       "doi_or_url": "https://doi.org/10.1126/science.aab3896",
@@ -365,7 +403,10 @@ flowchart LR
       "why_tractable_zh": "具备 2025 年高连续度参考基因组（GCF_053883595.1）、成熟室内群落及小鼠异源敲入平台，可在小鼠体内组合测试 HAS2 调控元件与 pALT 表达。",
       "negative_ott": 542509,
       "convergent_ott": 397231,
-      "problem_tags": ["cancer_resistance", "longevity"]
+      "problem_tags": [
+        "cancer_resistance",
+        "longevity"
+      ]
     },
     {
       "puzzle_id": "nmr-fructose-switch-reoxygenation",
@@ -373,7 +414,10 @@ flowchart LR
       "why_tractable_zh": "可在可控低氧/复氧舱内对裸鼹鼠与小鼠、豚鼠进行同步脑组织单细胞转录组与代谢组时序对比，直接定位可药化的缺血保护靶点。",
       "negative_ott": 744000,
       "convergent_ott": 936616,
-      "problem_tags": ["hypoxia_tolerance", "extreme_metabolism"]
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "extreme_metabolism"
+      ]
     }
   ],
   "problem_tags": [

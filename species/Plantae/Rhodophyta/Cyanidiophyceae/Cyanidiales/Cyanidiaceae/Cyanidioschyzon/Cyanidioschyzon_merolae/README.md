@@ -2,7 +2,7 @@
 
 # 温泉红藻 · *Cyanidioschyzon merolae*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`85503` · **IUCN**：`[待确认]` · **NCBI TaxID**：`45157` · **GBIF**：[`179155952`](https://www.gbif.org/species/179155952)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`85503` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`45157` · **GBIF**：[`179155952`](https://www.gbif.org/species/179155952)  
 **遗传学问题标签**：`基因组缩减`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -119,7 +119,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"

@@ -2,7 +2,7 @@
 
 # 南极鳄冰鱼 · *Chaenocephalus aceratus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`708977` · **IUCN**：`[待确认]` · **NCBI TaxID**：`36190` · **GBIF**：[5210343](https://www.gbif.org/species/5210343)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`708977` · **IUCN**：`VU` · **NCBI TaxID**：`36190` · **GBIF**：[5210343](https://www.gbif.org/species/5210343)  
 **遗传学问题标签**：`极寒耐受` · `极端心血管` · `缺氧耐受`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
@@ -112,7 +112,7 @@ flowchart LR
 
 ### 4. 待核实事项
 
-- IUCN 红色名录受威胁等级 `[待确认]`（本地 `oz.sqlite` 未收录）。
+- 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。
 - 自然最大寿命、性成熟年龄与平均世代时间实测值 `[待确认]`。
 - 南极鳄冰鱼的种级精确起源年代与 CITES 附录状态 `[待确认]`。
 
@@ -160,11 +160,18 @@ flowchart LR
   "origin_kind": "text",
   "origin_source": "S1",
   "origin_quote": "Phylogenomic analysis revealed that Antarctic fish of the teleost suborder Notothenioidei, including icefishes, diverged from the stickleback lineage about 77 million years ago",
-  "earth_periods": ["neogene", "paleogene", "cretaceous", "quaternary"],
+  "earth_periods": [
+    "neogene",
+    "paleogene",
+    "cretaceous",
+    "quaternary"
+  ],
   "habitat_biome": "南极南大洋零下低温、高溶解氧深寒海水",
-  "iucn_status": "[待确认]",
+  "iucn_status": "VU",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "唯一丢掉血红蛋白与红细胞的脊椎动物家族，靠透明血液与抗冻糖蛋白称霸南极冰海",
   "documentary_story": "在南大洋冰点以下的深寒海水中，南极鳄冰鱼像一抹半透明的幽灵伏在海底。它长着扁长的吻部和深色胸鳍，体内却流淌着近乎透明的血液——鳄冰鱼科是地球上唯一彻底丧失功能性血红蛋白基因和成熟红细胞的脊椎动物类群，连鳃丝都呈现惨白色。[S1] 它之所以能在零红细胞状态下照常存活，仰赖冰点下海水极高的溶解氧浓度，靠血浆直接物理溶氧并顺带降低极寒血液黏度。为此，它的身体和基因组经历了剧烈改写：心脏通过增大单个线粒体体积堆积出超高线粒体密度，染色体级基因组中抗冻糖蛋白（AFGP）与透明带蛋白基因大幅扩张以阻止冰晶形成，抗氧化酶 sod3 和 nqo1 家族同步扩张以抵御高溶氧冷水压力；在漫长极昼与极夜交替的极地光环境下，它甚至丢失了部分核心生物钟基因 cry 与 per。[S1][S2][S3]",
   "earth_context": "系统发育基因组学估算，包括鳄冰鱼在内的南极鱼亚目约在 77 Ma（晚白垩世）与三刺鱼支系分歧；随后伴随古近纪至新近纪南大洋逐步降温至冰点以下，该支系辐射演化出抗冻糖蛋白与极寒生理适应，现生种群分布于南极水域并延续至今（第四纪）。该物种自身的精确种级起源年代仍 [待确认]。[S1]",
@@ -197,7 +204,10 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["cardiovascular_extreme", "hypoxia_tolerance"]
+      "problem_tags": [
+        "cardiovascular_extreme",
+        "hypoxia_tolerance"
+      ]
     },
     {
       "trait_id": "afgp_zp_cold_expansion",
@@ -208,7 +218,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["cold_tolerance"]
+      "problem_tags": [
+        "cold_tolerance"
+      ]
     },
     {
       "trait_id": "enlarged_cardiac_mitochondria",
@@ -219,14 +231,21 @@ flowchart LR
       "unit": "fold",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["cardiovascular_extreme", "cold_tolerance"]
+      "problem_tags": [
+        "cardiovascular_extreme",
+        "cold_tolerance"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "吻部扁长如鳄、体色浅淡半透明、胸鳍呈深色，因缺乏红细胞而血液无色透明、鳃丝发白；心脏富含体积显著增大的密集线粒体。",
     "physiology_zh": "在零下高溶氧南极海水中依靠抗冻糖蛋白防结冰、靠血浆溶解氧供氧，并通过扩张 sod3 与 nqo1 维持细胞氧化还原稳态；基因组丢失部分 cry 和 per 昼夜节律调控基因。",
     "cost_zh": "丧失红细胞使氧携带能力极度依赖低温高溶氧环境，迫使心脏线粒体与循环代偿负荷大幅上升，并可能使其面对极地海洋变暖尤为脆弱。",
-    "sources": ["S1", "S2", "S3"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -244,7 +263,10 @@ flowchart LR
     "sequencing_note": "韩国极地研究所通过 Hi-C 纠错发布染色体级参考组装 GCA_023974075.1（BioProject PRJNA420419），共注释 38,024 个基因（含 AFGP），BUSCO 完整度 92.7%。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/36190/dataset_report",
-    "sources": ["S2", "S4"]
+    "sources": [
+      "S2",
+      "S4"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "field_only",
@@ -253,7 +275,11 @@ flowchart LR
     "genetic_tools": "具备高质量 Hi-C 染色体级参考基因组、完整基因注释与多组织生理比较数据，尚无本体基因编辑或转基因工具。",
     "ethics_or_permit": "IUCN 等级 [待确认]；CITES 附录级别 [待确认]。南极海域科考采样须遵循《南极条约》环保议定书及极地动物伦理审批。",
     "overall_score": "low",
-    "sources": ["S1", "S2", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S4"
+    ]
   },
   "close_negative_controls": [
     {
@@ -305,7 +331,14 @@ flowchart LR
     {
       "mechanism_id": "icefish-afgp-redox-circadian",
       "title_zh": "AFGP / 透明带蛋白与抗氧化酶扩张及极地生物钟基因丢失",
-      "genes_or_pathways": ["AFGP", "zona pellucida", "sod3", "nqo1", "cry", "per"],
+      "genes_or_pathways": [
+        "AFGP",
+        "zona pellucida",
+        "sod3",
+        "nqo1",
+        "cry",
+        "per"
+      ],
       "summary_zh": "南极鳄冰鱼基因组高度扩张了防冰损伤的抗冻糖蛋白（AFGP）和透明带蛋白基因，并扩增 sod3、nqo1 等抗氧化酶以适应高溶氧冷水，同时丢失了部分核心昼夜节律基因 cry 与 per。",
       "evidence_type": "comparative_genomics",
       "doi_or_url": "https://doi.org/10.1038/s41559-019-0812-7",
@@ -315,7 +348,10 @@ flowchart LR
     {
       "mechanism_id": "icefish-cardiac-mitochondria-size",
       "title_zh": "心肌线粒体体积增大代偿无血红蛋白供氧",
-      "genes_or_pathways": ["PGC-1alpha", "cardiac mitochondria"],
+      "genes_or_pathways": [
+        "PGC-1alpha",
+        "cardiac mitochondria"
+      ],
       "summary_zh": "相较有红细胞的近缘黑头南极鱼，南极鳄冰鱼心脏通过增大线粒体细胞器尺寸而非单纯增加小颗粒数量来建立高线粒体密度，其线粒体表面积/体积比显著低于黑头南极鱼（1.9 倍差异）。",
       "evidence_type": "comparative_physiology",
       "doi_or_url": "https://doi.org/10.1242/jeb.018598",
@@ -330,7 +366,10 @@ flowchart LR
       "why_tractable_zh": "已有 24 条染色体级完整组装（GCA_023974075.1），可与同栖南极但保留红细胞的黑头南极鱼（OTT 258643）做头肾造血单细胞转录组与染色质开放性直比。",
       "negative_ott": 258643,
       "convergent_ott": 877055,
-      "problem_tags": ["cardiovascular_extreme", "hypoxia_tolerance"]
+      "problem_tags": [
+        "cardiovascular_extreme",
+        "hypoxia_tolerance"
+      ]
     },
     {
       "puzzle_id": "icefish-warming-oxygen-ceiling",
@@ -338,7 +377,10 @@ flowchart LR
       "why_tractable_zh": "可在极地温控海水循环系统下，将南极鳄冰鱼与黑头南极鱼并列置于梯度升温低氧测试，结合心脏转录组定位最先失守的代谢瓶颈。",
       "negative_ott": 258643,
       "convergent_ott": 877055,
-      "problem_tags": ["cold_tolerance", "cardiovascular_extreme"]
+      "problem_tags": [
+        "cold_tolerance",
+        "cardiovascular_extreme"
+      ]
     }
   ],
   "problem_tags": [
@@ -379,7 +421,7 @@ flowchart LR
     }
   ],
   "pending_notes": [
-    "IUCN 红色名录受威胁等级 [待确认]",
+    "易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5210343/iucnRedListCategory），IUCN 类群编号 241133178。",
     "最大自然寿命、首次性成熟年龄与平均世代时间实测值 [待确认]",
     "南极鳄冰鱼种级精确起源年代与 CITES 附录等级 [待确认]"
   ]

@@ -2,7 +2,7 @@
 
 # 普通水螅 · *Hydra vulgaris*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`111442` · **IUCN**：`[待确认]` · **NCBI TaxID**：`6085` · **GBIF**：[`5185782`](https://www.gbif.org/species/5185782)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`111442` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`6085` · **GBIF**：[`5185782`](https://www.gbif.org/species/5185782)  
 **遗传学问题标签**：`再生` · `长寿`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration) · [有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
@@ -95,7 +95,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
 ### 4. 待核实事项
 
 - 1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。
-- 普通水螅 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。
 - 参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -129,7 +129,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -316,7 +316,7 @@ NCBI Datasets 对 Hydra vulgaris 参考基因组的记录为 `GCF_037890685.1`�
   ],
   "pending_notes": [
     "1998 年论文摘要没有写明实验群体是否为 Hydra vulgaris，种级对应 `[待确认]`。",
-    "普通水螅 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5185782/iucnRedListCategory）。",
     "参考基因组记录的分类编号 6087 与物种 TaxID 6085 不同，等级关系 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

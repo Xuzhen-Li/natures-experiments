@@ -2,7 +2,7 @@
 
 # 共生水螅 · *Hydractinia symbiolongicarpus*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`35793` · **IUCN**：`[待确认]` · **NCBI TaxID**：`13093` · **GBIF**：[`2265895`](https://www.gbif.org/species/2265895)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`35793` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`13093` · **GBIF**：[`2265895`](https://www.gbif.org/species/2265895)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
@@ -129,7 +129,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

@@ -2,7 +2,7 @@
 
 # 假微型海链藻 · *Thalassiosira pseudonana*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`753596` · **IUCN**：`[待确认]` · **NCBI TaxID**：`35128` · **GBIF**：[`3193414`](https://www.gbif.org/species/3193414)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`753596` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`35128` · **GBIF**：[`3193414`](https://www.gbif.org/species/3193414)  
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
@@ -105,7 +105,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
 
 ### 4. 待核实事项
 
-- 该物种没有 IUCN 评估记录可引用，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 参考组装记录 23 条染色体。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
 - 物种本身的精确起源年代 `[待确认]`。
@@ -141,7 +141,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -369,7 +369,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 记录 23 条染色体。两者都注明各自来源，不互相替换。",
     "物种本身精确起源年代 [待确认]"

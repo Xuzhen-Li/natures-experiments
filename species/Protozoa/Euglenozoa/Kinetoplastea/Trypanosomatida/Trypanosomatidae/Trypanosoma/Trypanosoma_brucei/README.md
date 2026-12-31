@@ -2,7 +2,7 @@
 
 # 布氏锥虫 · *Trypanosoma brucei*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`494245` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5691` · **GBIF**：[`7822322`](https://www.gbif.org/species/7822322)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`494245` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5691` · **GBIF**：[`7822322`](https://www.gbif.org/species/7822322)  
 **遗传学问题标签**：`基因组扩增`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
@@ -118,7 +118,7 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -302,7 +302,7 @@ coxII 转录本中的额外核苷酸不由 DNA 编码，作者据此提出 RNA �
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]"
-      ]
+  ]
 }
 ```
 

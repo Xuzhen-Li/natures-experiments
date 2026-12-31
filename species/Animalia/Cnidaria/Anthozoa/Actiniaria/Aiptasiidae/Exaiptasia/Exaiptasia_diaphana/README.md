@@ -2,7 +2,7 @@
 
 # 透明艾普塔海葵 · *Exaiptasia diaphana*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`135923` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2652724` · **GBIF**：[`10638056`](https://www.gbif.org/species/10638056)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`135923` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2652724` · **GBIF**：[`10638056`](https://www.gbif.org/species/10638056)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -94,7 +94,7 @@ Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分
 
 ### 4. 待核实事项
 
-- 透明艾普塔海葵 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。
 - OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。
 - 物种精确起源年代 `[待确认]`。
 
@@ -128,7 +128,7 @@ Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -311,7 +311,7 @@ Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分
     }
   ],
   "pending_notes": [
-    "透明艾普塔海葵 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。",
     "OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。",
     "物种精确起源年代 `[待确认]`。"
   ]

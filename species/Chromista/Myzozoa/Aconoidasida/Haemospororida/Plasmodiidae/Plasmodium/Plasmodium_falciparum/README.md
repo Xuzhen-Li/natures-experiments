@@ -2,7 +2,7 @@
 
 # 恶性疟原虫 · *Plasmodium falciparum*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`201128` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5833` · **GBIF**：[`10540993`](https://www.gbif.org/species/10540993)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`201128` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`5833` · **GBIF**：[`10540993`](https://www.gbif.org/species/10540993)  
 **遗传学问题标签**：`免疫创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity) · [真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
@@ -94,7 +94,7 @@ var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因�
 
 ### 4. 待核实事项
 
-- 恶性疟原虫没有 IUCN 评估的核对结果，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。
 - 顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -129,7 +129,7 @@ var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -318,7 +318,7 @@ var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因�
     }
   ],
   "pending_notes": [
-    "恶性疟原虫没有 IUCN 评估的核对结果，状态记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。",
     "顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

@@ -2,7 +2,7 @@
 
 # 细叶满江红 · *Azolla filiculoides*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`58528` · **IUCN**：`[待确认]` · **NCBI TaxID**：`84609` · **GBIF**：[`2650107`](https://www.gbif.org/species/2650107)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`58528` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`84609` · **GBIF**：[`2650107`](https://www.gbif.org/species/2650107)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
@@ -94,7 +94,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
 
 ### 4. 待核实事项
 
-- 细叶满江红 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。
 - NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。
 - 物种精确起源年代 `[待确认]`。
 
@@ -127,7 +127,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -304,7 +304,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级
     }
   ],
   "pending_notes": [
-    "细叶满江红 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2650107/iucnRedListCategory）。",
     "NCBI 参考组装仅 4,794,733 bp，是否为完整核基因组 `[待确认]`。",
     "物种精确起源年代 `[待确认]`。"
   ]

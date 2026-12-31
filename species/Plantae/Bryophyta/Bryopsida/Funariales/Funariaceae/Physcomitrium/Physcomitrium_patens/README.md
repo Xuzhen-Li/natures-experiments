@@ -2,7 +2,7 @@
 
 # 小立碗藓 · *Physcomitrium patens*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`821359` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3218` · **GBIF**：[`8179907`](https://www.gbif.org/species/8179907)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`821359` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`3218` · **GBIF**：[`8179907`](https://www.gbif.org/species/8179907)  
 **遗传学问题标签**：`耐脱水 / 复苏` · `登陆 / 陆生适应`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes) · [植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -113,7 +113,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
 
 ### 4. 待核实事项
 
-- 小立碗藓没有 IUCN 评估，状态记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。
 - 两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 `GCF_059467195.1` 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。
 - 小立碗藓本身的确切起源年代 `[待确认]`。
 - OneZoom 仍使用异名 *Physcomitrella patens*。
@@ -152,7 +152,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -442,7 +442,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_059467195.1`（`ASM5946719v1`，�
     }
   ],
   "pending_notes": [
-    "IUCN 评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8179907/iucnRedListCategory）。",
     "两套记录都保留：2008 年发表的是基因组草案；NCBI 参考组装 GCF_059467195.1 总长 481,355,555 bp。本页不把草案和这套参考组装合成一个数字。",
     "物种本身精确起源年代 [待确认]",
     "OneZoom 仍使用异名 Physcomitrella patens"

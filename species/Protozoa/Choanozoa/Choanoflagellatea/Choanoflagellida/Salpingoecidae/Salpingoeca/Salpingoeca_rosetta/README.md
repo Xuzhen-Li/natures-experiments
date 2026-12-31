@@ -2,7 +2,7 @@
 
 # 玫瑰领鞭毛虫 · *Salpingoeca rosetta*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`1002450` · **IUCN**：`[待确认]` · **NCBI TaxID**：`946362` · **GBIF**：[`165596636`](https://www.gbif.org/species/165596636)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`1002450` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`946362` · **GBIF**：[`165596636`](https://www.gbif.org/species/165596636)  
 **遗传学问题标签**：`共生`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
@@ -124,7 +124,7 @@ NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongi
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"

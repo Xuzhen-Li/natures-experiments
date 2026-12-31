@@ -2,7 +2,7 @@
 
 # 西方蜜蜂 · *Apis mellifera*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`461645` · **IUCN**：`[待确认]` · **NCBI TaxID**：`7460` · **GBIF**：[`1341976`](https://www.gbif.org/species/1341976)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`461645` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`7460` · **GBIF**：[`1341976`](https://www.gbif.org/species/1341976)  
 **遗传学问题标签**：`长寿` · `极端代谢` · `极端感官或生物电`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing) · [没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
@@ -116,7 +116,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 西方蜜蜂在 IUCN 红色名录中的正式评估状态仍 `[待确认]`，作为全球广泛驯养的物种，其野生原始种群的评估记录在本地 `oz.sqlite` 中尚未标明。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。
 - 蜂王与夏、冬季工蜂的精确平均寿命对比统计及世代周期定量值尚 `[待确认]`，有待补查标准蜂群种群生态学实测表。
 - 蜜蜂科与 `csd` 性别决定系统的精确起源地质年代同样 `[待确认]`。
 
@@ -165,11 +165,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S6",
   "origin_quote": "Hymenoptera node 753726 and Insecta node 1062253 have no age annotation in local oz.sqlite; species-level origin [待确认].",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "温带至热带开花植物群落（全球广泛分布及驯养）",
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "同一套基因组，靠蜂王浆与表观甲基化分化出高产长寿蜂王和不育工蜂，连性别也由单基因超多等位杂合决定",
   "documentary_story": "在西方蜜蜂的蜂巢里，高产长寿的蜂王与数万只不育工蜂共用完全相同的二倍体基因组，决定命运的并不是遗传突变，而是幼虫头几天吃下的食谱：持续摄取大量蜂王浆的个体发育出硕大体型与发达卵巢，改吃普通花粉蜂蜜的姐妹则成为无生殖力的工蜂。[S1] 2008 年的 RNA 干扰实验发现，在新孵化幼虫中沉默 DNA 甲基转移酶 Dnmt3，竟能直接模拟蜂王浆效果，使大多数幼虫发育为卵巢成熟的蜂王。[S1] 与此同时，学界也围绕蜂王浆 57 kDa 蛋白 Royalactin 是否经 Egfr 独立扮演「造王开关」展开了持续检验与争鸣。[S2] 更令人意外的是，不育的巢内哺育工蜂把古老的卵黄原蛋白（vitellogenin）挪用为生产蜂王浆的原料，还把保幼激素与卵黄蛋白的调控关系彻底倒置；[S3] 而整个物种的性别决定不靠性染色体，只靠单个 csd 基因座的超多等位杂合——杂合为雌、单倍体为雄、纯合二倍体则走向遗传性死亡。[S4]",
   "earth_context": "本地 OneZoom 生命树包含节肢动物门（OTT 632179）、昆虫纲（OTT 1062253）与膜翅目（OTT 753726），但均无年代标注。西方蜜蜂及高度真社会性蜜蜂属精确起源年代仍 [待确认]，现生群落伴随被子植物传粉生态系延续至第四纪。[S4][S6]",
@@ -202,7 +208,10 @@ graph LR
       "unit": "epigenetic_switch",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["longevity", "extreme_metabolism"]
+      "problem_tags": [
+        "longevity",
+        "extreme_metabolism"
+      ]
     },
     {
       "trait_id": "csd_complementary_sex_locus",
@@ -213,7 +222,9 @@ graph LR
       "unit": "sex_locus",
       "quant_status": "measured",
       "source_id": "S4",
-      "problem_tags": ["sensory_extreme"]
+      "problem_tags": [
+        "sensory_extreme"
+      ]
     },
     {
       "trait_id": "vitellogenin_social_exploitation",
@@ -224,14 +235,21 @@ graph LR
       "unit": "endocrine_shift",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["extreme_metabolism", "longevity"]
+      "problem_tags": [
+        "extreme_metabolism",
+        "longevity"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "真社会性膜翅目昆虫，具花粉篮、咽下腺（分泌蜂王浆）与高度分工的复眼、触角嗅觉器；蜂王与工蜂在体型、卵巢发育及毒刺结构上呈显著品级二态性。",
     "physiology_zh": "营养信号与 Dnmt3 嵌合式基因体甲基化共同调控蜂王/工蜂发育轨迹；哺育蜂高表达卵黄原蛋白支持蜂王浆分泌，转岗采蜜蜂后保幼激素上升并关闭卵黄原蛋白合成。",
     "cost_zh": "单基因 csd 互补性别决定机制对近交极度敏感，二倍体纯合子死亡会迅速削弱小种群或近交蜂群的群势与生存力。",
-    "sources": ["S1", "S3", "S4"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -249,7 +267,9 @@ graph LR
     "sequencing_note": "BioProject PRJNA471592，Scaffold N50 13.62 Mb，Contig N50 5.38 Mb；NCBI Datasets 共收录 14 份该物种组装。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7460/dataset_report",
-    "sources": ["S6"]
+    "sources": [
+      "S6"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab_and_apiary",
@@ -258,7 +278,11 @@ graph LR
     "genetic_tools": "具备 225 Mb 染色体级基因组、成熟的人工幼虫饲喂、siRNA 敲降（如 Dnmt3）及蜜蜂 CRISPR 基因编辑技术，全球养蜂场易于获取标准化样本。",
     "ethics_or_permit": "IUCN 等级在本地库中 [待确认]；作为重要农业传粉昆虫，田间释放转基因蜂群须遵循生物安全与隔离规范。",
     "overall_score": "high",
-    "sources": ["S1", "S2", "S6"]
+    "sources": [
+      "S1",
+      "S2",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -310,7 +334,11 @@ graph LR
     {
       "mechanism_id": "honeybee-dnmt3-caste",
       "title_zh": "Dnmt3 DNA 甲基化营养重编程调控蜂王分化",
-      "genes_or_pathways": ["Dnmt3", "CpG gene-body methylation", "royal jelly"],
+      "genes_or_pathways": [
+        "Dnmt3",
+        "CpG gene-body methylation",
+        "royal jelly"
+      ],
       "summary_zh": "在新孵化蜜蜂幼虫中用 siRNA 沉默 DNA 甲基转移酶 Dnmt3，可模拟蜂王浆饲喂效果，使大多数处理个体发育为卵巢完全成熟的蜂王。",
       "evidence_type": "rnai_perturbation",
       "doi_or_url": "https://doi.org/10.1126/science.1153069",
@@ -320,7 +348,13 @@ graph LR
     {
       "mechanism_id": "honeybee-royalactin-egfr-debate",
       "title_zh": "Royalactin–Egfr 信号假说与重复检验争鸣",
-      "genes_or_pathways": ["Royalactin", "Egfr", "p70 S6K", "MAPK", "juvenile hormone"],
+      "genes_or_pathways": [
+        "Royalactin",
+        "Egfr",
+        "p70 S6K",
+        "MAPK",
+        "juvenile hormone"
+      ],
       "summary_zh": "2011 年报道蜂王浆 57 kDa 蛋白 Royalactin 经脂肪体 Egfr 诱导蜂王分化（且 2018 年报道其在小鼠 ESC 中激活多能性网络）；但 2016 年 Nature 重复检验对单一 Royalactin 足以造王提出质疑。",
       "evidence_type": "functional_perturbation_and_replication_debate",
       "doi_or_url": "https://doi.org/10.1038/nature10093",
@@ -330,7 +364,10 @@ graph LR
     {
       "mechanism_id": "honeybee-vitellogenin-jh-inversion",
       "title_zh": "卵黄原蛋白（vitellogenin）社会化挪用与保幼激素倒置",
-      "genes_or_pathways": ["vitellogenin", "juvenile hormone"],
+      "genes_or_pathways": [
+        "vitellogenin",
+        "juvenile hormone"
+      ],
       "summary_zh": "不育巢内哺育工蜂大量合成卵黄原蛋白作为蜂王浆蛋白来源；转为采蜜蜂时保幼激素升高并终止卵黄原蛋白合成，与昆虫常规模式相反。",
       "evidence_type": "endocrine_biochemistry",
       "doi_or_url": "https://doi.org/10.1073/pnas.0333979100",
@@ -340,7 +377,11 @@ graph LR
     {
       "mechanism_id": "honeybee-csd-sex-determination",
       "title_zh": "csd 单基因超多等位互补性别决定机制",
-      "genes_or_pathways": ["csd", "fem", "dsx"],
+      "genes_or_pathways": [
+        "csd",
+        "fem",
+        "dsx"
+      ],
       "summary_zh": "通过单一 csd 基因座众多天然等位基因的杂合与纯合/半合状态分别决定雌性与雄性发育，其中二倍体纯合子发生遗传性死亡。",
       "evidence_type": "genetic_mapping_and_review",
       "doi_or_url": "https://doi.org/10.1016/j.tig.2024.08.001",
@@ -355,7 +396,10 @@ graph LR
       "why_tractable_zh": "同巢同日龄蜂王、哺育蜂与采蜜蜂单细胞转录组/甲基化组对照，再结合原始真社会性近亲地熊蜂（OTT 161197）及哺乳动物真社会性趋同种裸鼹鼠（OTT 1048195）即可定位保守长寿模块。",
       "negative_ott": 161197,
       "convergent_ott": 1048195,
-      "problem_tags": ["longevity", "extreme_metabolism"]
+      "problem_tags": [
+        "longevity",
+        "extreme_metabolism"
+      ]
     },
     {
       "puzzle_id": "honeybee-csd-heterodimer-recognition",
@@ -363,7 +407,9 @@ graph LR
       "why_tractable_zh": "依托 225 Mb 染色体参考基因组（GCA_003254395.2）、天然等位测序与结构生物学可解析自非自蛋白识别界面。",
       "negative_ott": 505714,
       "convergent_ott": null,
-      "problem_tags": ["sensory_extreme"]
+      "problem_tags": [
+        "sensory_extreme"
+      ]
     }
   ],
   "problem_tags": [
@@ -410,7 +456,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "西方蜜蜂 IUCN 红色名录正式评估状态 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。",
     "蜂王与夏季/冬季工蜂精确平均寿命对比实测值及世代周期 [待确认]",
     "蜜蜂科与 csd 系统精确起源地质年代 [待确认]"
   ]

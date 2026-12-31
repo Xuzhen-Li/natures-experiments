@@ -2,7 +2,7 @@
 
 # Klebsormidium nitens · *Klebsormidium nitens*
 
-**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`899673` · **IUCN**：`[待确认]` · **NCBI TaxID**：`105231` · **GBIF**：[`2638365`](https://www.gbif.org/species/2638365)  
+**研究成熟度**：`新兴模式（emerging_model）` · **OTT**：`899673` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`105231` · **GBIF**：[`2638365`](https://www.gbif.org/species/2638365)  
 **遗传学问题标签**：`登陆`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -97,7 +97,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
 ---
@@ -130,7 +130,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -317,7 +317,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]
 }

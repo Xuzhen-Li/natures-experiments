@@ -150,11 +150,17 @@ flowchart LR
   "origin_kind": null,
   "origin_source": "S3",
   "origin_quote": "The gray mangrove [Avicennia marina (Forsk.) Vierh.] is the most widely distributed mangrove species, ranging throughout the Indo-West Pacific.",
-  "earth_periods": ["quaternary", "neogene", "paleogene"],
+  "earth_periods": [
+    "quaternary",
+    "neogene",
+    "paleogene"
+  ],
   "habitat_biome": "印度洋—西太平洋热带至温带潮间带高盐滨海滩涂与红树林湿地",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "扎根在海水天天淹没的潮间带滩涂，靠叶面数以万计的盐腺把钠离子泵出体外结晶",
   "documentary_story": "对绝大多数陆生开花植物来说，海水浇灌几乎等同于立刻枯死，但纵贯印度洋至西太平洋海岸的白骨壤，却把天天受潮水浸泡的高盐滩涂变成了自己的家园。[S1][S3] 盐度梯度实验显示了一个反直觉的现象：在 200 mM 氯化钠的中度盐水中，白骨壤幼苗的干重与光合能力反而高于淡水组；即便盐度升至 400 mM，根部钠离子不断累积，叶片里的钠含量却仍被稳稳压在恒定水平，叶面则析出一层晶莹盐粒。[S1] 秘密藏在叶上表皮密布的多细胞盐腺里：富含线粒体的分泌细胞同步上调 SOS1、NHX1 钠氢逆向转运蛋白、质子泵和钾通道，并关闭钠内流通道 HKT1，日夜不停地向外泵盐——且夜间泌盐效率显著高于白昼。直到长期超盐胁迫使盐腺密度下降 47%、白昼泌盐下跌 33%，这套精密的植物脱盐泵才显露出它的生理边界。[S1][S2]",
   "earth_context": "白骨壤属于被子植物唇形目爵床科，是从陆生祖先独立二次适应海陆交界潮间带的代表性红树林谱系，现今分布横跨整个印度洋—西太平洋海岸直至阿拉伯湾极端高热高盐边缘（第四纪）。本地 OneZoom 生命树中爵床科节点未标注年代，其精确种级起源年代仍 [待确认]。[S3][S5]",
@@ -187,7 +193,9 @@ flowchart LR
       "unit": "mM NaCl",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["salinity_tolerance"]
+      "problem_tags": [
+        "salinity_tolerance"
+      ]
     },
     {
       "trait_id": "hypersalinity_gland_plasticity",
@@ -198,14 +206,20 @@ flowchart LR
       "unit": "%",
       "quant_status": "measured",
       "source_id": "S2",
-      "problem_tags": ["salinity_tolerance", "extreme_metabolism"]
+      "problem_tags": [
+        "salinity_tolerance",
+        "extreme_metabolism"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "潮间带木本乔木/灌木，叶片上表皮密布由分泌细胞与柄细胞构成的多细胞盐腺，胞内原生质致密、富含线粒体与胞间连丝；长期超盐下叶片变小变厚、角质层增厚且盐腺下陷。",
     "physiology_zh": "在 400 mM NaCl 下通过协同上调 SOS1、NHX1、AHA1、VHA-c1、AKT1、HAK5、GORK 并下调 HKT1 主动向叶面泌盐，且夜间泌盐高于白昼；至 600 mM NaCl 时出现叶绿体类囊体肿胀与 Fv/Fm 下降。",
     "cost_zh": "高耗能主动排盐需投入密集线粒体供能，长期超盐导致盐腺退化、气孔导度与 CO2 同化率全面下降。",
-    "sources": ["S1", "S2"]
+    "sources": [
+      "S1",
+      "S2"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -223,7 +237,10 @@ flowchart LR
     "sequencing_note": "已公开两套独立染色体级参考基因组（GCA_019155195.1 / PRJNA392013 与 GCA_013168755.1 / PRJNA629068），注释 45,032 个蛋白编码基因，并配套阿拉伯湾重测序局域适应数据；两套染色体骨架数都保留：一套记为 31 条，一套记为 32 条。本页不把它们合成一个数字。。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/82927/dataset_report",
-    "sources": ["S3", "S4"]
+    "sources": [
+      "S3",
+      "S4"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "greenhouse_and_field",
@@ -232,7 +249,12 @@ flowchart LR
     "genetic_tools": "拥有两套染色体级参考基因组、45,032 基因高质量注释、多盐度表皮 qPCR/转录组与群体 FST 扫描体系；稳定遗传转化尚待完善。",
     "ethics_or_permit": "IUCN 无危（LC）；CITES 附录级别 [待确认]。滨海红树林湿地采样须遵守当地海岸带湿地保护规定。",
     "overall_score": "high",
-    "sources": ["S1", "S3", "S4", "S5"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ]
   },
   "close_negative_controls": [
     {
@@ -283,7 +305,16 @@ flowchart LR
     {
       "mechanism_id": "avicennia-salt-gland-transporters",
       "title_zh": "盐腺表皮协同上调 SOS1/NHX1/质子泵并下调 HKT1 主动泌盐",
-      "genes_or_pathways": ["SOS1", "NHX1", "AHA1", "VHA-c1", "AKT1", "HAK5", "GORK", "HKT1"],
+      "genes_or_pathways": [
+        "SOS1",
+        "NHX1",
+        "AHA1",
+        "VHA-c1",
+        "AKT1",
+        "HAK5",
+        "GORK",
+        "HKT1"
+      ],
       "summary_zh": "在 400 mM NaCl 处理下，白骨壤富含盐腺的叶上表皮上调 Na+/H+ 逆向转运体（SOS1、NHX1）、H+-ATP 酶（AHA1、VHA-c1）与 K+ 通道（AKT1、HAK5、GORK），同时下调 Na+ 内流转运体 HKT1，维持叶片钠离子稳态。",
       "evidence_type": "physiological_and_expression",
       "doi_or_url": "https://doi.org/10.1093/treephys/tpad002",
@@ -293,7 +324,10 @@ flowchart LR
     {
       "mechanism_id": "avicennia-hypersalinity-ceiling",
       "title_zh": "长期超盐导致的盐腺密度缩减与昼夜泌盐节律",
-      "genes_or_pathways": ["salt gland ultrastructure", "nocturnal salt secretion"],
+      "genes_or_pathways": [
+        "salt gland ultrastructure",
+        "nocturnal salt secretion"
+      ],
       "summary_zh": "野外对比显示长期超盐生境成树盐腺频率较常规海水点位降低 47%、白昼泌盐降低 33%，且胞内线粒体与核糖体减少；但在两类生境下夜间泌盐均高于白昼。",
       "evidence_type": "field_ecophysiology",
       "doi_or_url": "https://doi.org/10.1111/ppl.70105",
@@ -308,7 +342,10 @@ flowchart LR
       "why_tractable_zh": "白骨壤已有两套高质量染色体级基因组与 45,032 基因注释，温室幼苗取材方便，与芝麻（OTT 504628）做叶原基单细胞转录组对照即可直接锁定盐腺特异发育调控因子。",
       "negative_ott": 504628,
       "convergent_ott": 81500,
-      "problem_tags": ["salinity_tolerance", "terrestrialization"]
+      "problem_tags": [
+        "salinity_tolerance",
+        "terrestrialization"
+      ]
     },
     {
       "puzzle_id": "avicennia-nocturnal-secretion-clock",
@@ -316,7 +353,10 @@ flowchart LR
       "why_tractable_zh": "可在人工光暗翻转气候室下对 200–400 mM NaCl 幼苗进行昼夜连续离子流微测与表皮时序转录组采样，直接拆解生物钟与水势贡献。",
       "negative_ott": 504628,
       "convergent_ott": 347103,
-      "problem_tags": ["salinity_tolerance", "extreme_metabolism"]
+      "problem_tags": [
+        "salinity_tolerance",
+        "extreme_metabolism"
+      ]
     }
   ],
   "problem_tags": [

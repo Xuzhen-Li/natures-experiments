@@ -163,11 +163,18 @@ flowchart LR
   "origin_kind": "oz_node",
   "origin_source": "S6",
   "origin_quote": "Dipnoi node 29500 age 277.0 Ma; Sarcopterygii node 458402 age 420.0 Ma in local oz.sqlite; Neoceratodus limb-like fins static ~100 Myr.",
-  "earth_periods": ["devonian", "permian", "cretaceous", "quaternary"],
+  "earth_periods": [
+    "devonian",
+    "permian",
+    "cretaceous",
+    "quaternary"
+  ],
   "habitat_biome": "澳大利亚昆士兰东南部缓流淡水河流（布里斯班河、伯内特河、玛丽河等）",
   "iucn_status": "EN",
   "retrieved_on": "2026-12-21",
-  "authors": ["main-assistant"],
+  "authors": [
+    "main-assistant"
+  ],
   "hook_title": "四足动物现存最近的鱼类亲戚，携带着比人类大 14 倍的巨型基因组",
   "documentary_story": "在澳大利亚昆士兰东南部流速缓慢的淡水水域里，澳洲肺鱼披着厚重的圆鳞，用两对宽阔带骨的肉质偶鳍慢慢贴着河底划动，并不时浮上水面吞咽空气。系统发育基因组学一再确认，肺鱼是包括人类在内的所有陆生四足动物现存最近的鱼类亲戚；与把偶鳍退化成细丝的非洲和南美肺鱼不同，澳洲肺鱼的肉质鳍形态在近一亿年里几乎保持静止，留存着泥盆纪肉鳍鱼准备迈向陆地时的模样。[S1][S2] 更惊人的是它细胞核里的遗传卷宗：染色体级组装显示，它的基因组体积约是人类的 14 倍，其中约 90% 是至今仍在活跃扩增的重复序列，却依然完整保住了远古脊椎动物的染色体共线性骨架。[S1][S2] 它同样是一位长寿老者，对昆士兰三河野生个体鳞片的碳-14 测年已记录到 77 岁高龄，而基于斑马鱼位点迁移建立的 DNA 甲基化时钟甚至能以不到 1 年的误差为它无创测龄。[S3][S4]",
   "earth_context": "肉鳍鱼（Sarcopterygii）在志留纪—泥盆纪之交（约 420 Ma）分化，并于泥盆纪推动了脊椎动物由水登陆的关键转折；本地 OneZoom 生命树将现生肺鱼冠群（Dipnoi）标定在二叠纪早期约 277.0 Ma。澳洲肺鱼自身的类肢偶鳍形态已稳定延续约 100 Ma（白垩纪至今），现今作为濒危孓遗种退守昆士兰淡水河流（第四纪）。[S1][S2][S6]",
@@ -200,7 +207,9 @@ flowchart LR
       "unit": "Gb",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["genome_expansion"]
+      "problem_tags": [
+        "genome_expansion"
+      ]
     },
     {
       "trait_id": "terrestrialization_preadaptations",
@@ -211,7 +220,9 @@ flowchart LR
       "unit": null,
       "quant_status": "qualitative",
       "source_id": "S1",
-      "problem_tags": ["terrestrialization"]
+      "problem_tags": [
+        "terrestrialization"
+      ]
     },
     {
       "trait_id": "long_lived_freshwater_relic",
@@ -222,14 +233,21 @@ flowchart LR
       "unit": "years",
       "quant_status": "measured",
       "source_id": "S3",
-      "problem_tags": ["longevity"]
+      "problem_tags": [
+        "longevity"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "具有厚重的圆鳞、单肺构造以及两对富含内部骨骼支撑的桨叶状肉质偶鳍，其肢样鳍形态与泥盆纪化石亲戚相似并已停滞演化约 1 亿年。",
     "physiology_zh": "可兼行鳃呼吸与肺呼吸，基因组中肺表面活性物质与空气嗅觉受体高度扩张；野生个体可活至 77 岁以上且寿命增长伴随可预测的 DNA 甲基化变化。",
     "cost_zh": "约 14 倍于人类的巨型基因组带来沉重的细胞复制负荷；狭窄的昆士兰淡水分布区与缓慢补充速率使其对水坝和栖息地扰动高度敏感（IUCN 濒危 EN）。",
-    "sources": ["S1", "S2", "S3", "S4"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -247,7 +265,11 @@ flowchart LR
     "sequencing_note": "康斯坦茨大学提交的染色体级组装 GCA_016271365.2（neoFor_v3.1，46 条序列，锚定 21 条染色体，Contig N50 1.40 Gb，BioProject PRJNA644903）；2024 年同期已补齐非洲肺鱼与 91 Gb 南美肺鱼基因组形成全肺鱼比较框架。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7892/dataset_report",
-    "sources": ["S1", "S2", "S5"]
+    "sources": [
+      "S1",
+      "S2",
+      "S5"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "zoo_or_botanic",
@@ -256,7 +278,12 @@ flowchart LR
     "genetic_tools": "已具备顶级染色体级参考基因组、全肺鱼比较基因组及非致死 DNA 甲基化表观时钟；发育功能研究主要依赖胚胎原位表达分析及斑马鱼/小鼠异源增强子验证。",
     "ethics_or_permit": "IUCN 濒危（EN），受澳大利亚联邦及州级野生动物法严格保护，禁止致死性耳石采样，须采用非致死鳞片/鳍条取样并持科研许可；CITES 附录级别 [待确认]。",
     "overall_score": "medium",
-    "sources": ["S1", "S3", "S4", "S6"]
+    "sources": [
+      "S1",
+      "S3",
+      "S4",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -308,7 +335,12 @@ flowchart LR
     {
       "mechanism_id": "lungfish-te-piRNA-expansion",
       "title_zh": "活跃 LINEs 转座子扩张与 piRNA / KRAB 抑制因子缩减",
-      "genes_or_pathways": ["LINEs", "piRNA", "C2H2 zinc-finger", "KRAB"],
+      "genes_or_pathways": [
+        "LINEs",
+        "piRNA",
+        "C2H2 zinc-finger",
+        "KRAB"
+      ],
       "summary_zh": "澳洲肺鱼基因组约 14 倍于人类，90% 为活跃的基因间区与内含子重复序列（主要为类似四足动物的 LINEs）；全肺鱼比较表明这与抑制转座子的 piRNA 及 C2H2 锌指/KRAB 基因缩减相关，却仍维持了远古脊椎动物染色体共线性。",
       "evidence_type": "comparative_genomics",
       "doi_or_url": "https://doi.org/10.1038/s41586-024-07830-1",
@@ -318,7 +350,12 @@ flowchart LR
     {
       "mechanism_id": "lungfish-terrestrialization-toolkit",
       "title_zh": "偶鳍类肢发育基因表达与空气呼吸/嗅觉基因扩张",
-      "genes_or_pathways": ["hoxc13", "sall1", "lung surfactants", "odorant receptors"],
+      "genes_or_pathways": [
+        "hoxc13",
+        "sall1",
+        "lung surfactants",
+        "odorant receptors"
+      ],
       "summary_zh": "澳洲肺鱼肉质偶鳍已获得类似四足动物肢体的 hoxc13 与 sall1 表达模式，同时肺表面活性物质基因加速演化并复制、空气嗅觉受体基因家族扩张，构成脊椎动物登陆的关键遗传前适应。",
       "evidence_type": "comparative_genomics_and_evo_devo",
       "doi_or_url": "https://doi.org/10.1038/s41586-021-03198-8",
@@ -333,7 +370,10 @@ flowchart LR
       "why_tractable_zh": "澳洲肺鱼已有染色体级完整组装（GCA_016271365.2），与紧凑基因组的斑马鱼和独立巨型基因组的墨西哥钝口螈并列做长读长全长转录组测序，即可定量比较超长内含子的共转录剪接策略。",
       "negative_ott": 1005914,
       "convergent_ott": 984726,
-      "problem_tags": ["genome_expansion", "terrestrialization"]
+      "problem_tags": [
+        "genome_expansion",
+        "terrestrialization"
+      ]
     },
     {
       "puzzle_id": "lungfish-epigenetic-clock-longevity",
@@ -341,7 +381,10 @@ flowchart LR
       "why_tractable_zh": "已有高相关度非致死表观时钟（cor = 0.98）及多河龄段样本框架，可在不伤害濒危个体的前提下开展跨年龄段表观组与发育基因调控分析。",
       "negative_ott": 1005914,
       "convergent_ott": 984726,
-      "problem_tags": ["longevity", "genome_expansion"]
+      "problem_tags": [
+        "longevity",
+        "genome_expansion"
+      ]
     }
   ],
   "problem_tags": [

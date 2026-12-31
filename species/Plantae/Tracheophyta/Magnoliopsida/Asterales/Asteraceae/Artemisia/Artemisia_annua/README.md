@@ -2,7 +2,7 @@
 
 # 黄花蒿 · *Artemisia annua*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`637444` · **IUCN**：`[待确认]` · **NCBI TaxID**：`35608` · **GBIF**：[`8373355`](https://www.gbif.org/species/8373355)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`637444` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`35608` · **GBIF**：[`8373355`](https://www.gbif.org/species/8373355)  
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
@@ -97,7 +97,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。
 - 寿命和世代时间 [待确认]
 
 ---
@@ -130,7 +130,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -317,7 +317,7 @@ AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。",
     "寿命和世代时间 [待确认]"
   ]
 }

@@ -2,7 +2,7 @@
 
 # 大肠杆菌 · *Escherichia coli*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`756477` · **IUCN**：`[待确认]` · **NCBI TaxID**：`562` · **GBIF**：[`232209463`](https://www.gbif.org/species/232209463)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`756477` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`562` · **GBIF**：[`232209463`](https://www.gbif.org/species/232209463)  
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -96,7 +96,7 @@ K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残�
 
 ### 4. 待核实事项
 
-- 大肠杆菌 IUCN 等级不适用，记为 `[待确认]`。
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/232209463/iucnRedListCategory）。
 - GBIF 有一条记录将本种标为 DOUBTFUL。
 - OneZoom 物种节点没有 ozid，定位使用菌株 W3110。
 - 1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。
@@ -133,7 +133,7 @@ K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -322,7 +322,7 @@ K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残�
     }
   ],
   "pending_notes": [
-    "大肠杆菌 IUCN 等级不适用，记为 `[待确认]`。",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/232209463/iucnRedListCategory）。",
     "GBIF 有一条记录将本种标为 DOUBTFUL。",
     "OneZoom 物种节点没有 ozid，定位使用菌株 W3110。",
     "1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。",

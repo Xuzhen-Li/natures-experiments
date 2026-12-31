@@ -195,11 +195,18 @@ graph LR
   "origin_kind": null,
   "origin_source": "S9",
   "origin_quote": "CHIROPTERA node 574724 age 59.056075 Ma, Pteropodidae node 574742 age 20.818925 Ma and Mammalia node 244265 age 180.0 Ma in local oz.sqlite; species-level origin of Rousettus aegyptiacus [待确认].",
-  "earth_periods": ["jurassic", "paleogene", "neogene", "quaternary"],
+  "earth_periods": [
+    "jurassic",
+    "paleogene",
+    "neogene",
+    "quaternary"
+  ],
   "habitat_biome": "旧大陆果蝠；洞穴等栖息细节与精确分布定量 [待确认]。本轮配图含取食与动物园倒挂个体。",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "马尔堡病毒自然储存宿主；本种基因组扩展 KLRC/KLRD、MHC I 与 I 型干扰素；类器官组成性高表达 IFNε 与 ISG。Ahn 2019 NLRP3 与 Xie 2018 STING 实验物种不含 Rousettus，不能写成本种结果",
   "documentary_story": "埃及果蝠是马尔堡病毒的自然储存宿主。Pavlovich 2018 测序并分析 Rousettus aegyptiacus 基因组，发现 KLRC/KLRD 家族、MHC I 类基因与 I 型干扰素被扩展并多样化，并据此提出耐受可能是蝙蝠无症状带毒的关键。[S1] Ahn 2019 报道蝙蝠原代免疫细胞 NLRP3 炎症小体激活显著减弱，但 PMC 全文实验物种是 Pteropus alecto，并延伸到 Myotis davidii，全文没有 Rousettus。[S2] Xie 2018 证明蝙蝠 STING 第 358 位丝氨酸被替换导致干扰素激活减弱，功能实验物种是 Myotis davidii、Pteropus alecto 与 Rhinolophus sinicus，全文也没有 Rousettus；本种该位点是否同样替换仍待确认。[S3] 本种幼体、亚成体与成体免疫细胞图谱显示组成随年龄变化，吞噬与脾脏淋巴细胞增殖相似。[S4] 本种 RIG-I 能识别 SARS-CoV-2 感染。[S5] 本种呼吸道与肠道类器官组成性高表达 IFNε 与 ISG。[S6] 实验感染后，MARV 在肝脏的复制信号远低于 KASV，并伴随局限的干扰素刺激应答。[S7] 当前 Datasets 同时把 2025 染色体级 GCA_014176215.2 与 2020 Scaffold GCF_014176215.1 标为 reference genome。[S8]",
   "earth_context": "本地 OneZoom 叶节点 Rousettus aegyptiacus（OTT 813034）无年代。科 Pteropodidae age 20.818925 Ma，目 CHIROPTERA age 59.056075 Ma，纲 Mammalia age 180.0 Ma。库内无 Rousettus 属节点。物种级起源仍 [待确认]。现生个体存续至第四纪，IUCN LC。[S9]",
@@ -232,7 +239,9 @@ graph LR
       "unit": "immune_gene_family",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "rousettus_aegyptiacus_constitutive_ifne_isg",
@@ -243,7 +252,9 @@ graph LR
       "unit": "mucosal_innate_immunity",
       "quant_status": "measured",
       "source_id": "S6",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "rousettus_aegyptiacus_marv_controlled_liver_response",
@@ -254,14 +265,22 @@ graph LR
       "unit": "fold_lower_MARV_ISH_vs_KASV_at_3_DPI",
       "quant_status": "measured",
       "source_id": "S7",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "狐蝠科果蝠。2026 年淋巴系统图谱摘要描述脾边缘区发达。免疫细胞组成随幼体到成体变化：幼体富集 CD79a+ B 细胞，成体以中性粒细胞、CD206+ 髓系细胞和 CD3+ T 细胞为主。",
     "physiology_zh": "马尔堡病毒自然储存宿主。RIG-I 可识别 SARS-CoV-2。类器官组成性高表达 IFNε 与 ISG。MARV 肝脏复制受控。NLRP3 与 STING S358 结论目前来自其他蝙蝠物种，本种是否相同 [待确认]。",
     "cost_zh": "姐妹属与其他蝙蝠的炎症小体、STING 结果若直接写成本种，会把实验边界抹掉。两条 reference 基因组必须并列。",
-    "sources": ["S1", "S4", "S5", "S6", "S7"]
+    "sources": [
+      "S1",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -279,7 +298,10 @@ graph LR
     "sequencing_note": "染色体数取 GCA_014176215.2 的 total_number_of_chromosomes=19。GCF_014176215.1 的 total_number_of_chromosomes 为 null。Pavlovich 2018 组装版本与当前 mRouAeg1.pri 的对应关系 [待确认]。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9407/dataset_report",
-    "sources": ["S1", "S8"]
+    "sources": [
+      "S1",
+      "S8"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -288,7 +310,12 @@ graph LR
     "genetic_tools": "拥有本种基因组、单细胞免疫图谱、RIG-I 比较、呼吸道/肠道类器官与 MARV/KASV 实验感染。本体基因编辑本轮未核到 [待确认]。",
     "ethics_or_permit": "IUCN LC；涉及马尔堡等病毒的实验须在相应生物安全等级实验室进行，并遵循当地实验动物与病原规范。",
     "overall_score": "medium",
-    "sources": ["S1", "S6", "S7", "S8"]
+    "sources": [
+      "S1",
+      "S6",
+      "S7",
+      "S8"
+    ]
   },
   "close_negative_controls": [
     {
@@ -393,7 +420,11 @@ graph LR
     {
       "mechanism_id": "rousettus-genome-klrc-klrd-ifn-expansion",
       "title_zh": "本种基因组扩展 KLRC/KLRD、MHC I 与 I 型干扰素",
-      "genes_or_pathways": ["KLRC/KLRD", "MHC class I", "type I interferons"],
+      "genes_or_pathways": [
+        "KLRC/KLRD",
+        "MHC class I",
+        "type I interferons"
+      ],
       "summary_zh": "Pavlovich 2018 测序组装分析 Rousettus aegyptiacus 基因组，发现 KLRC/KLRD 家族、MHC I 与 I 型干扰素扩展并多样化。",
       "evidence_type": "genome_assembly_and_comparative_annotation",
       "doi_or_url": "https://doi.org/10.1016/j.cell.2018.03.070",
@@ -403,7 +434,12 @@ graph LR
     {
       "mechanism_id": "rousettus-organoid-constitutive-ifne-isg",
       "title_zh": "本种类器官组成性高表达 IFNε 与 ISG",
-      "genes_or_pathways": ["IFNε", "ISGs", "type I interferon", "type III interferon"],
+      "genes_or_pathways": [
+        "IFNε",
+        "ISGs",
+        "type I interferon",
+        "type III interferon"
+      ],
       "summary_zh": "Kellner 2025 建立本种呼吸道与肠道类器官；与人对应组织相比，组成性高表达 IFNε 与 ISG。",
       "evidence_type": "organoid_and_mucosal_transcriptomics",
       "doi_or_url": "https://doi.org/10.1038/s41590-025-02155-1",
@@ -413,7 +449,11 @@ graph LR
     {
       "mechanism_id": "rousettus-marv-vs-kasv-liver-control",
       "title_zh": "肝脏对 MARV 复制的控制强于 KASV",
-      "genes_or_pathways": ["interferon-stimulated responses", "MARV", "KASV"],
+      "genes_or_pathways": [
+        "interferon-stimulated responses",
+        "MARV",
+        "KASV"
+      ],
       "summary_zh": "实验感染后第 3 天，复制中的 MARV 原位杂交信号比 KASV 低 300 倍，免疫细胞募集少，IFN 刺激应答局限。",
       "evidence_type": "experimental_infection_histopathology",
       "doi_or_url": "https://doi.org/10.1016/j.antiviral.2025.106211",
@@ -428,7 +468,9 @@ graph LR
       "why_tractable_zh": "Ahn 2019 实验物种是 Pteropus alecto（OTT 813028），全文无 Rousettus。可用本种原代免疫细胞重复 NLRP3 读出。",
       "negative_ott": 813028,
       "convergent_ott": 1048195,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "rousettus-sting-s358-status",
@@ -436,7 +478,9 @@ graph LR
       "why_tractable_zh": "Xie 2018 功能实验物种是 Myotis davidii、Pteropus alecto、Rhinolophus sinicus，全文无 Rousettus。可先核对本种 STING 序列再做功能实验。",
       "negative_ott": 813028,
       "convergent_ott": 400227,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

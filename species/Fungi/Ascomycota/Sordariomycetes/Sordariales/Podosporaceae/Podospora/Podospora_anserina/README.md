@@ -2,7 +2,7 @@
 
 # Podospora anserina · *Podospora anserina*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`155361` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2587412` · **GBIF**：[`5254074`](https://www.gbif.org/species/5254074)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`155361` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`2587412` · **GBIF**：[`5254074`](https://www.gbif.org/species/5254074)  
 **遗传学问题标签**：`衰老`
 **大生物学问题**：[有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing) · [性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
 
@@ -97,7 +97,7 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
 ### 4. 待核实事项
 
 - 物种精确起源年代 [待确认]
-- IUCN 等级 [待确认]
+- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5254074/iucnRedListCategory）。
 - 原图较小，960 像素缩略图由原图放大
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
@@ -132,7 +132,7 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"
@@ -328,7 +328,7 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
   ],
   "pending_notes": [
     "物种精确起源年代 [待确认]",
-    "IUCN 等级 [待确认]",
+    "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5254074/iucnRedListCategory）。",
     "原图较小，960 像素缩略图由原图放大",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]

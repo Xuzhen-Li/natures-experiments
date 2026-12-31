@@ -2,7 +2,7 @@
 
 # 火炬松 · *Pinus taeda*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1075736` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3352` · **GBIF**：[`5285241`](https://www.gbif.org/species/5285241)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1075736` · **IUCN**：`LC` · **NCBI TaxID**：`3352` · **GBIF**：[`5285241`](https://www.gbif.org/species/5285241)  
 **遗传学问题标签**：`基因组扩张`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size) · [植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -127,7 +127,7 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "LC",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

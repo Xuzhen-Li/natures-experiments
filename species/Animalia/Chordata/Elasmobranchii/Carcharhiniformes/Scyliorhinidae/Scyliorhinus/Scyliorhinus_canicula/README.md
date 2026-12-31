@@ -169,11 +169,17 @@ graph LR
   "origin_kind": null,
   "origin_source": "S7",
   "origin_quote": "Local OneZoom has CHONDRICHTHYES node 278108 age 420.0 and Gnathostomata node 278114 age 460.0; Elasmobranchii, Carcharhiniformes, Scyliorhinidae and Scyliorhinus nodes MISS; species-level origin [待确认].",
-  "earth_periods": ["silurian", "devonian", "quaternary"],
+  "earth_periods": [
+    "silurian",
+    "devonian",
+    "quaternary"
+  ],
   "habitat_biome": "水族箱成体与卵鞘胚胎已核验实拍；野生分布、水深与底质 [待确认]",
   "iucn_status": "LC",
   "retrieved_on": "2026-12-23",
-  "authors": ["grok-4.7-high"],
+  "authors": [
+    "grok-4.7-high"
+  ],
   "hook_title": "半透明卵鞘里发育的卵生软骨鱼，配齐 31 条染色体级基因组；脾脏约 4 个月出现，但脾原基 Nkx2-5/Tlx1 与脾脏 DC/FDC 图谱仍待确认",
   "documentary_story": "小斑猫鲨把下一代封进半透明卵鞘，蜷曲的橙色胚胎隔着鞘壁就能看见，附着丝把这枚卵鞘固定住。[S8] 成体细长、布满小黑斑，吻端有鼻须，是卵生软骨鱼里便于连续观察胚胎的小型代表。1993 年发育观察记录：胸腺、脾脏与 Leydig 器官约在 4 个月出现，epigonal 与肠相关淋巴髓样组织最晚分化。[S1] 这条时序让卵鞘胚胎成为追踪有颌类早期脾脏与造血器官出现顺序的窗口。可是本轮检索没有找到猫鲨脾原基 Nkx2-5/Tlx1 专项论文，脾脏 DC/FDC 单细胞图谱也未核到，这两项只能标待确认，不能写成已经阐明的发育机制。[S1] 免疫基因组一侧已经落地：全部 TCR 与 CD3 基因已被鉴定并做了多组织表达分析，同一基因组区域有三个 MHC IIβ 位点，还可诱导抗原特异单体 IgM 应答。[S2][S3][S4] 2024 年工作又把参考基因组、转录组与形态数据整合起来，讨论有颌类感觉器官演化。[S5] 桑格研究所 2021 年发布的参考组装达到染色体级，共 31 条染色体，为后续把胚胎时序接到基因组上准备了底图。[S6]",
   "earth_context": "本地 OneZoom 无 Elasmobranchii、Carcharhiniformes、Scyliorhinidae 与 Scyliorhinus 节点。可挂靠的最近已核上级为 CHONDRICHTHYES（OTT 278108，age 420.0）与 Gnathostomata（OTT 278114，age 460.0）。物种级起源年代仍 [待确认]。现生个体见于水族箱饲养记录，野生分布 [待确认]。[S7][S8]",
@@ -206,7 +212,9 @@ graph LR
       "unit": "reproductive_mode",
       "quant_status": "measured",
       "source_id": "S8",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "trait_id": "scyliorhinus_canicula_spleen_timing",
@@ -217,14 +225,22 @@ graph LR
       "unit": "developmental_timing",
       "quant_status": "measured",
       "source_id": "S1",
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "anatomy_physiology": {
     "anatomy_zh": "细长小型猫鲨，体表小黑斑，吻端有鼻须；胚胎在半透明卵鞘内发育。淋巴髓样器官包括胸腺、脾脏、Leydig 器官、epigonal 与肠相关组织。",
     "physiology_zh": "已鉴定全部 TCR 与 CD3 基因，同一基因组区域有三个 MHC IIβ 位点，并可诱导抗原特异单体 IgM 应答。脾脏 DC/FDC 细胞身份本轮未核到。",
     "cost_zh": "卵鞘胚胎虽便于观察，但脾原基分子发育与脾脏单细胞图谱仍缺，限制了把它直接写成已解真脾脏发育模型。",
-    "sources": ["S1", "S2", "S3", "S4", "S8"]
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S8"
+    ]
   },
   "genome_profile": {
     "has_reference_genome": true,
@@ -242,7 +258,10 @@ graph LR
     "sequencing_note": "Datasets 记录为 Chromosome 级；测序平台与组装软件细节本轮笔记未展开 [待确认]。备用单倍型 GCA_902713625.2。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7830/dataset_report",
-    "sources": ["S5", "S6"]
+    "sources": [
+      "S5",
+      "S6"
+    ]
   },
   "experimental_tractability": {
     "lab_or_field": "lab",
@@ -251,7 +270,11 @@ graph LR
     "genetic_tools": "已有 31 条染色体级参考基因组、TCR/CD3 与 MHC IIβ 基因鉴定，以及感觉器官转录组整合。脾原基 Nkx2-5/Tlx1 功能实验与脾脏单细胞图谱 [待确认]。本体基因编辑流程 [待确认]。",
     "ethics_or_permit": "本地 OneZoom IUCN 为 LC。实验取材仍须遵守软骨鱼伦理与当地采样许可；具体许可条款 [待确认]。",
     "overall_score": "medium",
-    "sources": ["S1", "S5", "S6"]
+    "sources": [
+      "S1",
+      "S5",
+      "S6"
+    ]
   },
   "close_negative_controls": [
     {
@@ -317,7 +340,13 @@ graph LR
     {
       "mechanism_id": "scyliorhinus-canicula-lymphomyeloid-timing",
       "title_zh": "淋巴髓样器官出现时序：脾脏约在 4 个月出现",
-      "genes_or_pathways": ["thymus", "spleen", "Leydig organ", "epigonal", "gut-associated lymphomyeloid tissue"],
+      "genes_or_pathways": [
+        "thymus",
+        "spleen",
+        "Leydig organ",
+        "epigonal",
+        "gut-associated lymphomyeloid tissue"
+      ],
       "summary_zh": "1993 年发育观察记录胸腺、脾脏与 Leydig 器官约在 4 个月出现，epigonal 与肠相关淋巴髓样组织最晚分化。该文给出器官时序，未报告 Nkx2-5/Tlx1 脾原基分子机制。",
       "evidence_type": "developmental_anatomy",
       "doi_or_url": "https://doi.org/10.1016/s0145-305x(05)80006-0",
@@ -327,7 +356,10 @@ graph LR
     {
       "mechanism_id": "scyliorhinus-canicula-tcr-cd3",
       "title_zh": "全部 TCR 与 CD3 基因鉴定及多组织表达",
-      "genes_or_pathways": ["TCR", "CD3"],
+      "genes_or_pathways": [
+        "TCR",
+        "CD3"
+      ],
       "summary_zh": "2017 年研究鉴定小斑猫鲨全部 TCR 与 CD3 基因，并在广泛组织中分析表达，为软骨鱼 T 细胞受体复合体演化提供本种直接证据。",
       "evidence_type": "gene_characterization_and_expression",
       "doi_or_url": "https://doi.org/10.1016/j.dci.2017.04.015",
@@ -337,7 +369,9 @@ graph LR
     {
       "mechanism_id": "scyliorhinus-canicula-mhc-iib-loci",
       "title_zh": "同一基因组区域三个 MHC IIβ 位点",
-      "genes_or_pathways": ["MHC IIβ"],
+      "genes_or_pathways": [
+        "MHC IIβ"
+      ],
       "summary_zh": "2023 年在小斑猫鲨同一基因组区域鉴定三个 MHC IIβ 位点，且均在不同组织中表达。",
       "evidence_type": "mhc_locus_characterization",
       "doi_or_url": "https://doi.org/10.1038/s41598-023-30876-6",
@@ -347,7 +381,9 @@ graph LR
     {
       "mechanism_id": "scyliorhinus-canicula-monomeric-igm",
       "title_zh": "可诱导抗原特异单体 IgM 应答",
-      "genes_or_pathways": ["IgM"],
+      "genes_or_pathways": [
+        "IgM"
+      ],
       "summary_zh": "2013 年实验表明小斑猫鲨可产生抗原特异单体 IgM 应答，轮廓与此前护士鲨报道相近。",
       "evidence_type": "humoral_immunization",
       "doi_or_url": "https://doi.org/10.1016/j.fsi.2013.01.025",
@@ -362,7 +398,9 @@ graph LR
       "why_tractable_zh": "已有 31 条染色体级基因组与可观察卵鞘胚胎；可与热带爪蟾 RPSA 无脾模型（OTT 940184）对照 patterning 基因，但必须先补原位或功能实验。",
       "negative_ott": 940184,
       "convergent_ott": 227494,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     },
     {
       "puzzle_id": "scyliorhinus-canicula-spleen-dc-fdc-atlas",
@@ -370,7 +408,9 @@ graph LR
       "why_tractable_zh": "护士鲨（OTT 400227）已有白髓 MHC-II+ DC 网络与脾滤泡单细胞证据；猫鲨染色体级基因组已就绪，缺的是平行脾脏单细胞与原位杂交。",
       "negative_ott": 400227,
       "convergent_ott": 550662,
-      "problem_tags": ["immune_innovation"]
+      "problem_tags": [
+        "immune_innovation"
+      ]
     }
   ],
   "problem_tags": [

@@ -2,7 +2,7 @@
 
 # 角苔 · *Anthoceros agrestis*
 
-**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`199300` · **IUCN**：`[待确认]` · **NCBI TaxID**：`41834` · **GBIF**：[`2689592`](https://www.gbif.org/species/2689592)  
+**研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`199300` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`41834` · **GBIF**：[`2689592`](https://www.gbif.org/species/2689592)  
 **遗传学问题标签**：`登陆`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
@@ -127,7 +127,7 @@ NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2027-01-01",
   "authors": [
     "Xuzhen Li"

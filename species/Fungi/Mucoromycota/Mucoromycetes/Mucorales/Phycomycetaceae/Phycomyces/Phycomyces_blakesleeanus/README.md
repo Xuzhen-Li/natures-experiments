@@ -2,7 +2,7 @@
 
 # 布拉克须霉 · *Phycomyces blakesleeanus*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`735973` · **IUCN**：`[待确认]` · **NCBI TaxID**：`4837` · **GBIF**：[`2558255`](https://www.gbif.org/species/2558255)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`735973` · **IUCN**：`未评估 (IUCN 无记录)` · **NCBI TaxID**：`4837` · **GBIF**：[`2558255`](https://www.gbif.org/species/2558255)  
 **遗传学问题标签**：`极端感官或生物电` · `多倍体`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
@@ -121,7 +121,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "未评估 (IUCN 无记录)",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
@@ -315,7 +315,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "物种精确起源年代 [待确认]",
+    "物种精确起源年代 [待确认]",
     "2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对"
   ]
 }

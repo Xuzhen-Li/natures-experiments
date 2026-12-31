@@ -2,7 +2,7 @@
 
 # 银杏 · *Ginkgo biloba*
 
-**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`994084` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3311` · **GBIF**：[`2687885`](https://www.gbif.org/species/2687885)  
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`994084` · **IUCN**：`EN` · **NCBI TaxID**：`3311` · **GBIF**：[`2687885`](https://www.gbif.org/species/2687885)  
 **遗传学问题标签**：`基因组扩增` · `长寿`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size) · [性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction)
 
@@ -120,7 +120,7 @@ graph LR
   "oz_age_ma": null,
   "origin_ma": null,
   "origin_kind": null,
-  "iucn_status": "[待确认]",
+  "iucn_status": "EN",
   "retrieved_on": "2026-12-31",
   "authors": [
     "Xuzhen Li"
