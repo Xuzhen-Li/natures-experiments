@@ -212,7 +212,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
       "value": 137684403,
       "unit": "bp",
       "note": "NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。",
-      "source_id": "S3"
+      "source_id": "S4"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
@@ -220,7 +220,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3067/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

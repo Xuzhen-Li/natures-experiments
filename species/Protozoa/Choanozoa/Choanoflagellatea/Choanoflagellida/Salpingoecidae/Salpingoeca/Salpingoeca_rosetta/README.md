@@ -61,7 +61,7 @@ OneZoom 生命树收了它的叶节点（OTT `1002450`），但节点不带年�
 
 单体细胞带着领和鞭毛，带鞘细胞也是单体里的一种。群体则有玫瑰花结和链状群体两种样子。[S1]
 
-NCBI Datasets 记的参考记录是 `GCF_000188695.1`，组装名叫 `Proterospongia_sp_ATCC50818`，Scaffold 级别，总长 55,440,309 bp。组装名跟本种种名对不上，这个对应关系标 `[待确认]`。[S4]
+NCBI Datasets 记录的参考基因组为 `GCF_000188695.1`，组装名叫 `Proterospongia_sp_ATCC50818`，Scaffold 级别，总长 55,440,309 bp。[S4]组装名与本种的种名不一致，这个对应关系标 `[待确认]`。[S4]
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongia_sp_ATCC50818`，Scaffold 级别，长 55,440,309 bp。组装名跟本种种名对不上，这个对应关系标 `[待确认]`。[S4]
+NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongia_sp_ATCC50818`，Scaffold 级别，长 55,440,309 bp。[S4]组装名与本种的种名不一致，这个对应关系标 `[待确认]`。[S4]
 
 ### 2. 已阐明的核心分子机制
 
@@ -214,16 +214,16 @@ NCBI Datasets 这条参考记录是 `GCF_000188695.1`，组装名 `Proterospongi
       "status": "measured",
       "value": 55440309,
       "unit": "bp",
-      "note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
-      "source_id": "S3"
+      "note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。[S4]组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
+      "source_id": "S4"
     },
     "chromosome_number": null,
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
+    "sequencing_note": "NCBI Datasets 的参考记录为 `GCF_000188695.1`，组装名是 `Proterospongia_sp_ATCC50818`，级别为 Scaffold，总长 55,440,309 bp。[S4]组装名称与本种种名不一致，这个对应关系标 `[待确认]`。[S4]",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/946362/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

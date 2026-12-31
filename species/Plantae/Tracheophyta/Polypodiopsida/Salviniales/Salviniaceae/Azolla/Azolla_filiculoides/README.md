@@ -203,7 +203,7 @@ NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别
       "value": 4794733,
       "unit": "bp",
       "note": "NCBI Datasets 对该种参考基因组的记录为 `GCA_910574055.2`，组装级别为 Scaffold，总长 4,794,733 bp，组装名 Azfil_double-filtered_wild-strain。[S2] 这个长度远小于通常的蕨类核基因组，它是否代表完整核基因组标 `[待确认]`。本页不把它写成核基因组大小。",
-      "source_id": "S3"
+      "source_id": "S2"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
@@ -211,7 +211,7 @@ NCBI Datasets 给它记的参考基因组是 `GCA_910574055.2`，Scaffold 级别
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/84609/dataset_report",
     "sources": [
-      "S3"
+      "S2"
     ]
   },
   "experimental_tractability": {

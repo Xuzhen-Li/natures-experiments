@@ -207,7 +207,7 @@ NCBI Datasets 档里的参考基因组是 `GCA_932526225.2`，Chromosome 级别�
       "value": 269873207,
       "unit": "bp",
       "note": "NCBI Datasets 对该种参考基因组的记录为 `GCA_932526225.2`，组装级别为 Chromosome，总长 269,873,207 bp，15 条染色体。[S4] 2007 年论文是基因组草图分析，本轮没有从摘要中摘出可与该组装直接对照的总长。",
-      "source_id": "S3"
+      "source_id": "S4"
     },
     "chromosome_number": "15",
     "ploidy": "[待确认]",
@@ -215,7 +215,7 @@ NCBI Datasets 档里的参考基因组是 `GCA_932526225.2`，Chromosome 级别�
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45351/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

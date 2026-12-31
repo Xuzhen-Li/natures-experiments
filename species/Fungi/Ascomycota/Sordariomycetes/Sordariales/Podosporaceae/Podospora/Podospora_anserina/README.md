@@ -57,7 +57,7 @@ OneZoom 生命树收录叶节点（OTT `155361`，节点名 Podospora pauciseta�
 
 丝状真菌，在培养皿上形成菌落。缺失 CIA30 后寿命延长，有性发育停在子囊孢子形成之前。[S1]
 
-NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。
+NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。[S4]Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。[S2]
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。
+NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。[S4]Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。[S2]
 
 ### 2. 已阐明的核心分子机制
 
@@ -210,16 +210,16 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
       "status": "measured",
       "value": 34718894,
       "unit": "bp",
-      "note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。",
-      "source_id": "S3"
+      "note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。[S4]Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。[S2]",
+      "source_id": "S4"
     },
     "chromosome_number": "7",
     "ploidy": "[待确认]",
-    "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。",
+    "sequencing_note": "NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S mat+，级别 Scaffold，总长 34,718,894 bp，7 条染色体，注释基因 10,527 个。[S4]Ament-Velásquez 等（2024）写道，该复合群 7 个种的基因组都在约 35 Mb，排列为 7 条染色体。[S2]",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2587412/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

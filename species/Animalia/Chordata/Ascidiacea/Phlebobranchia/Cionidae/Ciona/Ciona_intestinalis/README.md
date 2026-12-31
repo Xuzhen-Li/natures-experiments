@@ -207,7 +207,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
       "value": 140258035,
       "unit": "bp",
       "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_018327825.1`，组装级别为 Chromosome，总长 140,258,035 bp，14 条染色体。[S4] 2002 年论文给出的是约 16,000 个蛋白编码基因，摘要没有给出基因组总长。",
-      "source_id": "S3"
+      "source_id": "S4"
     },
     "chromosome_number": "14",
     "ploidy": "[待确认]",
@@ -215,7 +215,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7719/dataset_report",
     "sources": [
-      "S3"
+      "S4"
     ]
   },
   "experimental_tractability": {

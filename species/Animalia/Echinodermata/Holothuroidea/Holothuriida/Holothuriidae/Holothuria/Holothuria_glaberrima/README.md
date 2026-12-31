@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `887212`），叶节点不带年
 
 海参。肠道再生早期，肠系膜和再生肠道出现大量差异表达转录本。[S1]
 
-Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。
+Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。
+Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。
 
 ### 2. 已阐明的核心分子机制
 
@@ -206,12 +206,12 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
       "status": "measured",
       "value": 1209481808,
       "unit": "bp",
-      "note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。",
+      "note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。",
       "source_id": "S3"
     },
     "chromosome_number": "[待确认]",
     "ploidy": "[待确认]",
-    "sequencing_note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。两者并列保留。",
+    "sequencing_note": "Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。",
     "goat_url": null,
     "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/31192/dataset_report",
     "sources": [
