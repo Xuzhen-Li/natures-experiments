@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:48:48Z",
+  "generated_at": "2026-12-31T21:53:45Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 151,
+  "species_count": 159,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -16102,6 +16102,228 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "carassius-carassius",
+      "sci_name": "Carassius carassius",
+      "display_species": "Carassius carassius",
+      "common_zh": "黑鲫",
+      "common_en": "Carassius carassius",
+      "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Cypriniformes / Cyprinidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 217509,
+      "oz_ott": 1010092,
+      "oz_name": "Carassius carassius",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1010092（ozid -848185）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 的最近共同祖先中位分化时间为 84 MYA，区间 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "耐缺氧淡水鱼；鳃会随氧气和温度改变",
+      "documentary_story": "黑鲫（*Carassius carassius*）能耐受完全无氧的环境，鳃的结构也会随氧气和温度变化。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1010092`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 的最近共同祖先中位分化时间为 84 MYA，区间 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "carassius-carassius-trait",
+          "name_zh": "耐缺氧淡水鱼；鳃会随氧气和温度改变",
+          "name_en": "Carassius carassius",
+          "description_zh": "缺氧和升温都能增大鳃的呼吸面积；无氧及恢复供氧时，不同组织的代谢变化并不相同。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "cardiovascular_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "鳃的呼吸面积可以随环境改变。[S1] 该种血红蛋白对氧的亲和力很高，尤其是在高 pH 和低温条件下。[S1]",
+        "physiology_zh": "缺氧和升温都能增大鳃的呼吸面积；无氧及恢复供氧时，不同组织的代谢变化并不相同。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_963082965.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1684296438,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，记录名为 Carassius carassius，级别 Chromosome，总长 1,684,296,438 bp，记录的染色体数为 50。[S3] NCBI 当前记录的是染色体级别组装；本页引用的两项研究主要涉及鳃的形态变化和无氧代谢。[S1][S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 50,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，记录名为 Carassius carassius，级别 Chromosome，总长 1,684,296,438 bp，记录的染色体数为 50。[S3] NCBI 当前记录的是染色体级别组装；本页引用的两项研究主要涉及鳃的形态变化和无氧代谢。[S1][S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/217509/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Danio rerio",
+          "common_zh": "斑马鱼",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属鲤形目的常用模式鱼，可用于比较鱼类对低氧的反应。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同属鲤形目的常用模式鱼，可用于比较鱼类对低氧的反应。",
+          "why_close_zh": "同属鲤形目的常用模式鱼，可用于比较鱼类对低氧的反应。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Leptonychotes weddellii",
+          "common_zh": "韦德尔氏海豹",
+          "oz_ott": 175259,
+          "oz_name": "Leptonychotes weddellii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "通过潜水适应反复缺氧的哺乳动物，可用于比较不同脊椎动物的缺氧耐受。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "通过潜水适应反复缺氧的哺乳动物，可用于比较不同脊椎动物的缺氧耐受。",
+          "independence_zh": "通过潜水适应反复缺氧的哺乳动物，可用于比较不同脊椎动物的缺氧耐受。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "carassius-carassius-solved",
+          "title_zh": "氧气不足时，鳃和各器官怎样应对",
+          "genes_or_pathways": [],
+          "summary_zh": "缺氧和升温都能增大鳃的呼吸面积；无氧及恢复供氧时，不同组织的代谢变化并不相同。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1242/jeb.01505",
+          "source_id": "S1",
+          "verbatim_quote": "As ambient oxygen and temperature can both induce the remodelling of the gills"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "carassius-carassius-open",
+          "question_zh": "无氧和恢复供氧期间，不同组织之间怎样转运代谢物，以及这些转运是否减少氧化损伤，仍需进一步研究。[S2]",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1005914,
+          "convergent_ott": 175259,
+          "problem_tags": [
+            "hypoxia_tolerance",
+            "cardiovascular_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "hypoxia_tolerance",
+        "cardiovascular_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Sollid J, Weber RE, Nilsson GE (2005). Temperature alters the respiratory surface area of crucian carp Carassius carassius and goldfish Carassius auratus. The Journal of experimental biology.",
+          "url": "https://doi.org/10.1242/jeb.01505"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Dahl HA, Johansen A, Nilsson GE, Lefevre S (2021). The Metabolomic Response of Crucian Carp (Carassius carassius) to Anoxia and Reoxygenation Differs between Tissues and Hints at Uncharacterized Survival Strategies. Metabolites.",
+          "url": "https://doi.org/10.3390/metabo11070435"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 217509",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/217509/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2366645",
+          "url": "https://www.gbif.org/species/2366645"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q194031: Carassius carassius",
+          "url": "https://www.wikidata.org/wiki/Q194031"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/217509/7955"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 的最近共同祖先中位分化时间为 84 MYA，区间 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2366645/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Cypriniformes",
+        "Cyprinidae",
+        "Carassius",
+        "Carassius_carassius"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "nothobranchius-furzeri",
       "sci_name": "Nothobranchius furzeri",
       "display_species": "Nothobranchius furzeri",
@@ -16308,6 +16530,236 @@
         "Nothobranchius_furzeri"
       ],
       "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "lithobates-sylvaticus",
+      "sci_name": "Lithobates sylvaticus",
+      "display_species": "Lithobates sylvaticus",
+      "common_zh": "北美林蛙",
+      "common_en": "Lithobates sylvaticus",
+      "kingdom_or_clade": "Animalia / Chordata / Amphibia / Anura / Ranidae",
+      "intake_type": "classic_solved",
+      "synonyms": [
+        "Rana sylvatica"
+      ],
+      "ncbi_taxid": 45438,
+      "oz_ott": 4133610,
+      "oz_name": "Lithobates sylvaticus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 4133610（ozid -880378）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lithobates sylvaticus 与 Xenopus tropicalis 的最近共同祖先中位分化时间为 196 MYA，区间 184.1 - 207.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45438/8364）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "冬季藏在落叶和积雪下",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "耐冻的青蛙；葡萄糖保护冻结的组织",
+      "documentary_story": "北美林蛙（*Lithobates sylvaticus*，旧称 *Rana sylvatica*）能在部分身体水分冻结的状态下越冬。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `4133610`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lithobates sylvaticus 与 Xenopus tropicalis 的最近共同祖先中位分化时间为 196 MYA，区间 184.1 - 207.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45438/8364）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "lithobates-sylvaticus-trait",
+          "name_zh": "耐冻的青蛙；葡萄糖保护冻结的组织",
+          "name_en": "Lithobates sylvaticus",
+          "description_zh": "葡萄糖是北美林蛙的冷冻保护物质，组织中的葡萄糖浓度影响其耐冻能力。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "cold_tolerance",
+            "hypoxia_tolerance",
+            "dormancy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "冻结时会向各组织分配葡萄糖。葡萄糖浓度较高时，体内形成的冰较少。[S1]",
+        "physiology_zh": "葡萄糖是北美林蛙的冷冻保护物质，组织中的葡萄糖浓度影响其耐冻能力。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_028564925.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 5150352190,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_028564925.1`，记录名为 Lithobates sylvaticus，级别 Chromosome，总长 5,150,352,190 bp，记录的染色体数为 13。[S3] 上述两项研究引用的是旧学名 Rana sylvatica；NCBI 记录的现用名为 Lithobates sylvaticus。[S1][S2][S3]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 13,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_028564925.1`，记录名为 Lithobates sylvaticus，级别 Chromosome，总长 5,150,352,190 bp，记录的染色体数为 13。[S3] 上述两项研究引用的是旧学名 Rana sylvatica；NCBI 记录的现用名为 Lithobates sylvaticus。[S1][S2][S3]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45438/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Xenopus tropicalis",
+          "common_zh": "热带爪蟾",
+          "oz_ott": 940184,
+          "oz_name": "Xenopus tropicalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为无尾目的模式动物，原产热带，可用于比较两栖动物的低温适应。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为无尾目的模式动物，原产热带，可用于比较两栖动物的低温适应。",
+          "why_close_zh": "同为无尾目的模式动物，原产热带，可用于比较两栖动物的低温适应。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ramazzottius varieornatus",
+          "common_zh": "横纲水熊虫",
+          "oz_ott": 320817,
+          "oz_name": "Ramazzottius varieornatus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "能耐受干燥的缓步动物，可用于比较不同生物在细胞失水时的保护机制。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "能耐受干燥的缓步动物，可用于比较不同生物在细胞失水时的保护机制。",
+          "independence_zh": "能耐受干燥的缓步动物，可用于比较不同生物在细胞失水时的保护机制。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "lithobates-sylvaticus-solved",
+          "title_zh": "身体部分冻结时怎样度过冬天",
+          "genes_or_pathways": [
+            "Bcl-2",
+            "Bcl-xL"
+          ],
+          "summary_zh": "葡萄糖是北美林蛙的冷冻保护物质，组织中的葡萄糖浓度影响其耐冻能力。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1242/jeb.181.1.245",
+          "source_id": "S1",
+          "verbatim_quote": "We investigated whether the thermal limit of freeze tolerance in these frogs is regulated by tissue levels of glucose"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "lithobates-sylvaticus-open",
+          "question_zh": "不同组织怎样在长时间冻结和恢复供氧后协调恢复，以及自然种群之间的耐冻差异来自哪里，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 940184,
+          "convergent_ott": 320817,
+          "problem_tags": [
+            "cold_tolerance",
+            "hypoxia_tolerance",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "cold_tolerance",
+        "hypoxia_tolerance",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Costanzo JP, Lee RE, Lortz PH (1993). Glucose concentration regulates freeze tolerance in the wood frog Rana sylvatica. The Journal of experimental biology.",
+          "url": "https://doi.org/10.1242/jeb.181.1.245"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Gerber VE, Wijenayake S, Storey KB (2016). Anti-apoptotic response during anoxia and recovery in a freeze-tolerant wood frog (Rana sylvatica). PeerJ.",
+          "url": "https://doi.org/10.7717/peerj.1834"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 45438",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45438/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2427072",
+          "url": "https://www.gbif.org/species/2427072"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q4666317: Lithobates sylvaticus",
+          "url": "https://www.wikidata.org/wiki/Q4666317"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/45438/8364"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lithobates sylvaticus 与 Xenopus tropicalis 的最近共同祖先中位分化时间为 196 MYA，区间 184.1 - 207.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/45438/8364）。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2427072/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Amphibia",
+        "Anura",
+        "Ranidae",
+        "Lithobates",
+        "Lithobates_sylvaticus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -17152,6 +17604,466 @@
         "Latimeria_chalumnae"
       ],
       "github_doc_path": "species/Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "mirounga-angustirostris",
+      "sci_name": "Mirounga angustirostris",
+      "display_species": "Mirounga angustirostris",
+      "common_zh": "北象海豹",
+      "common_en": "Mirounga angustirostris",
+      "kingdom_or_clade": "Animalia / Chordata / Mammalia / Carnivora / Phocidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9716,
+      "oz_ott": 175268,
+      "oz_name": "Mirounga angustirostris",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 175268（ozid -886637）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Mirounga angustirostris 与 Leptonychotes weddellii 的最近共同祖先中位分化时间为 9.3 MYA，区间 7.3 - 11.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9716/9713）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋及沿岸",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "耐缺氧的海洋哺乳动物；血液能储存大量氧气",
+      "documentary_story": "北象海豹（*Mirounga angustirostris*）能适应禁食和缺氧，常用于研究海洋哺乳动物的生理适应。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `175268`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Mirounga angustirostris 与 Leptonychotes weddellii 的最近共同祖先中位分化时间为 9.3 MYA，区间 7.3 - 11.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9716/9713）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "mirounga-angustirostris-trait",
+          "name_zh": "耐缺氧的海洋哺乳动物；血液能储存大量氧气",
+          "name_en": "Mirounga angustirostris",
+          "description_zh": "北象海豹静息屏息时，即使血氧大幅下降，也没有明显无氧代谢的迹象。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "cardiovascular_extreme",
+            "hypoxia_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "血液能够储存大量氧气。耐受低血氧使氧气能够从血红蛋白释放出来，从而有效利用血液中储存的氧气。[S1]",
+        "physiology_zh": "北象海豹静息屏息时，即使血氧大幅下降，也没有明显无氧代谢的迹象。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_029215605.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 2430305188,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_029215605.1`，记录名为 Mirounga angustirostris，级别 Scaffold，总长 2,430,305,188 bp，该记录没有给出染色体数。[S3] 2015 年发表肌肉转录组时，该研究指出当时尚无该种的参考序列；NCBI 目前已有其基因组组装记录。[S2][S3]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_029215605.1`，记录名为 Mirounga angustirostris，级别 Scaffold，总长 2,430,305,188 bp，该记录没有给出染色体数。[S3] 2015 年发表肌肉转录组时，该研究指出当时尚无该种的参考序列；NCBI 目前已有其基因组组装记录。[S2][S3]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9716/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Leptonychotes weddellii",
+          "common_zh": "韦德尔氏海豹",
+          "oz_ott": 175259,
+          "oz_name": "Leptonychotes weddellii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为海豹科动物，生活在南极，可用于比较不同环境中的潜水适应。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为海豹科动物，生活在南极，可用于比较不同环境中的潜水适应。",
+          "why_close_zh": "同为海豹科动物，生活在南极，可用于比较不同环境中的潜水适应。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Giraffa camelopardalis",
+          "common_zh": "长颈鹿",
+          "oz_ott": 768674,
+          "oz_name": "Giraffa camelopardalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "陆生哺乳动物，其循环系统需要向较高位置供血，可用于比较不同的循环适应。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "陆生哺乳动物，其循环系统需要向较高位置供血，可用于比较不同的循环适应。",
+          "independence_zh": "陆生哺乳动物，其循环系统需要向较高位置供血，可用于比较不同的循环适应。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "mirounga-angustirostris-solved",
+          "title_zh": "屏息时血液中的氧气怎样被利用",
+          "genes_or_pathways": [],
+          "summary_zh": "北象海豹静息屏息时，即使血氧大幅下降，也没有明显无氧代谢的迹象。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1242/jeb.008078",
+          "source_id": "S1",
+          "verbatim_quote": "Such hypoxemic tolerance is necessary in order to allow dissociation of O(2) from hemoglobin"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "mirounga-angustirostris-open",
+          "question_zh": "长期禁食和反复缺氧时，肌肉中哪些基因直接保护组织免受损伤，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 175259,
+          "convergent_ott": 768674,
+          "problem_tags": [
+            "cardiovascular_extreme",
+            "hypoxia_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "cardiovascular_extreme",
+        "hypoxia_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Stockard TK, Levenson DH, Berg L, et al. (2007). Blood oxygen depletion during rest-associated apneas of northern elephant seals (Mirounga angustirostris). The Journal of experimental biology.",
+          "url": "https://doi.org/10.1242/jeb.008078"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Khudyakov JI, Preeyanon L, Champagne CD, Ortiz RM, Crocker DE (2015). Transcriptome analysis of northern elephant seal (Mirounga angustirostris) muscle tissue provides a novel molecular resource and physiological insights. BMC genomics.",
+          "url": "https://doi.org/10.1186/s12864-015-1253-6"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 9716",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9716/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2434813",
+          "url": "https://www.gbif.org/species/2434813"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q626023: Mirounga angustirostris",
+          "url": "https://www.wikidata.org/wiki/Q626023"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/9716/9713"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Mirounga angustirostris 与 Leptonychotes weddellii 的最近共同祖先中位分化时间为 9.3 MYA，区间 7.3 - 11.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9716/9713）。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2434813/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Carnivora",
+        "Phocidae",
+        "Mirounga",
+        "Mirounga_angustirostris"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "loxodonta-africana",
+      "sci_name": "Loxodonta africana",
+      "display_species": "Loxodonta africana",
+      "common_zh": "非洲象",
+      "common_en": "Loxodonta africana",
+      "kingdom_or_clade": "Animalia / Chordata / Mammalia / Proboscidea / Elephantidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9785,
+      "oz_ott": 541936,
+      "oz_name": "Loxodonta africana",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 541936（ozid -885663）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Loxodonta africana 与 Heterocephalus glaber 的最近共同祖先中位分化时间为 97 MYA，区间 92.5 - 101.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9785/10181）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "",
+      "iucn_status": "EN",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "体型巨大的哺乳动物；多拷贝 TP53 与抗癌有关",
+      "documentary_story": "非洲象（*Loxodonta africana*）是研究动物体型与癌症关系的重要对象。象的癌症发生率低于根据其体型和寿命所作的预期。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `541936`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Loxodonta africana 与 Heterocephalus glaber 的最近共同祖先中位分化时间为 97 MYA，区间 92.5 - 101.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9785/10181）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "loxodonta-africana-trait",
+          "name_zh": "体型巨大的哺乳动物；多拷贝 TP53 与抗癌有关",
+          "name_en": "Loxodonta africana",
+          "description_zh": "象细胞对 DNA 损伤更敏感，TP53 反转录基因参与增强这种反应。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "cancer_resistance",
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "象的体型很大，基因组中有多个 TP53 相关拷贝；这些拷贝与细胞对 DNA 损伤的增强反应有关。[S2]",
+        "physiology_zh": "象细胞对 DNA 损伤更敏感，TP53 反转录基因参与增强这种反应。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_030014295.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 3540876381,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_030014295.1`，记录名为 Loxodonta africana，级别 Chromosome，总长 3,540,876,381 bp，记录的染色体数为 29。[S3] 2016 年的研究在非洲象中分析了 TP53 位点，发现 TP53 反转录基因通过片段重复而增加。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 29,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_030014295.1`，记录名为 Loxodonta africana，级别 Chromosome，总长 3,540,876,381 bp，记录的染色体数为 29。[S3] 2016 年的研究在非洲象中分析了 TP53 位点，发现 TP53 反转录基因通过片段重复而增加。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9785/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "体型很小但寿命较长的哺乳动物，可用于比较另一种抗癌和长寿的演化路径。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "体型很小但寿命较长的哺乳动物，可用于比较另一种抗癌和长寿的演化路径。",
+          "why_close_zh": "体型很小但寿命较长的哺乳动物，可用于比较另一种抗癌和长寿的演化路径。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "体型很小但寿命较长的哺乳动物，可用于比较另一种抗癌和长寿的演化路径。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "体型很小但寿命较长的哺乳动物，可用于比较另一种抗癌和长寿的演化路径。",
+          "independence_zh": "体型很小但寿命较长的哺乳动物，可用于比较另一种抗癌和长寿的演化路径。"
+        },
+        {
+          "sci_name": "Giraffa camelopardalis",
+          "common_zh": "长颈鹿",
+          "oz_ott": 768674,
+          "oz_name": "Giraffa camelopardalis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种大型陆生哺乳动物，可用于比较体型增大伴随的生理适应。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种大型陆生哺乳动物，可用于比较体型增大伴随的生理适应。",
+          "independence_zh": "另一种大型陆生哺乳动物，可用于比较体型增大伴随的生理适应。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "loxodonta-africana-solved",
+          "title_zh": "体型巨大的象为什么不容易患癌",
+          "genes_or_pathways": [
+            "TP53",
+            "TP53RTG12"
+          ],
+          "summary_zh": "象细胞对 DNA 损伤更敏感，TP53 反转录基因参与增强这种反应。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1001/jama.2015.13134",
+          "source_id": "S1",
+          "verbatim_quote": "Compared with other mammalian species, elephants appeared to have a lower-than-expected rate of cancer"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "loxodonta-africana-open",
+          "question_zh": "除 TP53 以外，还有哪些基因参与抑制非洲象的肿瘤，以及这些机制在野生个体中的实际作用，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1048195,
+          "convergent_ott": 768674,
+          "problem_tags": [
+            "cancer_resistance",
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "cancer_resistance",
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Abegglen LM, Caulin AF, Chan A, et al. (2015). Potential Mechanisms for Cancer Resistance in Elephants and Comparative Cellular Response to DNA Damage in Humans. JAMA.",
+          "url": "https://doi.org/10.1001/jama.2015.13134"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Sulak M, Fong L, Mika K, et al. (2016). TP53 copy number expansion is associated with the evolution of increased body size and an enhanced DNA damage response in elephants. eLife.",
+          "url": "https://doi.org/10.7554/elife.11994"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 9785",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9785/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2435350",
+          "url": "https://www.gbif.org/species/2435350"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q36557: Loxodonta africana",
+          "url": "https://www.wikidata.org/wiki/Q36557"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/9785/10181"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Loxodonta africana 与 Heterocephalus glaber 的最近共同祖先中位分化时间为 97 MYA，区间 92.5 - 101.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9785/10181）。",
+        "IUCN 类别 EN。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2435350/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/Loxodonta/Loxodonta_africana/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Proboscidea",
+        "Elephantidae",
+        "Loxodonta",
+        "Loxodonta_africana"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/Loxodonta/Loxodonta_africana/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -20869,6 +21781,219 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "lineus-longissimus",
+      "sci_name": "Lineus longissimus",
+      "display_species": "Lineus longissimus",
+      "common_zh": "Lineus longissimus",
+      "common_en": "Lineus longissimus",
+      "kingdom_or_clade": "Animalia / Nemertea / Pilidiophora / Heteronemertea / Lineidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 88925,
+      "oz_ott": 283800,
+      "oz_name": "Lineus longissimus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 283800（ozid -940991）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lineus longissimus 与 Platynereis dumerilii 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/88925/6359）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "纽形动物；表皮黏液含有作用于钠通道的毒素",
+      "documentary_story": "Lineus longissimus 是一种纽形动物，英文俗称 bootlace worm，其表皮黏液中发现了一类肽类毒素。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `283800`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lineus longissimus 与 Platynereis dumerilii 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/88925/6359）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "lineus-longissimus-trait",
+          "name_zh": "纽形动物；表皮黏液含有作用于钠通道的毒素",
+          "name_en": "Lineus longissimus",
+          "description_zh": "表皮黏液中一种主要毒素的结构和作用已被确定，该种的多种神经肽也得到了质谱验证。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "表皮黏液含有影响钠通道的肽类毒素。[S1] 体内还存在多种参与信号传递的神经肽。[S2]",
+        "physiology_zh": "表皮黏液中一种主要毒素的结构和作用已被确定，该种的多种神经肽也得到了质谱验证。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_910592395.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 391165532,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_910592395.1`，记录名为 Lineus longissimus，级别 Chromosome，总长 391,165,532 bp，记录的染色体数为 19。[S3] 上述两项研究分别利用转录组或质谱发现了该种的毒素肽和神经肽。[S1][S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 19,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_910592395.1`，记录名为 Lineus longissimus，级别 Chromosome，总长 391,165,532 bp，记录的染色体数为 19。[S3] 上述两项研究分别利用转录组或质谱发现了该种的毒素肽和神经肽。[S1][S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/88925/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Notospermus geniculatus",
+          "common_zh": "Notospermus geniculatus",
+          "oz_ott": 317572,
+          "oz_name": "Notospermus geniculatus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属纵沟纽虫科，可用于比较纽形动物的神经肽和分泌物。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同属纵沟纽虫科，可用于比较纽形动物的神经肽和分泌物。",
+          "why_close_zh": "同属纵沟纽虫科，可用于比较纽形动物的神经肽和分泌物。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Phyllobates terribilis",
+          "common_zh": "金色箭毒蛙",
+          "oz_ott": 451900,
+          "oz_name": "Phyllobates terribilis",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "皮肤含有防御性毒素的脊椎动物，可用于比较动物体表的化学防御。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "皮肤含有防御性毒素的脊椎动物，可用于比较动物体表的化学防御。",
+          "independence_zh": "皮肤含有防御性毒素的脊椎动物，可用于比较动物体表的化学防御。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "lineus-longissimus-solved",
+          "title_zh": "表皮黏液中的毒素和体内的神经肽",
+          "genes_or_pathways": [],
+          "summary_zh": "表皮黏液中一种主要毒素的结构和作用已被确定，该种的多种神经肽也得到了质谱验证。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/s41598-018-22305-w",
+          "source_id": "S1",
+          "verbatim_quote": "These toxins, named the α-nemertides, were discovered in the epidermal mucus of Lineus longissimus"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "lineus-longissimus-open",
+          "question_zh": "这些毒素在自然环境中怎样保护纽虫，以及不同神经肽各自调节哪些行为，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 317572,
+          "convergent_ott": 451900,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Jacobsson E, Andersson HS, Strand M, et al. (2018). Peptide ion channel toxins from the bootlace worm, the longest animal on Earth. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-018-22305-w"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Thiel D, Yañez-Guerra LA, Franz-Wachtel M, Hejnol A, Jékely G (2021). Nemertean, Brachiopod, and Phoronid Neuropeptidomics Reveals Ancestral Spiralian Signaling Systems. Molecular biology and evolution.",
+          "url": "https://doi.org/10.1093/molbev/msab211"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 88925",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/88925/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2508430",
+          "url": "https://www.gbif.org/species/2508430"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/88925/6359"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lineus longissimus 与 Platynereis dumerilii 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/88925/6359）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2508430/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Nemertea",
+        "Pilidiophora",
+        "Heteronemertea",
+        "Lineidae",
+        "Lineus",
+        "Lineus_longissimus"
+      ],
+      "github_doc_path": "species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "notospermus-geniculatus",
       "sci_name": "Notospermus geniculatus",
       "display_species": "Notospermus geniculatus",
@@ -21845,6 +22970,228 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "sycon-ciliatum",
+      "sci_name": "Sycon ciliatum",
+      "display_species": "Sycon ciliatum",
+      "common_zh": "Sycon ciliatum",
+      "common_en": "Sycon ciliatum",
+      "kingdom_or_clade": "Animalia / Porifera / Calcarea / Leucosolenida / Syconidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 27933,
+      "oz_ott": 684951,
+      "oz_name": "Sycon ciliatum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 684951（ozid -807290）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 的最近共同祖先中位分化时间为 699 MYA，区间 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "钙质海绵；用于研究身体轴线和碳酸钙骨针的形成",
+      "documentary_story": "Sycon ciliatum 是一种钙质海绵，研究者用它比较海绵与其他动物的发育，并研究碳酸钙骨针的形成。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `684951`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 的最近共同祖先中位分化时间为 699 MYA，区间 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "sycon-ciliatum-trait",
+          "name_zh": "钙质海绵；用于研究身体轴线和碳酸钙骨针的形成",
+          "name_en": "Sycon ciliatum",
+          "description_zh": "该种不同身体部位和发育阶段的基因表达已经得到比较，两种与骨针形成有关的碳酸酐酶也已确定。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "成体依靠领细胞组织摄食。[S1] 骨针是成骨针细胞在细胞外形成的碳酸钙结构，其形成涉及碳酸酐酶。[S2]",
+        "physiology_zh": "该种不同身体部位和发育阶段的基因表达已经得到比较，两种与骨针形成有关的碳酸酐酶也已确定。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_964019385.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 539574681,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_964019385.1`，记录名为 Sycon ciliatum，级别 Chromosome，总长 539,574,681 bp，记录的染色体数为 13。[S3] 2014 年的研究利用该种研究碳酸酐酶的多样性，系统分析表明这个基因家族经历过多次基因重复和丢失。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 13,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_964019385.1`，记录名为 Sycon ciliatum，级别 Chromosome，总长 539,574,681 bp，记录的染色体数为 13。[S3] 2014 年的研究利用该种研究碳酸酐酶的多样性，系统分析表明这个基因家族经历过多次基因重复和丢失。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/27933/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Amphimedon queenslandica",
+          "common_zh": "昆士兰海绵",
+          "oz_ott": 707499,
+          "oz_name": "Amphimedon queenslandica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种海绵，属于寻常海绵，可用于比较不同海绵的发育和骨骼。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种海绵，属于寻常海绵，可用于比较不同海绵的发育和骨骼。",
+          "why_close_zh": "另一种海绵，属于寻常海绵，可用于比较不同海绵的发育和骨骼。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Capsaspora owczarzaki",
+          "common_zh": "Capsaspora owczarzaki",
+          "oz_ott": 1053060,
+          "oz_name": "Capsaspora owczarzaki",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "与动物关系较近的单细胞生物，可用于研究多细胞动物形成之前的基因。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "与动物关系较近的单细胞生物，可用于研究多细胞动物形成之前的基因。",
+          "independence_zh": "与动物关系较近的单细胞生物，可用于研究多细胞动物形成之前的基因。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "sycon-ciliatum-solved",
+          "title_zh": "海绵的身体轴线和碳酸钙骨针",
+          "genes_or_pathways": [
+            "Wnt",
+            "Tgfβ",
+            "Brachyury",
+            "Gata",
+            "Vasa",
+            "Pl10",
+            "scl-CA1",
+            "scl-CA2"
+          ],
+          "summary_zh": "该种不同身体部位和发育阶段的基因表达已经得到比较，两种与骨针形成有关的碳酸酐酶也已确定。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/ncomms4905",
+          "source_id": "S1",
+          "verbatim_quote": "Here we show that many members of surprisingly numerous Wnt and Tgfβ gene families"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "sycon-ciliatum-open",
+          "question_zh": "两种碳酸酐酶在骨针形成过程中具体怎样配合，以及这些基因怎样参与形成现有身体轴线，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 707499,
+          "convergent_ott": 1053060,
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Leininger S, Adamski M, Bergum B, et al. (2014). Developmental gene expression provides clues to relationships between sponge and eumetazoan body plans. Nature communications.",
+          "url": "https://doi.org/10.1038/ncomms4905"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Voigt O, Adamski M, Sluzek K, Adamska M (2014). Calcareous sponge genomes reveal complex evolution of α-carbonic anhydrases and two key biomineralization enzymes. BMC evolutionary biology.",
+          "url": "https://doi.org/10.1186/s12862-014-0230-z"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 27933",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/27933/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2237814",
+          "url": "https://www.gbif.org/species/2237814"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/27933/400682"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 的最近共同祖先中位分化时间为 699 MYA，区间 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2237814/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Porifera",
+        "Calcarea",
+        "Leucosolenida",
+        "Syconidae",
+        "Sycon",
+        "Sycon_ciliatum"
+      ],
+      "github_doc_path": "species/Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "amphimedon-queenslandica",
       "sci_name": "Amphimedon queenslandica",
       "display_species": "Amphimedon queenslandica",
@@ -22078,6 +23425,227 @@
         "Amphimedon_queenslandica"
       ],
       "github_doc_path": "species/Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "priapulus-caudatus",
+      "sci_name": "Priapulus caudatus",
+      "display_species": "Priapulus caudatus",
+      "common_zh": "Priapulus caudatus",
+      "common_en": "Priapulus caudatus",
+      "kingdom_or_clade": "Animalia / Priapulida / Priapulimorpha / Priapulomorpha / Priapulidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 37621,
+      "oz_ott": 1033111,
+      "oz_name": "Priapulus caudatus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1033111（ozid -1057842）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 581 MYA，区间 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海底",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "海底的曳鳃动物；用于比较蜕皮动物的消化道发育",
+      "documentary_story": "Priapulus caudatus 属于曳鳃动物门。曳鳃动物是生活在海底的一类海洋蠕虫。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1033111`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 581 MYA，区间 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "priapulus-caudatus-trait",
+          "name_zh": "海底的曳鳃动物；用于比较蜕皮动物的消化道发育",
+          "name_en": "Priapulus caudatus",
+          "description_zh": "不同蜕皮动物的消化道虽然形成方式不同，但参与划分消化道区域的多个基因仍然保守。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "体形呈管状，前端有带刺的吻部。[S1] 消化道包括外胚层来源的前肠和肛门，中部至少部分来自内胚层。发育过程中，口先从腹侧凹入，随后移到身体前端。[S2]",
+        "physiology_zh": "不同蜕皮动物的消化道虽然形成方式不同，但参与划分消化道区域的多个基因仍然保守。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000485595.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 511723334,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000485595.1`，记录名为 Priapulus caudatus，级别 Scaffold，总长 511,723,334 bp，该记录没有给出染色体数。[S3] 2006 年的研究使用了该种完整的线粒体基因组和 42 个核基因，认为其线粒体基因顺序可能自寒武纪以来没有改变。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_000485595.1`，记录名为 Priapulus caudatus，级别 Scaffold，总长 511,723,334 bp，该记录没有给出染色体数。[S3] 2006 年的研究使用了该种完整的线粒体基因组和 42 个核基因，认为其线粒体基因顺序可能自寒武纪以来没有改变。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37621/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Caenorhabditis elegans",
+          "common_zh": "秀丽隐杆线虫",
+          "oz_ott": 395048,
+          "oz_name": "Caenorhabditis elegans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同属蜕皮动物，但肠道发育方式与曳鳃动物差异明显。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同属蜕皮动物，但肠道发育方式与曳鳃动物差异明显。",
+          "why_close_zh": "同属蜕皮动物，但肠道发育方式与曳鳃动物差异明显。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Platynereis dumerilii",
+          "common_zh": "Platynereis dumerilii",
+          "oz_ott": 305770,
+          "oz_name": "Platynereis dumerilii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种海洋蠕虫，属于冠轮动物，可用于比较不属蜕皮动物的消化道发育。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种海洋蠕虫，属于冠轮动物，可用于比较不属蜕皮动物的消化道发育。",
+          "independence_zh": "另一种海洋蠕虫，属于冠轮动物，可用于比较不属蜕皮动物的消化道发育。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "priapulus-caudatus-solved",
+          "title_zh": "从发育较保守的海洋蠕虫推断蜕皮动物的祖先",
+          "genes_or_pathways": [
+            "NK2.1",
+            "foxQ2",
+            "FGF8/17/18",
+            "GATA456",
+            "HNF4",
+            "wnt1",
+            "evx"
+          ],
+          "summary_zh": "不同蜕皮动物的消化道虽然形成方式不同，但参与划分消化道区域的多个基因仍然保守。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1111/j.1525-142x.2006.00123.x",
+          "source_id": "S1",
+          "verbatim_quote": "Priapulids are a small phylum of bottom-dwelling marine worms"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "priapulus-caudatus-open",
+          "question_zh": "保守的基因表达如何在不同蜕皮动物中产生不同的消化道形态，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 395048,
+          "convergent_ott": 305770,
+          "problem_tags": [
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Webster BL, Copley RR, Jenner RA, et al. (2006). Mitogenomics and phylogenomics reveal priapulid worms as extant models of the ancestral Ecdysozoan. Evolution & development.",
+          "url": "https://doi.org/10.1111/j.1525-142x.2006.00123.x"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Martín-Durán JM, Hejnol A (2015). The study of Priapulus caudatus reveals conserved molecular patterning underlying different gut morphogenesis in the Ecdysozoa. BMC biology.",
+          "url": "https://doi.org/10.1186/s12915-015-0139-z"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 37621",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37621/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2501343",
+          "url": "https://www.gbif.org/species/2501343"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/37621/6239"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 581 MYA，区间 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501343/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Priapulida",
+        "Priapulimorpha",
+        "Priapulomorpha",
+        "Priapulidae",
+        "Priapulus",
+        "Priapulus_caudatus"
+      ],
+      "github_doc_path": "species/Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -34148,6 +35716,234 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "dunaliella-salina",
+      "sci_name": "Dunaliella salina",
+      "display_species": "Dunaliella salina",
+      "common_zh": "杜氏盐藻",
+      "common_en": "Dunaliella salina",
+      "kingdom_or_clade": "Plantae / Chlorophyta / Chlorophyceae / Volvocales / Dunaliellaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3046,
+      "oz_ott": 347103,
+      "oz_name": "Dunaliella salina",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 347103（ozid -125406）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dunaliella salina 与 Chlamydomonas reinhardtii 的最近共同祖先中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "高盐环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "耐盐单细胞绿藻；积累 β-胡萝卜素",
+      "documentary_story": "杜氏盐藻（*Dunaliella salina*）是一种耐高盐的单细胞绿藻，能产生大量 β-胡萝卜素。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `347103`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dunaliella salina 与 Chlamydomonas reinhardtii 的最近共同祖先中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "进行光合作用的绿藻 [S2]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "dunaliella-salina-trait",
+          "name_zh": "耐盐单细胞绿藻；积累 β-胡萝卜素",
+          "name_en": "Dunaliella salina",
+          "description_zh": "该种的核基因组草图以及完整的线粒体和质体基因组已经发表，细胞器基因组中含有大量非编码 DNA。[S1][S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "salinity_tolerance",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "绿藻纲的单细胞藻类，能在高盐环境中生活并积累 β-胡萝卜素。[S2]",
+        "physiology_zh": "该种的核基因组草图以及完整的线粒体和质体基因组已经发表，细胞器基因组中含有大量非编码 DNA。[S1][S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_988435035.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 495471983,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_988435035.1`，记录名为 Dunaliella salina，级别 Chromosome，总长 495,471,983 bp，记录的染色体数为 17。[S3] 2010 年报道的质体基因组为 269 kb；线粒体和质体平均每个基因分别约有 1.5 个和 0.4 个内含子。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 17,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_988435035.1`，记录名为 Dunaliella salina，级别 Chromosome，总长 495,471,983 bp，记录的染色体数为 17。[S3] 2010 年报道的质体基因组为 269 kb；线粒体和质体平均每个基因分别约有 1.5 个和 0.4 个内含子。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3046/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Chlamydomonas reinhardtii",
+          "common_zh": "莱茵衣藻",
+          "oz_ott": 33153,
+          "oz_name": "Chlamydomonas reinhardtii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "常用的单细胞绿藻模型，之前的研究已将其细胞器基因组与杜氏盐藻比较。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "常用的单细胞绿藻模型，之前的研究已将其细胞器基因组与杜氏盐藻比较。",
+          "why_close_zh": "常用的单细胞绿藻模型，之前的研究已将其细胞器基因组与杜氏盐藻比较。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Halobacterium salinarum",
+          "common_zh": "盐生盐杆菌",
+          "oz_ott": 33192,
+          "oz_name": "Halobacterium salinarum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "生活在高盐环境中的古菌，可用于比较不同类群对高盐的适应。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "生活在高盐环境中的古菌，可用于比较不同类群对高盐的适应。",
+          "independence_zh": "生活在高盐环境中的古菌，可用于比较不同类群对高盐的适应。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "dunaliella-salina-solved",
+          "title_zh": "耐盐绿藻怎样积累色素，细胞器基因组怎样扩大",
+          "genes_or_pathways": [],
+          "summary_zh": "该种的核基因组草图以及完整的线粒体和质体基因组已经发表，细胞器基因组中含有大量非编码 DNA。[S1][S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1128/genomea.01105-17",
+          "source_id": "S1",
+          "verbatim_quote": "The halotolerant alga Dunaliella salina is a model for stress tolerance"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "dunaliella-salina-open",
+          "question_zh": "高盐环境下的应激反应与类胡萝卜素合成之间怎样相互调控，仍需进一步研究。[S1]",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 33153,
+          "convergent_ott": 33192,
+          "problem_tags": [
+            "salinity_tolerance",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "salinity_tolerance",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Polle JEW, Barry K, Cushman J, et al. (2017). Draft Nuclear Genome Sequence of the Halophilic and Beta-Carotene-Accumulating Green Alga Dunaliella salina Strain CCAP19/18. Genome announcements.",
+          "url": "https://doi.org/10.1128/genomea.01105-17"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Smith DR, Lee RW, Cushman JC, et al. (2010). The Dunaliella salina organelle genomes: large sequences, inflated with intronic and intergenic DNA. BMC plant biology.",
+          "url": "https://doi.org/10.1186/1471-2229-10-83"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 3046",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3046/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2687984",
+          "url": "https://www.gbif.org/species/2687984"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q2441328: Dunaliella salina",
+          "url": "https://www.wikidata.org/wiki/Q2441328"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Yilancioglu K, Cokol M, Pastirmaci I, Erman B, Cetiner S (2014). Oxidative stress is a mediator for increased lipid accumulation in a newly isolated Dunaliella salina strain. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0091957"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/3046/3055"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dunaliella salina 与 Chlamydomonas reinhardtii 的最近共同祖先中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687984/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Dunaliellaceae/Dunaliella/Dunaliella_salina/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Chlorophyta",
+        "Chlorophyceae",
+        "Volvocales",
+        "Dunaliellaceae",
+        "Dunaliella",
+        "Dunaliella_salina"
+      ],
+      "github_doc_path": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Dunaliellaceae/Dunaliella/Dunaliella_salina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "volvox-carteri",
       "sci_name": "Volvox carteri",
       "display_species": "Volvox carteri",
@@ -39671,11 +41467,15 @@
     "511973": "limulus-polyphemus",
     "1027439": "lingula-anatina",
     "100737": "bugula-neritina",
+    "1010092": "carassius-carassius",
     "513643": "nothobranchius-furzeri",
+    "4133610": "lithobates-sylvaticus",
     "984726": "ambystoma-mexicanum",
     "744224": "ciona-intestinalis",
     "158423": "botrylloides-leachii",
     "773491": "latimeria-chalumnae",
+    "175268": "mirounga-angustirostris",
+    "541936": "loxodonta-africana",
     "135923": "exaiptasia-diaphana",
     "938118": "nematostella-vectensis",
     "35793": "hydractinia-symbiolongicarpus",
@@ -39693,11 +41493,14 @@
     "1096310": "potamopyrgus-antipodarum",
     "197875": "pristionchus-pacificus",
     "395048": "caenorhabditis-elegans",
+    "283800": "lineus-longissimus",
     "317572": "notospermus-geniculatus",
     "570365": "trichoplax-adhaerens",
     "101220": "dugesia-japonica",
     "191483": "schistosoma-mansoni",
+    "684951": "sycon-ciliatum",
     "707499": "amphimedon-queenslandica",
+    "1033111": "priapulus-caudatus",
     "681215": "adineta-vaga",
     "7485612": "hypsibius-exemplaris",
     "33192": "halobacterium-salinarum",
@@ -39751,6 +41554,7 @@
     "179069": "chara-braunii",
     "899673": "klebsormidium-nitens",
     "33153": "chlamydomonas-reinhardtii",
+    "347103": "dunaliella-salina",
     "391120": "volvox-carteri",
     "878960": "cyanophora-paradoxa",
     "56596": "marchantia-polymorpha",
@@ -39963,10 +41767,18 @@
     "Bugula_neritina": "bugula-neritina",
     "Bugula-neritina": "bugula-neritina",
     "bugula_neritina": "bugula-neritina",
+    "carassius-carassius": "carassius-carassius",
+    "Carassius_carassius": "carassius-carassius",
+    "Carassius-carassius": "carassius-carassius",
+    "carassius_carassius": "carassius-carassius",
     "nothobranchius-furzeri": "nothobranchius-furzeri",
     "Nothobranchius_furzeri": "nothobranchius-furzeri",
     "Nothobranchius-furzeri": "nothobranchius-furzeri",
     "nothobranchius_furzeri": "nothobranchius-furzeri",
+    "lithobates-sylvaticus": "lithobates-sylvaticus",
+    "Lithobates_sylvaticus": "lithobates-sylvaticus",
+    "Lithobates-sylvaticus": "lithobates-sylvaticus",
+    "lithobates_sylvaticus": "lithobates-sylvaticus",
     "ambystoma-mexicanum": "ambystoma-mexicanum",
     "Ambystoma_mexicanum": "ambystoma-mexicanum",
     "Ambystoma-mexicanum": "ambystoma-mexicanum",
@@ -39983,6 +41795,14 @@
     "Latimeria_chalumnae": "latimeria-chalumnae",
     "Latimeria-chalumnae": "latimeria-chalumnae",
     "latimeria_chalumnae": "latimeria-chalumnae",
+    "mirounga-angustirostris": "mirounga-angustirostris",
+    "Mirounga_angustirostris": "mirounga-angustirostris",
+    "Mirounga-angustirostris": "mirounga-angustirostris",
+    "mirounga_angustirostris": "mirounga-angustirostris",
+    "loxodonta-africana": "loxodonta-africana",
+    "Loxodonta_africana": "loxodonta-africana",
+    "Loxodonta-africana": "loxodonta-africana",
+    "loxodonta_africana": "loxodonta-africana",
     "exaiptasia-diaphana": "exaiptasia-diaphana",
     "Exaiptasia_diaphana": "exaiptasia-diaphana",
     "Exaiptasia-diaphana": "exaiptasia-diaphana",
@@ -40051,6 +41871,10 @@
     "Caenorhabditis_elegans": "caenorhabditis-elegans",
     "Caenorhabditis-elegans": "caenorhabditis-elegans",
     "caenorhabditis_elegans": "caenorhabditis-elegans",
+    "lineus-longissimus": "lineus-longissimus",
+    "Lineus_longissimus": "lineus-longissimus",
+    "Lineus-longissimus": "lineus-longissimus",
+    "lineus_longissimus": "lineus-longissimus",
     "notospermus-geniculatus": "notospermus-geniculatus",
     "Notospermus_geniculatus": "notospermus-geniculatus",
     "Notospermus-geniculatus": "notospermus-geniculatus",
@@ -40067,10 +41891,18 @@
     "Schistosoma_mansoni": "schistosoma-mansoni",
     "Schistosoma-mansoni": "schistosoma-mansoni",
     "schistosoma_mansoni": "schistosoma-mansoni",
+    "sycon-ciliatum": "sycon-ciliatum",
+    "Sycon_ciliatum": "sycon-ciliatum",
+    "Sycon-ciliatum": "sycon-ciliatum",
+    "sycon_ciliatum": "sycon-ciliatum",
     "amphimedon-queenslandica": "amphimedon-queenslandica",
     "Amphimedon_queenslandica": "amphimedon-queenslandica",
     "Amphimedon-queenslandica": "amphimedon-queenslandica",
     "amphimedon_queenslandica": "amphimedon-queenslandica",
+    "priapulus-caudatus": "priapulus-caudatus",
+    "Priapulus_caudatus": "priapulus-caudatus",
+    "Priapulus-caudatus": "priapulus-caudatus",
+    "priapulus_caudatus": "priapulus-caudatus",
     "adineta-vaga": "adineta-vaga",
     "Adineta_vaga": "adineta-vaga",
     "Adineta-vaga": "adineta-vaga",
@@ -40283,6 +42115,10 @@
     "Chlamydomonas_reinhardtii": "chlamydomonas-reinhardtii",
     "Chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
     "chlamydomonas_reinhardtii": "chlamydomonas-reinhardtii",
+    "dunaliella-salina": "dunaliella-salina",
+    "Dunaliella_salina": "dunaliella-salina",
+    "Dunaliella-salina": "dunaliella-salina",
+    "dunaliella_salina": "dunaliella-salina",
     "volvox-carteri": "volvox-carteri",
     "Volvox_carteri": "volvox-carteri",
     "Volvox-carteri": "volvox-carteri",
@@ -40561,11 +42397,15 @@
       "limulus-polyphemus",
       "lingula-anatina",
       "bugula-neritina",
+      "carassius-carassius",
       "nothobranchius-furzeri",
+      "lithobates-sylvaticus",
       "ambystoma-mexicanum",
       "ciona-intestinalis",
       "botrylloides-leachii",
       "latimeria-chalumnae",
+      "mirounga-angustirostris",
+      "loxodonta-africana",
       "exaiptasia-diaphana",
       "nematostella-vectensis",
       "hydractinia-symbiolongicarpus",
@@ -40583,11 +42423,14 @@
       "potamopyrgus-antipodarum",
       "pristionchus-pacificus",
       "caenorhabditis-elegans",
+      "lineus-longissimus",
       "notospermus-geniculatus",
       "trichoplax-adhaerens",
       "dugesia-japonica",
       "schistosoma-mansoni",
+      "sycon-ciliatum",
       "amphimedon-queenslandica",
+      "priapulus-caudatus",
       "adineta-vaga",
       "hypsibius-exemplaris",
       "halobacterium-salinarum",
@@ -40641,6 +42484,7 @@
       "chara-braunii",
       "klebsormidium-nitens",
       "chlamydomonas-reinhardtii",
+      "dunaliella-salina",
       "volvox-carteri",
       "cyanophora-paradoxa",
       "marchantia-polymorpha",

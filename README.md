@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-150%20科%20151%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-156%20科%20159%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 17 大门类 68 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata` 和纽形动物门 `Nemertea`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 15 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 14 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 150 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 18 大门类 73 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera`、苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda`、半索动物门 `Hemichordata`、纽形动物门 `Nemertea`和曳鳃动物门 `Priapulida`）、植物界 26 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta`、红藻门 `Rhodophyta` 和灰胞藻门 `Glaucophyta`）以及真菌界 15 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 14 科、古菌界 `Archaea` 6 科、`Chromista` 11 科和 `Protozoa` 10 科，共 156 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 150 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 156 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（150 个代表科、151 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（156 个代表科、159 个物种 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -1156,6 +1156,62 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Adult_priapulid.jpg/960px-Adult_priapulid.jpg" alt="Priapulus caudatus" width="100%" />
+      <p><strong>Priapulus caudatus <em>Priapulus caudatus</em></strong> · <code>Priapulimorpha · Priapulidae</code> · <code>已解经典</code></p>
+      <p>海底的曳鳃动物；用于比较蜕皮动物的消化道发育。</p>
+      <p><a href="species/Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=priapulus-caudatus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Sycon_ciliatum_27364996.jpg/960px-Sycon_ciliatum_27364996.jpg" alt="Sycon ciliatum" width="100%" />
+      <p><strong>Sycon ciliatum <em>Sycon ciliatum</em></strong> · <code>Calcarea · Syconidae</code> · <code>已解经典</code></p>
+      <p>钙质海绵；用于研究身体轴线和碳酸钙骨针的形成。</p>
+      <p><a href="species/Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sycon-ciliatum">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Lineus_longissimus_Grevelingen.jpg" alt="Lineus longissimus" width="100%" />
+      <p><strong>Lineus longissimus <em>Lineus longissimus</em></strong> · <code>Pilidiophora · Lineidae</code> · <code>已解经典</code></p>
+      <p>纽形动物；表皮黏液含有作用于钠通道的毒素。</p>
+      <p><a href="species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Lineus/Lineus_longissimus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lineus-longissimus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="figures/verified_20270101_wave14k/PMC3961284_photo.jpg" alt="杜氏盐藻 Dunaliella salina" width="100%" />
+      <p><strong>杜氏盐藻 <em>Dunaliella salina</em></strong> · <code>Chlorophyceae · Dunaliellaceae</code> · <code>已解经典</code></p>
+      <p>耐盐单细胞绿藻；积累 β-胡萝卜素。</p>
+      <p><a href="species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Dunaliellaceae/Dunaliella/Dunaliella_salina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dunaliella-salina">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg" alt="非洲象 Loxodonta africana" width="100%" />
+      <p><strong>非洲象 <em>Loxodonta africana</em></strong> · <code>Mammalia · Elephantidae</code> · <code>已解经典</code></p>
+      <p>体型巨大的哺乳动物；多拷贝 TP53 与抗癌有关。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/Loxodonta/Loxodonta_africana/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=loxodonta-africana">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm%2C_Sweden_-_DSC00594.JPG/960px-Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm%2C_Sweden_-_DSC00594.JPG" alt="黑鲫 Carassius carassius" width="100%" />
+      <p><strong>黑鲫 <em>Carassius carassius</em></strong> · <code>Actinopterygii · Cyprinidae</code> · <code>已解经典</code></p>
+      <p>耐缺氧淡水鱼；鳃会随氧气和温度改变。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=carassius-carassius">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Breeding_colony_of_Mirounga_angustirostris.jpg/960px-Breeding_colony_of_Mirounga_angustirostris.jpg" alt="北象海豹 Mirounga angustirostris" width="100%" />
+      <p><strong>北象海豹 <em>Mirounga angustirostris</em></strong> · <code>Mammalia · Phocidae</code> · <code>已解经典</code></p>
+      <p>耐缺氧的海洋哺乳动物；血液能储存大量氧气。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=mirounga-angustirostris">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Lithobates_sylvaticus.jpg/960px-Lithobates_sylvaticus.jpg" alt="北美林蛙 Lithobates sylvaticus" width="100%" />
+      <p><strong>北美林蛙 <em>Lithobates sylvaticus</em></strong> · <code>Amphibia · Ranidae</code> · <code>已解经典</code></p>
+      <p>耐冻的青蛙；葡萄糖保护冻结的组织。</p>
+      <p><a href="species/Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lithobates-sylvaticus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -1172,7 +1228,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 68 科）
+├── Animalia（动物界 · 73 科）
 │   ├── Annelida
 │   │   ├── Clitellata
 │   │   │   └── Arhynchobdellida
@@ -1238,6 +1294,9 @@ species/
 │   ├── Chordata
 │   │   ├── Actinopterygii
 │   │   │   ├── Cypriniformes
+│   │   │   │   ├── Cyprinidae
+│   │   │   │   │   └── Carassius
+│   │   │   │   │       └── Carassius_carassius（黑鲫）
 │   │   │   │   └── Danionidae
 │   │   │   │       └── Danio
 │   │   │   │           └── Danio_rerio（斑马鱼）
@@ -1266,9 +1325,12 @@ species/
 │   │   │   │   ├── Dendrobatidae
 │   │   │   │   │   └── Phyllobates
 │   │   │   │   │       └── Phyllobates_terribilis（金色箭毒蛙）
-│   │   │   │   └── Pipidae
-│   │   │   │       └── Xenopus
-│   │   │   │           └── Xenopus_tropicalis（热带爪蟾）
+│   │   │   │   ├── Pipidae
+│   │   │   │   │   └── Xenopus
+│   │   │   │   │       └── Xenopus_tropicalis（热带爪蟾）
+│   │   │   │   └── Ranidae
+│   │   │   │       └── Lithobates
+│   │   │   │           └── Lithobates_sylvaticus（北美林蛙）
 │   │   │   └── Caudata
 │   │   │       └── Ambystomatidae
 │   │   │           └── Ambystoma
@@ -1330,12 +1392,18 @@ species/
 │   │   │   │           └── Giraffa_camelopardalis（长颈鹿）
 │   │   │   ├── Carnivora
 │   │   │   │   └── Phocidae
-│   │   │   │       └── Leptonychotes
-│   │   │   │           └── Leptonychotes_weddellii（韦德尔氏海豹）
+│   │   │   │       ├── Leptonychotes
+│   │   │   │       │   └── Leptonychotes_weddellii（韦德尔氏海豹）
+│   │   │   │       └── Mirounga
+│   │   │   │           └── Mirounga_angustirostris（北象海豹）
 │   │   │   ├── Chiroptera
 │   │   │   │   └── Pteropodidae
 │   │   │   │       └── Rousettus
 │   │   │   │           └── Rousettus_aegyptiacus（埃及果蝠）
+│   │   │   ├── Proboscidea
+│   │   │   │   └── Elephantidae
+│   │   │   │       └── Loxodonta
+│   │   │   │           └── Loxodonta_africana（非洲象）
 │   │   │   └── Rodentia
 │   │   │       └── Bathyergidae
 │   │   │           └── Heterocephalus
@@ -1457,6 +1525,8 @@ species/
 │   │   └── Pilidiophora
 │   │       └── Heteronemertea
 │   │           └── Lineidae
+│   │               ├── Lineus
+│   │               │   └── Lineus_longissimus
 │   │               └── Notospermus
 │   │                   └── Notospermus_geniculatus
 │   ├── Placozoa
@@ -1477,11 +1547,22 @@ species/
 │   │               └── Schistosoma
 │   │                   └── Schistosoma_mansoni（曼森氏裂体吸虫）
 │   ├── Porifera
+│   │   ├── Calcarea
+│   │   │   └── Leucosolenida
+│   │   │       └── Syconidae
+│   │   │           └── Sycon
+│   │   │               └── Sycon_ciliatum
 │   │   └── Demospongiae
 │   │       └── Haplosclerida
 │   │           └── Niphatidae
 │   │               └── Amphimedon
 │   │                   └── Amphimedon_queenslandica（昆士兰海绵）
+│   ├── Priapulida
+│   │   └── Priapulimorpha
+│   │       └── Priapulomorpha
+│   │           └── Priapulidae
+│   │               └── Priapulus
+│   │                   └── Priapulus_caudatus
 │   ├── Rotifera
 │   │   └── Eurotatoria
 │   │       └── Bdelloidea
@@ -1756,7 +1837,7 @@ species/
 │               └── Phycomycetaceae
 │                   └── Phycomyces
 │                       └── Phycomyces_blakesleeanus（布拉克须霉）
-├── Plantae（植物界 · 26 科）
+├── Plantae（植物界 · 27 科）
 │   ├── Anthocerotophyta
 │   │   └── Anthocerotopsida
 │   │       └── Anthocerotales
@@ -1786,6 +1867,9 @@ species/
 │   │           ├── Chlamydomonadaceae
 │   │           │   └── Chlamydomonas
 │   │           │       └── Chlamydomonas_reinhardtii（莱茵衣藻）
+│   │           ├── Dunaliellaceae
+│   │           │   └── Dunaliella
+│   │           │       └── Dunaliella_salina（杜氏盐藻）
 │   │           └── Volvocaceae
 │   │               └── Volvox
 │   │                   └── Volvox_carteri（团藻）
@@ -2149,3 +2233,11 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 灰色拟鬼伞 *Coprinopsis cinerea* | Igor Yevdokimov, Mushroom Observer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:2015-05-30 Coprinopsis cinerea (Schaeff.- Fr.) Redhead, Vilgalys & Moncalvo 593470.jpg](<https://commons.wikimedia.org/wiki/File:2015-05-30_Coprinopsis_cinerea_(Schaeff.-_Fr.)_Redhead,_Vilgalys_%26_Moncalvo_593470.jpg>) |
 | *Chlorobaculum tepidum* | Marnocha CL, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC6398422 Figure 6](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6398422/>) |
 | 丝盘虫 *Trichoplax adhaerens* | Bernd Schierwater | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Trichoplax adhaerens photograph.png](<https://commons.wikimedia.org/wiki/File:Trichoplax_adhaerens_photograph.png>) |
+| *Priapulus caudatus* | Bruno C. Vellutini | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Adult priapulid.jpg](<https://commons.wikimedia.org/wiki/File:Adult_priapulid.jpg>) |
+| *Sycon ciliatum* | Julien Renoult | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Sycon ciliatum 27364996.jpg](<https://commons.wikimedia.org/wiki/File:Sycon_ciliatum_27364996.jpg>) |
+| *Lineus longissimus* | Adriaan Gittenberger & Cor Schipper | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Lineus longissimus Grevelingen.jpg](<https://commons.wikimedia.org/wiki/File:Lineus_longissimus_Grevelingen.jpg>) |
+| 杜氏盐藻 *Dunaliella salina* | Yilancioglu K, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC3961284 Figure 8](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3961284/>) |
+| 非洲象 *Loxodonta africana* | Giles Laurent | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg](<https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg>) |
+| 黑鲫 *Carassius carassius* | Daderot | CC0 | [File:Carassius carassius - Swedish Museum of Natural History - Stockholm, Sweden - DSC00594.JPG](<https://commons.wikimedia.org/wiki/File:Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00594.JPG>) |
+| 北象海豹 *Mirounga angustirostris* | Brocken Inaglory | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Breeding colony of Mirounga angustirostris.jpg](<https://commons.wikimedia.org/wiki/File:Breeding_colony_of_Mirounga_angustirostris.jpg>) |
+| 北美林蛙 *Lithobates sylvaticus* | The Cosmonaut | [CC BY-SA 2.5 ca](https://creativecommons.org/licenses/by-sa/2.5/ca/) | [File:Lithobates sylvaticus.jpg](<https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus.jpg>) |

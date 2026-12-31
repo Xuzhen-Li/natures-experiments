@@ -91,6 +91,11 @@
           "species_id": "gemmata-obscuriglobus",
           "contribution_zh": "属于浮霉菌门的细菌，拟核由两层膜包裹，并以出芽方式分裂。它可用于比较细菌内部分区与真核细胞核。",
           "status": "partial"
+        },
+        {
+          "species_id": "dunaliella-salina",
+          "contribution_zh": "耐盐的单细胞绿藻，能积累大量 β-胡萝卜素；线粒体和质体基因组含有大量非编码 DNA。",
+          "status": "partial"
         }
       ]
     },
@@ -172,6 +177,11 @@
         {
           "species_id": "coprinopsis-cinerea",
           "contribution_zh": "研究真菌多细胞发育的模式蘑菇，两周可完成生命周期。染色体重组频率与不同类型基因的分布有关。",
+          "status": "partial"
+        },
+        {
+          "species_id": "sycon-ciliatum",
+          "contribution_zh": "钙质海绵；发育基因的表达可用于比较海绵与其他动物的身体轴线，也能用于研究碳酸钙骨针的形成。",
           "status": "partial"
         }
       ]
@@ -371,6 +381,21 @@
         {
           "species_id": "chlorobaculum-tepidum",
           "contribution_zh": "厌氧的绿色硫细菌，通过还原性三羧酸循环固定碳，并将硫化物氧化成细胞外的硫小球。",
+          "status": "partial"
+        },
+        {
+          "species_id": "carassius-carassius",
+          "contribution_zh": "鳃的呼吸面积随氧气和温度变化；能够耐受完全无氧，并能维持无氧条件下的心脏输出。",
+          "status": "partial"
+        },
+        {
+          "species_id": "mirounga-angustirostris",
+          "contribution_zh": "血液储存大量氧气，静息屏息时血液氧含量大幅下降，仍能维持有氧代谢。",
+          "status": "partial"
+        },
+        {
+          "species_id": "lithobates-sylvaticus",
+          "contribution_zh": "冬季体内大部分水分可以结冰；葡萄糖提高其耐冻能力，组织在缺氧时减少细胞凋亡。",
           "status": "partial"
         }
       ]
@@ -643,6 +668,11 @@
           "species_id": "pristionchus-pacificus",
           "contribution_zh": "与甲虫相伴生活的线虫，培养条件可以改变成虫的口型。其基因组含有较多解毒和降解酶基因。",
           "status": "partial"
+        },
+        {
+          "species_id": "priapulus-caudatus",
+          "contribution_zh": "演化较慢的海底蜕皮动物，用于推断蜕皮动物祖先的身体结构和消化道发育方式。",
+          "status": "partial"
         }
       ]
     },
@@ -709,6 +739,11 @@
         {
           "species_id": "arctica-islandica",
           "contribution_zh": "极长寿的双壳类，不同种群的最大寿命相差很大，同时具有较强的低氧耐受能力。",
+          "status": "partial"
+        },
+        {
+          "species_id": "loxodonta-africana",
+          "contribution_zh": "体型巨大但癌症发生率低于预期；TP53 及其反转录基因参与增强细胞对 DNA 损伤的反应。",
           "status": "partial"
         }
       ]
@@ -1184,6 +1219,11 @@
         {
           "species_id": "tetranychus-urticae",
           "contribution_zh": "可取食 1,100 多种植物的植食性螨。与消化和解毒有关的基因家族扩张，部分新基因来自水平基因转移。",
+          "status": "partial"
+        },
+        {
+          "species_id": "lineus-longissimus",
+          "contribution_zh": "表皮黏液中含有作用于电压门控钠通道的肽类毒素；其神经肽还用于比较螺旋卵裂动物的信号系统。",
           "status": "partial"
         }
       ]
@@ -1709,6 +1749,30 @@
       "multicellularity"
     ],
     "chlorobaculum-tepidum": [
+      "dna-repair-extremes"
+    ],
+    "priapulus-caudatus": [
+      "development-body-plan"
+    ],
+    "sycon-ciliatum": [
+      "multicellularity"
+    ],
+    "lineus-longissimus": [
+      "secondary-metabolism"
+    ],
+    "dunaliella-salina": [
+      "eukaryote-organelles"
+    ],
+    "loxodonta-africana": [
+      "ageing"
+    ],
+    "carassius-carassius": [
+      "dna-repair-extremes"
+    ],
+    "mirounga-angustirostris": [
+      "dna-repair-extremes"
+    ],
+    "lithobates-sylvaticus": [
       "dna-repair-extremes"
     ]
   }
