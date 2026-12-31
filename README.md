@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-108%20科%20108%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-116%20科%20116%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -13,11 +13,11 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 14 大门类 54 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera` 和苔藓动物门 `Bryozoa`）、植物界 24 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 6 科（担子菌门、子囊菌门和毛霉门 `Mucoromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 3 科、`Chromista` 7 科和 `Protozoa` 7 科，共 108 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 16 大门类 56 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera`、栉水母门 `Ctenophora`、扁盘动物门 `Placozoa` 、轮虫动物门 `Rotifera` 苔藓动物门 `Bryozoa`、腕足动物门 `Brachiopoda` 和半索动物门 `Hemichordata`）、植物界 24 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta`、绿藻门 `Chlorophyta` 和红藻门 `Rhodophyta`）以及真菌界 8 科（担子菌门、子囊菌门、毛霉门 `Mucoromycota`、壶菌门 `Chytridiomycota` 和球囊菌门 `Glomeromycota`），并有细菌界 `Bacteria` 7 科、古菌界 `Archaea` 5 科、`Chromista` 7 科和 `Protozoa` 9 科，共 116 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 108 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 116 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（108 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（116 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -854,6 +854,62 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Colonies-of-transformed-Spizellomyces-punctatus-and-a-Lifeact-tdTomato-strain-a_W640.jpg" alt="Spizellomyces punctatus" width="100%" />
+      <p><strong>Spizellomyces punctatus <em>Spizellomyces punctatus</em></strong> · <code>Chytridiomycetes · Spizellomycetaceae</code> · <code>新兴模型</code></p>
+      <p>土壤壶菌；游动孢子能游动，也能依靠肌动蛋白爬行。</p>
+      <p><a href="species/Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=spizellomyces-punctatus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Mycorhize_dans_racine.jpg/960px-Mycorhize_dans_racine.jpg" alt="Rhizophagus irregularis" width="100%" />
+      <p><strong>Rhizophagus irregularis <em>Rhizophagus irregularis</em></strong> · <code>Glomeromycetes · Glomeraceae</code> · <code>已解经典</code></p>
+      <p>丛枝菌根真菌；多核菌丝，依赖植物宿主生活。</p>
+      <p><a href="species/Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rhizophagus-irregularis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Urzwerg.jpg" alt="骑行纳古菌 Nanoarchaeum equitans" width="100%" />
+      <p><strong>骑行纳古菌 <em>Nanoarchaeum equitans</em></strong> · <code>Nanoarchaeia · Nanoarchaeaceae</code> · <code>已解经典</code></p>
+      <p>超嗜热纳古菌；基因组极小，依赖另一种古菌生活。</p>
+      <p><a href="species/Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=nanoarchaeum-equitans">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ansa.202100042-Fig2-PDF-big.png/960px-Ansa.202100042-Fig2-PDF-big.png" alt="詹氏甲烷球菌 Methanocaldococcus jannaschii" width="100%" />
+      <p><strong>詹氏甲烷球菌 <em>Methanocaldococcus jannaschii</em></strong> · <code>Methanococci · Methanocaldococcaceae</code> · <code>已解经典</code></p>
+      <p>深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌。</p>
+      <p><a href="species/Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=methanocaldococcus-jannaschii">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="figures/verified_20270101_wave12/PMC10618108.jpg" alt="Encephalitozoon cuniculi 的线粒体小体" width="100%" />
+      <p><strong>Encephalitozoon cuniculi <em>Encephalitozoon cuniculi</em></strong> · <code>Microsporea · Nosematidae</code> · <code>已解经典</code></p>
+      <p>专性胞内寄生的微孢子虫；基因组紧凑，保留线粒体小体。</p>
+      <p><a href="species/Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=encephalitozoon-cuniculi">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/FieldofEuglena.gracilis.jpg/960px-FieldofEuglena.gracilis.jpg" alt="细小裸藻 Euglena gracilis" width="100%" />
+      <p><strong>细小裸藻 <em>Euglena gracilis</em></strong> · <code>Euglenoidea · Euglenaceae</code> · <code>已解经典</code></p>
+      <p>淡水单细胞眼虫；能进行光合作用，代谢方式灵活。</p>
+      <p><a href="species/Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=euglena-gracilis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/S_kowalevskii_36_hs.jpg" alt="Saccoglossus kowalevskii" width="100%" />
+      <p><strong>Saccoglossus kowalevskii <em>Saccoglossus kowalevskii</em></strong> · <code>Enteropneusta · Harrimaniidae</code> · <code>已解经典</code></p>
+      <p>半索动物门的橡子虫；用于研究后口动物起源和胚胎体轴。</p>
+      <p><a href="species/Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=saccoglossus-kowalevskii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/LingulaanatinaAA.JPG/960px-LingulaanatinaAA.JPG" alt="鸭嘴海豆芽 Lingula anatina" width="100%" />
+      <p><strong>鸭嘴海豆芽 <em>Lingula anatina</em></strong> · <code>Lingulata · Lingulidae</code> · <code>已解经典</code></p>
+      <p>腕足动物；具有磷酸钙外壳和触手冠。</p>
+      <p><a href="species/Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lingula-anatina">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -870,7 +926,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 54 科）
+├── Animalia（动物界 · 56 科）
 │   ├── Annelida
 │   │   └── Polychaeta
 │   │       └── Sabellida
@@ -897,6 +953,12 @@ species/
 │   │           └── Limulidae
 │   │               └── Limulus
 │   │                   └── Limulus_polyphemus（美洲鲎）
+│   ├── Brachiopoda
+│   │   └── Lingulata
+│   │       └── Lingulida
+│   │           └── Lingulidae
+│   │               └── Lingula
+│   │                   └── Lingula_anatina（鸭嘴海豆芽）
 │   ├── Bryozoa
 │   │   └── Gymnolaemata
 │   │       └── Cheilostomatida
@@ -1064,6 +1126,12 @@ species/
 │   │           └── Stichopodidae
 │   │               └── Apostichopus
 │   │                   └── Apostichopus_japonicus（仿刺参）
+│   ├── Hemichordata
+│   │   └── Enteropneusta
+│   │       └── Enteropneusta_incertae_sedis
+│   │           └── Harrimaniidae
+│   │               └── Saccoglossus
+│   │                   └── Saccoglossus_kowalevskii
 │   ├── Mollusca
 │   │   ├── Bivalvia
 │   │   │   └── Ostreida
@@ -1128,7 +1196,7 @@ species/
 │               └── Ramazzottiidae
 │                   └── Ramazzottius
 │                       └── Ramazzottius_varieornatus（横纲水熊虫）
-├── Archaea（古菌界 · 3 科）
+├── Archaea（古菌界 · 5 科）
 │   ├── Halobacteriota
 │   │   └── Halobacteria
 │   │       └── Halobacteriales
@@ -1136,11 +1204,22 @@ species/
 │   │               └── Halobacterium
 │   │                   └── Halobacterium_salinarum（盐生盐杆菌）
 │   ├── Methanobacteriota
+│   │   ├── Methanococci
+│   │   │   └── Methanococcales
+│   │   │       └── Methanocaldococcaceae
+│   │   │           └── Methanocaldococcus
+│   │   │               └── Methanocaldococcus_jannaschii（詹氏甲烷球菌）
 │   │   └── Thermococci
 │   │       └── Thermococcales
 │   │           └── Thermococcaceae
 │   │               └── Pyrococcus
 │   │                   └── Pyrococcus_furiosus（激烈火球菌）
+│   ├── Nanoarchaeota
+│   │   └── Nanoarchaeia
+│   │       └── Nanoarchaeales
+│   │           └── Nanoarchaeaceae
+│   │               └── Nanoarchaeum
+│   │                   └── Nanoarchaeum_equitans（骑行纳古菌）
 │   └── Thermoproteota
 │       └── Thermoproteia
 │           └── Sulfolobales
@@ -1228,7 +1307,7 @@ species/
 │               └── Ectocarpaceae
 │                   └── Ectocarpus
 │                       └── Ectocarpus_siliculosus（长囊水云）
-├── Fungi（真菌界 · 6 科）
+├── Fungi（真菌界 · 8 科）
 │   ├── Ascomycota
 │   │   ├── Eurotiomycetes
 │   │   │   └── Eurotiales
@@ -1256,6 +1335,18 @@ species/
 │   │           └── Amanitaceae
 │   │               └── Amanita
 │   │                   └── Amanita_phalloides（毒鹅膏）
+│   ├── Chytridiomycota
+│   │   └── Chytridiomycetes
+│   │       └── Spizellomycetales
+│   │           └── Spizellomycetaceae
+│   │               └── Spizellomyces
+│   │                   └── Spizellomyces_punctatus
+│   ├── Glomeromycota
+│   │   └── Glomeromycetes
+│   │       └── Glomerales
+│   │           └── Glomeraceae
+│   │               └── Rhizophagus
+│   │                   └── Rhizophagus_irregularis
 │   └── Mucoromycota
 │       └── Mucoromycetes
 │           └── Mucorales
@@ -1379,7 +1470,7 @@ species/
 │               └── Salviniaceae
 │                   └── Azolla
 │                       └── Azolla_filiculoides（细叶满江红）
-└── Protozoa（7 科）
+└── Protozoa（9 科）
     ├── Amoebozoa
     │   └── Lobosa
     │       └── Amoebida
@@ -1398,6 +1489,11 @@ species/
     │               └── Capsaspora
     │                   └── Capsaspora_owczarzaki（Capsaspora owczarzaki）
     ├── Euglenozoa
+    │   ├── Euglenoidea
+    │   │   └── Euglenida
+    │   │       └── Euglenaceae
+    │   │           └── Euglena
+    │   │               └── Euglena_gracilis（细小裸藻）
     │   └── Kinetoplastea
     │       └── Trypanosomatida
     │           └── Trypanosomatidae
@@ -1409,6 +1505,12 @@ species/
     │           └── Hexamitidae
     │               └── Giardia
     │                   └── Giardia_intestinalis（蓝氏贾第鞭毛虫）
+    ├── Microsporidia
+    │   └── Microsporea
+    │       └── Dissociodihaplophasida
+    │           └── Nosematidae
+    │               └── Nosema
+    │                   └── Encephalitozoon_cuniculi
     └── Mycetozoa
         ├── Dictyosteliomycetes
         │   └── Dictyosteliales
@@ -1585,3 +1687,11 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Capsaspora owczarzaki* | Núria Ros-Rocher, Alberto Pérez-Posada, Michelle M. Leger, Iñaki Ruiz-Trillo | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Capsaspora owczarzaki - Aggregative Multicellularity.jpg](https://commons.wikimedia.org/wiki/File:Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg) |
 | 新西兰泥蜗 *Potamopyrgus antipodarum* | Smithsonian Institution | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Potamopyrgus antipodarum 001.jpg](https://commons.wikimedia.org/wiki/File:Potamopyrgus_antipodarum_001.jpg) |
 | *Klebsormidium nitens* | Koichi Hori | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:K. nitens NIES-2285 1.jpg](https://commons.wikimedia.org/wiki/File:K._nitens_NIES-2285_1.jpg) |
+| *Spizellomyces punctatus* | Sarah M. Prostak, Edgar M. Medina, Erik Kalinka, Lillian Fritz-Laylin, Lillian Fritz-Laylin | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Colonies-of-transformed-Spizellomyces-punctatus-and-a-Lifeact-tdTomato-strain-a W640.jpg](<https://commons.wikimedia.org/wiki/File:Colonies-of-transformed-Spizellomyces-punctatus-and-a-Lifeact-tdTomato-strain-a_W640.jpg>) |
+| *Rhizophagus irregularis* | Mylène Durant | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Mycorhize dans racine.jpg](<https://commons.wikimedia.org/wiki/File:Mycorhize_dans_racine.jpg>) |
+| 骑行纳古菌 *Nanoarchaeum equitans* | Karl O. Stetter | Public domain | [File:Urzwerg.jpg](<https://commons.wikimedia.org/wiki/File:Urzwerg.jpg>) |
+| 詹氏甲烷球菌 *Methanocaldococcus jannaschii* | Nanako Kanno, Shingo Kato, Takashi Itoh, Moriya Ohkuma, Shinsuke Shigeto | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Ansa.202100042-Fig2-PDF-big.png](<https://commons.wikimedia.org/wiki/File:Ansa.202100042-Fig2-PDF-big.png>) |
+| *Encephalitozoon cuniculi* | Hacker C, et al. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PMC10618108 Figure 1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10618108/>) |
+| 细小裸藻 *Euglena gracilis* | Ellis O'Neill | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:FieldofEuglena.gracilis.jpg](<https://commons.wikimedia.org/wiki/File:FieldofEuglena.gracilis.jpg>) |
+| *Saccoglossus kowalevskii* | Sabrina Kaul-Strehlow ; Thomas Stach | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:S kowalevskii 36 hs.jpg](<https://commons.wikimedia.org/wiki/File:S_kowalevskii_36_hs.jpg>) |
+| 鸭嘴海豆芽 *Lingula anatina* | Wilson44691 | Public domain | [File:LingulaanatinaAA.JPG](<https://commons.wikimedia.org/wiki/File:LingulaanatinaAA.JPG>) |

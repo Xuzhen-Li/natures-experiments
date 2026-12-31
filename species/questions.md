@@ -8,17 +8,17 @@
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（12 个物种）
-- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（12 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（14 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（13 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
-- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（13 个物种）
+- [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（14 个物种）
 - [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（11 个物种）
 - [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（13 个物种）
-- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（17 个物种）
+- [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（19 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（11 个物种）
-- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（12 个物种）
+- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（13 个物种）
 - [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（12 个物种）
-- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（22 个物种）
+- [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（23 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（12 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（11 个物种）
 
@@ -42,6 +42,8 @@
 | [刚地弓形虫 · *Toxoplasma gondii*](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/Toxoplasma_gondii/README.md) | 35 kb 环状 DNA 位于四周膜细胞器中。系统发育分析支持顶复门通过二次内共生获得质体，来源很可能是绿藻。 | 这一物种上的关键事实已经比较清楚 |
 | [蓝氏贾第鞭毛虫 · *Giardia intestinalis*](Protozoa/Metamonada/Trepomonadea/Distomatida/Hexamitidae/Giardia/Giardia_intestinalis/README.md) | 含有双层膜的线粒体小体，功能是铁硫蛋白成熟。它不是原始地没有线粒体。 | 这一物种上的关键事实已经比较清楚 |
 | [溶组织内阿米巴 · *Entamoeba histolytica*](Protozoa/Amoebozoa/Lobosa/Amoebida/Entamoebidae/Entamoeba/Entamoeba_histolytica/README.md) | 基因组显示大多数线粒体代谢通路被缩减或消除。残余细胞器还执行哪些功能，本页没有逐项收束。 | 只解决了问题的一部分 |
+| [Encephalitozoon cuniculi · *Encephalitozoon cuniculi*](Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md) | 微孢子虫保留了线粒体退化而来的线粒体小体。2001 年的研究推测其存在，2024 年的研究描述了其生长和分裂。系统发育分析支持微孢子虫与真菌有亲缘关系。 | 只解决了问题的一部分 |
+| [细小裸藻 · *Euglena gracilis*](Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md) | 光合眼虫，核基因组中有来自多个光合谱系的基因，支持其质体获得过程涉及多个来源的假说。这不是初级质体起源本身。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -63,6 +65,7 @@
 | [利氏菊海鞘 · *Botrylloides leachii*](Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md) | 群体由个员组成，个员通过共用血管网络相连。合作怎样在个员之间维持，本页没有写成已经解决。 | 只解决了问题的一部分 |
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 群体苔藓动物，摄食个员排列成两列。群体中个员怎样分工，本页没有展开。 | 只解决了问题的一部分 |
 | [Capsaspora owczarzaki · *Capsaspora owczarzaki*](Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md) | 能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。 | 只解决了问题的一部分 |
+| [Spizellomyces punctatus · *Spizellomyces punctatus*](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md) | 多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -112,6 +115,7 @@
 | [游荡旋轮虫 · *Adineta vaga*](Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md) | 蛭态轮虫能耐受干燥。本页主要依据的是 2013 年基因组论文，干燥修复的细节没有在本页展开。 | 只解决了问题的一部分 |
 | [嗜酸热硫化叶菌 · *Sulfolobus acidocaldarius*](Archaea/Thermoproteota/Thermoproteia/Sulfolobales/Sulfolobaceae/Sulfolobus/Sulfolobus_acidocaldarius/README.md) | 它在约 80 °C、pH 2 的环境中生长，基因组缺少活跃移动元件。本页没有直接给出 DNA 修复实验。 | 只解决了问题的一部分 |
 | [激烈火球菌 · *Pyrococcus furiosus*](Archaea/Methanobacteriota/Thermococci/Thermococcales/Thermococcaceae/Pyrococcus/Pyrococcus_furiosus/README.md) | 超嗜热古菌。本页引用的是基因组可塑性比较，没有专门的 DNA 修复实验。 | 关键环节仍待确认 |
+| [詹氏甲烷球菌 · *Methanocaldococcus jannaschii*](Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md) | 来自深海热液喷口的超嗜热产甲烷古菌，是第一个完成全基因组测序的古菌。本页没有列出专门的耐高温实验。 | 只解决了问题的一部分 |
 
 <a id="regeneration"></a>
 
@@ -180,6 +184,8 @@
 | [玻璃海鞘 · *Ciona intestinalis*](Animalia/Chordata/Ascidiacea/Phlebobranchia/Cionidae/Ciona/Ciona_intestinalis/README.md) | 幼体具有脊索动物图式，脊索中 Brachyury 靶基因依次激活。被囊能合成纤维素。 | 这一物种上的关键事实已经比较清楚 |
 | [水稻 · *Oryza sativa*](Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md) | 禾本科模式植物。过表达 miR172 会使小穗失去确定性，并造成花器官异常。 | 只解决了问题的一部分 |
 | [长牡蛎 · *Crassostrea gigas*](Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md) | 贝壳形成比当时的理解更复杂，有细胞及其外泌体的广泛参与。 | 只解决了问题的一部分 |
+| [Saccoglossus kowalevskii · *Saccoglossus kowalevskii*](Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md) | 半索动物、棘皮动物和脊索动物同属后口动物。该种的胚胎实验表明，经典 Wnt 信号抑制前端命运并促进中轴命运，但最末端的命运不受同样影响。 | 只解决了问题的一部分 |
+| [鸭嘴海豆芽 · *Lingula anatina*](Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md) | 腕足动物，有磷酸钙外壳。其外壳的磷酸盐生物矿化看来独立于脊椎动物硬组织起源，触手冠神经系统则与苔藓动物等有相似之处。 | 只解决了问题的一部分 |
 
 <a id="ageing"></a>
 
@@ -221,6 +227,7 @@
 | [细叶满江红 · *Azolla filiculoides*](Plantae/Tracheophyta/Polypodiopsida/Salviniales/Salviniaceae/Azolla/Azolla_filiculoides/README.md) | 水生蕨类，茎尖含有共生蓝细菌 Nostoc azollae。参考组装只有 4,794,733 bp，是否代表完整核基因组仍待确认。 | 只解决了问题的一部分 |
 | [刚地弓形虫 · *Toxoplasma gondii*](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/Toxoplasma_gondii/README.md) | 顶质体被认为来自二次内共生。APP1 参与顶质体在分裂时的分配。 | 只解决了问题的一部分 |
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 共生细菌 Candidatus Endobugula sertula 合成苔藓虫素，使幼虫不易被捕食者取食。 | 这一物种上的关键事实已经比较清楚 |
+| [Rhizophagus irregularis · *Rhizophagus irregularis*](Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md) | 模式丛枝菌根真菌，必须依赖活的宿主植物。染色体级基因组显示，营养运输相关基因既有古老来源，也有该谱系特有的新基因。 | 只解决了问题的一部分 |
 
 <a id="sensory-behaviour"></a>
 
@@ -273,6 +280,7 @@
 | [火炬松 · *Pinus taeda*](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | 2014 年论文报道草稿基因组跨越 23.2 Gbp，重复序列估计占基因组的 82%。 | 这一物种上的关键事实已经比较清楚 |
 | [长牡蛎 · *Crassostrea gigas*](Animalia/Mollusca/Bivalvia/Ostreida/Ostreidae/Crassostrea/Crassostrea_gigas/README.md) | 2012 年论文报道牡蛎基因组高度多态、重复序列丰富。这不是极端基因组大小的例子，只说明重复序列仍在塑造变异。 | 只解决了问题的一部分 |
 | [新西兰泥蜗 · *Potamopyrgus antipodarum*](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | 基因组分析发现近期全基因组加倍的证据。 | 只解决了问题的一部分 |
+| [骑行纳古菌 · *Nanoarchaeum equitans*](Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md) | 基因组只有 490,885 bp，缺少多种生物合成途径的基因，必须与 Ignicoccus 共同培养。它说明依赖宿主可以伴随基因组的大幅缩减。 | 只解决了问题的一部分 |
 
 <a id="land-transition"></a>
 
