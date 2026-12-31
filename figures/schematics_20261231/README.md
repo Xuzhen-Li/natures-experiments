@@ -1,6 +1,6 @@
 # Original schematics for this repository, 2026-12-31
 
-These 28 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+These 23 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
 
 Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
 
@@ -188,42 +188,12 @@ Each image was checked against the species page before it was placed there. Spel
 
 *Trypanosoma brucei. 布氏锥虫（Trypanosoma brucei）线粒体 coxII 转录本的 RNA 编辑和亚端粒区的 VSG 基因。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
 
-## Cyanidioschyzon merolae
+## Withdrawn files
 
-[Species page](../../species/Plantae/Rhodophyta/Cyanidiophyceae/Cyanidiales/Cyanidiaceae/Cyanidioschyzon/Cyanidioschyzon_merolae/README.md)
+The following files were withdrawn from the species pages because their panel captions repeated the headings. They remain in this directory only for reference and are not included in the count above.
 
-![Cyanidioschyzon merolae. 温泉红藻（Cyanidioschyzon merolae）紧凑的基因组。](cyanidioschyzon_genome.png)
-
-*Cyanidioschyzon merolae. 温泉红藻（Cyanidioschyzon merolae）紧凑的基因组。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
-
-## Ginkgo biloba
-
-[Species page](../../species/Plantae/Tracheophyta/Ginkgoopsida/Ginkgoales/Ginkgoaceae/Ginkgo/Ginkgo_biloba/README.md)
-
-![Ginkgo biloba. 银杏（Ginkgo biloba）的基因组主要通过长末端重复序列插入而扩大。](ginkgo_genome_sperm.png)
-
-*Ginkgo biloba. 银杏（Ginkgo biloba）的基因组主要通过长末端重复序列插入而扩大。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
-
-## Trichoplax adhaerens
-
-[Species page](../../species/Animalia/Placozoa/Uniplacotomia/Trichoplacea/Trichoplacidae/Trichoplax/Trichoplax_adhaerens/README.md)
-
-![Trichoplax adhaerens. 黏着盘虫（Trichoplax adhaerens）简单的身体结构及其基因组。](trichoplax_body_genome.png)
-
-*Trichoplax adhaerens. 黏着盘虫（Trichoplax adhaerens）简单的身体结构及其基因组。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
-
-## Prochlorococcus marinus
-
-[Species page](../../species/Bacteria/Cyanobacteriota/Cyanophyceae/Synechococcales/Prochlorococcaceae/Prochlorococcus/Prochlorococcus_marinus/README.md)
-
-![Prochlorococcus marinus. 原绿球藻（Prochlorococcus marinus）适应强光和弱光的生态型之间的基因组差异。](prochlorococcus_genome_divergence.png)
-
-*Prochlorococcus marinus. 原绿球藻（Prochlorococcus marinus）适应强光和弱光的生态型之间的基因组差异。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
-
-## Drosophila melanogaster
-
-[Species page](../../species/Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/Drosophila/Drosophila_melanogaster/README.md)
-
-![Drosophila melanogaster. 黑腹果蝇（Drosophila melanogaster）分节过程中三个层次的空间组织。](drosophila_segmentation.png)
-
-*Drosophila melanogaster. 黑腹果蝇（Drosophila melanogaster）分节过程中三个层次的空间组织。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+- `cyanidioschyzon_genome.png`
+- `drosophila_segmentation.png`
+- `ginkgo_genome_sperm.png`
+- `prochlorococcus_genome_divergence.png`
+- `trichoplax_body_genome.png`
