@@ -37,7 +37,7 @@
 
 ## 自然志 · 地衣怎样保护共生藻，又从哪里获得氮
 
-Xanthoria parietina 的皮层含有吸收蓝光的色素 parietin。Solhaug 和 Gauslaa（1996）用丙酮提取风干地衣中的这一色素，发现干燥和湿润的地衣都更容易受到强光损伤，说明 parietin 能保护其光合系统。[S1]
+Xanthoria parietina 的皮层含有吸收蓝光的色素 parietin。Solhaug 和 Gauslaa（1996）用丙酮从风干的地衣中提取出这种色素，发现去除色素后，干燥和湿润的地衣都更容易受到强光损伤，说明 parietin 能保护其光合系统。[S1]
 
 研究者从巴伐利亚南部采集了树皮和石头上的 92 份样本。分子分析显示，真菌宿主是 Xanthoria parietina，共生绿藻是 Trebouxia decolorans。[S2]
 
