@@ -1,0 +1,337 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=drosophila-melanogaster)
+
+# 黑腹果蝇 · *Drosophila melanogaster*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`505714` · **IUCN**：`[待确认]` · **NCBI TaxID**：`7227` · **GBIF**：[`5073713`](https://www.gbif.org/species/5073713)  
+**遗传学问题标签**：`附肢创新`
+**大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
+
+> 黑腹果蝇是研究动物发育的经典材料。1980 年的突变筛选找到改变幼虫体节图式的基因，并指出分节至少涉及三个空间层次。1978 年的研究说明双胸基因复合体控制胸部和腹部发育。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Animalia` |
+| 门 Phylum | `Arthropoda` |
+| 纲 Class | `Insecta` |
+| 目 Order | `Diptera` |
+| 科 Family | `Drosophilidae` |
+| 属 Genus | `Drosophila` |
+| 种 Species | `Drosophila melanogaster` |
+
+> **分类路径**：`Animalia > Arthropoda > Insecta > Diptera > Drosophilidae > Drosophila > Drosophila melanogaster`（OneZoom 节点 OTT `505714`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Arthropoda / Insecta / Diptera / Drosophilidae。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Drosophila_melanogaster_53362116.jpg/960px-Drosophila_melanogaster_53362116.jpg" alt="黑腹果蝇 Drosophila melanogaster" width="100%" />
+</p>
+<p align="center"><sub>黑腹果蝇（Drosophila melanogaster）。摄影：Alexis，许可协议：CC BY 4.0。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![果蝇体节极性图式](../../../../../../../../figures/verified_20270101/OA23_ingolia2004_fig1_drosophila_segment_polarity.jpg)
+
+*The Segment Polarity Pattern and the Behavior of Different Cells. Ingolia NT (2004). Topology and Robustness in the Drosophila Segment Polarity Network. PLoS Biology, Fig. 1. doi:10.1371/journal.pbio.0020123 (PMC423129). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 体节怎样被划出来
+
+黑腹果蝇（*Drosophila melanogaster*）是研究许多高等真核生物共有的发育和细胞过程的模式系统。[S2]
+
+Nüsslein-Volhard 和 Wieschaus（1980）在胚胎致死突变的系统筛选中，找到 15 个突变后会改变幼虫体节图式的座位。作者认为这些座位可能代表果蝇中这类基因的大部分。突变胚胎的表型表明，分节过程至少涉及三个空间组织层次：作为发育单位的整个卵、长度为两个体节的重复单位，以及单个的体节。[S1]
+
+Lewis（1978）研究双胸基因复合体。该复合体至少含有八个基因，这些基因看来编码控制胸部和腹部发育水平的物质。其中至少四个基因的阻遏状态受顺式调控元件控制，另一个座位 *Polycomb* 看来编码该复合体的阻遏物。[S3]
+
+Adams 等（2000）测定了黑腹果蝇基因组中几乎全部约 120 Mb 的常染色质部分。基因组编码约 13,600 个基因。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `505714`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+昆虫，身体分节。幼虫体节图式可被胚胎致死突变改变。双胸基因复合体与胸部和腹部的发育水平有关。[S1][S3]
+
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 黑腹果蝇<br/>Drosophila melanogaster (OTT 505714)"]
+  B["近缘对照 · 西方蜜蜂<br/>Apis mellifera (OTT 461645)"]
+  C["远缘对照 · 赤拟谷盗<br/>Tribolium castaneum (OTT 148904)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **黑腹果蝇** *Drosophila melanogaster* | `505714` | 胚胎分节至少有三个空间层次，双胸基因复合体控制胸腹部发育的水平 |
+| 近缘对照 | 西方蜜蜂 *Apis mellifera* | `461645` | 同为昆虫，但属于膜翅目，可对照不同昆虫类群的发育程序。 |
+| 远缘对照 | 赤拟谷盗 *Tribolium castaneum* | `148904` | 另一种昆虫，常用于比较分节方式。本库尚未为它建立档案。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]
+
+### 2. 已阐明的核心分子机制
+
+胚胎分节至少涉及整个卵、两个体节长的重复单位和单个体节三个层次。双胸基因复合体控制胸部和腹部发育的水平。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 这些分节层次怎样在不同昆虫中被改写，还需要和短胚带昆虫的分节过程对照。
+
+### 4. 待核实事项
+
+- 黑腹果蝇没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。
+- 2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Nüsslein-Volhard C, Wieschaus E (1980). Mutations affecting segment number and polarity in Drosophila. Nature. [https://doi.org/10.1038/287795a0](https://doi.org/10.1038/287795a0) | 来源 | 15 个改变幼虫体节图式的座位；分节的三个空间层次 |
+| `S2` | `1` | Adams MD, Celniker SE, Holt RA, et al. (2000). The Genome Sequence of Drosophila melanogaster. Science. [https://doi.org/10.1126/science.287.5461.2185](https://doi.org/10.1126/science.287.5461.2185) | 来源 | 约 120 Mb 常染色质；约 13,600 个基因 |
+| `S3` | `1` | Lewis EB (1978). A gene complex controlling segmentation in Drosophila. Nature. [https://doi.org/10.1038/276565a0](https://doi.org/10.1038/276565a0) | 来源 | 双胸基因复合体至少八个基因；Polycomb |
+| `S4` | `1` | NCBI Datasets v2 genome report, TaxID 7227 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7227/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7227/dataset_report) | 来源 | 参考组装 GCF_000001215.4，143,706,478 bp |
+| `S5` | `1` | Ingolia NT (2004). Topology and Robustness in the Drosophila Segment Polarity Network. PLoS Biology. [https://doi.org/10.1371/journal.pbio.0020123](https://doi.org/10.1371/journal.pbio.0020123) | 来源 | 体节极性图式，CC BY 4.0 |
+| `S6` | `1` | OneZoom 生命树与 GBIF 5073713 [https://www.gbif.org/species/5073713](https://www.gbif.org/species/5073713) | 来源 | OTT 505714 |
+
+### 图片版权与署名
+
+- 主图：[File:Drosophila_melanogaster_53362116.jpg](https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg)。黑腹果蝇（Drosophila melanogaster）。摄影：Alexis，许可协议：CC BY 4.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Drosophila melanogaster",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "drosophila-melanogaster",
+  "sci_name": "Drosophila melanogaster",
+  "common_zh": "黑腹果蝇",
+  "common_en": "Drosophila melanogaster",
+  "kingdom_or_clade": "Animalia / Arthropoda / Insecta / Diptera / Drosophilidae",
+  "synonyms": [],
+  "ncbi_taxid": 7227,
+  "oz_ott": 505714,
+  "oz_name": "Drosophila melanogaster",
+  "oz_note": "OneZoom 节点 OTT 505714（ozid -2009834）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "与人类居住环境相关的小型双翅目昆虫",
+  "hook_title": "胚胎分节至少有三个空间层次，双胸基因复合体控制胸腹部发育的水平",
+  "documentary_story": "黑腹果蝇是研究动物发育的经典材料。1980 年的突变筛选找到改变幼虫体节图式的基因，并指出分节至少涉及三个空间层次。1978 年的研究说明双胸基因复合体控制胸部和腹部发育。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `505714`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "drosophila-melanogaster-trait",
+      "name_zh": "胚胎分节至少有三个空间层次，双胸基因复合体控制胸腹部发育的水平",
+      "name_en": "Drosophila melanogaster",
+      "description_zh": "胚胎分节至少涉及整个卵、两个体节长的重复单位和单个体节三个层次。双胸基因复合体控制胸部和腹部发育的水平。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "appendage_innovation"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "昆虫，身体分节。幼虫体节图式可被胚胎致死突变改变。双胸基因复合体与胸部和腹部的发育水平有关。[S1][S3]",
+    "physiology_zh": "胚胎分节至少涉及整个卵、两个体节长的重复单位和单个体节三个层次。双胸基因复合体控制胸部和腹部发育的水平。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000001215.4",
+    "assembly_level": "Chromosome",
+    "genome_size": {
+      "status": "measured",
+      "value": 143706478,
+      "unit": "bp",
+      "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]",
+      "source_id": "S3"
+    },
+    "chromosome_number": "7",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级别为 Chromosome，总长 143,706,478 bp，7 条染色体。[S4] 2000 年论文测定的是约 120 Mb 的常染色质部分，不是整个组装长度。[S2]",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7227/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Apis mellifera",
+      "common_zh": "西方蜜蜂",
+      "oz_ott": 461645,
+      "oz_name": "Apis mellifera",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "同为昆虫，但属于膜翅目，可对照不同昆虫类群的发育程序。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "同为昆虫，但属于膜翅目，可对照不同昆虫类群的发育程序。",
+      "why_close_zh": "同为昆虫，但属于膜翅目，可对照不同昆虫类群的发育程序。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Tribolium castaneum",
+      "common_zh": "赤拟谷盗",
+      "oz_ott": 148904,
+      "oz_name": "Tribolium castaneum",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种昆虫，常用于比较分节方式。本库尚未为它建立档案。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "另一种昆虫，常用于比较分节方式。本库尚未为它建立档案。",
+      "independence_zh": "另一种昆虫，常用于比较分节方式。本库尚未为它建立档案。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "drosophila-melanogaster-solved",
+      "title_zh": "体节怎样被划出来",
+      "genes_or_pathways": [],
+      "summary_zh": "胚胎分节至少涉及整个卵、两个体节长的重复单位和单个体节三个层次。双胸基因复合体控制胸部和腹部发育的水平。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1038/287795a0",
+      "source_id": "S1",
+      "verbatim_quote": "The phenotypes of the mutant embryos indicate that the process of segmentation involves at least three levels of spatial organization: the entire egg as developmental unit, a repeat unit with the length of two segments, and the individual segment."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "drosophila-melanogaster-open",
+      "question_zh": "[推测] 这些分节层次怎样在不同昆虫中被改写，还需要和短胚带昆虫的分节过程对照。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 461645,
+      "convergent_ott": 148904,
+      "problem_tags": [
+        "appendage_innovation"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "appendage_innovation"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Nüsslein-Volhard C, Wieschaus E (1980). Mutations affecting segment number and polarity in Drosophila. Nature.",
+      "url": "https://doi.org/10.1038/287795a0"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Adams MD, Celniker SE, Holt RA, et al. (2000). The Genome Sequence of Drosophila melanogaster. Science.",
+      "url": "https://doi.org/10.1126/science.287.5461.2185"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "Lewis EB (1978). A gene complex controlling segmentation in Drosophila. Nature.",
+      "url": "https://doi.org/10.1038/276565a0"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 7227",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7227/dataset_report"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Ingolia NT (2004). Topology and Robustness in the Drosophila Segment Polarity Network. PLoS Biology.",
+      "url": "https://doi.org/10.1371/journal.pbio.0020123"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 5073713",
+      "url": "https://www.gbif.org/species/5073713"
+    }
+  ],
+  "pending_notes": [
+    "黑腹果蝇没有在本轮核对 IUCN 等级，状态记为 `[待确认]`。",
+    "2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>

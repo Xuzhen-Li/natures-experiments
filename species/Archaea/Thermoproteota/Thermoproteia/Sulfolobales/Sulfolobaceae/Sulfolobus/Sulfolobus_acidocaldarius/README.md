@@ -1,0 +1,325 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sulfolobus-acidocaldarius)
+
+# 嗜酸热硫化叶菌 · *Sulfolobus acidocaldarius*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`98118` · **IUCN**：`[待确认]` · **NCBI TaxID**：`2285` · **GBIF**：[`1000053`](https://www.gbif.org/species/1000053)  
+**遗传学问题标签**：`极端代谢`
+**大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
+
+> 嗜酸热硫化叶菌是好氧的嗜热嗜酸古菌。2005 年的基因组论文报道，菌株 DSM 639 的环状基因组为 2,225,959 bp，并指出它缺少活跃的自主和非自主移动元件。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Archaea` |
+| 门 Phylum | `Thermoproteota` |
+| 纲 Class | `Thermoproteia` |
+| 目 Order | `Sulfolobales` |
+| 科 Family | `Sulfolobaceae` |
+| 属 Genus | `Sulfolobus` |
+| 种 Species | `Sulfolobus acidocaldarius` |
+
+> **分类路径**：`Archaea > Thermoproteota > Thermoproteia > Sulfolobales > Sulfolobaceae > Sulfolobus > Sulfolobus acidocaldarius`（OneZoom 节点 OTT `98118`）。GBIF Backbone 将本种记为 ACCEPTED，界为 Archaea，路径为 Thermoproteota / Thermoproteia / Sulfolobales / Sulfolobaceae。本库此前的古菌档案只有盐杆菌。NCBI 参考基因组记录属于菌株 DSM 639，TaxID 330779。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/MW001-good_022-new.jpg/960px-MW001-good_022-new.jpg" alt="嗜酸热硫化叶菌细胞表面结构" width="100%" />
+</p>
+<p align="center"><sub>嗜酸热硫化叶菌（Sulfolobus acidocaldarius）的细胞表面结构。作者：Ag.archaea，许可协议：CC BY-SA 3.0。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![嗜酸热硫化叶菌 S 层糖链结构](../../../../../../../../figures/verified_20270101/OA28_peyfoon2010_fig1_sulfolobus_slayer_glycan.jpg)
+
+*Structure of the glycan related to the S-layer glycoprotein. Peyfoon E, Meyer B, Hitchen PG, et al. (2010). The S-Layer Glycoprotein of the Crenarchaeote Sulfolobus acidocaldarius Is Glycosylated at Multiple Sites with Chitobiose-Linked N-Glycans. Archaea, Fig. 1. doi:10.1155/2010/754101 (PMC2948927). Licence: CC BY; reproduced unchanged.*
+
+---
+
+## 自然志 · 高温强酸中的古菌，以及较稳定的基因组
+
+嗜酸热硫化叶菌（*Sulfolobus acidocaldarius*）是好氧的嗜热嗜酸泉古菌，在陆地硫磺温泉中最适生长条件为 80 °C 和 pH 2。[S1]
+
+Chen 等（2005）描述了菌株 DSM 639 的基因组序列。该菌株已被用于许多古菌和泉古菌生物学研究。环状基因组为 2,225,959 bp，G+C 含量 37%，预测 2,292 个蛋白编码基因。其中 305 个蛋白编码基因是嗜酸热硫化叶菌独有的，866 个是硫化叶菌属特有的。另外鉴定并注释了 82 个非翻译 RNA 基因。[S1]
+
+作者写道，由于可能缺少活跃的自主和非自主移动元件，嗜酸热硫化叶菌的基因组稳定性和组织方式，与 *Sulfolobus solfataricus* 和 *Sulfolobus tokodaii* 明显不同。该基因组含有一个整合的、可能被捕获的 pARN 型接合质粒，这可能促进嗜酸热硫化叶菌细胞之间的染色体基因交换。[S1]
+
+Peyfoon 等（2010）研究了该种 S 层糖蛋白的糖基化，报道它在多个位点带有与壳二糖连接的 N-糖链。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `98118`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+古菌细胞。细胞表面有 S 层糖蛋白，该糖蛋白在多个位点被糖基化。[S2] 生长在高温、强酸的陆地硫磺温泉。[S1]
+
+NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GCF_000012285.1`，组装级别为 Complete Genome，总长 2,225,959 bp，1 条染色体。[S3] 这与 2005 年论文的 2,225,959 bp 一致。[S1]
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 嗜酸热硫化叶菌<br/>Sulfolobus acidocaldarius (OTT 98118)"]
+  B["近缘对照 · 盐生盐杆菌<br/>Halobacterium salinarum (OTT 33192)"]
+  C["远缘对照 · 耐辐射奇球菌<br/>Deinococcus radiodurans (OTT 563955)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **嗜酸热硫化叶菌** *Sulfolobus acidocaldarius* | `98118` | 在约 80 °C、pH 2 的陆地硫磺温泉中生长，基因组缺少活跃的自主移动元件，因而比近缘硫化叶菌更稳定 |
+| 近缘对照 | 盐生盐杆菌 *Halobacterium salinarum* | `33192` | 另一种古菌，但生活在高盐环境，不是高温强酸环境。 |
+| 远缘对照 | 耐辐射奇球菌 *Deinococcus radiodurans* | `563955` | 以耐受 DNA 损伤著称的细菌，可对照极端环境下的基因组稳定性。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GCF_000012285.1`，组装级别为 Complete Genome，总长 2,225,959 bp，1 条染色体。[S3] 这与 2005 年论文的 2,225,959 bp 一致。[S1]
+
+### 2. 已阐明的核心分子机制
+
+菌株 DSM 639 的环状基因组为 2,225,959 bp。缺少活跃移动元件，与另外两种硫化叶菌的基因组组织不同。S 层糖蛋白在多个位点被 N-糖基化。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 高温和强酸条件下，缺少活跃移动元件怎样影响基因组长期稳定，还需要和移动元件活跃的近缘种做直接比较。
+
+### 4. 待核实事项
+
+- 嗜酸热硫化叶菌 IUCN 等级不适用或未核对，记为 `[待确认]`。
+- 主图许可为 CC BY-SA 3.0，不是 CC BY。
+- 本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Chen L, Brügger K, Skovgaard M, et al. (2005). The Genome of Sulfolobus acidocaldarius, a Model Organism of the Crenarchaeota. Journal of Bacteriology. [https://doi.org/10.1128/JB.187.14.4992-4999.2005](https://doi.org/10.1128/JB.187.14.4992-4999.2005) | 来源 | DSM 639 基因组 2,225,959 bp；2,292 个蛋白编码基因；缺少活跃移动元件 |
+| `S2` | `1` | Peyfoon E, Meyer B, Hitchen PG, et al. (2010). The S-Layer Glycoprotein of the Crenarchaeote Sulfolobus acidocaldarius Is Glycosylated at Multiple Sites with Chitobiose-Linked N-Glycans. Archaea. [https://doi.org/10.1155/2010/754101](https://doi.org/10.1155/2010/754101) | 来源 | S 层糖蛋白的 N-糖基化，CC BY |
+| `S3` | `1` | NCBI Datasets v2 genome report, TaxID 330779 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report) | 来源 | DSM 639 组装 GCF_000012285.1，2,225,959 bp |
+| `S4` | `1` | OneZoom 生命树与 GBIF 1000053 [https://www.gbif.org/species/1000053](https://www.gbif.org/species/1000053) | 来源 | OTT 98118 |
+
+### 图片版权与署名
+
+- 主图：[File:MW001-good_022-new.jpg](https://commons.wikimedia.org/wiki/File:MW001-good_022-new.jpg)。嗜酸热硫化叶菌（Sulfolobus acidocaldarius）的细胞表面结构。作者：Ag.archaea，许可协议：CC BY-SA 3.0。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Sulfolobus acidocaldarius",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "sulfolobus-acidocaldarius",
+  "sci_name": "Sulfolobus acidocaldarius",
+  "common_zh": "嗜酸热硫化叶菌",
+  "common_en": "Sulfolobus acidocaldarius",
+  "kingdom_or_clade": "Archaea / Thermoproteota / Thermoproteia / Sulfolobales / Sulfolobaceae",
+  "synonyms": [],
+  "ncbi_taxid": 2285,
+  "oz_ott": 98118,
+  "oz_name": "Sulfolobus acidocaldarius",
+  "oz_note": "OneZoom 节点 OTT 98118（ozid -60602）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "陆地硫磺温泉，高温强酸",
+  "hook_title": "在约 80 °C、pH 2 的陆地硫磺温泉中生长，基因组缺少活跃的自主移动元件，因而比近缘硫化叶菌更稳定",
+  "documentary_story": "嗜酸热硫化叶菌是好氧的嗜热嗜酸古菌。2005 年的基因组论文报道，菌株 DSM 639 的环状基因组为 2,225,959 bp，并指出它缺少活跃的自主和非自主移动元件。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `98118`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "sulfolobus-acidocaldarius-trait",
+      "name_zh": "在约 80 °C、pH 2 的陆地硫磺温泉中生长，基因组缺少活跃的自主移动元件，",
+      "name_en": "Sulfolobus acidocaldarius",
+      "description_zh": "菌株 DSM 639 的环状基因组为 2,225,959 bp。缺少活跃移动元件，与另外两种硫化叶菌的基因组组织不同。S 层糖蛋白在多个位点被 N-糖基化。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "古菌细胞。细胞表面有 S 层糖蛋白，该糖蛋白在多个位点被糖基化。[S2] 生长在高温、强酸的陆地硫磺温泉。[S1]",
+    "physiology_zh": "菌株 DSM 639 的环状基因组为 2,225,959 bp。缺少活跃移动元件，与另外两种硫化叶菌的基因组组织不同。S 层糖蛋白在多个位点被 N-糖基化。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000012285.1",
+    "assembly_level": "Complete Genome",
+    "genome_size": {
+      "status": "measured",
+      "value": 2225959,
+      "unit": "bp",
+      "note": "NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GCF_000012285.1`，组装级别为 Complete Genome，总长 2,225,959 bp，1 条染色体。[S3] 这与 2005 年论文的 2,225,959 bp 一致。[S1]",
+      "source_id": "S3"
+    },
+    "chromosome_number": "1",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对菌株 DSM 639（TaxID 330779）的参考基因组记录为 `GCF_000012285.1`，组装级别为 Complete Genome，总长 2,225,959 bp，1 条染色体。[S3] 这与 2005 年论文的 2,225,959 bp 一致。[S1]",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2285/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Halobacterium salinarum",
+      "common_zh": "盐生盐杆菌",
+      "oz_ott": 33192,
+      "oz_name": "Halobacterium salinarum",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种古菌，但生活在高盐环境，不是高温强酸环境。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "另一种古菌，但生活在高盐环境，不是高温强酸环境。",
+      "why_close_zh": "另一种古菌，但生活在高盐环境，不是高温强酸环境。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Deinococcus radiodurans",
+      "common_zh": "耐辐射奇球菌",
+      "oz_ott": 563955,
+      "oz_name": "Deinococcus radiodurans",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "以耐受 DNA 损伤著称的细菌，可对照极端环境下的基因组稳定性。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "以耐受 DNA 损伤著称的细菌，可对照极端环境下的基因组稳定性。",
+      "independence_zh": "以耐受 DNA 损伤著称的细菌，可对照极端环境下的基因组稳定性。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "sulfolobus-acidocaldarius-solved",
+      "title_zh": "高温强酸中的古菌，以及较稳定的基因组",
+      "genes_or_pathways": [],
+      "summary_zh": "菌株 DSM 639 的环状基因组为 2,225,959 bp。缺少活跃移动元件，与另外两种硫化叶菌的基因组组织不同。S 层糖蛋白在多个位点被 N-糖基化。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1128/JB.187.14.4992-4999.2005",
+      "source_id": "S1",
+      "verbatim_quote": "Sulfolobus acidocaldarius is an aerobic thermoacidophilic crenarchaeon which grows optimally at 80 degrees C and pH 2 in terrestrial solfataric springs."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "sulfolobus-acidocaldarius-open",
+      "question_zh": "[推测] 高温和强酸条件下，缺少活跃移动元件怎样影响基因组长期稳定，还需要和移动元件活跃的近缘种做直接比较。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 33192,
+      "convergent_ott": 563955,
+      "problem_tags": [
+        "extreme_metabolism"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "extreme_metabolism"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Chen L, Brügger K, Skovgaard M, et al. (2005). The Genome of Sulfolobus acidocaldarius, a Model Organism of the Crenarchaeota. Journal of Bacteriology.",
+      "url": "https://doi.org/10.1128/JB.187.14.4992-4999.2005"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Peyfoon E, Meyer B, Hitchen PG, et al. (2010). The S-Layer Glycoprotein of the Crenarchaeote Sulfolobus acidocaldarius Is Glycosylated at Multiple Sites with Chitobiose-Linked N-Glycans. Archaea.",
+      "url": "https://doi.org/10.1155/2010/754101"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 330779",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/330779/dataset_report"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 1000053",
+      "url": "https://www.gbif.org/species/1000053"
+    }
+  ],
+  "pending_notes": [
+    "嗜酸热硫化叶菌 IUCN 等级不适用或未核对，记为 `[待确认]`。",
+    "主图许可为 CC BY-SA 3.0，不是 CC BY。",
+    "本页讨论的是高温强酸，不是 DNA 修复实验本身；它与“DNA 损伤中怎样活下来”这一问题的直接实验联系标 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>

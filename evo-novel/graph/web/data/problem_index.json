@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T16:15:34Z",
+  "generated_at": "2026-12-31T16:35:36Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -12,16 +12,18 @@
       "species_slugs": [
         "turritopsis-dohrnii",
         "xenopus-tropicalis",
+        "nematostella-vectensis",
         "mnemiopsis-leidyi",
         "dugesia-japonica"
       ],
       "species_otts": [
         566397,
         940184,
+        938118,
         161877,
         101220
       ],
-      "count": 4
+      "count": 5
     },
     {
       "id": "cancer_resistance",
@@ -113,6 +115,7 @@
         "calypte-anna",
         "ramazzottius-varieornatus",
         "deinococcus-radiodurans",
+        "myxococcus-xanthus",
         "physcomitrium-patens",
         "dictyostelium-discoideum"
       ],
@@ -121,10 +124,11 @@
         810756,
         320817,
         563955,
+        351447,
         821359,
         160850
       ],
-      "count": 6
+      "count": 7
     },
     {
       "id": "polyploidy",
@@ -137,7 +141,8 @@
         "rosa-canina",
         "ophioglossum-reticulatum",
         "saccharomyces-cerevisiae",
-        "phycomyces-blakesleeanus"
+        "phycomyces-blakesleeanus",
+        "arabidopsis-thaliana"
       ],
       "species_otts": [
         47947,
@@ -145,9 +150,10 @@
         333885,
         901720,
         356221,
-        735973
+        735973,
+        309263
       ],
-      "count": 6
+      "count": 7
     },
     {
       "id": "genome_expansion",
@@ -214,7 +220,10 @@
         "calypte-anna",
         "apis-mellifera",
         "halobacterium-salinarum",
+        "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
+        "escherichia-coli",
+        "emiliania-huxleyi",
         "thalassiosira-pseudonana"
       ],
       "species_otts": [
@@ -227,10 +236,13 @@
         810756,
         461645,
         33192,
+        98118,
         4646,
+        756477,
+        695761,
         753596
       ],
-      "count": 11
+      "count": 14
     },
     {
       "id": "hypoxia_tolerance",
@@ -338,7 +350,8 @@
         "dionaea-muscipula",
         "halobacterium-salinarum",
         "phycomyces-blakesleeanus",
-        "chlamydomonas-reinhardtii"
+        "chlamydomonas-reinhardtii",
+        "volvox-carteri"
       ],
       "species_otts": [
         768674,
@@ -348,9 +361,10 @@
         14971,
         33192,
         735973,
-        33153
+        33153,
+        391120
       ],
-      "count": 8
+      "count": 9
     },
     {
       "id": "appendage_innovation",
@@ -360,14 +374,18 @@
       "species_slugs": [
         "giraffe",
         "octopus-bimaculoides",
-        "dionaea-muscipula"
+        "dionaea-muscipula",
+        "drosophila-melanogaster",
+        "ciona-intestinalis"
       ],
       "species_otts": [
         768674,
         609510,
-        14971
+        14971,
+        505714,
+        744224
       ],
-      "count": 3
+      "count": 5
     },
     {
       "id": "salinity_tolerance",
@@ -406,7 +424,8 @@
         "rousettus-aegyptiacus",
         "vicugna-pacos",
         "hippocampus-erectus",
-        "amphimedon-queenslandica"
+        "amphimedon-queenslandica",
+        "plasmodium-falciparum"
       ],
       "species_otts": [
         176532,
@@ -425,14 +444,15 @@
         813034,
         906301,
         630161,
-        707499
+        707499,
+        201128
       ],
-      "count": 17
+      "count": 18
     }
   ],
   "by_intake_type": {
-    "classic_solved": 49,
-    "emerging_model": 8,
+    "classic_solved": 58,
+    "emerging_model": 9,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

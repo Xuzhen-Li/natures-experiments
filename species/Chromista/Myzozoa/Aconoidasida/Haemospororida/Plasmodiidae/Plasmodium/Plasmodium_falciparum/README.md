@@ -1,0 +1,328 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=plasmodium-falciparum)
+
+# 恶性疟原虫 · *Plasmodium falciparum*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`201128` · **IUCN**：`[待确认]` · **NCBI TaxID**：`5833` · **GBIF**：[`10540993`](https://www.gbif.org/species/10540993)  
+**遗传学问题标签**：`免疫创新`
+**大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity) · [真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
+
+> 恶性疟原虫是人类疟疾的病原体之一。1995 年的研究描述了 var 基因家族，这些基因编码具有抗原性可变黏附分子特征的蛋白。2002 年的基因组分析报道，许多核编码蛋白被送往顶质体。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Chromista` |
+| 门 Phylum | `Myzozoa` |
+| 纲 Class | `Aconoidasida` |
+| 目 Order | `Haemospororida` |
+| 科 Family | `Plasmodiidae` |
+| 属 Genus | `Plasmodium` |
+| 种 Species | `Plasmodium falciparum` |
+
+> **分类路径**：`Chromista > Myzozoa > Aconoidasida > Haemospororida > Plasmodiidae > Plasmodium > Plasmodium falciparum`（OneZoom 节点 OTT `201128`）。GBIF Backbone 将本种记为 ACCEPTED，界为 Chromista，路径为 Myzozoa / Aconoidasida / Haemospororida / Plasmodiidae。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Plasmodium_falciparum_macrogametocyte_5942_lores.jpg/960px-Plasmodium_falciparum_macrogametocyte_5942_lores.jpg" alt="恶性疟原虫配子体" width="100%" />
+</p>
+<p align="center"><sub>吉姆萨染色涂片中的恶性疟原虫（P. falciparum）配子体。作者：CDC / Steven Glenn，许可协议：公有领域。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![恶性疟原虫红细胞内发育周期的形态阶段](../../../../../../../../figures/verified_20270101/OA24_bozdech2003_fig1_plasmodium_idc.jpg)
+
+*Parasite Culturing and Data Characteristics of the P. falciparum IDC Transcriptome Analysis. Bozdech Z, Llinás M, Pulliam BL, et al. (2003). The Transcriptome of the Intraerythrocytic Developmental Cycle of Plasmodium falciparum. PLoS Biology, Fig. 1. doi:10.1371/journal.pbio.0000005 (PMC176545). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 抗原变异，以及顶质体
+
+恶性疟原虫（*Plasmodium falciparum*）引起疟疾。2002 年的基因组论文写道，它造成数亿疟疾病例。[S1]
+
+Su 等（1995）描述了一个庞大且极为多样的基因家族 *var*。这些基因编码 200–350 kDa 的蛋白，具有抗原性可变黏附分子应有的特征。预测的氨基酸序列有一个可变的胞外区段，其中的结构域带有受体结合特征，还有跨膜序列，以及一段可能作为膜下锚定的末端。多个染色体上有 50–150 个 *var* 基因，有些成簇排列。[S2]
+
+Gardner 等（2002）分析了克隆 3D7 的基因组。23 Mb 的核基因组由 14 条染色体组成，编码约 5,300 个基因，并且是当时测序基因组中 A+T 含量最高的。参与抗原变异的基因集中在染色体亚端粒区。与自由生活的真核微生物相比，这种细胞内寄生虫编码的酶和转运蛋白较少，但有很大一部分基因用于免疫逃避和宿主—寄生虫相互作用。许多核编码蛋白被送往顶质体，这个细胞器参与脂肪酸和类异戊二烯代谢。[S1]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `201128`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+细胞内寄生的顶复门原虫。红细胞内发育周期包括环状体、滋养体和裂殖体等形态阶段。[S3] 感染红细胞的抗原性和黏附性可以改变。[S2]
+
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000002765.6`，组装级别为 Complete Genome，总长 23,292,622 bp，14 条染色体，记录名称指向菌株 3D7。[S4] 2002 年论文写的核基因组是 23 Mb、14 条染色体。[S1]
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 恶性疟原虫<br/>Plasmodium falciparum (OTT 201128)"]
+  B["近缘对照 · 布氏锥虫<br/>Trypanosoma brucei (OTT 494245)"]
+  C["远缘对照 · 着色泡林虫<br/>Paulinella chromatophora (OTT 247676)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **恶性疟原虫** *Plasmodium falciparum* | `201128` | var 基因家族编码抗原性可变的黏附蛋白，核基因组还把许多蛋白送往顶质体 |
+| 近缘对照 | 布氏锥虫 *Trypanosoma brucei* | `494245` | 另一种有抗原变异基因库的寄生原虫，但不是疟原虫近缘。这里作为抗原变异的比较对象。 |
+| 远缘对照 | 着色泡林虫 *Paulinella chromatophora* | `247676` | 具有光合细胞器的原生生物，可对照顶质体这种非光合质体来源细胞器。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对该种参考基因组的记录为 `GCF_000002765.6`，组装级别为 Complete Genome，总长 23,292,622 bp，14 条染色体，记录名称指向菌株 3D7。[S4] 2002 年论文写的核基因组是 23 Mb、14 条染色体。[S1]
+
+### 2. 已阐明的核心分子机制
+
+var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因集中在亚端粒区。许多核编码蛋白被送往顶质体。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 单个寄生虫怎样在众多 var 基因中只表达其中一个并随后切换，本页引用的 1995 年和 2002 年论文没有给出完整机制。
+
+### 4. 待核实事项
+
+- 恶性疟原虫没有 IUCN 评估的核对结果，状态记为 `[待确认]`。
+- 顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Gardner MJ, Hall N, Fung E, et al. (2002). Genome sequence of the human malaria parasite Plasmodium falciparum. Nature. [https://doi.org/10.1038/nature01097](https://doi.org/10.1038/nature01097) | 来源 | 3D7 核基因组 23 Mb、14 条染色体、约 5,300 个基因；亚端粒抗原变异基因；顶质体 |
+| `S2` | `1` | Su XZ, Heatwole VM, Wertheimer SP, et al. (1995). The large diverse gene family var encodes proteins involved in cytoadherence and antigenic variation of plasmodium falciparum-infected erythrocytes. Cell. [https://doi.org/10.1016/0092-8674(95)90055-1](https://doi.org/10.1016/0092-8674(95)90055-1) | 来源 | 50–150 个 var 基因；抗原性可变的黏附蛋白 |
+| `S3` | `1` | Bozdech Z, Llinás M, Pulliam BL, et al. (2003). The Transcriptome of the Intraerythrocytic Developmental Cycle of Plasmodium falciparum. PLoS Biology. [https://doi.org/10.1371/journal.pbio.0000005](https://doi.org/10.1371/journal.pbio.0000005) | 来源 | 红细胞内发育周期主要形态阶段图，CC BY |
+| `S4` | `1` | NCBI Datasets v2 genome report, TaxID 5833 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report) | 来源 | 参考组装 GCF_000002765.6，23,292,622 bp，3D7 |
+| `S5` | `1` | OneZoom 生命树与 GBIF 10540993 [https://www.gbif.org/species/10540993](https://www.gbif.org/species/10540993) | 来源 | OTT 201128 |
+
+### 图片版权与署名
+
+- 主图：[File:Plasmodium_falciparum_macrogametocyte_5942_lores.jpg](https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_macrogametocyte_5942_lores.jpg)。吉姆萨染色涂片中的恶性疟原虫（P. falciparum）配子体。作者：CDC / Steven Glenn，许可协议：公有领域。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Plasmodium falciparum",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "plasmodium-falciparum",
+  "sci_name": "Plasmodium falciparum",
+  "common_zh": "恶性疟原虫",
+  "common_en": "Plasmodium falciparum",
+  "kingdom_or_clade": "Chromista / Myzozoa / Aconoidasida / Haemospororida / Plasmodiidae",
+  "synonyms": [],
+  "ncbi_taxid": 5833,
+  "oz_ott": 201128,
+  "oz_name": "Plasmodium falciparum",
+  "oz_note": "OneZoom 节点 OTT 201128（ozid -80371）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "人类红细胞和按蚊之间的寄生生活",
+  "hook_title": "var 基因家族编码抗原性可变的黏附蛋白，核基因组还把许多蛋白送往顶质体",
+  "documentary_story": "恶性疟原虫是人类疟疾的病原体之一。1995 年的研究描述了 var 基因家族，这些基因编码具有抗原性可变黏附分子特征的蛋白。2002 年的基因组分析报道，许多核编码蛋白被送往顶质体。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `201128`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "plasmodium-falciparum-trait",
+      "name_zh": "var 基因家族编码抗原性可变的黏附蛋白，核基因组还把许多蛋白送往顶质体",
+      "name_en": "Plasmodium falciparum",
+      "description_zh": "var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因集中在亚端粒区。许多核编码蛋白被送往顶质体。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "immune_innovation"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "细胞内寄生的顶复门原虫。红细胞内发育周期包括环状体、滋养体和裂殖体等形态阶段。[S3] 感染红细胞的抗原性和黏附性可以改变。[S2]",
+    "physiology_zh": "var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因集中在亚端粒区。许多核编码蛋白被送往顶质体。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000002765.6",
+    "assembly_level": "Complete Genome",
+    "genome_size": {
+      "status": "measured",
+      "value": 23292622,
+      "unit": "bp",
+      "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000002765.6`，组装级别为 Complete Genome，总长 23,292,622 bp，14 条染色体，记录名称指向菌株 3D7。[S4] 2002 年论文写的核基因组是 23 Mb、14 条染色体。[S1]",
+      "source_id": "S3"
+    },
+    "chromosome_number": "14",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000002765.6`，组装级别为 Complete Genome，总长 23,292,622 bp，14 条染色体，记录名称指向菌株 3D7。[S4] 2002 年论文写的核基因组是 23 Mb、14 条染色体。[S1]",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Trypanosoma brucei",
+      "common_zh": "布氏锥虫",
+      "oz_ott": 494245,
+      "oz_name": "Trypanosoma brucei",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种有抗原变异基因库的寄生原虫，但不是疟原虫近缘。这里作为抗原变异的比较对象。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "另一种有抗原变异基因库的寄生原虫，但不是疟原虫近缘。这里作为抗原变异的比较对象。",
+      "why_close_zh": "另一种有抗原变异基因库的寄生原虫，但不是疟原虫近缘。这里作为抗原变异的比较对象。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Paulinella chromatophora",
+      "common_zh": "着色泡林虫",
+      "oz_ott": 247676,
+      "oz_name": "Paulinella chromatophora",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "具有光合细胞器的原生生物，可对照顶质体这种非光合质体来源细胞器。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "具有光合细胞器的原生生物，可对照顶质体这种非光合质体来源细胞器。",
+      "independence_zh": "具有光合细胞器的原生生物，可对照顶质体这种非光合质体来源细胞器。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "plasmodium-falciparum-solved",
+      "title_zh": "抗原变异，以及顶质体",
+      "genes_or_pathways": [],
+      "summary_zh": "var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因集中在亚端粒区。许多核编码蛋白被送往顶质体。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1038/nature01097",
+      "source_id": "S1",
+      "verbatim_quote": "Genes involved in antigenic variation are concentrated in the subtelomeric regions of the chromosomes."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "plasmodium-falciparum-open",
+      "question_zh": "[推测] 单个寄生虫怎样在众多 var 基因中只表达其中一个并随后切换，本页引用的 1995 年和 2002 年论文没有给出完整机制。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 494245,
+      "convergent_ott": 247676,
+      "problem_tags": [
+        "immune_innovation"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "immune_innovation"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Gardner MJ, Hall N, Fung E, et al. (2002). Genome sequence of the human malaria parasite Plasmodium falciparum. Nature.",
+      "url": "https://doi.org/10.1038/nature01097"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Su XZ, Heatwole VM, Wertheimer SP, et al. (1995). The large diverse gene family var encodes proteins involved in cytoadherence and antigenic variation of plasmodium falciparum-infected erythrocytes. Cell.",
+      "url": "https://doi.org/10.1016/0092-8674(95)90055-1"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "Bozdech Z, Llinás M, Pulliam BL, et al. (2003). The Transcriptome of the Intraerythrocytic Developmental Cycle of Plasmodium falciparum. PLoS Biology.",
+      "url": "https://doi.org/10.1371/journal.pbio.0000005"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 5833",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5833/dataset_report"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 10540993",
+      "url": "https://www.gbif.org/species/10540993"
+    }
+  ],
+  "pending_notes": [
+    "恶性疟原虫没有 IUCN 评估的核对结果，状态记为 `[待确认]`。",
+    "顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>

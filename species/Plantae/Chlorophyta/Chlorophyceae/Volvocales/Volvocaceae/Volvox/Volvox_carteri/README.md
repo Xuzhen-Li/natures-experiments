@@ -1,0 +1,330 @@
+[返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=volvox-carteri)
+
+# 团藻 · *Volvox carteri*
+
+**研究成熟度**：`已解经典（classic_solved）` · **OTT**：`391120` · **IUCN**：`[待确认]` · **NCBI TaxID**：`3067` · **GBIF**：[`2639377`](https://www.gbif.org/species/2639377)  
+**遗传学问题标签**：`感觉极端`
+**大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
+
+> 团藻是研究多细胞化和发育的绿藻。1999 年的研究克隆了 regA，它在体细胞中抑制生殖活动。2010 年的基因组比较显示，团藻和单细胞的莱茵衣藻有相近的蛋白编码能力。
+
+| 分类阶元 | 名称 |
+|---|---|
+| 界 Kingdom | `Plantae` |
+| 门 Phylum | `Chlorophyta` |
+| 纲 Class | `Chlorophyceae` |
+| 目 Order | `Volvocales` |
+| 科 Family | `Volvocaceae` |
+| 属 Genus | `Volvox` |
+| 种 Species | `Volvox carteri` |
+
+> **分类路径**：`Plantae > Chlorophyta > Chlorophyceae > Volvocales > Volvocaceae > Volvox > Volvox carteri`（OneZoom 节点 OTT `391120`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Chlorophyta / Chlorophyceae / Volvocales / Volvocaceae。NCBI 参考基因组记录属于 forma Volvox carteri f. nagariensis，TaxID 3068，不是物种 TaxID 3067。
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Volvox_carteri.png/960px-Volvox_carteri.png" alt="团藻 Volvox carteri" width="100%" />
+</p>
+<p align="center"><sub>团藻（Volvox carteri）。照片由 Aurora M. Nedelcu 提供，来自 Volvocales Information Project，经 PLoS Biology 文章转载。许可协议：CC BY 3.0。原图较小，这里使用原始文件。</sub></p>
+
+## 已核验配图
+
+以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+
+![团藻球体中的体细胞和生殖细胞](../../../../../../../../figures/verified_20270101/OA27_vonderheyde2023_fig1_volvox_spheroid.jpg)
+
+*Phenotype and schematic cross-section of a V. carteri spheroid. von der Heyde B, von der Heyde EL, Hallmann A (2023). Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies. Genes, Fig. 1. doi:10.3390/genes14071389 (PMC10379329). Licence: CC BY 4.0; reproduced unchanged.*
+
+---
+
+## 自然志 · 两种细胞，以及体细胞中的生殖抑制
+
+团藻（*Volvox carteri*）是多细胞绿藻。Kirk、Stark 和 Miller（1999）写道，团藻有两种细胞：终有一死的体细胞，以及不朽的生殖细胞。[S1]
+
+该研究用转座子标签克隆并描述了 *regA*。这个基因是团藻生殖—体细胞分化中的主要调控基因，作用是在体细胞中抑制生殖活动。12.5 kb 的 *regA* 转录单位产生 6,725 核苷酸的 mRNA，在体细胞分化开始时出现。它编码 111 kDa 的 RegA 蛋白，该蛋白定位于细胞核。[S1]
+
+Prochnik 等（2010）测定了团藻 138 Mb 的基因组，并把约 14,500 个预测蛋白与单细胞近缘种莱茵衣藻比较。尽管个体复杂程度和生活史差别很大，两个物种的蛋白编码能力相近，物种特有的蛋白编码基因预测也很少。团藻富含团藻目特有的蛋白，其中包括与扩增且高度分区的细胞外基质有关的蛋白。作者认为，个体复杂性的增加可以伴随谱系特有蛋白的修饰，而不一定伴随蛋白编码能力的大规模创新。[S2]
+
+---
+
+## 演化时间坐标
+
+OneZoom 生命树收录该物种叶节点（OTT `391120`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+
+---
+
+## 身体构造与关键表型
+
+球形多细胞绿藻。球体由外周的体细胞和内部的生殖细胞组成。体细胞有鞭毛，生殖细胞较大。[S3]
+
+NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。
+
+---
+
+## 演化对照组（比较遗传学选材核心）
+
+```mermaid
+graph LR
+  A["焦点种 · 团藻<br/>Volvox carteri (OTT 391120)"]
+  B["近缘对照 · 莱茵衣藻<br/>Chlamydomonas reinhardtii (OTT 33153)"]
+  C["远缘对照 · 盘基网柄菌<br/>Dictyostelium discoideum (OTT 160850)"]
+  A ---|比较| B
+  A -.-|比较| C
+```
+
+| 角色 | 物种 | OTT | 选材对照逻辑 |
+|---|---|---|---|
+| 焦点种 | **团藻** *Volvox carteri* | `391120` | 个体只有生殖细胞和体细胞两种细胞，regA 在体细胞中抑制生殖 |
+| 近缘对照 | 莱茵衣藻 *Chlamydomonas reinhardtii* | `33153` | 单细胞近缘绿藻，2010 年基因组比较直接使用了它。 |
+| 远缘对照 | 盘基网柄菌 *Dictyostelium discoideum* | `160850` | 另一种通过细胞合作形成多细胞结构的生物，但不是绿藻。 |
+
+---
+
+## 科研底账与选材评估
+
+### 1. 基因组与实验就绪度
+
+NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。
+
+### 2. 已阐明的核心分子机制
+
+regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能力相近，复杂性差异更多与谱系特有蛋白的修饰有关。
+
+### 3. 仍有待攻克的开放问题 `[推测]`
+
+[推测] 体细胞和生殖细胞的分工怎样在团藻近缘类群中多次出现或丢失，还需要把 regA 及其旁系同源基因放到这些类群中比较。
+
+### 4. 待核实事项
+
+- 团藻 IUCN 等级本轮未核对，记为 `[待确认]`。
+- 参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。
+- 主图分辨率较低，更清晰的本种实拍 `[待确认]`。
+- 物种精确起源年代 `[待确认]`。
+
+---
+
+## 一手文献与数据来源
+
+| 编号 | 级别 | 来源 | 类型 | 核对要点 |
+|---|---|---|---|---|
+| `S1` | `1` | Kirk MM, Stark K, Miller SM, et al. (1999). regA, a Volvox gene that plays a central role in germ-soma differentiation, encodes a novel regulatory protein. Development. [https://doi.org/10.1242/dev.126.4.639](https://doi.org/10.1242/dev.126.4.639) | 来源 | regA 在体细胞中抑制生殖活动 |
+| `S2` | `1` | Prochnik SE, Umen J, Nedelcu AM, et al. (2010). Genomic Analysis of Organismal Complexity in the Multicellular Green Alga Volvox carteri. Science. [https://doi.org/10.1126/science.1188800](https://doi.org/10.1126/science.1188800) | 来源 | 138 Mb 基因组；约 14,500 个预测蛋白；与衣藻蛋白编码能力相近 |
+| `S3` | `1` | von der Heyde B, von der Heyde EL, Hallmann A (2023). Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies. Genes. [https://doi.org/10.3390/genes14071389](https://doi.org/10.3390/genes14071389) | 来源 | 球体中体细胞和生殖细胞的图像，CC BY 4.0 |
+| `S4` | `1` | NCBI Datasets v2 genome report, TaxID 3068 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report) | 来源 | forma nagariensis 参考组装 GCF_000143455.1，137,684,403 bp |
+| `S5` | `1` | OneZoom 生命树与 GBIF 2639377 [https://www.gbif.org/species/2639377](https://www.gbif.org/species/2639377) | 来源 | OTT 391120 |
+
+### 图片版权与署名
+
+- 主图：[File:Volvox_carteri.png](https://commons.wikimedia.org/wiki/File:Volvox_carteri.png)。团藻（Volvox carteri）。照片由 Aurora M. Nedelcu 提供，来自 Volvocales Information Project，经 PLoS Biology 文章转载。许可协议：CC BY 3.0。原图较小，这里使用原始文件。
+
+---
+
+<details>
+<summary>结构化物种数据（41 键标准 JSON，供网页抽屉与图谱编译使用）</summary>
+
+```json
+{
+  "schema_version": "02-2026-12-19",
+  "display_species": "Volvox carteri",
+  "intake_type": "classic_solved",
+  "oz_table": "leaf",
+  "oz_rank": "species",
+  "oz_age_ma": null,
+  "origin_ma": null,
+  "origin_kind": null,
+  "iucn_status": "[待确认]",
+  "retrieved_on": "2027-01-01",
+  "authors": [
+    "Xuzhen Li"
+  ],
+  "convergent_search_note": null,
+  "species_id": "volvox-carteri",
+  "sci_name": "Volvox carteri",
+  "common_zh": "团藻",
+  "common_en": "Volvox carteri",
+  "kingdom_or_clade": "Plantae / Chlorophyta / Chlorophyceae / Volvocales / Volvocaceae",
+  "synonyms": [],
+  "ncbi_taxid": 3067,
+  "oz_ott": 391120,
+  "oz_name": "Volvox carteri",
+  "oz_note": "OneZoom 节点 OTT 391120（ozid -125892）。",
+  "origin_source": "S4",
+  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "earth_periods": [
+    "quaternary"
+  ],
+  "habitat_biome": "淡水中的多细胞绿藻",
+  "hook_title": "个体只有生殖细胞和体细胞两种细胞，regA 在体细胞中抑制生殖",
+  "documentary_story": "团藻是研究多细胞化和发育的绿藻。1999 年的研究克隆了 regA，它在体细胞中抑制生殖活动。2010 年的基因组比较显示，团藻和单细胞的莱茵衣藻有相近的蛋白编码能力。",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `391120`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+  "life_history": {
+    "lifespan": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+      "source_id": "S1"
+    },
+    "generation_time": {
+      "status": "pending",
+      "value": null,
+      "unit": "days",
+      "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+      "source_id": "S1"
+    },
+    "reproduction": "本轮未核对生殖细节。[待确认]",
+    "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+    "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+  },
+  "extreme_traits": [
+    {
+      "trait_id": "volvox-carteri-trait",
+      "name_zh": "个体只有生殖细胞和体细胞两种细胞，regA 在体细胞中抑制生殖",
+      "name_en": "Volvox carteri",
+      "description_zh": "regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能力相近，复杂性差异更多与谱系特有蛋白的修饰有关。",
+      "value": null,
+      "unit": null,
+      "quant_status": "described",
+      "source_id": "S1",
+      "problem_tags": [
+        "sensory_extreme"
+      ]
+    }
+  ],
+  "anatomy_physiology": {
+    "anatomy_zh": "球形多细胞绿藻。球体由外周的体细胞和内部的生殖细胞组成。体细胞有鞭毛，生殖细胞较大。[S3]",
+    "physiology_zh": "regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能力相近，复杂性差异更多与谱系特有蛋白的修饰有关。",
+    "cost_zh": "本页未核对具体代价。[待确认]",
+    "sources": [
+      "S1"
+    ]
+  },
+  "genome_profile": {
+    "has_reference_genome": true,
+    "assembly_accession": "GCF_000143455.1",
+    "assembly_level": "Scaffold",
+    "genome_size": {
+      "status": "measured",
+      "value": 137684403,
+      "unit": "bp",
+      "note": "NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。",
+      "source_id": "S3"
+    },
+    "chromosome_number": "[待确认]",
+    "ploidy": "[待确认]",
+    "sequencing_note": "NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考基因组记录为 `GCF_000143455.1`，组装级别为 Scaffold，总长 137,684,403 bp。[S4] 2010 年论文写的基因组是 138 Mb。[S2] 物种 TaxID 3067 与该 forma 记录不是同一分类等级。",
+    "goat_url": null,
+    "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3067/dataset_report",
+    "sources": [
+      "S3"
+    ]
+  },
+  "experimental_tractability": {
+    "lab_or_field": "lab",
+    "generation_time_note": "精确世代时间 [待确认]。",
+    "sampling_difficulty": "moderate",
+    "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+    "ethics_or_permit": "IUCN 等级 [待确认]。",
+    "overall_score": "medium",
+    "sources": [
+      "S1"
+    ]
+  },
+  "close_negative_controls": [
+    {
+      "sci_name": "Chlamydomonas reinhardtii",
+      "common_zh": "莱茵衣藻",
+      "oz_ott": 33153,
+      "oz_name": "Chlamydomonas reinhardtii",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "单细胞近缘绿藻，2010 年基因组比较直接使用了它。",
+      "source_id": "S1",
+      "has_full_dossier": false,
+      "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+      "difference_zh": "单细胞近缘绿藻，2010 年基因组比较直接使用了它。",
+      "why_close_zh": "单细胞近缘绿藻，2010 年基因组比较直接使用了它。"
+    }
+  ],
+  "distant_convergent_peers": [
+    {
+      "sci_name": "Dictyostelium discoideum",
+      "common_zh": "盘基网柄菌",
+      "oz_ott": 160850,
+      "oz_name": "Dictyostelium discoideum",
+      "oz_rank": "species",
+      "oz_note": null,
+      "relationship_zh": "另一种通过细胞合作形成多细胞结构的生物，但不是绿藻。",
+      "source_id": "S1",
+      "has_full_dossier": true,
+      "shared_trait_zh": "另一种通过细胞合作形成多细胞结构的生物，但不是绿藻。",
+      "independence_zh": "另一种通过细胞合作形成多细胞结构的生物，但不是绿藻。"
+    }
+  ],
+  "solved_mechanisms": [
+    {
+      "mechanism_id": "volvox-carteri-solved",
+      "title_zh": "两种细胞，以及体细胞中的生殖抑制",
+      "genes_or_pathways": [],
+      "summary_zh": "regA 在体细胞中抑制生殖活动。团藻与莱茵衣藻的蛋白编码能力相近，复杂性差异更多与谱系特有蛋白的修饰有关。",
+      "evidence_type": "published study",
+      "doi_or_url": "https://doi.org/10.1242/dev.126.4.639",
+      "source_id": "S1",
+      "verbatim_quote": "regA, which plays a central role as a master regulatory gene in Volvox germ-soma differentiation by suppressing reproductive activities in somatic cells."
+    }
+  ],
+  "open_genetic_puzzles": [
+    {
+      "puzzle_id": "volvox-carteri-open",
+      "question_zh": "[推测] 体细胞和生殖细胞的分工怎样在团藻近缘类群中多次出现或丢失，还需要把 regA 及其旁系同源基因放到这些类群中比较。",
+      "why_tractable_zh": "可与本页列出的对照物种比较。",
+      "negative_ott": 33153,
+      "convergent_ott": 160850,
+      "problem_tags": [
+        "sensory_extreme"
+      ]
+    }
+  ],
+  "problem_tags": [
+    "sensory_extreme"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "citation": "Kirk MM, Stark K, Miller SM, et al. (1999). regA, a Volvox gene that plays a central role in germ-soma differentiation, encodes a novel regulatory protein. Development.",
+      "url": "https://doi.org/10.1242/dev.126.4.639"
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "citation": "Prochnik SE, Umen J, Nedelcu AM, et al. (2010). Genomic Analysis of Organismal Complexity in the Multicellular Green Alga Volvox carteri. Science.",
+      "url": "https://doi.org/10.1126/science.1188800"
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "citation": "von der Heyde B, von der Heyde EL, Hallmann A (2023). Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies. Genes.",
+      "url": "https://doi.org/10.3390/genes14071389"
+    },
+    {
+      "id": "S4",
+      "tier": 1,
+      "citation": "NCBI Datasets v2 genome report, TaxID 3068",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3068/dataset_report"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "OneZoom 生命树与 GBIF 2639377",
+      "url": "https://www.gbif.org/species/2639377"
+    }
+  ],
+  "pending_notes": [
+    "团藻 IUCN 等级本轮未核对，记为 `[待确认]`。",
+    "参考基因组属于 forma nagariensis，是否可直接代表整个物种标 `[待确认]`。",
+    "主图分辨率较低，更清晰的本种实拍 `[待确认]`。",
+    "物种精确起源年代 `[待确认]`。"
+  ]
+}
+```
+
+</details>

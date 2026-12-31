@@ -1,6 +1,6 @@
 {
   "schema_version": "question-index-1",
-  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 59 species.",
+  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 69 species.",
   "questions": [
     {
       "id": "eukaryote-organelles",
@@ -46,6 +46,11 @@
           "species_id": "prochlorococcus-marinus",
           "contribution_zh": "它是蓝细菌，可作为质体起源所涉及的蓝细菌一侧参照。本页没有直接讨论内共生。",
           "status": "partial"
+        },
+        {
+          "species_id": "plasmodium-falciparum",
+          "contribution_zh": "许多核编码蛋白被送往顶质体。本页没有单独核对顶质体的起源路径。",
+          "status": "partial"
         }
       ]
     },
@@ -73,6 +78,16 @@
           "species_id": "trichoplax-adhaerens",
           "contribution_zh": "身体结构极简单，但基因组保留复杂动物常用的转录因子和信号通路基因。它是否代表原始动物形态，仍是解释问题。",
           "status": "partial"
+        },
+        {
+          "species_id": "volvox-carteri",
+          "contribution_zh": "个体只有体细胞和生殖细胞，regA 在体细胞中抑制生殖。与单细胞衣藻相比，蛋白编码能力相近。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "myxococcus-xanthus",
+          "contribution_zh": "饥饿时单细胞聚集建成多细胞子实体，并以孢子分化结束。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -165,6 +180,11 @@
           "species_id": "amphimedon-queenslandica",
           "contribution_zh": "海绵没有淋巴细胞式的适应性免疫。它被放在这里，是作为动物免疫工具箱出现之前的参照，而不是适应性免疫的答案。",
           "status": "partial"
+        },
+        {
+          "species_id": "plasmodium-falciparum",
+          "contribution_zh": "var 基因家族编码抗原性可变的黏附蛋白，相关基因集中在亚端粒区。这是寄生虫逃避宿主免疫，不是宿主适应性免疫的起源。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -227,6 +247,11 @@
           "species_id": "adineta-vaga",
           "contribution_zh": "蛭态轮虫能耐受干燥。本页主要依据的是 2013 年基因组论文，干燥修复的细节没有在本页展开。",
           "status": "partial"
+        },
+        {
+          "species_id": "sulfolobus-acidocaldarius",
+          "contribution_zh": "它在约 80 °C、pH 2 的环境中生长，基因组缺少活跃移动元件。本页没有直接给出 DNA 修复实验。",
+          "status": "partial"
         }
       ]
     },
@@ -254,6 +279,11 @@
           "species_id": "xenopus-tropicalis",
           "contribution_zh": "页面把再生是否构成独立机制标为待确认。它在本库中的主要贡献是脾脏发育模型。",
           "status": "open"
+        },
+        {
+          "species_id": "nematostella-vectensis",
+          "contribution_zh": "伤口愈合被描述为再生之前的必要步骤。口部结构怎样重新长出，本页没有写成已经解决。",
+          "status": "partial"
         }
       ]
     },
@@ -310,6 +340,11 @@
         {
           "species_id": "adineta-vaga",
           "contribution_zh": "基因组结构与常规减数分裂不相容。罕见的隐蔽有性生殖仍不能排除。",
+          "status": "partial"
+        },
+        {
+          "species_id": "emiliania-huxleyi",
+          "contribution_zh": "生活史包括单倍体和二倍体细胞，两个阶段的转录组有功能分化。这不是性别决定本身。",
           "status": "partial"
         }
       ]
@@ -373,6 +408,26 @@
           "species_id": "daphnia-pulex",
           "contribution_zh": "溞属特有基因对生态挑战反应最明显。这提示环境响应，但表型可塑性的因果还没有在本页闭合。",
           "status": "partial"
+        },
+        {
+          "species_id": "arabidopsis-thaliana",
+          "contribution_zh": "花的四轮器官由相邻两轮的同源异型基因组合决定。这是花器官身份如何被指定的经典证据。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "drosophila-melanogaster",
+          "contribution_zh": "胚胎分节至少涉及整个卵、两个体节长的重复单位和单个体节三个层次。双胸基因复合体控制胸腹部发育水平。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "nematostella-vectensis",
+          "contribution_zh": "β-catenin 沿口—反口轴差别稳定，并参与指定内胚层。基因组比较支持真后生动物祖先已有较复杂的基因组成。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ciona-intestinalis",
+          "contribution_zh": "幼体具有脊索动物图式，脊索中 Brachyury 靶基因依次激活。被囊能合成纤维素。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -580,6 +635,16 @@
         {
           "species_id": "prochlorococcus-marinus",
           "contribution_zh": "不同光适应菌株的基因组大小不同。本页生命树节点是菌株 PAC2，已发表的最小基因组数字属于其他菌株。",
+          "status": "partial"
+        },
+        {
+          "species_id": "arabidopsis-thaliana",
+          "contribution_zh": "基因组分析指出演化中有过一次全基因组加倍，随后有基因丢失和局部重复。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "escherichia-coli",
+          "contribution_zh": "K-12 基因组含有插入序列、噬菌体残余和水平转移留下的片段。这是基因组可塑性，不是基因组极大或极小。",
           "status": "partial"
         }
       ]
@@ -872,6 +937,39 @@
     "prochlorococcus-marinus": [
       "genome-size",
       "eukaryote-organelles"
+    ],
+    "arabidopsis-thaliana": [
+      "development-body-plan",
+      "genome-size"
+    ],
+    "drosophila-melanogaster": [
+      "development-body-plan"
+    ],
+    "plasmodium-falciparum": [
+      "adaptive-immunity",
+      "eukaryote-organelles"
+    ],
+    "nematostella-vectensis": [
+      "development-body-plan",
+      "regeneration"
+    ],
+    "ciona-intestinalis": [
+      "development-body-plan"
+    ],
+    "volvox-carteri": [
+      "multicellularity"
+    ],
+    "emiliania-huxleyi": [
+      "sex-reproduction"
+    ],
+    "sulfolobus-acidocaldarius": [
+      "dna-repair-extremes"
+    ],
+    "myxococcus-xanthus": [
+      "multicellularity"
+    ],
+    "escherichia-coli": [
+      "genome-size"
     ]
   }
 }
