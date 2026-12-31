@@ -88,6 +88,21 @@
           "species_id": "myxococcus-xanthus",
           "contribution_zh": "饥饿时单细胞聚集建成多细胞子实体，并以孢子分化结束。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ectocarpus-siliculosus",
+          "contribution_zh": "褐藻是少数独立演化出复杂多细胞性的真核谱系之一。长囊水云是褐藻的模式物种。复杂多细胞性具体依赖哪些基因，本页没有写成已经解决。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bacillus-subtilis",
+          "contribution_zh": "滑动运动中出现两种细胞类型。产表面活性素的细胞和产基质的细胞分工，推动菌落边缘迁移。这是细菌集体行为，不是典型的多细胞个体。",
+          "status": "partial"
+        },
+        {
+          "species_id": "physarum-polycephalum",
+          "contribution_zh": "原质团是一个多核的巨大细胞，生活史还包括变形虫和鞭毛细胞。它展示单个细胞内部的集体行为，不能写成已经形成了典型的多细胞个体。",
+          "status": "partial"
         }
       ]
     },
@@ -294,6 +309,11 @@
           "species_id": "hydra-vulgaris",
           "contribution_zh": "水螅属多数物种能稳健地全身再生，但 oligactis 支系的足部再生明显减弱。足部再生能力在属内并不相同，不能写成所有水螅都一样。",
           "status": "partial"
+        },
+        {
+          "species_id": "hydractinia-symbiolongicarpus",
+          "contribution_zh": "群体刺胞动物，成体具有多能干细胞 i-cell。2020 年综述把 Hydractinia 的再生能力列为它成为新兴模型的原因之一。综述以属为单位，对本种的适用范围仍待核对。",
+          "status": "partial"
         }
       ]
     },
@@ -438,6 +458,11 @@
           "species_id": "ciona-intestinalis",
           "contribution_zh": "幼体具有脊索动物图式，脊索中 Brachyury 靶基因依次激活。被囊能合成纤维素。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "oryza-sativa",
+          "contribution_zh": "禾本科模式植物。过表达 miR172 会使小穗失去确定性，并造成花器官异常。",
+          "status": "partial"
         }
       ]
     },
@@ -485,6 +510,11 @@
           "species_id": "hydra-vulgaris",
           "contribution_zh": "三个水螅群体四年的死亡率和繁殖率没有提供衰老的证据。摘要没有单独写出这些群体的种名，因此不能把结论直接限定为普通水螅。",
           "status": "open"
+        },
+        {
+          "species_id": "nothobranchius-furzeri",
+          "contribution_zh": "可在实验室繁殖的寿命最短的脊椎动物。野生来源品系的实验室中位寿命为 20 到 23 周。短寿命由哪些遗传变化造成，本页没有写成已经解决。",
+          "status": "partial"
         }
       ]
     },
@@ -594,6 +624,16 @@
           "species_id": "phycomyces-blakesleeanus",
           "contribution_zh": "单细胞子实体能对光作出反应。光受体 madA 的剂量影响向光反应。完整机制仍未全部阐明。",
           "status": "partial"
+        },
+        {
+          "species_id": "limulus-polyphemus",
+          "contribution_zh": "视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象。基因组被用于注释视蛋白组成。",
+          "status": "partial"
+        },
+        {
+          "species_id": "physarum-polycephalum",
+          "contribution_zh": "没有神经系统的原质团能够运动。它怎样整合环境信息，本页引用的基因组论文没有给出完整答案。",
+          "status": "open"
         }
       ]
     },
@@ -691,6 +731,11 @@
           "species_id": "ambystoma-mexicanum",
           "contribution_zh": "2021 年论文报道染色体级别组装，基因组约 32 Gb。NCBI 参考组装总长 29,117,848,270 bp，两个数字口径不同，不能互相替换。",
           "status": "partial"
+        },
+        {
+          "species_id": "oryza-sativa",
+          "contribution_zh": "基于图谱的完成质量序列覆盖 389 Mb 基因组的 95%。另一篇 2005 年研究讨论了籼稻和粳稻基因组中的重复历史。",
+          "status": "partial"
         }
       ]
     },
@@ -738,6 +783,16 @@
           "species_id": "latimeria-chalumnae",
           "contribution_zh": "现生肉鳍鱼。基因组分析认为肺鱼而不是矛尾鱼是四足动物最近的现生亲戚。它提供的是登陆之前的肉鳍鱼参照。",
           "status": "partial"
+        },
+        {
+          "species_id": "anthoceros-agrestis",
+          "contribution_zh": "角苔在 4 亿多年前与其他现生陆生植物分开。系统基因组分析把角苔放在苔类加藓类的姐妹群位置。这是现存谱系的参照，不是登陆过程本身的化石记录。",
+          "status": "partial"
+        },
+        {
+          "species_id": "chara-braunii",
+          "contribution_zh": "陆生植物从轮藻植物演化而来。布氏轮藻基因组与陆生植物的比较，找出了细胞壁、细胞分裂和激素等方面的共同特征。",
+          "status": "partial"
         }
       ]
     },
@@ -769,6 +824,16 @@
         {
           "species_id": "selaginella-moellendorffii",
           "contribution_zh": "次生代谢基因在石松类和被子植物谱系中都发生了广泛而且平行的扩增。这是基因家族扩增的比较结果，不是某一种毒素的合成途径。",
+          "status": "partial"
+        },
+        {
+          "species_id": "aspergillus-nidulans",
+          "contribution_zh": "次生代谢物产生是丝状真菌的标志。构巢曲霉等曲霉的次生代谢生物合成基因和基因簇已被系统注释，产物范围从毒素到抗生素。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bacillus-subtilis",
+          "contribution_zh": "1997 年基因组论文指出，许多基因参与合成次生代谢物，其中包括抗生素。产生菌怎样不被自身抗生素伤害，该论文摘要没有展开。",
           "status": "partial"
         }
       ]
@@ -1068,6 +1133,39 @@
     ],
     "latimeria-chalumnae": [
       "land-transition"
+    ],
+    "ectocarpus-siliculosus": [
+      "multicellularity"
+    ],
+    "bacillus-subtilis": [
+      "multicellularity",
+      "secondary-metabolism"
+    ],
+    "physarum-polycephalum": [
+      "multicellularity",
+      "sensory-behaviour"
+    ],
+    "aspergillus-nidulans": [
+      "secondary-metabolism"
+    ],
+    "nothobranchius-furzeri": [
+      "ageing"
+    ],
+    "hydractinia-symbiolongicarpus": [
+      "regeneration"
+    ],
+    "anthoceros-agrestis": [
+      "land-transition"
+    ],
+    "chara-braunii": [
+      "land-transition"
+    ],
+    "limulus-polyphemus": [
+      "sensory-behaviour"
+    ],
+    "oryza-sativa": [
+      "development-body-plan",
+      "genome-size"
     ]
   }
 }

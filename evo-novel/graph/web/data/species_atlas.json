@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T16:47:11Z",
+  "generated_at": "2026-12-31T17:05:27Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 79,
+  "species_count": 89,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -14353,6 +14353,417 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "limulus-polyphemus",
+      "sci_name": "Limulus polyphemus",
+      "display_species": "Limulus polyphemus",
+      "common_zh": "美洲鲎",
+      "common_en": "Limulus polyphemus",
+      "kingdom_or_clade": "Animalia / Arthropoda / Merostomata / Xiphosurida / Limulidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6850,
+      "oz_ott": 511973,
+      "oz_name": "Limulus polyphemus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 511973（ozid -1078490）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "大西洋沿岸海域",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "美洲鲎；视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象",
+      "documentary_story": "美洲鲎是现存四种鲎中研究最多的一种。2016 年的基因组研究写道，它的视觉系统的结构和功能长期是理解节肢动物视觉系统演化的重要研究对象。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `511973`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "limulus-polyphemus-trait",
+          "name_zh": "美洲鲎；视觉系统的结构和功能长期是理解节肢动物视觉演化的研究对象",
+          "name_en": "Limulus polyphemus",
+          "description_zh": "美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "剑尾类螯肢动物，具有侧复眼和中眼。[S1]",
+        "physiology_zh": "美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000517525.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1828256766,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。2016 年论文摘要没有给出基因组总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为节肢动物，但属于昆虫，视觉系统的研究传统不同。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为节肢动物，但属于昆虫，视觉系统的研究传统不同。",
+          "why_close_zh": "同为节肢动物，但属于昆虫，视觉系统的研究传统不同。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Apis mellifera",
+          "common_zh": "西方蜜蜂",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种视觉和感觉行为研究较多的节肢动物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种视觉和感觉行为研究较多的节肢动物。",
+          "independence_zh": "另一种视觉和感觉行为研究较多的节肢动物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "limulus-polyphemus-solved",
+          "title_zh": "复眼、中眼，以及视蛋白",
+          "genes_or_pathways": [],
+          "summary_zh": "美洲鲎基因组被用于注释视蛋白组成。它的视觉系统是节肢动物视觉演化研究中的长期对象。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1093/gbe/evw100",
+          "source_id": "S1",
+          "verbatim_quote": "Limulus polyphemus is the most investigated of the four extant species of horseshoe crabs, and the structure and function of its visual system have long been a major focus of studies critical for understanding the evolution of visual systems in arthropods."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "limulus-polyphemus-open",
+          "question_zh": "[推测] 各类视蛋白怎样分工，以及鲎的视觉与蛛形纲视觉怎样对应，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 505714,
+          "convergent_ott": 461645,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Battelle BA, Ryan JF, Kempler KE, et al. (2016). Opsin Repertoire and Expression Patterns in Horseshoe Crabs: Evidence from the Genome of Limulus polyphemus. Genome Biology and Evolution.",
+          "url": "https://doi.org/10.1093/gbe/evw100"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6850",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6850/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 1010610",
+          "url": "https://www.gbif.org/species/1010610"
+        }
+      ],
+      "pending_notes": [
+        "2016 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。",
+        "IUCN 等级本轮未核对，记为 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Merostomata/Xiphosurida/Limulidae/Limulus/Limulus_polyphemus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Merostomata",
+        "Xiphosurida",
+        "Limulidae",
+        "Limulus",
+        "Limulus_polyphemus"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Merostomata/Xiphosurida/Limulidae/Limulus/Limulus_polyphemus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "nothobranchius-furzeri",
+      "sci_name": "Nothobranchius furzeri",
+      "display_species": "Nothobranchius furzeri",
+      "common_zh": "非洲鳉",
+      "common_en": "Nothobranchius furzeri",
+      "kingdom_or_clade": "Animalia / Chordata / Actinopterygii / Cyprinodontiformes / Nothobranchiidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 105023,
+      "oz_ott": 513643,
+      "oz_name": "Nothobranchius furzeri",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 513643（ozid -868804）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "非洲季节性水体中的一年生鱼类",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "可在实验室繁殖的寿命最短的脊椎动物；实验室中位寿命约 20 到 23 周",
+      "documentary_story": "非洲鳉 Nothobranchius furzeri 是可在实验室繁殖的寿命最短的脊椎动物。2008 年的研究报道，野生来源品系在实验室的中位寿命为 20 到 23 周。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `513643`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "nothobranchius-furzeri-trait",
+          "name_zh": "可在实验室繁殖的寿命最短的脊椎动物；实验室中位寿命约 20 到 23 周",
+          "name_en": "Nothobranchius furzeri",
+          "description_zh": "野生来源品系的实验室中位寿命为 20 到 23 周。它是可在实验室繁殖的寿命最短的脊椎动物。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "一年生辐鳍鱼。实验室中位寿命以周计。[S1]",
+        "physiology_zh": "野生来源品系的实验室中位寿命为 20 到 23 周。它是可在实验室繁殖的寿命最短的脊椎动物。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_043380555.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1479182959,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级别为 Chromosome，总长 1,479,182,959 bp，19 条染色体，组装名 NfurGRZ-RIMD1。2015 年论文是基因组草图，摘要没有给出可直接对照的总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "19",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级别为 Chromosome，总长 1,479,182,959 bp，19 条染色体，组装名 NfurGRZ-RIMD1。2015 年论文是基因组草图，摘要没有给出可直接对照的总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105023/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Danio rerio",
+          "common_zh": "斑马鱼",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为辐鳍鱼，但不是这种短寿命的一年生鱼类。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为辐鳍鱼，但不是这种短寿命的一年生鱼类。",
+          "why_close_zh": "同为辐鳍鱼，但不是这种短寿命的一年生鱼类。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Heterocephalus glaber",
+          "common_zh": "裸鼹鼠",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "体型接近小鼠，寿命却超过三十年。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "体型接近小鼠，寿命却超过三十年。",
+          "independence_zh": "体型接近小鼠，寿命却超过三十年。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "nothobranchius-furzeri-solved",
+          "title_zh": "很短的寿命，以及品系之间的差异",
+          "genes_or_pathways": [],
+          "summary_zh": "野生来源品系的实验室中位寿命为 20 到 23 周。它是可在实验室繁殖的寿命最短的脊椎动物。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1371/journal.pone.0003866",
+          "source_id": "S1",
+          "verbatim_quote": "The killifish Nothobranchius furzeri is the shortest-lived vertebrate that can be bred in the laboratory."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "nothobranchius-furzeri-open",
+          "question_zh": "[推测] 短寿命和快速衰老由哪些遗传变化造成，2015 年论文给出了候选线索，但本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 1005914,
+          "convergent_ott": 1048195,
+          "problem_tags": [
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Terzibasi E, Valenzano DR, Benedetti M, et al. (2008). Large differences in aging phenotype between strains of the short-lived annual fish Nothobranchius furzeri. PLoS ONE.",
+          "url": "https://doi.org/10.1371/journal.pone.0003866"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Reichwald K, Petzold A, Koch P, et al. (2015). Insights into Sex Chromosome Evolution and Aging from the Genome of a Short-Lived Fish. Cell.",
+          "url": "https://doi.org/10.1016/j.cell.2015.10.071"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 105023",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/105023/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2348706",
+          "url": "https://www.gbif.org/species/2348706"
+        }
+      ],
+      "pending_notes": [
+        "中文名“非洲鳉”是否为通用译名，本轮未核对，标 `[待确认]`。",
+        "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "主图许可为 CC BY-SA 3.0，原图较小。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Cyprinodontiformes",
+        "Nothobranchiidae",
+        "Nothobranchius",
+        "Nothobranchius_furzeri"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "ambystoma-mexicanum",
       "sci_name": "Ambystoma mexicanum",
       "display_species": "Ambystoma mexicanum",
@@ -15405,6 +15816,215 @@
         "Nematostella_vectensis"
       ],
       "github_doc_path": "species/Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/Nematostella_vectensis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "hydractinia-symbiolongicarpus",
+      "sci_name": "Hydractinia symbiolongicarpus",
+      "display_species": "Hydractinia symbiolongicarpus",
+      "common_zh": "共生水螅",
+      "common_en": "Hydractinia symbiolongicarpus",
+      "kingdom_or_clade": "Animalia / Cnidaria / Hydrozoa / Anthoathecata / Hydractiniidae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 13093,
+      "oz_ott": 35793,
+      "oz_name": "Hydractinia symbiolongicarpus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 35793（ozid -817456）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋群体刺胞动物",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "群体海洋刺胞动物；有成体多能干细胞 i-cell，并具有再生能力",
+      "documentary_story": "Hydractinia 是群体海洋刺胞动物。2020 年的综述写道，它一个多世纪以来被用作发育生物学和比较免疫学的模型，并具有再生能力。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `35793`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "hydractinia-symbiolongicarpus-trait",
+          "name_zh": "群体海洋刺胞动物；有成体多能干细胞 i-cell，并具有再生能力",
+          "name_en": "Hydractinia symbiolongicarpus",
+          "description_zh": "该种具有成体多能干细胞 i-cell。2023 年染色体级别组装约 483 Mb，15 条染色体。综述把 Hydractinia 的再生能力列为它成为新兴模型的原因之一。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "群体水螅虫。成体具有多能干细胞 i-cell。[S2]",
+        "physiology_zh": "该种具有成体多能干细胞 i-cell。2023 年染色体级别组装约 483 Mb，15 条染色体。综述把 Hydractinia 的再生能力列为它成为新兴模型的原因之一。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_029227915.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 480922349,
+          "unit": "bp",
+          "note": "2023 年论文给出的染色体级别组装总长 483 Mb，15 条染色体。[S2] NCBI Datasets 对该种参考基因组的记录为 `GCF_029227915.1`，组装级别为 Chromosome，总长 480,922,349 bp，15 条染色体，组装名 HSymV2.1。两个数字口径不同，不能互相替换。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "15",
+        "ploidy": "[待确认]",
+        "sequencing_note": "2023 年论文给出的染色体级别组装总长 483 Mb，15 条染色体。[S2] NCBI Datasets 对该种参考基因组的记录为 `GCF_029227915.1`，组装级别为 Chromosome，总长 480,922,349 bp，15 条染色体，组装名 HSymV2.1。两个数字口径不同，不能互相替换。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13093/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Hydra vulgaris",
+          "common_zh": "普通水螅",
+          "oz_ott": 111442,
+          "oz_name": "Hydra vulgaris",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为水螅纲，但不是群体生活，也以全身再生著称。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为水螅纲，但不是群体生活，也以全身再生著称。",
+          "why_close_zh": "同为水螅纲，但不是群体生活，也以全身再生著称。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种再生能力很强的动物，但不是刺胞动物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种再生能力很强的动物，但不是刺胞动物。",
+          "independence_zh": "另一种再生能力很强的动物，但不是刺胞动物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "hydractinia-symbiolongicarpus-solved",
+          "title_zh": "群体刺胞动物，以及再生能力",
+          "genes_or_pathways": [],
+          "summary_zh": "该种具有成体多能干细胞 i-cell。2023 年染色体级别组装约 483 Mb，15 条染色体。综述把 Hydractinia 的再生能力列为它成为新兴模型的原因之一。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/s13227-020-00151-0",
+          "source_id": "S1",
+          "verbatim_quote": "Its accessibility to experimental manipulation, growth- and cellular-plasticity, regenerative ability, and resistance to aging and cancer place Hydractinia as an emerging model."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "hydractinia-symbiolongicarpus-open",
+          "question_zh": "[推测] i-cell 怎样参与再生，以及再生能力为什么在不同刺胞动物之间不同，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 111442,
+          "convergent_ott": 101220,
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Frank U, Nicotra ML, Schnitzler CE (2020). The colonial cnidarian Hydractinia. EvoDevo.",
+          "url": "https://doi.org/10.1186/s13227-020-00151-0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Kon-Nanjo K, Kon T, Horkan HR, et al. (2023). Chromosome-level genome assembly of Hydractinia symbiolongicarpus. G3.",
+          "url": "https://doi.org/10.1093/g3journal/jkad107"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 13093",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13093/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2265895",
+          "url": "https://www.gbif.org/species/2265895"
+        }
+      ],
+      "pending_notes": [
+        "中文名“共生水螅”是否为通用译名 `[待确认]`。",
+        "2020 年综述以属为单位讨论再生，对本种的适用范围 `[待确认]`。",
+        "2023 年论文 483 Mb 与 NCBI 记录 480,922,349 bp 的差异原因 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/Hydractinia/Hydractinia_symbiolongicarpus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Hydrozoa",
+        "Anthoathecata",
+        "Hydractiniidae",
+        "Hydractinia",
+        "Hydractinia_symbiolongicarpus"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/Hydractinia/Hydractinia_symbiolongicarpus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -18574,6 +19194,214 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "bacillus-subtilis",
+      "sci_name": "Bacillus subtilis",
+      "display_species": "Bacillus subtilis",
+      "common_zh": "枯草芽孢杆菌",
+      "common_en": "Bacillus subtilis",
+      "kingdom_or_clade": "Bacteria / Firmicutes / Bacilli / Bacillales / Bacillaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 1423,
+      "oz_ott": 1084928,
+      "oz_name": "Bacillus subtilis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1084928（ozid -8358）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "土壤细菌",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "革兰氏阳性细菌的代表；滑动运动中，产表面活性素的细胞和产基质的细胞分工合作",
+      "documentary_story": "枯草芽孢杆菌是研究得最清楚的革兰氏阳性细菌之一。1997 年的基因组论文报道其基因组为 4,214,810 bp，并指出许多基因参与包括抗生素在内的次生代谢物合成。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1084928`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "bacillus-subtilis-trait",
+          "name_zh": "革兰氏阳性细菌的代表；滑动运动中，产表面活性素的细胞和产基质的细胞分工合作",
+          "name_en": "Bacillus subtilis",
+          "description_zh": "基因组为 4,214,810 bp。滑动运动中，产表面活性素细胞和产基质细胞的分工推动菌落边缘迁移。许多基因参与次生代谢物合成。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "革兰氏阳性细菌。滑动运动中存在细胞分工。[S2]",
+        "physiology_zh": "基因组为 4,214,810 bp。滑动运动中，产表面活性素细胞和产基质细胞的分工推动菌落边缘迁移。许多基因参与次生代谢物合成。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000009045.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 4215606,
+          "unit": "bp",
+          "note": "1997 年论文给出的基因组是 4,214,810 bp，4,100 个蛋白编码基因。[S1] NCBI Datasets 的参考记录指向菌株 168，`GCF_000009045.1`，Complete Genome，总长 4,215,606 bp。记录的分类编号为 224308。两个长度不完全相同，本页不合并。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "1",
+        "ploidy": "[待确认]",
+        "sequencing_note": "1997 年论文给出的基因组是 4,214,810 bp，4,100 个蛋白编码基因。[S1] NCBI Datasets 的参考记录指向菌株 168，`GCF_000009045.1`，Complete Genome，总长 4,215,606 bp。记录的分类编号为 224308。两个长度不完全相同，本页不合并。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Myxococcus xanthus",
+          "common_zh": "黄色粘球菌",
+          "oz_ott": 351447,
+          "oz_name": "Myxococcus xanthus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种能形成多细胞集体的细菌，但属于粘球菌门。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种能形成多细胞集体的细菌，但属于粘球菌门。",
+          "why_close_zh": "另一种能形成多细胞集体的细菌，但属于粘球菌门。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Streptomyces coelicolor",
+          "common_zh": "天蓝色链霉菌",
+          "oz_ott": 102276,
+          "oz_name": "Streptomyces coelicolor",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "以大量次生代谢基因簇为特点的丝状细菌。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "以大量次生代谢基因簇为特点的丝状细菌。",
+          "independence_zh": "以大量次生代谢基因簇为特点的丝状细菌。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "bacillus-subtilis-solved",
+          "title_zh": "细胞分工，以及次生代谢基因",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组为 4,214,810 bp。滑动运动中，产表面活性素细胞和产基质细胞的分工推动菌落边缘迁移。许多基因参与次生代谢物合成。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/36786",
+          "source_id": "S1",
+          "verbatim_quote": "Many of the genes are involved in the synthesis of secondary metabolites, including antibiotics, that are"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "bacillus-subtilis-open",
+          "question_zh": "[推测] 产生菌怎样耐受自身合成的抗生素，以及两种细胞类型怎样在空间上分工，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 351447,
+          "convergent_ott": 102276,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Kunst F, Ogasawara N, Moszer I, et al. (1997). The complete genome sequence of the Gram-positive bacterium Bacillus subtilis. Nature.",
+          "url": "https://doi.org/10.1038/36786"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "van Gestel J, Vlamakis H, Kolter R (2015). From cell differentiation to cell collectives: Bacillus subtilis uses division of labor to migrate. PLoS Biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.1002141"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 1423",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 10826006",
+          "url": "https://www.gbif.org/species/10826006"
+        }
+      ],
+      "pending_notes": [
+        "1997 年论文的 4,214,810 bp 与 NCBI 菌株 168 记录 4,215,606 bp 的差异原因 `[待确认]`。",
+        "NCBI 参考记录分类编号 224308 与物种 TaxID 1423 的关系 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Bacteria/Firmicutes/Bacilli/Bacillales/Bacillaceae/Bacillus/Bacillus_subtilis/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Firmicutes",
+        "Bacilli",
+        "Bacillales",
+        "Bacillaceae",
+        "Bacillus",
+        "Bacillus_subtilis"
+      ],
+      "github_doc_path": "species/Bacteria/Firmicutes/Bacilli/Bacillales/Bacillaceae/Bacillus/Bacillus_subtilis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "myxococcus-xanthus",
       "sci_name": "Myxococcus xanthus",
       "display_species": "Myxococcus xanthus",
@@ -20437,6 +21265,423 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "ectocarpus-siliculosus",
+      "sci_name": "Ectocarpus siliculosus",
+      "display_species": "Ectocarpus siliculosus",
+      "common_zh": "长囊水云",
+      "common_en": "Ectocarpus siliculosus",
+      "kingdom_or_clade": "Chromista / Ochrophyta / Phaeophyceae / Ectocarpales / Ectocarpaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 2880,
+      "oz_ott": 878345,
+      "oz_name": "Ectocarpus siliculosus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 878345（ozid -98902）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "岩岸海域的丝状褐藻",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "褐藻模式种；褐藻是少数独立演化出复杂多细胞性的真核谱系之一",
+      "documentary_story": "长囊水云是褐藻的模式物种。2010 年的基因组论文写道，褐藻是少数演化出复杂多细胞性的真核谱系之一，并报道了该种 214 Mbp 的基因组序列。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878345`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ectocarpus-siliculosus-trait",
+          "name_zh": "褐藻模式种；褐藻是少数独立演化出复杂多细胞性的真核谱系之一",
+          "name_en": "Ectocarpus siliculosus",
+          "description_zh": "褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状褐藻。褐藻是独立演化出复杂多细胞性的真核谱系之一。[S1]",
+        "physiology_zh": "褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_964200065.2",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 200168972,
+          "unit": "bp",
+          "note": "2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "2010 年论文给出的基因组是 214 Mbp。[S1] NCBI Datasets 对该种的记录为 `GCA_964200065.2`，组装级别为 Contig，总长 200,168,972 bp，组装名 PHAEEsilM_V1.2。两个数字口径不同，不能互相替换。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Thalassiosira pseudonana",
+          "common_zh": "假微型海链藻",
+          "oz_ott": 753596,
+          "oz_name": "Thalassiosira pseudonana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为 Ochrophyta，但属于硅藻纲，不是褐藻。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为 Ochrophyta，但属于硅藻纲，不是褐藻。",
+          "why_close_zh": "同为 Ochrophyta，但属于硅藻纲，不是褐藻。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Volvox carteri",
+          "common_zh": "团藻",
+          "oz_ott": 391120,
+          "oz_name": "Volvox carteri",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "绿色谱系中独立出现多细胞性的例子。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "绿色谱系中独立出现多细胞性的例子。",
+          "independence_zh": "绿色谱系中独立出现多细胞性的例子。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "ectocarpus-siliculosus-solved",
+          "title_zh": "独立起源的褐藻多细胞性",
+          "genes_or_pathways": [],
+          "summary_zh": "褐藻是少数演化出复杂多细胞性的真核谱系之一。2010 年论文报道长囊水云基因组为 214 Mbp。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature09016",
+          "source_id": "S1",
+          "verbatim_quote": "Brown algae are also one of only a small number of eukaryotic lineages that have evolved complex multicellularity."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "ectocarpus-siliculosus-open",
+          "question_zh": "[推测] 褐藻复杂多细胞性具体依赖哪些基因，以及微生物怎样参与维持分枝形态，本页引用的文献只给出部分线索。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 753596,
+          "convergent_ott": 391120,
+          "problem_tags": [
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "salinity_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Cock JM, Sterck L, Rouzé P, et al. (2010). The Ectocarpus genome and the independent evolution of multicellularity in brown algae. Nature.",
+          "url": "https://doi.org/10.1038/nature09016"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Tapia JE, González B, Goulitquer S, Potin P, Correa JA (2016). Microbiota Influences Morphology and Reproduction of the Brown Alga Ectocarpus sp. Frontiers in Microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2016.00197"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2880",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2880/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3199521",
+          "url": "https://www.gbif.org/species/3199521"
+        }
+      ],
+      "pending_notes": [
+        "Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。",
+        "2010 年论文的 214 Mbp 与 NCBI 组装 200,168,972 bp 的差异原因 `[待确认]`。",
+        "主图是历史图版，不是现代照片。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Chromista/Ochrophyta/Phaeophyceae/Ectocarpales/Ectocarpaceae/Ectocarpus/Ectocarpus_siliculosus/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Ochrophyta",
+        "Phaeophyceae",
+        "Ectocarpales",
+        "Ectocarpaceae",
+        "Ectocarpus",
+        "Ectocarpus_siliculosus"
+      ],
+      "github_doc_path": "species/Chromista/Ochrophyta/Phaeophyceae/Ectocarpales/Ectocarpaceae/Ectocarpus/Ectocarpus_siliculosus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "aspergillus-nidulans",
+      "sci_name": "Aspergillus nidulans",
+      "display_species": "Aspergillus nidulans",
+      "common_zh": "构巢曲霉",
+      "common_en": "Aspergillus nidulans",
+      "kingdom_or_clade": "Fungi / Ascomycota / Eurotiomycetes / Eurotiales / Aspergillaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 162425,
+      "oz_ott": 117339,
+      "oz_name": "Aspergillus nidulans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 117339（ozid -765386）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "丝状真菌",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "丝状真菌模式种；曲霉的次生代谢物从致死毒素到抗生素都有",
+      "documentary_story": "构巢曲霉是丝状真菌的模式物种。2013 年的注释研究写道，次生代谢物产生是丝状真菌的标志，这些化合物从致死毒素到治疗用抗生素都有。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `117339`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "aspergillus-nidulans-trait",
+          "name_zh": "丝状真菌模式种；曲霉的次生代谢物从致死毒素到抗生素都有",
+          "name_en": "Aspergillus nidulans",
+          "description_zh": "构巢曲霉等曲霉的次生代谢生物合成基因和基因簇已被系统注释。次生代谢物范围包括毒素和抗生素。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状真菌。次生代谢物包括毒素和抗生素等化合物。[S1]",
+        "physiology_zh": "构巢曲霉等曲霉的次生代谢生物合成基因和基因簇已被系统注释。次生代谢物范围包括毒素和抗生素。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000011425.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 29828291,
+          "unit": "bp",
+          "note": "NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_000011425.1`，组装级别为 Chromosome，总长 29,828,291 bp，8 条染色体，记录分类编号 227321。2005 年基因组论文摘要没有给出可直接对照的总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "8",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_000011425.1`，组装级别为 Chromosome，总长 29,828,291 bp，8 条染色体，记录分类编号 227321。2005 年基因组论文摘要没有给出可直接对照的总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/162425/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为子囊菌，但属于酵母，不是以大量次生代谢基因簇为特点的丝状真菌。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为子囊菌，但属于酵母，不是以大量次生代谢基因簇为特点的丝状真菌。",
+          "why_close_zh": "同为子囊菌，但属于酵母，不是以大量次生代谢基因簇为特点的丝状真菌。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Streptomyces coelicolor",
+          "common_zh": "天蓝色链霉菌",
+          "oz_ott": 102276,
+          "oz_name": "Streptomyces coelicolor",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "细菌中以次生代谢基因簇著称的代表。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "细菌中以次生代谢基因簇著称的代表。",
+          "independence_zh": "细菌中以次生代谢基因簇著称的代表。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "aspergillus-nidulans-solved",
+          "title_zh": "丝状真菌的次生代谢基因簇",
+          "genes_or_pathways": [],
+          "summary_zh": "构巢曲霉等曲霉的次生代谢生物合成基因和基因簇已被系统注释。次生代谢物范围包括毒素和抗生素。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/1471-2180-13-91",
+          "source_id": "S1",
+          "verbatim_quote": "Secondary metabolite production, a hallmark of filamentous fungi, is an expanding area of research for the Aspergilli."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "aspergillus-nidulans-open",
+          "question_zh": "[推测] 这些基因簇在什么条件下表达，以及真菌怎样避免自身代谢物的伤害，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 356221,
+          "convergent_ott": 102276,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Inglis DO, Binkley J, Skrzypek MS, et al. (2013). Comprehensive annotation of secondary metabolite biosynthetic genes and gene clusters of Aspergillus nidulans, A. fumigatus, A. niger and A. oryzae. BMC Microbiology.",
+          "url": "https://doi.org/10.1186/1471-2180-13-91"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Galagan JE, Calvo SE, Cuomo C, et al. (2005). Sequencing of Aspergillus nidulans and comparative analysis with A. fumigatus and A. oryzae. Nature.",
+          "url": "https://doi.org/10.1038/nature04341"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 162425",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/162425/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5260160",
+          "url": "https://www.gbif.org/species/5260160"
+        }
+      ],
+      "pending_notes": [
+        "2005 年基因组论文的基因组总长本轮未从正文核对，标 `[待确认]`。",
+        "NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_nidulans/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Eurotiomycetes",
+        "Eurotiales",
+        "Aspergillaceae",
+        "Aspergillus",
+        "Aspergillus_nidulans"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_nidulans/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "saccharomyces-cerevisiae",
       "sci_name": "Saccharomyces cerevisiae",
       "display_species": "Saccharomyces cerevisiae",
@@ -20895,6 +22140,208 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "anthoceros-agrestis",
+      "sci_name": "Anthoceros agrestis",
+      "display_species": "Anthoceros agrestis",
+      "common_zh": "角苔",
+      "common_en": "Anthoceros agrestis",
+      "kingdom_or_clade": "Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 41834,
+      "oz_ott": 199300,
+      "oz_name": "Anthoceros agrestis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 199300（ozid -157437）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "陆生角苔",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "角苔；角苔在 4 亿多年前与其他现生陆生植物分开，并有独特的孢子体结构",
+      "documentary_story": "角苔是苔藓植物中的一支。2020 年的基因组论文写道，角苔在 4 亿多年前与其他现生陆生植物分开，并具有独特的孢子体结构、蓝细菌共生和基于蛋白核的碳浓缩机制。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `199300`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。论文所说的 4 亿多年前是角苔谱系与其他现生陆生植物分开的时间，不是本种的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "anthoceros-agrestis-trait",
+          "name_zh": "角苔；角苔在 4 亿多年前与其他现生陆生植物分开，并有独特的孢子体结构",
+          "name_en": "Anthoceros agrestis",
+          "description_zh": "系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "角苔类陆生植物。孢子体结构独特，并可与蓝细菌共生。[S1]",
+        "physiology_zh": "系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "基因组大小 [待确认]",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 在本轮查询中没有返回 *Anthoceros agrestis* 的基因组组装记录。2020 年论文报道了三个高质量角苔基因组，摘要没有给出本种基因组总长。基因组大小标 `[待确认]`。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Marchantia polymorpha",
+          "common_zh": "地钱",
+          "oz_ott": 56596,
+          "oz_name": "Marchantia polymorpha",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "苔类，与藓类一起构成角苔的姐妹群。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "苔类，与藓类一起构成角苔的姐妹群。",
+          "why_close_zh": "苔类，与藓类一起构成角苔的姐妹群。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrium patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "藓类模式植物，同为早期陆生植物谱系。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "藓类模式植物，同为早期陆生植物谱系。",
+          "independence_zh": "藓类模式植物，同为早期陆生植物谱系。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "anthoceros-agrestis-solved",
+          "title_zh": "角苔基因组，以及陆生植物的起源",
+          "genes_or_pathways": [],
+          "summary_zh": "系统基因组分析把角苔放在苔类加藓类的姐妹群位置。角苔基因组缺少全基因组加倍，转录因子数目有限。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/s41477-020-0618-2",
+          "source_id": "S1",
+          "verbatim_quote": "Hornworts comprise a bryophyte lineage that diverged from other extant land plants >400 million years ago."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "anthoceros-agrestis-open",
+          "question_zh": "[推测] 角苔、苔类和藓类哪一支更接近最早的陆生植物，以及孢子体结构怎样演化，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 56596,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Li FW, Nishiyama T, Waller M, et al. (2020). Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants.",
+          "url": "https://doi.org/10.1038/s41477-020-0618-2"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 41834",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/41834/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2689592",
+          "url": "https://www.gbif.org/species/2689592"
+        }
+      ],
+      "pending_notes": [
+        "中文名“角苔”是否专指本种 `[待确认]`。",
+        "NCBI 本轮没有返回本种基因组组装，基因组大小 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Plantae/Anthocerotophyta/Anthocerotopsida/Anthocerotales/Anthocerotaceae/Anthoceros/Anthoceros_agrestis/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Anthocerotophyta",
+        "Anthocerotopsida",
+        "Anthocerotales",
+        "Anthocerotaceae",
+        "Anthoceros",
+        "Anthoceros_agrestis"
+      ],
+      "github_doc_path": "species/Plantae/Anthocerotophyta/Anthocerotopsida/Anthocerotales/Anthocerotaceae/Anthoceros/Anthoceros_agrestis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "physcomitrium-patens",
       "sci_name": "Physcomitrium patens",
       "display_species": "Physcomitrium patens",
@@ -21208,6 +22655,214 @@
         "Physcomitrium_patens"
       ],
       "github_doc_path": "species/Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "chara-braunii",
+      "sci_name": "Chara braunii",
+      "display_species": "Chara braunii",
+      "common_zh": "布氏轮藻",
+      "common_en": "Chara braunii",
+      "kingdom_or_clade": "Plantae / Charophyta / Charophyceae / Charales / Characeae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 69332,
+      "oz_ott": 179069,
+      "oz_name": "Chara braunii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 179069（ozid -128829）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水轮藻",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "轮藻；轮藻纲在轮藻植物中具有最复杂的体型，基因组比较用于寻找植物登陆的演化新特征",
+      "documentary_story": "布氏轮藻是轮藻纲绿藻。2018 年的基因组论文写道，陆生植物从轮藻植物演化而来，其中轮藻纲具有最复杂的体型。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `179069`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "chara-braunii-trait",
+          "name_zh": "轮藻；轮藻纲在轮藻植物中具有最复杂的体型，基因组比较用于寻找植物登陆的演化新特征",
+          "name_en": "Chara braunii",
+          "description_zh": "布氏轮藻基因组与陆生植物的比较，找出了与细胞壁、细胞分裂、激素和转录调控相关的共同特征。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "轮藻纲绿藻，体型在轮藻植物中较为复杂。[S1]",
+        "physiology_zh": "布氏轮藻基因组与陆生植物的比较，找出了与细胞壁、细胞分裂、激素和转录调控相关的共同特征。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_003427395.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1751211849,
+          "unit": "bp",
+          "note": "NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold，总长 1,751,211,849 bp，组装名 Cbr_1.0。2018 年论文摘要没有给出可直接对照的总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold，总长 1,751,211,849 bp，组装名 Cbr_1.0。2018 年论文摘要没有给出可直接对照的总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/69332/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Chlamydomonas reinhardtii",
+          "common_zh": "莱茵衣藻",
+          "oz_ott": 33153,
+          "oz_name": "Chlamydomonas reinhardtii",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "绿藻，但属于绿藻门，不是轮藻植物。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "绿藻，但属于绿藻门，不是轮藻植物。",
+          "why_close_zh": "绿藻，但属于绿藻门，不是轮藻植物。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Marchantia polymorpha",
+          "common_zh": "地钱",
+          "oz_ott": 56596,
+          "oz_name": "Marchantia polymorpha",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "陆生苔类，可对照登陆之后的植物。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "陆生苔类，可对照登陆之后的植物。",
+          "independence_zh": "陆生苔类，可对照登陆之后的植物。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "chara-braunii-solved",
+          "title_zh": "接近陆生植物的轮藻基因组",
+          "genes_or_pathways": [],
+          "summary_zh": "布氏轮藻基因组与陆生植物的比较，找出了与细胞壁、细胞分裂、激素和转录调控相关的共同特征。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1016/j.cell.2018.06.033",
+          "source_id": "S1",
+          "verbatim_quote": "Land plants evolved from charophytic algae, among which Charophyceae possess the most complex body plans."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "chara-braunii-open",
+          "question_zh": "[推测] 这些共同特征中哪些是登陆所必需的，哪些是后来平行出现的，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 33153,
+          "convergent_ott": 56596,
+          "problem_tags": [
+            "terrestrialization"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Nishiyama T, Sakayama H, de Vries J, et al. (2018). The Chara Genome: Secondary Complexity and Implications for Plant Terrestrialization. Cell.",
+          "url": "https://doi.org/10.1016/j.cell.2018.06.033"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Holzhausen A, Stingl N, Rieth S, et al. (2022). Establishment and optimization of a new model organism to study early land plant evolution. Frontiers in Plant Science.",
+          "url": "https://doi.org/10.3389/fpls.2022.987741"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 69332",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/69332/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5270720",
+          "url": "https://www.gbif.org/species/5270720"
+        }
+      ],
+      "pending_notes": [
+        "中文名“布氏轮藻”是否为通用译名 `[待确认]`。",
+        "2018 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Charophyta",
+        "Charophyceae",
+        "Charales",
+        "Characeae",
+        "Chara",
+        "Chara_braunii"
+      ],
+      "github_doc_path": "species/Plantae/Charophyta/Charophyceae/Charales/Characeae/Chara/Chara_braunii/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -22336,6 +23991,220 @@
         "Ginkgo_biloba"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Ginkgoopsida/Ginkgoales/Ginkgoaceae/Ginkgo/Ginkgo_biloba/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "oryza-sativa",
+      "sci_name": "Oryza sativa",
+      "display_species": "Oryza sativa",
+      "common_zh": "水稻",
+      "common_en": "Oryza sativa",
+      "kingdom_or_clade": "Plantae / Tracheophyta / Liliopsida / Poales / Poaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4530,
+      "oz_ott": 709894,
+      "oz_name": "Oryza sativa",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 709894（ozid -225349）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "栽培的禾本科作物",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "禾本科模式植物；基于图谱的完成质量序列覆盖 389 Mb 基因组的 95%",
+      "documentary_story": "水稻是禾本科的模式植物。2005 年的图谱测序论文报道，基于图谱的完成质量序列覆盖 389 Mb 基因组的 95%，并鉴定了 37,544 个非转座元件相关的蛋白编码基因。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `709894`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "oryza-sativa-trait",
+          "name_zh": "禾本科模式植物；基于图谱的完成质量序列覆盖 389 Mb 基因组的 95%",
+          "name_en": "Oryza sativa",
+          "description_zh": "基于图谱的序列覆盖 389 Mb 基因组的 95%，鉴定了 37,544 个非转座元件相关的蛋白编码基因。过表达 miR172 会改变小穗确定性和花器官。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单子叶禾本科植物。花序由小穗组成。[S3]",
+        "physiology_zh": "基于图谱的序列覆盖 389 Mb 基因组的 95%，鉴定了 37,544 个非转座元件相关的蛋白编码基因。过表达 miR172 会改变小穗确定性和花器官。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_034140825.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 385710679,
+          "unit": "bp",
+          "note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "12",
+        "ploidy": "[待确认]",
+        "sequencing_note": "2005 年图谱测序论文写作 389 Mb 基因组。[S1] NCBI Datasets 的参考记录指向 Japonica Group，`GCF_034140825.1`，Complete Genome，总长 385,710,679 bp，12 条染色体，记录分类编号 39947。两个数字口径不同，不能互相替换。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4530/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Arabidopsis thaliana",
+          "common_zh": "拟南芥",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "双子叶植物模式种，可对照单子叶的水稻。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "双子叶植物模式种，可对照单子叶的水稻。",
+          "why_close_zh": "双子叶植物模式种，可对照单子叶的水稻。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrium patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "非维管陆生植物，身体构型与开花植物不同。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "非维管陆生植物，身体构型与开花植物不同。",
+          "independence_zh": "非维管陆生植物，身体构型与开花植物不同。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "oryza-sativa-solved",
+          "title_zh": "禾本科模式植物的基因组",
+          "genes_or_pathways": [],
+          "summary_zh": "基于图谱的序列覆盖 389 Mb 基因组的 95%，鉴定了 37,544 个非转座元件相关的蛋白编码基因。过表达 miR172 会改变小穗确定性和花器官。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature03895",
+          "source_id": "S1",
+          "verbatim_quote": "Here we present a map-based, finished quality sequence that covers 95% of the 389 Mb genome, including virtually all of the euchromatin and two complete centromeres."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "oryza-sativa-open",
+          "question_zh": "[推测] 水稻与拟南芥花器官调控的差异有多少来自共同祖先之后的分化，本页没有写成已经解决。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 309263,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "International Rice Genome Sequencing Project (2005). The map-based sequence of the rice genome. Nature.",
+          "url": "https://doi.org/10.1038/nature03895"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Yu J, Wang J, Lin W, et al. (2005). The Genomes of Oryza sativa: a history of duplications. PLoS Biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.0030038"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "Zhu QH, Upadhyaya NM, Gubler F, Helliwell CA (2009). Over-expression of miR172 causes loss of spikelet determinacy and floral organ abnormalities in rice. BMC Plant Biology.",
+          "url": "https://doi.org/10.1186/1471-2229-9-149"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 4530",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4530/dataset_report"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2703459",
+          "url": "https://www.gbif.org/species/2703459"
+        }
+      ],
+      "pending_notes": [
+        "2005 年两篇基因组论文的基因数口径不同，不能互相替换。",
+        "NCBI 参考记录分类编号 39947 与物种 TaxID 4530 的关系 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Liliopsida",
+        "Poales",
+        "Poaceae",
+        "Oryza",
+        "Oryza_sativa"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23917,6 +25786,209 @@
         "Dictyostelium_discoideum"
       ],
       "github_doc_path": "species/Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "physarum-polycephalum",
+      "sci_name": "Physarum polycephalum",
+      "display_species": "Physarum polycephalum",
+      "common_zh": "多头绒泡菌",
+      "common_en": "Physarum polycephalum",
+      "kingdom_or_clade": "Protozoa / Mycetozoa / Myxomycetes / Physarales / Physaraceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5791,
+      "oz_ott": 422679,
+      "oz_name": "Physarum polycephalum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 422679（ozid -544289）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "潮湿环境中的黏菌",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "生活史包括变形虫、鞭毛细胞和多核的原质团；没有神经系统，却能对环境作出定向反应",
+      "documentary_story": "多头绒泡菌是研究较多的微生物真核生物。2015 年的基因组论文写道，它的生活史有几个不同阶段，包括变形虫、鞭毛细胞和原质团。",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `422679`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "physarum-polycephalum-trait",
+          "name_zh": "生活史包括变形虫、鞭毛细胞和多核的原质团；没有神经系统，却能对环境作出定向反应",
+          "name_en": "Physarum polycephalum",
+          "description_zh": "生活史包括变形虫、鞭毛细胞和原质团。基因组分析界定了约 31,000 个基因位点，并显示双组分系统和酪氨酸激酶信号的广泛使用。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "黏菌。生活史包括变形虫、鞭毛细胞和原质团。[S1]",
+        "physiology_zh": "生活史包括变形虫、鞭毛细胞和原质团。基因组分析界定了约 31,000 个基因位点，并显示双组分系统和酪氨酸激酶信号的广泛使用。",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_000413255.3",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 205175886,
+          "unit": "bp",
+          "note": "NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Scaffold，总长 205,175,886 bp，组装名 Physarum_polycephalum-10.0。该记录的物种名称写作 Badhamia polycephala。2015 年论文摘要没有给出基因组总长。",
+          "source_id": "S3"
+        },
+        "chromosome_number": "[待确认]",
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 对 TaxID 5791 的记录为 `GCA_000413255.3`，组装级别为 Scaffold，总长 205,175,886 bp，组装名 Physarum_polycephalum-10.0。该记录的物种名称写作 Badhamia polycephala。2015 年论文摘要没有给出基因组总长。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5791/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Dictyostelium discoideum",
+          "common_zh": "盘基网柄菌",
+          "oz_ott": 160850,
+          "oz_name": "Dictyostelium discoideum",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为 Mycetozoa，但通过细胞聚集形成多细胞子实体。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为 Mycetozoa，但通过细胞聚集形成多细胞子实体。",
+          "why_close_zh": "同为 Mycetozoa，但通过细胞聚集形成多细胞子实体。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Physcomitrium patens",
+          "common_zh": "小立碗藓",
+          "oz_ott": 821359,
+          "oz_name": "Physcomitrium patens",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "陆生植物，具有典型的多细胞个体。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "陆生植物，具有典型的多细胞个体。",
+          "independence_zh": "陆生植物，具有典型的多细胞个体。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "physarum-polycephalum-solved",
+          "title_zh": "没有神经系统的原质团",
+          "genes_or_pathways": [],
+          "summary_zh": "生活史包括变形虫、鞭毛细胞和原质团。基因组分析界定了约 31,000 个基因位点，并显示双组分系统和酪氨酸激酶信号的广泛使用。",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1093/gbe/evv237",
+          "source_id": "S1",
+          "verbatim_quote": "It has a sophisticated life cycle with several distinct stages including amoebal, flagellated, and plasmodial cells."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "physarum-polycephalum-open",
+          "question_zh": "[推测] 没有神经系统的原质团怎样整合环境信息并定向运动，本页引用的基因组论文没有给出完整答案。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 160850,
+          "convergent_ott": 821359,
+          "problem_tags": [
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Schaap P, Barrantes I, Minx P, et al. (2015). The Physarum polycephalum Genome Reveals Extensive Use of Prokaryotic Two-Component and Metazoan-Type Tyrosine Kinase Signaling. Genome Biology and Evolution.",
+          "url": "https://doi.org/10.1093/gbe/evv237"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5791",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5791/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3214606",
+          "url": "https://www.gbif.org/species/3214606"
+        }
+      ],
+      "pending_notes": [
+        "NCBI 记录名称 Badhamia polycephala 与 Physarum polycephalum 的对应 `[待确认]`。",
+        "2015 年论文的基因组总长本轮未核对，标 `[待确认]`。",
+        "中文名“多头绒泡菌”是否为通用译名 `[待确认]`。",
+        "物种精确起源年代 `[待确认]`。"
+      ],
+      "source_file": "species/Protozoa/Mycetozoa/Myxomycetes/Physarales/Physaraceae/Physarum/Physarum_polycephalum/README.md",
+      "taxonomy_path": [
+        "Protozoa",
+        "Mycetozoa",
+        "Myxomycetes",
+        "Physarales",
+        "Physaraceae",
+        "Physarum",
+        "Physarum_polycephalum"
+      ],
+      "github_doc_path": "species/Protozoa/Mycetozoa/Myxomycetes/Physarales/Physaraceae/Physarum/Physarum_polycephalum/README.md"
     }
   ],
   "by_ott": {
@@ -23958,11 +26030,14 @@
     "630161": "hippocampus-erectus",
     "59086": "daphnia-pulex",
     "505714": "drosophila-melanogaster",
+    "511973": "limulus-polyphemus",
+    "513643": "nothobranchius-furzeri",
     "984726": "ambystoma-mexicanum",
     "744224": "ciona-intestinalis",
     "773491": "latimeria-chalumnae",
     "135923": "exaiptasia-diaphana",
     "938118": "nematostella-vectensis",
+    "35793": "hydractinia-symbiolongicarpus",
     "111442": "hydra-vulgaris",
     "161877": "mnemiopsis-leidyi",
     "528814": "euprymna-scolopes",
@@ -23976,6 +26051,7 @@
     "102276": "streptomyces-coelicolor",
     "4646": "prochlorococcus-marinus",
     "563955": "deinococcus-radiodurans",
+    "1084928": "bacillus-subtilis",
     "351447": "myxococcus-xanthus",
     "756477": "escherichia-coli",
     "79581": "aliivibrio-fischeri",
@@ -23984,21 +26060,27 @@
     "695761": "emiliania-huxleyi",
     "201128": "plasmodium-falciparum",
     "753596": "thalassiosira-pseudonana",
+    "878345": "ectocarpus-siliculosus",
+    "117339": "aspergillus-nidulans",
     "356221": "saccharomyces-cerevisiae",
     "735973": "phycomyces-blakesleeanus",
+    "199300": "anthoceros-agrestis",
     "821359": "physcomitrium-patens",
+    "179069": "chara-braunii",
     "33153": "chlamydomonas-reinhardtii",
     "391120": "volvox-carteri",
     "56596": "marchantia-polymorpha",
     "85503": "cyanidioschyzon-merolae",
     "994084": "ginkgo-biloba",
+    "709894": "oryza-sativa",
     "799880": "selaginella-moellendorffii",
     "309263": "arabidopsis-thaliana",
     "1060499": "medicago-truncatula",
     "58528": "azolla-filiculoides",
     "1002450": "salpingoeca-rosetta",
     "494245": "trypanosoma-brucei",
-    "160850": "dictyostelium-discoideum"
+    "160850": "dictyostelium-discoideum",
+    "422679": "physarum-polycephalum"
   },
   "by_slug": {
     "giraffa-camelopardalis": "giraffa-camelopardalis",
@@ -24154,6 +26236,14 @@
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
     "drosophila_melanogaster": "drosophila-melanogaster",
+    "limulus-polyphemus": "limulus-polyphemus",
+    "Limulus_polyphemus": "limulus-polyphemus",
+    "Limulus-polyphemus": "limulus-polyphemus",
+    "limulus_polyphemus": "limulus-polyphemus",
+    "nothobranchius-furzeri": "nothobranchius-furzeri",
+    "Nothobranchius_furzeri": "nothobranchius-furzeri",
+    "Nothobranchius-furzeri": "nothobranchius-furzeri",
+    "nothobranchius_furzeri": "nothobranchius-furzeri",
     "ambystoma-mexicanum": "ambystoma-mexicanum",
     "Ambystoma_mexicanum": "ambystoma-mexicanum",
     "Ambystoma-mexicanum": "ambystoma-mexicanum",
@@ -24174,6 +26264,10 @@
     "Nematostella_vectensis": "nematostella-vectensis",
     "Nematostella-vectensis": "nematostella-vectensis",
     "nematostella_vectensis": "nematostella-vectensis",
+    "hydractinia-symbiolongicarpus": "hydractinia-symbiolongicarpus",
+    "Hydractinia_symbiolongicarpus": "hydractinia-symbiolongicarpus",
+    "Hydractinia-symbiolongicarpus": "hydractinia-symbiolongicarpus",
+    "hydractinia_symbiolongicarpus": "hydractinia-symbiolongicarpus",
     "hydra-vulgaris": "hydra-vulgaris",
     "Hydra_vulgaris": "hydra-vulgaris",
     "Hydra-vulgaris": "hydra-vulgaris",
@@ -24226,6 +26320,10 @@
     "Deinococcus_radiodurans": "deinococcus-radiodurans",
     "Deinococcus-radiodurans": "deinococcus-radiodurans",
     "deinococcus_radiodurans": "deinococcus-radiodurans",
+    "bacillus-subtilis": "bacillus-subtilis",
+    "Bacillus_subtilis": "bacillus-subtilis",
+    "Bacillus-subtilis": "bacillus-subtilis",
+    "bacillus_subtilis": "bacillus-subtilis",
     "myxococcus-xanthus": "myxococcus-xanthus",
     "Myxococcus_xanthus": "myxococcus-xanthus",
     "Myxococcus-xanthus": "myxococcus-xanthus",
@@ -24258,6 +26356,14 @@
     "Thalassiosira_pseudonana": "thalassiosira-pseudonana",
     "Thalassiosira-pseudonana": "thalassiosira-pseudonana",
     "thalassiosira_pseudonana": "thalassiosira-pseudonana",
+    "ectocarpus-siliculosus": "ectocarpus-siliculosus",
+    "Ectocarpus_siliculosus": "ectocarpus-siliculosus",
+    "Ectocarpus-siliculosus": "ectocarpus-siliculosus",
+    "ectocarpus_siliculosus": "ectocarpus-siliculosus",
+    "aspergillus-nidulans": "aspergillus-nidulans",
+    "Aspergillus_nidulans": "aspergillus-nidulans",
+    "Aspergillus-nidulans": "aspergillus-nidulans",
+    "aspergillus_nidulans": "aspergillus-nidulans",
     "saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces_cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
@@ -24266,10 +26372,18 @@
     "Phycomyces_blakesleeanus": "phycomyces-blakesleeanus",
     "Phycomyces-blakesleeanus": "phycomyces-blakesleeanus",
     "phycomyces_blakesleeanus": "phycomyces-blakesleeanus",
+    "anthoceros-agrestis": "anthoceros-agrestis",
+    "Anthoceros_agrestis": "anthoceros-agrestis",
+    "Anthoceros-agrestis": "anthoceros-agrestis",
+    "anthoceros_agrestis": "anthoceros-agrestis",
     "physcomitrium-patens": "physcomitrium-patens",
     "Physcomitrium_patens": "physcomitrium-patens",
     "Physcomitrium-patens": "physcomitrium-patens",
     "physcomitrium_patens": "physcomitrium-patens",
+    "chara-braunii": "chara-braunii",
+    "Chara_braunii": "chara-braunii",
+    "Chara-braunii": "chara-braunii",
+    "chara_braunii": "chara-braunii",
     "chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
     "Chlamydomonas_reinhardtii": "chlamydomonas-reinhardtii",
     "Chlamydomonas-reinhardtii": "chlamydomonas-reinhardtii",
@@ -24290,6 +26404,10 @@
     "Ginkgo_biloba": "ginkgo-biloba",
     "Ginkgo-biloba": "ginkgo-biloba",
     "ginkgo_biloba": "ginkgo-biloba",
+    "oryza-sativa": "oryza-sativa",
+    "Oryza_sativa": "oryza-sativa",
+    "Oryza-sativa": "oryza-sativa",
+    "oryza_sativa": "oryza-sativa",
     "selaginella-moellendorffii": "selaginella-moellendorffii",
     "Selaginella_moellendorffii": "selaginella-moellendorffii",
     "Selaginella-moellendorffii": "selaginella-moellendorffii",
@@ -24317,7 +26435,11 @@
     "dictyostelium-discoideum": "dictyostelium-discoideum",
     "Dictyostelium_discoideum": "dictyostelium-discoideum",
     "Dictyostelium-discoideum": "dictyostelium-discoideum",
-    "dictyostelium_discoideum": "dictyostelium-discoideum"
+    "dictyostelium_discoideum": "dictyostelium-discoideum",
+    "physarum-polycephalum": "physarum-polycephalum",
+    "Physarum_polycephalum": "physarum-polycephalum",
+    "Physarum-polycephalum": "physarum-polycephalum",
+    "physarum_polycephalum": "physarum-polycephalum"
   },
   "by_period": {
     "hadean": [],
@@ -24488,11 +26610,14 @@
       "hippocampus-erectus",
       "daphnia-pulex",
       "drosophila-melanogaster",
+      "limulus-polyphemus",
+      "nothobranchius-furzeri",
       "ambystoma-mexicanum",
       "ciona-intestinalis",
       "latimeria-chalumnae",
       "exaiptasia-diaphana",
       "nematostella-vectensis",
+      "hydractinia-symbiolongicarpus",
       "hydra-vulgaris",
       "mnemiopsis-leidyi",
       "euprymna-scolopes",
@@ -24506,6 +26631,7 @@
       "streptomyces-coelicolor",
       "prochlorococcus-marinus",
       "deinococcus-radiodurans",
+      "bacillus-subtilis",
       "myxococcus-xanthus",
       "escherichia-coli",
       "aliivibrio-fischeri",
@@ -24514,21 +26640,27 @@
       "emiliania-huxleyi",
       "plasmodium-falciparum",
       "thalassiosira-pseudonana",
+      "ectocarpus-siliculosus",
+      "aspergillus-nidulans",
       "saccharomyces-cerevisiae",
       "phycomyces-blakesleeanus",
+      "anthoceros-agrestis",
       "physcomitrium-patens",
+      "chara-braunii",
       "chlamydomonas-reinhardtii",
       "volvox-carteri",
       "marchantia-polymorpha",
       "cyanidioschyzon-merolae",
       "ginkgo-biloba",
+      "oryza-sativa",
       "selaginella-moellendorffii",
       "arabidopsis-thaliana",
       "medicago-truncatula",
       "azolla-filiculoides",
       "salpingoeca-rosetta",
       "trypanosoma-brucei",
-      "dictyostelium-discoideum"
+      "dictyostelium-discoideum",
+      "physarum-polycephalum"
     ]
   },
   "generator": "build_species_atlas.py"

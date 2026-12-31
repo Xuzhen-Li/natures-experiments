@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T16:47:11Z",
+  "generated_at": "2026-12-31T17:05:27Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -14,6 +14,7 @@
         "xenopus-tropicalis",
         "ambystoma-mexicanum",
         "nematostella-vectensis",
+        "hydractinia-symbiolongicarpus",
         "hydra-vulgaris",
         "mnemiopsis-leidyi",
         "dugesia-japonica"
@@ -23,11 +24,12 @@
         940184,
         984726,
         938118,
+        35793,
         111442,
         161877,
         101220
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "cancer_resistance",
@@ -94,6 +96,7 @@
         "neoceratodus-forsteri",
         "apis-mellifera",
         "ramazzottius-varieornatus",
+        "nothobranchius-furzeri",
         "hydra-vulgaris",
         "caenorhabditis-elegans",
         "ginkgo-biloba"
@@ -105,11 +108,12 @@
         773500,
         461645,
         320817,
+        513643,
         111442,
         395048,
         994084
       ],
-      "count": 9
+      "count": 10
     },
     {
       "id": "dormancy",
@@ -148,6 +152,7 @@
         "ophioglossum-reticulatum",
         "saccharomyces-cerevisiae",
         "phycomyces-blakesleeanus",
+        "oryza-sativa",
         "arabidopsis-thaliana"
       ],
       "species_otts": [
@@ -157,9 +162,10 @@
         901720,
         356221,
         735973,
+        709894,
         309263
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "genome_expansion",
@@ -328,7 +334,9 @@
         "neoceratodus-forsteri",
         "avicennia-marina",
         "latimeria-chalumnae",
+        "anthoceros-agrestis",
         "physcomitrium-patens",
+        "chara-braunii",
         "marchantia-polymorpha",
         "selaginella-moellendorffii"
       ],
@@ -336,11 +344,13 @@
         773500,
         77591,
         773491,
+        199300,
         821359,
+        179069,
         56596,
         799880
       ],
-      "count": 6
+      "count": 8
     },
     {
       "id": "secondary_metabolism",
@@ -351,6 +361,8 @@
         "amanita-phalloides",
         "phyllobates-terribilis",
         "streptomyces-coelicolor",
+        "bacillus-subtilis",
+        "aspergillus-nidulans",
         "selaginella-moellendorffii",
         "dictyostelium-discoideum"
       ],
@@ -358,10 +370,12 @@
         545199,
         451900,
         102276,
+        1084928,
+        117339,
         799880,
         160850
       ],
-      "count": 5
+      "count": 7
     },
     {
       "id": "sensory_extreme",
@@ -374,10 +388,12 @@
         "apis-mellifera",
         "octopus-bimaculoides",
         "dionaea-muscipula",
+        "limulus-polyphemus",
         "halobacterium-salinarum",
         "phycomyces-blakesleeanus",
         "chlamydomonas-reinhardtii",
-        "volvox-carteri"
+        "volvox-carteri",
+        "physarum-polycephalum"
       ],
       "species_otts": [
         768674,
@@ -385,12 +401,14 @@
         461645,
         609510,
         14971,
+        511973,
         33192,
         735973,
         33153,
-        391120
+        391120,
+        422679
       ],
-      "count": 9
+      "count": 11
     },
     {
       "id": "appendage_innovation",
@@ -420,13 +438,15 @@
       "description_zh": "高盐或快速盐度变化下的渗透调节",
       "species_slugs": [
         "avicennia-marina",
-        "halobacterium-salinarum"
+        "halobacterium-salinarum",
+        "ectocarpus-siliculosus"
       ],
       "species_otts": [
         77591,
-        33192
+        33192,
+        878345
       ],
-      "count": 2
+      "count": 3
     },
     {
       "id": "immune_innovation",
@@ -477,8 +497,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 66,
-    "emerging_model": 11,
+    "classic_solved": 72,
+    "emerging_model": 15,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"
