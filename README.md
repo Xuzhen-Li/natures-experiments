@@ -1099,8 +1099,8 @@
       <p><a href="species/Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=folsomia-candida">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Leptospira_interrogans_strain_RGA_01.png/960px-Leptospira_interrogans_strain_RGA_01.png" alt="肾脏钩端螺旋体 Leptospira interrogans" width="100%" />
-      <p><strong>肾脏钩端螺旋体 <em>Leptospira interrogans</em></strong> · <code>Leptospirae · Leptospiraceae</code> · <code>已解经典</code></p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Leptospira_interrogans_strain_RGA_01.png/960px-Leptospira_interrogans_strain_RGA_01.png" alt="问号钩端螺旋体 Leptospira interrogans" width="100%" />
+      <p><strong>问号钩端螺旋体 <em>Leptospira interrogans</em></strong> · <code>Leptospirae · Leptospiraceae</code> · <code>已解经典</code></p>
       <p>螺旋体门；能在环境中生活，也能感染宿主。</p>
       <p><a href="species/Bacteria/Spirochaetota/Leptospirae/Leptospirales/Leptospiraceae/Leptospira/Leptospira_interrogans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptospira-interrogans">在生命树中定位 ↗</a></p>
     </td>
@@ -1247,8 +1247,8 @@
       <p><a href="species/Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrostomum-lignano">在生命树中定位 ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brachionus_plicatilis.jpg/960px-Brachionus_plicatilis.jpg" alt="褶皱壁尾轮虫 Brachionus plicatilis" width="100%" />
-      <p><strong>褶皱壁尾轮虫 <em>Brachionus plicatilis</em></strong> · <code>Eurotatoria · Brachionidae</code> · <code>新兴模型</code></p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brachionus_plicatilis.jpg/960px-Brachionus_plicatilis.jpg" alt="褶皱臂尾轮虫 Brachionus plicatilis" width="100%" />
+      <p><strong>褶皱臂尾轮虫 <em>Brachionus plicatilis</em></strong> · <code>Eurotatoria · Brachionidae</code> · <code>新兴模型</code></p>
       <p>广盐性轮虫；研究休眠卵和生殖方式转换。</p>
       <p><a href="species/Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=brachionus-plicatilis">在生命树中定位 ↗</a></p>
     </td>
@@ -1624,7 +1624,7 @@ species/
 │   │       └── Ploima
 │   │           └── Brachionidae
 │   │               └── Brachionus
-│   │                   └── Brachionus_plicatilis（褶皱壁尾轮虫）
+│   │                   └── Brachionus_plicatilis（褶皱臂尾轮虫）
 │   └── Tardigrada
 │       └── Eutardigrada
 │           └── Parachela
@@ -1744,7 +1744,7 @@ species/
 │   │       └── Leptospirales
 │   │           └── Leptospiraceae
 │   │               └── Leptospira
-│   │                   └── Leptospira_interrogans（肾脏钩端螺旋体）
+│   │                   └── Leptospira_interrogans（问号钩端螺旋体）
 │   ├── Thermotogota
 │   │   └── Thermotogae
 │   │       └── Thermotogales
@@ -2291,7 +2291,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Hirudo medicinalis* | Evan Baldonado / AquariumKids.org | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:European medicinal leech (Hirudo medicinalis) at the California Academy of Sciences 01.jpg](<https://commons.wikimedia.org/wiki/File:European_medicinal_leech_(Hirudo_medicinalis)_at_the_California_Academy_of_Sciences_01.jpg>) |
 | 裂褶菌 *Schizophyllum commune* | Ermell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Gemeiner Spaltblättling, Schizophyllum commune-20191216-RM-152856.jpg](<https://commons.wikimedia.org/wiki/File:Gemeiner_Spaltbl%C3%A4ttling,_Schizophyllum_commune-20191216-RM-152856.jpg>) |
 | *Folsomia candida* | Andy Murray | CC BY-SA 2.0 | [File:Folsomia candida (8416640195).jpg](<https://commons.wikimedia.org/wiki/File:Folsomia_candida_(8416640195).jpg>) |
-| 肾脏钩端螺旋体 *Leptospira interrogans* | CDC/NCID/HIP/Janice Carr | Public domain | [File:Leptospira interrogans strain RGA 01.png](<https://commons.wikimedia.org/wiki/File:Leptospira_interrogans_strain_RGA_01.png>) |
+| 问号钩端螺旋体 *Leptospira interrogans* | CDC/NCID/HIP/Janice Carr | Public domain | [File:Leptospira interrogans strain RGA 01.png](<https://commons.wikimedia.org/wiki/File:Leptospira_interrogans_strain_RGA_01.png>) |
 | *Pristionchus pacificus* | Robbie Rae, Amit Sinha, and Ralf J. Sommer | [CC BY 1.0](https://creativecommons.org/licenses/by/1.0/) | [File:Pristionchus pacificus g001 (2).jpg](<https://commons.wikimedia.org/wiki/File:Pristionchus_pacificus_g001_(2).jpg>) |
 | *Xanthoria parietina* | hedera.baltica | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [File:Lichens and algae (explored) - Flickr - hedera.baltica.jpg](<https://commons.wikimedia.org/wiki/File:Lichens_and_algae_(explored)_-_Flickr_-_hedera.baltica.jpg>) |
 | 二斑叶螨 *Tetranychus urticae* | Gilles San Martin | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [File:Tetranychus urticae (4883560779).jpg](<https://commons.wikimedia.org/wiki/File:Tetranychus_urticae_(4883560779).jpg>) |
@@ -2313,4 +2313,4 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | *Bdellovibrio bacteriovorus* | Eikosi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Slice from electron cryotomogram of Bdellovibrio bacteriovorus cell.jpg](<https://commons.wikimedia.org/wiki/File:Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg>) |
 | 圆叶茅膏菜 *Drosera rotundifolia* | Théo Vansteenkeste | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:20250705 tourbière Logné Drosera rotundifolia1.jpg](<https://commons.wikimedia.org/wiki/File:20250705_tourbi%C3%A8re_Logn%C3%A9_Drosera_rotundifolia1.jpg>) |
 | *Macrostomum lignano* | Dita Vizoso | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [File:Macrostomum lignano.jpg](<https://commons.wikimedia.org/wiki/File:Macrostomum_lignano.jpg>) |
-| 褶皱壁尾轮虫 *Brachionus plicatilis* | Sofdrakou | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Brachionus plicatilis.jpg](<https://commons.wikimedia.org/wiki/File:Brachionus_plicatilis.jpg>) |
+| 褶皱臂尾轮虫 *Brachionus plicatilis* | Sofdrakou | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Brachionus plicatilis.jpg](<https://commons.wikimedia.org/wiki/File:Brachionus_plicatilis.jpg>) |

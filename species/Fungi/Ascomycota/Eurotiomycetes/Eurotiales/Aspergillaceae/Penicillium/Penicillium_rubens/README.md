@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=penicillium-rubens)
 
-# Penicillium rubens · *Penicillium rubens*
+# *Penicillium rubens*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1034308` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`1108849` · **GBIF**：[`5489392`](https://www.gbif.org/species/5489392)  
 **遗传学问题标签**：`次生代谢`
@@ -39,9 +39,9 @@
 
 van den Berg 等（2008）测定了当时名为 Penicillium chrysogenum 的 Wisconsin54-1255 菌株基因组，大小为 32.19 Mb。与高产青霉素 G 的菌株比较后发现，高产菌株中合成缬氨酸、半胱氨酸和 α-氨基己二酸的基因表达增强；这些物质是青霉素合成的前体。该研究还发现一些基因产物直接控制 β-内酰胺的产量。[S1]
 
-Houbraken 等（2011）分析了主要的青霉素生产菌株，发现它们分属两个物种：Penicillium chrysogenum 和 Penicillium rubens。Fleming 最初的青霉素生产菌株，以及上述完成基因组测序的菌株，都被重新鉴定为 Penicillium rubens。前者能产生聚球壳菌素 D 和 F 等代谢物，后者则不产生这些物质。[S2]
+Houbraken 等（2011）分析了主要的青霉素生产菌株，发现它们分属两个物种：Penicillium chrysogenum 和 Penicillium rubens。Fleming 最初的青霉素生产菌株，以及上述完成基因组测序的菌株，都被重新鉴定为 Penicillium rubens。Penicillium chrysogenum 能产生黑麦酮酸 D 和 F（secalonic acid D、F）等代谢物，Penicillium rubens 则不产生这些物质。[S2]
 
-Wang 等（2014）测定了工业高产菌株 NCPC10086 的基因组。与 Wisconsin54-1255 相比，该菌株存在大量突变、插入、缺失和结构变异。NCPC10086 的青霉素合成基因簇有七个拷贝，研究者在其中发现了一个 53.7 kb 的新片段。[S5]
+Wang 等（2014）测定了工业高产菌株 NCPC10086 的基因组，原文仍称之为 Penicillium chrysogenum。该菌株来自对 Wisconsin54-1255 的诱变育种。与 Wisconsin54-1255 相比，该菌株存在大量突变、插入、缺失和结构变异。NCPC10086 的青霉素合成基因簇有七个拷贝，研究者在其中发现了一个 53.7 kb 的新片段。[S5]
 
 ---
 
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Penicillium rubens** *Penicillium rubens* | `1034308` | 生产青霉素的丝状真菌；旧文献常记为 P. chrysogenum |
+| 焦点种 | **Penicillium rubens** | `1034308` | 生产青霉素的丝状真菌；旧文献常记为 P. chrysogenum |
 | 近缘对照 | 构巢曲霉 *Aspergillus nidulans* | `117339` | 同为丝状真菌，可用于比较次生代谢基因和调控机制。 |
 | 远缘对照 | 天蓝色链霉菌 *Streptomyces coelicolor* | `102276` | 能产生抗生素的细菌，可用于比较真菌和细菌的抗生素合成。 |
 

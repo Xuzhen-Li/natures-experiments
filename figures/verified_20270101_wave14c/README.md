@@ -34,6 +34,6 @@ Folsomia candida 水平转移基因的来源和功能。Faddeeva-Vakhrusheva A, 
 
 ## Leptospira interrogans
 
-![肾脏钩端螺旋体中预测的小 RNA](PMC5243855.jpg)
+![问号钩端螺旋体中预测的小 RNA](PMC5243855.jpg)
 
-肾脏钩端螺旋体中预测的小 RNA。Zhukova A, et al. (2017). Genome-Wide Transcriptional Start Site Mapping and sRNA Identification in the Pathogen Leptospira interrogans. Frontiers in cellular and infection microbiology, Fig. 4. doi:10.3389/fcimb.2017.00010 (PMC5243855). Licence: CC BY 4.0; reproduced unchanged.
+问号钩端螺旋体中预测的小 RNA。Zhukova A, et al. (2017). Genome-Wide Transcriptional Start Site Mapping and sRNA Identification in the Pathogen Leptospira interrogans. Frontiers in cellular and infection microbiology, Fig. 4. doi:10.3389/fcimb.2017.00010 (PMC5243855). Licence: CC BY 4.0; reproduced unchanged.

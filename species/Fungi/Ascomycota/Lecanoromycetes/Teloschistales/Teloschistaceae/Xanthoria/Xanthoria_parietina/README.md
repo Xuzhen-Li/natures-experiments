@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=xanthoria-parietina)
 
-# Xanthoria parietina · *Xanthoria parietina*
+# *Xanthoria parietina*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1001387` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`107463` · **GBIF**：[`8197849`](https://www.gbif.org/species/8197849)  
 **遗传学问题标签**：`特殊共生` · `次生代谢`
@@ -72,8 +72,8 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Xanthoria parietina** *Xanthoria parietina* | `1001387` | 真菌与绿藻共生的地衣；色素保护光合系统 |
-| 远缘对照 | Rhizophagus irregularis *Rhizophagus irregularis* | `403130` | 与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。 |
+| 焦点种 | **Xanthoria parietina** | `1001387` | 真菌与绿藻共生的地衣；色素保护光合系统 |
+| 远缘对照 | *Rhizophagus irregularis* | `403130` | 与植物根共生的真菌，可用于比较不同真菌共生体系中的营养交换。 |
 | 远缘对照 | 构巢曲霉 *Aspergillus nidulans* | `117339` | 不形成地衣的子囊菌，可作为比较地衣真菌共生生活的参照。 |
 
 ---

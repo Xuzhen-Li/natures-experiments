@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lineus-longissimus)
 
-# Lineus longissimus · *Lineus longissimus*
+# *Lineus longissimus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`283800` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`88925` · **GBIF**：[`2508430`](https://www.gbif.org/species/2508430)  
 **遗传学问题标签**：`次生代谢`
@@ -72,8 +72,8 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Lineus longissimus** *Lineus longissimus* | `283800` | 纽形动物；表皮黏液含有作用于钠通道的毒素 |
-| 近缘对照 | Notospermus geniculatus *Notospermus geniculatus* | `317572` | 同属纵沟纽虫科，可用于比较纽形动物的神经肽和分泌物。 |
+| 焦点种 | **Lineus longissimus** | `283800` | 纽形动物；表皮黏液含有作用于钠通道的毒素 |
+| 近缘对照 | *Notospermus geniculatus* | `317572` | 同属纵沟纽虫科，可用于比较纽形动物的神经肽和分泌物。 |
 | 远缘对照 | 金色箭毒蛙 *Phyllobates terribilis* | `451900` | 皮肤含有防御性毒素的脊椎动物，可用于比较动物体表的化学防御。 |
 
 ---

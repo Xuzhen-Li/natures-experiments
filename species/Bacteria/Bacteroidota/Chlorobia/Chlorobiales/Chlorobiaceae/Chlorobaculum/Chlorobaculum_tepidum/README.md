@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chlorobaculum-tepidum)
 
-# Chlorobaculum tepidum · *Chlorobaculum tepidum*
+# *Chlorobaculum tepidum*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1016090` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`1097` · **GBIF**：[`3225915`](https://www.gbif.org/species/3225915)  
 **遗传学问题标签**：`极端代谢`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Chlorobaculum tepidum** *Chlorobaculum tepidum* | `1016090` | 绿色硫细菌；进行不产氧光合作用并氧化硫化物 |
+| 焦点种 | **Chlorobaculum tepidum** | `1016090` | 绿色硫细菌；进行不产氧光合作用并氧化硫化物 |
 | 远缘对照 | 原绿球藻 *Prochlorococcus marinus* | `4646` | 进行产氧光合作用的蓝细菌，可用于比较不同细菌的光合作用。 |
 | 远缘对照 | 巨型管虫 *Riftia pachyptila* | `954033` | 与氧化硫化物的细菌共生的动物，可作为比较硫氧化代谢的参照。 |
 

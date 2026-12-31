@@ -1,12 +1,12 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=patiria-miniata)
 
-# Patiria miniata · *Patiria miniata*
+# *Patiria miniata*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`174354` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`46514` · **GBIF**：[`2272172`](https://www.gbif.org/species/2272172)  
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
-> Patiria miniata 是一种海星。它的羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]
+> Patiria miniata 是一种海星。它的双羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -72,9 +72,9 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Patiria miniata** *Patiria miniata* | `174354` | 幼虫可从切成两半的片段再生 |
+| 焦点种 | **Patiria miniata** | `174354` | 幼虫可从切成两半的片段再生 |
 | 近缘对照 | 紫海胆 *Strongylocentrotus purpuratus* | `564702` | 另一种棘皮动物，2019 年研究将其发育转录组与本种进行了比较。 |
-| 近缘对照 | Holothuria glaberrima *Holothuria glaberrima* | `887212` | 同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。 |
+| 近缘对照 | *Holothuria glaberrima* | `887212` | 同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。 |
 
 ---
 
@@ -151,7 +151,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_015706575.1`，记录名为 Patir
   ],
   "habitat_biome": "海洋",
   "hook_title": "幼虫可从切成两半的片段再生",
-  "documentary_story": "Patiria miniata 是一种海星。它的羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]",
+  "documentary_story": "Patiria miniata 是一种海星。它的双羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]",
   "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `174354`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。",
   "life_history": {
     "lifespan": {

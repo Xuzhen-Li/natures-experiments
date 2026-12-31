@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pristionchus-pacificus)
 
-# Pristionchus pacificus · *Pristionchus pacificus*
+# *Pristionchus pacificus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`197875` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`54126` · **GBIF**：[`7026027`](https://www.gbif.org/species/7026027)  
 **遗传学问题标签**：`次生代谢`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Pristionchus pacificus** *Pristionchus pacificus* | `197875` | 线虫；口型受培养环境影响，可用于研究发育可塑性 |
+| 焦点种 | **Pristionchus pacificus** | `197875` | 线虫；口型受培养环境影响，可用于研究发育可塑性 |
 | 近缘对照 | 秀丽隐杆线虫 *Caenorhabditis elegans* | `395048` | 同为线虫，生活方式与 Pristionchus pacificus 不同，可用于比较线虫基因组与生活方式的关系。 |
 | 远缘对照 | 日本三角涡虫 *Dugesia japonica* | `101220` | 自由生活的扁形动物，可用于比较其他无脊椎动物在不同环境中的表型变化。 |
 

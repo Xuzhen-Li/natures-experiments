@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrostomum-lignano)
 
-# Macrostomum lignano · *Macrostomum lignano*
+# *Macrostomum lignano*
 
 **研究成熟度**：`新兴模型（emerging_model）` · **OTT**：`735030` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`282301` · **GBIF**：[`5891912`](https://www.gbif.org/species/5891912)  
 **遗传学问题标签**：`再生`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Macrostomum lignano** *Macrostomum lignano* | `735030` | 可再生的扁形动物；研究成体干细胞 |
+| 焦点种 | **Macrostomum lignano** | `735030` | 可再生的扁形动物；研究成体干细胞 |
 | 近缘对照 | 日本三角涡虫 *Dugesia japonica* | `101220` | 另一种可再生的自由生活扁形动物，可用于比较扁形动物的再生机制。 |
 | 远缘对照 | 墨西哥钝口螈 *Ambystoma mexicanum* | `984726` | 脊椎动物中的再生模型，可用于比较远缘动物的组织再生。 |
 

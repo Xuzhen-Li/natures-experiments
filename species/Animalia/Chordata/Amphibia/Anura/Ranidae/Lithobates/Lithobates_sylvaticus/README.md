@@ -29,9 +29,9 @@
 
 以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
 
-![北美林蛙研究中涉及的促凋亡和抗凋亡蛋白之间的关系](../../../../../../../../figures/verified_20270101_wave14k/PMC4811176.jpg)
+![北美林蛙（Lithobates sylvaticus）肝脏在缺氧和恢复供氧时 Bcl 家族蛋白的变化](../../../../../../../../figures/verified_20270101_wave14k/PMC4811176_fig2.jpg)
 
-*北美林蛙研究中涉及的促凋亡和抗凋亡蛋白之间的关系。Gerber VE, et al. (2016). Anti-apoptotic response during anoxia and recovery in a freeze-tolerant wood frog (Rana sylvatica). PeerJ, Fig. 1. doi:10.7717/peerj.1834 (PMC4811176). Licence: CC BY 4.0; reproduced unchanged.*
+*北美林蛙（Lithobates sylvaticus）肝脏在缺氧和恢复供氧时 Bcl 家族蛋白的变化。Gerber VE, et al. (2016). Anti-apoptotic response during anoxia and recovery in a freeze-tolerant wood frog (Rana sylvatica). PeerJ, Fig. 2. doi:10.7717/peerj.1834 (PMC4811176). Licence: CC BY 4.0; reproduced unchanged.*
 
 ---
 

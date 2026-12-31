@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=stentor-coeruleus)
 
-# Stentor coeruleus · *Stentor coeruleus*
+# *Stentor coeruleus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`703499` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`5963` · **GBIF**：[`8112799`](https://www.gbif.org/species/8112799)  
 **遗传学问题标签**：`再生` · `多倍体`
@@ -72,7 +72,7 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Stentor coeruleus** *Stentor coeruleus* | `703499` | 单个细胞长约 1 毫米；切除大部分后仍能按比例再生 |
+| 焦点种 | **Stentor coeruleus** | `703499` | 单个细胞长约 1 毫米；切除大部分后仍能按比例再生 |
 | 近缘对照 | 嗜热四膜虫 *Tetrahymena thermophila* | `180195` | 同为纤毛虫，但与异毛类纤毛虫的亲缘关系较远，可用于比较遗传密码和大核基因组。 |
 | 远缘对照 | 日本三角涡虫 *Dugesia japonica* | `101220` | 多细胞动物，也能再生失去的身体部分，可用于比较单细胞与多细胞生物的再生。 |
 

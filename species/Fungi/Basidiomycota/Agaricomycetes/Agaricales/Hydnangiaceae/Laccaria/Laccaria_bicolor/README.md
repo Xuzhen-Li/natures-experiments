@@ -74,7 +74,7 @@ graph LR
 |---|---|---|---|
 | 焦点种 | **双色蜡蘑** *Laccaria bicolor* | `985685` | 外生菌根真菌；研究真菌与植物根系的共生 |
 | 近缘对照 | 毒鹅膏 *Amanita phalloides* | `545199` | 另一种担子菌，可用于比较担子菌与植物根系的不同关系。 |
-| 远缘对照 | Rhizophagus irregularis *Rhizophagus irregularis* | `403130` | 属于球囊菌门的丛枝菌根真菌，可用于比较不同类型的菌根共生。 |
+| 远缘对照 | *Rhizophagus irregularis* | `403130` | 属于球囊菌门的丛枝菌根真菌，可用于比较不同类型的菌根共生。 |
 
 ---
 

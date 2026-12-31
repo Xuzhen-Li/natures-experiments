@@ -34,6 +34,6 @@ Macrostomum lignano 再生过程中的转基因表达。Wudarski J, et al. (2017
 
 ## Brachionus plicatilis
 
-![褶皱壁尾轮虫的无性生殖、有性生殖与休眠卵形成](PMC2667189.jpg)
+![褶皱臂尾轮虫的无性生殖、有性生殖与休眠卵形成](PMC2667189.jpg)
 
-褶皱壁尾轮虫的无性生殖、有性生殖与休眠卵形成。Denekamp NY, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics, Fig. 1. doi:10.1186/1471-2164-10-108 (PMC2667189). Licence: CC BY 2.0; reproduced unchanged.
+褶皱臂尾轮虫的无性生殖、有性生殖与休眠卵形成。Denekamp NY, et al. (2009). Discovering genes associated with dormancy in the monogonont rotifer Brachionus plicatilis. BMC genomics, Fig. 1. doi:10.1186/1471-2164-10-108 (PMC2667189). Licence: CC BY 2.0; reproduced unchanged.

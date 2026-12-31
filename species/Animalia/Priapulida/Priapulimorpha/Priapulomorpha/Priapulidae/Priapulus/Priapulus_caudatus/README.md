@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=priapulus-caudatus)
 
-# Priapulus caudatus · *Priapulus caudatus*
+# *Priapulus caudatus*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`1033111` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`37621` · **GBIF**：[`2501343`](https://www.gbif.org/species/2501343)  
 **遗传学问题标签**：`附肢或角的创新`
@@ -72,9 +72,9 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Priapulus caudatus** *Priapulus caudatus* | `1033111` | 海底的曳鳃动物；用于比较蜕皮动物的消化道发育 |
+| 焦点种 | **Priapulus caudatus** | `1033111` | 海底的曳鳃动物；用于比较蜕皮动物的消化道发育 |
 | 近缘对照 | 秀丽隐杆线虫 *Caenorhabditis elegans* | `395048` | 同属蜕皮动物，但肠道发育方式与曳鳃动物差异明显。 |
-| 远缘对照 | Platynereis dumerilii *Platynereis dumerilii* | `305770` | 另一种海洋蠕虫，属于冠轮动物，可用于比较不属蜕皮动物的消化道发育。 |
+| 远缘对照 | *Platynereis dumerilii* | `305770` | 另一种海洋蠕虫，属于冠轮动物，可用于比较不属蜕皮动物的消化道发育。 |
 
 ---
 

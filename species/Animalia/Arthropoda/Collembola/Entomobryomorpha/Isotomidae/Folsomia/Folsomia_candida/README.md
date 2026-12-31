@@ -1,6 +1,6 @@
 [返回仓库首页](../../../../../../../../README.md) · [七级分类总索引](../../../../../../../README.md) · [在互动生命树中定位 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=folsomia-candida)
 
-# Folsomia candida · *Folsomia candida*
+# *Folsomia candida*
 
 **研究成熟度**：`已解经典（classic_solved）` · **OTT**：`861693` · **IUCN**：`未评估 (IUCN NE)` · **NCBI TaxID**：`158441` · **GBIF**：[`2120383`](https://www.gbif.org/species/2120383)  
 **遗传学问题标签**：`登陆 / 陆生适应` · `特殊共生`
@@ -72,9 +72,9 @@ graph LR
 
 | 角色 | 物种 | OTT | 选材对照逻辑 |
 |---|---|---|---|
-| 焦点种 | **Folsomia candida** *Folsomia candida* | `861693` | 土壤中的孤雌生殖跳虫；通过水平基因转移获得大量基因 |
+| 焦点种 | **Folsomia candida** | `861693` | 土壤中的孤雌生殖跳虫；通过水平基因转移获得大量基因 |
 | 近缘对照 | 黑腹果蝇 *Drosophila melanogaster* | `505714` | 昆虫，可用于比较不同六足类动物进入土壤或其他陆地环境后的适应。 |
-| 近缘对照 | Strigamia maritima *Strigamia maritima* | `274999` | 同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。 |
+| 近缘对照 | *Strigamia maritima* | `274999` | 同样生活在土壤中的多足类，可用于比较不同节肢动物的陆地适应。 |
 
 ---
 
