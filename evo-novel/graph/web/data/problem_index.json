@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T15:00:50Z",
+  "generated_at": "2026-12-31T15:39:21Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -12,14 +12,16 @@
       "species_slugs": [
         "turritopsis-dohrnii",
         "xenopus-tropicalis",
+        "mnemiopsis-leidyi",
         "dugesia-japonica"
       ],
       "species_otts": [
         566397,
         940184,
+        161877,
         101220
       ],
-      "count": 3
+      "count": 4
     },
     {
       "id": "cancer_resistance",
@@ -83,7 +85,8 @@
         "heterocephalus-glaber",
         "neoceratodus-forsteri",
         "apis-mellifera",
-        "ramazzottius-varieornatus"
+        "ramazzottius-varieornatus",
+        "caenorhabditis-elegans"
       ],
       "species_otts": [
         47947,
@@ -91,9 +94,10 @@
         1048195,
         773500,
         461645,
-        320817
+        320817,
+        395048
       ],
-      "count": 6
+      "count": 7
     },
     {
       "id": "dormancy",
@@ -127,15 +131,17 @@
         "welwitschia-mirabilis",
         "dionaea-muscipula",
         "rosa-canina",
-        "ophioglossum-reticulatum"
+        "ophioglossum-reticulatum",
+        "saccharomyces-cerevisiae"
       ],
       "species_otts": [
         47947,
         14971,
         333885,
-        901720
+        901720,
+        356221
       ],
-      "count": 4
+      "count": 5
     },
     {
       "id": "genome_expansion",
@@ -164,14 +170,16 @@
       "species_slugs": [
         "sapria-himalayana",
         "photocorynus-spiniceps",
+        "paulinella-chromatophora",
         "tetrahymena-thermophila"
       ],
       "species_otts": [
         1053599,
         3630306,
+        247676,
         180195
       ],
-      "count": 3
+      "count": 4
     },
     {
       "id": "extreme_metabolism",
@@ -187,7 +195,8 @@
         "elysia-chlorotica",
         "calypte-anna",
         "apis-mellifera",
-        "halobacterium-salinarum"
+        "halobacterium-salinarum",
+        "thalassiosira-pseudonana"
       ],
       "species_otts": [
         768674,
@@ -198,9 +207,10 @@
         388568,
         810756,
         461645,
-        33192
+        33192,
+        753596
       ],
-      "count": 9
+      "count": 10
     },
     {
       "id": "hypoxia_tolerance",
@@ -246,14 +256,16 @@
       "species_slugs": [
         "riftia-pachyptila",
         "sapria-himalayana",
-        "elysia-chlorotica"
+        "elysia-chlorotica",
+        "paulinella-chromatophora"
       ],
       "species_otts": [
         954033,
         1053599,
-        388568
+        388568,
+        247676
       ],
-      "count": 3
+      "count": 4
     },
     {
       "id": "terrestrialization",
@@ -263,14 +275,16 @@
       "species_slugs": [
         "neoceratodus-forsteri",
         "avicennia-marina",
-        "physcomitrium-patens"
+        "physcomitrium-patens",
+        "marchantia-polymorpha"
       ],
       "species_otts": [
         773500,
         77591,
-        821359
+        821359,
+        56596
       ],
-      "count": 3
+      "count": 4
     },
     {
       "id": "secondary_metabolism",
@@ -300,7 +314,8 @@
         "apis-mellifera",
         "octopus-bimaculoides",
         "dionaea-muscipula",
-        "halobacterium-salinarum"
+        "halobacterium-salinarum",
+        "chlamydomonas-reinhardtii"
       ],
       "species_otts": [
         768674,
@@ -308,9 +323,10 @@
         461645,
         609510,
         14971,
-        33192
+        33192,
+        33153
       ],
-      "count": 6
+      "count": 7
     },
     {
       "id": "appendage_innovation",
@@ -365,7 +381,8 @@
         "gallus-gallus",
         "rousettus-aegyptiacus",
         "vicugna-pacos",
-        "hippocampus-erectus"
+        "hippocampus-erectus",
+        "amphimedon-queenslandica"
       ],
       "species_otts": [
         176532,
@@ -383,14 +400,15 @@
         153563,
         813034,
         906301,
-        630161
+        630161,
+        707499
       ],
-      "count": 16
+      "count": 17
     }
   ],
   "by_intake_type": {
-    "classic_solved": 35,
-    "emerging_model": 5,
+    "classic_solved": 42,
+    "emerging_model": 6,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

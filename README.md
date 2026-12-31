@@ -5,7 +5,7 @@
 **进化树 × 地球史 × 遗传学研究对象选材引擎**
 
 [![在线探索](https://img.shields.io/badge/在线探索-GitHub%20Pages-2ea44f?style=flat-square)](https://xuzhen-li.github.io/natures-experiments/)
-![已收录物种](https://img.shields.io/badge/已收录物种-42%20科%2042%20种-0969da?style=flat-square)
+![已收录物种](https://img.shields.io/badge/已收录物种-50%20科%2050%20种-0969da?style=flat-square)
 ![遗传学问题](https://img.shields.io/badge/遗传学问题-19%2F19%20全覆盖-2da44e?style=flat-square)
 ![一手文献核验](https://img.shields.io/badge/一手文献-零编造核验-8250df?style=flat-square)
 
@@ -17,7 +17,7 @@
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
-**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 8 大门类 30 科（含扁形动物门 `Platyhelminthes`）、植物界 7 科（含苔藓植物门 `Bryophyta`）以及真菌界担子菌门 1 科，并新增细菌界 `Bacteria`、古菌界 `Archaea`、`Chromista` 和 `Protozoa` 各 1 科，共 42 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
+**天然实验**将交互式生命之树、可旋转古地球与 27 个地质纪时间轴整合在同一页面，并配套一套按林奈七级分类整理的跨界图文物种库。该物种库涵盖动物界 11 大门类 33 科（含扁形动物门 `Platyhelminthes`、线虫门 `Nematoda`、海绵动物门 `Porifera` 和栉水母门 `Ctenophora`）、植物界 9 科（含苔藓植物门 `Bryophyta`、苔类植物门 `Marchantiophyta` 和绿藻门 `Chlorophyta`）以及真菌界 2 科（担子菌门和子囊菌门），并有细菌界 `Bacteria`、古菌界 `Archaea` 各 1 科、`Chromista` 3 科和 `Protozoa` 1 科，共 50 个代表科，覆盖全部 19 个遗传学核心问题。界级名称按 GBIF Backbone 划分。
 
 每份物种档案均按阅读深度分为两层。自然爱好者点开任意物种，可以先读一篇简明平实的自然志，了解极端性状的演化由来与代价；生命科学研究者展开同一份档案的科研层，则可直接查看生活史基础数据、基因组现状、近缘阴性与远缘趋同对照、已发表的分子机制，以及按成熟度筛选的开放遗传学问题。
 
@@ -38,11 +38,11 @@
   </tr>
 </table>
 
-在线版直接依托仓库内的静态数据运行：已收录的 42 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
+在线版直接依托仓库内的静态数据运行：已收录的 50 个重点代表科、对照组和生命树主干在浏览器里即时加载；自由缩放探索其余约 220 万个物种时，页面自动连接 [OneZoom 公开接口](https://www.onezoom.org) 获取节点资料。
 
 ---
 
-## 已收录物种（42 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
+## 已收录物种（50 个代表科 · 动物 / 植物 / 真菌 / 细菌 / 古菌 / Chromista / Protozoa · 19/19 遗传学问题全亮）
 
 <table>
   <tr>
@@ -382,6 +382,70 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Thalassiosira_pseudonana.png/960px-Thalassiosira_pseudonana.png" alt="假微型海链藻 Thalassiosira pseudonana" width="100%" />
+      <p><strong>假微型海链藻 <em>Thalassiosira pseudonana</em></strong> · <code>不等鞭毛门 · Thalassiosiraceae</code> · <code>已解经典</code></p>
+      <p>有硅质细胞壁；基因组中鉴定出硅酸转运和硅质壁形成相关基因。</p>
+      <p>对照：近缘 <strong>大洋海链藻 / 三角褐指藻</strong>（OTT 39773 / 529438）；远缘 <strong>莱茵衣藻</strong>（OTT 33153）。</p>
+      <p><a href="species/Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thalassiosira-pseudonana">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Brunnenlebermoos_Marchantia_polymorpha_1.jpg/960px-Brunnenlebermoos_Marchantia_polymorpha_1.jpg" alt="地钱 Marchantia polymorpha" width="100%" />
+      <p><strong>地钱 <em>Marchantia polymorpha</em></strong> · <code>苔类植物门 · 地钱科</code> · <code>已解经典</code></p>
+      <p>多数调控通路遗传冗余较低；胞芽杯中产生用于无性繁殖的胞芽。</p>
+      <p>对照：近缘 <strong>蛇苔 / 小立碗藓</strong>（OTT 199292 / 821359）；远缘 <strong>拟南芥</strong>（OTT 309263）。</p>
+      <p><a href="species/Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=marchantia-polymorpha">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Chlamydomonas2-1.jpg/960px-Chlamydomonas2-1.jpg" alt="莱茵衣藻 Chlamydomonas reinhardtii" width="100%" />
+      <p><strong>莱茵衣藻 <em>Chlamydomonas reinhardtii</em></strong> · <code>绿藻门 · 衣藻科</code> · <code>已解经典</code></p>
+      <p>单细胞绿藻，保留来自植物和动物共同祖先的鞭毛。</p>
+      <p>对照：近缘 <strong>团藻 / 莫氏衣藻</strong>（OTT 391120 / 745293）；远缘 <strong>拟南芥</strong>（OTT 309263）。</p>
+      <p><a href="species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Chlamydomonadaceae/Chlamydomonas/Chlamydomonas_reinhardtii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=chlamydomonas-reinhardtii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/S._cerevisiae.jpg/960px-S._cerevisiae.jpg" alt="酿酒酵母 Saccharomyces cerevisiae" width="100%" />
+      <p><strong>酿酒酵母 <em>Saccharomyces cerevisiae</em></strong> · <code>子囊菌门 · Saccharomycetaceae</code> · <code>已解经典</code></p>
+      <p>第一个完成基因组测序的真核生物，基因组保留古老全基因组加倍留下的重复基因。</p>
+      <p>对照：近缘 <strong>奇异酵母 / 乳酸克鲁维酵母</strong>（OTT 1019879 / 538138）；远缘 <strong>粟酒裂殖酵母</strong>（OTT 990004）。</p>
+      <p><a href="species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_cerevisiae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=saccharomyces-cerevisiae">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/C._elegans%2C_model_organism_in_life_sciences_%2828703152561%29.jpg/960px-C._elegans%2C_model_organism_in_life_sciences_%2828703152561%29.jpg" alt="秀丽隐杆线虫 Caenorhabditis elegans" width="100%" />
+      <p><strong>秀丽隐杆线虫 <em>Caenorhabditis elegans</em></strong> · <code>线虫门 · Rhabditidae</code> · <code>已解经典</code></p>
+      <p>胚胎细胞谱系高度不变；双链 RNA 引起特异的基因干扰。</p>
+      <p>对照：近缘 <strong>布氏隐杆线虫 / 太平洋杆线虫</strong>（OTT 395053 / 197875）；远缘 <strong>黑腹果蝇</strong>（OTT 505714）。</p>
+      <p><a href="species/Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=caenorhabditis-elegans">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Amphimedon_queenslandica_adult.png/960px-Amphimedon_queenslandica_adult.png" alt="昆士兰海绵 Amphimedon queenslandica" width="100%" />
+      <p><strong>昆士兰海绵 <em>Amphimedon queenslandica</em></strong> · <code>海绵动物门 · Niphatidae</code> · <code>已解经典</code></p>
+      <p>海绵基因组已包含与动物多细胞性相关的基因工具箱。</p>
+      <p>对照：近缘 <strong>淡水海绵 / 钙质海绵</strong>（OTT 588770 / 684951）；远缘 <strong>丝盘虫</strong>（OTT 570365）。</p>
+      <p><a href="species/Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=amphimedon-queenslandica">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Mnemiopsis_leidyi_%28I0853%29_%2814921061575%29.jpg/960px-Mnemiopsis_leidyi_%28I0853%29_%2814921061575%29.jpg" alt="淡海栉水母 Mnemiopsis leidyi" width="100%" />
+      <p><strong>淡海栉水母 <em>Mnemiopsis leidyi</em></strong> · <code>栉水母门 · Bolinopsidae</code> · <code>已解经典</code></p>
+      <p>胁迫后重新喂食，成熟瓣水母可以退回早期球栉水母阶段。</p>
+      <p>对照：近缘 <strong>兜水母 / 侧腕水母</strong>（OTT 626461 / 742126）；远缘 <strong>昆士兰海绵</strong>（OTT 707499）。</p>
+      <p><a href="species/Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=mnemiopsis-leidyi">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Paulinella-chromatophora-fig1ab.jpg/960px-Paulinella-chromatophora-fig1ab.jpg" alt="着色泡林虫 Paulinella chromatophora" width="100%" />
+      <p><strong>着色泡林虫 <em>Paulinella chromatophora</em></strong> · <code>丝足虫门 · Paulinellideae</code> · <code>新兴模式</code></p>
+      <p>色素体来自一次独立且更近的初级内共生，基因组已经大幅缩减。</p>
+      <p>对照：近缘 <strong>Paulinella micropora / Paulinella longichromatophora</strong>（OTT 7529744 / 5986960）；远缘 <strong>莱茵衣藻</strong>（OTT 33153）。</p>
+      <p><a href="species/Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=paulinella-chromatophora">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <p><strong>脾脏 · 免疫起源与 DC 演化专题</strong></p>
       <p>本专题依次涵盖文昌鱼无脾前体、七鳃鳗平行免疫、软骨鱼真脾脏，以及鳕鱼 MHC II 天然敲除、鮟鱇性寄生耐受与海豹红髓储血，并对照讨论树突状细胞与滤泡树突状细胞的分工。</p>
@@ -398,7 +462,7 @@
 
 ```text
 species/
-├── Animalia（动物界 · 30 科）
+├── Animalia（动物界 · 33 科）
 │   ├── Annelida（环节动物门）
 │   │   └── Polychaeta / Sabellida / Siboglinidae / Riftia / Riftia_pachyptila（巨型管虫）
 │   ├── Arthropoda（节肢动物门）
@@ -433,8 +497,14 @@ species/
 │   ├── Mollusca（软体动物门）
 │   │   ├── Cephalopoda / Octopoda / Octopodidae / Octopus / Octopus_bimaculoides（加州双斑蛸）
 │   │   └── Gastropoda / Sacoglossa / Plakobranchidae / Elysia / Elysia_chlorotica（绿叶海天牛）
+│   ├── Ctenophora（栉水母门）
+│   │   └── Tentaculata / Lobata / Bolinopsidae / Mnemiopsis / Mnemiopsis_leidyi（淡海栉水母）
+│   ├── Nematoda（线虫门）
+│   │   └── Chromadorea / Rhabditida / Rhabditidae / Caenorhabditis / Caenorhabditis_elegans（秀丽隐杆线虫）
 │   ├── Platyhelminthes（扁形动物门）
 │   │   └── Rhabditophora / Tricladida / Dugesiidae / Dugesia / Dugesia_japonica（日本三角涡虫）
+│   ├── Porifera（海绵动物门）
+│   │   └── Demospongiae / Haplosclerida / Niphatidae / Amphimedon / Amphimedon_queenslandica（昆士兰海绵）
 │   └── Tardigrada（缓步动物门）
 │       └── Eutardigrada / Parachela / Ramazzottiidae / Ramazzottius / Ramazzottius_varieornatus（横纲水熊虫）
 ├── Archaea（古菌界 · 1 科）
@@ -443,18 +513,28 @@ species/
 ├── Bacteria（细菌界 · 1 科）
 │   └── Deinococcota（奇球菌门）
 │       └── Deinococci / Deinococcales / Deinococcaceae / Deinococcus / Deinococcus_radiodurans（耐辐射奇球菌）
-├── Chromista（1 科）
-│   └── Ciliophora（纤毛虫门）
-│       └── Oligohymenophorea / Hymenostomatida / Tetrahymenidae / Tetrahymena / Tetrahymena_thermophila（嗜热四膜虫）
-├── Fungi（真菌界 · 1 科）
+├── Chromista（3 科）
+│   ├── Cercozoa（丝足虫门）
+│   │   └── Imbricatea / Euglyphida / Paulinellideae / Paulinella / Paulinella_chromatophora（着色泡林虫）
+│   ├── Ciliophora（纤毛虫门）
+│   │   └── Oligohymenophorea / Hymenostomatida / Tetrahymenidae / Tetrahymena / Tetrahymena_thermophila（嗜热四膜虫）
+│   └── Ochrophyta（不等鞭毛门）
+│       └── Bacillariophyceae / Thalassiosirales / Thalassiosiraceae / Thalassiosira / Thalassiosira_pseudonana（假微型海链藻）
+├── Fungi（真菌界 · 2 科）
+│   ├── Ascomycota（子囊菌门）
+│   │   └── Saccharomycetes / Saccharomycetales / Saccharomycetaceae / Saccharomyces / Saccharomyces_cerevisiae（酿酒酵母）
 │   └── Basidiomycota（担子菌门）
 │       └── Agaricomycetes / Agaricales / Amanitaceae / Amanita / Amanita_phalloides（毒鹅膏）
 ├── Protozoa（1 科）
 │   └── Mycetozoa（黏菌门）
 │       └── Dictyosteliomycetes / Dictyosteliales / Dictyosteliaceae / Dictyostelium / Dictyostelium_discoideum（盘基网柄菌）
-├── Plantae（植物界 · 7 科）
+├── Plantae（植物界 · 9 科）
 │   ├── Bryophyta（苔藓植物门）
 │   │   └── Bryopsida / Funariales / Funariaceae / Physcomitrium / Physcomitrium_patens（小立碗藓）
+│   ├── Chlorophyta（绿藻门）
+│   │   └── Chlorophyceae / Volvocales / Chlamydomonadaceae / Chlamydomonas / Chlamydomonas_reinhardtii（莱茵衣藻）
+│   ├── Marchantiophyta（苔类植物门）
+│   │   └── Marchantiopsida / Marchantiales / Marchantiaceae / Marchantia / Marchantia_polymorpha（地钱）
 │   └── Tracheophyta（维管植物门）
     │   ├── Gnetopsida / Welwitschiales / Welwitschiaceae / Welwitschia / Welwitschia_mirabilis（百岁兰）
     │   ├── Magnoliopsida / Caryophyllales / Droseraceae / Dionaea / Dionaea_muscipula（捕蝇草）
@@ -524,7 +604,7 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | IUCN Red List | 物种受威胁等级（经 OneZoom 元数据引入） | 遵循 IUCN 非商业使用条款，<https://www.iucnredlist.org> |
 | Ancient Earth | 可旋转古地球仪与古地理底图 | © Ian Webster；古地理重建来自 C.R. Scotese / PALEOMAP，见 [`vendor/ancient-earth/`](vendor/ancient-earth/) |
 
-本页展示的 42 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
+本页展示的 50 张物种实拍图片均取自 Wikimedia Commons，所用 960px 缩略图均已核验可用：
 
 | 物种 | 摄影师 / 来源 | 许可协议 | 文件页 |
 |------|---------------|----------|--------|
@@ -570,3 +650,11 @@ python3 evo-novel/graph/web/data/audit_explore.py
 | 盘基网柄菌 *Dictyostelium discoideum* | Usman Bashir | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Dictyostelium discoideum 01.jpg](https://commons.wikimedia.org/wiki/File:Dictyostelium_discoideum_01.jpg) |
 | 小立碗藓 *Physcomitrium patens* | HermannSchachner | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [File:Physcomitrium patens (b, 144719-481022) 7135.JPG](<https://commons.wikimedia.org/wiki/File:Physcomitrium_patens_(b,_144719-481022)_7135.JPG>) |
 | 日本三角涡虫 *Dugesia japonica* | Imuzak | Public domain | [File:Planaria1.JPG](https://commons.wikimedia.org/wiki/File:Planaria1.JPG) |
+| 假微型海链藻 *Thalassiosira pseudonana* | Philip Gröger、Nicole Poulsen、Jennifer Klemm、Nils Kröger 与 Michael Schlierf | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [File:Thalassiosira pseudonana.png](https://commons.wikimedia.org/wiki/File:Thalassiosira_pseudonana.png) |
+| 地钱 *Marchantia polymorpha* | Holger Krisp | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:Brunnenlebermoos Marchantia polymorpha 1.jpg](https://commons.wikimedia.org/wiki/File:Brunnenlebermoos_Marchantia_polymorpha_1.jpg) |
+| 莱茵衣藻 *Chlamydomonas reinhardtii* | Dartmouth Electron Microscope Facility, Dartmouth College | Public domain | [File:Chlamydomonas2-1.jpg](https://commons.wikimedia.org/wiki/File:Chlamydomonas2-1.jpg) |
+| 酿酒酵母 *Saccharomyces cerevisiae* | Eryk Dominikowski | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [File:S. cerevisiae.jpg](https://commons.wikimedia.org/wiki/File:S._cerevisiae.jpg) |
+| 秀丽隐杆线虫 *Caenorhabditis elegans* | ZEISS Microscopy | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:C. elegans, model organism in life sciences (28703152561).jpg](<https://commons.wikimedia.org/wiki/File:C._elegans,_model_organism_in_life_sciences_(28703152561).jpg>) |
+| 昆士兰海绵 *Amphimedon queenslandica* | Maja Adamska 等 | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [File:Amphimedon queenslandica adult.png](https://commons.wikimedia.org/wiki/File:Amphimedon_queenslandica_adult.png) |
+| 淡海栉水母 *Mnemiopsis leidyi* | Robert Aguilar, Smithsonian Environmental Research Center | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [File:Mnemiopsis leidyi (I0853) (14921061575).jpg](<https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi_(I0853)_(14921061575).jpg>) |
+| 着色泡林虫 *Paulinella chromatophora* | Eva C.M. Nowack | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [File:Paulinella-chromatophora-fig1ab.jpg](https://commons.wikimedia.org/wiki/File:Paulinella-chromatophora-fig1ab.jpg) |

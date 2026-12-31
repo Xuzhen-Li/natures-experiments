@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T15:00:50Z",
+  "generated_at": "2026-12-31T15:39:21Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2319,6 +2319,216 @@
           "pinpoint": "@=338023",
           "ozid": -56880,
           "ott": 338023
+        }
+      ]
+    },
+    "626461": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=626461",
+          "ozid": -814301,
+          "ott": 626461
+        }
+      ]
+    },
+    "742126": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=742126",
+          "ozid": -814199,
+          "ott": 742126
+        }
+      ]
+    },
+    "707499": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=707499",
+          "ozid": -809257,
+          "ott": 707499
+        }
+      ]
+    },
+    "395053": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=395053",
+          "ozid": -1072311,
+          "ott": 395053
+        }
+      ]
+    },
+    "197875": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=197875",
+          "ozid": -1072053,
+          "ott": 197875
+        }
+      ]
+    },
+    "588770": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=588770",
+          "ozid": -808887,
+          "ott": 588770
+        }
+      ]
+    },
+    "684951": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=684951",
+          "ozid": -807290,
+          "ott": 684951
+        }
+      ]
+    },
+    "570365": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=570365",
+          "ozid": -814120,
+          "ott": 570365
+        }
+      ]
+    },
+    "247676": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=247676",
+          "ozid": -64244,
+          "ott": 247676
+        }
+      ]
+    },
+    "7529744": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=7529744",
+          "ozid": -64239,
+          "ott": 7529744
+        }
+      ]
+    },
+    "5986960": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=5986960",
+          "ozid": -64237,
+          "ott": 5986960
+        }
+      ]
+    },
+    "33153": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=33153",
+          "ozid": -125835,
+          "ott": 33153
+        }
+      ]
+    },
+    "753596": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=753596",
+          "ozid": -105806,
+          "ott": 753596
+        }
+      ]
+    },
+    "39773": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=39773",
+          "ozid": -104789,
+          "ott": 39773
+        }
+      ]
+    },
+    "529438": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=529438",
+          "ozid": -110060,
+          "ott": 529438
+        }
+      ]
+    },
+    "1019879": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1019879",
+          "ozid": -626893,
+          "ott": 1019879
+        }
+      ]
+    },
+    "538138": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=538138",
+          "ozid": -626874,
+          "ott": 538138
+        }
+      ]
+    },
+    "990004": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=990004",
+          "ozid": -626011,
+          "ott": 990004
+        }
+      ]
+    },
+    "391120": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=391120",
+          "ozid": -125892,
+          "ott": 391120
+        }
+      ]
+    },
+    "745293": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=745293",
+          "ozid": -125693,
+          "ott": 745293
+        }
+      ]
+    },
+    "199292": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=199292",
+          "ozid": -131423,
+          "ott": 199292
         }
       ]
     }
@@ -6771,6 +6981,158 @@
       "Salmonella enterica",
       null,
       1000
+    ],
+    "814199": [
+      814199,
+      742126,
+      83894.55,
+      "Pleurobrachia bachei",
+      null,
+      2000
+    ],
+    "809257": [
+      809257,
+      707499,
+      71985.05,
+      "Amphimedon queenslandica",
+      null,
+      2000
+    ],
+    "1072311": [
+      1072311,
+      395053,
+      86822.79,
+      "Caenorhabditis briggsae",
+      null,
+      2000
+    ],
+    "1072053": [
+      1072053,
+      197875,
+      89148.18,
+      "Pristionchus pacificus",
+      null,
+      2000
+    ],
+    "808887": [
+      808887,
+      588770,
+      82725.52,
+      "Ephydatia muelleri",
+      null,
+      2000
+    ],
+    "807290": [
+      807290,
+      684951,
+      87292.61,
+      "Sycon ciliatum",
+      null,
+      2000
+    ],
+    "814120": [
+      814120,
+      570365,
+      83956.33,
+      "Trichoplax adhaerens",
+      null,
+      2000
+    ],
+    "64244": [
+      64244,
+      247676,
+      33504.7,
+      "Paulinella chromatophora",
+      null,
+      500
+    ],
+    "64239": [
+      64239,
+      7529744,
+      34016.65,
+      "Paulinella micropora",
+      null,
+      500
+    ],
+    "64237": [
+      64237,
+      5986960,
+      34016.65,
+      "Paulinella longichromatophora",
+      null,
+      500
+    ],
+    "125835": [
+      125835,
+      33153,
+      62295.27,
+      "Chlamydomonas reinhardtii",
+      null,
+      1000
+    ],
+    "105806": [
+      105806,
+      753596,
+      31056.55,
+      "Thalassiosira pseudonana",
+      null,
+      500
+    ],
+    "104789": [
+      104789,
+      39773,
+      33274.18,
+      "Thalassiosira oceanica",
+      null,
+      500
+    ],
+    "110060": [
+      110060,
+      529438,
+      29687.4,
+      "Phaeodactylum tricornutum",
+      null,
+      500
+    ],
+    "626893": [
+      626893,
+      1019879,
+      69959.81,
+      "Saccharomyces paradoxus",
+      null,
+      2000
+    ],
+    "626874": [
+      626874,
+      538138,
+      74507.97,
+      "Kluyveromyces lactis",
+      null,
+      2000
+    ],
+    "125892": [
+      125892,
+      391120,
+      56237.11,
+      "Volvox carteri",
+      null,
+      1000
+    ],
+    "125693": [
+      125693,
+      745293,
+      60154.98,
+      "Chlamydomonas moewusii",
+      null,
+      1000
+    ],
+    "131423": [
+      131423,
+      199292,
+      59588.19,
+      "Conocephalum conicum",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -10085,6 +10447,132 @@
       "id": 56880,
       "ozid": -56880,
       "name": "Salmonella enterica"
+    },
+    "626461": {
+      "table": "leaf",
+      "id": 814301,
+      "ozid": -814301,
+      "name": "Bolinopsis infundibulum"
+    },
+    "742126": {
+      "table": "leaf",
+      "id": 814199,
+      "ozid": -814199,
+      "name": "Pleurobrachia bachei"
+    },
+    "707499": {
+      "table": "leaf",
+      "id": 809257,
+      "ozid": -809257,
+      "name": "Amphimedon queenslandica"
+    },
+    "395053": {
+      "table": "leaf",
+      "id": 1072311,
+      "ozid": -1072311,
+      "name": "Caenorhabditis briggsae"
+    },
+    "197875": {
+      "table": "leaf",
+      "id": 1072053,
+      "ozid": -1072053,
+      "name": "Pristionchus pacificus"
+    },
+    "588770": {
+      "table": "leaf",
+      "id": 808887,
+      "ozid": -808887,
+      "name": "Ephydatia muelleri"
+    },
+    "684951": {
+      "table": "leaf",
+      "id": 807290,
+      "ozid": -807290,
+      "name": "Sycon ciliatum"
+    },
+    "570365": {
+      "table": "leaf",
+      "id": 814120,
+      "ozid": -814120,
+      "name": "Trichoplax adhaerens"
+    },
+    "247676": {
+      "table": "leaf",
+      "id": 64244,
+      "ozid": -64244,
+      "name": "Paulinella chromatophora"
+    },
+    "7529744": {
+      "table": "leaf",
+      "id": 64239,
+      "ozid": -64239,
+      "name": "Paulinella micropora"
+    },
+    "5986960": {
+      "table": "leaf",
+      "id": 64237,
+      "ozid": -64237,
+      "name": "Paulinella longichromatophora"
+    },
+    "33153": {
+      "table": "leaf",
+      "id": 125835,
+      "ozid": -125835,
+      "name": "Chlamydomonas reinhardtii"
+    },
+    "753596": {
+      "table": "leaf",
+      "id": 105806,
+      "ozid": -105806,
+      "name": "Thalassiosira pseudonana"
+    },
+    "39773": {
+      "table": "leaf",
+      "id": 104789,
+      "ozid": -104789,
+      "name": "Thalassiosira oceanica"
+    },
+    "529438": {
+      "table": "leaf",
+      "id": 110060,
+      "ozid": -110060,
+      "name": "Phaeodactylum tricornutum"
+    },
+    "1019879": {
+      "table": "leaf",
+      "id": 626893,
+      "ozid": -626893,
+      "name": "Saccharomyces paradoxus"
+    },
+    "538138": {
+      "table": "leaf",
+      "id": 626874,
+      "ozid": -626874,
+      "name": "Kluyveromyces lactis"
+    },
+    "990004": {
+      "table": "leaf",
+      "id": 626011,
+      "ozid": -626011,
+      "name": "Schizosaccharomyces pombe"
+    },
+    "391120": {
+      "table": "leaf",
+      "id": 125892,
+      "ozid": -125892,
+      "name": "Volvox carteri"
+    },
+    "745293": {
+      "table": "leaf",
+      "id": 125693,
+      "ozid": -125693,
+      "name": "Chlamydomonas moewusii"
+    },
+    "199292": {
+      "table": "leaf",
+      "id": 131423,
+      "ozid": -131423,
+      "name": "Conocephalum conicum"
     }
   },
   "vernacular_by_ott": [
@@ -12495,6 +12983,30 @@
     [
       106112,
       "red spider mite"
+    ],
+    [
+      742126,
+      "Pacific Sea gooseberry"
+    ],
+    [
+      588770,
+      "Oneida Sponge"
+    ],
+    [
+      684951,
+      "Vase Sponge"
+    ],
+    [
+      570365,
+      "Trichoplax"
+    ],
+    [
+      570365,
+      "placozoan"
+    ],
+    [
+      199292,
+      "Snakeskin Liverwort"
     ]
   ],
   "vernacular_by_name": [],
@@ -16598,6 +17110,42 @@
       3602480,
       99,
       40000
+    ],
+    [
+      742126,
+      22,
+      2,
+      26000
+    ],
+    [
+      707499,
+      27745517,
+      99,
+      25000
+    ],
+    [
+      570365,
+      31483140,
+      99,
+      30000
+    ],
+    [
+      33153,
+      26838716,
+      99,
+      25000
+    ],
+    [
+      529438,
+      27701720,
+      99,
+      25000
+    ],
+    [
+      199292,
+      34066202,
+      99,
+      25000
     ]
   ],
   "reservations": [
@@ -17152,6 +17700,20 @@
       "for",
       "Gina Bennett",
       "Hope, BC > Merry Christmas",
+      null
+    ],
+    [
+      707499,
+      "by",
+      "Tom McNally",
+      "Ancestor’s Trail 2016\u001d",
+      null
+    ],
+    [
+      570365,
+      "by",
+      "Chris Jackson",
+      "Dalbury Lees, UK",
       null
     ]
   ],
