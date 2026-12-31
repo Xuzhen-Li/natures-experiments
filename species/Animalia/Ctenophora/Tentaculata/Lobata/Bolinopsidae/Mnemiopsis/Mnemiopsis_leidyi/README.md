@@ -33,6 +33,10 @@
 
 *Life cycle and main morphological changes of the ctenophore Mnemiopsis leidyi.* Soto-Angel JJ, Burkhardt P (2024). Reverse development in the ctenophore Mnemiopsis leidyi. Proceedings of the National Academy of Sciences, Fig. 2. [doi:10.1073/pnas.2411499121](https://doi.org/10.1073/pnas.2411499121) (PMC11551415). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![栉水母 Wnt/β-catenin 信号通路概况](../../../../../../../../figures/verified_20270101_wave14i/PMC2959043.jpg)
+
+栉水母 Wnt/β-catenin 信号通路概况。Pang K, et al. (2010). Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi. EvoDevo, Fig. 3. [doi:10.1186/2041-9139-1-10](https://doi.org/10.1186/2041-9139-1-10) ([PMC2959043](https://pmc.ncbi.nlm.nih.gov/articles/PMC2959043/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 早期动物姐妹群之争，以及可以倒退的生活史
@@ -122,11 +126,13 @@ NCBI Datasets 收录的组装是 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
 | `S3` | `1` | Koutsouveli V, Torres-Oliva M, Bayer T, et al. (2025), *Genome Biology and Evolution*, [doi:10.1093/gbe/evaf006](https://doi.org/10.1093/gbe/evaf006)（PMC11797021，CC BY） | 同行评议论文 | 染色体水平基因组；13 条染色体；免疫相关结构域 |
 | `S4` | `1` | [NCBI Datasets v2 Genome API（TaxID 27923）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/27923/dataset_report) | 基因组数据库 | 组装 `GCA_048537945.1`（crg_Mlei_v2，`208,176,570 bp`，13 条染色体，`19,625` 个基因，PRJNA1174117） |
 | `S5` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（公开接口核验）与 [GBIF `2501248`](https://www.gbif.org/species/2501248) | 分类与系统树数据库 | OTT `161877`（leaf `814287`）；GBIF 分类路径 Animalia > Ctenophora > Tentaculata > Lobata > Bolinopsidae |
+| `S6` | `1` | Pang K, et al. (2010). Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi. EvoDevo. [https://doi.org/10.1186/2041-9139-1-10](https://doi.org/10.1186/2041-9139-1-10) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Mnemiopsis leidyi (I0853) (14921061575).jpg](<https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi_(I0853)_(14921061575).jpg>)，摄影：Robert Aguilar, Smithsonian Environmental Research Center，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
 - 论文配图：Soto-Angel 与 Burkhardt（2024）PNAS Fig. 2，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 论文配图：Pang K, et al. (2010). [Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi](https://doi.org/10.1186/2041-9139-1-10), Fig. 3. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
 
@@ -348,6 +354,12 @@ NCBI Datasets 收录的组装是 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
       "tier": 1,
       "citation": "OneZoom public API (leaf 814287, OTT 161877) and GBIF Backbone usageKey 2501248.",
       "url": "https://www.gbif.org/species/2501248"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Pang K, et al. (2010). Genomic insights into Wnt signaling in an early diverging metazoan, the ctenophore Mnemiopsis leidyi. EvoDevo.",
+      "url": "https://doi.org/10.1186/2041-9139-1-10"
     }
   ],
   "pending_notes": [

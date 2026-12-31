@@ -33,6 +33,10 @@
 
 *The tardigrade damage suppressor protein Dsup protects chromatin from hydroxyl radical-mediated DNA cleavage.* Chavez C, Cruz-Becerra G, Fei J et al. (2019). The tardigrade damage suppressor protein binds to nucleosomes and protects DNA from hydroxyl radicals. eLife 8, Figure 6. [doi:10.7554/eLife.47682](https://doi.org/10.7554/eLife.47682) (PMC6773438). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![经预适应和未经预适应的缓步动物在高温下的活动比例](../../../../../../../../figures/verified_20270101_wave14i/PMC6952461.jpg)
+
+经预适应和未经预适应的缓步动物在高温下的活动比例。Neves RC, et al. (2020). Thermotolerance experiments on active and desiccated states of Ramazzottius varieornatus emphasize that tardigrades are sensitive to high temperatures. Scientific reports, Fig. 4. [doi:10.1038/s41598-019-56965-z](https://doi.org/10.1038/s41598-019-56965-z) ([PMC6952461](https://pmc.ncbi.nlm.nih.gov/articles/PMC6952461/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 给染色质披上物理防弹衣的微型铁甲
@@ -125,11 +129,13 @@ graph LR
 | `S3` | `1` | Kato K, Deguchi H, Obana N, et al. (2024), *The FEBS Journal*, [doi:10.1111/febs.17296](https://doi.org/10.1111/febs.17296)（PMID `39417615`） | 同行评议论文 | 脱水/紫外上调的铁蛋白样代谢物磷酸酶 `1.05 Å` 晶体结构、水解受损核苷酸磷酸、与耐辐射奇球菌同源 |
 | `S4` | `1` | [NCBI Datasets v2 Genome API（TaxID 947166）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/947166/dataset_report) | 基因组数据库 | 参考组装 `GCA_001949185.1`（`Rvar_4.0`，`55.83 Mb`，Scaffold N50 `4.74 Mb`，`23,164` 个基因，PRJDB4588） |
 | `S5` | `1` | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF `2253920`](https://www.gbif.org/species/2253920) | 分类与系统树数据库 | OTT `320817`（leaf `1077874`）；`Ramazzottiidae` `7485642`；`Tardigrada` `111438` |
+| `S6` | `1` | Neves RC, et al. (2020). Thermotolerance experiments on active and desiccated states of Ramazzottius varieornatus emphasize that tardigrades are sensitive to high temperatures. Scientific reports. [https://doi.org/10.1038/s41598-019-56965-z](https://doi.org/10.1038/s41598-019-56965-z) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:41598_2019_56965_Fig1_HTML.webp](https://commons.wikimedia.org/wiki/File:41598_2019_56965_Fig1_HTML.webp)，作者：Ricardo Cardoso Neves, Lykke K. B. Hvidepil, Thomas L. Sørensen-Hygum, Robyn M. Stuart & Nadja Møbjerg，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 解剖结构对照图（同纲亲缘种 *Milnesium tardigradum*）：[File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png](<https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png>)，作者：Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S 等（2012），许可协议：[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)。
+- 论文配图：Neves RC, et al. (2020). [Thermotolerance experiments on active and desiccated states of Ramazzottius varieornatus emphasize that tardigrades are sensitive to high temperatures](https://doi.org/10.1038/s41598-019-56965-z), Fig. 4. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -425,6 +431,12 @@ graph LR
       "tier": 1,
       "citation": "Local OneZoom oz.sqlite (leaf 1077874, OTT 320817; Ramazzottiidae node 7485642; Tardigrada node 111438) & GBIF Backbone usageKey 2253920.",
       "url": "https://www.gbif.org/species/2253920"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Neves RC, et al. (2020). Thermotolerance experiments on active and desiccated states of Ramazzottius varieornatus emphasize that tardigrades are sensitive to high temperatures. Scientific reports.",
+      "url": "https://doi.org/10.1038/s41598-019-56965-z"
     }
   ],
   "pending_notes": [

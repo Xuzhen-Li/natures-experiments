@@ -33,6 +33,10 @@
 
 *RT-PCR analysis of Wnt and Fz genes expression during early development. Darras S, et al. (2018). Anteroposterior axis patterning by early canonical Wnt signaling during hemichordate development. PLoS biology, Fig. 1. doi:10.1371/journal.pbio.2003698 (PMC5786327). Licence: CC BY 4.0; reproduced unchanged.*
 
+![Saccoglossus kowalevskii 表达 synapsin:eGFP 的神经细胞形态和突起](../../../../../../../../figures/verified_20270101_wave14i/PMC10508912.jpg)
+
+Saccoglossus kowalevskii 表达 synapsin:eGFP 的神经细胞形态和突起。Andrade López JM, et al. (2023). Molecular characterization of nervous system organization in the hemichordate acorn worm Saccoglossus kowalevskii. PLoS biology, Fig. 7. [doi:10.1371/journal.pbio.3002242](https://doi.org/10.1371/journal.pbio.3002242) ([PMC10508912](https://pmc.ncbi.nlm.nih.gov/articles/PMC10508912/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 橡子虫与后口动物的早期演化
@@ -111,10 +115,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
 | `S4` | `1` | OneZoom 生命树与 GBIF 2254481 [https://www.gbif.org/species/2254481](https://www.gbif.org/species/2254481) | 来源 | OTT 570370；GBIF ACCEPTED |
 | `S5` | `1` | WoRMS: Saccoglossus kowalevskii (Agassiz, 1873), AphiaID 137600 [https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600](https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600) | 来源 | 目级位置 Enteropneusta incertae sedis |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/10224/7668](https://timetree.org/pairwise/10224/7668) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Andrade López JM, et al. (2023). Molecular characterization of nervous system organization in the hemichordate acorn worm Saccoglossus kowalevskii. PLoS biology. [https://doi.org/10.1371/journal.pbio.3002242](https://doi.org/10.1371/journal.pbio.3002242) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:S_kowalevskii_36_hs.jpg](https://commons.wikimedia.org/wiki/File:S_kowalevskii_36_hs.jpg)。Saccoglossus kowalevskii 胚胎在受精后 36 小时的组织切片。作者：Sabrina Kaul-Strehlow ; Thomas Stach，许可协议：CC BY 4.0。
+- 论文配图：Andrade López JM, et al. (2023). [Molecular characterization of nervous system organization in the hemichordate acorn worm Saccoglossus kowalevskii](https://doi.org/10.1371/journal.pbio.3002242), Fig. 7. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -327,6 +333,12 @@ NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Sacco
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/10224/7668"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Andrade López JM, et al. (2023). Molecular characterization of nervous system organization in the hemichordate acorn worm Saccoglossus kowalevskii. PLoS biology.",
+      "url": "https://doi.org/10.1371/journal.pbio.3002242"
     }
   ],
   "pending_notes": [

@@ -33,6 +33,10 @@
 
 *Summary of subcellular localizations and annotation categories. Hagen K, et al. (2026). Breaking the annotation barrier: An initial subcellular localization atlas of Giardia. Molecular Biology of the Cell, Fig. 1. doi:10.1091/mbc.e25-12-0590 (PMC13322205). Licence: CC BY 4.0; reproduced unchanged.*
 
+![蓝氏贾第鞭毛虫线粒体小体的蛋白质输入途径](../../../../../../../../figures/verified_20270101_wave14i/PMC3044749.jpg)
+
+蓝氏贾第鞭毛虫线粒体小体的蛋白质输入途径。Jedelský PL, et al. (2011). The minimal proteome in the reduced mitochondrion of the parasitic protist Giardia intestinalis. PloS one, Fig. 5. [doi:10.1371/journal.pone.0017285](https://doi.org/10.1371/journal.pone.0017285) ([PMC3044749](https://pmc.ncbi.nlm.nih.gov/articles/PMC3044749/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
+
 ---
 
 ## 自然志 · 不是原始无线粒体，而是保留了线粒体残余
@@ -112,10 +116,12 @@ NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`�
 | `S2` | `1` | Hagen K, et al. (2026). Breaking the annotation barrier: An initial subcellular localization atlas of Giardia. Molecular Biology of the Cell. [https://doi.org/10.1091/mbc.e25-12-0590](https://doi.org/10.1091/mbc.e25-12-0590) | 来源 | 608 个标记蛋白的定位图谱；CC BY |
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 5741 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5741/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5741/dataset_report) | 来源 | GCF_000002435.2，12,078,186 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 8635830 [https://www.gbif.org/species/8635830](https://www.gbif.org/species/8635830) | 来源 | OTT 694358；GBIF 将 intestinalis 记为异名 |
+| `S5` | `1` | Jedelský PL, et al. (2011). The minimal proteome in the reduced mitochondrion of the parasitic protist Giardia intestinalis. PloS one. [https://doi.org/10.1371/journal.pone.0017285](https://doi.org/10.1371/journal.pone.0017285) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Giardia_lamblia_SEM_8698_lores.jpg](https://commons.wikimedia.org/wiki/File:Giardia_lamblia_SEM_8698_lores.jpg)。扫描电镜显示 Giardia lamblia 的外部超微结构。摄影：CDC / Mahmud Tari，许可协议：公有领域。
+- 论文配图：Jedelský PL, et al. (2011). [The minimal proteome in the reduced mitochondrion of the parasitic protist Giardia intestinalis](https://doi.org/10.1371/journal.pone.0017285), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -315,6 +321,12 @@ NCBI Datasets 参考记录名为 Giardia duodenalis，组装 `GCF_000002435.2`�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 8635830",
       "url": "https://www.gbif.org/species/8635830"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "Jedelský PL, et al. (2011). The minimal proteome in the reduced mitochondrion of the parasitic protist Giardia intestinalis. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0017285"
     }
   ],
   "pending_notes": [
