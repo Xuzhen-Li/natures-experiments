@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T17:05:27Z",
+  "generated_at": "2026-12-31T17:41:45Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -13,23 +13,27 @@
         "turritopsis-dohrnii",
         "xenopus-tropicalis",
         "ambystoma-mexicanum",
+        "botrylloides-leachii",
         "nematostella-vectensis",
         "hydractinia-symbiolongicarpus",
         "hydra-vulgaris",
         "mnemiopsis-leidyi",
+        "apostichopus-japonicus",
         "dugesia-japonica"
       ],
       "species_otts": [
         566397,
         940184,
         984726,
+        158423,
         938118,
         35793,
         111442,
         161877,
+        721060,
         101220
       ],
-      "count": 8
+      "count": 10
     },
     {
       "id": "cancer_resistance",
@@ -99,6 +103,7 @@
         "nothobranchius-furzeri",
         "hydra-vulgaris",
         "caenorhabditis-elegans",
+        "schizosaccharomyces-pombe",
         "ginkgo-biloba"
       ],
       "species_otts": [
@@ -111,9 +116,10 @@
         513643,
         111442,
         395048,
+        990004,
         994084
       ],
-      "count": 10
+      "count": 11
     },
     {
       "id": "dormancy",
@@ -124,6 +130,7 @@
         "turritopsis-dohrnii",
         "calypte-anna",
         "ramazzottius-varieornatus",
+        "botrylloides-leachii",
         "deinococcus-radiodurans",
         "myxococcus-xanthus",
         "physcomitrium-patens",
@@ -133,12 +140,13 @@
         566397,
         810756,
         320817,
+        158423,
         563955,
         351447,
         821359,
         160850
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "polyploidy",
@@ -178,8 +186,10 @@
         "ophioglossum-reticulatum",
         "daphnia-pulex",
         "ambystoma-mexicanum",
+        "crassostrea-gigas",
         "tetrahymena-thermophila",
         "ginkgo-biloba",
+        "pinus-taeda",
         "trypanosoma-brucei"
       ],
       "species_otts": [
@@ -188,11 +198,13 @@
         901720,
         59086,
         984726,
+        987409,
         180195,
         994084,
+        1075736,
         494245
       ],
-      "count": 8
+      "count": 10
     },
     {
       "id": "genome_reduction",
@@ -206,7 +218,9 @@
         "prochlorococcus-marinus",
         "paulinella-chromatophora",
         "tetrahymena-thermophila",
-        "cyanidioschyzon-merolae"
+        "cyanidioschyzon-merolae",
+        "entamoeba-histolytica",
+        "giardia-intestinalis"
       ],
       "species_otts": [
         1053599,
@@ -215,9 +229,11 @@
         4646,
         247676,
         180195,
-        85503
+        85503,
+        120250,
+        694358
       ],
-      "count": 7
+      "count": 9
     },
     {
       "id": "extreme_metabolism",
@@ -234,6 +250,7 @@
         "calypte-anna",
         "apis-mellifera",
         "halobacterium-salinarum",
+        "pyrococcus-furiosus",
         "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
         "escherichia-coli",
@@ -250,13 +267,14 @@
         810756,
         461645,
         33192,
+        1043510,
         98118,
         4646,
         756477,
         695761,
         753596
       ],
-      "count": 14
+      "count": 15
     },
     {
       "id": "hypoxia_tolerance",
@@ -303,10 +321,12 @@
         "riftia-pachyptila",
         "sapria-himalayana",
         "elysia-chlorotica",
+        "bugula-neritina",
         "exaiptasia-diaphana",
         "euprymna-scolopes",
         "aliivibrio-fischeri",
         "paulinella-chromatophora",
+        "toxoplasma-gondii",
         "medicago-truncatula",
         "azolla-filiculoides",
         "salpingoeca-rosetta"
@@ -315,15 +335,17 @@
         954033,
         1053599,
         388568,
+        100737,
         135923,
         528814,
         79581,
         247676,
+        252145,
         1060499,
         58528,
         1002450
       ],
-      "count": 10
+      "count": 12
     },
     {
       "id": "terrestrialization",
@@ -360,6 +382,7 @@
       "species_slugs": [
         "amanita-phalloides",
         "phyllobates-terribilis",
+        "bugula-neritina",
         "streptomyces-coelicolor",
         "bacillus-subtilis",
         "aspergillus-nidulans",
@@ -369,13 +392,14 @@
       "species_otts": [
         545199,
         451900,
+        100737,
         102276,
         1084928,
         117339,
         799880,
         160850
       ],
-      "count": 7
+      "count": 8
     },
     {
       "id": "sensory_extreme",
@@ -389,6 +413,7 @@
         "octopus-bimaculoides",
         "dionaea-muscipula",
         "limulus-polyphemus",
+        "aplysia-californica",
         "halobacterium-salinarum",
         "phycomyces-blakesleeanus",
         "chlamydomonas-reinhardtii",
@@ -402,13 +427,14 @@
         609510,
         14971,
         511973,
+        51009,
         33192,
         735973,
         33153,
         391120,
         422679
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "appendage_innovation",
@@ -497,8 +523,8 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 72,
-    "emerging_model": 15,
+    "classic_solved": 80,
+    "emerging_model": 18,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"

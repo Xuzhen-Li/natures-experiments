@@ -51,6 +51,21 @@
           "species_id": "plasmodium-falciparum",
           "contribution_zh": "许多核编码蛋白被送往顶质体。本页没有单独核对顶质体的起源路径。",
           "status": "partial"
+        },
+        {
+          "species_id": "toxoplasma-gondii",
+          "contribution_zh": "35 kb 环状 DNA 位于四周膜细胞器中。系统发育分析支持顶复门通过二次内共生获得质体，来源很可能是绿藻。",
+          "status": "clear"
+        },
+        {
+          "species_id": "giardia-intestinalis",
+          "contribution_zh": "含有双层膜的线粒体小体，功能是铁硫蛋白成熟。它不是原始地没有线粒体。",
+          "status": "clear"
+        },
+        {
+          "species_id": "entamoeba-histolytica",
+          "contribution_zh": "基因组显示大多数线粒体代谢通路被缩减或消除。残余细胞器还执行哪些功能，本页没有逐项收束。",
+          "status": "partial"
         }
       ]
     },
@@ -102,6 +117,16 @@
         {
           "species_id": "physarum-polycephalum",
           "contribution_zh": "原质团是一个多核的巨大细胞，生活史还包括变形虫和鞭毛细胞。它展示单个细胞内部的集体行为，不能写成已经形成了典型的多细胞个体。",
+          "status": "partial"
+        },
+        {
+          "species_id": "botrylloides-leachii",
+          "contribution_zh": "群体由个员组成，个员通过共用血管网络相连。合作怎样在个员之间维持，本页没有写成已经解决。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bugula-neritina",
+          "contribution_zh": "群体苔藓动物，摄食个员排列成两列。群体中个员怎样分工，本页没有展开。",
           "status": "partial"
         }
       ]
@@ -267,6 +292,11 @@
           "species_id": "sulfolobus-acidocaldarius",
           "contribution_zh": "它在约 80 °C、pH 2 的环境中生长，基因组缺少活跃移动元件。本页没有直接给出 DNA 修复实验。",
           "status": "partial"
+        },
+        {
+          "species_id": "pyrococcus-furiosus",
+          "contribution_zh": "超嗜热古菌。本页引用的是基因组可塑性比较，没有专门的 DNA 修复实验。",
+          "status": "pending"
         }
       ]
     },
@@ -313,6 +343,16 @@
         {
           "species_id": "hydractinia-symbiolongicarpus",
           "contribution_zh": "群体刺胞动物，成体具有多能干细胞 i-cell。2020 年综述把 Hydractinia 的再生能力列为它成为新兴模型的原因之一。综述以属为单位，对本种的适用范围仍待核对。",
+          "status": "partial"
+        },
+        {
+          "species_id": "apostichopus-japonicus",
+          "contribution_zh": "排脏后可以再生肠道。2026 年研究显示，干扰 AjTEAD1 会抑制肠道再生，并减弱细胞增殖。",
+          "status": "partial"
+        },
+        {
+          "species_id": "botrylloides-leachii",
+          "contribution_zh": "去掉群体中全部成体后，功能完整的成体可以从共用血管系统形成，大约需要 10 天。启动新个员的细胞来源仍未收束。",
           "status": "partial"
         }
       ]
@@ -463,6 +503,11 @@
           "species_id": "oryza-sativa",
           "contribution_zh": "禾本科模式植物。过表达 miR172 会使小穗失去确定性，并造成花器官异常。",
           "status": "partial"
+        },
+        {
+          "species_id": "crassostrea-gigas",
+          "contribution_zh": "贝壳形成比当时的理解更复杂，有细胞及其外泌体的广泛参与。",
+          "status": "partial"
         }
       ]
     },
@@ -514,6 +559,11 @@
         {
           "species_id": "nothobranchius-furzeri",
           "contribution_zh": "可在实验室繁殖的寿命最短的脊椎动物。野生来源品系的实验室中位寿命为 20 到 23 周。短寿命由哪些遗传变化造成，本页没有写成已经解决。",
+          "status": "partial"
+        },
+        {
+          "species_id": "schizosaccharomyces-pombe",
+          "contribution_zh": "缺失 Atp12 会缩短裂殖酵母的时序寿命，并伴随线粒体碎片化。",
           "status": "partial"
         }
       ]
@@ -572,6 +622,16 @@
           "species_id": "azolla-filiculoides",
           "contribution_zh": "水生蕨类，茎尖含有共生蓝细菌 Nostoc azollae。参考组装只有 4,794,733 bp，是否代表完整核基因组仍待确认。",
           "status": "partial"
+        },
+        {
+          "species_id": "toxoplasma-gondii",
+          "contribution_zh": "顶质体被认为来自二次内共生。APP1 参与顶质体在分裂时的分配。",
+          "status": "partial"
+        },
+        {
+          "species_id": "bugula-neritina",
+          "contribution_zh": "共生细菌 Candidatus Endobugula sertula 合成苔藓虫素，使幼虫不易被捕食者取食。",
+          "status": "clear"
         }
       ]
     },
@@ -634,6 +694,11 @@
           "species_id": "physarum-polycephalum",
           "contribution_zh": "没有神经系统的原质团能够运动。它怎样整合环境信息，本页引用的基因组论文没有给出完整答案。",
           "status": "open"
+        },
+        {
+          "species_id": "aplysia-californica",
+          "contribution_zh": "学习与记忆的细胞和分子研究模型。长期敏感化后 1 天内有广泛转录变化，一周之内几乎所有转录变化回到基线。",
+          "status": "partial"
         }
       ]
     },
@@ -736,6 +801,16 @@
           "species_id": "oryza-sativa",
           "contribution_zh": "基于图谱的完成质量序列覆盖 389 Mb 基因组的 95%。另一篇 2005 年研究讨论了籼稻和粳稻基因组中的重复历史。",
           "status": "partial"
+        },
+        {
+          "species_id": "pinus-taeda",
+          "contribution_zh": "2014 年论文报道草稿基因组跨越 23.2 Gbp，重复序列估计占基因组的 82%。",
+          "status": "clear"
+        },
+        {
+          "species_id": "crassostrea-gigas",
+          "contribution_zh": "2012 年论文报道牡蛎基因组高度多态、重复序列丰富。这不是极端基因组大小的例子，只说明重复序列仍在塑造变异。",
+          "status": "partial"
         }
       ]
     },
@@ -793,6 +868,11 @@
           "species_id": "chara-braunii",
           "contribution_zh": "陆生植物从轮藻植物演化而来。布氏轮藻基因组与陆生植物的比较，找出了细胞壁、细胞分裂和激素等方面的共同特征。",
           "status": "partial"
+        },
+        {
+          "species_id": "pinus-taeda",
+          "contribution_zh": "松纲裸子植物。本页主要记录巨大基因组，没有单独讨论登陆过程。",
+          "status": "partial"
         }
       ]
     },
@@ -835,6 +915,11 @@
           "species_id": "bacillus-subtilis",
           "contribution_zh": "1997 年基因组论文指出，许多基因参与合成次生代谢物，其中包括抗生素。产生菌怎样不被自身抗生素伤害，该论文摘要没有展开。",
           "status": "partial"
+        },
+        {
+          "species_id": "bugula-neritina",
+          "contribution_zh": "苔藓虫素由共生细菌合成，而不是由宿主单独合成。",
+          "status": "clear"
         }
       ]
     }
@@ -1166,6 +1251,45 @@
     "oryza-sativa": [
       "development-body-plan",
       "genome-size"
+    ],
+    "apostichopus-japonicus": [
+      "regeneration"
+    ],
+    "botrylloides-leachii": [
+      "regeneration",
+      "multicellularity"
+    ],
+    "bugula-neritina": [
+      "multicellularity",
+      "symbiosis",
+      "secondary-metabolism"
+    ],
+    "toxoplasma-gondii": [
+      "eukaryote-organelles",
+      "symbiosis"
+    ],
+    "giardia-intestinalis": [
+      "eukaryote-organelles"
+    ],
+    "entamoeba-histolytica": [
+      "eukaryote-organelles"
+    ],
+    "pinus-taeda": [
+      "genome-size",
+      "land-transition"
+    ],
+    "crassostrea-gigas": [
+      "genome-size",
+      "development-body-plan"
+    ],
+    "aplysia-californica": [
+      "sensory-behaviour"
+    ],
+    "schizosaccharomyces-pombe": [
+      "ageing"
+    ],
+    "pyrococcus-furiosus": [
+      "dna-repair-extremes"
     ]
   }
 }
