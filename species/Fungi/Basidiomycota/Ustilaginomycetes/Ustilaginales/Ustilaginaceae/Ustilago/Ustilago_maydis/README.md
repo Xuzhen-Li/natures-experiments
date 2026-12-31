@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊共生`
 **大生物学问题**：[两个物种怎样合成一套代谢，甚至合成一个细胞器](../../../../../../../questions.md#symbiosis)
 
-> 玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。
+> 玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -41,7 +41,7 @@
 
 Kämper 等（2006）报道的基因组组装为 2050 万碱基，预测有 6902 个蛋白质编码基因。该基因组缺少一些强致病真菌所具有的特征，例如成套的细胞壁降解酶，却含有 12 个编码小型分泌蛋白的基因簇。[S1]
 
-这些基因簇中的大多数基因在受感染组织中共同被诱导。删除单个基因簇改变了五种情况下的毒力，结果从不出现症状到毒力增强不等。[S1]
+这些基因簇中的大多数基因在受感染组织中共同被诱导。逐个删除这些基因簇时，删除其中五个会影响毒力：有的使植物不再出现症状，有的反而增强了毒力。[S1]
 
 Depotter 等（2020）把该种的候选效应因子与近缘种 *Sporisorium reilianum* 比较。保守的效应因子多在侵染前和侵入阶段达到表达高峰，分化较大的效应因子则多在真菌进入宿主并增殖时表达。后者在不同玉米黑粉菌菌株之间也有更多氨基酸变异。[S2]
 
@@ -49,7 +49,7 @@ Depotter 等（2020）把该种的候选效应因子与近缘种 *Sporisorium re
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。
+OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000328475.2`，记录名为 Mycos
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8092646/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000328475.2`，记录名为 Mycos
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 5270 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5270/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5270/dataset_report) | 来源 | GCF_000328475.2，19,664,356 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 8092646 [https://www.gbif.org/species/8092646](https://www.gbif.org/species/8092646) | 来源 | OTT 285447；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q1430040: Ustilago maydis [https://www.wikidata.org/wiki/Q1430040](https://www.wikidata.org/wiki/Q1430040) | 来源 | 中文名玉米黑粉菌 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5270/4932](https://timetree.org/pairwise/5270/4932) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5270/4932](https://timetree.org/pairwise/5270/4932) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -149,15 +149,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_000328475.2`，记录名为 Mycos
   "oz_ott": 285447,
   "oz_name": "Ustilago maydis",
   "oz_note": "OneZoom 节点 OTT 285447（ozid -564909）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "玉米植株",
   "hook_title": "玉米的活体营养病原真菌；分泌蛋白决定侵染结果",
-  "documentary_story": "玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+  "documentary_story": "玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -321,10 +321,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_000328475.2`，记录名为 Mycos
       "tier": 1,
       "citation": "Wikidata Q1430040: Ustilago maydis",
       "url": "https://www.wikidata.org/wiki/Q1430040"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/5270/4932"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8092646/iucnRedListCategory）。"
   ]
 }

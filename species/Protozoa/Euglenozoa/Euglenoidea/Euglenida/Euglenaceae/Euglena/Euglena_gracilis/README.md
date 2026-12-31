@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组扩增` · `特殊共生`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
-> 细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。
+> 细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -43,13 +43,13 @@ Ebenezer 等分析了 Z1 株系的转录组和部分基因组，当时估计核�
 
 作者在其核基因组中发现了来自多个光合谱系的贡献，认为这支持质体获得过程中存在多个来源的观点。[S1]
 
-Chen 等（2024）报道了 2.37 Gb 的染色体级组装，约 99.83% 的序列定位到 46 条染色体，重复元件占 58.84%。这两篇论文给出的基因组大小相差很大，本页核对的摘要没有说明原因，因此这里分别保留两组数字。[S2]
+Chen 等（2024）报道了 2.37 Gb 的染色体级组装，约 99.83% 的序列定位到 46 条染色体，重复元件占 58.84%。这两篇论文给出的基因组大小相差很大。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。
+OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_039621445.1`，记录名为 Eugle
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7465722/iucnRedListCategory）。
 
 ---
@@ -110,7 +110,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_039621445.1`，记录名为 Eugle
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 3039 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3039/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3039/dataset_report) | 来源 | GCA_039621445.1，2,374,839,547 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 7465722 [https://www.gbif.org/species/7465722](https://www.gbif.org/species/7465722) | 来源 | OTT 1073327；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q309852: Euglena gracilis [https://www.wikidata.org/wiki/Q309852](https://www.wikidata.org/wiki/Q309852) | 来源 | 中文名细小裸藻 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3039/5691](https://timetree.org/pairwise/3039/5691) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/3039/5691](https://timetree.org/pairwise/3039/5691) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -147,15 +147,15 @@ NCBI Datasets 记录的参考基因组为 `GCA_039621445.1`，记录名为 Eugle
   "oz_ott": 1073327,
   "oz_name": "Euglena gracilis",
   "oz_note": "OneZoom 节点 OTT 1073327（ozid -62741）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "淡水",
   "hook_title": "淡水单细胞眼虫；能进行光合作用，代谢方式灵活",
-  "documentary_story": "细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+  "documentary_story": "细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -320,10 +320,16 @@ NCBI Datasets 记录的参考基因组为 `GCA_039621445.1`，记录名为 Eugle
       "tier": 1,
       "citation": "Wikidata Q309852: Euglena gracilis",
       "url": "https://www.wikidata.org/wiki/Q309852"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/3039/5691"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7465722/iucnRedListCategory）。"
   ]
 }

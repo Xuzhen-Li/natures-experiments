@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组缩小 / 丢失`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
-> Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。
+> Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -21,9 +21,9 @@
 > **分类路径**：`Protozoa > Microsporidia > Microsporea > Dissociodihaplophasida > Nosematidae > Nosema > Encephalitozoon cuniculi`（OneZoom 节点 OTT `537032`）。GBIF Backbone 将本种记为 SYNONYM，路径为 Protozoa / Microsporidia / Microsporea / Dissociodihaplophasida / Nosematidae。GBIF 的接受名为 [Nosema cuniculi](https://www.gbif.org/species/8165922)，其路径中的属为 Nosema。本页目录按 GBIF 归档，物种名沿用所引文献和 OneZoom 使用的 Encephalitozoon cuniculi。NCBI 将微孢子虫归入真菌界 Fungi，科为 Unikaryonidae，属为 Encephalitozoon。[S5]本页标题使用拉丁学名，未另列中文名。
 
 <p align="center">
-  <img src="../../../../../../../../figures/verified_20270101_wave12/PMC10618108.jpg" alt="Encephalitozoon cuniculi 的线粒体小体" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave14b/PMC13850702_photo.webp" alt="Encephalitozoon cuniculi 及其他微孢子虫的荧光显微照片" width="100%" />
 </p>
-<p align="center"><sub>Double-membraned hsp70-positive structures in E. cuniculi have a dumbbell shape in 3D and associate with the spindle pole body. Hacker C, et al. (2024). Biogenesis, inheritance, and 3D ultrastructure of the microsporidian mitosome. Life science alliance, Fig. 1. doi:10.26508/lsa.202201635 (PMC10618108). Licence: CC BY 4.0; reproduced unchanged.</sub></p>
+<p align="center"><sub>感染 RK-13 细胞的微孢子虫荧光显微照片；第二行为 Encephalitozoon cuniculi，其他行是对照或其他种类。Bin Saleh M, et al. (2026). Expanded evaluation of a commercial immunofluorescence kit for detecting microsporidia in vitro. Access microbiology, Fig. 1. doi:10.1099/acmi.0.001240.v4 (PMC13850702). Licence: CC BY 4.0; reproduced unchanged. [S6]</sub></p>
 
 ## 已核验配图
 
@@ -98,7 +98,6 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encep
 
 - TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。
-- 本页检查的 Wikimedia Commons 文件主要展示受感染家兔的症状，未作为主图。上方主图和卡片使用显示该微孢子虫本身的已核验论文配图。
 
 ---
 
@@ -111,10 +110,11 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encep
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6035 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6035/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6035/dataset_report) | 来源 | GCF_000091225.2，2,497,519 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 7348798 [https://www.gbif.org/species/7348798](https://www.gbif.org/species/7348798) | 来源 | OTT 537032；GBIF SYNONYM |
 | `S5` | `1` | NCBI Taxonomy: Encephalitozoon cuniculi, TaxID 6035 [https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6035](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6035) | 来源 | NCBI 将微孢子虫置于真菌界 |
+| `S6` | `1` | Bin Saleh M, et al. (2026). Expanded evaluation of a commercial immunofluorescence kit for detecting microsporidia in vitro. Access microbiology. [https://doi.org/10.1099/acmi.0.001240.v4](https://doi.org/10.1099/acmi.0.001240.v4) | 来源 | 主图来源 |
 
 ### 图片版权与署名
 
-- 主图：[https://pmc.ncbi.nlm.nih.gov/articles/PMC10618108/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10618108/)。Double-membraned hsp70-positive structures in E. cuniculi have a dumbbell shape in 3D and associate with the spindle pole body. Hacker C, et al. (2024). Biogenesis, inheritance, and 3D ultrastructure of the microsporidian mitosome. Life science alliance, Fig. 1. doi:10.26508/lsa.202201635 (PMC10618108). Licence: CC BY 4.0; reproduced unchanged.
+- 主图：[PMC13850702 Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13850702/)。感染 RK-13 细胞的微孢子虫荧光显微照片；第二行为 Encephalitozoon cuniculi，其他行是对照或其他种类。Bin Saleh M, et al. (2026). Expanded evaluation of a commercial immunofluorescence kit for detecting microsporidia in vitro. Access microbiology, Fig. 1. doi:10.1099/acmi.0.001240.v4 (PMC13850702). Licence: CC BY 4.0; reproduced unchanged.
 
 ---
 
@@ -156,7 +156,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encep
   ],
   "habitat_biome": "动物细胞内",
   "hook_title": "专性胞内寄生的微孢子虫；基因组紧凑，保留线粒体小体",
-  "documentary_story": "Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。",
+  "documentary_story": "Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。[S1][S2]",
   "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `537032`），叶节点不带年代。[S4] TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
   "life_history": {
     "lifespan": {
@@ -322,12 +322,17 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encep
       "tier": 1,
       "citation": "NCBI Taxonomy: Encephalitozoon cuniculi, TaxID 6035",
       "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6035"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Bin Saleh M, et al. (2026). Expanded evaluation of a commercial immunofluorescence kit for detecting microsporidia in vitro. Access microbiology.",
+      "url": "https://doi.org/10.1099/acmi.0.001240.v4"
     }
   ],
   "pending_notes": [
     "TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
-    "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。",
-    "本页检查的 Wikimedia Commons 文件主要展示受感染家兔的症状，未作为主图。上方主图和卡片使用显示该微孢子虫本身的已核验论文配图。"
+    "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。"
   ]
 }
 ```

@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。
+> Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Luo 等（2018）报道了该种和帚虫 *Phoronis australis* 的基因组草�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。
+OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCA_002633025.1`，记录名为 Notos
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2508351/iucnRedListCategory）。
 
 ---
@@ -149,14 +149,14 @@ NCBI Datasets 记录的参考基因组为 `GCA_002633025.1`，记录名为 Notos
   "oz_name": "Notospermus geniculatus",
   "oz_note": "OneZoom 节点 OTT 317572（ozid -941017）。",
   "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "海洋",
   "hook_title": "纽形动物；基因组显示毒素相关基因的谱系扩张",
-  "documentary_story": "Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+  "documentary_story": "Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -312,10 +312,16 @@ NCBI Datasets 记录的参考基因组为 `GCA_002633025.1`，记录名为 Notos
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2508351",
       "url": "https://www.gbif.org/species/2508351"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/416868/29159"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2508351/iucnRedListCategory）。"
   ]
 }

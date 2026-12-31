@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊共生` · `极端感官或生物电`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
-> 多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。
+> 多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,7 +39,7 @@
 
 多形拟杆菌（*Bacteroides thetaiotaomicron*）是革兰氏阴性厌氧菌，是人类正常远端肠道菌群中的优势成员之一。Xu 等（2003）测定了它的完整基因组，其蛋白质组包含 4779 个成员。[S1]
 
-这些蛋白质中有一套获取和水解膳食多糖的装置，以及相应的环境感知系统，包括多种细胞外功能 sigma 因子、单组分和双组分信号转导系统。[S1]
+其中一些蛋白质负责获取和分解膳食多糖；另一些蛋白质负责感知环境，包括多种细胞外功能 sigma 因子、单组分和双组分信号转导系统。[S1]
 
 肠道细菌能把人体不能消化的植物细胞壁多糖转化为可吸收的短链脂肪酸。Martens 等（2011）比较了多形拟杆菌和近缘的 *Bacteroides ovatus*。两者都能利用几乎所有主要的植物和宿主聚糖，包括结构复杂的鼠李糖半乳糖醛酸聚糖 II。[S2]
 
@@ -51,7 +51,7 @@
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。
+OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]
 
 ---
 
@@ -90,7 +90,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
 
 ### 2. 已阐明的核心分子机制
 
-复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]
+多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
@@ -98,7 +98,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228377/iucnRedListCategory）。
 
 ---
@@ -112,7 +112,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 818 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/818/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/818/dataset_report) | 来源 | GCF_014131755.1，6,304,193 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 3228377 [https://www.gbif.org/species/3228377](https://www.gbif.org/species/3228377) | 来源 | OTT 41294；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q798597: Bacteroides thetaiotaomicron [https://www.wikidata.org/wiki/Q798597](https://www.wikidata.org/wiki/Q798597) | 来源 | 中文名多形拟杆菌 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/818/562](https://timetree.org/pairwise/818/562) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/818/562](https://timetree.org/pairwise/818/562) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -149,15 +149,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
   "oz_ott": 41294,
   "oz_name": "Bacteroides thetaiotaomicron",
   "oz_note": "OneZoom 节点 OTT 41294（ozid -36383）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "人类远端肠道",
   "hook_title": "人类肠道共生细菌；识别并降解复杂多糖",
-  "documentary_story": "多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+  "documentary_story": "多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。[S1][S2]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -182,7 +182,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
       "trait_id": "bacteroides-thetaiotaomicron-trait",
       "name_zh": "人类肠道共生细菌；识别并降解复杂多糖",
       "name_en": "Bacteroides thetaiotaomicron",
-      "description_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+      "description_zh": "多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]",
       "value": null,
       "unit": null,
       "quant_status": "described",
@@ -195,7 +195,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
   ],
   "anatomy_physiology": {
     "anatomy_zh": "革兰氏阴性厌氧菌，依靠膜蛋白复合物获取和分解多糖。[S1][S2]",
-    "physiology_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+    "physiology_zh": "多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]",
     "cost_zh": "本页未核对具体代价。[待确认]",
     "sources": [
       "S1"
@@ -271,7 +271,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
         "Sus",
         "PUL"
       ],
-      "summary_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+      "summary_zh": "多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]",
       "evidence_type": "published study",
       "doi_or_url": "https://doi.org/10.1126/science.1080029",
       "source_id": "S1",
@@ -325,10 +325,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_014131755.1`，记录名为 Bacte
       "tier": 1,
       "citation": "Wikidata Q798597: Bacteroides thetaiotaomicron",
       "url": "https://www.wikidata.org/wiki/Q798597"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/818/562"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228377/iucnRedListCategory）。"
   ]
 }

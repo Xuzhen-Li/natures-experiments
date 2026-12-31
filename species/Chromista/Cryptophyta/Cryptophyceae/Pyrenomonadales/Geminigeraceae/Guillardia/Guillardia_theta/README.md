@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊共生` · `基因组缩小 / 丢失`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
-> Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。
+> Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -49,7 +49,7 @@ Cheregi 等（2015）发现，对数生长期的 *G. theta* 会通过类似状�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。
+OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guill
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3202534/iucnRedListCategory）。
 
 ---
@@ -147,14 +147,14 @@ NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guill
   "oz_name": "Guillardia theta",
   "oz_note": "OneZoom 节点 OTT 5247740（ozid -112542）。",
   "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "水生环境",
   "hook_title": "隐藻；保留内共生体缩小的细胞核",
-  "documentary_story": "Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+  "documentary_story": "Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。[S1]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -313,10 +313,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guill
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 3202534",
       "url": "https://www.gbif.org/species/3202534"
+    },
+    {
+      "id": "S5",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/55529/45157"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]",
     "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3202534/iucnRedListCategory）。"
   ]
 }

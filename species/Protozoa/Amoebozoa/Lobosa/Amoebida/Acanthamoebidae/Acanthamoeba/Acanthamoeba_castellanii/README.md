@@ -6,7 +6,7 @@
 **遗传学问题标签**：`休眠 / 滞育` · `极端感官或生物电`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
-> Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。
+> Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。[S1][S5]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,7 +39,7 @@
 
 *Acanthamoeba castellanii* 分布于土壤以及河流、湖泊等多种水环境，也会出现在饮用水和游泳池中。有些棘阿米巴可引起眼部和脑部感染。[S5]
 
-Clarke 等（2013）分析了它的基因组，这是当时首次分析独居、自由生活的阿米巴生物全基因组组装。该基因组编码 15,455 个基因，其中相当一部分被预测来自跨界水平基因转移。多数水平转移候选基因已经获得内含子，并纳入了原有的转录调控程序。[S1]
+Clarke 等（2013）分析了它的基因组，这是当时首次分析一种独居、自由生活的阿米巴的全基因组。该基因组编码 15,455 个基因，其中相当一部分被预测来自跨界水平基因转移。多数水平转移候选基因已经获得内含子，并纳入了原有的转录调控程序。[S1]
 
 它具有完整的酪氨酸激酶信号系统，预测的细胞外受体多样性与兼性多细胞的网柄菌相近。它也是许多细菌和病毒的环境宿主，基因组中有多种预测的模式识别受体。[S1]
 
@@ -49,7 +49,7 @@ Clarke 等（2013）分析了它的基因组，这是当时首次分析独居、
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。
+OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]
 
 ---
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000313135.1`，记录名为 Acant
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425243/iucnRedListCategory）。
 - 本页主图和卡片使用已核验的开放获取论文显微照片。[S5]
 
@@ -111,7 +111,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000313135.1`，记录名为 Acant
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 5755 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5755/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5755/dataset_report) | 来源 | GCF_000313135.1，42,019,824 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5425243 [https://www.gbif.org/species/5425243](https://www.gbif.org/species/5425243) | 来源 | OTT 120245；GBIF ACCEPTED |
 | `S5` | `1` | Choaji M, Samba-Louaka A, Fechtali-Moute Z, Aucher W, Pomel S (2025). Encystment and Excystment Processes in Acanthamoeba castellanii: An Emphasis on Cellulose Involvement. Pathogens (Basel, Switzerland). [https://doi.org/10.3390/pathogens14030268](https://doi.org/10.3390/pathogens14030268) | 来源 | 补充研究 |
-| `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5755/44689](https://timetree.org/pairwise/5755/44689) | 来源 | 谱系分化估计 |
+| `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/5755/44689](https://timetree.org/pairwise/5755/44689) | 来源 | 谱系分化估计 |
 
 ### 图片版权与署名
 
@@ -148,15 +148,15 @@ NCBI Datasets 记录的参考基因组为 `GCF_000313135.1`，记录名为 Acant
   "oz_ott": 120245,
   "oz_name": "Acanthamoeba castellanii",
   "oz_note": "OneZoom 节点 OTT 120245（ozid -543526）。",
-  "origin_source": "S5",
-  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+  "origin_source": "S6",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]",
   "earth_periods": [
     "quaternary"
   ],
   "habitat_biome": "土壤、自然水体及人工水环境",
   "hook_title": "自由生活的单细胞阿米巴；可形成休眠包囊",
-  "documentary_story": "Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。",
-  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+  "documentary_story": "Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。[S1][S5]",
+  "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]",
   "life_history": {
     "lifespan": {
       "status": "pending",
@@ -321,10 +321,16 @@ NCBI Datasets 记录的参考基因组为 `GCF_000313135.1`，记录名为 Acant
       "tier": 1,
       "citation": "Choaji M, Samba-Louaka A, Fechtali-Moute Z, Aucher W, Pomel S (2025). Encystment and Excystment Processes in Acanthamoeba castellanii: An Emphasis on Cellulose Involvement. Pathogens (Basel, Switzerland).",
       "url": "https://doi.org/10.3390/pathogens14030268"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+      "url": "https://timetree.org/pairwise/5755/44689"
     }
   ],
   "pending_notes": [
-    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]",
     "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425243/iucnRedListCategory）。",
     "本页主图和卡片使用已核验的开放获取论文显微照片。[S5]"
   ]

@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:27:35Z",
+  "generated_at": "2026-12-31T21:29:32Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 138,
   "species": [
@@ -14370,7 +14370,7 @@
       "origin_ma": null,
       "origin_kind": null,
       "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]",
       "earth_periods": [
         "quaternary"
       ],
@@ -14381,8 +14381,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "多足类蜈蚣；独立于昆虫适应陆地生活",
-      "documentary_story": "Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+      "documentary_story": "Strigamia maritima 是一种生活在土壤中的蜈蚣。2014 年发表的基因组是当时第一个多足类基因组，显示其基因组成和排列较为保守。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `274999`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -14407,7 +14407,7 @@
           "trait_id": "strigamia-maritima-trait",
           "name_zh": "多足类蜈蚣；独立于昆虫适应陆地生活",
           "name_en": "Strigamia maritima",
-          "description_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+          "description_zh": "这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]",
           "value": null,
           "unit": null,
           "quant_status": "described",
@@ -14419,7 +14419,7 @@
       ],
       "anatomy_physiology": {
         "anatomy_zh": "身体分节，具有许多带足的体节；没有视觉。[S1]",
-        "physiology_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+        "physiology_zh": "这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
           "S1"
@@ -14497,7 +14497,7 @@
             "eve1",
             "Delta"
           ],
-          "summary_zh": "多足类以不同于昆虫的基因组合适应陆地生活，例如使用其他受体家族进行嗅觉感知。[S1]",
+          "summary_zh": "这种蜈蚣可能使用其他受体家族在空气中辨别气味。[S1]",
           "evidence_type": "published study",
           "doi_or_url": "https://doi.org/10.1371/journal.pbio.1002005",
           "source_id": "S1",
@@ -14543,10 +14543,16 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2232987",
           "url": "https://www.gbif.org/species/2232987"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/126957/7227"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Strigamia maritima 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 552 MYA，区间 534.1 - 570.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/126957/7227）。[S5]",
         "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2232987/iucnRedListCategory）。"
       ],
       "source_file": "species/Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md",
@@ -15002,8 +15008,8 @@
       "oz_note": "OneZoom 节点 OTT 1027439（ozid -941986）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -15014,8 +15020,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "腕足动物；具有磷酸钙外壳和触手冠",
-      "documentary_story": "鸭嘴海豆芽是腕足动物，外壳由磷酸钙构成。2015 年的基因组研究认为，它的磷酸盐生物矿化独立于脊椎动物硬组织起源。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1027439`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。",
+      "documentary_story": "鸭嘴海豆芽是腕足动物，外壳由磷酸钙构成。2015 年的基因组研究认为，它的磷酸盐生物矿化独立于脊椎动物硬组织起源。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1027439`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -15178,10 +15184,16 @@
           "tier": 1,
           "citation": "Wikidata Q13919752: Lingula anatina",
           "url": "https://www.wikidata.org/wiki/Q13919752"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/7574/29159"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Lingula anatina 与 Crassostrea gigas 的最近共同祖先中位分化时间为 583 MYA，区间 552.0 - 613.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7574/29159）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5183826/iucnRedListCategory）。"
       ],
       "source_file": "species/Animalia/Brachiopoda/Lingulata/Lingulida/Lingulidae/Lingula/Lingula_anatina/README.md",
@@ -17322,8 +17334,8 @@
       "oz_note": "OneZoom 节点 OTT 404481（ozid -815824）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -17334,8 +17346,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "钵水母；季节性温度变化诱导水螅体转变为水母",
-      "documentary_story": "海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+      "documentary_story": "海月水母是一种钵水母，生活周期在固着生活的水螅体和漂浮生活的水母体之间交替。2014 年的研究发现了调控这一转变的分子机制。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `404481`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -17501,10 +17513,16 @@
           "tier": 1,
           "citation": "Wikidata Q26864: Aurelia aurita",
           "url": "https://www.wikidata.org/wiki/Q26864"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/6145/45351"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aurelia aurita 与 Nematostella vectensis 的最近共同祖先中位分化时间为 569 MYA，区间 541.9 - 596.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6145/45351）。[S6]",
         "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2264442/iucnRedListCategory）。"
       ],
       "source_file": "species/Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md",
@@ -18419,8 +18437,8 @@
       "oz_note": "OneZoom 节点 OTT 570370（ozid -829045）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -18431,8 +18449,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "半索动物门的橡子虫；用于研究后口动物起源和胚胎体轴",
-      "documentary_story": "Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+      "documentary_story": "Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -18468,7 +18486,7 @@
         }
       ],
       "anatomy_physiology": {
-        "anatomy_zh": "海洋橡子虫。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]",
+        "anatomy_zh": "海洋橡子虫，属于半索动物。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]",
         "physiology_zh": "早期胚胎中的经典 Wnt 信号抑制前端命运，并促进中轴外胚层命运。[S2]",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
@@ -18483,12 +18501,12 @@
           "status": "measured",
           "value": 895420700,
           "unit": "bp",
-          "note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]",
           "source_id": "S3"
         },
         "chromosome_number": 22,
         "ploidy": "[待确认]",
-        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的草图基因组。[S1]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]",
         "goat_url": null,
         "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10224/dataset_report",
         "sources": [
@@ -18599,10 +18617,16 @@
           "tier": 1,
           "citation": "WoRMS: Saccoglossus kowalevskii (Agassiz, 1873), AphiaID 137600",
           "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137600"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/10224/7668"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2254481/iucnRedListCategory）。"
       ],
       "source_file": "species/Animalia/Hemichordata/Enteropneusta/Enteropneusta_incertae_sedis/Harrimaniidae/Saccoglossus/Saccoglossus_kowalevskii/README.md",
@@ -18846,8 +18870,8 @@
       "oz_note": "OneZoom 节点 OTT 1023549（ozid -983383）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -18858,8 +18882,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "寿命可超过 400 年的海洋双壳类；耐受低氧",
-      "documentary_story": "北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+      "documentary_story": "北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -19029,10 +19053,16 @@
           "tier": 1,
           "citation": "Wikidata Q856177: Arctica islandica",
           "url": "https://www.wikidata.org/wiki/Q856177"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/59239/29159"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]",
         "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5189341/iucnRedListCategory）。"
       ],
       "source_file": "species/Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md",
@@ -19950,7 +19980,7 @@
       "origin_ma": null,
       "origin_kind": null,
       "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]",
       "earth_periods": [
         "quaternary"
       ],
@@ -19961,8 +19991,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "纽形动物；基因组显示毒素相关基因的谱系扩张",
-      "documentary_story": "Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+      "documentary_story": "Notospermus geniculatus 属于纽形动物门。2018 年的基因组研究以它和一种帚虫为代表，分析了冠轮动物的演化。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `317572`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -20119,10 +20149,16 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2508351",
           "url": "https://www.gbif.org/species/2508351"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/416868/29159"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Notospermus geniculatus 与 Crassostrea gigas 的最近共同祖先中位分化时间为 550 MYA，区间 505.3 - 593.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/416868/29159）。[S5]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2508351/iucnRedListCategory）。"
       ],
       "source_file": "species/Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md",
@@ -21661,8 +21697,8 @@
       "oz_note": "OneZoom 节点 OTT 44033（ozid -59995）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+      "origin_source": "S7",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]",
       "earth_periods": [
         "quaternary"
       ],
@@ -21673,8 +21709,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌",
-      "documentary_story": "詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+      "documentary_story": "詹氏甲烷球菌是生活在深海热液喷口的超嗜热产甲烷古菌，也是第一个完成全基因组测序的古菌。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `44033`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -21699,7 +21735,7 @@
           "trait_id": "methanocaldococcus-jannaschii-trait",
           "name_zh": "深海热液喷口的超嗜热产甲烷古菌；首个完成全基因组测序的古菌",
           "name_en": "Methanocaldococcus jannaschii",
-          "description_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+          "description_zh": "遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]",
           "value": null,
           "unit": null,
           "quant_status": "described",
@@ -21711,7 +21747,7 @@
       ],
       "anatomy_physiology": {
         "anatomy_zh": "来自深海热液喷口的超嗜热自养古菌，通过利用氢气产生甲烷获得能量。[S2]",
-        "physiology_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+        "physiology_zh": "遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
           "S1"
@@ -21785,7 +21821,7 @@
           "mechanism_id": "methanocaldococcus-jannaschii-solved",
           "title_zh": "深海热液喷口中的产甲烷古菌",
           "genes_or_pathways": [],
-          "summary_zh": "利用氢气产生甲烷来获得能量。遗传操作实验验证了依赖辅酶 F420 的亚硫酸盐还原酶与亚硫酸盐抗性有关。[S2]",
+          "summary_zh": "遗传操作实验表明，一种依赖辅酶 F420 的亚硫酸盐还原酶能帮助细胞抵抗亚硫酸盐。[S2]",
           "evidence_type": "published study",
           "doi_or_url": "https://doi.org/10.1126/science.273.5278.1058",
           "source_id": "S1",
@@ -21843,10 +21879,16 @@
           "tier": 1,
           "citation": "Wikidata Q6823580: Methanocaldococcus jannaschii",
           "url": "https://www.wikidata.org/wiki/Q6823580"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/2190/2261"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Methanocaldococcus jannaschii 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3035 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2190/2261）。[S7]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000159/iucnRedListCategory）。"
       ],
       "source_file": "species/Archaea/Methanobacteriota/Methanococci/Methanococcales/Methanocaldococcaceae/Methanocaldococcus/Methanocaldococcus_jannaschii/README.md",
@@ -22088,8 +22130,8 @@
       "oz_note": "OneZoom 节点 OTT 395935（ozid -59624）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -22100,8 +22142,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "超嗜热纳古菌；基因组极小，依赖另一种古菌生活",
-      "documentary_story": "骑行纳古菌是必须与另一种古菌 Ignicoccus 共同培养的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+      "documentary_story": "骑行纳古菌是寄生于另一种古菌 Ignicoccus 的超嗜热古菌。2003 年报道的基因组长 490,885 bp，缺少多种生物合成途径的基因。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -22270,10 +22312,16 @@
           "tier": 1,
           "citation": "Wikidata Q221936: Nanoarchaeum equitans",
           "url": "https://www.wikidata.org/wiki/Q221936"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/160232/2285"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10801319/iucnRedListCategory）。"
       ],
       "source_file": "species/Archaea/Nanoarchaeota/Nanoarchaeia/Nanoarchaeales/Nanoarchaeaceae/Nanoarchaeum/Nanoarchaeum_equitans/README.md",
@@ -22308,7 +22356,7 @@
       "origin_ma": null,
       "origin_kind": null,
       "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]",
       "earth_periods": [
         "quaternary"
       ],
@@ -22319,8 +22367,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "高温酸性环境中的古菌；细胞没有刚性细胞壁",
-      "documentary_story": "Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+      "documentary_story": "Thermoplasma acidophilum 是从自热煤矸石堆和硫质喷气孔地区分离到的古菌，在 59 °C、pH 2 的条件下生长良好。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -22481,10 +22529,16 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 1000089",
           "url": "https://www.gbif.org/species/1000089"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/2303/2261"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000089/iucnRedListCategory）。"
       ],
       "source_file": "species/Archaea/Thermoplasmatota/Thermoplasmata/Thermoplasmatales/Thermoplasmataceae/Thermoplasma/Thermoplasma_acidophilum/README.md",
@@ -22936,8 +22990,8 @@
       "oz_note": "OneZoom 节点 OTT 41294（ozid -36383）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -22948,8 +23002,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "人类肠道共生细菌；识别并降解复杂多糖",
-      "documentary_story": "多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+      "documentary_story": "多形拟杆菌是人类远端肠道中的常见共生细菌，能够识别和降解人体自身无法消化的多种多糖。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `41294`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -22974,7 +23028,7 @@
           "trait_id": "bacteroides-thetaiotaomicron-trait",
           "name_zh": "人类肠道共生细菌；识别并降解复杂多糖",
           "name_en": "Bacteroides thetaiotaomicron",
-          "description_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+          "description_zh": "多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]",
           "value": null,
           "unit": null,
           "quant_status": "described",
@@ -22987,7 +23041,7 @@
       ],
       "anatomy_physiology": {
         "anatomy_zh": "革兰氏阴性厌氧菌，依靠膜蛋白复合物获取和分解多糖。[S1][S2]",
-        "physiology_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+        "physiology_zh": "多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]",
         "cost_zh": "本页未核对具体代价。[待确认]",
         "sources": [
           "S1"
@@ -23064,7 +23118,7 @@
             "Sus",
             "PUL"
           ],
-          "summary_zh": "复杂寡糖与多糖利用位点相关的感知结构域结合，诱导相应且具有专一性的多糖降解系统。[S2]",
+          "summary_zh": "多糖利用位点相关的感知蛋白识别特定的复杂寡糖后，启动相应多糖的降解。[S2]",
           "evidence_type": "published study",
           "doi_or_url": "https://doi.org/10.1126/science.1080029",
           "source_id": "S1",
@@ -23118,10 +23172,16 @@
           "tier": 1,
           "citation": "Wikidata Q798597: Bacteroides thetaiotaomicron",
           "url": "https://www.wikidata.org/wiki/Q798597"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/818/562"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bacteroides thetaiotaomicron 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/818/562）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228377/iucnRedListCategory）。"
       ],
       "source_file": "species/Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md",
@@ -24779,8 +24839,8 @@
       "oz_note": "OneZoom 节点 OTT 1044370（ozid -2864）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -24791,8 +24851,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "高温厌氧发酵细菌；许多基因与古菌基因相似",
-      "documentary_story": "海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
+      "documentary_story": "海栖热袍菌是一种厌氧、发酵的嗜热细菌。1999 年的基因组研究在这种细菌中发现了大量与古菌相似的基因。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1044370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -24957,12 +25017,23 @@
           "tier": 1,
           "citation": "Wikidata Q7783261: Thermotoga maritima",
           "url": "https://www.wikidata.org/wiki/Q7783261"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/2336/562"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Sahonero-Canavesi DX, et al. (2022). Changes in the Distribution of Membrane Lipids during Growth of Thermotoga maritima at Different Temperatures: Indications for the Potential Mechanism of Biosynthesis of Ether-Bound Diabolic Acid (Membrane-Spanning) Lipids. Applied and environmental microbiology.",
+          "url": "https://doi.org/10.1128/aem.01763-21"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。",
-        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228949/iucnRedListCategory）。",
-        "本种实拍照片尚未找到可核实的文件。[待确认] 本页上方使用已核验的论文代谢模型图。"
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermotoga maritima 与 Escherichia coli 的最近共同祖先中位分化时间为 2739 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2336/562）。[S6]",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228949/iucnRedListCategory）。"
       ],
       "source_file": "species/Bacteria/Thermotogota/Thermotogae/Thermotogales/Thermotogaceae/Thermotoga/Thermotoga_maritima/README.md",
       "taxonomy_path": [
@@ -26005,7 +26076,7 @@
       "origin_ma": null,
       "origin_kind": null,
       "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]",
       "earth_periods": [
         "quaternary"
       ],
@@ -26016,8 +26087,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "隐藻；保留内共生体缩小的细胞核",
-      "documentary_story": "Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+      "documentary_story": "Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -26177,10 +26248,16 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 3202534",
           "url": "https://www.gbif.org/species/3202534"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/55529/45157"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]",
         "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3202534/iucnRedListCategory）。"
       ],
       "source_file": "species/Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md",
@@ -27306,8 +27383,8 @@
       "oz_note": "OneZoom 节点 OTT 775725（ozid -95210）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -27318,8 +27395,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "引起马铃薯晚疫病的卵菌；基因组富含重复序列",
-      "documentary_story": "致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+      "documentary_story": "致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -27485,10 +27562,16 @@
           "tier": 1,
           "citation": "Wikidata Q149072: Phytophthora infestans",
           "url": "https://www.wikidata.org/wiki/Q149072"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/4787/35128"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3203716/iucnRedListCategory）。"
       ],
       "source_file": "species/Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md",
@@ -28635,7 +28718,7 @@
         "Xuzhen Li"
       ],
       "hook_title": "引起小麦秆锈病的双核真菌；可通过核交换产生新谱系",
-      "documentary_story": "禾柄锈菌的小麦专化型引起小麦秆锈病。2019 年的基因组研究表明，Ug99 谱系可能通过双核真菌之间的体细胞杂交和核交换形成。",
+      "documentary_story": "禾柄锈菌的小麦专化型引起小麦秆锈病。2019 年的基因组研究表明，Ug99 谱系可能通过双核真菌之间的体细胞杂交和核交换形成。[S1]",
       "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `665704`），叶节点不带年代。[S4] TimeTree 查询 Puccinia graminis 与 Ustilago maydis 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
       "life_history": {
         "lifespan": {
@@ -28839,8 +28922,8 @@
       "oz_note": "OneZoom 节点 OTT 48333（ozid -566551）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -28851,8 +28934,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "有荚膜的担子菌酵母；异性和同性交配均可形成菌丝",
-      "documentary_story": "新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+      "documentary_story": "新型隐球菌是广泛存在于环境中的担子菌酵母，也是研究真菌致病性的模式生物。它既能进行异性交配，也能进行同性交配，两种过程都会使单细胞酵母转变为多细胞菌丝。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `48333`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -29021,10 +29104,16 @@
           "tier": 1,
           "citation": "Wikidata Q131924: Cryptococcus neoformans",
           "url": "https://www.wikidata.org/wiki/Q131924"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5207/5270"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cryptococcus neoformans 与 Ustilago maydis 的最近共同祖先中位分化时间为 465 MYA，区间 428.9 - 501.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5207/5270）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5237368/iucnRedListCategory）。"
       ],
       "source_file": "species/Fungi/Basidiomycota/Tremellomycetes/Tremellales/Cryptococcaceae/Cryptococcus/Cryptococcus_neoformans/README.md",
@@ -29060,8 +29149,8 @@
       "oz_note": "OneZoom 节点 OTT 285447（ozid -564909）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -29072,8 +29161,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "玉米的活体营养病原真菌；分泌蛋白决定侵染结果",
-      "documentary_story": "玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+      "documentary_story": "玉米黑粉菌依赖活的玉米组织繁殖和发育。2006 年的基因组研究找到了决定其致病性的分泌蛋白基因簇。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `285447`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -29238,10 +29327,16 @@
           "tier": 1,
           "citation": "Wikidata Q1430040: Ustilago maydis",
           "url": "https://www.wikidata.org/wiki/Q1430040"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5270/4932"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ustilago maydis 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 622 MYA，区间 577.8 - 666.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5270/4932）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8092646/iucnRedListCategory）。"
       ],
       "source_file": "species/Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md",
@@ -29276,7 +29371,7 @@
       "origin_ma": null,
       "origin_kind": null,
       "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]",
       "earth_periods": [
         "quaternary"
       ],
@@ -29287,8 +29382,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "土壤壶菌；游动孢子能游动，也能依靠肌动蛋白爬行",
-      "documentary_story": "Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+      "documentary_story": "Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -29445,10 +29540,16 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2627404",
           "url": "https://www.gbif.org/species/2627404"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/109760/4932"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2627404/iucnRedListCategory）。"
       ],
       "source_file": "species/Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md",
@@ -29482,8 +29583,8 @@
       "oz_note": "OneZoom 节点 OTT 403130（ozid -548490）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -29494,8 +29595,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "丛枝菌根真菌；多核菌丝，依赖植物宿主生活",
-      "documentary_story": "Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+      "documentary_story": "Rhizophagus irregularis 是与植物根系共生的丛枝菌根真菌。2013 年报道的单倍体基因组为 153 Mb，其低水平的多态性不支持它同时维持多套高度分化的基因组。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -29658,10 +29759,16 @@
           "tier": 1,
           "citation": "Keymer A, Pimprikar P, Wewer V, et al. (2017). Lipid transfer from plants to arbuscular mycorrhiza fungi. eLife.",
           "url": "https://doi.org/10.7554/elife.29107"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/588596/4837"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7764042/iucnRedListCategory）。"
       ],
       "source_file": "species/Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md",
@@ -31294,7 +31401,7 @@
       "origin_ma": null,
       "origin_kind": null,
       "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]",
       "earth_periods": [
         "quaternary"
       ],
@@ -31305,8 +31412,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "灰胞藻；质体保留肽聚糖层",
-      "documentary_story": "Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+      "documentary_story": "Cyanophora paradoxa 是一种灰胞藻。它的基因组为研究原始质体的起源以及早期光合真核生物的特征提供了证据。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -31463,10 +31570,16 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2687908",
           "url": "https://www.gbif.org/species/2687908"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/2762/3702"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687908/iucnRedListCategory）。"
       ],
       "source_file": "species/Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md",
@@ -34297,8 +34410,8 @@
       "oz_note": "OneZoom 节点 OTT 120245（ozid -543526）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -34309,8 +34422,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "自由生活的单细胞阿米巴；可形成休眠包囊",
-      "documentary_story": "Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+      "documentary_story": "Acanthamoeba castellanii 是分布在土壤和水中的自由生活阿米巴。它的基因组保留了复杂的信号系统和细胞通讯基因。[S1][S5]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `120245`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -34476,10 +34589,16 @@
           "tier": 1,
           "citation": "Choaji M, Samba-Louaka A, Fechtali-Moute Z, Aucher W, Pomel S (2025). Encystment and Excystment Processes in Acanthamoeba castellanii: An Emphasis on Cellulose Involvement. Pathogens (Basel, Switzerland).",
           "url": "https://doi.org/10.3390/pathogens14030268"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5755/44689"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Acanthamoeba castellanii 与 Dictyostelium discoideum 的最近共同祖先中位分化时间为 1206 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5755/44689）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5425243/iucnRedListCategory）。",
         "本页主图和卡片使用已核验的开放获取论文显微照片。[S5]"
       ],
@@ -35156,8 +35275,8 @@
       "oz_note": "OneZoom 节点 OTT 1073327（ozid -62741）。",
       "origin_ma": null,
       "origin_kind": null,
-      "origin_source": "S5",
-      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]",
       "earth_periods": [
         "quaternary"
       ],
@@ -35168,8 +35287,8 @@
         "Xuzhen Li"
       ],
       "hook_title": "淡水单细胞眼虫；能进行光合作用，代谢方式灵活",
-      "documentary_story": "细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。",
-      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+      "documentary_story": "细小裸藻是一种能进行光合作用的单细胞眼虫，代谢方式灵活。它的核基因组包含来自多个光合谱系的基因。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1073327`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]",
       "life_history": {
         "lifespan": {
           "status": "pending",
@@ -35335,10 +35454,16 @@
           "tier": 1,
           "citation": "Wikidata Q309852: Euglena gracilis",
           "url": "https://www.wikidata.org/wiki/Q309852"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/3039/5691"
         }
       ],
       "pending_notes": [
-        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。",
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Euglena gracilis 与 Trypanosoma brucei 的最近共同祖先中位分化时间为 1176 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3039/5691）。[S6]",
         "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7465722/iucnRedListCategory）。"
       ],
       "source_file": "species/Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md",
@@ -35803,7 +35928,7 @@
         "Xuzhen Li"
       ],
       "hook_title": "专性胞内寄生的微孢子虫；基因组紧凑，保留线粒体小体",
-      "documentary_story": "Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。",
+      "documentary_story": "Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。[S1][S2]",
       "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `537032`），叶节点不带年代。[S4] TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
       "life_history": {
         "lifespan": {
@@ -35970,12 +36095,17 @@
           "tier": 1,
           "citation": "NCBI Taxonomy: Encephalitozoon cuniculi, TaxID 6035",
           "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6035"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Bin Saleh M, et al. (2026). Expanded evaluation of a commercial immunofluorescence kit for detecting microsporidia in vitro. Access microbiology.",
+          "url": "https://doi.org/10.1099/acmi.0.001240.v4"
         }
       ],
       "pending_notes": [
         "TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
-        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。",
-        "本页检查的 Wikimedia Commons 文件主要展示受感染家兔的症状，未作为主图。上方主图和卡片使用显示该微孢子虫本身的已核验论文配图。"
+        "IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。"
       ],
       "source_file": "species/Protozoa/Microsporidia/Microsporea/Dissociodihaplophasida/Nosematidae/Nosema/Encephalitozoon_cuniculi/README.md",
       "taxonomy_path": [
