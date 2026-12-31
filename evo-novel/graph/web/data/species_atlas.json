@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:20:04Z",
+  "generated_at": "2026-12-31T21:27:35Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 130,
+  "species_count": 138,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -13919,6 +13919,225 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "platynereis-dumerilii",
+      "sci_name": "Platynereis dumerilii",
+      "display_species": "Platynereis dumerilii",
+      "common_zh": "Platynereis dumerilii",
+      "common_en": "Platynereis dumerilii",
+      "kingdom_or_clade": "Animalia / Annelida / Polychaeta / Phyllodocida / Nereididae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6359,
+      "oz_ott": 305770,
+      "oz_name": "Platynereis dumerilii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 305770（ozid -955215）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 的最近共同祖先中位分化时间为 410 MYA，区间 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "海洋多毛类；月相和进食状态共同调节性成熟",
+      "documentary_story": "Platynereis dumerilii 是一种海洋多毛类环节动物。它的生长和性成熟受进食状态和月相影响。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `305770`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 的最近共同祖先中位分化时间为 410 MYA，区间 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "性成熟受代谢状态和月周期调节。[S1]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "platynereis-dumerilii-trait",
+          "name_zh": "海洋多毛类；月相和进食状态共同调节性成熟",
+          "name_en": "Platynereis dumerilii",
+          "description_zh": "CRZ1 将进食和月相相关的变化与能量稳态、生长、性成熟及再生联系起来。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "分节的多毛类，经历螺旋卵裂、浮游担轮幼虫和底栖成虫阶段。[S2]",
+        "physiology_zh": "CRZ1 将进食和月相相关的变化与能量稳态、生长、性成熟及再生联系起来。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_043381215.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1417221938,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_043381215.1`，记录名为 Platynereis dumerilii，级别 Scaffold，总长 1,417,221,938 bp，该记录没有给出染色体数。[S3] 该物种常用于后部生长与再生、神经内分泌以及昼夜和月周期的研究。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_043381215.1`，记录名为 Platynereis dumerilii，级别 Scaffold，总长 1,417,221,938 bp，该记录没有给出染色体数。[S3] 该物种常用于后部生长与再生、神经内分泌以及昼夜和月周期的研究。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6359/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Riftia pachyptila",
+          "common_zh": "巨型管虫",
+          "oz_ott": 954033,
+          "oz_name": "Riftia pachyptila",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为环节动物，生活在深海热液环境，可用于比较不同生活环境中的环节动物。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为环节动物，生活在深海热液环境，可用于比较不同生活环境中的环节动物。",
+          "why_close_zh": "同为环节动物，生活在深海热液环境，可用于比较不同生活环境中的环节动物。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Drosophila melanogaster",
+          "common_zh": "黑腹果蝇",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "节肢动物，可用于比较不同动物谱系的感觉和发育调控。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "节肢动物，可用于比较不同动物谱系的感觉和发育调控。",
+          "independence_zh": "节肢动物，可用于比较不同动物谱系的感觉和发育调控。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "platynereis-dumerilii-solved",
+          "title_zh": "月相和进食怎样共同调节生长与成熟",
+          "genes_or_pathways": [
+            "crz1",
+            "CrzR"
+          ],
+          "summary_zh": "CRZ1 将进食和月相相关的变化与能量稳态、生长、性成熟及再生联系起来。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1910262116",
+          "source_id": "S1",
+          "verbatim_quote": "We investigated this aspect in the marine bristleworm, Platynereis dumerilii , a species where sexual maturation is tightly regulated by both metabolic state and lunar cycle."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "platynereis-dumerilii-open",
+          "question_zh": "月相信号如何转化为 crz1 表达的变化，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 954033,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "sensory_extreme",
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Andreatta G, Broyart C, Borghgraef C, et al. (2020). Corazonin signaling integrates energy homeostasis and lunar phase to regulate aspects of growth and sexual maturation in Platynereis. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1910262116"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Özpolat BD, Randel N, Williams EA, et al. (2021). The Nereid on the rise: Platynereis as a model system. EvoDevo.",
+          "url": "https://doi.org/10.1186/s13227-021-00180-3"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6359",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6359/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2315901",
+          "url": "https://www.gbif.org/species/2315901"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/6359/6426"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 的最近共同祖先中位分化时间为 410 MYA，区间 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2315901/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Annelida",
+        "Polychaeta",
+        "Phyllodocida",
+        "Nereididae",
+        "Platynereis",
+        "Platynereis_dumerilii"
+      ],
+      "github_doc_path": "species/Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "daphnia-pulex",
       "sci_name": "Daphnia pulex",
       "display_species": "Daphnia pulex",
@@ -17535,6 +17754,237 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "patiria-miniata",
+      "sci_name": "Patiria miniata",
+      "display_species": "Patiria miniata",
+      "common_zh": "Patiria miniata",
+      "common_en": "Patiria miniata",
+      "kingdom_or_clade": "Animalia / Echinodermata / Asteroidea / Valvatida / Asterinidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 46514,
+      "oz_ott": 174354,
+      "oz_name": "Patiria miniata",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 174354（ozid -831388）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "幼虫可从切成两半的片段再生",
+      "documentary_story": "Patiria miniata 是一种海星。它的羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `174354`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "patiria-miniata-trait",
+          "name_zh": "幼虫可从切成两半的片段再生",
+          "name_en": "Patiria miniata",
+          "description_zh": "幼虫切开后，Vasa、dysferlin 和卵黄蛋白原等基因的转录本增加，三个胚层的细胞命运发生变化。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "成体为海星，幼体经过双羽腕幼虫阶段；幼虫可从前后两半再生。[S1][S2]",
+        "physiology_zh": "幼虫切开后，Vasa、dysferlin 和卵黄蛋白原等基因的转录本增加，三个胚层的细胞命运发生变化。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_015706575.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 608344308,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_015706575.1`，记录名为 Patiria miniata，级别 Scaffold，总长 608,344,308 bp，该记录没有给出染色体数。[S3] 2019 年的发育转录组研究将本种与两种海胆进行了比较。[S2]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_015706575.1`，记录名为 Patiria miniata，级别 Scaffold，总长 608,344,308 bp，该记录没有给出染色体数。[S3] 2019 年的发育转录组研究将本种与两种海胆进行了比较。[S2]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/46514/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Strongylocentrotus purpuratus",
+          "common_zh": "紫海胆",
+          "oz_ott": 564702,
+          "oz_name": "Strongylocentrotus purpuratus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种棘皮动物，2019 年研究将其发育转录组与本种进行了比较。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种棘皮动物，2019 年研究将其发育转录组与本种进行了比较。",
+          "why_close_zh": "另一种棘皮动物，2019 年研究将其发育转录组与本种进行了比较。"
+        },
+        {
+          "sci_name": "Holothuria glaberrima",
+          "common_zh": "Holothuria glaberrima",
+          "oz_ott": 887212,
+          "oz_name": "Holothuria glaberrima",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。",
+          "why_close_zh": "同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Holothuria glaberrima",
+          "common_zh": "Holothuria glaberrima",
+          "oz_ott": 887212,
+          "oz_name": "Holothuria glaberrima",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。",
+          "independence_zh": "同为具有再生能力的棘皮动物，可用于比较不同纲的再生过程。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "patiria-miniata-solved",
+          "title_zh": "海星幼虫怎样从半个身体再生",
+          "genes_or_pathways": [
+            "Vasa",
+            "dysferlin",
+            "SRAP"
+          ],
+          "summary_zh": "幼虫切开后，Vasa、dysferlin 和卵黄蛋白原等基因的转录本增加，三个胚层的细胞命运发生变化。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1016/j.mod.2016.08.003",
+          "source_id": "S1",
+          "verbatim_quote": "Sea star bipinnaria larvae can also rapidly and effectively regenerate a complete larva after surgical bisection."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "patiria-miniata-open",
+          "question_zh": "棘皮动物幼虫再生时，各种分子变化中哪些是启动再生所必需的，仍有待确定。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 564702,
+          "convergent_ott": 887212,
+          "problem_tags": [
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Oulhen N, Heyland A, Carrier TJ, et al. (2016). Regeneration in bipinnaria larvae of the bat star Patiria miniata induces rapid and broad new gene expression. Mechanisms of development.",
+          "url": "https://doi.org/10.1016/j.mod.2016.08.003"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Gildor T, Cary GA, Lalzar M, Hinman VF, Ben-Tabou de-Leon S (2019). Developmental transcriptomes of the sea star, Patiria miniata, illuminate how gene expression changes with evolutionary distance. Scientific reports.",
+          "url": "https://doi.org/10.1038/s41598-019-52577-9"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 46514",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/46514/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 2272172",
+          "url": "https://www.gbif.org/species/2272172"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/46514/7668"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2272172/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Echinodermata",
+        "Asteroidea",
+        "Valvatida",
+        "Asterinidae",
+        "Patiria",
+        "Patiria_miniata"
+      ],
+      "github_doc_path": "species/Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "holothuria-glaberrima",
       "sci_name": "Holothuria glaberrima",
       "display_species": "Holothuria glaberrima",
@@ -20226,6 +20676,222 @@
         "Dugesia_japonica"
       ],
       "github_doc_path": "species/Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "schistosoma-mansoni",
+      "sci_name": "Schistosoma mansoni",
+      "display_species": "Schistosoma mansoni",
+      "common_zh": "曼森氏裂体吸虫",
+      "common_en": "Schistosoma mansoni",
+      "kingdom_or_clade": "Animalia / Platyhelminthes / Trematoda / Diplostomida / Schistosomatidae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6183,
+      "oz_ott": 191483,
+      "oz_name": "Schistosoma mansoni",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 191483（ozid -932274）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S4",
+      "origin_quote": "TimeTree 查询 Schistosoma mansoni 与 Dugesia japonica 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "寄生生活",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "寄生性扁形动物；脂质代谢缺陷使其依赖宿主",
+      "documentary_story": "曼森氏裂体吸虫是寄生于人体的扁形动物，可引起血吸虫病。它的脂质代谢存在缺陷，因而依赖宿主。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `191483`），叶节点不带年代。[S4] TimeTree 查询 Schistosoma mansoni 与 Dugesia japonica 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "schistosoma-mansoni-trait",
+          "name_zh": "寄生性扁形动物；脂质代谢缺陷使其依赖宿主",
+          "name_en": "Schistosoma mansoni",
+          "description_zh": "基因组分析表明，该虫缺失部分脂质代谢能力，因而依赖宿主。[S1] 至少 11% 的基因存在反式剪接。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "genome_reduction",
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "寄生性扁形动物，依赖宿主弥补脂质代谢缺陷。[S1]",
+        "physiology_zh": "基因组分析表明，该虫缺失部分脂质代谢能力，因而依赖宿主。[S1] 至少 11% 的基因存在反式剪接。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_000237925.5",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 391395321,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_000237925.5`，记录名为 Schistosoma mansoni，级别 Chromosome，总长 391,395,321 bp，记录的染色体数为 11。[S3] 本页选用 NCBI 列出的 2021 年参考组装。不同版本的组装和注释对应的基因组大小、基因数有所不同。[S1][S2][S3]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 11,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_000237925.5`，记录名为 Schistosoma mansoni，级别 Chromosome，总长 391,395,321 bp，记录的染色体数为 11。[S3] 本页选用 NCBI 列出的 2021 年参考组装。不同版本的组装和注释对应的基因组大小、基因数有所不同。[S1][S2][S3]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6183/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "自由生活的扁形动物，可用于比较自由生活与寄生生活中的代谢变化。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "自由生活的扁形动物，可用于比较自由生活与寄生生活中的代谢变化。",
+          "why_close_zh": "自由生活的扁形动物，可用于比较自由生活与寄生生活中的代谢变化。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Trypanosoma brucei",
+          "common_zh": "布氏锥虫",
+          "oz_ott": 494245,
+          "oz_name": "Trypanosoma brucei",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种寄生生物，可用于比较不同寄生生物对宿主的依赖。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种寄生生物，可用于比较不同寄生生物对宿主的依赖。",
+          "independence_zh": "另一种寄生生物，可用于比较不同寄生生物对宿主的依赖。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "schistosoma-mansoni-solved",
+          "title_zh": "寄生生活中失去了哪些代谢能力",
+          "genes_or_pathways": [],
+          "summary_zh": "基因组分析表明，该虫缺失部分脂质代谢能力，因而依赖宿主。[S1] 至少 11% 的基因存在反式剪接。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nature08160",
+          "source_id": "S1",
+          "verbatim_quote": "The deficits in lipid metabolism that make schistosomes dependent on the host are revealed"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "schistosoma-mansoni-open",
+          "question_zh": "寄生生活过程中，脂质代谢相关基因是按什么顺序丢失的，仍需通过比较不同扁形动物来研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 101220,
+          "convergent_ott": 494245,
+          "problem_tags": [
+            "genome_reduction",
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "genome_reduction",
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Berriman M, Haas BJ, LoVerde PT, et al. (2009). The genome of the blood fluke Schistosoma mansoni. Nature.",
+          "url": "https://doi.org/10.1038/nature08160"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Protasio AV, Tsai IJ, Babbage A, et al. (2012). A systematically improved high quality genome and transcriptome of the human blood fluke Schistosoma mansoni. PLoS neglected tropical diseases.",
+          "url": "https://doi.org/10.1371/journal.pntd.0001455"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6183",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6183/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5967489",
+          "url": "https://www.gbif.org/species/5967489"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q2324689: Schistosoma mansoni",
+          "url": "https://www.wikidata.org/wiki/Q2324689"
+        }
+      ],
+      "pending_notes": [
+        "TimeTree 查询 Schistosoma mansoni 与 Dugesia japonica 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5967489/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Platyhelminthes/Trematoda/Diplostomida/Schistosomatidae/Schistosoma/Schistosoma_mansoni/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Platyhelminthes",
+        "Trematoda",
+        "Diplostomida",
+        "Schistosomatidae",
+        "Schistosoma",
+        "Schistosoma_mansoni"
+      ],
+      "github_doc_path": "species/Animalia/Platyhelminthes/Trematoda/Diplostomida/Schistosomatidae/Schistosoma/Schistosoma_mansoni/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23440,6 +24106,238 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "gemmata-obscuriglobus",
+      "sci_name": "Gemmata obscuriglobus",
+      "display_species": "Gemmata obscuriglobus",
+      "common_zh": "隐球出芽菌",
+      "common_en": "Gemmata obscuriglobus",
+      "kingdom_or_clade": "Bacteria / Planctomycetota / Planctomycetia / Gemmatales / Gemmataceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 114,
+      "oz_ott": 686207,
+      "oz_name": "Gemmata obscuriglobus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 686207（ozid -32844）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gemmata obscuriglobus 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/114/562）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "[待确认]",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "浮霉菌门细菌；拟核有双层膜包裹，以出芽方式分裂",
+      "documentary_story": "隐球出芽菌是一种浮霉菌门细菌，其拟核由两层膜包裹。细胞分裂时，先长出芽体，随后 DNA 才进入芽体。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `686207`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gemmata obscuriglobus 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/114/562）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "出芽分裂，母细胞可反复形成芽体。[S1]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "gemmata-obscuriglobus-trait",
+          "name_zh": "浮霉菌门细菌；拟核有双层膜包裹，以出芽方式分裂",
+          "name_en": "Gemmata obscuriglobus",
+          "description_zh": "芽体先形成，随后染色体 DNA 进入芽体；新芽体的拟核膜来自母细胞和芽体的胞内膜。[S1] 甾醇对正常膜结构和出芽分裂是必需的。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "细胞内部有分隔；拟核外有两层膜；通过出芽分裂。[S1]",
+        "physiology_zh": "芽体先形成，随后染色体 DNA 进入芽体；新芽体的拟核膜来自母细胞和芽体的胞内膜。[S1] 甾醇对正常膜结构和出芽分裂是必需的。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_003149495.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 8998893,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_003149495.1`，记录名为 Gemmata obscuriglobus，级别 Complete Genome，总长 8,998,893 bp，记录的染色体数为 1。[S3] 2009 年研究根据当时可用的基因组数据分析了细胞分裂相关基因，发现这类浮霉菌缺少 FtsZ。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 1,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_003149495.1`，记录名为 Gemmata obscuriglobus，级别 Complete Genome，总长 8,998,893 bp，记录的染色体数为 1。[S3] 2009 年研究根据当时可用的基因组数据分析了细胞分裂相关基因，发现这类浮霉菌缺少 FtsZ。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/114/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种细菌，可用于比较不同细菌的细胞分裂和内部结构。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种细菌，可用于比较不同细菌的细胞分裂和内部结构。",
+          "why_close_zh": "另一种细菌，可用于比较不同细菌的细胞分裂和内部结构。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种细菌，可用于比较不同细菌的细胞分裂和内部结构。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种细菌，可用于比较不同细菌的细胞分裂和内部结构。",
+          "independence_zh": "另一种细菌，可用于比较不同细菌的细胞分裂和内部结构。"
+        },
+        {
+          "sci_name": "Saccharomyces cerevisiae",
+          "common_zh": "酿酒酵母",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "单细胞真核生物，也通过出芽分裂，可用于比较出芽过程中的 DNA 分配。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "单细胞真核生物，也通过出芽分裂，可用于比较出芽过程中的 DNA 分配。",
+          "independence_zh": "单细胞真核生物，也通过出芽分裂，可用于比较出芽过程中的 DNA 分配。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "gemmata-obscuriglobus-solved",
+          "title_zh": "细菌细胞内部怎样分区和出芽分裂",
+          "genes_or_pathways": [],
+          "summary_zh": "芽体先形成，随后染色体 DNA 进入芽体；新芽体的拟核膜来自母细胞和芽体的胞内膜。[S1] 甾醇对正常膜结构和出芽分裂是必需的。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1186/1471-2121-10-4",
+          "source_id": "S1",
+          "verbatim_quote": "Background Gemmata obscuriglobus is a distinctive member of the divergent phylum Planctomycetes"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "gemmata-obscuriglobus-open",
+          "question_zh": "细菌合成甾醇的能力是如何起源的，以及甾醇与藿烷类脂的功能有多少重叠，仍需研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 756477,
+          "convergent_ott": 356221,
+          "problem_tags": [
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Lee KC, Webb RI, Fuerst JA (2009). The cell cycle of the planctomycete Gemmata obscuriglobus with respect to cell compartmentalization. BMC cell biology.",
+          "url": "https://doi.org/10.1186/1471-2121-10-4"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Rivas-Marin E, Stettner S, Gottshall EY, et al. (2019). Essentiality of sterol synthesis genes in the planctomycete bacterium Gemmata obscuriglobus. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-019-10983-7"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 114",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/114/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3228999",
+          "url": "https://www.gbif.org/species/3228999"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q21349510: Gemmata obscuriglobus",
+          "url": "https://www.wikidata.org/wiki/Q21349510"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/114/562"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gemmata obscuriglobus 与 Escherichia coli 的最近共同祖先中位分化时间为 2993 MYA，区间 2968.4 - 3018.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/114/562）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3228999/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Planctomycetota/Planctomycetia/Gemmatales/Gemmataceae/Gemmata/Gemmata_obscuriglobus/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Planctomycetota",
+        "Planctomycetia",
+        "Gemmatales",
+        "Gemmataceae",
+        "Gemmata",
+        "Gemmata_obscuriglobus"
+      ],
+      "github_doc_path": "species/Bacteria/Planctomycetota/Planctomycetia/Gemmatales/Gemmataceae/Gemmata/Gemmata_obscuriglobus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "escherichia-coli",
       "sci_name": "Escherichia coli",
       "display_species": "Escherichia coli",
@@ -24080,6 +24978,244 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "akkermansia-muciniphila",
+      "sci_name": "Akkermansia muciniphila",
+      "display_species": "Akkermansia muciniphila",
+      "common_zh": "嗜黏蛋白阿克曼菌",
+      "common_en": "Akkermansia muciniphila",
+      "kingdom_or_clade": "Bacteria / Verrucomicrobiota / Verrucomicrobiae / Verrucomicrobiales / Akkermansiaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 239935,
+      "oz_ott": 39156,
+      "oz_name": "Akkermansia muciniphila",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 39156（ozid -33359）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S7",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Akkermansia muciniphila 与 Bacteroides thetaiotaomicron 的最近共同祖先中位分化时间为 2777 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/239935/226186）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "人或动物肠道黏液层",
+      "iucn_status": "[待确认]",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "疣微菌门；以宿主肠道黏蛋白为营养的严格厌氧菌",
+      "documentary_story": "嗜黏蛋白阿克曼菌是生活在人和动物肠道黏液层中的细菌，能够降解宿主分泌的黏蛋白。[S1][S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `39156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Akkermansia muciniphila 与 Bacteroides thetaiotaomicron 的最近共同祖先中位分化时间为 2777 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/239935/226186）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "降解黏蛋白，可将其作为唯一碳源和氮源；严格厌氧。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "akkermansia-muciniphila-trait",
+          "name_zh": "疣微菌门；以宿主肠道黏蛋白为营养的严格厌氧菌",
+          "name_en": "Akkermansia muciniphila",
+          "description_zh": "该菌能以黏蛋白作为唯一碳源和氮源生长。[S1] 在 2013 年的小鼠实验中，活菌提高了肠道内与炎症和肠道屏障有关的内源性大麻素水平。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "椭圆形单细胞，可单独或成对存在；在黏蛋白培养基上形成荚膜并聚集。[S1]",
+        "physiology_zh": "该菌能以黏蛋白作为唯一碳源和氮源生长。[S1] 在 2013 年的小鼠实验中，活菌提高了肠道内与炎症和肠道屏障有关的内源性大麻素水平。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_009731575.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2878459,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_009731575.1`，记录名为 Akkermansia muciniphila，级别 Complete Genome，总长 2,878,459 bp，记录的染色体数为 2。[S3] 2004 年分离的模式菌株为 MucT（ATCC BAA-835T、CIP 107961T）。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": 2,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_009731575.1`，记录名为 Akkermansia muciniphila，级别 Complete Genome，总长 2,878,459 bp，记录的染色体数为 2。[S3] 2004 年分离的模式菌株为 MucT（ATCC BAA-835T、CIP 107961T）。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/239935/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Bacteroides thetaiotaomicron",
+          "common_zh": "多形拟杆菌",
+          "oz_ott": 41294,
+          "oz_name": "Bacteroides thetaiotaomicron",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种人类肠道细菌，可用于比较肠道细菌利用宿主多糖的方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "另一种人类肠道细菌，可用于比较肠道细菌利用宿主多糖的方式。",
+          "why_close_zh": "另一种人类肠道细菌，可用于比较肠道细菌利用宿主多糖的方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Bacteroides thetaiotaomicron",
+          "common_zh": "多形拟杆菌",
+          "oz_ott": 41294,
+          "oz_name": "Bacteroides thetaiotaomicron",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "另一种人类肠道细菌，可用于比较肠道细菌利用宿主多糖的方式。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "另一种人类肠道细菌，可用于比较肠道细菌利用宿主多糖的方式。",
+          "independence_zh": "另一种人类肠道细菌，可用于比较肠道细菌利用宿主多糖的方式。"
+        },
+        {
+          "sci_name": "Escherichia coli",
+          "common_zh": "大肠杆菌",
+          "oz_ott": 756477,
+          "oz_name": "Escherichia coli",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "常见的肠道细菌，可用于比较不同门类细菌的代谢。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "常见的肠道细菌，可用于比较不同门类细菌的代谢。",
+          "independence_zh": "常见的肠道细菌，可用于比较不同门类细菌的代谢。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "akkermansia-muciniphila-solved",
+          "title_zh": "依靠宿主黏蛋白生活的肠道细菌",
+          "genes_or_pathways": [],
+          "summary_zh": "该菌能以黏蛋白作为唯一碳源和氮源生长。[S1] 在 2013 年的小鼠实验中，活菌提高了肠道内与炎症和肠道屏障有关的内源性大麻素水平。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1099/ijs.0.02873-0",
+          "source_id": "S1",
+          "verbatim_quote": "A dominant bacterium, strain MucT, was isolated by dilution to extinction of faeces in anaerobic medium containing gastric mucin as the sole carbon and nitrogen source."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "akkermansia-muciniphila-open",
+          "question_zh": "该菌与宿主之间的关系在不同饮食和不同个体中是否相同，仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 41294,
+          "convergent_ott": 756477,
+          "problem_tags": [
+            "symbiosis"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Derrien M, Vaughan EE, Plugge CM, de Vos WM (2004). Akkermansia muciniphila gen. nov., sp. nov., a human intestinal mucin-degrading bacterium. International journal of systematic and evolutionary microbiology.",
+          "url": "https://doi.org/10.1099/ijs.0.02873-0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Everard A, Belzer C, Geurts L, et al. (2013). Cross-talk between Akkermansia muciniphila and intestinal epithelium controls diet-induced obesity. Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1219451110"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 239935",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/239935/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 3229029",
+          "url": "https://www.gbif.org/species/3229029"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wikidata Q15020908: Akkermansia muciniphila",
+          "url": "https://www.wikidata.org/wiki/Q15020908"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Schneeberger M, Everard A, Gómez-Valadés AG, et al. (2015). Akkermansia muciniphila inversely correlates with the onset of inflammation, altered adipose tissue metabolism and metabolic disorders during obesity in mice. Scientific reports.",
+          "url": "https://doi.org/10.1038/srep16643"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/239935/226186"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Akkermansia muciniphila 与 Bacteroides thetaiotaomicron 的最近共同祖先中位分化时间为 2777 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/239935/226186）。",
+        "IUCN 类别 [待确认]。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3229029/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Verrucomicrobiota",
+        "Verrucomicrobiae",
+        "Verrucomicrobiales",
+        "Akkermansiaceae",
+        "Akkermansia",
+        "Akkermansia_muciniphila"
+      ],
+      "github_doc_path": "species/Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "paulinella-chromatophora",
       "sci_name": "Paulinella chromatophora",
       "display_species": "Paulinella chromatophora",
@@ -24321,6 +25457,224 @@
         "Paulinella_chromatophora"
       ],
       "github_doc_path": "species/Chromista/Cercozoa/Imbricatea/Euglyphida/Paulinellideae/Paulinella/Paulinella_chromatophora/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "stentor-coeruleus",
+      "sci_name": "Stentor coeruleus",
+      "display_species": "Stentor coeruleus",
+      "common_zh": "Stentor coeruleus",
+      "common_en": "Stentor coeruleus",
+      "kingdom_or_clade": "Chromista / Ciliophora / Heterotrichea / Heterotrichida / Stentoridae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5963,
+      "oz_ott": 703499,
+      "oz_name": "Stentor coeruleus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 703499（ozid -84405）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Stentor coeruleus 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 499 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5963/5911）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "水生环境",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "单个细胞长约 1 毫米；切除大部分后仍能按比例再生",
+      "documentary_story": "Stentor coeruleus 是一种体型巨大的单细胞纤毛虫，切除细胞的大部分后仍能恢复原来的形态。[S1] Mob1 蛋白参与调控这种再生。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `703499`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Stentor coeruleus 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 499 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5963/5911）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "stentor-coeruleus-trait",
+          "name_zh": "单个细胞长约 1 毫米；切除大部分后仍能按比例再生",
+          "name_en": "Stentor coeruleus",
+          "description_zh": "不对称分布的 Mob1 是发育和再生时整个细胞形成正常形态所必需的蛋白。[S2]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "regeneration",
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单细胞，长约 1 毫米；细胞大小与倍性相关。[S1]",
+        "physiology_zh": "不对称分布的 Mob1 是发育和再生时整个细胞形成正常形态所必需的蛋白。[S2]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_061353255.1",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 60179736,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_061353255.1`，记录名为 Stentor coeruleus Gershman_lab_SC，级别 Contig，总长 60,179,736 bp，该记录没有给出染色体数。[S3] 2017 年测序的大核基因组使用标准遗传密码，并含有当时已知最小的剪接体内含子。[S1]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_061353255.1`，记录名为 Stentor coeruleus Gershman_lab_SC，级别 Contig，总长 60,179,736 bp，该记录没有给出染色体数。[S3] 2017 年测序的大核基因组使用标准遗传密码，并含有当时已知最小的剪接体内含子。[S1]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5963/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Tetrahymena thermophila",
+          "common_zh": "嗜热四膜虫",
+          "oz_ott": 180195,
+          "oz_name": "Tetrahymena thermophila",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为纤毛虫，但与异毛类纤毛虫的亲缘关系较远，可用于比较遗传密码和大核基因组。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为纤毛虫，但与异毛类纤毛虫的亲缘关系较远，可用于比较遗传密码和大核基因组。",
+          "why_close_zh": "同为纤毛虫，但与异毛类纤毛虫的亲缘关系较远，可用于比较遗传密码和大核基因组。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Dugesia japonica",
+          "common_zh": "日本三角涡虫",
+          "oz_ott": 101220,
+          "oz_name": "Dugesia japonica",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "多细胞动物，也能再生失去的身体部分，可用于比较单细胞与多细胞生物的再生。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "多细胞动物，也能再生失去的身体部分，可用于比较单细胞与多细胞生物的再生。",
+          "independence_zh": "多细胞动物，也能再生失去的身体部分，可用于比较单细胞与多细胞生物的再生。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "stentor-coeruleus-solved",
+          "title_zh": "一个细胞被切去大部分后怎样恢复形态",
+          "genes_or_pathways": [
+            "Mob1"
+          ],
+          "summary_zh": "不对称分布的 Mob1 是发育和再生时整个细胞形成正常形态所必需的蛋白。[S2]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1016/j.cub.2016.12.057",
+          "source_id": "S1",
+          "verbatim_quote": "We report the sequencing of the Stentor coeruleus macronuclear genome and reveal key features of the genome."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "stentor-coeruleus-open",
+          "question_zh": "倍性与细胞大小之间的关联是如何维持的，尚待进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 180195,
+          "convergent_ott": 101220,
+          "problem_tags": [
+            "regeneration",
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "regeneration",
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Slabodnick MM, Ruby JG, Reiff SB, et al. (2017). The Macronuclear Genome of Stentor coeruleus Reveals Tiny Introns in a Giant Cell. Current biology : CB.",
+          "url": "https://doi.org/10.1016/j.cub.2016.12.057"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Slabodnick MM, Ruby JG, Dunn JG, et al. (2014). The kinase regulator mob1 acts as a patterning protein for stentor morphogenesis. PLoS biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.1001861"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5963",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5963/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 8112799",
+          "url": "https://www.gbif.org/species/8112799"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/5963/5911"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Stentor coeruleus 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 499 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5963/5911）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8112799/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Ciliophora",
+        "Heterotrichea",
+        "Heterotrichida",
+        "Stentoridae",
+        "Stentor",
+        "Stentor_coeruleus"
+      ],
+      "github_doc_path": "species/Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -26356,6 +27710,229 @@
         "Aspergillus_nidulans"
       ],
       "github_doc_path": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_nidulans/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "penicillium-rubens",
+      "sci_name": "Penicillium rubens",
+      "display_species": "Penicillium rubens",
+      "common_zh": "Penicillium rubens",
+      "common_en": "Penicillium rubens",
+      "kingdom_or_clade": "Fungi / Ascomycota / Eurotiomycetes / Eurotiales / Aspergillaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 1108849,
+      "oz_ott": 1034308,
+      "oz_name": "Penicillium rubens",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 1034308（ozid -765978）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S6",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Penicillium rubens 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 122 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1108849/162425）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "实验室及工业培养菌株。[S1][S2]",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "生产青霉素的丝状真菌；旧文献常记为 P. chrysogenum",
+      "documentary_story": "Penicillium rubens 是生产青霉素的丝状真菌。早期文献常把它称为 Penicillium chrysogenum，2011 年的系统发育研究区分了这两个物种。[S2]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `1034308`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Penicillium rubens 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 122 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1108849/162425）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未核对营养方式。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "penicillium-rubens-trait",
+          "name_zh": "生产青霉素的丝状真菌；旧文献常记为 P. chrysogenum",
+          "name_en": "Penicillium rubens",
+          "description_zh": "高产菌株增加青霉素前体合成相关基因的表达。[S1] 工业高产菌株 NCPC10086 中的青霉素合成基因簇发生了扩增。[S5]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状真菌，可产生青霉素。[S1][S2]",
+        "physiology_zh": "高产菌株增加青霉素前体合成相关基因的表达。[S1] 工业高产菌株 NCPC10086 中的青霉素合成基因簇发生了扩增。[S5]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_028828025.1",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 30336503,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_028828025.1`，记录名为 Penicillium rubens，级别 Contig，总长 30,336,503 bp，该记录没有给出染色体数。[S3] 2008 年发表的 Wisconsin54-1255 基因组大小为 32.19 Mb。[S1] 2014 年研究比较了该菌株与工业高产菌株 NCPC10086。[S5]",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCF_028828025.1`，记录名为 Penicillium rubens，级别 Contig，总长 30,336,503 bp，该记录没有给出染色体数。[S3] 2008 年发表的 Wisconsin54-1255 基因组大小为 32.19 Mb。[S1] 2014 年研究比较了该菌株与工业高产菌株 NCPC10086。[S5]",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1108849/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Aspergillus nidulans",
+          "common_zh": "构巢曲霉",
+          "oz_ott": 117339,
+          "oz_name": "Aspergillus nidulans",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "同为丝状真菌，可用于比较次生代谢基因和调控机制。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "同为丝状真菌，可用于比较次生代谢基因和调控机制。",
+          "why_close_zh": "同为丝状真菌，可用于比较次生代谢基因和调控机制。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Streptomyces coelicolor",
+          "common_zh": "天蓝色链霉菌",
+          "oz_ott": 102276,
+          "oz_name": "Streptomyces coelicolor",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "能产生抗生素的细菌，可用于比较真菌和细菌的抗生素合成。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "能产生抗生素的细菌，可用于比较真菌和细菌的抗生素合成。",
+          "independence_zh": "能产生抗生素的细菌，可用于比较真菌和细菌的抗生素合成。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "penicillium-rubens-solved",
+          "title_zh": "青霉素如何合成，高产菌株有何不同",
+          "genes_or_pathways": [
+            "pcbAB",
+            "pcbC",
+            "penDE"
+          ],
+          "summary_zh": "高产菌株增加青霉素前体合成相关基因的表达。[S1] 工业高产菌株 NCPC10086 中的青霉素合成基因簇发生了扩增。[S5]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1038/nbt.1498",
+          "source_id": "S1",
+          "verbatim_quote": "To gain more insight into penicillin synthesis, we sequenced the 32.19 Mb genome of P. chrysogenum Wisconsin54-1255 and identified numerous genes responsible for key steps in penicillin production."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "penicillium-rubens-open",
+          "question_zh": "青霉素及其中间产物在细胞内的一些转运过程仍需进一步研究。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 117339,
+          "convergent_ott": 102276,
+          "problem_tags": [
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "van den Berg MA, Albang R, Albermann K, et al. (2008). Genome sequencing and analysis of the filamentous fungus Penicillium chrysogenum. Nature biotechnology.",
+          "url": "https://doi.org/10.1038/nbt.1498"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Houbraken J, Frisvad JC, Samson RA (2011). Fleming's penicillin producing strain is not Penicillium chrysogenum but P. rubens. IMA fungus.",
+          "url": "https://doi.org/10.5598/imafungus.2011.02.01.12"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 1108849",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1108849/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5489392",
+          "url": "https://www.gbif.org/species/5489392"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Wang FQ, Zhong J, Zhao Y, et al. (2014). Genome sequencing of high-penicillin producing industrial strain of Penicillium chrysogenum. BMC genomics.",
+          "url": "https://doi.org/10.1186/1471-2164-15-s1-s11"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/1108849/162425"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Penicillium rubens 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 122 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1108849/162425）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5489392/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Eurotiomycetes",
+        "Eurotiales",
+        "Aspergillaceae",
+        "Penicillium",
+        "Penicillium_rubens"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -30156,6 +31733,219 @@
         "Marchantia_polymorpha"
       ],
       "github_doc_path": "species/Plantae/Marchantiophyta/Marchantiopsida/Marchantiales/Marchantiaceae/Marchantia/Marchantia_polymorpha/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "porphyra-umbilicalis",
+      "sci_name": "Porphyra umbilicalis",
+      "display_species": "Porphyra umbilicalis",
+      "common_zh": "Porphyra umbilicalis",
+      "common_en": "Porphyra umbilicalis",
+      "kingdom_or_clade": "Plantae / Rhodophyta / Bangiophyceae / Bangiales / Bangiaceae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 2786,
+      "oz_ott": 726207,
+      "oz_name": "Porphyra umbilicalis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 节点 OTT 726207（ozid -112833）。",
+      "origin_ma": null,
+      "origin_kind": null,
+      "origin_source": "S5",
+      "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Porphyra umbilicalis 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1163 MYA，区间 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "海洋高潮间带",
+      "iucn_status": "未评估 (IUCN NE)",
+      "retrieved_on": "2027-01-01",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "高潮间带的多细胞红藻；细胞骨架动力蛋白很少",
+      "documentary_story": "Porphyra umbilicalis 是一种可供食用的多细胞红藻，生长在环境条件严酷的高潮间带。[S1]",
+      "earth_context": "OneZoom 生命树收录该物种叶节点（OTT `726207`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Porphyra umbilicalis 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1163 MYA，区间 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的寿命数值。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮核对的文献没有给出可直接引用的世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未核对生殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未核对休眠数据。[待确认]",
+        "diet_or_nutrition": "光合作用。[S1]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "porphyra-umbilicalis-trait",
+          "name_zh": "高潮间带的多细胞红藻；细胞骨架动力蛋白很少",
+          "name_en": "Porphyra umbilicalis",
+          "description_zh": "这种红藻只有少数驱动蛋白作为细胞骨架动力蛋白，没有动力蛋白 dynein，并具有合成细胞壁多糖和光保护相关的机制。[S1]",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "多细胞叶状体；缺少动力蛋白 dynein 和肌球蛋白。[S1]",
+        "physiology_zh": "这种红藻只有少数驱动蛋白作为细胞骨架动力蛋白，没有动力蛋白 dynein，并具有合成细胞壁多糖和光保护相关的机制。[S1]",
+        "cost_zh": "本页未核对具体代价。[待确认]",
+        "sources": [
+          "S1"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_002049455.2",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 87698808,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 数值与当前 NCBI 组装记录略有差异。",
+          "source_id": "S3"
+        },
+        "chromosome_number": null,
+        "ploidy": "[待确认]",
+        "sequencing_note": "NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 数值与当前 NCBI 组装记录略有差异。",
+        "goat_url": null,
+        "ncbi_datasets_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2786/dataset_report",
+        "sources": [
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_or_field": "lab",
+        "generation_time_note": "精确世代时间 [待确认]。",
+        "sampling_difficulty": "moderate",
+        "genetic_tools": "遗传操作细节本轮未全面核对。[待确认]",
+        "ethics_or_permit": "IUCN 等级 [待确认]。",
+        "overall_score": "medium",
+        "sources": [
+          "S1"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "sci_name": "Cyanidioschyzon merolae",
+          "common_zh": "温泉红藻",
+          "oz_ott": 85503,
+          "oz_name": "Cyanidioschyzon merolae",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "单细胞红藻，可用于比较红藻中单细胞与多细胞的生活方式。",
+          "source_id": "S1",
+          "has_full_dossier": false,
+          "trait_absent_zh": "本页未比较该性状在对照种中的状态。",
+          "difference_zh": "单细胞红藻，可用于比较红藻中单细胞与多细胞的生活方式。",
+          "why_close_zh": "单细胞红藻，可用于比较红藻中单细胞与多细胞的生活方式。"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "sci_name": "Ectocarpus siliculosus",
+          "common_zh": "长囊水云",
+          "oz_ott": 878345,
+          "oz_name": "Ectocarpus siliculosus",
+          "oz_rank": "species",
+          "oz_note": null,
+          "relationship_zh": "多细胞褐藻，可用于比较不同藻类谱系的多细胞结构。",
+          "source_id": "S1",
+          "has_full_dossier": true,
+          "shared_trait_zh": "多细胞褐藻，可用于比较不同藻类谱系的多细胞结构。",
+          "independence_zh": "多细胞褐藻，可用于比较不同藻类谱系的多细胞结构。"
+        }
+      ],
+      "convergent_search_note": null,
+      "solved_mechanisms": [
+        {
+          "mechanism_id": "porphyra-umbilicalis-solved",
+          "title_zh": "红藻怎样形成多细胞藻体",
+          "genes_or_pathways": [],
+          "summary_zh": "这种红藻只有少数驱动蛋白作为细胞骨架动力蛋白，没有动力蛋白 dynein，并具有合成细胞壁多糖和光保护相关的机制。[S1]",
+          "evidence_type": "published study",
+          "doi_or_url": "https://doi.org/10.1073/pnas.1703088114",
+          "source_id": "S1",
+          "verbatim_quote": "Porphyra umbilicalis (laver) belongs to an ancient group of red algae (Bangiophyceae), is harvested for human food, and thrives in the harsh conditions of the upper intertidal zone."
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "puzzle_id": "porphyra-umbilicalis-open",
+          "question_zh": "藻体表面的细菌具体如何影响这种红藻的形态发育，仍需实验验证。",
+          "why_tractable_zh": "可与本页列出的对照物种比较。",
+          "negative_ott": 85503,
+          "convergent_ott": 878345,
+          "problem_tags": [
+            "desiccation_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Brawley SH, Blouin NA, Ficko-Blean E, et al. (2017). Insights into the red algae and eukaryotic evolution from the genome of Porphyra umbilicalis (Bangiophyceae, Rhodophyta). Proceedings of the National Academy of Sciences of the United States of America.",
+          "url": "https://doi.org/10.1073/pnas.1703088114"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Miranda LN, Hutchison K, Grossman AR, Brawley SH (2013). Diversity and abundance of the bacterial community of the red Macroalga Porphyra umbilicalis: did bacterial farmers produce macroalgae?. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0058269"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 2786",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/2786/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树与 GBIF 5275705",
+          "url": "https://www.gbif.org/species/5275705"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
+          "url": "https://timetree.org/pairwise/2786/45157"
+        }
+      ],
+      "pending_notes": [
+        "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Porphyra umbilicalis 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1163 MYA，区间 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275705/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Rhodophyta",
+        "Bangiophyceae",
+        "Bangiales",
+        "Bangiaceae",
+        "Porphyra",
+        "Porphyra_umbilicalis"
+      ],
+      "github_doc_path": "species/Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -34743,6 +36533,7 @@
     "813034": "rousettus-aegyptiacus",
     "906301": "vicugna-pacos",
     "630161": "hippocampus-erectus",
+    "305770": "platynereis-dumerilii",
     "59086": "daphnia-pulex",
     "274999": "strigamia-maritima",
     "505714": "drosophila-melanogaster",
@@ -34760,6 +36551,7 @@
     "111442": "hydra-vulgaris",
     "404481": "aurelia-aurita",
     "161877": "mnemiopsis-leidyi",
+    "174354": "patiria-miniata",
     "887212": "holothuria-glaberrima",
     "721060": "apostichopus-japonicus",
     "570370": "saccoglossus-kowalevskii",
@@ -34772,6 +36564,7 @@
     "317572": "notospermus-geniculatus",
     "570365": "trichoplax-adhaerens",
     "101220": "dugesia-japonica",
+    "191483": "schistosoma-mansoni",
     "707499": "amphimedon-queenslandica",
     "681215": "adineta-vaga",
     "33192": "halobacterium-salinarum",
@@ -34786,10 +36579,13 @@
     "563955": "deinococcus-radiodurans",
     "1084928": "bacillus-subtilis",
     "351447": "myxococcus-xanthus",
+    "686207": "gemmata-obscuriglobus",
     "756477": "escherichia-coli",
     "79581": "aliivibrio-fischeri",
     "1044370": "thermotoga-maritima",
+    "39156": "akkermansia-muciniphila",
     "247676": "paulinella-chromatophora",
+    "703499": "stentor-coeruleus",
     "180195": "tetrahymena-thermophila",
     "5247740": "guillardia-theta",
     "695761": "emiliania-huxleyi",
@@ -34799,6 +36595,7 @@
     "878345": "ectocarpus-siliculosus",
     "775725": "phytophthora-infestans",
     "117339": "aspergillus-nidulans",
+    "1034308": "penicillium-rubens",
     "356221": "saccharomyces-cerevisiae",
     "990004": "schizosaccharomyces-pombe",
     "155361": "podospora-anserina",
@@ -34816,6 +36613,7 @@
     "391120": "volvox-carteri",
     "878960": "cyanophora-paradoxa",
     "56596": "marchantia-polymorpha",
+    "726207": "porphyra-umbilicalis",
     "85503": "cyanidioschyzon-merolae",
     "994084": "ginkgo-biloba",
     "709894": "oryza-sativa",
@@ -34984,6 +36782,10 @@
     "Hippocampus_erectus": "hippocampus-erectus",
     "Hippocampus-erectus": "hippocampus-erectus",
     "hippocampus_erectus": "hippocampus-erectus",
+    "platynereis-dumerilii": "platynereis-dumerilii",
+    "Platynereis_dumerilii": "platynereis-dumerilii",
+    "Platynereis-dumerilii": "platynereis-dumerilii",
+    "platynereis_dumerilii": "platynereis-dumerilii",
     "daphnia-pulex": "daphnia-pulex",
     "Daphnia_pulex": "daphnia-pulex",
     "Daphnia-pulex": "daphnia-pulex",
@@ -35052,6 +36854,10 @@
     "Mnemiopsis_leidyi": "mnemiopsis-leidyi",
     "Mnemiopsis-leidyi": "mnemiopsis-leidyi",
     "mnemiopsis_leidyi": "mnemiopsis-leidyi",
+    "patiria-miniata": "patiria-miniata",
+    "Patiria_miniata": "patiria-miniata",
+    "Patiria-miniata": "patiria-miniata",
+    "patiria_miniata": "patiria-miniata",
     "holothuria-glaberrima": "holothuria-glaberrima",
     "Holothuria_glaberrima": "holothuria-glaberrima",
     "Holothuria-glaberrima": "holothuria-glaberrima",
@@ -35100,6 +36906,10 @@
     "Dugesia_japonica": "dugesia-japonica",
     "Dugesia-japonica": "dugesia-japonica",
     "dugesia_japonica": "dugesia-japonica",
+    "schistosoma-mansoni": "schistosoma-mansoni",
+    "Schistosoma_mansoni": "schistosoma-mansoni",
+    "Schistosoma-mansoni": "schistosoma-mansoni",
+    "schistosoma_mansoni": "schistosoma-mansoni",
     "amphimedon-queenslandica": "amphimedon-queenslandica",
     "Amphimedon_queenslandica": "amphimedon-queenslandica",
     "Amphimedon-queenslandica": "amphimedon-queenslandica",
@@ -35156,6 +36966,10 @@
     "Myxococcus_xanthus": "myxococcus-xanthus",
     "Myxococcus-xanthus": "myxococcus-xanthus",
     "myxococcus_xanthus": "myxococcus-xanthus",
+    "gemmata-obscuriglobus": "gemmata-obscuriglobus",
+    "Gemmata_obscuriglobus": "gemmata-obscuriglobus",
+    "Gemmata-obscuriglobus": "gemmata-obscuriglobus",
+    "gemmata_obscuriglobus": "gemmata-obscuriglobus",
     "escherichia-coli": "escherichia-coli",
     "Escherichia_coli": "escherichia-coli",
     "Escherichia-coli": "escherichia-coli",
@@ -35168,10 +36982,18 @@
     "Thermotoga_maritima": "thermotoga-maritima",
     "Thermotoga-maritima": "thermotoga-maritima",
     "thermotoga_maritima": "thermotoga-maritima",
+    "akkermansia-muciniphila": "akkermansia-muciniphila",
+    "Akkermansia_muciniphila": "akkermansia-muciniphila",
+    "Akkermansia-muciniphila": "akkermansia-muciniphila",
+    "akkermansia_muciniphila": "akkermansia-muciniphila",
     "paulinella-chromatophora": "paulinella-chromatophora",
     "Paulinella_chromatophora": "paulinella-chromatophora",
     "Paulinella-chromatophora": "paulinella-chromatophora",
     "paulinella_chromatophora": "paulinella-chromatophora",
+    "stentor-coeruleus": "stentor-coeruleus",
+    "Stentor_coeruleus": "stentor-coeruleus",
+    "Stentor-coeruleus": "stentor-coeruleus",
+    "stentor_coeruleus": "stentor-coeruleus",
     "tetrahymena-thermophila": "tetrahymena-thermophila",
     "Tetrahymena_thermophila": "tetrahymena-thermophila",
     "Tetrahymena-thermophila": "tetrahymena-thermophila",
@@ -35208,6 +37030,10 @@
     "Aspergillus_nidulans": "aspergillus-nidulans",
     "Aspergillus-nidulans": "aspergillus-nidulans",
     "aspergillus_nidulans": "aspergillus-nidulans",
+    "penicillium-rubens": "penicillium-rubens",
+    "Penicillium_rubens": "penicillium-rubens",
+    "Penicillium-rubens": "penicillium-rubens",
+    "penicillium_rubens": "penicillium-rubens",
     "saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces_cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
@@ -35276,6 +37102,10 @@
     "Marchantia_polymorpha": "marchantia-polymorpha",
     "Marchantia-polymorpha": "marchantia-polymorpha",
     "marchantia_polymorpha": "marchantia-polymorpha",
+    "porphyra-umbilicalis": "porphyra-umbilicalis",
+    "Porphyra_umbilicalis": "porphyra-umbilicalis",
+    "Porphyra-umbilicalis": "porphyra-umbilicalis",
+    "porphyra_umbilicalis": "porphyra-umbilicalis",
     "cyanidioschyzon-merolae": "cyanidioschyzon-merolae",
     "Cyanidioschyzon_merolae": "cyanidioschyzon-merolae",
     "Cyanidioschyzon-merolae": "cyanidioschyzon-merolae",
@@ -35528,6 +37358,7 @@
       "rousettus-aegyptiacus",
       "vicugna-pacos",
       "hippocampus-erectus",
+      "platynereis-dumerilii",
       "daphnia-pulex",
       "strigamia-maritima",
       "drosophila-melanogaster",
@@ -35545,6 +37376,7 @@
       "hydra-vulgaris",
       "aurelia-aurita",
       "mnemiopsis-leidyi",
+      "patiria-miniata",
       "holothuria-glaberrima",
       "apostichopus-japonicus",
       "saccoglossus-kowalevskii",
@@ -35557,6 +37389,7 @@
       "notospermus-geniculatus",
       "trichoplax-adhaerens",
       "dugesia-japonica",
+      "schistosoma-mansoni",
       "amphimedon-queenslandica",
       "adineta-vaga",
       "halobacterium-salinarum",
@@ -35571,10 +37404,13 @@
       "deinococcus-radiodurans",
       "bacillus-subtilis",
       "myxococcus-xanthus",
+      "gemmata-obscuriglobus",
       "escherichia-coli",
       "aliivibrio-fischeri",
       "thermotoga-maritima",
+      "akkermansia-muciniphila",
       "paulinella-chromatophora",
+      "stentor-coeruleus",
       "tetrahymena-thermophila",
       "guillardia-theta",
       "emiliania-huxleyi",
@@ -35584,6 +37420,7 @@
       "ectocarpus-siliculosus",
       "phytophthora-infestans",
       "aspergillus-nidulans",
+      "penicillium-rubens",
       "saccharomyces-cerevisiae",
       "schizosaccharomyces-pombe",
       "podospora-anserina",
@@ -35601,6 +37438,7 @@
       "volvox-carteri",
       "cyanophora-paradoxa",
       "marchantia-polymorpha",
+      "porphyra-umbilicalis",
       "cyanidioschyzon-merolae",
       "ginkgo-biloba",
       "oryza-sativa",

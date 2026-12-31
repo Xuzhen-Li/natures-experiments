@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:20:04Z",
+  "generated_at": "2026-12-31T21:27:35Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 19,
   "problems": [
@@ -12,30 +12,36 @@
       "species_slugs": [
         "turritopsis-dohrnii",
         "xenopus-tropicalis",
+        "platynereis-dumerilii",
         "ambystoma-mexicanum",
         "botrylloides-leachii",
         "nematostella-vectensis",
         "hydractinia-symbiolongicarpus",
         "hydra-vulgaris",
         "mnemiopsis-leidyi",
+        "patiria-miniata",
         "holothuria-glaberrima",
         "apostichopus-japonicus",
-        "dugesia-japonica"
+        "dugesia-japonica",
+        "stentor-coeruleus"
       ],
       "species_otts": [
         566397,
         940184,
+        305770,
         984726,
         158423,
         938118,
         35793,
         111442,
         161877,
+        174354,
         887212,
         721060,
-        101220
+        101220,
+        703499
       ],
-      "count": 11
+      "count": 14
     },
     {
       "id": "cancer_resistance",
@@ -78,7 +84,8 @@
         "ramazzottius-varieornatus",
         "adineta-vaga",
         "deinococcus-radiodurans",
-        "physcomitrium-patens"
+        "physcomitrium-patens",
+        "porphyra-umbilicalis"
       ],
       "species_otts": [
         47947,
@@ -86,9 +93,10 @@
         320817,
         681215,
         563955,
-        821359
+        821359,
+        726207
       ],
-      "count": 6
+      "count": 7
     },
     {
       "id": "longevity",
@@ -169,6 +177,7 @@
         "rosa-canina",
         "ophioglossum-reticulatum",
         "potamopyrgus-antipodarum",
+        "stentor-coeruleus",
         "saccharomyces-cerevisiae",
         "cryptococcus-neoformans",
         "phycomyces-blakesleeanus",
@@ -181,13 +190,14 @@
         333885,
         901720,
         1096310,
+        703499,
         356221,
         48333,
         735973,
         709894,
         309263
       ],
-      "count": 10
+      "count": 11
     },
     {
       "id": "genome_expansion",
@@ -233,6 +243,7 @@
         "sapria-himalayana",
         "photocorynus-spiniceps",
         "trichoplax-adhaerens",
+        "schistosoma-mansoni",
         "nanoarchaeum-equitans",
         "prochlorococcus-marinus",
         "paulinella-chromatophora",
@@ -247,6 +258,7 @@
         1053599,
         3630306,
         570365,
+        191483,
         395935,
         4646,
         247676,
@@ -257,7 +269,7 @@
         694358,
         537032
       ],
-      "count": 12
+      "count": 13
     },
     {
       "id": "extreme_metabolism",
@@ -280,6 +292,7 @@
         "thermoplasma-acidophilum",
         "sulfolobus-acidocaldarius",
         "prochlorococcus-marinus",
+        "gemmata-obscuriglobus",
         "escherichia-coli",
         "thermotoga-maritima",
         "emiliania-huxleyi",
@@ -301,12 +314,13 @@
         891210,
         98118,
         4646,
+        686207,
         756477,
         1044370,
         695761,
         753596
       ],
-      "count": 19
+      "count": 20
     },
     {
       "id": "hypoxia_tolerance",
@@ -358,9 +372,11 @@
         "bugula-neritina",
         "exaiptasia-diaphana",
         "euprymna-scolopes",
+        "schistosoma-mansoni",
         "nanoarchaeum-equitans",
         "bacteroides-thetaiotaomicron",
         "aliivibrio-fischeri",
+        "akkermansia-muciniphila",
         "paulinella-chromatophora",
         "guillardia-theta",
         "toxoplasma-gondii",
@@ -380,9 +396,11 @@
         100737,
         135923,
         528814,
+        191483,
         395935,
         41294,
         79581,
+        39156,
         247676,
         5247740,
         252145,
@@ -395,7 +413,7 @@
         1002450,
         1073327
       ],
-      "count": 20
+      "count": 22
     },
     {
       "id": "terrestrialization",
@@ -443,6 +461,7 @@
         "streptomyces-coelicolor",
         "bacillus-subtilis",
         "aspergillus-nidulans",
+        "penicillium-rubens",
         "selaginella-moellendorffii",
         "artemisia-annua",
         "catharanthus-roseus",
@@ -457,13 +476,14 @@
         102276,
         1084928,
         117339,
+        1034308,
         799880,
         637444,
         524094,
         756728,
         160850
       ],
-      "count": 12
+      "count": 13
     },
     {
       "id": "sensory_extreme",
@@ -476,6 +496,7 @@
         "apis-mellifera",
         "octopus-bimaculoides",
         "dionaea-muscipula",
+        "platynereis-dumerilii",
         "limulus-polyphemus",
         "aurelia-aurita",
         "aplysia-californica",
@@ -493,6 +514,7 @@
         461645,
         609510,
         14971,
+        305770,
         511973,
         404481,
         51009,
@@ -504,7 +526,7 @@
         120245,
         422679
       ],
-      "count": 15
+      "count": 16
     },
     {
       "id": "appendage_innovation",
@@ -597,7 +619,7 @@
     }
   ],
   "by_intake_type": {
-    "classic_solved": 104,
+    "classic_solved": 112,
     "emerging_model": 24,
     "understudied_experiment": 2
   },

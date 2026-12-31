@@ -8,19 +8,19 @@
 
 ## 问题目录
 
-- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（16 个物种）
-- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（13 个物种）
+- [真核生物、线粒体与质体从哪里来](#eukaryote-organelles)（17 个物种）
+- [多细胞个体怎样形成，合作怎样维持](#multicellularity)（14 个物种）
 - [适应性免疫怎样出现，又怎样被拆掉](#adaptive-immunity)（18 个物种）
 - [DNA 损伤、干燥、高盐和寒冷中怎样活下来](#dna-repair-extremes)（16 个物种）
-- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（11 个物种）
+- [失去的身体部分怎样重新长出来，衰老能不能退回去](#regeneration)（13 个物种）
 - [性别、重组和繁殖方式怎样改变遗传的传递](#sex-reproduction)（15 个物种）
 - [身体构型怎样建成，又怎样被拉长、简化或改道](#development-body-plan)（20 个物种）
 - [有些个体为什么老得慢，或者几乎不按通常的方式衰老](#ageing)（12 个物种）
-- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（14 个物种）
-- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（14 个物种）
+- [两个物种怎样合成一套代谢，甚至合成一个细胞器](#symbiosis)（16 个物种）
+- [没有典型感官或神经系统时，刺激怎样被感知和响应](#sensory-behaviour)（15 个物种）
 - [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（24 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（13 个物种）
-- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（12 个物种）
+- [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（13 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -46,6 +46,7 @@
 | [细小裸藻 · *Euglena gracilis*](Protozoa/Euglenozoa/Euglenoidea/Euglenida/Euglenaceae/Euglena/Euglena_gracilis/README.md) | 光合眼虫，核基因组中有来自多个光合谱系的基因，支持其质体获得过程涉及多个来源的假说。这不是初级质体起源本身。 | 只解决了问题的一部分 |
 | [Cyanophora paradoxa · *Cyanophora paradoxa*](Plantae/Glaucophyta/Glaucophyceae/Glaucocystales/Glaucocystaceae/Cyanophora/Cyanophora_paradoxa/README.md) | 灰胞藻代表原始质体生物中较早分化的一类。其质体保留肽聚糖，基因组比较支持植物和藻类的原始质体只有一次起源。 | 只解决了问题的一部分 |
 | [Guillardia theta · *Guillardia theta*](Chromista/Cryptophyta/Cryptophyceae/Pyrenomonadales/Geminigeraceae/Guillardia/Guillardia_theta/README.md) | 隐藻保留了被吞入的真核藻类的缩小细胞核，即类核体，可用于研究次级内共生中内共生体的残余基因组为什么没有完全消失。 | 只解决了问题的一部分 |
+| [隐球出芽菌 · *Gemmata obscuriglobus*](Bacteria/Planctomycetota/Planctomycetia/Gemmatales/Gemmataceae/Gemmata/Gemmata_obscuriglobus/README.md) | 属于浮霉菌门的细菌，拟核由两层膜包裹，并以出芽方式分裂。它可用于比较细菌内部分区与真核细胞核。 | 只解决了问题的一部分 |
 
 <a id="multicellularity"></a>
 
@@ -68,6 +69,7 @@
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 群体苔藓动物，摄食个员排列成两列。群体中个员怎样分工，本页没有展开。 | 只解决了问题的一部分 |
 | [Capsaspora owczarzaki · *Capsaspora owczarzaki*](Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md) | 能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。 | 只解决了问题的一部分 |
 | [Spizellomyces punctatus · *Spizellomyces punctatus*](Fungi/Chytridiomycota/Chytridiomycetes/Spizellomycetales/Spizellomycetaceae/Spizellomyces/Spizellomyces_punctatus/README.md) | 多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。 | 只解决了问题的一部分 |
+| [Porphyra umbilicalis · *Porphyra umbilicalis*](Plantae/Rhodophyta/Bangiophyceae/Bangiales/Bangiaceae/Porphyra/Porphyra_umbilicalis/README.md) | 多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。 | 只解决了问题的一部分 |
 
 <a id="adaptive-immunity"></a>
 
@@ -140,6 +142,8 @@
 | [仿刺参 · *Apostichopus japonicus*](Animalia/Echinodermata/Holothuroidea/Synallactida/Stichopodidae/Apostichopus/Apostichopus_japonicus/README.md) | 排脏后可以再生肠道。2026 年研究显示，干扰 AjTEAD1 会抑制肠道再生，并减弱细胞增殖。 | 只解决了问题的一部分 |
 | [利氏菊海鞘 · *Botrylloides leachii*](Animalia/Chordata/Ascidiacea/Stolidobranchia/Styelidae/Botrylloides/Botrylloides_leachii/README.md) | 去掉群体中全部成体后，功能完整的成体可以从共用血管系统形成，大约需要 10 天。启动新个员的细胞来源仍未收束。 | 只解决了问题的一部分 |
 | [Holothuria glaberrima · *Holothuria glaberrima*](Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md) | 肠道再生早期出现大量差异表达转录本。哪些基因驱动肠道重新形成，仍未收束。 | 只解决了问题的一部分 |
+| [Stentor coeruleus · *Stentor coeruleus*](Chromista/Ciliophora/Heterotrichea/Heterotrichida/Stentoridae/Stentor/Stentor_coeruleus/README.md) | 单个巨大细胞切除大部分后，剩余部分能重新组织成较小但比例正常的细胞。Mob1 蛋白参与这一再生过程。 | 只解决了问题的一部分 |
+| [Patiria miniata · *Patiria miniata*](Animalia/Echinodermata/Asteroidea/Valvatida/Asterinidae/Patiria/Patiria_miniata/README.md) | *Patiria miniata*幼虫被切成两半后能重新形成完整幼虫；再生涉及三个胚层的细胞命运重新分配。 | 只解决了问题的一部分 |
 
 <a id="sex-reproduction"></a>
 
@@ -237,6 +241,8 @@
 | [多室草苔虫 · *Bugula neritina*](Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md) | 共生细菌 Candidatus Endobugula sertula 合成苔藓虫素，使幼虫不易被捕食者取食。 | 这一物种上的关键事实已经比较清楚 |
 | [Rhizophagus irregularis · *Rhizophagus irregularis*](Fungi/Glomeromycota/Glomeromycetes/Glomerales/Glomeraceae/Rhizophagus/Rhizophagus_irregularis/README.md) | 模式丛枝菌根真菌，必须依赖活的宿主植物。染色体级基因组显示，营养运输相关基因既有古老来源，也有该谱系特有的新基因。 | 只解决了问题的一部分 |
 | [玉米黑粉菌 · *Ustilago maydis*](Fungi/Basidiomycota/Ustilaginomycetes/Ustilaginales/Ustilaginaceae/Ustilago/Ustilago_maydis/README.md) | 作为互利共生的对照，这种活体营养真菌依赖活的玉米组织增殖。不同感染阶段表达的效应因子具有不同的演化速度。 | 只解决了问题的一部分 |
+| [嗜黏蛋白阿克曼菌 · *Akkermansia muciniphila*](Bacteria/Verrucomicrobiota/Verrucomicrobiae/Verrucomicrobiales/Akkermansiaceae/Akkermansia/Akkermansia_muciniphila/README.md) | 生活在肠道黏液层中的疣微菌门细菌，可以把黏蛋白作为唯一的碳源和氮源；小鼠实验显示它会影响肠道屏障和宿主代谢。 | 只解决了问题的一部分 |
+| [曼森氏裂体吸虫 · *Schistosoma mansoni*](Animalia/Platyhelminthes/Trematoda/Diplostomida/Schistosomatidae/Schistosoma/Schistosoma_mansoni/README.md) | 寄生性扁形动物，脂质代谢存在缺陷，因此依赖宿主获取所需物质；转录过程中还存在较普遍的反式剪接。 | 只解决了问题的一部分 |
 
 <a id="sensory-behaviour"></a>
 
@@ -260,6 +266,7 @@
 | [加州海兔 · *Aplysia californica*](Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md) | 学习与记忆的细胞和分子研究模型。长期敏感化后 1 天内有广泛转录变化，一周之内几乎所有转录变化回到基线。 | 只解决了问题的一部分 |
 | [Acanthamoeba castellanii · *Acanthamoeba castellanii*](Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md) | 单细胞、自由生活的阿米巴已具有完整的酪氨酸激酶信号系统，以及多种预测的模式识别受体，为多细胞生物信号系统的起源提供了参照。 | 只解决了问题的一部分 |
 | [多形拟杆菌 · *Bacteroides thetaiotaomicron*](Bacteria/Bacteroidota/Bacteroidia/Bacteroidales/Bacteroidaceae/Bacteroides/Bacteroides_thetaiotaomicron/README.md) | 肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。 | 只解决了问题的一部分 |
+| [Platynereis dumerilii · *Platynereis dumerilii*](Animalia/Annelida/Polychaeta/Phyllodocida/Nereididae/Platynereis/Platynereis_dumerilii/README.md) | 海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。 | 只解决了问题的一部分 |
 
 <a id="genome-size"></a>
 
@@ -336,4 +343,5 @@
 | [葡萄 · *Vitis vinifera*](Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md) | 酚类化合物参与防御和葡萄酒品质。成熟和灰霉病感染会改变酚类谱，变化主要涉及羟基肉桂酸和甲氧基化合物。 | 只解决了问题的一部分 |
 | [黄花蒿 · *Artemisia annua*](Plantae/Tracheophyta/Magnoliopsida/Asterales/Asteraceae/Artemisia/Artemisia_annua/README.md) | AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。 | 只解决了问题的一部分 |
 | [Notospermus geniculatus · *Notospermus geniculatus*](Animalia/Nemertea/Pilidiophora/Heteronemertea/Lineidae/Notospermus/Notospermus_geniculatus/README.md) | 纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。 | 只解决了问题的一部分 |
+| [Penicillium rubens · *Penicillium rubens*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Penicillium/Penicillium_rubens/README.md) | 生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。 | 只解决了问题的一部分 |
 

@@ -86,6 +86,11 @@
           "species_id": "guillardia-theta",
           "contribution_zh": "隐藻保留了被吞入的真核藻类的缩小细胞核，即类核体，可用于研究次级内共生中内共生体的残余基因组为什么没有完全消失。",
           "status": "partial"
+        },
+        {
+          "species_id": "gemmata-obscuriglobus",
+          "contribution_zh": "属于浮霉菌门的细菌，拟核由两层膜包裹，并以出芽方式分裂。它可用于比较细菌内部分区与真核细胞核。",
+          "status": "partial"
         }
       ]
     },
@@ -157,6 +162,11 @@
         {
           "species_id": "spizellomyces-punctatus",
           "contribution_zh": "多核孢子囊经过同步核分裂后，分隔成许多游动孢子。它展示的是多核阶段与单细胞阶段之间的转换，不是稳定的多细胞个体。",
+          "status": "partial"
+        },
+        {
+          "species_id": "porphyra-umbilicalis",
+          "contribution_zh": "多细胞红藻，生长在高潮间带。红藻的细胞骨架动力蛋白种类很少，这可能限制了细胞和多细胞结构的大小。",
           "status": "partial"
         }
       ]
@@ -403,6 +413,16 @@
         {
           "species_id": "holothuria-glaberrima",
           "contribution_zh": "肠道再生早期出现大量差异表达转录本。哪些基因驱动肠道重新形成，仍未收束。",
+          "status": "partial"
+        },
+        {
+          "species_id": "stentor-coeruleus",
+          "contribution_zh": "单个巨大细胞切除大部分后，剩余部分能重新组织成较小但比例正常的细胞。Mob1 蛋白参与这一再生过程。",
+          "status": "partial"
+        },
+        {
+          "species_id": "patiria-miniata",
+          "contribution_zh": "*Patiria miniata*幼虫被切成两半后能重新形成完整幼虫；再生涉及三个胚层的细胞命运重新分配。",
           "status": "partial"
         }
       ]
@@ -737,6 +757,16 @@
           "species_id": "ustilago-maydis",
           "contribution_zh": "作为互利共生的对照，这种活体营养真菌依赖活的玉米组织增殖。不同感染阶段表达的效应因子具有不同的演化速度。",
           "status": "partial"
+        },
+        {
+          "species_id": "akkermansia-muciniphila",
+          "contribution_zh": "生活在肠道黏液层中的疣微菌门细菌，可以把黏蛋白作为唯一的碳源和氮源；小鼠实验显示它会影响肠道屏障和宿主代谢。",
+          "status": "partial"
+        },
+        {
+          "species_id": "schistosoma-mansoni",
+          "contribution_zh": "寄生性扁形动物，脂质代谢存在缺陷，因此依赖宿主获取所需物质；转录过程中还存在较普遍的反式剪接。",
+          "status": "partial"
         }
       ]
     },
@@ -813,6 +843,11 @@
         {
           "species_id": "bacteroides-thetaiotaomicron",
           "contribution_zh": "肠道细菌通过多糖利用位点识别特定的复杂寡糖，再启动相应的降解系统。不同多糖利用位点的专一性很高。",
+          "status": "partial"
+        },
+        {
+          "species_id": "platynereis-dumerilii",
+          "contribution_zh": "海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。",
           "status": "partial"
         }
       ]
@@ -1079,6 +1114,11 @@
         {
           "species_id": "notospermus-geniculatus",
           "contribution_zh": "纽形动物门的基因组证据显示，冠轮动物中存在谱系特有的先天免疫和毒素相关基因扩张。这里依据的是基因家族分析，尚未确定该种产生的具体毒素。",
+          "status": "partial"
+        },
+        {
+          "species_id": "penicillium-rubens",
+          "contribution_zh": "生产青霉素的丝状真菌。高产菌株中青霉素前体合成相关基因的表达增强，工业菌株还出现了青霉素合成基因簇的扩增。",
           "status": "partial"
         }
       ]
@@ -1542,6 +1582,30 @@
     ],
     "strigamia-maritima": [
       "land-transition"
+    ],
+    "stentor-coeruleus": [
+      "regeneration"
+    ],
+    "gemmata-obscuriglobus": [
+      "eukaryote-organelles"
+    ],
+    "platynereis-dumerilii": [
+      "sensory-behaviour"
+    ],
+    "patiria-miniata": [
+      "regeneration"
+    ],
+    "penicillium-rubens": [
+      "secondary-metabolism"
+    ],
+    "akkermansia-muciniphila": [
+      "symbiosis"
+    ],
+    "porphyra-umbilicalis": [
+      "multicellularity"
+    ],
+    "schistosoma-mansoni": [
+      "symbiosis"
     ]
   }
 }
