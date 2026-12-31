@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T21:59:25Z",
+  "generated_at": "2026-12-31T22:00:22Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 159,
   "species": [
@@ -15831,6 +15831,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/6850/6853"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Simpson SD, et al. (2017). The Draft Genome and Transcriptome of the Atlantic Horseshoe Crab, Limulus polyphemus. International journal of genomics.",
+          "url": "https://doi.org/10.1155/2017/7636513"
         }
       ],
       "pending_notes": [
@@ -17151,6 +17157,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/8296/8297"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Keinath MC, et al. (2015). Initial characterization of the large genome of the salamander Ambystoma mexicanum using shotgun and laser capture chromosome sequencing. Scientific reports.",
+          "url": "https://doi.org/10.1038/srep16413"
         }
       ],
       "pending_notes": [
@@ -18684,6 +18696,12 @@
           "tier": 1,
           "citation": "OneZoom 生命树与 GBIF 2255972",
           "url": "https://www.gbif.org/species/2255972"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Zenkert C, et al. (2011). Morphological and molecular analysis of the Nematostella vectensis cnidom. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0022725"
         }
       ],
       "pending_notes": [
@@ -19116,6 +19134,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/6087/798223"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Ambrosone A, et al. (2012). Hymyc1 downregulation promotes stem cell proliferation in Hydra vulgaris. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0030660"
         }
       ],
       "pending_notes": [
@@ -19340,6 +19364,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/6145/45351"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Pallasdies F, et al. (2019). From single neurons to behavior in the jellyfish Aurelia aurita. eLife.",
+          "url": "https://doi.org/10.7554/elife.50084"
         }
       ],
       "pending_notes": [
@@ -20910,6 +20940,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/59239/29159"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Ballesta-Artero I, et al. (2017). Environmental factors regulating gaping activity of the bivalve Arctica islandica in Northern Norway. Marine biology.",
+          "url": "https://doi.org/10.1007/s00227-017-3144-7"
         }
       ],
       "pending_notes": [
@@ -21123,6 +21159,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/6613/70204"
+        },
+        {
+          "id": "S6",
+          "tier": 1,
+          "citation": "Collins AJ, et al. (2015). Comparative genomics of Roseobacter clade bacteria isolated from the accessory nidamental gland of Euprymna scolopes. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2015.00123"
         }
       ],
       "pending_notes": [
@@ -24119,6 +24161,12 @@
           "tier": 1,
           "citation": "Wang W, He Z, Wang Q, Yang Y (2025). Cultivation of Bdelloid Rotifer Adineta vaga with Synthetic Medium and Characterization of Associated Bacteria. Biology.",
           "url": "https://doi.org/10.3390/biology14111507"
+        },
+        {
+          "id": "S5",
+          "tier": 1,
+          "citation": "Arkhipova IR, et al. (2013). Endonuclease-containing Penelope retrotransposons in the bdelloid rotifer Adineta vaga exhibit unusual structural features and play a role in expansion of host gene families. Mobile DNA.",
+          "url": "https://doi.org/10.1186/1759-8753-4-19"
         }
       ],
       "pending_notes": [

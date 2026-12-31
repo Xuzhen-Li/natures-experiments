@@ -33,6 +33,10 @@
 
 *Robust foot regeneration rates were lost in the Oligactis clade. Campos SE, Naziri S, Crane J, et al. (2025). Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra. Nature Communications, Fig. 1. doi:10.1038/s41467-025-66299-2 (PMC12748876). Licence: CC BY 4.0; reproduced unchanged.*
 
+![水螅间质干细胞形成刺细胞、腺细胞和神经元的分化途径，以及 Hymyc1 干扰的影响](../../../../../../../../figures/verified_20270101_wave14r/PMC3264606.jpg)
+
+水螅间质干细胞形成刺细胞、腺细胞和神经元的分化途径，以及 Hymyc1 干扰的影响。Ambrosone A, et al. (2012). Hymyc1 downregulation promotes stem cell proliferation in Hydra vulgaris. PloS one, Fig. 8. [doi:10.1371/journal.pone.0030660](https://doi.org/10.1371/journal.pone.0030660) ([PMC3264606](https://pmc.ncbi.nlm.nih.gov/articles/PMC3264606/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 很少衰老的迹象，以及并不相同的足部再生
@@ -112,10 +116,12 @@ NCBI Datasets 记录的 Hydra vulgaris 参考基因组为 `GCF_037890685.1`，�
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6085 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6085/dataset_report) | 来源 | 参考组装 GCF_037890685.1，834,212,037 bp |
 | `S4` | `1` | OneZoom 生命树与 GBIF 5185782 [https://www.gbif.org/species/5185782](https://www.gbif.org/species/5185782) | 来源 | OTT 111442 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6087/798223](https://timetree.org/pairwise/6087/798223) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Ambrosone A, et al. (2012). Hymyc1 downregulation promotes stem cell proliferation in Hydra vulgaris. PloS one. [https://doi.org/10.1371/journal.pone.0030660](https://doi.org/10.1371/journal.pone.0030660) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Hydra_vulgaris.jpg](https://commons.wikimedia.org/wiki/File:Hydra_vulgaris.jpg)。普通水螅（Hydra vulgaris）。摄影：Samantha Makrocka，许可协议：CC BY 4.0。
+- 论文配图：Ambrosone A, et al. (2012). [Hymyc1 downregulation promotes stem cell proliferation in Hydra vulgaris](https://doi.org/10.1371/journal.pone.0030660), Fig. 8. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -321,6 +327,12 @@ NCBI Datasets 记录的 Hydra vulgaris 参考基因组为 `GCF_037890685.1`，�
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/6087/798223"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Ambrosone A, et al. (2012). Hymyc1 downregulation promotes stem cell proliferation in Hydra vulgaris. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0030660"
     }
   ],
   "pending_notes": [

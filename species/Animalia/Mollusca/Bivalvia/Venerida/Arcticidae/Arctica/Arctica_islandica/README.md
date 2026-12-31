@@ -33,6 +33,10 @@
 
 *北极蛤在不同氧条件下的基因表达。Philipp EE, et al. (2012). Gene expression and physiological changes of different populations of the long-lived bivalve Arctica islandica under low oxygen conditions. PloS one, Fig. 2. doi:10.1371/journal.pone.0044621 (PMC3446923). Licence: CC BY 4.0; reproduced unchanged.*
 
+![北极蛤 Arctica islandica 贝壳张开程度的月度变化](../../../../../../../../figures/verified_20270101_wave14r/PMC5409809.jpg)
+
+北极蛤 Arctica islandica 贝壳张开程度的月度变化。Ballesta-Artero I, et al. (2017). Environmental factors regulating gaping activity of the bivalve Arctica islandica in Northern Norway. Marine biology, Fig. 3. [doi:10.1007/s00227-017-3144-7](https://doi.org/10.1007/s00227-017-3144-7) ([PMC5409809](https://pmc.ncbi.nlm.nih.gov/articles/PMC5409809/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 长寿、氧化应激与低氧耐受
@@ -111,10 +115,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arcti
 | `S4` | `1` | OneZoom 生命树与 GBIF 5189341 [https://www.gbif.org/species/5189341](https://www.gbif.org/species/5189341) | 来源 | OTT 1023549；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q856177: Arctica islandica [https://www.wikidata.org/wiki/Q856177](https://www.wikidata.org/wiki/Q856177) | 来源 | 中文名北极蛤 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/59239/29159](https://timetree.org/pairwise/59239/29159) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Ballesta-Artero I, et al. (2017). Environmental factors regulating gaping activity of the bivalve Arctica islandica in Northern Norway. Marine biology. [https://doi.org/10.1007/s00227-017-3144-7](https://doi.org/10.1007/s00227-017-3144-7) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Arctica_islandica_valves.jpg](https://commons.wikimedia.org/wiki/File:Arctica_islandica_valves.jpg)。产自北海的北极蛤贝壳。作者：Hans Hillewaert，许可协议：CC BY-SA 4.0。
+- 论文配图：Ballesta-Artero I, et al. (2017). [Environmental factors regulating gaping activity of the bivalve Arctica islandica in Northern Norway](https://doi.org/10.1007/s00227-017-3144-7), Fig. 3. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -330,6 +336,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arcti
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/59239/29159"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Ballesta-Artero I, et al. (2017). Environmental factors regulating gaping activity of the bivalve Arctica islandica in Northern Norway. Marine biology.",
+      "url": "https://doi.org/10.1007/s00227-017-3144-7"
     }
   ],
   "pending_notes": [

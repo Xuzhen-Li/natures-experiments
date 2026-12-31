@@ -33,6 +33,10 @@
 
 *Biological events during Nematostella wound healing. DuBuc TQ, Traylor-Knowles N, Martindale MQ (2014). Initiating a regenerative response; cellular and molecular features of wound healing in the cnidarian Nematostella vectensis. BMC Biology, Fig. 2. doi:10.1186/1741-7007-12-24 (PMC4229989). Licence: CC BY 4.0; reproduced unchanged.*
 
+![星状海葵 Nematostella vectensis 的不同类型刺丝囊](../../../../../../../../figures/verified_20270101_wave14r/PMC3145756.jpg)
+
+星状海葵 Nematostella vectensis 的不同类型刺丝囊。Zenkert C, et al. (2011). Morphological and molecular analysis of the Nematostella vectensis cnidom. PloS one, Fig. 1. [doi:10.1371/journal.pone.0022725](https://doi.org/10.1371/journal.pone.0022725) ([PMC3145756](https://pmc.ncbi.nlm.nih.gov/articles/PMC3145756/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 口—反口轴，以及受伤后的愈合
@@ -111,10 +115,12 @@ NCBI Datasets 档里的参考基因组是 `GCA_932526225.2`，Chromosome 级别�
 | `S3` | `1` | DuBuc TQ, Traylor-Knowles N, Martindale MQ (2014). Initiating a regenerative response; cellular and molecular features of wound healing in the cnidarian Nematostella vectensis. BMC Biology. [https://doi.org/10.1186/1741-7007-12-24](https://doi.org/10.1186/1741-7007-12-24) | 来源 | 伤口愈合过程，CC BY |
 | `S4` | `1` | NCBI Datasets v2 genome report, TaxID 45351 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45351/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45351/dataset_report) | 来源 | 参考组装 GCA_932526225.2，269,873,207 bp，15 条染色体 |
 | `S5` | `1` | OneZoom 生命树与 GBIF 2255972 [https://www.gbif.org/species/2255972](https://www.gbif.org/species/2255972) | 来源 | OTT 938118 |
+| `S6` | `1` | Zenkert C, et al. (2011). Morphological and molecular analysis of the Nematostella vectensis cnidom. PloS one. [https://doi.org/10.1371/journal.pone.0022725](https://doi.org/10.1371/journal.pone.0022725) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Nematostella_vectensis_(I1425)_017_(31164408140).jpg](https://commons.wikimedia.org/wiki/File:Nematostella_vectensis_(I1425)_017_(31164408140).jpg)。星状海葵（Nematostella vectensis），约 20 mm。马里兰州 Edgewater，Rhode River。摄影：Robert Aguilar, Smithsonian Environmental Research Center，许可协议：CC BY 2.0。
+- 论文配图：Zenkert C, et al. (2011). [Morphological and molecular analysis of the Nematostella vectensis cnidom](https://doi.org/10.1371/journal.pone.0022725), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -317,6 +323,12 @@ NCBI Datasets 档里的参考基因组是 `GCA_932526225.2`，Chromosome 级别�
       "tier": 1,
       "citation": "OneZoom 生命树与 GBIF 2255972",
       "url": "https://www.gbif.org/species/2255972"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Zenkert C, et al. (2011). Morphological and molecular analysis of the Nematostella vectensis cnidom. PloS one.",
+      "url": "https://doi.org/10.1371/journal.pone.0022725"
     }
   ],
   "pending_notes": [

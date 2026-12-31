@@ -33,6 +33,10 @@
 
 *海月水母属 Aurelia 的生活周期。Brekhman V, et al. (2015). Transcriptome profiling of the dynamic life cycle of the scypohozoan jellyfish Aurelia aurita. BMC genomics, Fig. 1. doi:10.1186/s12864-015-1320-z (PMC4334923). Licence: CC BY 4.0; reproduced unchanged.*
 
+![海月水母的身体结构及游泳模型](../../../../../../../../figures/verified_20270101_wave14r/PMC6999044.jpg)
+
+海月水母的身体结构及游泳模型。Pallasdies F, et al. (2019). From single neurons to behavior in the jellyfish Aurelia aurita. eLife, Fig. 1. [doi:10.7554/elife.50084](https://doi.org/10.7554/elife.50084) ([PMC6999044](https://pmc.ncbi.nlm.nih.gov/articles/PMC6999044/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S7]
+
 ---
 
 ## 自然志 · 从固着的水螅体到自由游动的水母
@@ -111,10 +115,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurel
 | `S4` | `1` | OneZoom 生命树与 GBIF 2264442 [https://www.gbif.org/species/2264442](https://www.gbif.org/species/2264442) | 来源 | OTT 404481；GBIF ACCEPTED |
 | `S5` | `1` | Wikidata Q26864: Aurelia aurita [https://www.wikidata.org/wiki/Q26864](https://www.wikidata.org/wiki/Q26864) | 来源 | 中文名海月水母 |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6145/45351](https://timetree.org/pairwise/6145/45351) | 来源 | 谱系分化估计 |
+| `S7` | `1` | Pallasdies F, et al. (2019). From single neurons to behavior in the jellyfish Aurelia aurita. eLife. [https://doi.org/10.7554/elife.50084](https://doi.org/10.7554/elife.50084) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:21_Underwater_world_-_jellyfish_in_Valencia_Aquarium,_Spain_-_moon_jellyfish_(Aurelia_aurita).jpg](https://commons.wikimedia.org/wiki/File:21_Underwater_world_-_jellyfish_in_Valencia_Aquarium,_Spain_-_moon_jellyfish_(Aurelia_aurita).jpg)。西班牙瓦伦西亚海洋馆中的海月水母。作者：Marek Ślusarczyk，许可协议：CC BY 3.0。
+- 论文配图：Pallasdies F, et al. (2019). [From single neurons to behavior in the jellyfish Aurelia aurita](https://doi.org/10.7554/elife.50084), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -326,6 +332,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_004194415.1`，记录名为 Aurel
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/6145/45351"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Pallasdies F, et al. (2019). From single neurons to behavior in the jellyfish Aurelia aurita. eLife.",
+      "url": "https://doi.org/10.7554/elife.50084"
     }
   ],
   "pending_notes": [

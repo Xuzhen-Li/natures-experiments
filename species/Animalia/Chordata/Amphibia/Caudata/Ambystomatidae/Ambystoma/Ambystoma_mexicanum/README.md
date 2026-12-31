@@ -33,6 +33,10 @@
 
 *Accessory limb model (ALM) experiments at the four orientations. Yamamoto S, Furukawa S, Ohashi A, et al. (2026). Dorsoventral-mediated Shh induction is required for axolotl limb regeneration. eLife, Fig. 1. doi:10.7554/elife.106917 (PMC12875611). Licence: CC BY 4.0; reproduced unchanged.*
 
+![墨西哥钝口螈基因组中重复元件的分布](../../../../../../../../figures/verified_20270101_wave14r/PMC4639759.jpg)
+
+墨西哥钝口螈基因组中重复元件的分布。Keinath MC, et al. (2015). Initial characterization of the large genome of the salamander Ambystoma mexicanum using shotgun and laser capture chromosome sequencing. Scientific reports, Fig. 3. [doi:10.1038/srep16413](https://doi.org/10.1038/srep16413) ([PMC4639759](https://pmc.ncbi.nlm.nih.gov/articles/PMC4639759/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 肢体再生，以及很大的基因组
@@ -113,10 +117,12 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_040938575.1`，Chromosome �
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 8296 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8296/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8296/dataset_report) | 来源 | 参考组装 GCF_040938575.1，29,117,848,270 bp，21 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2431950 [https://www.gbif.org/species/2431950](https://www.gbif.org/species/2431950) | 来源 | OTT 984726 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/8296/8297](https://timetree.org/pairwise/8296/8297) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Keinath MC, et al. (2015). Initial characterization of the large genome of the salamander Ambystoma mexicanum using shotgun and laser capture chromosome sequencing. Scientific reports. [https://doi.org/10.1038/srep16413](https://doi.org/10.1038/srep16413) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Ambystoma_mexicanum_at_Vancouver_Aquarium.jpg](https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_at_Vancouver_Aquarium.jpg)。温哥华水族馆的墨西哥钝口螈（Ambystoma mexicanum）。摄影：ZeWrestler，许可协议：CC BY 3.0。
+- 论文配图：Keinath MC, et al. (2015). [Initial characterization of the large genome of the salamander Ambystoma mexicanum using shotgun and laser capture chromosome sequencing](https://doi.org/10.1038/srep16413), Fig. 3. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -322,6 +328,12 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_040938575.1`，Chromosome �
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/8296/8297"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Keinath MC, et al. (2015). Initial characterization of the large genome of the salamander Ambystoma mexicanum using shotgun and laser capture chromosome sequencing. Scientific reports.",
+      "url": "https://doi.org/10.1038/srep16413"
     }
   ],
   "pending_notes": [

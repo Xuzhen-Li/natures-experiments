@@ -33,6 +33,10 @@
 
 *Example squid-colonization assay showing the bioluminescence of animals. Donnelly S, Giacobe EJ, Cook NM, et al. (2023). Quantification of the capacity of Vibrio fischeri to establish symbiosis with Euprymna scolopes. PLoS ONE, Fig. 1. doi:10.1371/journal.pone.0287519 (PMC10343157). Licence: CC BY 4.0; reproduced unchanged.*
 
+![夏威夷短尾乌贼副缠卵腺及相关细菌](../../../../../../../../figures/verified_20270101_wave14r/PMC4337385.jpg)
+
+夏威夷短尾乌贼副缠卵腺及相关细菌。Collins AJ, et al. (2015). Comparative genomics of Roseobacter clade bacteria isolated from the accessory nidamental gland of Euprymna scolopes. Frontiers in microbiology, Fig. 1. [doi:10.3389/fmicb.2015.00123](https://doi.org/10.3389/fmicb.2015.00123) ([PMC4337385](https://pmc.ncbi.nlm.nih.gov/articles/PMC4337385/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
+
 ---
 
 ## 自然志 · 孵化后才建立的发光器共生
@@ -110,10 +114,12 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome �
 | `S3` | `1` | NCBI Datasets v2 genome report, TaxID 6613 [https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6613/dataset_report](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6613/dataset_report) | 来源 | 参考组装 GCF_053919585.1，5,899,119,343 bp，46 条染色体 |
 | `S4` | `1` | OneZoom 生命树与 GBIF 2289092 [https://www.gbif.org/species/2289092](https://www.gbif.org/species/2289092) | 来源 | OTT 528814 |
 | `S5` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/6613/70204](https://timetree.org/pairwise/6613/70204) | 来源 | 谱系分化估计 |
+| `S6` | `1` | Collins AJ, et al. (2015). Comparative genomics of Roseobacter clade bacteria isolated from the accessory nidamental gland of Euprymna scolopes. Frontiers in microbiology. [https://doi.org/10.3389/fmicb.2015.00123](https://doi.org/10.3389/fmicb.2015.00123) | 来源 | 补充论文配图 |
 
 ### 图片版权与署名
 
 - 主图：[File:Euprymna_scolopes.jpg](https://commons.wikimedia.org/wiki/File:Euprymna_scolopes.jpg)。夏威夷短尾乌贼（Euprymna scolopes）。摄影：R. L. Hudson，许可协议：公有领域。
+- 论文配图：Collins AJ, et al. (2015). [Comparative genomics of Roseobacter clade bacteria isolated from the accessory nidamental gland of Euprymna scolopes](https://doi.org/10.3389/fmicb.2015.00123), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
@@ -316,6 +322,12 @@ NCBI Datasets 给它的参考基因组记录是 `GCF_053919585.1`，Chromosome �
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/6613/70204"
+    },
+    {
+      "id": "S6",
+      "tier": 1,
+      "citation": "Collins AJ, et al. (2015). Comparative genomics of Roseobacter clade bacteria isolated from the accessory nidamental gland of Euprymna scolopes. Frontiers in microbiology.",
+      "url": "https://doi.org/10.3389/fmicb.2015.00123"
     }
   ],
   "pending_notes": [
