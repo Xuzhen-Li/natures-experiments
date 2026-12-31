@@ -1,6 +1,6 @@
 # Original schematics for this repository, 2026-12-31
 
-These 18 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+These 20 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
 
 Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
 
@@ -147,3 +147,19 @@ Each image was checked against the species page before it was placed there. Spel
 ![Dictyostelium discoideum from amoeba to fruiting body.](dictyostelium_life_cycle.png)
 
 *Dictyostelium discoideum from amoeba to fruiting body.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Dugesia japonica
+
+[Species page](../../species/Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md)
+
+![Dugesia japonica: regeneration and polarity.](dugesia_regeneration_polarity.png)
+
+*Dugesia japonica: regeneration and polarity.* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Physcomitrium patens
+
+[Species page](../../species/Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md)
+
+![Physcomitrium patens: haploid life cycle and gene targeting.](physcomitrium_haploid_targeting.png)
+
+*Physcomitrium patens: haploid life cycle and gene targeting.* Original schematic for this repository. Generated image, not a published figure. No external attribution.

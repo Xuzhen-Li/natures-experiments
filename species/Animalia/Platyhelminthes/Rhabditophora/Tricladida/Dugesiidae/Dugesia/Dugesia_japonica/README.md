@@ -37,6 +37,10 @@
 
 *Transgenic experiments suggested that Djndk CNE3 might be a regulatory element.* An Y, Kawaguchi A, Zhao C et al. (2018). Draft genome of Dugesia japonica provides insights into conserved regulatory elements of the brain restriction gene nou-darake in planarians. Zoological Letters 4, Fig. 7. [doi:10.1186/s40851-018-0102-2](https://doi.org/10.1186/s40851-018-0102-2) (PMC6114478). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+![躯干片段前端再生出头、后端再生出尾，新母细胞推动再生；脑有两叶，每侧有侧枝。](../../../../../../../../figures/schematics_20261231/dugesia_regeneration_polarity.png)
+
+*Dugesia japonica: regeneration and polarity.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 一小段身体如何重新长成完整的虫体
@@ -152,6 +156,7 @@ NCBI Datasets 记录的基因组为 `GCA_001938525.1`，属于 reference_only �
 - 主图：[File:Planaria1.JPG](https://commons.wikimedia.org/wiki/File:Planaria1.JPG)，作者：Imuzak，许可协议：公有领域（Public domain）。
 - 双头照片：[File:Two headed Dugesia japonica.jpg](https://commons.wikimedia.org/wiki/File:Two_headed_Dugesia_japonica.jpg)，作者：Taisaku Nogi, Dan Zhang, John D. Chan, Jonathan S. Marchant，许可协议：[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)。
 - 论文配图：An 等（2018）Zoological Letters Fig. 7，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原样转载，未改动。
+- 示意图：本库原创示意图 `dugesia_regeneration_polarity.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
