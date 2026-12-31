@@ -98,7 +98,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5073713/iucnRedListCategory）。
 - 2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosophila melanogaster 与 Drosophila orphnopeza 的最近共同祖先中位分化时间为 45 MYA，区间 38.8 - 51.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7227/48323）。
 
 ---
 
@@ -149,7 +149,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级
   "oz_name": "Drosophila melanogaster",
   "oz_note": "OneZoom 节点 OTT 505714（ozid -2009834）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosophila melanogaster 与 Drosophila orphnopeza 的最近共同祖先中位分化时间为 45 MYA，区间 38.8 - 51.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7227/48323）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -329,7 +329,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001215.4`，组装级
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5073713/iucnRedListCategory）。",
     "2000 年论文的约 120 Mb 常染色质与 NCBI 参考组装 143,706,478 bp 口径不同。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Drosophila melanogaster 与 Drosophila orphnopeza 的最近共同祖先中位分化时间为 45 MYA，区间 38.8 - 51.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7227/48323）。"
   ]
 }
 ```

@@ -147,7 +147,7 @@ graph LR
 - 本轮 NCBI Assembly 中本种的公开组装数为 0，论文已报道的组装何时入库 `[待确认]`。
 - GBIF 记录的纲级字段为空，本地 OneZoom 亦缺少属级与目级节点。
 - sqlite 的 `vern_ott` 表中未收录中文俗名。
-- 种级起源年代、自然寿命与世代时间 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 自然寿命与世代时间 [待确认]。
 - Roth 等人 2020 年论文的 Table 1 未包含 *H. erectus*，本种 MHC II 基因座位的逐条清单 `[待确认]`。
 
 ---
@@ -200,7 +200,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S12",
-  "origin_quote": "Syngnathidae node 1007057 and Hippocampinae node 145129 have no age annotation in local oz.sqlite; genus Hippocampus and order Syngnathiformes are MISS; nearest dated ancestor Percomorphaceae node 5551466 age 135.5 Ma; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -588,7 +588,7 @@ graph LR
     "本轮 NCBI Assembly 对本种组装数为 0；论文组装何时进入 NCBI [待确认]",
     "GBIF 纲级为空；本地 OneZoom 缺属、目节点",
     "sqlite vern_ott 无中文俗名",
-    "种级起源年代、自然寿命与世代时间 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hippocampus erectus 与 Hippocampus kuda 的最近共同祖先中位分化时间为 13.3 MYA，区间 10.3 - 16.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109281/103715）。 自然寿命与世代时间 [待确认]。",
     "Roth 2020 Table 1 未含 H. erectus；本种 MHC II 基因座位的逐条清单 [待确认]"
   ]
 }

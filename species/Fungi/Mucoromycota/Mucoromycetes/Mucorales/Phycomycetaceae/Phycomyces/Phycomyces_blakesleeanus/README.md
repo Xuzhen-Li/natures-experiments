@@ -89,7 +89,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。
 - 2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对
 
 ---
@@ -138,7 +138,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
   "oz_name": "Phycomyces blakesleeanus",
   "oz_note": "OneZoom 节点 OTT 735973（ozid -549105）。",
   "origin_source": "S3",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ NCBI 参考组装 `GCF_001638985.1`，Scaffold，53,939,167 bp。[S2] 2016 年�
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phycomyces blakesleeanus 与 Phycomyces nitens 的最近共同祖先中位分化时间为 43 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4837/269771）。",
     "2016 年论文作者名单本页只核到第一作者，其余作者未逐一核对"
   ]
 }

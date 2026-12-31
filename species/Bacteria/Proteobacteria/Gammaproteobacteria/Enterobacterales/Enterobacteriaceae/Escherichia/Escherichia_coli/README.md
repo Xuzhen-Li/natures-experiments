@@ -100,7 +100,7 @@ K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残�
 - GBIF 有一条记录将本种标为 DOUBTFUL。
 - OneZoom 物种节点没有 ozid，定位使用菌株 W3110。
 - 1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。
 
 ---
 
@@ -150,7 +150,7 @@ K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残�
   "oz_name": "Escherichia coli str. K-12 substr. W3110",
   "oz_note": "OneZoom 物种节点 OTT 474506 没有 ozid。菌株 MG1655 的 ozid 为正值，不是叶节点。本页生命树定位使用菌株 Escherichia coli str. K-12 substr. W3110，OTT 756477，ozid -56795。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -326,7 +326,7 @@ K-12 基因组序列长度为 4,639,221 bp，含有插入序列、噬菌体残�
     "GBIF 有一条记录将本种标为 DOUBTFUL。",
     "OneZoom 物种节点没有 ozid，定位使用菌株 W3110。",
     "1997 年基因组数字属于 MG1655，不能写成 W3110 的长度。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Escherichia coli 与 Salmonella enterica 的最近共同祖先中位分化时间为 112 MYA，区间 98.3 - 125.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/562/28901）。"
   ]
 }
 ```

@@ -98,7 +98,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
 
 - 中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。
 - 主图是示意图，不是显微照片。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。
 
 ---
 
@@ -147,7 +147,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
   "oz_name": "Schizosaccharomyces pombe",
   "oz_note": "OneZoom 节点 OTT 990004（ozid -626011）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ Wood 等（2002）报道 4,824 个蛋白编码基因。[S1] NCBI Datasets 参考
   "pending_notes": [
     "中文名「粟酒裂殖酵母」见中文维基百科「粟酒裂殖酵母」条目，学名 Schizosaccharomyces pombe：https://zh.wikipedia.org/wiki/粟酒裂殖酵母 。",
     "主图是示意图，不是显微照片。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Schizosaccharomyces pombe 与 Schizosaccharomyces cryophilus 的最近共同祖先中位分化时间为 108 MYA，区间 108.1 - 108.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4896/866546）。"
   ]
 }
 ```

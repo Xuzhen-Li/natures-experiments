@@ -174,7 +174,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S8",
-  "origin_quote": "Phocidae node 749626 age 18.296297 Ma in local oz.sqlite; species-level origin of Leptonychotes weddellii [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Leptonychotes weddellii 与 Ommatophoca rossii 的最近共同祖先中位分化时间为 5.8 MYA，区间 5.0 - 6.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9713/207342）。",
   "earth_periods": [
     "quaternary",
     "neogene"

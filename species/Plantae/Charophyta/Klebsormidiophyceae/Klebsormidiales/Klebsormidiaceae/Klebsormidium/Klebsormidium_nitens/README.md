@@ -96,7 +96,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
@@ -147,7 +147,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
   "oz_name": "Klebsormidium nitens",
   "oz_note": "OneZoom 节点 OTT 899673（ozid -128347）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -316,7 +316,7 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]

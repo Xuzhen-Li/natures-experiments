@@ -99,7 +99,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000012685.1`，组装级
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/134279235/iucnRedListCategory）。
 - OneZoom 物种节点没有 ozid，定位使用菌株 DK 1622。
 - GBIF 物种匹配曾返回属级记录，物种级记录另见 usageKey 134279235。
-- 物种精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Myxococcus xanthus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -317,7 +317,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000012685.1`，组装级
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/134279235/iucnRedListCategory）。",
     "OneZoom 物种节点没有 ozid，定位使用菌株 DK 1622。",
     "GBIF 物种匹配曾返回属级记录，物种级记录另见 usageKey 134279235。",
-    "物种精确起源年代 `[待确认]`。"
+    "TimeTree 的成对查询没有返回 Myxococcus xanthus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```

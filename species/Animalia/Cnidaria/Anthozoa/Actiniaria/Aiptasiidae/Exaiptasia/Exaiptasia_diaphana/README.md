@@ -96,7 +96,7 @@ Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。
 - OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。
 
 ---
 
@@ -145,7 +145,7 @@ Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分
   "oz_name": "Exaiptasia pallida",
   "oz_note": "OneZoom 节点 OTT 135923 的名称是 Exaiptasia pallida。GBIF 将 Aiptasia pallida 和 Exaiptasia pallida 作为 Exaiptasia diaphana 的异名。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,7 +313,7 @@ Aiptasia 被用作研究珊瑚内共生的实验室模型。2015 年基因组分
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10638056/iucnRedListCategory）。",
     "OneZoom 节点名称是 Exaiptasia pallida，与接受名 Exaiptasia diaphana 的对应已按 GBIF 异名处理，但仍宜后续复核。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Exaiptasia diaphana 与 Nematostella vectensis 的最近共同祖先中位分化时间为 295 MYA，区间 242.6 - 347.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2652724/45351）。"
   ]
 }
 ```

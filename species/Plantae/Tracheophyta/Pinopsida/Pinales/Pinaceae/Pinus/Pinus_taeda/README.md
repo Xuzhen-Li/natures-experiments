@@ -96,7 +96,7 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
 
 - 中文名「火炬松」见中文维基百科「火炬松」条目，学名 Pinus taeda：https://zh.wikipedia.org/wiki/火炬松 。
 - 两个数字都保留：论文跨越长度为 23.2 Gbp，NCBI 组装 `GCA_000404065.3` 总长 22,103,635,615 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pinus taeda 与 Pinus discolor 的最近共同祖先中位分化时间为 72 MYA，区间 59.8 - 84.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3352/151558）。
 
 ---
 
@@ -144,7 +144,7 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
   "oz_name": "Pinus taeda",
   "oz_note": "OneZoom 节点 OTT 1075736（ozid -173381）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pinus taeda 与 Pinus discolor 的最近共同祖先中位分化时间为 72 MYA，区间 59.8 - 84.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3352/151558）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -306,7 +306,7 @@ Neale 等（2014）报道草稿基因组跨越 23.2 Gbp。[S1] NCBI Datasets 记
   "pending_notes": [
     "中文名「火炬松」见中文维基百科「火炬松」条目，学名 Pinus taeda：https://zh.wikipedia.org/wiki/火炬松 。",
     "两个数字都保留：论文跨越长度为 23.2 Gbp，NCBI 组装 `GCA_000404065.3` 总长 22,103,635,615 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pinus taeda 与 Pinus discolor 的最近共同祖先中位分化时间为 72 MYA，区间 59.8 - 84.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3352/151558）。"
   ]
 }
 ```

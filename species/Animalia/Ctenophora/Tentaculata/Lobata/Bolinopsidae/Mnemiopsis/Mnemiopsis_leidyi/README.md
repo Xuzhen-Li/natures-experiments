@@ -109,7 +109,7 @@ NCBI Datasets 记录的组装为 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501248/iucnRedListCategory）。
 - 两个数字都保留：NCBI 组装长度为 208,176,570 bp，2025 年论文写作 247.97 Mb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种本身的精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Mnemiopsis leidyi 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -353,7 +353,7 @@ NCBI Datasets 记录的组装为 `GCA_048537945.1`（`crg_Mlei_v2`，分离株 S
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501248/iucnRedListCategory）。",
     "两个数字都保留：NCBI 组装长度为 208,176,570 bp，2025 年论文写作 247.97 Mb。两者都注明各自来源，不互相替换。",
-    "物种本身精确起源年代 [待确认]"
+    "TimeTree 的成对查询没有返回 Mnemiopsis leidyi 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```

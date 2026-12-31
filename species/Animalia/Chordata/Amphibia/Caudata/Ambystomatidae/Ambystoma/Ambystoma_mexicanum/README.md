@@ -98,7 +98,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级
 
 - 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。
 - 两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。
 
 ---
 
@@ -147,7 +147,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级
   "oz_name": "Ambystoma mexicanum",
   "oz_note": "OneZoom 节点 OTT 984726（ozid -876984）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -318,7 +318,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_040938575.1`，组装级
   "pending_notes": [
     "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2431950/iucnRedListCategory），IUCN 类群编号 1095。",
     "两个数字都保留：NCBI 参考组装为 29,117,848,270 bp，论文写作 32 Gb。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Ambystoma mexicanum 与 Ambystoma jeffersonianum 的最近共同祖先中位分化时间为 39 MYA，区间 35.8 - 41.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/8296/8297）。"
   ]
 }
 ```

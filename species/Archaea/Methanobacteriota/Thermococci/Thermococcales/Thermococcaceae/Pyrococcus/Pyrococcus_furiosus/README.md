@@ -98,7 +98,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
 
 - 中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。
 - 把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。
 
 ---
 
@@ -147,7 +147,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
   "oz_name": "Pyrococcus furiosus",
   "oz_note": "OneZoom 节点 OTT 1043510（ozid -59665）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -315,7 +315,7 @@ NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Compl
   "pending_notes": [
     "中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。",
     "把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。"
   ]
 }
 ```

@@ -164,7 +164,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S9",
-  "origin_quote": "Branchiostoma node 176550 and Cephalochordata node 176555 have no age annotation in local oz.sqlite; Chordata node 125642 age 540.0 Ma; species-level origin of Branchiostoma floridae [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Branchiostoma floridae 与 Branchiostoma lanceolatum 的最近共同祖先中位分化时间为 62 MYA，区间 9.0 - 114.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7739/7740）。",
   "earth_periods": [
     "cambrian",
     "quaternary"

@@ -96,7 +96,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。
 - 2007 年基因组论文的长度本页未摘录 [待确认]
 
@@ -148,7 +148,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
   "oz_name": "Vitis vinifera",
   "oz_note": "OneZoom 节点 OTT 756728（ozid -283663）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -320,7 +320,7 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。",
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。",
     "2007 年基因组论文的长度本页未摘录 [待确认]"
   ]

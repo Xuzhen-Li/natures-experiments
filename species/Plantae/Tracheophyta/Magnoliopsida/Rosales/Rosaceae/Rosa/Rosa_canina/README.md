@@ -164,7 +164,7 @@ Wellcome Sanger 研究所 Darwin Tree of Life 项目于 `2025-01-31` 发布了�
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S7",
-  "origin_quote": "Rosa node 259066 and Rosales node 208031 have no age annotation in local oz.sqlite; origin of Rosa sect. Caninae pentaploidy [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rosa canina 与 Rosa rugosa 的最近共同祖先中位分化时间为 6.0 MYA，区间 4.3 - 7.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/74635/74645）。",
   "earth_periods": [
     "quaternary",
     "neogene"

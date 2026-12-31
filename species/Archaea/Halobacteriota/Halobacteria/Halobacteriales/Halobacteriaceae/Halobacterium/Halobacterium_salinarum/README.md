@@ -177,7 +177,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_004799605.1`（`ASM479960v1`，�
   "oz_name": "Halobacterium salinarum",
   "oz_note": "OneZoom 生命树叶节点 OTT 33192（leaf 60063）；叶节点无年代标注。",
   "origin_source": "S7",
-  "origin_quote": "OneZoom leaf node for Halobacterium salinarum has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Halobacterium salinarum 与 Haloarcula marismortui 的最近共同祖先中位分化时间为 237 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2242/2238）。",
   "earth_periods": [
     "quaternary"
   ],

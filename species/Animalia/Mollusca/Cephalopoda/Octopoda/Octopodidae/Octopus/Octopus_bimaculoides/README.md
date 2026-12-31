@@ -156,7 +156,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S5",
-  "origin_quote": "Cephalopoda node 7368 has no age annotation in local oz.sqlite; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Octopus bimaculoides 与 Octopus vulgaris 的最近共同祖先中位分化时间为 9.2 MYA，区间 1.6 - 16.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37653/6645）。",
   "earth_periods": [
     "quaternary",
     "cretaceous",

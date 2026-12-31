@@ -98,7 +98,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。
 - 两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。
 
 ---
 
@@ -149,7 +149,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级
   "oz_name": "Arabidopsis thaliana",
   "oz_note": "OneZoom 节点 OTT 309263（ozid -313374）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -329,7 +329,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000001735.4`，组装级
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3052436/iucnRedListCategory）。",
     "两个数字都保留：2000 年论文写作 125 Mb，NCBI 参考组装为 119,146,348 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arabidopsis thaliana 与 Arabidopsis halleri 的最近共同祖先中位分化时间为 8.1 MYA，区间 6.5 - 9.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3702/81970）。"
   ]
 }
 ```

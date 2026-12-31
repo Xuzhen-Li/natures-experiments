@@ -194,7 +194,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S9",
-  "origin_quote": "CHIROPTERA node 574724 age 59.056075 Ma, Pteropodidae node 574742 age 20.818925 Ma and Mammalia node 244265 age 180.0 Ma in local oz.sqlite; species-level origin of Rousettus aegyptiacus [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rousettus aegyptiacus 与 Rousettus obliviosus 的最近共同祖先中位分化时间为 5.9 MYA，区间 3.7 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9407/705079）。",
   "earth_periods": [
     "jurassic",
     "paleogene",

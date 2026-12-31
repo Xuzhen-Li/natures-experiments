@@ -186,7 +186,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S9",
-  "origin_quote": "Actinopterygii node 773483 age 382.6 Ma, Actinopteri node 285821 age 350.1 Ma, Teleostei node 212201 age 283.3 Ma, Ostariophysi node 803544 age 200.5 Ma, and Otophysi node 285818 age 175.5 Ma in local oz.sqlite; Cypriniformes age is None; species-level origin of Danio rerio [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Danio rerio 与 Danio kyathit 的最近共同祖先中位分化时间为 19.3 MYA，区间 15.3 - 23.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7955/242068）。",
   "earth_periods": [
     "devonian",
     "carboniferous",

@@ -111,7 +111,7 @@ graph LR
 - 2022 至 2026 年间是否发表过针对本种脾脏或辅助 T 细胞的专题一手论文 `[待确认]`。
 - 当前参考组装的染色体数目，以及污染警告对免疫基因注释完整性的具体影响 `[待确认]`。
 - 野生种群的自然最大寿命、世代时间与完整地理分布 `[待确认]`。
-- 澳洲象鲨种级的精确起源年代与倍性特征 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 倍性特征 [待确认]。
 
 ---
 
@@ -157,7 +157,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S6",
-  "origin_quote": "Holocephali node 550652 age 170.0; Callorhinchidae node 550645 age null; Chimaeriformes and Callorhinchus nodes MISS; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。",
   "earth_periods": [
     "jurassic",
     "quaternary"
@@ -435,7 +435,7 @@ graph LR
     "象鲨脾脏 DC/FDC 专职鉴定 [待确认]",
     "2022–2026 年脾脏或辅助 T 细胞专题一手论文 [待确认]",
     "当前参考组装染色体数、污染警告对免疫基因注释的影响 [待确认]",
-    "野生自然最大寿命、世代时间、完整地理分布、种级起源年代与倍性 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Callorhinchus milii 与 Callorhinchus capensis 的最近共同祖先中位分化时间为 6.0 MYA，区间 2.8 - 9.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7868/765184）。 自然寿命与世代时间 [待确认]；倍性特征 [待确认]。"
   ]
 }
 ```

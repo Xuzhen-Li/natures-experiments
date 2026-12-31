@@ -117,7 +117,7 @@ graph LR
 ### 4. 待核实事项
 
 - 安氏蜂鸟野生个体的最大寿命与世代时间精确统计值 `[待确认]`。
-- 安氏蜂鸟物种级分化的精确地质年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -163,7 +163,7 @@ graph LR
   "origin_ma": 25.99,
   "origin_kind": "clade_oz",
   "origin_source": "S6",
-  "origin_quote": "Trochilidae node 810751 age 25.986173 Ma and Aves node 81461 age 113.25 Ma in local oz.sqlite; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。",
   "earth_periods": [
     "quaternary",
     "neogene",
@@ -441,7 +441,7 @@ graph LR
   ],
   "pending_notes": [
     "安氏蜂鸟野生最大寿命与平均世代时间定量值 [待确认]",
-    "安氏蜂鸟精确种级起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Calypte anna 与 Calypte costae 的最近共同祖先中位分化时间为 1.63 MYA，区间 1.6 - 1.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9244/371909）。"
   ]
 }
 ```

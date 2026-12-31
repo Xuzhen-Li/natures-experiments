@@ -98,7 +98,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
 
 - 中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
 - GBIF 接受名是 Magallana gigas，本页沿用文献名 Crassostrea gigas。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。
 
 ---
 
@@ -149,7 +149,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
   "oz_name": "Crassostrea gigas",
   "oz_note": "OneZoom 节点 OTT 987409（ozid -978925）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -317,7 +317,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
   "pending_notes": [
     "中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。",
     "GBIF 接受名是 Magallana gigas，本页沿用文献名 Crassostrea gigas。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。"
   ]
 }
 ```

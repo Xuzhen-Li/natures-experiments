@@ -96,7 +96,7 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
 
 - 中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
 - 染色体数目 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- TimeTree 的成对查询没有返回 Aplysia californica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 
@@ -313,7 +313,7 @@ NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,2
   "pending_notes": [
     "中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。",
     "染色体数目 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "TimeTree 的成对查询没有返回 Aplysia californica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }
 ```

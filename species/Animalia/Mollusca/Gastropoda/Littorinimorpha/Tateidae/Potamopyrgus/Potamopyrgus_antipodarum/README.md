@@ -96,7 +96,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。
 - 原图较小，960 像素缩略图由原图放大
 
@@ -147,7 +147,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
   "oz_name": "Potamopyrgus antipodarum",
   "oz_note": "OneZoom 节点 OTT 1096310（ozid -1039943）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,7 +313,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。NCBI Datasets 记录为 
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。",
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。",
     "原图较小，960 像素缩略图由原图放大"
   ]

@@ -157,7 +157,7 @@ flowchart LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S5",
-  "origin_quote": "Fungi node 352914 age 950.0 Ma in local oz.sqlite; Amanitaceae and species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Amanita phalloides 与 Amanita muscaria 的最近共同祖先中位分化时间为 88 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/67723/41956）。",
   "earth_periods": [
     "quaternary",
     "neogene",

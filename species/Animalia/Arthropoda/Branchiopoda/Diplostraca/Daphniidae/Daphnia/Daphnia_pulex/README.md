@@ -89,7 +89,7 @@ graph LR
 ### 4. 待核实事项
 
 - 中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。
 
 ---
 
@@ -137,7 +137,7 @@ graph LR
   "oz_name": "Daphnia pulex",
   "oz_note": "OneZoom 节点 OTT 59086（ozid -1247243）。",
   "origin_source": "S3",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -311,7 +311,7 @@ graph LR
   ],
   "pending_notes": [
     "中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。",
-    "物种精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Daphnia pulex 与 Daphnia similoides 的最近共同祖先中位分化时间为 151 MYA，区间 138.9 - 162.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6669/743457）。"
   ]
 }
 ```

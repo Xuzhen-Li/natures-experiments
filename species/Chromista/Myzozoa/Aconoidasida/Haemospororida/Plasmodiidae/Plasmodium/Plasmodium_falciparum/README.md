@@ -96,7 +96,7 @@ var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。
 - 顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。
 
 ---
 
@@ -146,7 +146,7 @@ var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因�
   "oz_name": "Plasmodium falciparum",
   "oz_note": "OneZoom 节点 OTT 201128（ozid -80371）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -320,7 +320,7 @@ var 基因家族编码抗原性可变的黏附蛋白。抗原变异相关基因�
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10540993/iucnRedListCategory）。",
     "顶质体的具体起源路径本页未单独核对原始文献，标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Plasmodium falciparum 与 Plasmodium vivax 的最近共同祖先中位分化时间为 33 MYA，区间 26.3 - 40.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5833/5855）。"
   ]
 }
 ```

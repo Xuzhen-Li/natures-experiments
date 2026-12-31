@@ -90,7 +90,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文中的最小基�
 
 - PAC2 公开基因组组装 [待确认]
 - 照片未标明菌株 [待确认]
-- 物种精确起源年代 [待确认]
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。
 - GBIF 与 NCBI 的门、纲、科名称不一致
 
 ---
@@ -142,7 +142,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文中的最小基�
   "oz_name": "Prochlorococcus marinus str. PAC2",
   "oz_note": "OneZoom 节点 OTT 4646（ozid -18668）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -326,7 +326,7 @@ PAC2 公开基因组组装 `[待确认]`。比较基因组论文中的最小基�
   "pending_notes": [
     "PAC2 公开基因组组装 [待确认]",
     "照片未标明菌株 [待确认]",
-    "物种精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Prochlorococcus marinus 与 Synechococcus elongatus 的最近共同祖先中位分化时间为 1266 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1219/32046）。",
     "GBIF 与 NCBI 的门、纲、科名称不一致"
   ]
 }

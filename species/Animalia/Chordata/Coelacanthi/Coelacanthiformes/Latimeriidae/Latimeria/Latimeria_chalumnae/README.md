@@ -94,7 +94,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
 
 - 极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。
 - 2013 年论文的基因组总长本轮未核对，标 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。
 
 ---
 
@@ -143,7 +143,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
   "oz_name": "Latimeria chalumnae",
   "oz_note": "OneZoom 节点 OTT 773491（ozid -876628）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -311,7 +311,7 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_037176945.1`，组装级
   "pending_notes": [
     "极危（Critically Endangered）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441273/iucnRedListCategory），IUCN 类群编号 11375。",
     "2013 年论文的基因组总长本轮未核对，标 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Latimeria chalumnae 与 Latimeria menadoensis 的最近共同祖先中位分化时间为 25.2 MYA，区间 16.2 - 34.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7897/106881）。"
   ]
 }
 ```

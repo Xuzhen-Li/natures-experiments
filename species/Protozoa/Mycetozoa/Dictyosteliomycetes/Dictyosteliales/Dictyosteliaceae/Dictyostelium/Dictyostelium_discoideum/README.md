@@ -169,7 +169,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
   "oz_name": "Dictyostelium discoideum",
   "oz_note": "OneZoom 生命树叶节点 OTT 160850（leaf 543222）；叶节点无年代标注。",
   "origin_source": "S6",
-  "origin_quote": "OneZoom leaf node for Dictyostelium discoideum has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dictyostelium discoideum 与 Dictyostelium purpureum 的最近共同祖先中位分化时间为 252 MYA，区间 111.3 - 393.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/44689/5786）。",
   "earth_periods": [
     "quaternary"
   ],

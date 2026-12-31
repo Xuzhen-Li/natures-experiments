@@ -96,7 +96,7 @@ NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_00001142
 
 - 2005 年基因组论文的基因组总长本轮未从正文核对，标 `[待确认]`。
 - NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。
-- 物种精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。
 
 ---
 
@@ -145,7 +145,7 @@ NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_00001142
   "oz_name": "Aspergillus nidulans",
   "oz_note": "OneZoom 节点 OTT 117339（ozid -765386）。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom node has no species-level age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -313,7 +313,7 @@ NCBI Datasets 对构巢曲霉的参考记录指向菌株 FGSC A4，`GCF_00001142
   "pending_notes": [
     "2005 年基因组论文的基因组总长本轮未从正文核对，标 `[待确认]`。",
     "NCBI 参考记录分类编号 227321 与物种 TaxID 162425 的关系 `[待确认]`。",
-    "物种精确起源年代 `[待确认]`。"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Aspergillus nidulans 与 Aspergillus fumigatus 的最近共同祖先中位分化时间为 96 MYA，区间 74.9 - 116.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/162425/746128）。"
   ]
 }
 ```

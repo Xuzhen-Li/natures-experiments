@@ -119,7 +119,7 @@ graph LR
 - 猫鲨脾原基 `Nkx2-5`/`Tlx1` 表达或功能验证论文（本轮 PubMed 检索为 0 条）`[待确认]`。
 - 小斑猫鲨脾脏 DC/FDC 的单细胞图谱数据 `[待确认]`。
 - 野生种群的自然最大寿命、世代时间与完整地理分布 `[待确认]`。
-- 小斑猫鲨种级的精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。
 - 本种倍性特征 `[待确认]`。
 
 ---
@@ -168,7 +168,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S7",
-  "origin_quote": "Local OneZoom has CHONDRICHTHYES node 278108 age 420.0 and Gnathostomata node 278114 age 460.0; Elasmobranchii, Carcharhiniformes, Scyliorhinidae and Scyliorhinus nodes MISS; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。",
   "earth_periods": [
     "silurian",
     "devonian",
@@ -470,7 +470,7 @@ graph LR
     "猫鲨脾原基 Nkx2-5/Tlx1 表达或功能论文 [待确认]",
     "小斑猫鲨脾脏 DC/FDC 单细胞图谱 [待确认]",
     "野生自然最大寿命、世代时间与完整地理分布 [待确认]",
-    "种级精确起源年代与倍性 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Scyliorhinus canicula 与 Scyliorhinus stellaris 的最近共同祖先中位分化时间为 27.9 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7830/68454）。 倍性特征 [待确认]。"
   ]
 }
 ```

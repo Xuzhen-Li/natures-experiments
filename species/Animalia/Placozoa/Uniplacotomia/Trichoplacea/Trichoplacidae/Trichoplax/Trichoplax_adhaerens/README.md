@@ -90,7 +90,7 @@ graph LR
 
 ### 4. 待核实事项
 
-- 物种精确起源年代 [待确认]
+- TimeTree 的成对查询没有返回 Trichoplax adhaerens 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 - 2023 年论文作者名单本页未逐一核对
 - 主图是历史插图，不是活体照片
 
@@ -320,7 +320,7 @@ graph LR
     }
   ],
   "pending_notes": [
-    "物种精确起源年代 [待确认]",
+    "TimeTree 的成对查询没有返回 Trichoplax adhaerens 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。",
     "2023 年论文作者名单本页未逐一核对",
     "主图是历史插图，不是活体照片"
   ]

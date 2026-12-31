@@ -199,7 +199,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S9",
-  "origin_quote": "Aves node 81461 age 113.25 Ma, GALLIFORMES node 837585 age 56.581004 Ma, Phasianidae node 728070 age 23.766269 Ma and GALLUS node 153562 age 2.938989 Ma in local oz.sqlite; species-level origin of Gallus gallus [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Gallus gallus 与 Gallus varius 的最近共同祖先中位分化时间为 4.92 MYA，区间 3.4 - 6.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9031/9034）。",
   "earth_periods": [
     "cretaceous",
     "paleogene",

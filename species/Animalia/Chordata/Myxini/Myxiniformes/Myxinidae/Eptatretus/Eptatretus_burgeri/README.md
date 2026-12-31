@@ -177,7 +177,7 @@ graph LR
   "origin_ma": null,
   "origin_kind": null,
   "origin_source": "S9",
-  "origin_quote": "Myxiniformes node 852676 age 110.0 Ma, CYCLOSTOMATA node 5424564 age 482.0 Ma, Vertebrata node 801601 age 525.0 Ma, and Chordata node 125642 age 540.0 Ma in local oz.sqlite; species-level origin of Eptatretus burgeri [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Eptatretus burgeri 与 Myxine glutinosa 的最近共同祖先中位分化时间为 49 MYA，区间 14.3 - 83.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7764/7769）。",
   "earth_periods": [
     "ediacaran",
     "cambrian",

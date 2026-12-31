@@ -107,7 +107,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000002595.2`（`Chlamydomonas_rei
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。
 - 两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种本身的精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。
 - 眼点趋光的具体分子通路 `[待确认]`。
 
 ---
@@ -158,7 +158,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000002595.2`（`Chlamydomonas_rei
   "oz_name": "Chlamydomonas reinhardtii",
   "oz_note": "OneZoom 生命树叶节点 OTT 33153（leaf 125835）；叶节点无年代标注。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -345,7 +345,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000002595.2`（`Chlamydomonas_rei
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5271221/iucnRedListCategory）。",
     "两个数字都保留：2007 年论文写作约 120 Mb，NCBI 参考组装为 111,098,438 bp。两者都注明各自来源，不互相替换。",
-    "物种本身精确起源年代 [待确认]",
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Chlamydomonas reinhardtii 与 Volvox carteri 的最近共同祖先中位分化时间为 231 MYA，区间 92.7 - 369.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3055/3067）。",
     "眼点趋光通路 [待确认]"
   ]
 }

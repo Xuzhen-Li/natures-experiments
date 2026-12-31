@@ -108,7 +108,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 - 两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 参考组装记录 23 条染色体。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 物种本身的精确起源年代 `[待确认]`。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。
 
 ---
 
@@ -158,7 +158,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
   "oz_name": "Thalassiosira pseudonana",
   "oz_note": "OneZoom 生命树叶节点 OTT 753596（leaf 105806）；叶节点无年代标注。",
   "origin_source": "S4",
-  "origin_quote": "OneZoom leaf node has no age annotation; species-level origin [待确认].",
+  "origin_quote": "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。",
   "earth_periods": [
     "quaternary"
   ],
@@ -372,7 +372,7 @@ dAnk 蛋白如何把硅供应的变化转换成壳面孔纹的变化，仍需要
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3193414/iucnRedListCategory）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
     "两个数字都保留：2004 年论文写作 24 条二倍体染色体，NCBI 记录 23 条染色体。两者都注明各自来源，不互相替换。",
-    "物种本身精确起源年代 [待确认]"
+    "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thalassiosira pseudonana 与 Phaeodactylum tricornutum 的最近共同祖先中位分化时间为 187 MYA，区间 111.4 - 261.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35128/2850）。"
   ]
 }
 ```
