@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T07:54:48Z",
+  "generated_at": "2026-12-31T15:00:50Z",
   "pinpoints_by_ott": {
     "844192": {
       "lang": "en",
@@ -2119,6 +2119,206 @@
           "pinpoint": "@=806821",
           "ozid": -862151,
           "ott": 806821
+        }
+      ]
+    },
+    "33192": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=33192",
+          "ozid": -60063,
+          "ott": 33192
+        }
+      ]
+    },
+    "39561": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=39561",
+          "ozid": -920873,
+          "ott": 39561
+        }
+      ]
+    },
+    "56596": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=56596",
+          "ozid": -131242,
+          "ott": 56596
+        }
+      ]
+    },
+    "101220": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=101220",
+          "ozid": -921015,
+          "ott": 101220
+        }
+      ]
+    },
+    "101228": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=101228",
+          "ozid": -920933,
+          "ott": 101228
+        }
+      ]
+    },
+    "160850": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=160850",
+          "ozid": -543222,
+          "ott": 160850
+        }
+      ]
+    },
+    "180195": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=180195",
+          "ozid": -90965,
+          "ott": 180195
+        }
+      ]
+    },
+    "309263": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=309263",
+          "ozid": -313374,
+          "ott": 309263
+        }
+      ]
+    },
+    "356221": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=356221",
+          "ozid": -626903,
+          "ott": 356221
+        }
+      ]
+    },
+    "512625": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=512625",
+          "ozid": -60151,
+          "ott": 512625
+        }
+      ]
+    },
+    "563955": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=563955",
+          "ozid": -16799,
+          "ott": 563955
+        }
+      ]
+    },
+    "568130": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=568130",
+          "ozid": -91617,
+          "ott": 568130
+        }
+      ]
+    },
+    "591694": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=591694",
+          "ozid": -543133,
+          "ott": 591694
+        }
+      ]
+    },
+    "754194": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=754194",
+          "ozid": -90947,
+          "ott": 754194
+        }
+      ]
+    },
+    "765280": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=765280",
+          "ozid": -142440,
+          "ott": 765280
+        }
+      ]
+    },
+    "821359": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=821359",
+          "ozid": -142232,
+          "ott": 821359
+        }
+      ]
+    },
+    "999663": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=999663",
+          "ozid": -543219,
+          "ott": 999663
+        }
+      ]
+    },
+    "1094192": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=1094192",
+          "ozid": -60154,
+          "ott": 1094192
+        }
+      ]
+    },
+    "744354": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=744354",
+          "ozid": -16798,
+          "ott": 744354
+        }
+      ]
+    },
+    "338023": {
+      "lang": "en",
+      "results": [
+        {
+          "pinpoint": "@=338023",
+          "ozid": -56880,
+          "ott": 338023
         }
       ]
     }
@@ -6419,6 +6619,158 @@
       "Elosa worrallii",
       null,
       2000
+    ],
+    "60063": [
+      60063,
+      33192,
+      6911.43,
+      "Halobacterium salinarum",
+      null,
+      500
+    ],
+    "920873": [
+      920873,
+      39561,
+      85540.08,
+      "Schmidtea polychroa",
+      null,
+      2000
+    ],
+    "131242": [
+      131242,
+      56596,
+      60557.87,
+      "Marchantia polymorpha",
+      null,
+      1000
+    ],
+    "921015": [
+      921015,
+      101220,
+      86944.01,
+      "Dugesia japonica",
+      null,
+      2000
+    ],
+    "920933": [
+      920933,
+      101228,
+      85885.02,
+      "Girardia tigrina",
+      null,
+      2000
+    ],
+    "543222": [
+      543222,
+      160850,
+      37634.61,
+      "Dictyostelium discoideum",
+      null,
+      1000
+    ],
+    "90965": [
+      90965,
+      180195,
+      36372.34,
+      "Tetrahymena thermophila",
+      null,
+      1000
+    ],
+    "313374": [
+      313374,
+      309263,
+      67825.62,
+      "Arabidopsis thaliana",
+      null,
+      2000
+    ],
+    "626903": [
+      626903,
+      356221,
+      49761.31,
+      "Saccharomyces cerevisiae",
+      null,
+      1000
+    ],
+    "16799": [
+      16799,
+      563955,
+      40946.53,
+      "Deinococcus radiodurans",
+      null,
+      1000
+    ],
+    "91617": [
+      91617,
+      568130,
+      42898.92,
+      "Paramecium tetraurelia",
+      null,
+      1000
+    ],
+    "543133": [
+      543133,
+      591694,
+      35860.33,
+      "Heterostelium album",
+      null,
+      1000
+    ],
+    "90947": [
+      90947,
+      754194,
+      39313.2,
+      "Tetrahymena pyriformis",
+      null,
+      1000
+    ],
+    "142440": [
+      142440,
+      765280,
+      70243.48,
+      "Funaria hygrometrica",
+      null,
+      2000
+    ],
+    "142232": [
+      142232,
+      821359,
+      68275.17,
+      "Physcomitrella patens",
+      null,
+      2000
+    ],
+    "543219": [
+      543219,
+      999663,
+      36608.44,
+      "Dictyostelium purpureum",
+      null,
+      1000
+    ],
+    "60154": [
+      60154,
+      1094192,
+      4431.12,
+      "Haloferax volcanii",
+      null,
+      500
+    ],
+    "16798": [
+      16798,
+      744354,
+      37639.36,
+      "Deinococcus geothermalis",
+      null,
+      1000
+    ],
+    "56880": [
+      56880,
+      338023,
+      38171.08,
+      "Salmonella enterica",
+      null,
+      1000
     ]
   },
   "nodes": {
@@ -9613,6 +9965,126 @@
       "id": 862151,
       "ozid": -862151,
       "name": "Nerophis ophidion"
+    },
+    "33192": {
+      "table": "leaf",
+      "id": 60063,
+      "ozid": -60063,
+      "name": "Halobacterium salinarum"
+    },
+    "39561": {
+      "table": "leaf",
+      "id": 920873,
+      "ozid": -920873,
+      "name": "Schmidtea polychroa"
+    },
+    "56596": {
+      "table": "leaf",
+      "id": 131242,
+      "ozid": -131242,
+      "name": "Marchantia polymorpha"
+    },
+    "101220": {
+      "table": "leaf",
+      "id": 921015,
+      "ozid": -921015,
+      "name": "Dugesia japonica"
+    },
+    "101228": {
+      "table": "leaf",
+      "id": 920933,
+      "ozid": -920933,
+      "name": "Girardia tigrina"
+    },
+    "160850": {
+      "table": "leaf",
+      "id": 543222,
+      "ozid": -543222,
+      "name": "Dictyostelium discoideum"
+    },
+    "180195": {
+      "table": "leaf",
+      "id": 90965,
+      "ozid": -90965,
+      "name": "Tetrahymena thermophila"
+    },
+    "309263": {
+      "table": "leaf",
+      "id": 313374,
+      "ozid": -313374,
+      "name": "Arabidopsis thaliana"
+    },
+    "356221": {
+      "table": "leaf",
+      "id": 626903,
+      "ozid": -626903,
+      "name": "Saccharomyces cerevisiae"
+    },
+    "512625": {
+      "table": "leaf",
+      "id": 60151,
+      "ozid": -60151,
+      "name": "Haloquadratum walsbyi"
+    },
+    "563955": {
+      "table": "leaf",
+      "id": 16799,
+      "ozid": -16799,
+      "name": "Deinococcus radiodurans"
+    },
+    "568130": {
+      "table": "leaf",
+      "id": 91617,
+      "ozid": -91617,
+      "name": "Paramecium tetraurelia"
+    },
+    "591694": {
+      "table": "leaf",
+      "id": 543133,
+      "ozid": -543133,
+      "name": "Heterostelium album"
+    },
+    "754194": {
+      "table": "leaf",
+      "id": 90947,
+      "ozid": -90947,
+      "name": "Tetrahymena pyriformis"
+    },
+    "765280": {
+      "table": "leaf",
+      "id": 142440,
+      "ozid": -142440,
+      "name": "Funaria hygrometrica"
+    },
+    "821359": {
+      "table": "leaf",
+      "id": 142232,
+      "ozid": -142232,
+      "name": "Physcomitrella patens"
+    },
+    "999663": {
+      "table": "leaf",
+      "id": 543219,
+      "ozid": -543219,
+      "name": "Dictyostelium purpureum"
+    },
+    "1094192": {
+      "table": "leaf",
+      "id": 60154,
+      "ozid": -60154,
+      "name": "Haloferax volcanii"
+    },
+    "744354": {
+      "table": "leaf",
+      "id": 16798,
+      "ozid": -16798,
+      "name": "Deinococcus geothermalis"
+    },
+    "338023": {
+      "table": "leaf",
+      "id": 56880,
+      "ozid": -56880,
+      "name": "Salmonella enterica"
     }
   },
   "vernacular_by_ott": [
@@ -16060,6 +16532,72 @@
       2442949,
       99,
       25000
+    ],
+    [
+      56596,
+      5822048,
+      99,
+      25000
+    ],
+    [
+      101220,
+      31329795,
+      99,
+      25000
+    ],
+    [
+      101228,
+      27275786,
+      99,
+      25000
+    ],
+    [
+      160850,
+      31902304,
+      99,
+      25000
+    ],
+    [
+      180195,
+      27702696,
+      99,
+      25000
+    ],
+    [
+      309263,
+      5817609,
+      99,
+      30000
+    ],
+    [
+      356221,
+      26802808,
+      99,
+      40000
+    ],
+    [
+      563955,
+      27690404,
+      99,
+      25000
+    ],
+    [
+      568130,
+      27119182,
+      99,
+      25000
+    ],
+    [
+      765280,
+      5822053,
+      99,
+      25000
+    ],
+    [
+      338023,
+      3602480,
+      99,
+      40000
     ]
   ],
   "reservations": [

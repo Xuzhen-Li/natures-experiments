@@ -141,12 +141,39 @@
         - [Plakobranchidae](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/)
           - [Elysia](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/)
             - [Elysia chlorotica](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md)
+  - [Platyhelminthes](Animalia/Platyhelminthes/)
+    - [Rhabditophora](Animalia/Platyhelminthes/Rhabditophora/)
+      - [Tricladida](Animalia/Platyhelminthes/Rhabditophora/Tricladida/)
+        - [Dugesiidae](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/)
+          - [Dugesia](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/)
+            - [Dugesia japonica](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md)
   - [Tardigrada](Animalia/Tardigrada/)
     - [Eutardigrada](Animalia/Tardigrada/Eutardigrada/)
       - [Parachela](Animalia/Tardigrada/Eutardigrada/Parachela/)
         - [Ramazzottiidae](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/)
           - [Ramazzottius](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/)
             - [Ramazzottius varieornatus](Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md)
+- [Archaea](Archaea/)
+  - [Halobacteriota](Archaea/Halobacteriota/)
+    - [Halobacteria](Archaea/Halobacteriota/Halobacteria/)
+      - [Halobacteriales](Archaea/Halobacteriota/Halobacteria/Halobacteriales/)
+        - [Halobacteriaceae](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/)
+          - [Halobacterium](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/)
+            - [Halobacterium salinarum](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md)
+- [Bacteria](Bacteria/)
+  - [Deinococcota](Bacteria/Deinococcota/)
+    - [Deinococci](Bacteria/Deinococcota/Deinococci/)
+      - [Deinococcales](Bacteria/Deinococcota/Deinococci/Deinococcales/)
+        - [Deinococcaceae](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/)
+          - [Deinococcus](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/)
+            - [Deinococcus radiodurans](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md)
+- [Chromista](Chromista/)
+  - [Ciliophora](Chromista/Ciliophora/)
+    - [Oligohymenophorea](Chromista/Ciliophora/Oligohymenophorea/)
+      - [Hymenostomatida](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/)
+        - [Tetrahymenidae](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/)
+          - [Tetrahymena](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/)
+            - [Tetrahymena thermophila](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md)
 - [Fungi](Fungi/)
   - [Basidiomycota](Fungi/Basidiomycota/)
     - [Agaricomycetes](Fungi/Basidiomycota/Agaricomycetes/)
@@ -155,6 +182,12 @@
           - [Amanita](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/)
             - [Amanita phalloides](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Amanitaceae/Amanita/Amanita_phalloides/README.md)
 - [Plantae](Plantae/)
+  - [Bryophyta](Plantae/Bryophyta/)
+    - [Bryopsida](Plantae/Bryophyta/Bryopsida/)
+      - [Funariales](Plantae/Bryophyta/Bryopsida/Funariales/)
+        - [Funariaceae](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/)
+          - [Physcomitrium](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/)
+            - [Physcomitrium patens](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md)
   - [Tracheophyta](Plantae/Tracheophyta/)
     - [Gnetopsida](Plantae/Tracheophyta/Gnetopsida/)
       - [Welwitschiales](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/)
@@ -183,6 +216,13 @@
         - [Ophioglossaceae](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/)
           - [Ophioglossum](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/)
             - [Ophioglossum reticulatum](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/Ophioglossum_reticulatum/README.md)
+- [Protozoa](Protozoa/)
+  - [Mycetozoa](Protozoa/Mycetozoa/)
+    - [Dictyosteliomycetes](Protozoa/Mycetozoa/Dictyosteliomycetes/)
+      - [Dictyosteliales](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/)
+        - [Dictyosteliaceae](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/)
+          - [Dictyostelium](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/)
+            - [Dictyostelium discoideum](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md)
 
 ## 已收录物种速览
 
@@ -224,3 +264,9 @@
 | 埃及果蝠 | *Rousettus aegyptiacus* | 813034 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Chiroptera/Pteropodidae/Rousettus/Rousettus_aegyptiacus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rousettus-aegyptiacus) |
 | 羊驼 | *Vicugna pacos* | 906301 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vicugna-pacos) |
 | 线纹海马 | *Hippocampus erectus* | 630161 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Chordata/Actinopterygii/Syngnathiformes/Syngnathidae/Hippocampus/Hippocampus_erectus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hippocampus-erectus) |
+| 日本三角涡虫 | *Dugesia japonica* | 101220 | 已解经典 (`classic_solved`) | `regeneration` | [阅读档案](Animalia/Platyhelminthes/Rhabditophora/Tricladida/Dugesiidae/Dugesia/Dugesia_japonica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dugesia-japonica) |
+| 盐生盐杆菌 | *Halobacterium salinarum* | 33192 | 已解经典 (`classic_solved`) | `salinity_tolerance`, `extreme_metabolism`, `sensory_extreme` | [阅读档案](Archaea/Halobacteriota/Halobacteria/Halobacteriales/Halobacteriaceae/Halobacterium/Halobacterium_salinarum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=halobacterium-salinarum) |
+| 耐辐射奇球菌 | *Deinococcus radiodurans* | 563955 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `dormancy` | [阅读档案](Bacteria/Deinococcota/Deinococci/Deinococcales/Deinococcaceae/Deinococcus/Deinococcus_radiodurans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=deinococcus-radiodurans) |
+| 嗜热四膜虫 | *Tetrahymena thermophila* | 180195 | 已解经典 (`classic_solved`) | `genome_reduction`, `genome_expansion` | [阅读档案](Chromista/Ciliophora/Oligohymenophorea/Hymenostomatida/Tetrahymenidae/Tetrahymena/Tetrahymena_thermophila/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=tetrahymena-thermophila) |
+| 小立碗藓 | *Physcomitrium patens* | 821359 | 已解经典 (`classic_solved`) | `desiccation_tolerance`, `terrestrialization`, `dormancy` | [阅读档案](Plantae/Bryophyta/Bryopsida/Funariales/Funariaceae/Physcomitrium/Physcomitrium_patens/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=physcomitrium-patens) |
+| 盘基网柄菌 | *Dictyostelium discoideum* | 160850 | 已解经典 (`classic_solved`) | `secondary_metabolism`, `dormancy` | [阅读档案](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=dictyostelium-discoideum) |
