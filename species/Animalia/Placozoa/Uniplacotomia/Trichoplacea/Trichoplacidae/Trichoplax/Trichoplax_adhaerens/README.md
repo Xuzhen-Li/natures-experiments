@@ -37,6 +37,10 @@
 
 丝盘虫倾斜时晶体细胞可能被激活的机制。Mayorova TD, et al. (2018). Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses. PloS one, Fig. 6. [doi:10.1371/journal.pone.0190905](https://doi.org/10.1371/journal.pone.0190905) ([PMC5771587](https://pmc.ncbi.nlm.nih.gov/articles/PMC5771587/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S5]
 
+![黏着盘虫（Trichoplax adhaerens）简单的身体结构及其基因组。](../../../../../../../../figures/schematics_20261231/trichoplax_body_genome.png)
+
+*黏着盘虫（Trichoplax adhaerens）简单的身体结构及其基因组。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 简单的身体，并不简单的基因组
@@ -122,6 +126,7 @@ graph LR
 - 主图：[File:Trichoplax adhaerens photograph.png](https://commons.wikimedia.org/wiki/File:Trichoplax_adhaerens_photograph.png)。丝盘虫 Trichoplax adhaerens 的照片，个体直径约 0.5 mm。摄影：Bernd Schierwater，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 论文配图：Senatore A, et al. (2017). [Neuropeptidergic integration of behavior in Trichoplax adhaerens, an animal without synapses](https://doi.org/10.1242/jeb.162396), Fig. 4. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
 - 论文配图：Mayorova TD, et al. (2018). [Cells containing aragonite crystals mediate responses to gravity in Trichoplax adhaerens (Placozoa), an animal lacking neurons and synapses](https://doi.org/10.1371/journal.pone.0190905), Fig. 6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `trichoplax_body_genome.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

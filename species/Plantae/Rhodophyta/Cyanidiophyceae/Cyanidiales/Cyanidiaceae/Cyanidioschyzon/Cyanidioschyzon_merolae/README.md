@@ -37,6 +37,10 @@
 
 在 Cyanidioschyzon merolae 染色体上构建稳定表达 sfGFP 的菌株。Fujiwara T, et al. (2015). A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae. Frontiers in plant science, Fig. 1. [doi:10.3389/fpls.2015.00657](https://doi.org/10.3389/fpls.2015.00657) ([PMC4549557](https://pmc.ncbi.nlm.nih.gov/articles/PMC4549557/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S4]
 
+![温泉红藻（Cyanidioschyzon merolae）紧凑的基因组。](../../../../../../../../figures/schematics_20261231/cyanidioschyzon_genome.png)
+
+*温泉红藻（Cyanidioschyzon merolae）紧凑的基因组。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 一个很小的红藻基因组
@@ -121,6 +125,7 @@ graph LR
 - 主图：[File:Cyanidioschyzon_merolae_10D.jpg](https://commons.wikimedia.org/wiki/File:Cyanidioschyzon_merolae_10D.jpg)。Cyanidioschyzon merolae 10D，有丝分裂期。显微镜：Olympus BX51。作者：NEON，许可协议：CC BY-SA 3.0。
 - 论文配图：Nozaki H, et al. (2007). [A 100%-complete sequence reveals unusually simple genomic features in the hot-spring red alga Cyanidioschyzon merolae](https://doi.org/10.1186/1741-7007-5-28), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 - 论文配图：Fujiwara T, et al. (2015). [A nitrogen source-dependent inducible and repressible gene expression system in the red alga Cyanidioschyzon merolae](https://doi.org/10.3389/fpls.2015.00657), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `cyanidioschyzon_genome.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

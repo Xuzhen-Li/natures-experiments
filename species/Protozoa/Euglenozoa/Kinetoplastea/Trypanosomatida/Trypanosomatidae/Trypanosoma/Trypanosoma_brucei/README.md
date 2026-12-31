@@ -37,6 +37,10 @@
 
 布氏锥虫表达位点中 VSG 基因的染色体分布。Hertz-Fowler C, et al. (2008). Telomeric expression sites are highly conserved in Trypanosoma brucei. PloS one, Fig. 1. [doi:10.1371/journal.pone.0003527](https://doi.org/10.1371/journal.pone.0003527) ([PMC2567434](https://pmc.ncbi.nlm.nih.gov/articles/PMC2567434/)). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged. [S6]
 
+![布氏锥虫（Trypanosoma brucei）线粒体 coxII 转录本的 RNA 编辑和亚端粒区的 VSG 基因。](../../../../../../../../figures/schematics_20261231/trypanosoma_rna_editing.png)
+
+*布氏锥虫（Trypanosoma brucei）线粒体 coxII 转录本的 RNA 编辑和亚端粒区的 VSG 基因。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · RNA 编辑，以及亚端粒区的表面抗原基因库
@@ -120,6 +124,7 @@ NCBI Datasets 这边查到的参考基因组是 `GCF_000002445.2`，Chromosome �
 - 主图：[File:11820 lores.jpg](https://commons.wikimedia.org/wiki/File:11820_lores.jpg)。吉姆萨染色血涂片中的 Trypanosoma brucei。文件说明写出了种名。摄影：Blaine Mathison，许可协议：公有领域。
 - 论文配图：Trindade S, et al. (2016). [Trypanosoma brucei Parasites Occupy and Functionally Adapt to the Adipose Tissue in Mice](https://doi.org/10.1016/j.chom.2016.05.002), Fig. 4. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 - 论文配图：Hertz-Fowler C, et al. (2008). [Telomeric expression sites are highly conserved in Trypanosoma brucei](https://doi.org/10.1371/journal.pone.0003527), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
+- 示意图：本库原创示意图 `trypanosoma_rna_editing.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
