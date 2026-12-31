@@ -128,6 +128,11 @@
           "species_id": "bugula-neritina",
           "contribution_zh": "群体苔藓动物，摄食个员排列成两列。群体中个员怎样分工，本页没有展开。",
           "status": "partial"
+        },
+        {
+          "species_id": "capsaspora-owczarzaki",
+          "contribution_zh": "能形成聚集的多细胞结构。coYki 对增殖不是必需的，但调节聚集体的三维形状。",
+          "status": "partial"
         }
       ]
     },
@@ -354,6 +359,11 @@
           "species_id": "botrylloides-leachii",
           "contribution_zh": "去掉群体中全部成体后，功能完整的成体可以从共用血管系统形成，大约需要 10 天。启动新个员的细胞来源仍未收束。",
           "status": "partial"
+        },
+        {
+          "species_id": "holothuria-glaberrima",
+          "contribution_zh": "肠道再生早期出现大量差异表达转录本。哪些基因驱动肠道重新形成，仍未收束。",
+          "status": "partial"
         }
       ]
     },
@@ -415,6 +425,16 @@
         {
           "species_id": "emiliania-huxleyi",
           "contribution_zh": "生活史包括单倍体和二倍体细胞，两个阶段的转录组有功能分化。这不是性别决定本身。",
+          "status": "partial"
+        },
+        {
+          "species_id": "podospora-anserina",
+          "contribution_zh": "缺失 CIA30 后，有性发育停在子囊孢子形成之前。",
+          "status": "partial"
+        },
+        {
+          "species_id": "potamopyrgus-antipodarum",
+          "contribution_zh": "从专性有性到专性无性有多次独立转变，表型相似的有性和无性类型共存。",
           "status": "partial"
         }
       ]
@@ -564,6 +584,11 @@
         {
           "species_id": "schizosaccharomyces-pombe",
           "contribution_zh": "缺失 Atp12 会缩短裂殖酵母的时序寿命，并伴随线粒体碎片化。",
+          "status": "partial"
+        },
+        {
+          "species_id": "podospora-anserina",
+          "contribution_zh": "缺失线粒体复合体 I 组装因子 CIA30 会明显延长寿命，同时严重损害有性生殖。",
           "status": "partial"
         }
       ]
@@ -811,6 +836,11 @@
           "species_id": "crassostrea-gigas",
           "contribution_zh": "2012 年论文报道牡蛎基因组高度多态、重复序列丰富。这不是极端基因组大小的例子，只说明重复序列仍在塑造变异。",
           "status": "partial"
+        },
+        {
+          "species_id": "potamopyrgus-antipodarum",
+          "contribution_zh": "基因组分析发现近期全基因组加倍的证据。",
+          "status": "partial"
         }
       ]
     },
@@ -873,6 +903,11 @@
           "species_id": "pinus-taeda",
           "contribution_zh": "松纲裸子植物。本页主要记录巨大基因组，没有单独讨论登陆过程。",
           "status": "partial"
+        },
+        {
+          "species_id": "klebsormidium-nitens",
+          "contribution_zh": "可在陆地生活的早期链型藻。强光下激活叶黄素循环和蛋白修复相关机制。",
+          "status": "partial"
         }
       ]
     },
@@ -920,6 +955,21 @@
           "species_id": "bugula-neritina",
           "contribution_zh": "苔藓虫素由共生细菌合成，而不是由宿主单独合成。",
           "status": "clear"
+        },
+        {
+          "species_id": "catharanthus-roseus",
+          "contribution_zh": "沉默 CrLHP1 会上调茉莉酸响应基因和单萜吲哚生物碱合成基因，并提高长春质碱积累。",
+          "status": "partial"
+        },
+        {
+          "species_id": "vitis-vinifera",
+          "contribution_zh": "酚类化合物参与防御和葡萄酒品质。成熟和灰霉病感染会改变酚类谱，变化主要涉及羟基肉桂酸和甲氧基化合物。",
+          "status": "partial"
+        },
+        {
+          "species_id": "artemisia-annua",
+          "contribution_zh": "AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA。二者共同过表达时，青蒿素积累更高。",
+          "status": "partial"
         }
       ]
     }
@@ -1290,6 +1340,32 @@
     ],
     "pyrococcus-furiosus": [
       "dna-repair-extremes"
+    ],
+    "catharanthus-roseus": [
+      "secondary-metabolism"
+    ],
+    "vitis-vinifera": [
+      "secondary-metabolism"
+    ],
+    "artemisia-annua": [
+      "secondary-metabolism"
+    ],
+    "podospora-anserina": [
+      "ageing",
+      "sex-reproduction"
+    ],
+    "potamopyrgus-antipodarum": [
+      "sex-reproduction",
+      "genome-size"
+    ],
+    "holothuria-glaberrima": [
+      "regeneration"
+    ],
+    "capsaspora-owczarzaki": [
+      "multicellularity"
+    ],
+    "klebsormidium-nitens": [
+      "land-transition"
     ]
   }
 }
