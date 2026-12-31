@@ -115,7 +115,7 @@ graph LR
 
 - AnAge 数据集中没有 Dionaea muscipula 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - NCBI 组装 GCA_054771495.1（Diomu_v2.1）级别为 Scaffold，总长 2,551,530,139 bp，scaffold N50 144,508,999 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054771495.1/）。
-- 茅膏菜科早期 WGD 与捕蝇草单种属精确地质起源年代 `[待确认]`。
+- Palfalvi 等（2020）的摘要写明茅膏菜科有一次早期全基因组加倍，是食虫相关基因的来源，但摘要没有给出这次加倍或捕蝇草单种属的地质年代。来源：Palfalvi et al. 2020, Current Biology, doi:10.1016/j.cub.2020.04.051。
 
 ---
 

@@ -125,7 +125,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_020546685.1`（`ASM2054668v1`，�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9797722/iucnRedListCategory）。
 - 两个数字都保留：1999 年论文总长 3,284,156 bp，NCBI 参考组装 `GCF_020546685.1` 总长 3,279,598 bp。两者都注明各自来源，不互相替换。
-- 奇球菌属抗逆机制的精确起源年代 `[待确认]`。
+- 本页引用的奇球菌抗逆文献讨论 DNA 修复和锰复合物，没有给出这些机制的地质起源年代。来源：Cox & Battista 2005, Nature Reviews Microbiology, doi:10.1038/nrmicro1264；Daly 2009, Nature Reviews Microbiology, doi:10.1038/nrmicro2073。
 - 本页未逐篇核对基因组工程方法学文献，相关细节 `[待确认]`。
 
 ---

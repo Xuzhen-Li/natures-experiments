@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2026-12-31T19:00:18Z",
+  "generated_at": "2026-12-31T19:02:44Z",
   "brand": "天然实验 · Nature's Experiments",
   "species_count": 108,
   "species": [
@@ -6240,7 +6240,7 @@
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。",
         "蜂王与夏季/冬季工蜂精确平均寿命对比实测值及世代周期 [待确认]",
-        "蜜蜂科与 csd 系统精确起源地质年代 [待确认]"
+        "本页引用的 Seiler 与 Beye（2024）综述讨论 csd 互补性别决定的机制，没有给出蜜蜂科或 csd 系统的地质起源年代。本地 OneZoom 的膜翅目等上级节点也没有年代标注。来源：Seiler & Beye 2024, Trends in Genetics, doi:10.1016/j.tig.2024.08.001；OneZoom 本地镜像。"
       ],
       "source_file": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md",
       "taxonomy_path": [
@@ -6547,7 +6547,7 @@
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2253920/iucnRedListCategory）。 AnAge 数据集中没有 Ramazzottius varieornatus 的记录，因此没有可引用的寿命统计。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。",
         "染色体级参考组装与单倍染色体数目 [待确认]",
-        "Ramazzottiidae 与 Dsup 基因家族精确起源地质年代 [待确认]"
+        "本页引用的 Hashimoto 等（2016）报道 Dsup 降低人类细胞的 X 射线 DNA 损伤，没有给出 Ramazzottiidae 或 Dsup 家族的地质起源年代。本地 OneZoom 的 Ramazzottiidae 节点也没有年代标注。来源：Hashimoto et al. 2016, Nature Communications, doi:10.1038/ncomms12808。"
       ],
       "source_file": "species/Animalia/Tardigrada/Eutardigrada/Parachela/Ramazzottiidae/Ramazzottius/Ramazzottius_varieornatus/README.md",
       "taxonomy_path": [
@@ -10352,7 +10352,7 @@
       ],
       "pending_notes": [
         "Star 2011 摘要用词为 invariant chain (Ii)；基因符号 CD74 与鳕鱼缺失的对应关系 [待确认]",
-        "MHC II 丢失的精确分子钟年代及「约 1 亿年前」表述 [待确认]",
+        "Malmstrøm 等（2016）的摘要写明 MHC II 在整个鳕形目缺失，并在其共同祖先一次丢失，但摘要没有给出这次丢失的分子钟年代，也没有出现「约 1 亿年前」。本地生命树 Gadariae 节点年代为 81.5 Ma，这是节点年代，不是丢失事件的分子钟估计。来源：Malmstrøm et al. 2016, Nature Genetics, doi:10.1038/ng.3645。",
         "大西洋鳕自然最大寿命、性成熟年龄与世代时间 [待确认]",
         "大西洋鳕抗冻糖蛋白与过冷却等冷适应定量参数 [待确认]",
         "交叉呈递是否已在鳕鱼体内被功能实验闭环，以及 cDC1/cDC2 功能重塑 [待确认]"

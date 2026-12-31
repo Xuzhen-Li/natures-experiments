@@ -109,7 +109,7 @@ NCBI Datasets 收录的参考基因组是 `GCF_000146045.2`（`R64`，株系 S28
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7440012/iucnRedListCategory）。
 - 两个数字都保留：1996 年论文写作 5,885 个潜在蛋白编码基因，NCBI 注释为 6,477 个基因。两者都注明各自来源，不互相替换。
-- 全基因组加倍的具体年代 `[待确认]`。
+- Wolfe（2015）的摘要讨论酵母全基因组加倍的起源方式，认为它很可能涉及两个祖先物种交配后再加倍，但摘要没有给出这次加倍的具体年代。来源：Wolfe 2015, PLOS Biology, doi:10.1371/journal.pbio.1002221。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccharomyces cerevisiae 与 Saccharomyces paradoxus 的最近共同祖先中位分化时间为 4.98 MYA，区间 4.9 - 5.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4932/27291）。
 
 ---

@@ -118,7 +118,7 @@ graph LR
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。
 - AnAge 记录的最大寿命为 8 年（样本来源：unknown；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Apis_mellifera）。 蜂王与夏、冬季工蜂的寿命对比，AnAge 没有分列。AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
-- 蜜蜂科与 `csd` 性别决定系统的精确起源地质年代同样 `[待确认]`。
+- 本页引用的 Seiler 与 Beye（2024）综述讨论 csd 互补性别决定的机制，没有给出蜜蜂科或 csd 系统的地质起源年代。本地 OneZoom 的膜翅目等上级节点也没有年代标注。来源：Seiler & Beye 2024, Trends in Genetics, doi:10.1016/j.tig.2024.08.001；OneZoom 本地镜像。
 
 ---
 
@@ -458,7 +458,7 @@ graph LR
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1341976/iucnRedListCategory）。",
     "蜂王与夏季/冬季工蜂精确平均寿命对比实测值及世代周期 [待确认]",
-    "蜜蜂科与 csd 系统精确起源地质年代 [待确认]"
+    "本页引用的 Seiler 与 Beye（2024）综述讨论 csd 互补性别决定的机制，没有给出蜜蜂科或 csd 系统的地质起源年代。本地 OneZoom 的膜翅目等上级节点也没有年代标注。来源：Seiler & Beye 2024, Trends in Genetics, doi:10.1016/j.tig.2024.08.001；OneZoom 本地镜像。"
   ]
 }
 ```

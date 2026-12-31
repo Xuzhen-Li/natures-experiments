@@ -142,7 +142,7 @@ graph LR
 - NCBI Datasets 中 `number_of_chromosomes` 字段为 `null`，当前染色体数暂取 `total_number_of_chromosomes=41`。
 - 鸡参考组装 GCF_016699485.2（bGalGal1.mat.broiler.GRCg7b）对应 BioProject PRJNA660757。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/）。
 - 鸟类缺乏经典淋巴结这一解剖命题的一手解剖学论文 `[待确认]`。
-- 鸡脾脏基质 FDC 与 cDC 亚群在 2015–2026 年间的一手定义，以及 Wang 2026 髓系起源主张与经典基质 FDC 概念的对齐方式 `[待确认]`。
+- 本页已记录：功能性 FDC 可从鸡盲肠扁桃体分离，禽类 FDC 与 BSDC 相似；Wang 等（2026）摘要主张鸡 FDC 为髓系起源。这两套说法如何对齐，现有摘要没有给出统一结论。来源：Wang et al. 2026, Nature Communications, doi:10.1038/s41467-026-72642-y。
 - AnAge 记录的最大寿命为 30 年（样本来源：captivity；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Gallus_gallus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---

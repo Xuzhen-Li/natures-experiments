@@ -117,7 +117,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000004695.1`（`dicty_2.7`，菌�
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3212434/iucnRedListCategory）。
 - 两个数字都保留：2005 年论文预测蛋白约 12,500 个，NCBI 注释为 13,961 个基因。两者都注明各自来源，不互相替换。
-- 社会性聚合行为的精确起源年代 `[待确认]`。
+- 本页引用的盘基网柄菌文献讨论社会行为和基因组，没有给出社会性聚合行为的地质起源年代。来源：Eichinger et al. 2005, Nature, doi:10.1038/nature03481。
 
 ---
 

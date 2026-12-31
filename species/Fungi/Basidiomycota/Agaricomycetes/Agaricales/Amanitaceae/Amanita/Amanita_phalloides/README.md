@@ -112,7 +112,7 @@ flowchart LR
 
 - AnAge 数据集中没有 Amanita phalloides 的记录，因此没有可引用的菌丝体寿命或世代周期。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5240325/iucnRedListCategory）。 未列入 CITES 附录 I、II 或 III。来源：CITES 附录 I、II、III（2023-11-25 起生效），南非政府公报第 49774 号转载（https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf）。
-- 剧毒鹅膏组（section *Phalloidae*）的精确起源地质年代 `[待确认]`。
+- 本页引用的 Hallen 等（2007）、Wang 等（2023）和 Garcia 等（2015）讨论鹅膏毒素的合成与毒性，没有给出剧毒鹅膏组的地质起源年代。TimeTree 给出的 Amanita phalloides 与 Amanita muscaria 分化时间是物种间谱系估计，不是 section Phalloidae 的起源年代。来源：Hallen et al. 2007, doi:10.1073/pnas.0707340104；TimeTree, doi:10.1093/molbev/msac174。
 
 ---
 

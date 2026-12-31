@@ -121,7 +121,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000189635.1`（`JCVI-TTA1-2.2`，
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10229378/iucnRedListCategory）。
 - 大核染色体数目约 225 条来自 2006 年论文的估计，精确数目 `[待确认]`。
-- 核二态性的精确起源年代 `[待确认]`。
+- 本页引用的四膜虫文献讨论基因组和核二态相关过程，没有给出核二态性的地质起源年代。来源：Eisen et al. 2006, PLoS Biology, doi:10.1371/journal.pbio.0040286。
 
 ---
 
