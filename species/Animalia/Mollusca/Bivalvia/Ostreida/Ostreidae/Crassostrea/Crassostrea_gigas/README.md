@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Mollusca > Bivalvia > Ostreida > Ostreidae > Crassostrea > Crassostrea gigas`（OneZoom 节点 OTT `987409`）。本页学名用文献中的 Crassostrea gigas。GBIF Backbone 将 Crassostrea gigas 记为 SYNONYM，接受名为 Magallana gigas，路径为 Animalia / Mollusca / Bivalvia / Ostreida / Ostreidae。中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Crassostrea_gigas_%28Pacific_oyster%3B_Tio%29_%2848740321902%29.jpg/960px-Crassostrea_gigas_%28Pacific_oyster%3B_Tio%29_%2848740321902%29.jpg" alt="长牡蛎 Crassostrea gigas" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave7/OA58_oyster.jpg" alt="黑壳和白壳太平洋牡蛎 Crassostrea gigas" width="100%" />
 </p>
-<p align="center"><sub>太平洋牡蛎 Crassostrea gigas 的馆藏标本。摄影：Auckland Museum，许可协议：CC BY 2.0。</sub></p>
+<p align="center"><sub>黑壳和白壳的太平洋牡蛎（Crassostrea gigas）。Wang X, Xu W, Wei L, et al. (2019). Nanopore Sequencing and De Novo Assembly of a Black-Shelled Pacific Oyster (Crassostrea gigas) Genome. Frontiers in Genetics, Fig. 1. 许可协议：CC BY 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -116,7 +116,7 @@ Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Dat
 
 ### 图片版权与署名
 
-- 主图：[File:Crassostrea_gigas_(Pacific_oyster;_Tio)_(48740321902).jpg](https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_(Pacific_oyster;_Tio)_(48740321902).jpg)。太平洋牡蛎 Crassostrea gigas 的馆藏标本。摄影：Auckland Museum，许可协议：CC BY 2.0。
+- 主图：Wang X, Xu W, Wei L, et al. (2019). Nanopore Sequencing and De Novo Assembly of a Black-Shelled Pacific Oyster (Crassostrea gigas) Genome. Frontiers in Genetics, Fig. 1. 黑壳和白壳太平洋牡蛎。许可协议：CC BY。原图未改动。原先的主图是馆藏标本照片 File:Crassostrea gigas (Pacific oyster; Tio) (48740321902).jpg。
 
 ---
 

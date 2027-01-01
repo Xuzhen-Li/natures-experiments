@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Arthropoda > Branchiopoda > Diplostraca > Daphniidae > Daphnia > Daphnia pulex`（OneZoom 节点 OTT `59086`）。GBIF Backbone 路径为 Animalia / Arthropoda / Branchiopoda / Diplostraca / Daphniidae。中文名「蚤状溞」见中文维基百科「蚤状溞」条目，学名 Daphnia pulex：https://zh.wikipedia.org/wiki/蚤状溞 。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Daphnia_pulex_%28YPM_IZ_049674%29.jpeg/960px-Daphnia_pulex_%28YPM_IZ_049674%29.jpeg" alt="蚤状溞 Daphnia pulex 馆藏标本" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave14t/PMC2234263.jpg" alt="蚤状溞 Daphnia pulex" width="100%" />
 </p>
-<p align="center"><sub>蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。</sub></p>
+<p align="center"><sub>正常条件下（A）和镉暴露后（B）的蚤状溞（Daphnia pulex）。Shaw JR, et al. (2007). Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins. BMC Genomics, Fig. 1. doi:10.1186/1471-2164-8-477 (PMC2234263). 许可协议：CC BY 2.0。</sub></p>
 
 ---
 
@@ -123,7 +123,7 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Daphnia_pulex_(YPM_IZ_049674).jpeg](https://commons.wikimedia.org/wiki/File:Daphnia_pulex_(YPM_IZ_049674).jpeg)。蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+- 主图：Shaw JR, et al. (2007). [Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins](https://doi.org/10.1186/1471-2164-8-477), Fig. 1（PMC2234263）。正常条件下和镉暴露后的蚤状溞。许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。原先的主图是馆藏标本照片 File:Daphnia pulex (YPM IZ 049674).jpeg。
 - 论文配图：Baldwin WS, et al. (2009). [The cytochrome P450 (CYP) gene superfamily in Daphnia pulex](https://doi.org/10.1186/1471-2164-10-169), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 - 论文配图：Shaw JR, et al. (2007). [Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins](https://doi.org/10.1186/1471-2164-8-477), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 - 示意图：本库原创示意图 `daphnia_ecoresponsive_genome_v3.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。

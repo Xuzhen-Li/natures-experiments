@@ -19,12 +19,12 @@
 | 种 Species | `Eptatretus burgeri` |
 
 > **分类路径**：`Animalia > Chordata > Myxini > Myxiniformes > Myxinidae > Eptatretus > Eptatretus burgeri`（本地生命树叶节点 OTT `852668`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `2498609`）收录的纲名为 `Myxini`，与 NCBI 保持一致。本地 OneZoom 未收录 `Myxini` 与 `Myxinidae` 节点，可挂靠的具名上级依次为盲鳗属 `Eptatretus`（OTT `852681`，age `None`）、盲鳗目 `Myxiniformes`（OTT `852676`，age `110.0`）、圆口类 `CYCLOSTOMATA`（OTT `5424564`，age `482.0`）与脊椎动物亚门 `Vertebrata`（OTT `801601`，age `525.0`）。由于 Wikimedia Commons 暂无蒲氏盲鳗的高质量清晰活体照片，本档案配图改用同属物种替补，并在图注中注明了实际入镜物种。
+> **分类阶元说明**：GBIF Backbone（usageKey `2498609`）收录的纲名为 `Myxini`，与 NCBI 保持一致。本地 OneZoom 未收录 `Myxini` 与 `Myxinidae` 节点，可挂靠的具名上级依次为盲鳗属 `Eptatretus`（OTT `852681`，age `None`）、盲鳗目 `Myxiniformes`（OTT `852676`，age `110.0`）、圆口类 `CYCLOSTOMATA`（OTT `5424564`，age `482.0`）与脊椎动物亚门 `Vertebrata`（OTT `801601`，age `525.0`）。由于 Wikimedia Commons 暂无蒲氏盲鳗的高质量清晰活体照片，本档案主图改用本种基因组论文中的原图（图 a 为蒲氏盲鳗），第二张图仍是同属物种替补，并在图注中注明了实际入镜物种。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Eptatretus_stoutii.jpg/960px-Eptatretus_stoutii.jpg" alt="同属替补实拍：太平洋盲鳗 Eptatretus stoutii NOAA 水下活体" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave13_supplement/PMC10927551.jpg" alt="蒲氏盲鳗 Eptatretus burgeri 及其基因组特征" width="100%" />
 </p>
-<p align="center"><sub>同属替补实拍，实际入镜物种是太平洋盲鳗（<em>Eptatretus stoutii</em>），不是本档案焦点种蒲氏盲鳗（<em>Eptatretus burgeri</em>）。NOAA 水下活体。摄影：Linda Snook, National Oceanic and Atmospheric Administration (NOAA) / Cordell Bank National Marine Sanctuary (CBNMS)，<a href="https://commons.wikimedia.org/wiki/File:Eptatretus_stoutii.jpg">Wikimedia Commons 文件页</a>，许可协议：Public domain。</sub></p>
+<p align="center"><sub>蒲氏盲鳗（<em>Eptatretus burgeri</em>）及其基因组特征，图 a 为蒲氏盲鳗。Yu D, et al. (2024). Hagfish genome elucidates vertebrate whole-genome duplication events and their evolutionary consequences. Nature Ecology &amp; Evolution, Fig. 1. <a href="https://doi.org/10.1038/s41559-023-02299-z">doi:10.1038/s41559-023-02299-z</a>（PMC10927551）。许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</sub></p>
 
 ---
 
@@ -159,7 +159,7 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图（同属替补）：[File:Eptatretus stoutii.jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_stoutii.jpg)，实际物种 *Eptatretus stoutii*，摄影：Linda Snook, NOAA / CBNMS，许可协议：Public domain。
+- 主图：Yu D, et al. (2024). [Hagfish genome elucidates vertebrate whole-genome duplication events and their evolutionary consequences](https://doi.org/10.1038/s41559-023-02299-z), Fig. 1（PMC10927551），许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。原先的主图是同属 *Eptatretus stoutii* 的替补实拍。
 - 配图（同属替补）：[File:Eptatretus okinoseanus (Takeshima aquarium).jpg](https://commons.wikimedia.org/wiki/File:Eptatretus_okinoseanus_(Takeshima_aquarium).jpg)，实际物种 *Eptatretus okinoseanus*，摄影：雪野滾滾，许可协议：[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)。
 - 论文配图：Yu D, et al. (2024). [Hagfish genome elucidates vertebrate whole-genome duplication events and their evolutionary consequences](https://doi.org/10.1038/s41559-023-02299-z), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
@@ -335,7 +335,7 @@ graph LR
       "oz_note": "IUCN DD",
       "relationship_zh": "同属近缘种。",
       "trait_absent_zh": "Li 2013 PNAS 第三条盲鳗 VLR 的 GenBank 物种全部为本种；Forster 2001 独立脾脏缺如句的实验种也是本种。",
-      "difference_zh": "同属 VLR 与脾脏文献拆种对照。本档案主图亦为该种替补实拍。",
+      "difference_zh": "同属 VLR 与脾脏文献拆种对照。本档案原先的主图为该种替补实拍，现已换成本种基因组论文的原图。",
       "why_close_zh": "同属文献拆种对照。",
       "source_id": "S4",
       "has_full_dossier": false
@@ -383,7 +383,7 @@ graph LR
       "has_full_dossier": true
     }
   ],
-  "convergent_search_note": "本档案配图为同属替补：主图 Eptatretus stoutii，配图 Eptatretus okinoseanus。佛罗里达文昌鱼可作为无 VLR 淋巴细胞的站内对照。",
+  "convergent_search_note": "本档案原先的主图为同属替补 Eptatretus stoutii，现已换成本种基因组论文的原图；第二张图仍为同属替补 Eptatretus okinoseanus。佛罗里达文昌鱼可作为无 VLR 淋巴细胞的站内对照。",
   "solved_mechanisms": [
     {
       "mechanism_id": "eptatretus-burgeri-genome-1r-2r",

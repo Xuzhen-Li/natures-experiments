@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Cnidaria > Hydrozoa > Anthoathecata > Hydractiniidae > Hydractinia > Hydractinia symbiolongicarpus`（OneZoom 节点 OTT `35793`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Cnidaria / Hydrozoa / Anthoathecata / Hydractiniidae。中文名“共生水螅”是否为通用译名，本轮未核对。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Hydractinia_symbiolongicarpus_%28YPM_IZ_080456%29.jpeg/960px-Hydractinia_symbiolongicarpus_%28YPM_IZ_080456%29.jpeg" alt="Hydractinia symbiolongicarpus 标本" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave14t/PMC8917316.jpg" alt="Hydractinia symbiolongicarpus 群体和不同类型的水螅体" width="100%" />
 </p>
-<p align="center"><sub>耶鲁皮博迪博物馆保存的 Hydractinia symbiolongicarpus 标本，保存于 70% 酒精。摄影：Eric A. Lazo-Wasem，许可协议：CC0。</sub></p>
+<p align="center"><sub>群居刺胞动物 Hydractinia symbiolongicarpus 的群体（A）和不同类型的水螅体。Klompen AML, et al. (2022). Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus. Toxicon: X, Fig. 1. doi:10.1016/j.toxcx.2022.100113 (PMC8917316). 许可协议：CC BY 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -120,7 +120,7 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Hydractinia_symbiolongicarpus_(YPM_IZ_080456).jpeg](https://commons.wikimedia.org/wiki/File:Hydractinia_symbiolongicarpus_(YPM_IZ_080456).jpeg)。耶鲁皮博迪博物馆保存的 Hydractinia symbiolongicarpus 标本，保存于 70% 酒精。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+- 主图：Klompen AML, et al. (2022). [Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus](https://doi.org/10.1016/j.toxcx.2022.100113), Fig. 1（PMC8917316）。群体和不同类型的水螅体。许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。原先的主图是保存标本照片 File:Hydractinia symbiolongicarpus (YPM IZ 080456).jpeg。
 - 论文配图：Klompen AML, et al. (2022). [Venom system variation and the division of labor in the colonial hydrozoan Hydractinia symbiolongicarpus](https://doi.org/10.1016/j.toxcx.2022.100113), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---

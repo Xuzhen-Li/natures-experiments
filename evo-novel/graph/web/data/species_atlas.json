@@ -11870,7 +11870,7 @@
           "oz_note": "IUCN DD",
           "relationship_zh": "同属近缘种。",
           "trait_absent_zh": "Li 2013 PNAS 第三条盲鳗 VLR 的 GenBank 物种全部为本种；Forster 2001 独立脾脏缺如句的实验种也是本种。",
-          "difference_zh": "同属 VLR 与脾脏文献拆种对照。本档案主图亦为该种替补实拍。",
+          "difference_zh": "同属 VLR 与脾脏文献拆种对照。本档案原先的主图为该种替补实拍，现已换成本种基因组论文的原图。",
           "why_close_zh": "同属文献拆种对照。",
           "source_id": "S4",
           "has_full_dossier": false
@@ -11918,7 +11918,7 @@
           "has_full_dossier": true
         }
       ],
-      "convergent_search_note": "本档案配图为同属替补：主图 Eptatretus stoutii，配图 Eptatretus okinoseanus。佛罗里达文昌鱼可作为无 VLR 淋巴细胞的站内对照。",
+      "convergent_search_note": "本档案原先的主图为同属替补 Eptatretus stoutii，现已换成本种基因组论文的原图；第二张图仍为同属替补 Eptatretus okinoseanus。佛罗里达文昌鱼可作为无 VLR 淋巴细胞的站内对照。",
       "solved_mechanisms": [
         {
           "mechanism_id": "eptatretus-burgeri-genome-1r-2r",
@@ -37764,7 +37764,7 @@
       "pending_notes": [
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
         "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
-        "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。",
+        "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图曾改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg。现在主图改为开放获取论文中的 Volvox carteri 球体显微照片（von der Heyde et al. 2023, Fig. 1, CC BY 4.0）。",
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]"
       ],
       "source_file": "species/Plantae/Chlorophyta/Chlorophyceae/Volvocales/Volvocaceae/Volvox/Volvox_carteri/README.md",
@@ -41972,7 +41972,7 @@
       "pending_notes": [
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]",
         "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。",
-        "原图较小，960 像素缩略图由原图放大",
+        "原先的主图较小，960 像素缩略图由原图放大；现在主图改为开放获取论文中的多细胞聚集体显微照片（Phillips et al. 2022, Fig. 2, CC BY 4.0）",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
       ],
       "source_file": "species/Protozoa/Choanozoa/Filasterea/Ministeriida/Capsasporidae/Capsaspora/Capsaspora_owczarzaki/README.md",

@@ -37,6 +37,12 @@
 
 *Queen and worker fates from one diploid genome in the honey bee Apis mellifera.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![西方蜜蜂蜂王幼虫和工蜂幼虫的食物不同，研究比较了两者从 3 龄到 5 龄幼虫的转录组和染色质结构。](../../../../../../../../figures/verified_20270101_realfigs/PMC13702978_fig1.webp)
+
+*西方蜜蜂蜂王幼虫和工蜂幼虫的食物不同，研究比较了两者从 3 龄到 5 龄幼虫的转录组和染色质结构。 The transcriptomic profiles of L3 to L5 in honey bee caste differentiation.* Zhang X, et al. (2026). Genome-Wide Chromatin Structure Changes During Caste Differentiation in Honeybees. Cells, Fig. 1. doi:10.3390/cells15201899 (PMC13702978). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 同一份基因组写出的两种命运
@@ -140,6 +146,7 @@ graph LR
 
 - 主图：[File:Apis_mellifera_Western_honey_bee.jpg](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg)，摄影：Andreas Trepte，许可协议：[CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)。
 - 细节图：[File:Apis_mellifera_-_Cirsium_arvense_-_Keila.jpg](https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Cirsium_arvense_-_Keila.jpg)，摄影：Ivar Leidus，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文原图：Zhang X, et al. (2026). Genome-Wide Chromatin Structure Changes During Caste Differentiation in Honeybees. Cells, Fig. 1. doi:10.3390/cells15201899 (PMC13702978). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

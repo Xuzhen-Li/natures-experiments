@@ -21,9 +21,9 @@
 > **分类路径**：`Protozoa > Choanozoa > Filasterea > Ministeriida > Capsasporidae > Capsaspora > Capsaspora owczarzaki`（OneZoom 节点 OTT `1053060`）。GBIF Backbone 物种记录 165596780 将本种记为 ACCEPTED，路径为 Filasterea / Ministeriida / Capsasporidae。界级名称按本库既有页面使用 Protozoa，门为 Choanozoa。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg/960px-Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg" alt="Capsaspora owczarzaki 的生活阶段" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101_wave8/PMC9170242.jpg" alt="Capsaspora owczarzaki 的多细胞聚集体" width="100%" />
 </p>
-<p align="center"><sub>丝足虫 Capsaspora owczarzaki 的生活阶段。文件说明写出了种名。原图 583×568 像素，960 像素缩略图由原图放大。作者：Núria Ros-Rocher、Alberto Pérez-Posada、Michelle M. Leger、Iñaki Ruiz-Trillo，许可协议：CC BY 4.0。</sub></p>
+<p align="center"><sub>丝足虫 Capsaspora owczarzaki 野生型（WT）和 coYki 缺失（coYki -/-）细胞形成的多细胞聚集体：A 为 EdU 标记，C、D 为相差显微照片，G 为 mScarlet 标记。Phillips JE, Santos M, Konchwala M, Xing C, Pan D (2022). Genome editing in the unicellular holozoan Capsaspora owczarzaki suggests a premetazoan role for the Hippo pathway in multicellular morphogenesis. eLife, Fig. 2. <a href="https://doi.org/10.7554/eLife.77598">doi:10.7554/eLife.77598</a>（PMC9170242）。许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</sub></p>
 
 ## 已核验配图
 
@@ -100,7 +100,7 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
 
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。
-- 原图较小，960 像素缩略图由原图放大
+- 原先的主图较小，960 像素缩略图由原图放大；现在主图改为开放获取论文中的多细胞聚集体显微照片（Phillips et al. 2022, Fig. 2, CC BY 4.0）
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
 ---
@@ -116,7 +116,7 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
 
 ### 图片版权与署名
 
-- 主图：[File:Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg](https://commons.wikimedia.org/wiki/File:Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg)。丝足虫 Capsaspora owczarzaki 的生活阶段。文件说明写出了种名。原图 583×568 像素，960 像素缩略图由原图放大。作者：Núria Ros-Rocher、Alberto Pérez-Posada、Michelle M. Leger、Iñaki Ruiz-Trillo，许可协议：CC BY 4.0。
+- 主图：Phillips JE, Santos M, Konchwala M, Xing C, Pan D (2022). [Genome editing in the unicellular holozoan Capsaspora owczarzaki suggests a premetazoan role for the Hippo pathway in multicellular morphogenesis](https://doi.org/10.7554/eLife.77598), Fig. 2（PMC9170242），许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。原先的主图是低分辨率照片 [File:Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg](https://commons.wikimedia.org/wiki/File:Capsaspora_owczarzaki_-_Aggregative_Multicellularity.jpg)。丝足虫 Capsaspora owczarzaki 的生活阶段。文件说明写出了种名。原图 583×568 像素，960 像素缩略图由原图放大。作者：Núria Ros-Rocher、Alberto Pérez-Posada、Michelle M. Leger、Iñaki Ruiz-Trillo，许可协议：CC BY 4.0。
 
 ---
 
@@ -320,7 +320,7 @@ coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动�
   "pending_notes": [
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]",
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。",
-    "原图较小，960 像素缩略图由原图放大",
+    "原先的主图较小，960 像素缩略图由原图放大；现在主图改为开放获取论文中的多细胞聚集体显微照片（Phillips et al. 2022, Fig. 2, CC BY 4.0）",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]
 }

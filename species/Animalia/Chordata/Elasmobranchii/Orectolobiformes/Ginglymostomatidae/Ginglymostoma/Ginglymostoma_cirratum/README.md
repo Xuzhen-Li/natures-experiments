@@ -36,6 +36,12 @@
 
 *The nurse shark spleen and its white pulp.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![有颌脊椎动物脾脏白髓的演化：从软骨鱼到哺乳动物和鸟类，适应性淋巴细胞的组织结构逐渐复杂。](../../../../../../../../figures/verified_20270101_realfigs/PMC10450919_fig1.jpg)
+
+*有颌脊椎动物脾脏白髓的演化：从软骨鱼到哺乳动物和鸟类，适应性淋巴细胞的组织结构逐渐复杂。 Evolution of splenic white pulp in jawed vertebrates.* Matz H, Dooley H (2023). 450 million years in the making: mapping the evolutionary foundations of germinal centers. Frontiers in Immunology, Fig. 1. doi:10.3389/fimmu.2023.1245704 (PMC10450919). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 第一批真正的脾脏，和还没有专职 FDC 的生发中心雏形
@@ -149,6 +155,7 @@ graph LR
 
 - 主图：[File:Tiburón nodriza (Ginglymostoma cirratum), San Pedro, Belice, 2025-12-18, DD 02.jpg](<https://commons.wikimedia.org/wiki/File:Tiburón_nodriza_(Ginglymostoma_cirratum),_San_Pedro,_Belice,_2025-12-18,_DD_02.jpg>)，摄影：Diego Delso，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 全身图：[File:Ginglymostoma cirratum (tiburón gata) 01.jpg](<https://commons.wikimedia.org/wiki/File:Ginglymostoma_cirratum_(tiburón_gata)_01.jpg>)，摄影：ElasmoGirl，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- 论文原图：Matz H, Dooley H (2023). 450 million years in the making: mapping the evolutionary foundations of germinal centers. Frontiers in Immunology, Fig. 1. doi:10.3389/fimmu.2023.1245704 (PMC10450919). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
