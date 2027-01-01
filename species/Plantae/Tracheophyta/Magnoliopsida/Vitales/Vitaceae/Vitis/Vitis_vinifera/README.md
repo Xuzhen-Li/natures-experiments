@@ -6,7 +6,7 @@
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> 葡萄的酚类化合物参与植物防御和葡萄酒品质。2026 年的研究比较了成熟过程和灰霉病感染对三个品种酚类谱的影响。[S1]
+> 葡萄的酚类化合物参与植物防御和葡萄酒品质。2026 年的一项研究比较了成熟与灰霉病感染对三个品种酚类谱的影响。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -41,29 +41,29 @@
 
 ## 自然志 · 酚类化合物与成熟、感染
 
-葡萄（*Vitis vinifera*）是葡萄科植物。中文维基百科物种条目写道，它主要用于酿酒，栽培类型是指名亚种，野生类型一般归为野生亚种。[S5]
+葡萄（*Vitis vinifera*）属于葡萄科。中文维基百科物种条目写道，它主要用于酿酒；栽培类型是指名亚种，野生类型一般归为野生亚种。[S5]
 
-Umberath 等（2026）写道，葡萄的酚类化合物在植物防御和葡萄酒品质中起关键作用。组成取决于成熟程度，也取决于灰霉病菌 *Botrytis cinerea* 一类感染。葡萄会主动改变酚类谱来响应感染。[S1]
+Umberath 等（2026）写道，葡萄的酚类化合物在防御与葡萄酒品质中起关键作用。它们的组成取决于成熟程度，也取决于灰霉病菌 *Botrytis cinerea* 一类感染。葡萄会主动调整酚类谱来应对感染。[S1]
 
-该研究比较了三个品种在两个年份中，成熟和灰霉病感染对酚类谱的影响。与未感染的灰皮诺相比，谱的变化主要涉及羟基肉桂酸和甲氧基化合物。黄酮醇是唯一完全不受影响的一组。[S1]
+这项研究比较了三个品种在两个年份里的情况，考察成熟和灰霉病感染对酚类谱的影响。与未感染的灰皮诺相比，谱的变化主要涉及羟基肉桂酸和甲氧基化合物。黄酮醇是唯一完全不受影响的一组。[S1]
 
-2007 年 Nature 论文题为 The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla。本页没有从该文摘录基因组长度，长度以 NCBI 记录为准。[S2]
+2007 年发表的 Nature 论文题为 The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla。本页没有从这篇论文摘录基因组长度，长度以 NCBI 记录为准。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `756728`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了这个物种的叶节点（OTT `756728`），叶节点上不带年代。物种本身的精确起源年代标为 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]
+下面的时间不是物种本身的起源年代，而是谱系分化估计。按 TimeTree 估算，Vitis vinifera 与 Vitis riparia 最近共同祖先的中位分化时间为 4.99 MYA，区间为 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-木质藤本。酚类谱随成熟和灰霉病感染改变，变化主要涉及羟基肉桂酸和甲氧基化合物。[S1]
+它是木质藤本。酚类谱会随成熟和灰霉病感染改变，变化主要涉及羟基肉桂酸和甲氧基化合物。[S1]
 
-NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总长 494,873,210 bp，19 条染色体，注释基因 29,591 个。[S3]
+NCBI Datasets 参考记录为 `GCF_030704535.1`，级别为 Complete Genome，总长 494,873,210 bp，共有 19 条染色体，注释了 29,591 个基因。[S3]
 
 ---
 
@@ -90,7 +90,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总长 494,873,210 bp，19 条染色体，注释基因 29,591 个。[S3]
+NCBI Datasets 参考记录为 `GCF_030704535.1`，级别为 Complete Genome，总长 494,873,210 bp，共有 19 条染色体，注释了 29,591 个基因。[S3]
 
 ### 2. 已阐明的核心分子机制
 
@@ -98,13 +98,13 @@ NCBI Datasets 参考记录为 `GCF_030704535.1`，级别 Complete Genome，总�
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-不同品种对感染的酚类响应为何不同，以及这些化合物怎样参与防御，本页引用的研究只比较了三个品种。
+不同品种对感染的酚类响应为何不同，这些化合物如何参与防御，本页引用的研究只比较了三个品种。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vitis vinifera 与 Vitis riparia 的最近共同祖先中位分化时间为 4.99 MYA，区间 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]
-- 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号 63537。
-- NCBI 当前参考组装 GCF_030704535.1（ASM3070453v1，Complete Genome）总长 494,873,210 bp；scaffold N50 26,899,771 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
+- 下面的时间不是物种本身的起源年代，而是谱系分化估计。按 TimeTree 估算，Vitis vinifera 与 Vitis riparia 最近共同祖先的中位分化时间为 4.99 MYA，区间为 1.8 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29760/96939）。[S6]
+- 状态为无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5372392/iucnRedListCategory），IUCN 类群编号为 63537。
+- NCBI 当前参考组装 GCF_030704535.1（ASM3070453v1，Complete Genome）总长 494,873,210 bp，scaffold N50 为 26,899,771 bp，组装报告列出的染色体数为 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
 
 ---
 

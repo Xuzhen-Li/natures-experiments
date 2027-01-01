@@ -37,11 +37,11 @@
 
 ## 自然志 · 聚集多细胞结构与 Hippo 通路
 
-Capsaspora owczarzaki 是动物的近缘单细胞生物。Phillips 等（2022）写道，动物发育由 Wnt、Hedgehog、TGF-β、Notch 和 Hippo 等少数经典信号通路介导。基因组测序在动物最近的单细胞近亲中发现了这些通路的组分，于是这些通路在动物多细胞性出现之前做什么，成了问题。[S1]
+Capsaspora owczarzaki 是动物的近缘单细胞生物。Phillips 等（2022）记述，Wnt、Hedgehog、TGF-β、Notch 和 Hippo 等少数经典信号通路介导动物发育。基因组测序在动物最近的单细胞近亲中发现了这些通路的组分，于是这些通路在动物多细胞性出现之前做什么，成了问题。[S1]
 
 该研究在 Capsaspora 中建立了遗传操作方法，并研究 Hippo 通路核效应因子 YAP/TAZ/Yorkie 的同源蛋白 coYki。Capsaspora 能表现聚集性多细胞。[S1]
 
-与根据动物研究可能作出的预期不同，coYki 对细胞增殖不是必需的，但会调节细胞骨架动态和多细胞结构的三维形状。单个 coYki 突变细胞的细胞骨架异常，构成了突变聚集体三维形状异常的基础。[S1]
+与根据动物研究可能作出的预期不同，coYki 对细胞增殖不是必需的，但会调节细胞骨架动态和多细胞结构的三维形状。单个 coYki 突变细胞的细胞骨架异常，构成突变聚集体三维形状异常的基础。[S1]
 
 NCBI Datasets 参考记录为 `GCF_000151315.2`，菌株 ATCC 30864，级别 Scaffold，总长 27,967,784 bp，注释基因 8,793 个。[S3]
 
@@ -49,15 +49,15 @@ NCBI Datasets 参考记录为 `GCF_000151315.2`，菌株 ATCC 30864，级别 Sca
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1053060`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录该种叶节点（OTT `1053060`），无年代标注。物种本身的精确起源年代标 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
+此处为谱系分化估计，非物种起源年代：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 最近共同祖先的中位分化时间为 948 MYA，该次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-单细胞丝足虫，能形成聚集的多细胞结构。[S1]coYki 影响聚集体的三维形状，而不表现为增殖所必需。[S1]
+单细胞丝足虫，可形成聚集的多细胞结构。[S1]coYki 影响聚集体三维形状，但不表现为增殖所必需。[S1]
 
 NCBI Datasets 参考记录为 `GCF_000151315.2`，级别 Scaffold，总长 27,967,784 bp，注释基因 8,793 个。[S3]
 
@@ -90,15 +90,15 @@ NCBI Datasets 参考记录为 `GCF_000151315.2`，级别 Scaffold，总长 27,96
 
 ### 2. 已阐明的核心分子机制
 
-coYki 对 Capsaspora 的细胞增殖不是必需的，但调节细胞骨架动态和多细胞聚集体的三维形状。
+coYki 对 Capsaspora 细胞增殖非必需，但调节细胞骨架动态与多细胞聚集体三维形状。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-这些发育通路怎样参与动物多细胞性的起源，本页引用的研究只功能检验了 Hippo 通路的一个效应因子。
+这些发育通路怎样参与动物多细胞性起源，本页所引研究仅对 Hippo 通路单个效应因子做功能检验。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 的最近共同祖先中位分化时间为 948 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
+- 此处为谱系分化估计，非物种起源年代：TimeTree 给出 Capsaspora owczarzaki 与 Salpingoeca rosetta 最近共同祖先的中位分化时间为 948 MYA，该次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/192875/946362）。[S5]
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/165596780/iucnRedListCategory）。
 - 原先的主图较小，960 像素缩略图由原图放大；现在主图改为开放获取论文中的多细胞聚集体显微照片（Phillips et al. 2022, Fig. 2, CC BY 4.0）
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。

@@ -37,29 +37,29 @@
 
 ## 自然志 · 保留肽聚糖的质体与早期光合作用
 
-灰胞藻门（Glaucophyta）与红藻、绿藻和陆生植物共同属于原始质体生物（Archaeplastida）。*Cyanophora paradoxa* 是研究灰胞藻的模式物种。[S2]
+灰胞藻门（Glaucophyta）和红藻、绿藻、陆生植物都属于原始质体生物（Archaeplastida）。*Cyanophora paradoxa* 是研究灰胞藻的模式物种。[S2]
 
-Price 等（2012）分析了该种的基因组和转录组草图，提出 Plantae 的原始质体只有一次起源。该种保留了淀粉合成、发酵和质体蛋白转运方面的一些祖先特征，但缺少典型的真核捕光复合体蛋白。[S1]
+Price 等（2012）分析了这个物种的基因组和转录组草图，提出 Plantae 的原始质体只有一次起源。它在淀粉合成、发酵和质体蛋白转运方面保留了一些祖先特征，但缺少典型的真核捕光复合体蛋白。[S1]
 
-该研究还发现，衣原体样细菌可能向这些生物转移了基因，使光合产物能够运出质体，并在细胞质中聚合为储存多糖。[S1]
+这项研究还发现，衣原体样细菌可能曾把基因转移给这些生物，让光合产物能够运出质体，并在细胞质里聚合成储存多糖。[S1]
 
-Price 等（2019）利用长读段组装了约 100 Mb 的核基因组。基于基因组构建的 115 个类群的真核生物系统树支持原始质体生物为单系群。快速冷冻深蚀刻电子显微镜显示，质体的肽聚糖在分裂沟处最密集。[S2]
+Price 等（2019）利用长读段组装出了约 100 Mb 的核基因组。他们根据基因组数据构建了涵盖 115 个类群的真核生物系统树，结果支持原始质体生物是一个单系群。在快速冷冻深蚀刻电子显微镜下可以看到，质体的肽聚糖在分裂沟处最密集。[S2]
 
-2019 年的分析还提出，来源于衣原体的序列可能参与了原始藻类的无氧糖酵解，缓解夜间缺氧时的 ATP 不足。[S2]
+2019 年的分析还提出，来自衣原体的序列可能参与了原始藻类的无氧糖酵解，在夜间缺氧时缓解 ATP 不足。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `878960`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]
+OneZoom 生命树收录了这个物种的叶节点（OTT `878960`），叶节点上不带年代。[S4] 下面的时间不是物种本身的起源年代，而是谱系分化估计：按 TimeTree 的估算，Cyanophora paradoxa 与 Arabidopsis thaliana 最近共同祖先的中位分化时间为 1488 MYA，这次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-具有两根鞭毛的单细胞藻类；质体含有肽聚糖、类囊体和中央的蛋白核。[S2]
+它是一种长有两根鞭毛的单细胞藻类，质体含有肽聚糖和类囊体，中央还有蛋白核。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyanophora paradoxa，级别 Contig，总长 98,351,904 bp，该记录没有给出染色体数。[S3] 2019 年利用长读段获得约 100 Mb 的核基因组组装。[S2]
+NCBI Datasets 收录的参考基因组为 `GCA_004431415.1`，记录名是 Cyanophora paradoxa，组装级别为 Contig，总长 98,351,904 bp，记录中没有给出染色体数。[S3] 2019 年利用长读段获得了约 100 Mb 的核基因组组装。[S2]
 
 ---
 
@@ -86,20 +86,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_004431415.1`，记录名为 Cyanophora paradoxa，级别 Contig，总长 98,351,904 bp，该记录没有给出染色体数。[S3] 2019 年利用长读段获得约 100 Mb 的核基因组组装。[S2]
+NCBI Datasets 收录的参考基因组为 `GCA_004431415.1`，记录名是 Cyanophora paradoxa，组装级别为 Contig，总长 98,351,904 bp，记录中没有给出染色体数。[S3] 2019 年利用长读段获得了约 100 Mb 的核基因组组装。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-基因组比较支持原始质体的单一起源，并提示衣原体样细菌曾向早期藻类转移与碳代谢有关的基因。[S1][S2]
+基因组比较支持原始质体是单一起源。比较结果也提示，衣原体样细菌曾把与碳代谢有关的基因转移给早期藻类。[S1][S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-灰胞藻质体的肽聚糖在质体分裂和维护中分别起什么作用，仍需进一步检验。
+灰胞藻质体的肽聚糖在质体分裂和维护中分别起什么作用，还需要进一步检验。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Cyanophora paradoxa 与 Arabidopsis thaliana 的最近共同祖先中位分化时间为 1488 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]
-- IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687908/iucnRedListCategory）。
+- 下面的时间不是物种本身的起源年代，而是谱系分化估计：按 TimeTree 的估算，Cyanophora paradoxa 与 Arabidopsis thaliana 最近共同祖先的中位分化时间为 1488 MYA，这次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2762/3702）。[S5]
+- 这个物种在 IUCN 红色名录中的状态是未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687908/iucnRedListCategory）。
 
 ---
 

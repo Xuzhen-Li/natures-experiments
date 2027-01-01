@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端盐度耐受` · `次生代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> 杜氏盐藻（*Dunaliella salina*）是一种耐高盐的单细胞绿藻，能产生大量 β-胡萝卜素。[S2]
+> 杜氏盐藻（*Dunaliella salina*）是耐高盐的单细胞绿藻，能产生大量 β-胡萝卜素。[S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,25 +39,25 @@
 
 杜氏盐藻是研究逆境耐受的模式藻类，工业上也用它生产 β-胡萝卜素。Polle 等（2017）发表了 CCAP19/18 菌株的核基因组草图，用于研究逆境反应、类胡萝卜素合成和高盐适应。[S1]
 
-Smith 等（2010）测定了该种完整的线粒体和质体基因组。两个细胞器基因组中约 60% 是非编码 DNA。[S2]
+Smith 等（2010）测定了杜氏盐藻完整的线粒体和质体基因组。两个细胞器基因组中，约 60% 是非编码 DNA。[S2]
 
-该研究报道的质体基因组长 269 kb，基因间区散布着类似基因和内含子残余的序列。作者认为，这些序列有助于解释质体基因组的扩大。[S2]
+他们报道的质体基因组长 269 kb，基因间区散布着类似基因和内含子残余的序列。作者认为，这些序列有助于解释质体基因组为什么会扩大。[S2]
 
-Yilancioglu 等（2014）研究了另一个杜氏盐藻菌株，发现限制氮供应会增加细胞内的脂质，氧化应激参与了这一过程。[S6]
+Yilancioglu 等（2014）研究了另一个杜氏盐藻菌株，发现限制氮供应会使细胞内脂质增加，氧化应激参与了这一过程。[S6]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `347103`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dunaliella salina 与 Chlamydomonas reinhardtii 的最近共同祖先中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。[S7]
+OneZoom 生命树收录了这一物种的叶节点（OTT `347103`），叶节点不带年代。[S4] TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Dunaliella salina 与 Chlamydomonas reinhardtii 最近共同祖先的中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。[S7]
 
 ---
 
 ## 身体构造与关键表型
 
-绿藻纲的单细胞藻类，能在高盐环境中生活并积累 β-胡萝卜素。[S2]
+杜氏盐藻属于绿藻纲，是单细胞藻类，能在高盐环境中生活并积累 β-胡萝卜素。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_988435035.1`，记录名为 Dunaliella salina，级别 Chromosome，总长 495,471,983 bp，记录的染色体数为 17。[S3] 2010 年报道的质体基因组为 269 kb；线粒体和质体平均每个基因分别约有 1.5 个和 0.4 个内含子。[S2]
+NCBI Datasets 收录的参考基因组为 `GCA_988435035.1`，记录名称为 Dunaliella salina，组装级别为 Chromosome，总长 495,471,983 bp，记录的染色体数为 17。[S3] 2010 年报道的质体基因组长 269 kb，线粒体和质体平均每个基因分别约有 1.5 个和 0.4 个内含子。[S2]
 
 ---
 
@@ -84,20 +84,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_988435035.1`，记录名为 Dunaliella salina，级别 Chromosome，总长 495,471,983 bp，记录的染色体数为 17。[S3] 2010 年报道的质体基因组为 269 kb；线粒体和质体平均每个基因分别约有 1.5 个和 0.4 个内含子。[S2]
+NCBI Datasets 收录的参考基因组为 `GCA_988435035.1`，记录名称为 Dunaliella salina，组装级别为 Chromosome，总长 495,471,983 bp，记录的染色体数为 17。[S3] 2010 年报道的质体基因组长 269 kb，线粒体和质体平均每个基因分别约有 1.5 个和 0.4 个内含子。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-该种的核基因组草图以及完整的线粒体和质体基因组已经发表，细胞器基因组中含有大量非编码 DNA。[S1][S2]
+杜氏盐藻的核基因组草图以及完整的线粒体和质体基因组都已发表，细胞器基因组中含有大量非编码 DNA。[S1][S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-高盐环境下的应激反应与类胡萝卜素合成之间怎样相互调控，仍需进一步研究。[S1]
+在高盐环境下，应激反应和类胡萝卜素合成怎样相互调控，还需要进一步研究。[S1]
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Dunaliella salina 与 Chlamydomonas reinhardtii 的最近共同祖先中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。
-- IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687984/iucnRedListCategory）。
+- TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Dunaliella salina 与 Chlamydomonas reinhardtii 最近共同祖先的中位分化时间为 517 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3046/3055）。
+- IUCN 类别为 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687984/iucnRedListCategory）。
 
 ---
 

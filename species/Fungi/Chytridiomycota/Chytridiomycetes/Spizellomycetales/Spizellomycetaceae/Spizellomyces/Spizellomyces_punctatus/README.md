@@ -6,7 +6,7 @@
 **遗传学问题标签**：`登陆 / 陆生适应`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
-> Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞一样依靠肌动蛋白爬行，形成细胞壁后又出现真菌样的肌动蛋白结构。[S1][S2]
+> Spizellomyces punctatus 是常见于土壤的壶菌。2020 年建立的转基因株系显示，它的游动孢子能像动物细胞那样依靠肌动蛋白爬行；形成细胞壁后，又会出现真菌样的肌动蛋白结构。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -37,9 +37,9 @@
 
 ## 自然志 · 从爬行的游动孢子到有细胞壁的真菌
 
-*Spizellomyces punctatus* 属于壶菌门（Chytridiomycota），这是一类早期分化的真菌。Russ 等（2016）指出，Spizellomyces 属常见于土壤，并报道了该种的基因组序列。[S2]
+*Spizellomyces punctatus* 属于壶菌门（Chytridiomycota），是一类早期分化的真菌。Russ 等（2016）指出，Spizellomyces 属常见于土壤，同时报道了这一物种的基因组序列。[S2]
 
-壶菌保留了一些多见于动物、而在大多数其他真菌中已经丢失的特征。Medina 等（2020）建立了该种的转基因株系，用荧光显微镜观察其生活周期。多轮同步核分裂之后，细胞被分隔开来，释放出许多子代游动孢子。[S1]
+壶菌保留了一些多见于动物、而在大多数其他真菌中已经丢失的特征。Medina 等（2020）建立了这一物种的转基因株系，并用荧光显微镜观察了它的生活周期。多轮同步核分裂之后，细胞发生分隔，释放出许多子代游动孢子。[S1]
 
 游动孢子呈球形，直径 3–5 µm，带有一根 20–24 µm 的运动纤毛。它们能游动，也能依靠肌动蛋白在表面爬行。形成细胞壁后，聚合的肌动蛋白重新组织为皮层斑块和索状结构，并延伸到类似菌丝的结构中。[S1]
 
@@ -47,15 +47,15 @@
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `708156`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]
+OneZoom 生命树收录了这一物种的叶节点（OTT `708156`），叶节点不带年代。[S4] TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Spizellomyces punctatus 与 Saccharomyces cerevisiae 最近共同祖先的中位分化时间为 875 MYA，区间为 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-游动孢子带有运动纤毛。随后形成孢囊并长出假根，细胞核在共享的细胞质中分裂，最后分隔形成新的游动孢子。[S1]
+游动孢子带有运动纤毛。随后它们形成孢囊并长出假根，细胞核在共享的细胞质中分裂，最后分隔形成新的游动孢子。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spizellomyces punctatus DAOM BR117，级别 Scaffold，总长 24,131,112 bp，该记录没有给出染色体数。[S3] 2016 年的基因组公告报道了该种的基因组序列。[S2]
+NCBI Datasets 收录的参考基因组为 `GCF_000182565.1`，记录名称为 Spizellomyces punctatus DAOM BR117，组装级别为 Scaffold，总长 24,131,112 bp，未记录染色体数。[S3] 2016 年的基因组公告报道了这一物种的基因组序列。[S2]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000182565.1`，记录名为 Spizellomyces punctatus DAOM BR117，级别 Scaffold，总长 24,131,112 bp，该记录没有给出染色体数。[S3] 2016 年的基因组公告报道了该种的基因组序列。[S2]
+NCBI Datasets 收录的参考基因组为 `GCF_000182565.1`，记录名称为 Spizellomyces punctatus DAOM BR117，组装级别为 Scaffold，总长 24,131,112 bp，未记录染色体数。[S3] 2016 年的基因组公告报道了这一物种的基因组序列。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-转基因株系的荧光显微观察显示，游动孢子依靠肌动蛋白迁移；形成细胞壁后，肌动蛋白重新组织。[S1]
+转基因株系的荧光显微观察显示，游动孢子依靠肌动蛋白迁移；形成细胞壁后，肌动蛋白会重新组织。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-从迁移状态转变为形成细胞壁的孢囊时，哪些基因决定肌动蛋白的重新组织，本页引用的研究没有给出完整答案。
+从迁移状态转变为有细胞壁的孢囊时，哪些基因决定肌动蛋白的重新组织，本页引用的研究尚未给出完整答案。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Spizellomyces punctatus 与 Saccharomyces cerevisiae 的最近共同祖先中位分化时间为 875 MYA，区间 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]
+- TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Spizellomyces punctatus 与 Saccharomyces cerevisiae 最近共同祖先的中位分化时间为 875 MYA，区间为 773.8 - 975.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/109760/4932）。[S5]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2627404/iucnRedListCategory）。
 
 ---

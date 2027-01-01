@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组巨型化`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 蝇虫霉是专性寄生于昆虫的真菌。它感染果蝇的一个分离株，基因组大小达到 1.03 Gb。[S1]
+> 蝇虫霉是专性寄生昆虫的真菌。它感染果蝇的一个分离株，基因组大小达到 1.03 Gb。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -37,25 +37,25 @@
 
 ## 自然志 · 寄生蝇类的真菌为什么有巨大基因组
 
-蝇虫霉属于虫霉目，这类真菌专性寄生于昆虫。[S1] 虫霉属主要感染双翅目昆虫；2018 年的实验比较了它对家蝇和铃木氏果蝇的感染能力，发现它也能感染铃木氏果蝇。[S2]
+蝇虫霉属于虫霉目，这类真菌专性寄生昆虫。[S1] 虫霉属主要感染双翅目昆虫。2018 年的实验比较了蝇虫霉对家蝇和铃木氏果蝇的感染能力，发现它也能感染铃木氏果蝇。[S2]
 
-Stajich 等（2024）组装了一个感染果蝇的实验室分离株基因组，大小为 1.03 Gb。与其他虫霉目真菌比较后发现，虫霉科普遍具有巨大基因组，原因是 Ty3 反转录转座子在较早时期大量活动。[S1]
+Stajich 等（2024）组装了一个感染果蝇的实验室分离株基因组，大小为 1.03 Gb。与其他虫霉目真菌比较，虫霉科真菌的基因组普遍很大，原因是 Ty3 反转录转座子在较早时期大量活动。[S1]
 
-蝇虫霉及其近缘种具有可能与蓝光感受蛋白 white-collar 1 同源的基因；在粗糙脉孢菌中，white-collar 1 参与维持昼夜节律。蝇虫霉还可能具有一套独特的分泌型分解代谢酶，这与它依赖于特定活宿主的生活方式相符。[S1]
+蝇虫霉和近缘种含有可能与蓝光感受蛋白 white-collar 1 同源的基因。在粗糙脉孢菌中，white-collar 1 参与维持昼夜节律。蝇虫霉还可能有一套独特的分泌型分解代谢酶，这与它依赖特定活宿主的生活方式相符。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `167668`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Entomophthora muscae 与 Ustilago maydis 的最近共同祖先中位分化时间为 657 MYA，区间 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。
+OneZoom 生命树收录了这一物种的叶节点（OTT `167668`），叶节点不带年代。[S4] TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Entomophthora muscae 与 Ustilago maydis 最近共同祖先的中位分化时间为 657 MYA，区间为 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。
 
 ---
 
 ## 身体构造与关键表型
 
-专性昆虫寄生真菌；死后的宿主果蝇身上可长出分生孢子梗。[S1][S2]
+蝇虫霉是专性寄生昆虫的真菌，死后的宿主果蝇身上可长出分生孢子梗。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_014839935.2`，记录名为 Entomophthora muscae，级别 Scaffold，总长 1,031,188,800 bp，该记录没有给出染色体数。[S3] 2024 年发表的组装为 1.03 Gb，由 7810 个重叠群组成。[S1]
+NCBI Datasets 收录的参考基因组为 `GCA_014839935.2`，记录名称为 Entomophthora muscae，组装级别为 Scaffold，总长 1,031,188,800 bp，未记录染色体数。[S3] 2024 年发表的组装大小为 1.03 Gb，由 7810 个重叠群组成。[S1]
 
 ---
 
@@ -82,7 +82,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_014839935.2`，记录名为 Entomophthora muscae，级别 Scaffold，总长 1,031,188,800 bp，该记录没有给出染色体数。[S3] 2024 年发表的组装为 1.03 Gb，由 7810 个重叠群组成。[S1]
+NCBI Datasets 收录的参考基因组为 `GCA_014839935.2`，记录名称为 Entomophthora muscae，组装级别为 Scaffold，总长 1,031,188,800 bp，未记录染色体数。[S3] 2024 年发表的组装大小为 1.03 Gb，由 7810 个重叠群组成。[S1]
 
 ### 2. 已阐明的核心分子机制
 
@@ -90,12 +90,12 @@ NCBI Datasets 记录的参考基因组为 `GCA_014839935.2`，记录名为 Entom
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-蓝光感受蛋白的同源基因是否参与蝇虫霉感染宿主后的时间调控，仍需实验验证。
+蓝光感受蛋白的同源基因是否参与蝇虫霉感染宿主后的时间调控，还需要实验验证。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Entomophthora muscae 与 Ustilago maydis 的最近共同祖先中位分化时间为 657 MYA，区间 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。
-- IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5250887/iucnRedListCategory）。
+- TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Entomophthora muscae 与 Ustilago maydis 最近共同祖先的中位分化时间为 657 MYA，区间为 582.7 - 731.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/34485/5270）。
+- IUCN 类别为 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5250887/iucnRedListCategory）。
 
 ---
 

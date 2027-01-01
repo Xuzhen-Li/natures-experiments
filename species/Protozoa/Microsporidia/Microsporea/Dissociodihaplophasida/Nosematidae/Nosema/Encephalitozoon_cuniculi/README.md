@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组缩小 / 丢失`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
-> Encephalitozoon cuniculi 是专性胞内寄生的微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。[S1][S2]
+> Encephalitozoon cuniculi 属专性胞内寄生微孢子虫。它保留了由线粒体退化而来的线粒体小体，系统发育分析支持微孢子虫与真菌有亲缘关系。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -37,11 +37,11 @@
 
 ## 自然志 · 紧凑的寄生基因组与退化的线粒体
 
-*Encephalitozoon cuniculi* 是微孢子虫。微孢子虫在细胞内专性寄生，曾因缺少典型线粒体和过氧化物酶体，被认为是在线粒体内共生之前就分化出来的原生生物。[S1]
+*Encephalitozoon cuniculi* 属微孢子虫。微孢子虫专性胞内寄生，曾因缺典型线粒体与过氧化物酶体，被视为线粒体内共生前分化的原生生物。[S1]
 
-Katinka 等（2001）测定了它 11 条染色体的序列。论文估计基因组约 2.9 Mb，有 1,997 个潜在蛋白编码基因。基因间隔很短，多数蛋白也比其他真核生物中的对应蛋白短。它缺少一些生物合成途径以及三羧酸循环的基因。[S1]
+Katinka 等（2001）测得其 11 条染色体序列。论文估计基因组约 2.9 Mb，含 1,997 个潜在蛋白编码基因。基因间隔短，多数蛋白短于其他真核生物对应蛋白。它缺部分生物合成途径与三羧酸循环基因。[S1]
 
-同篇论文的系统发育分析支持微孢子虫与真菌有亲缘关系。基因组中还保留了铁硫簇组装等与线粒体有关的基因，因此作者推测它仍有一种源自线粒体的细胞器。[S1]
+同篇论文的系统发育分析支持微孢子虫与真菌具亲缘关系。基因组中还保留了铁硫簇组装等与线粒体有关的基因，因此作者推测它仍有一种源自线粒体的细胞器。[S1]
 
 Hacker 等（2024）研究了感染哺乳动物 RK13 培养细胞的 *E. cuniculi*，每个微孢子虫细胞中有 2–12 个线粒体小体。这些小体与微孢子虫的纺锤体极体紧密相连。抑制动力蛋白（dynamin）会阻止线粒体小体分裂，但不阻止其生长。[S2]
 
@@ -49,7 +49,7 @@ Hacker 等（2024）研究了感染哺乳动物 RK13 培养细胞的 *E. cunicul
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `537032`），叶节点不带年代。[S4] TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。
+OneZoom 生命树收录该种叶节点（OTT `537032`），无年代标注。[S4] TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时未返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。
 
 ---
 
@@ -57,7 +57,7 @@ OneZoom 生命树收录该物种叶节点（OTT `537032`），叶节点不带年
 
 单细胞胞内寄生生物，有线粒体小体；线粒体小体与微孢子虫的纺锤体极体相连。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encephalitozoon cuniculi GB-M1，级别 Chromosome，总长 2,497,519 bp，记录的染色体数为 11。[S3] 2001 年论文写的是约 2.9 Mb。[S1] 当前 NCBI 组装总长不同，本页分别保留两个来源的数据。
+NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encephalitozoon cuniculi GB-M1，级别 Chromosome，总长 2,497,519 bp，记录的染色体数为 11。[S3] 2001 年论文写约 2.9 Mb。[S1] 当前 NCBI 组装总长不同，本页分别保留两个来源的数据。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encephalitozoon cuniculi GB-M1，级别 Chromosome，总长 2,497,519 bp，记录的染色体数为 11。[S3] 2001 年论文写的是约 2.9 Mb。[S1] 当前 NCBI 组装总长不同，本页分别保留两个来源的数据。
+NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encephalitozoon cuniculi GB-M1，级别 Chromosome，总长 2,497,519 bp，记录的染色体数为 11。[S3] 2001 年论文写约 2.9 Mb。[S1] 当前 NCBI 组装总长不同，本页分别保留两个来源的数据。
 
 ### 2. 已阐明的核心分子机制
 
@@ -96,7 +96,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000091225.2`，记录名为 Encep
 
 ### 4. 待核实事项
 
-- TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时没有返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。
+- TimeTree 查询 Encephalitozoon cuniculi 与 Saccharomyces cerevisiae 时未返回分化时间。本页引用的文献也没有给出该物种本身的起源年代。
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7348798/iucnRedListCategory）。
 
 ---

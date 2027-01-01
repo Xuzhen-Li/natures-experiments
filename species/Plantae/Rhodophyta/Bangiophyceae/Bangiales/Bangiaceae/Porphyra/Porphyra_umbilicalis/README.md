@@ -6,7 +6,7 @@
 **遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
-> Porphyra umbilicalis 是一种可供食用的多细胞红藻，生长在环境条件严酷的高潮间带。[S1]
+> Porphyra umbilicalis 是一种可食用的多细胞红藻，生长在环境严酷的高潮间带。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -37,25 +37,25 @@
 
 ## 自然志 · 红藻怎样形成多细胞藻体
 
-Porphyra umbilicalis 属于红毛菜纲（Bangiophyceae）。Brawley 等（2017）测定了它的单倍型基因组，大小为 87.7 Mb，含 13,125 个基因位点。[S1]
+Porphyra umbilicalis 属于红毛菜纲（Bangiophyceae）。Brawley 等（2017）测定了它的单倍型基因组，大小为 87.7 Mb，包含 13,125 个基因位点。[S1]
 
 它的细胞骨架运动蛋白只有少数几种驱动蛋白（kinesin）。它没有动力蛋白（dynein），大多数红藻包括本种也缺少肌球蛋白。研究者认为，这种极简的细胞骨架可能解释了为什么红藻的细胞和多细胞结构通常比其他多细胞生物小。该基因组还揭示了与耐胁迫有关的特征，包括合成亲水性细胞壁成分所需的酶，以及较强的养分吸收能力。[S1]
 
-Miranda 等（2013）分析了野生藻体和实验室菌株上的细菌群落，发现八个细菌门。拟杆菌门占细菌序列的大多数，秋季样品的细菌多样性高于冬季。部分细菌能消化红藻细胞壁中的硫酸化半乳聚糖，研究者推测其中一些可能为藻类提供影响形态发育和营养的物质。[S2]
+Miranda 等（2013）分析了野生藻体和实验室菌株上的细菌群落，发现了八个细菌门。拟杆菌门占细菌序列的大多数，秋季样品的细菌多样性也高于冬季。部分细菌能消化红藻细胞壁中的硫酸化半乳聚糖。研究者推测，其中一些细菌可能为藻类提供影响形态发育和营养的物质。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `726207`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Porphyra umbilicalis 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1163 MYA，区间 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。
+OneZoom 生命树收录了这个物种的叶节点（OTT `726207`），叶节点上不带年代。[S4] 下面的时间不是物种本身的起源年代，而是谱系分化估计：按 TimeTree 的估算，Porphyra umbilicalis 与 Cyanidioschyzon merolae 最近共同祖先的中位分化时间为 1163 MYA，区间为 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。
 
 ---
 
 ## 身体构造与关键表型
 
-多细胞叶状体；缺少动力蛋白（dynein）和肌球蛋白。[S1]
+它具有多细胞叶状体，缺少动力蛋白（dynein）和肌球蛋白。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 两处记录的基因组大小一致。
+NCBI Datasets 收录的参考基因组为 `GCA_002049455.2`，记录名是 Porphyra umbilicalis，组装级别为 Scaffold，总长 87,698,808 bp，记录中没有给出染色体数。[S3] 2017 年发表的单倍型基因组大小为 87.7 Mb，GC 含量 65.8%，包含 13,125 个基因位点。[S1] 两处记录的基因组大小一致。
 
 ---
 
@@ -82,20 +82,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_002049455.2`，记录名为 Porphyra umbilicalis，级别 Scaffold，总长 87,698,808 bp，该记录没有给出染色体数。[S3] 2017 年发表的单倍型基因组为 87.7 Mb，GC 含量为 65.8%，含 13,125 个基因位点。[S1] 两处记录的基因组大小一致。
+NCBI Datasets 收录的参考基因组为 `GCA_002049455.2`，记录名是 Porphyra umbilicalis，组装级别为 Scaffold，总长 87,698,808 bp，记录中没有给出染色体数。[S3] 2017 年发表的单倍型基因组大小为 87.7 Mb，GC 含量 65.8%，包含 13,125 个基因位点。[S1] 两处记录的基因组大小一致。
 
 ### 2. 已阐明的核心分子机制
 
-这种红藻只有少数驱动蛋白（kinesin）作为细胞骨架运动蛋白，没有动力蛋白（dynein），并具有合成细胞壁多糖和光保护相关的机制。[S1]
+这种红藻的细胞骨架运动蛋白只有少数驱动蛋白（kinesin），没有动力蛋白（dynein）。同时，它具备细胞壁多糖合成和光保护的相关机制。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-藻体表面的细菌具体如何影响这种红藻的形态发育，仍需实验验证。
+藻体表面的细菌具体怎样影响这种红藻的形态发育，还需要实验验证。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Porphyra umbilicalis 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1163 MYA，区间 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。
-- IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275705/iucnRedListCategory）。
+- 下面的时间不是物种本身的起源年代，而是谱系分化估计：按 TimeTree 的估算，Porphyra umbilicalis 与 Cyanidioschyzon merolae 最近共同祖先的中位分化时间为 1163 MYA，区间为 999.2 - 1326.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2786/45157）。
+- 这个物种的 IUCN 类别为 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5275705/iucnRedListCategory）。
 
 ---
 

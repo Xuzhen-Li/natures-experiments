@@ -6,7 +6,7 @@
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> 黄花蒿产生青蒿素。2026 年的研究显示，AaSnRK2.6 与 AaORA 相互作用并磷酸化 AaORA，二者共同过表达时青蒿素积累更高。[S1]
+> 黄花蒿能产生青蒿素。2026 年的研究发现，AaSnRK2.6 与 AaORA 相互作用，并磷酸化 AaORA；两者同时过表达时，青蒿素积累更多。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -37,29 +37,29 @@
 
 ## 自然志 · 青蒿素合成的激酶调控
 
-黄花蒿（*Artemisia annua*）是菊科蒿属植物。中文维基百科以「黄花蒿」为题，并写明干燥地上部分在中药中称为青蒿。[S5]
+黄花蒿（*Artemisia annua*）属于菊科蒿属。中文维基百科用「黄花蒿」作条目标题，并说明它干燥后的地上部分在中药里称为青蒿。[S5]
 
-Shu 等（2026）写道，青蒿素是黄花蒿产生的倍半萜内酯，是抗疟化合物，但在植物中的天然含量低，限制了大规模生产。若干茉莉酸响应转录因子已经得到研究，上游激酶的作用仍不清楚。[S1]
+Shu 等（2026）指出，青蒿素是黄花蒿产生的一种倍半萜内酯，具有抗疟作用，但它在植物里的天然含量低，限制了大规模生产。此前已有研究探讨过若干响应茉莉酸的转录因子，但上游激酶的作用还不清楚。[S1]
 
-该研究把 AaSnRK2.6 鉴定为青蒿素合成的正调控因子。它的表达受茉莉酸甲酯和脱落酸强烈诱导，蛋白位于细胞质和细胞核。AaSnRK2.6 在细胞核中与 AaORA 特异相互作用，体外激酶实验显示它直接磷酸化 AaORA。[S1]
+这项研究把 AaSnRK2.6 鉴定为青蒿素合成的正调控因子。茉莉酸甲酯和脱落酸都能强烈诱导它的表达，蛋白分布在细胞质和细胞核里。在细胞核中，AaSnRK2.6 与 AaORA 特异相互作用；体外激酶实验表明，它能直接磷酸化 AaORA。[S1]
 
-双荧光素酶实验显示，AaSnRK2.6 增强 AaORA 对紫穗槐-4,11-二烯合酶、DBR2 和 ALDH1 的激活。单独过表达 AaSnRK2.6 或 AaORA 都显著提高青蒿素和二氢青蒿酸积累，二者共同过表达的作用更强。RNA 干扰敲低 AaSnRK2.6 对青蒿素水平没有显著影响，作者认为可能是激酶之间存在功能冗余。[S1]
+双荧光素酶实验显示，AaSnRK2.6 能增强 AaORA 对紫穗槐-4,11-二烯合酶、DBR2 和 ALDH1 的激活作用。单独过表达 AaSnRK2.6 或 AaORA，都能明显提高青蒿素和二氢青蒿酸的积累，二者共同过表达时效果更强。用 RNA 干扰敲低 AaSnRK2.6 后，青蒿素水平没有明显变化，作者认为这可能是激酶之间存在功能冗余。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `637444`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了这个物种的叶节点（OTT `637444`），叶节点上不带年代。物种本身的精确起源年代标为 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]
+下面的时间不是物种本身的起源年代，而是谱系分化估计：按 TimeTree 的估算，Artemisia annua 与 Artemisia absinthium 最近共同祖先的中位分化时间为 5.4 MYA，区间为 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-一年生草本。青蒿素合成受 AaSnRK2.6 和转录因子 AaORA 调控。[S1]
+它是一年生草本植物，青蒿素的合成受 AaSnRK2.6 和转录因子 AaORA 调控。[S1]
 
-NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。
+NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]记录中没有给出染色体数。
 
 ---
 
@@ -86,20 +86,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]该记录没有给出染色体数。
+NCBI Datasets 记录为 `GCA_014162995.1`，级别 Scaffold，总长 1,793,396,406 bp。[S2]记录中没有给出染色体数。
 
 ### 2. 已阐明的核心分子机制
 
-AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿素合成基因的激活。二者共同过表达时，青蒿素和二氢青蒿酸积累更高。
+AaSnRK2.6 与 AaORA 相互作用并直接磷酸化 AaORA，增强后者对青蒿素合成基因的激活。二者同时过表达时，青蒿素和二氢青蒿酸的积累更高。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-敲低 AaSnRK2.6 没有显著改变青蒿素水平。哪些激酶与它冗余，本页引用的研究没有确定。
+敲低 AaSnRK2.6 没有明显改变青蒿素水平。具体是哪些激酶与它存在功能冗余，本页引用的研究还没有确定。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Artemisia annua 与 Artemisia absinthium 的最近共同祖先中位分化时间为 5.4 MYA，区间 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]
-- 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。
+- 下面的时间不是物种本身的起源年代，而是谱系分化估计：按 TimeTree 的估算，Artemisia annua 与 Artemisia absinthium 最近共同祖先的中位分化时间为 5.4 MYA，区间为 3.5 - 7.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/35608/72332）。[S6]
+- 这个物种的状态为未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8373355/iucnRedListCategory）。
 - AnAge 数据集中没有 Artemisia annua 的记录，因此没有可引用的寿命或世代时间。来源：AnAge 数据集（https://genomics.senescence.info/species/dataset.zip）。
 
 ---
