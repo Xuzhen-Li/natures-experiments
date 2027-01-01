@@ -21,9 +21,9 @@
 > **分类路径**：`Plantae > Tracheophyta > Lycopodiopsida > Selaginellales > Selaginellaceae > Selaginella > Selaginella moellendorffii`（OneZoom 节点 OTT `799880`）。GBIF Backbone 记的是 ACCEPTED，路线走 Plantae / Tracheophyta / Lycopodiopsida / Selaginellales / Selaginellaceae。这库前面没存过石松纲的档。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Selaginella_moellendorffii_Hieron._%28AM_AK363570-3%29.jpg/960px-Selaginella_moellendorffii_Hieron._%28AM_AK363570-3%29.jpg" alt="江南卷柏 Selaginella moellendorffii" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Selaginella_moellendorffii_kz04.jpg/960px-Selaginella_moellendorffii_kz04.jpg" alt="江南卷柏 Selaginella moellendorffii" width="100%" />
 </p>
-<p align="center"><sub>江南卷柏（Selaginella moellendorffii）标本照片。摄影：P. J. de Lange，许可协议：CC BY 4.0。</sub></p>
+<p align="center"><sub>芝加哥林肯公园温室中的江南卷柏（Selaginella moellendorffii）。摄影：Krzysztof Ziarnek, Kenraiz，许可协议：CC BY-SA 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -116,7 +116,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_000143415.4`，级别 Scaffold，
 
 ### 图片版权与署名
 
-- 主图：[File:Selaginella_moellendorffii_Hieron._(AM_AK363570-3).jpg](https://commons.wikimedia.org/wiki/File:Selaginella_moellendorffii_Hieron._(AM_AK363570-3).jpg)。江南卷柏（Selaginella moellendorffii）标本照片。摄影：P. J. de Lange，许可协议：CC BY 4.0。
+- 主图：[File:Selaginella moellendorffii kz04.jpg](https://commons.wikimedia.org/wiki/File:Selaginella_moellendorffii_kz04.jpg)。芝加哥林肯公园温室中的江南卷柏（Selaginella moellendorffii）。摄影：Krzysztof Ziarnek, Kenraiz，许可协议：CC BY-SA 4.0。原先使用的标本照片 File:Selaginella moellendorffii Hieron. (AM AK363570-3).jpg 不再作为主图。
 
 ---
 

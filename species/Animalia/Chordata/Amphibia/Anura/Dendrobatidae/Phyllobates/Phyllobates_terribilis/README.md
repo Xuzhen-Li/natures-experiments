@@ -36,6 +36,12 @@
 
 *Dietary origin of batrachotoxin in the golden poison frog.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![圈养长大的箭毒蛙对蛙毒素（BTX）和石房蛤毒素（STX）有抗性，其中金色箭毒蛙 Phyllobates terribilis 见图 c。](../../../../../../../../figures/verified_20270101_realfigs/PMC8348241_fig5.jpg)
+
+*圈养长大的箭毒蛙对蛙毒素（BTX）和石房蛤毒素（STX）有抗性，其中金色箭毒蛙 Phyllobates terribilis 见图 c。 Captivity-raised poison frogs are resistant to BTX and STX.* Abderemane-Ali F, et al. (2021). Evidence that toxin resistance in poison birds and frogs is not rooted in sodium channel mutations and may rely on “toxin sponge” proteins. The Journal of General Physiology, Fig. 5. doi:10.1085/jgp.202112872 (PMC8348241). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 满身剧毒却不知如何自保的悬案
@@ -139,6 +145,7 @@ flowchart LR
 
 - 主图：[File:Gfp-golden-arrow-poison-dart-frog.jpg](https://commons.wikimedia.org/wiki/File:Gfp-golden-arrow-poison-dart-frog.jpg)，摄影：Yinan Chen，许可协议：Public Domain（公有领域）。
 - 侧面图：[File:Dendrobatinae_2.JPG](https://commons.wikimedia.org/wiki/File:Dendrobatinae_2.JPG)，摄影：Jean Marcotte，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)。
+- 论文原图：Abderemane-Ali F, et al. (2021). Evidence that toxin resistance in poison birds and frogs is not rooted in sodium channel mutations and may rely on “toxin sponge” proteins. The Journal of General Physiology, Fig. 5. doi:10.1085/jgp.202112872 (PMC8348241). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

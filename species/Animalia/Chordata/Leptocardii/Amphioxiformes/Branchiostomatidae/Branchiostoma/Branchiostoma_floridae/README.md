@@ -22,9 +22,9 @@
 > **分类阶元说明**：GBIF Backbone（usageKey `5227670`）收录的纲名为 `Leptocardii`，但目级处于空缺状态（`order=None`），而 NCBI 谱系完整列出了 `Leptocardii; Amphioxiformes; Branchiostomatidae`。本目录依 NCBI 补入 `Amphioxiformes`，同时保留 GBIF 目级空缺的记录。本地 OneZoom 未收录 `Branchiostomatidae` 与 `Amphioxiformes` 两个具名节点，可挂靠的具名上级为文昌鱼属 `Branchiostoma`（OTT `176550`）以及头索动物 `Cephalochordata`（OTT `176555`）。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Branchiostoma_lanceolatum.jpg/960px-Branchiostoma_lanceolatum.jpg" alt="同属替补实拍：欧洲文昌鱼 Branchiostoma lanceolatum 半透明矛形身体侧视" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lancelet_GFP_GIF.gif" alt="佛罗里达文昌鱼 Branchiostoma floridae 活体的自然 GFP 荧光显微图像" width="600" />
 </p>
-<p align="center"><sub>「**同属替补实拍**」：Commons 无佛罗里达文昌鱼（<em>Branchiostoma floridae</em>）合格实拍，本图为同属欧洲文昌鱼（<em>Branchiostoma lanceolatum</em>）实验室标本，半透明矛形身体、肌节与口须清晰。摄影：Hans Hillewaert，<a href="https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
+<p align="center"><sub>佛罗里达文昌鱼（<em>Branchiostoma floridae</em>）活体的显微图像，显示其自然 GFP 荧光。显微摄影：Tristan Henderson，上传：Systematicist，<a href="https://commons.wikimedia.org/wiki/File:Lancelet_GFP_GIF.gif">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</sub></p>
 
 ---
 
@@ -92,7 +92,7 @@ graph LR
 |---|---|---|---|
 | 焦点种 | **佛罗里达文昌鱼** *Branchiostoma floridae* | `176532` | 有染色体级参考基因组的头索动物入库焦点；`ProtoRAG` 基因组检索覆盖本种，功能实验主材料须另标 *B. belcheri* |
 | 近缘阴性对照 | **白氏文昌鱼** *Branchiostoma belcheri* | `406564` | 2016/2019 `ProtoRAG` 活体与体外功能实验主材料；参考组装为 Scaffold `GCF_001625305.1`，用来拆开「有染色体基因组的焦点种」和「真正做功能实验的同属种」 |
-| 近缘阴性对照 | **欧洲文昌鱼** *Branchiostoma lanceolatum* | `801608` | 同属、亦有 19 条染色体参考组装 `GCF_035083965.1`；本档案封面图即该种同属替补实拍 |
+| 近缘阴性对照 | **欧洲文昌鱼** *Branchiostoma lanceolatum* | `801608` | 同属、亦有 19 条染色体参考组装 `GCF_035083965.1`；本档案原先的封面图是该种同属替补实拍，现已换成本种活体的 GFP 荧光显微图像 |
 | 近缘阴性对照 | **卢卡亚偏文昌鱼** *Asymmetron lucayanum* | `1087767` | 头索动物另一属；NCBI 当前公开组装为 Scaffold `GCA_001663935.1`。2026 *PNAS* 摘要所称 chromosome-anchored 组装与 Datasets 记录不一致，引用时分开写 |
 | 远缘比较对照 | **海七鳃鳗** *Petromyzon marinus* | `227494` | 无颌脊椎动物：没有 `RAG/Ig/TCR/MHC`，改用 `VLRA/VLRB/VLRC` 平行适应性免疫，并保留肠道盲道造血组织 |
 | 远缘比较对照 | **玻璃海鞘** *Ciona intestinalis* | `744224` | 被囊动物代表，脊索动物另一支，用来对照头索动物之外的免疫基因祖先状态 |
@@ -146,7 +146,7 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图（同属替补）：[File:Branchiostoma lanceolatum.jpg](https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg)，摄影：Hans Hillewaert，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。画面物种为 *Branchiostoma lanceolatum*，而非 *B. floridae*。
+- 主图：[File:Lancelet GFP GIF.gif](https://commons.wikimedia.org/wiki/File:Lancelet_GFP_GIF.gif)，显微摄影：Tristan Henderson，上传：Systematicist，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。文件说明写明是活体 *Branchiostoma floridae* 的自然 GFP 荧光。原先的主图是同属 *Branchiostoma lanceolatum* 的替补实拍。
 - 第二图（同属替补）：[File:Branchiostoma (I1342) (29014085923).jpg](<https://commons.wikimedia.org/wiki/File:Branchiostoma_(I1342)_(29014085923).jpg>)，摄影：Smithsonian Environmental Research Center，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。画面物种为 *Branchiostoma* sp.，不能定种为 *B. floridae*。
 - 论文配图：Nordström KJ, et al. (2008). [The amphioxus (Branchiostoma floridae) genome contains a highly diversified set of G protein-coupled receptors](https://doi.org/10.1186/1471-2148-8-9), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
@@ -306,7 +306,7 @@ graph LR
       "oz_note": null,
       "relationship_zh": "同属文昌鱼属，亦有染色体级参考组装。",
       "trait_absent_zh": "不是本档案指定的 ProtoRAG 基因组检索焦点种。",
-      "difference_zh": "参考组装 GCF_035083965.1，19 条染色体；本档案配图使用该种同属替补实拍。",
+      "difference_zh": "参考组装 GCF_035083965.1，19 条染色体；本档案原先的封面图使用该种同属替补实拍，现已换成本种图像。",
       "why_close_zh": "同属染色体基因组与形态对照。",
       "source_id": "S8",
       "has_full_dossier": false

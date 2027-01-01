@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Chordata > Ascidiacea > Phlebobranchia > Cionidae > Ciona > Ciona intestinalis`（OneZoom 节点 OTT `744224`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Animalia / Chordata / Ascidiacea / Phlebobranchia / Cionidae。这库前面没留过海鞘纲档案。近些年有些论文把实验室常用的 A 型材料称为 Ciona robusta，这页先按 Ciona intestinalis 建档，两者怎么对上标 `[待确认]`。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Ciona_intestinalis_%28YPM_IZ_082346%29.jpeg/960px-Ciona_intestinalis_%28YPM_IZ_082346%29.jpeg" alt="玻璃海鞘 Ciona intestinalis 馆藏标本" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Cionaintestinalis.jpg/960px-Cionaintestinalis.jpg" alt="玻璃海鞘 Ciona intestinalis 成体" width="100%" />
 </p>
-<p align="center"><sub>耶鲁皮博迪博物馆馆藏的玻璃海鞘（Ciona intestinalis）标本，编号 IZ 082346，由 Eric A. Lazo-Wasem 于 2016 年鉴定。摄影：Eric A. Lazo-Wasem，许可协议：CC0。</sub></p>
+<p align="center"><sub>玻璃海鞘（Ciona intestinalis）成体。摄影：perezoso，许可协议：CC BY-SA 3.0。</sub></p>
 
 ## 已核验配图
 
@@ -122,7 +122,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome�
 
 ### 图片版权与署名
 
-- 主图：[File:Ciona_intestinalis_(YPM_IZ_082346).jpeg](https://commons.wikimedia.org/wiki/File:Ciona_intestinalis_(YPM_IZ_082346).jpeg)。耶鲁皮博迪博物馆馆藏的玻璃海鞘（Ciona intestinalis）标本，编号 IZ 082346，由 Eric A. Lazo-Wasem 于 2016 年鉴定。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
+- 主图：[File:Cionaintestinalis.jpg](https://commons.wikimedia.org/wiki/File:Cionaintestinalis.jpg)。玻璃海鞘（Ciona intestinalis）成体。摄影：perezoso，许可协议：CC BY-SA 3.0。原先使用的馆藏标本照片 File:Ciona intestinalis (YPM IZ 082346).jpeg 不再作为主图。
 - 论文配图：Satou Y, et al. (2019). [A Nearly Complete Genome of Ciona intestinalis Type A (C. robusta) Reveals the Contribution of Inversion to Chromosomal Evolution in the Genus Ciona](https://doi.org/10.1093/gbe/evz228), Fig. 2. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---

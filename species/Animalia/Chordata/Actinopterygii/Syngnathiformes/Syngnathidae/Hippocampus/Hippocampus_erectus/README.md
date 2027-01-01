@@ -37,6 +37,12 @@
 
 *Male pregnancy and the missing spleen in the lined seahorse.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![海马特有的 tlx1 突变：海马 Tlx1 同源结构域中由丙氨酸变为苏氨酸，受检的 18 种海马均为苏氨酸，其他脊椎动物为丙氨酸；图中包括线纹海马 Hippocampus erectus。](../../../../../../../../figures/verified_20270101_realfigs/PMC9734139_fig2.jpg)
+
+*海马特有的 tlx1 突变：海马 Tlx1 同源结构域中由丙氨酸变为苏氨酸，受检的 18 种海马均为苏氨酸，其他脊椎动物为丙氨酸；图中包括线纹海马 Hippocampus erectus。 Seahorse-specific mutation of the tlx1 gene.* Liu Y, et al. (2022). Immunogenetic losses co-occurred with seahorse male pregnancy and mutation in tlx1 accompanied functional asplenia. Nature Communications, Fig. 2. doi:10.1038/s41467-022-35338-7 (PMC9734139). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 雄鱼怀孕，脾脏缺席，因果实验做在斑马鱼身上
@@ -176,6 +182,7 @@ graph LR
 
 - 主图：[File:Gfp-lined-seahorse.jpg](https://commons.wikimedia.org/wiki/File:Gfp-lined-seahorse.jpg)，摄影：Yinan Chen，许可协议：Public Domain（Creative Commons Public Domain Dedication）。
 - 配图：[File:Boulogne sur mer.- Nausicaà (Hippocampe).jpg](https://commons.wikimedia.org/wiki/File:Boulogne_sur_mer.-_Nausica%C3%A0_(Hippocampe).jpg)，摄影：PIERRE ANDRE LECLERCQ，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文原图：Liu Y, et al. (2022). Immunogenetic losses co-occurred with seahorse male pregnancy and mutation in tlx1 accompanied functional asplenia. Nature Communications, Fig. 2. doi:10.1038/s41467-022-35338-7 (PMC9734139). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

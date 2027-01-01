@@ -36,6 +36,12 @@
 
 *The Antarctic icefish with transparent blood.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![南极黑鳍冰鱼 Chaenocephalus aceratus 基因组中的抗冻糖蛋白（AFGP）基因家族，位于支架 CAv2_00055，含抗冻糖蛋白基因和胰蛋白酶原基因。](../../../../../../../../figures/verified_20270101_realfigs/PMC10522714_fig3.jpg)
+
+*南极黑鳍冰鱼 Chaenocephalus aceratus 基因组中的抗冻糖蛋白（AFGP）基因家族，位于支架 CAv2_00055，含抗冻糖蛋白基因和胰蛋白酶原基因。 Antifreeze glycoprotein (AFGP) gene family for the blackfin icefish.* Lee SJ, et al. (2023). A chromosome-level reference genome of the Antarctic blackfin icefish Chaenocephalus aceratus. Scientific Data, Fig. 3. doi:10.1038/s41597-023-02561-w (PMC10522714). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 流着透明血液的南极幽灵
@@ -135,6 +141,7 @@ flowchart LR
 
 - 主图：[File:C._aceratus.jpg](https://commons.wikimedia.org/wiki/File:C._aceratus.jpg)，摄影：Ambiederman，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。
 - 博物学绘图：[File:Chaenocephalus_aceratus.jpg](https://commons.wikimedia.org/wiki/File:Chaenocephalus_aceratus.jpg)，作者：Arthur Hodson Searle，许可协议：Public domain（公有领域）。
+- 论文原图：Lee SJ, et al. (2023). A chromosome-level reference genome of the Antarctic blackfin icefish Chaenocephalus aceratus. Scientific Data, Fig. 3. doi:10.1038/s41597-023-02561-w (PMC10522714). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

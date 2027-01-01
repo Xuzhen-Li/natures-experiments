@@ -21,9 +21,9 @@
 > **分类路径**：`Fungi > Ascomycota > Sordariomycetes > Sordariales > Podosporaceae > Podospora > Podospora anserina`（OneZoom 节点 OTT `155361`）。文献和 NCBI 使用 Podospora anserina。GBIF Backbone 把该名记为异名，接受名为 Triangularia anserina（GBIF 10810645），科为 Podosporaceae。OneZoom 叶节点名称是 Podospora pauciseta，并把 Podospora anserina 列为异名。本页路径保留文献中的属名 Podospora。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Podospora_anserina.jpg/960px-Podospora_anserina.jpg" alt="Podospora anserina 培养皿菌落" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Mycelium.JPG/960px-Mycelium.JPG" alt="Podospora anserina 培养皿菌落" width="100%" />
 </p>
-<p align="center"><sub>培养皿上的 Podospora anserina 野生型菌株。文件说明写出了种名。原图 706×698 像素，960 像素缩略图由原图放大。摄影：Pierre Gr，许可协议：公有领域。</sub></p>
+<p align="center"><sub>丝状真菌 Podospora anserina 的一群细长细胞（菌丝），用荧光染料 JC-1 标记代谢活跃的区域。摄影：Christian Scheckhuber，许可协议：CC BY-SA 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -115,7 +115,7 @@ NCBI Datasets 参考记录为 `GCF_000226545.1`，菌株 Podospora anserina S ma
 
 ### 图片版权与署名
 
-- 主图：[File:Podospora_anserina.jpg](https://commons.wikimedia.org/wiki/File:Podospora_anserina.jpg)。培养皿上的 Podospora anserina 野生型菌株。文件说明写出了种名。原图 706×698 像素，960 像素缩略图由原图放大。摄影：Pierre Gr，许可协议：公有领域。
+- 主图：[File:Mycelium.JPG](https://commons.wikimedia.org/wiki/File:Mycelium.JPG)。丝状真菌 Podospora anserina 的一群细长细胞（菌丝），用荧光染料 JC-1 标记代谢活跃的区域。摄影：Christian Scheckhuber，许可协议：CC BY-SA 4.0。原先使用的低分辨率图 File:Podospora anserina.jpg 不再作为主图。
 
 ---
 

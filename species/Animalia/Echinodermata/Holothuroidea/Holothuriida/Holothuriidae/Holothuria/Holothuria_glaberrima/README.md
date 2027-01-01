@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Echinodermata > Holothuroidea > Holothuriida > Holothuriidae > Holothuria > Holothuria glaberrima`（OneZoom 节点 OTT `887212`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Echinodermata / Holothuroidea / Holothuriida / Holothuriidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Holothuria_glaberrima_Selenka%2C_1867.jpg/960px-Holothuria_glaberrima_Selenka%2C_1867.jpg" alt="Holothuria glaberrima" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Holothuria_glaberrima.jpg/960px-Holothuria_glaberrima.jpg" alt="Holothuria glaberrima" width="100%" />
 </p>
-<p align="center"><sub>Holothuria glaberrima Selenka, 1867。文件说明写出了种名。原图 496×152 像素，960 像素缩略图由原图放大。摄影：C. Messing、Stefan Countryman，许可协议：公有领域。</sub></p>
+<p align="center"><sub>Holothuria glaberrima。文件说明写出了种名。原图 4928×1626 像素。摄影：François Michonneau，许可协议：CC BY-SA 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -104,7 +104,7 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
 
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。
-- 原图较小，960 像素缩略图由原图放大
+- 主图已换成 Commons 上分辨率更高的 File:Holothuria glaberrima.jpg（原图 4928×1626 像素）。
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
 
 ---
@@ -122,7 +122,7 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
 
 ### 图片版权与署名
 
-- 主图：[File:Holothuria_glaberrima_Selenka,_1867.jpg](https://commons.wikimedia.org/wiki/File:Holothuria_glaberrima_Selenka,_1867.jpg)。Holothuria glaberrima Selenka, 1867。文件说明写出了种名。原图 496×152 像素，960 像素缩略图由原图放大。摄影：C. Messing、Stefan Countryman，许可协议：公有领域。
+- 主图：[File:Holothuria glaberrima.jpg](https://commons.wikimedia.org/wiki/File:Holothuria_glaberrima.jpg)。Holothuria glaberrima。文件说明写出了种名。原图 4928×1626 像素。摄影：François Michonneau，许可协议：CC BY-SA 4.0。原先使用的低分辨率图 File:Holothuria glaberrima Selenka, 1867.jpg 不再作为主图。
 - 论文配图：San Miguel-Ruiz JE, et al. (2007). [Common cellular events occur during wound healing and organ regeneration in the sea cucumber Holothuria glaberrima](https://doi.org/10.1186/1471-213x-7-115), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
@@ -337,7 +337,7 @@ Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51
   "pending_notes": [
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]",
     "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。",
-    "原图较小，960 像素缩略图由原图放大",
+    "主图已换成 Commons 上分辨率更高的 File:Holothuria glaberrima.jpg（原图 4928×1626 像素）。",
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
   ]
 }
