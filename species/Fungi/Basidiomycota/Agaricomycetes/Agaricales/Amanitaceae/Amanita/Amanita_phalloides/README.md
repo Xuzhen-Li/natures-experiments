@@ -32,6 +32,12 @@
 
 *Death cap mushrooms (Amanita phalloides) in Zalas, Poland.* Photo: Krzysztof Ślusarczyk. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged.
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![毒鹅膏 Amanita phalloides 基因组中 MSDIN 环肽前体序列的保守性（a），并与 A. bisporigera 基因组（b）和转录组（c）中的 MSDIN 序列比较。](../../../../../../../../figures/verified_20270101_realfigs/PMC5159998_fig1.jpg)
+
+*毒鹅膏 Amanita phalloides 基因组中 MSDIN 环肽前体序列的保守性（a），并与 A. bisporigera 基因组（b）和转录组（c）中的 MSDIN 序列比较。 Pulman JA, Childs KL, Sgambelluri RM, Walton JD (2016). Expansion and diversification of the MSDIN family of cyclic peptide genes in the poisonous agarics Amanita phalloides and A. bisporigera. BMC Genomics, Fig. 1. doi:10.1186/s12864-016-3378-7 (PMC5159998). Licence: CC BY 4.0; reproduced unchanged. [S7]*
+
 ---
 
 ## 自然志 · 核糖体上的致命环肽流水线
@@ -128,11 +134,13 @@ flowchart LR
 | S4 | 1 | [NCBI Datasets v2 Genome API（TaxID 67723）](https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/67723/dataset_report) | 基因组数据库 | Wellcome Sanger `GCA_986918535.1`（39.13 Mb，12 条染色体，Scaffold N50 3.40 Mb，`PRJEB121076`） |
 | S5 | 1 | [OneZoom 生命树](https://www.onezoom.org/)（本地镜像只读核验）与 [GBIF 5240325](https://www.gbif.org/species/5240325) | 分类与系统树数据库 | OTT `545199`（leaf `612825`）；`Amanitaceae` `445863`；`Fungi` `352914`（`950.0 Ma`） |
 | `S6` | `1` | TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174 [https://timetree.org/pairwise/67723/41956](https://timetree.org/pairwise/67723/41956) | 来源 | 谱系分化估计 |
+| S7 | 1 | Pulman JA, Childs KL, Sgambelluri RM, Walton JD (2016), *BMC Genomics*, [doi:10.1186/s12864-016-3378-7](https://doi.org/10.1186/s12864-016-3378-7)（PMC5159998） | 同行评议论文 | 毒鹅膏与 *A. bisporigera* 基因组中 MSDIN 环肽基因家族的扩增与多样化；论文原图 Fig. 1 |
 
 ### 图片版权与署名
 
 - 主图：[File:01_Amanita_phalloides_in_Zalas,_Poland.jpg](https://commons.wikimedia.org/wiki/File:01_Amanita_phalloides_in_Zalas,_Poland.jpg)，摄影：Krzysztof Ślusarczyk，许可协议：[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)。
 - 特写图：[File:2011-10-26_Amanita_phalloides_(Fr.)_Link_177883.jpg](https://commons.wikimedia.org/wiki/File:2011-10-26_Amanita_phalloides_(Fr.)_Link_177883.jpg)，摄影：Justin Pierce，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)。
+- 论文原图：Pulman JA, Childs KL, Sgambelluri RM, Walton JD (2016). Expansion and diversification of the MSDIN family of cyclic peptide genes in the poisonous agarics Amanita phalloides and A. bisporigera. BMC Genomics, Fig. 1. doi:10.1186/s12864-016-3378-7 (PMC5159998). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。[S7]
 
 ---
 
@@ -404,6 +412,12 @@ flowchart LR
       "tier": 1,
       "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
       "url": "https://timetree.org/pairwise/67723/41956"
+    },
+    {
+      "id": "S7",
+      "tier": 1,
+      "citation": "Pulman JA, Childs KL, Sgambelluri RM, Walton JD (2016). Expansion and diversification of the MSDIN family of cyclic peptide genes in the poisonous agarics Amanita phalloides and A. bisporigera. BMC Genomics. PMC5159998.",
+      "url": "https://doi.org/10.1186/s12864-016-3378-7"
     }
   ],
   "pending_notes": [
