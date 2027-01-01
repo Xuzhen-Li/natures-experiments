@@ -6,7 +6,7 @@
 **遗传学问题标签**：`登陆`
 **大生物学问题**：[植物和脊椎动物怎样进入陆地生活](../../../../../../../questions.md#land-transition)
 
-> Klebsormidium nitens 是可在陆地生活的早期链型藻。2022 年的研究用强光处理，观察与植物登陆早期步骤有关的转录和代谢响应。[S1]
+> Klebsormidium nitens 是可在陆地生活的早期链型藻。2022 年的研究通过强光处理，观察它与植物登陆早期步骤相关的转录和代谢响应。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -39,19 +39,19 @@
 
 Klebsormidium nitens 是链型植物中的丝状绿藻。Serrano-Pérez 等（2022）写道，说明植物登陆所依赖的分子机制，例如对强光的抵抗，是演化研究中的一个核心问题。链型植物包括陆生植物和轮藻类。轮藻类通常被认为是与现生陆生植物最近的现生藻类。[S1]
 
-该研究选择可在陆地生活的早期轮藻类 Klebsormidium nitens，在强光下做转录组和代谢组整合分析，以揭示植物登陆早期步骤中的关键机制。[S1]
+这项研究选取可在陆地生活的早期轮藻类 Klebsormidium nitens，在强光下整合分析它的转录组和代谢组，借此查明植物登陆早期步骤的关键机制。[S1]
 
 作者发现快速的叶绿体逆向信号，可能由活性氧以及 SAL1 和 PAP 通路介导，并诱导特定基因表达和代谢物积累。绿藻门和陆生植物都使用的系统被激活，包括积累玉米黄质的叶黄素循环，以及由 NADPH 依赖的硫氧还蛋白还原酶等构成的蛋白折叠和修复机制。[S1]
 
-Tounosu 等（2023）写道，生长素影响陆生植物的许多过程。核生长素通路在陆生植物中广泛保守，但藻类中也有生长素积累。K. nitens 缺少 TIR1/AFB，外源生长素仍会影响许多基因的表达。该研究发现转录因子 KnRAV 能激活若干生长素诱导基因，并直接结合代表性生长素诱导基因 KnLBD1 的启动子。[S2]
+Tounosu 等（2023）指出，生长素影响陆生植物的许多过程。核生长素通路在陆生植物中广泛保守，但藻类中也有生长素积累。K. nitens 缺少 TIR1/AFB，外源生长素仍会影响许多基因的表达。研究者发现，转录因子 KnRAV 能激活若干生长素诱导基因，并直接结合代表性生长素诱导基因 KnLBD1 的启动子。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `899673`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了这一物种的叶节点（OTT `899673`），叶节点不带年代。物种本身的精确起源年代标为 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]
+TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Klebsormidium nitens 与 Klebsormidium flaccidum 最近共同祖先的中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]
 
 ---
 
@@ -59,7 +59,7 @@ OneZoom 生命树收录该物种叶节点（OTT `899673`），叶节点不带年
 
 丝状绿藻。强光下激活叶黄素循环和蛋白修复相关机制。[S1]
 
-NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766 bp，注释基因 16,273 个。[S3]
+NCBI Datasets 收录的基因组为 `GCA_000708835.1`，组装级别为 Scaffold，总长 103,921,766 bp，注释基因 16,273 个。[S3]
 
 ---
 
@@ -86,11 +86,11 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766 bp，注释基因 16,273 个。[S3]
+NCBI Datasets 收录的基因组为 `GCA_000708835.1`，组装级别为 Scaffold，总长 103,921,766 bp，注释基因 16,273 个。[S3]
 
 ### 2. 已阐明的核心分子机制
 
-强光下，K. nitens 出现快速的叶绿体逆向信号，并激活叶黄素循环以及蛋白折叠和修复机制。它缺少 TIR1/AFB，但 KnRAV 能激活若干生长素诱导基因。
+强光下，K. nitens 会产生快速的叶绿体逆向信号，同时激活叶黄素循环以及蛋白折叠和修复机制。它缺少 TIR1/AFB，但 KnRAV 仍能激活若干生长素诱导基因。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
@@ -98,9 +98,9 @@ NCBI Datasets 记录为 `GCA_000708835.1`，级别 Scaffold，总长 103,921,766
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Klebsormidium nitens 与 Klebsormidium flaccidum 的最近共同祖先中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]
+- TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Klebsormidium nitens 与 Klebsormidium flaccidum 最近共同祖先的中位分化时间为 2.01 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105231/3175）。[S5]
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2638365/iucnRedListCategory）。
-- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
+- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名尚未标准化，识别以拉丁学名为准。
 
 ---
 

@@ -41,29 +41,29 @@ Rhizophagus irregularis 中推测的铜、铁、锌转运系统。Tamayo E, et a
 
 ## 自然志 · 与植物根系共生的多核真菌
 
-*Rhizophagus irregularis* 属于球囊菌门（Glomeromycota）。这类真菌在磷循环中很重要，有假说认为它们与植物的共生促进了古生代中期陆地植物的演化。[S1]
+*Rhizophagus irregularis* 属于球囊菌门（Glomeromycota）。这类真菌在磷循环中很重要，有假说认为，它们与植物的共生促进了古生代中期陆地植物的演化。[S1]
 
-Tisserant 等（2013）报道，丛枝菌根真菌的多核菌丝含有数百个细胞核，并通过大型多核孢子进行克隆繁殖。该种的单倍体基因组为 153 Mb，有 28,232 个基因。其多态性很低，每 kb 有 0.43 个单核苷酸多态性。交配相关基因的扩增则提示可能存在不易观察到的有性过程。[S1]
+Tisserant 等（2013）报道，丛枝菌根真菌的多核菌丝含有数百个细胞核，通过大型多核孢子克隆繁殖。这一物种的单倍体基因组为 153 Mb，有 28,232 个基因。它的多态性很低，每 kb 有 0.43 个单核苷酸多态性。交配相关基因出现扩增，提示它可能存在不易观察到的有性过程。[S1]
 
-该真菌缺少编码植物细胞壁降解酶的基因，也缺少参与毒素和硫胺素合成的基因。共生组织会表达一组由菌根诱导的分泌蛋白。[S1]
+这种真菌缺少编码植物细胞壁降解酶的基因，也缺少参与毒素和硫胺素合成的基因。共生组织中会表达一组由菌根诱导的分泌蛋白。[S1]
 
-Manley 等（2023）利用长读长和 Hi-C 数据，组装了菌株 DAOM197198 接近端粒到端粒的基因组。营养转运相关基因中，有些早于 Glomeromycotina 出现，另一些则是该谱系特有的新基因。[S2]
+Manley 等（2023）利用长读长和 Hi-C 数据，组装了菌株 DAOM197198 接近端粒到端粒的基因组。营养转运相关基因中，有些早于 Glomeromycotina 出现，另一些则是这一谱系特有的新基因。[S2]
 
-Keymer 等（2017）在百脉根与丛枝菌根的共生体系中发现，宿主植物也会向真菌传递脂质，说明丛枝菌根真菌从植物获得的碳不仅来自糖类。[S5]
+Keymer 等（2017）在百脉根与丛枝菌根的共生体系中发现，宿主植物也会向真菌传递脂质，说明丛枝菌根真菌从植物获得的碳不只来自糖类。[S5]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `403130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]
+OneZoom 生命树收录了这一物种的叶节点（OTT `403130`），叶节点不带年代。[S4] TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Rhizophagus irregularis 与 Phycomyces blakesleeanus 最近共同祖先的中位分化时间为 749 MYA，区间为 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-多核菌丝和大型多核孢子；在植物根系中形成丛枝菌根。[S1]
+这种真菌有多核菌丝和大型多核孢子，在植物根系中形成丛枝菌根。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizophagus irregularis，级别 Chromosome，总长 146,773,001 bp，记录的染色体数为 32。[S3] 2013 年论文报道的单倍体基因组为 153 Mb。[S1]
+NCBI Datasets 收录的参考基因组为 `GCF_026210795.1`，记录名称为 Rhizophagus irregularis，组装级别为 Chromosome，总长 146,773,001 bp，记录的染色体数为 32。[S3] 2013 年论文报道的单倍体基因组大小为 153 Mb。[S1]
 
 ---
 
@@ -90,19 +90,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_026210795.1`，记录名为 Rhizophagus irregularis，级别 Chromosome，总长 146,773,001 bp，记录的染色体数为 32。[S3] 2013 年论文报道的单倍体基因组为 153 Mb。[S1]
+NCBI Datasets 收录的参考基因组为 `GCF_026210795.1`，记录名称为 Rhizophagus irregularis，组装级别为 Chromosome，总长 146,773,001 bp，记录的染色体数为 32。[S3] 2013 年论文报道的单倍体基因组大小为 153 Mb。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-2013 年的基因组分析显示，该种基因组多态性低，并缺少若干相关基因；共生组织表达菌根诱导的分泌蛋白。[S1]
+2013 年的基因组分析显示，这一物种的基因组多态性低，缺少若干相关基因；共生组织会表达菌根诱导的分泌蛋白。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-其对宿主的专性依赖怎样逐步形成，以及扩增的交配相关基因是否参与实际的有性生殖，仍需实验检验。
+它对宿主的专性依赖怎样逐步形成，扩增的交配相关基因是否参与实际的有性生殖，还需要实验检验。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rhizophagus irregularis 与 Phycomyces blakesleeanus 的最近共同祖先中位分化时间为 749 MYA，区间 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]
+- TimeTree 给出的是谱系分化估计，不是物种本身的起源年代。Rhizophagus irregularis 与 Phycomyces blakesleeanus 最近共同祖先的中位分化时间为 749 MYA，区间为 598.4 - 899.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/588596/4837）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/7764042/iucnRedListCategory）。
 
 ---
