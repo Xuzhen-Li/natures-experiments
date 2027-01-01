@@ -4817,6 +4817,12 @@
           "tier": 1,
           "citation": "TimeTree pairwise divergence estimate; Kumar et al. 2022, doi:10.1093/molbev/msac174",
           "url": "https://timetree.org/pairwise/67723/41956"
+        },
+        {
+          "id": "S7",
+          "tier": 1,
+          "citation": "Pulman JA, Childs KL, Sgambelluri RM, Walton JD (2016). Expansion and diversification of the MSDIN family of cyclic peptide genes in the poisonous agarics Amanita phalloides and A. bisporigera. BMC Genomics. PMC5159998.",
+          "url": "https://doi.org/10.1186/s12864-016-3378-7"
         }
       ],
       "pending_notes": [
