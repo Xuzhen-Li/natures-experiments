@@ -6,7 +6,7 @@
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> Hirudo medicinalis 是吸食血液的欧洲医蛭。它的唾液腺分泌水蛭素，水蛭素能强烈抑制凝血酶。[S1]
+> Hirudo medicinalis 是吸血的欧洲医蛭。它的唾液腺分泌水蛭素，水蛭素能强烈抑制凝血酶。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Hirudo` |
 | 种 Species | `Hirudo medicinalis` |
 
-> **分类路径**：`Animalia > Annelida > Clitellata > Arhynchobdellida > Hirudinidae > Hirudo > Hirudo medicinalis`（OneZoom 节点 OTT `954042`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Annelida / Clitellata / Arhynchobdellida / Hirudinidae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Animalia > Annelida > Clitellata > Arhynchobdellida > Hirudinidae > Hirudo > Hirudo medicinalis`（OneZoom 节点 OTT `954042`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Annelida / Clitellata / Arhynchobdellida / Hirudinidae。本页标题用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/European_medicinal_leech_%28Hirudo_medicinalis%29_at_the_California_Academy_of_Sciences_01.jpg/960px-European_medicinal_leech_%28Hirudo_medicinalis%29_at_the_California_Academy_of_Sciences_01.jpg" alt="Hirudo medicinalis" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图来自开放获取论文，许可为 CC BY。图下方标有来源和许可，文件原样保存，未作改动。
 
 ![欧洲医蛭等三种医蛭唾液分泌物成分的比较](../../../../../../../../figures/verified_20270101_wave14c/PMC7191736.jpg)
 
@@ -39,15 +39,15 @@
 
 这种医蛭吸食血液，唾液细胞的分泌物在吸血过程中起重要作用。[S1][S2]
 
-Harvey 等（1986）克隆了编码一种水蛭素变体的 cDNA。水蛭素由唾液腺分泌，是有效的凝血酶抑制剂。研究者至少检测到三种水蛭素转录本，它们的大小、合成位置和对饥饿的反应不同，提示水蛭素是一个蛋白质家族。将这一 cDNA 放入大肠杆菌表达后，产物仍能抑制凝血酶切割纤维蛋白原。[S1]
+Harvey 等（1986）克隆出一种水蛭素变体的 cDNA。唾液腺分泌水蛭素，能有效抑制凝血酶。研究者至少测到三种水蛭素转录本，它们的大小、合成部位和对饥饿的反应不同，说明水蛭素属于一个蛋白质家族。把这段 cDNA 放入大肠杆菌表达后，产物仍能抑制凝血酶切割纤维蛋白原。[S1]
 
-Babenko 等（2020）注释了该种的基因组，并分析了三种近缘医蛭唾液细胞的转录组，发现了许多以前未知的唾液成分。已知抗凝血物质的基因并不只在唾液细胞中表达。[S2]
+Babenko 等（2020）注释了该种的基因组，并测了三种近缘医蛭唾液细胞的转录组，检出许多先前未知的唾液成分。已知抗凝血物质的基因不只在唾液细胞中表达。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `954042`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 的最近共同祖先中位分化时间为 501 MYA，区间 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。
+OneZoom 生命树收录该种叶节点（OTT `954042`），节点不含年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 最近共同祖先中位分化时间为 501 MYA，区间为 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。
 
 ---
 
@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `954042`），叶节点不带年
 
 吸食血液的环节动物，唾液腺分泌抗凝血蛋白。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCA_011800805.1`，记录名为 Hirudo medicinalis，级别 Scaffold，总长 187,546,627 bp，该记录没有给出染色体数。[S3] 2020 年发表了该种基因组草图的注释，并比较了三种近缘医蛭的唾液转录组。[S2]
+NCBI Datasets 记录的参考基因组为 `GCA_011800805.1`，名称为 Hirudo medicinalis，组装级别为 Scaffold，总长 187,546,627 bp，记录未给出染色体数。[S3] 2020 年发表的基因组草图注释比较了三种近缘医蛭的唾液转录组。[S2]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_011800805.1`，记录名为 Hirudo medicinalis，级别 Scaffold，总长 187,546,627 bp，该记录没有给出染色体数。[S3] 2020 年发表了该种基因组草图的注释，并比较了三种近缘医蛭的唾液转录组。[S2]
+NCBI Datasets 记录的参考基因组为 `GCA_011800805.1`，名称为 Hirudo medicinalis，组装级别为 Scaffold，总长 187,546,627 bp，记录未给出染色体数。[S3] 2020 年发表的基因组草图注释比较了三种近缘医蛭的唾液转录组。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-水蛭素抑制凝血酶对纤维蛋白原的切割；该种有多种水蛭素相关转录本。[S1]
+水蛭素抑制凝血酶切割纤维蛋白原，该种有多种水蛭素相关转录本。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-不同水蛭素变体以及新发现的唾液成分在吸血过程中分别起什么作用，仍需进一步研究。
+不同水蛭素变体在吸血时的分工，以及新检出唾液成分的具体功能，仍需进一步研究。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 的最近共同祖先中位分化时间为 501 MYA，区间 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hirudo medicinalis 与 Riftia pachyptila 最近共同祖先中位分化时间为 501 MYA，区间为 482.5 - 518.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6421/6426）。
 - IUCN 类别 NT。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2308887/iucnRedListCategory）。
 
 ---

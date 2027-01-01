@@ -6,7 +6,7 @@
 **遗传学问题标签**：`感觉极端`
 **大生物学问题**：[没有典型感官或神经系统时，刺激怎样被感知和响应](../../../../../../../questions.md#sensory-behaviour)
 
-> 加州海兔是腹足类软体动物。2022 年的研究写道，海兔是细胞和分子神经生物学研究的重要模型，尤其用于学习与记忆的分子机制。[S2]
+> 加州海兔属于腹足类软体动物。2022 年的研究指出，它是细胞和分子神经生物学的重要模型，尤其用于研究学习与记忆的分子机制。[S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Aplysia` |
 | 种 Species | `Aplysia californica` |
 
-> **分类路径**：`Animalia > Mollusca > Gastropoda > Aplysiida > Aplysiidae > Aplysia > Aplysia californica`（OneZoom 节点 OTT `51009`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Aplysiida / Aplysiidae。中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
+> **分类路径**：`Animalia > Mollusca > Gastropoda > Aplysiida > Aplysiidae > Aplysia > Aplysia californica`（OneZoom 节点 OTT `51009`）。GBIF Backbone 记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Aplysiida / Aplysiidae。中文维基百科「海鹿属」条目把加州海兔列为神经生物学模式物种，但没有单独条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Aplysia_californica%2C_dorsal.jpg/960px-Aplysia_californica%2C_dorsal.jpg" alt="加州海兔 Aplysia californica" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这些配图来自开放获取论文，许可为 CC BY。来源和许可列在图下方，原文件未修改。
 
 ![海兔长期敏感化实验示意](../../../../../../../../figures/verified_20270101_wave7/OA57_aplysia.jpg)
 
@@ -41,25 +41,25 @@
 
 ## 自然志 · 学习与记忆留下的转录变化
 
-加州海兔（*Aplysia californica*）是腹足类。Orvis 等（2022）写道，海兔是细胞和分子神经生物学研究的重要模型，尤其用于学习与记忆的分子机制。该研究改进了海兔神经系统转录组组装。[S2]
+加州海兔（*Aplysia californica*）属于腹足类。Orvis 等（2022）写道，海兔是细胞和分子神经生物学研究的重要模型，尤其用于学习与记忆的分子机制。该研究改进了海兔神经系统转录组组装。[S2]
 
-作者比较了神经元数量相对较少的海兔与神经系统更复杂的章鱼。与神经元功能相关的基因组成，在章鱼和海兔之间总体相似。[S2]
+研究人员对比了神经元较少的加州海兔与神经系统更复杂的章鱼。两者的神经元功能相关基因组成总体相似。[S2]
 
-Rosiles 等（2026）研究长期敏感化之后的转录变化。作者写道，形成长期记忆需要神经元转录发生变化。他们此前报道，长期敏感化训练后 1 天内，有广泛的转录反应，超过 5% 的受检转录本发生明显变化，即约 22,000 个中的 1,198 个。一周之内，记忆强度减弱，几乎所有转录变化回到基线。[S1]
+Rosiles 等（2026）研究了长期敏感化后的转录变化。作者记载，形成长期记忆需要神经元转录发生改变。他们此前报道，长期敏感化训练后 1 天内，有广泛的转录反应，超过 5% 的受检转录本发生明显变化，即约 22,000 个中的 1,198 个。一周之内，记忆强度减弱，几乎所有转录变化回到基线。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `51009`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `51009`），叶节点不含年代。物种本身的精确起源年代标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-腹足类软体动物。长期敏感化后出现广泛转录变化，随后这些变化可以回到基线。[S1]
+这种动物是腹足类软体动物。长期敏感化后出现大范围转录变化，随后可回到基线。[S1]
 
-NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
+NCBI Datasets 参考记录编号为 `GCF_000002075.1`，级别为 Scaffold，总长 927,296,314 bp，组装名为 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告未列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
 
 ---
 
@@ -86,20 +86,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_000002075.1`，级别 Scaffold，总长 927,296,314 bp，组装名 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
+NCBI Datasets 参考记录编号为 `GCF_000002075.1`，级别为 Scaffold，总长 927,296,314 bp，组装名为 AplCal3.0。NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告未列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
 
 ### 2. 已阐明的核心分子机制
 
-海兔是学习与记忆分子机制的研究模型。长期敏感化后 1 天内有广泛转录变化，一周之内几乎所有转录变化回到基线。
+海兔是学习与记忆分子机制的模型。长期敏感化后 1 天内出现大范围转录变化，一周内几乎全部回到基线。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 转录变化回到基线之后，长期记忆怎样维持，本页引用的论文仍在追问。
+[推测] 转录变化回到基线后，长期记忆怎样维持，本页引用的论文仍在追问。
 
 ### 4. 待核实事项
 
-- 中文维基百科「海鹿属」条目把加州海兔称为神经生物学模式物种，但没有单独的物种条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
-- NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
+- 中文维基百科「海鹿属」条目把加州海兔列为神经生物学模式物种，但没有单独条目把「加州海兔」定为唯一标准名：https://zh.wikipedia.org/wiki/海鹿属 。
+- NCBI 参考组装 GCF_000002075.1（AplCal3.0）级别为 Scaffold，总长 927,296,314 bp，组装报告未列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/）。
 - TimeTree 的成对查询没有返回 Aplysia californica 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---

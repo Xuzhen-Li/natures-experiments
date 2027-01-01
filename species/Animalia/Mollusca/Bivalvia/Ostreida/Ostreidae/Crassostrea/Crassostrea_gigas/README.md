@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组扩张`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> 长牡蛎是双壳类。2012 年的基因组论文报道了牡蛎基因组，并讨论潮间带胁迫适应和贝壳形成。[S1]
+> 长牡蛎是双壳类。2012 年的基因组论文报道了牡蛎基因组，说明潮间带胁迫适应和贝壳形成。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Crassostrea` |
 | 种 Species | `Crassostrea gigas` |
 
-> **分类路径**：`Animalia > Mollusca > Bivalvia > Ostreida > Ostreidae > Crassostrea > Crassostrea gigas`（OneZoom 节点 OTT `987409`）。本页学名用文献中的 Crassostrea gigas。GBIF Backbone 将 Crassostrea gigas 记为 SYNONYM，接受名为 Magallana gigas，路径为 Animalia / Mollusca / Bivalvia / Ostreida / Ostreidae。中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
+> **分类路径**：`Animalia > Mollusca > Bivalvia > Ostreida > Ostreidae > Crassostrea > Crassostrea gigas`（OneZoom 节点 OTT `987409`）。本页学名沿用文献中的 Crassostrea gigas。GBIF Backbone 将 Crassostrea gigas 记为 SYNONYM，接受名为 Magallana gigas，路径为 Animalia / Mollusca / Bivalvia / Ostreida / Ostreidae。中文维基百科有「长牡蛎」条目，学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
 
 <p align="center">
   <img src="../../../../../../../../figures/verified_20270101_wave7/OA58_oyster.jpg" alt="黑壳和白壳太平洋牡蛎 Crassostrea gigas" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张配图来自开放获取论文，许可为 CC BY。来源和许可列在图下方，原文件未改动。
 
 ![黑壳和白壳太平洋牡蛎](../../../../../../../../figures/verified_20270101_wave7/OA58_oyster.jpg)
 
@@ -37,29 +37,29 @@
 
 ## 自然志 · 潮间带胁迫与贝壳形成
 
-长牡蛎（*Crassostrea gigas*）是双壳类。Zhang 等（2012）写道，太平洋牡蛎属于物种丰富、但基因组研究仍然较少的软体动物门。[S1]
+长牡蛎（*Crassostrea gigas*）是双壳类。Zhang 等（2012）记载，太平洋牡蛎所属的软体动物门物种丰富，但基因组研究仍较少。[S1]
 
-该研究用短读长和 fosmid 混合策略测序组装牡蛎基因组，并测定了发育和胁迫响应的转录组，以及贝壳的蛋白质组。牡蛎基因组高度多态，重复序列丰富，一些转座元件仍在塑造变异。[S1]
+这项研究用短读长和 fosmid 混合策略测序组装了牡蛎基因组，也测定了发育与胁迫响应转录组，以及贝壳蛋白质组。牡蛎基因组多态性高，重复序列多，部分转座元件仍在产生变异。[S1]
 
-转录组研究揭示了一套响应环境胁迫的基因。热休克蛋白 70 和凋亡抑制因子基因的扩张，很可能是牡蛎适应潮间带高胁迫固着生活的核心。分析还表明，软体动物的贝壳形成比当时的理解更复杂，有细胞及其外泌体的广泛参与。[S1]
+转录组分析检出一批响应环境胁迫的基因。热休克蛋白 70 和凋亡抑制因子基因的扩张，很可能是牡蛎适应潮间带高胁迫固着生活的核心。分析还表明，软体动物贝壳形成比当时认知更复杂，细胞和外泌体都有广泛参与。[S1]
 
-Wang 等（2019）组装了黑壳太平洋牡蛎基因组，组装总长 587 Mb，注释 26,811 个蛋白编码基因，重复序列 283 Mb，占 48.32%。[S2]
+Wang 等（2019）组装了黑壳太平洋牡蛎基因组，总长 587 Mb，注释出 26,811 个蛋白编码基因，重复序列长 283 Mb，占 48.32%。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `987409`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `987409`），叶节点不含年代，物种本身的精确起源年代标 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。[S5]
+这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-双壳类。贝壳形成涉及细胞及其外泌体的广泛参与。[S1]
+这种动物是双壳类。贝壳形成涉及细胞及其外泌体的广泛参与。[S1]
 
-Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Datasets 参考记录名为 Magallana gigas，组装 `GCF_963853765.1`，级别 Chromosome，总长 563,985,803 bp，10 条染色体。
+Wang 等（2019）报道黑壳太平洋牡蛎组装总长为 587 Mb。[S2] NCBI Datasets 参考记录名为 Magallana gigas，组装编号为 `GCF_963853765.1`，级别为 Chromosome，总长 563,985,803 bp，共 10 条染色体。
 
 ---
 
@@ -86,21 +86,21 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-Wang 等（2019）报道黑壳太平洋牡蛎组装总长 587 Mb。[S2] NCBI Datasets 参考记录名为 Magallana gigas，组装 `GCF_963853765.1`，级别 Chromosome，总长 563,985,803 bp，10 条染色体。
+Wang 等（2019）报道黑壳太平洋牡蛎组装总长为 587 Mb。[S2] NCBI Datasets 参考记录名为 Magallana gigas，组装编号为 `GCF_963853765.1`，级别为 Chromosome，总长 563,985,803 bp，共 10 条染色体。
 
 ### 2. 已阐明的核心分子机制
 
-2012 年论文报道牡蛎基因组高度多态、重复序列丰富，并认为热休克蛋白 70 和凋亡抑制因子基因的扩张与潮间带适应有关。贝壳形成有细胞及其外泌体参与。
+2012 年论文报道牡蛎基因组多态性高、重复序列多，并认为热休克蛋白 70 和凋亡抑制因子基因扩张与潮间带适应有关，贝壳形成有细胞和外泌体参与。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 贝壳形成中细胞和外泌体各自承担什么步骤，本页引用的论文没有全部展开。
+[推测] 贝壳形成中细胞和外泌体各自承担哪些步骤，本页引用的论文未全部展开。
 
 ### 4. 待核实事项
 
-- 中文名「长牡蛎」见中文维基百科「长牡蛎」条目。该条目学名写作 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
-- GBIF 接受名是 Magallana gigas，本页沿用文献名 Crassostrea gigas。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。[S5]
+- 中文维基百科有「长牡蛎」条目，学名写为 Magallana gigas，并说明旧属巨牡蛎属：https://zh.wikipedia.org/wiki/长牡蛎 。
+- GBIF 接受名为 Magallana gigas，本页沿用文献名 Crassostrea gigas。
+- 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Crassostrea gigas 与 Crassostrea virginica 的最近共同祖先中位分化时间为 63 MYA，区间 61.5 - 64.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/29159/6565）。[S5]
 
 ---
 

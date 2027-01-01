@@ -6,7 +6,7 @@
 **遗传学问题标签**：`长寿` · `缺氧耐受`
 **大生物学问题**：[有些个体为什么老得慢，或者几乎不按通常的方式衰老](../../../../../../../questions.md#ageing)
 
-> 北极蛤是寿命极长的海洋双壳类。冰岛附近的种群寿命可超过 400 年，而波罗的海种群的最大寿命为 40 年。[S1]
+> 北极蛤是寿命极长的海洋双壳类。冰岛附近种群的寿命可超过 400 年，波罗的海种群的最大寿命为 40 年。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Arctica` |
 | 种 Species | `Arctica islandica` |
 
-> **分类路径**：`Animalia > Mollusca > Bivalvia > Venerida > Arcticidae > Arctica > Arctica islandica`（OneZoom 节点 OTT `1023549`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Bivalvia / Venerida / Arcticidae。中文名「北极蛤」见 Wikidata Q856177。[S5]
+> **分类路径**：`Animalia > Mollusca > Bivalvia > Venerida > Arcticidae > Arctica > Arctica islandica`（OneZoom 节点 OTT `1023549`）。GBIF Backbone 记为 ACCEPTED，路径为 Animalia / Mollusca / Bivalvia / Venerida / Arcticidae。中文名「北极蛤」见 Wikidata Q856177。[S5]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Arctica_islandica_valves.jpg/960px-Arctica_islandica_valves.jpg" alt="北极蛤 Arctica islandica" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张配图来自开放获取论文，许可为 CC BY。来源和许可列在图下方，原文件未修改。
 
 ![北极蛤在不同氧条件下的基因表达](../../../../../../../../figures/verified_20270101_wave13c/PMC3446923.jpg)
 
@@ -41,27 +41,27 @@
 
 ## 自然志 · 长寿、氧化应激与低氧耐受
 
-北极蛤（*Arctica islandica*）有时会埋入沉积物数天，期间代谢率下降，壳内水中的氧浓度降到低氧甚至无氧水平。[S2]
+北极蛤（*Arctica islandica*）有时会埋入沉积物数天。其间代谢率下降，壳内水体氧浓度降至低氧甚至无氧水平。[S2]
 
-Ungvari 等（2011）比较了长寿的北极蛤和寿命较短的硬壳蛤 *Mercenaria mercenaria*。北极蛤的活性氧产生量较低，鳃组织中的蛋白质羰基浓度也较低。暴露于氧化应激物质后，北极蛤对细胞死亡的抵抗能力更强。[S1]
+Ungvari 等（2011）比较了长寿的北极蛤与寿命较短的硬壳蛤 *Mercenaria mercenaria*。北极蛤的活性氧生成量较低，鳃组织蛋白质羰基浓度也较低。暴露于氧化应激物质后，北极蛤对细胞死亡的抵抗能力更强。[S1]
 
-不过，北极蛤并没有表现出更强的抗氧化能力，该研究也没有发现其长寿与更强的蛋白质再循环有关。[S1]
+北极蛤未显示出更强的抗氧化能力。该研究也未发现其长寿与更强的蛋白质再循环有关。[S1]
 
-Philipp 等（2012）比较了德国湾和波罗的海的种群。低氧条件下，德国湾个体抑制了所检测基因的转录；波罗的海个体在无氧条件下提高了这些基因的转录，复氧后又降低了表达。作者提出，波罗的海种群可能以寿命为代价获得了更强的生理灵活性。[S2]
+Philipp 等（2012）比较了德国湾和波罗的海种群。低氧条件下，德国湾个体抑制了所测基因的转录。波罗的海个体在无氧条件下上调了这些基因的转录，复氧后又下调。作者提出，波罗的海种群可能以寿命为代价获得了更强的生理灵活性。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]
+OneZoom 生命树收录该物种叶节点（OTT `1023549`），叶节点不含年代。[S4] 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-海洋双壳类，可埋入沉积物，并长时间耐受低氧和无氧环境。[S2]
+这种海洋双壳类可埋入沉积物，并长时间耐受低氧与无氧环境。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arctica islandica，级别 Chromosome，总长 1,721,918,861 bp，记录的染色体数为 19。[S3] 2012 年研究建立了北极蛤转录组，用于分析低氧和应激相关基因。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCA_060511605.1`，记录名为 Arctica islandica，级别为 Chromosome，总长 1,721,918,861 bp，记录的染色体数为 19。[S3] 2012 年研究建立了北极蛤转录组，用于分析低氧和应激相关基因。[S2]
 
 ---
 
@@ -88,19 +88,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_060511605.1`，记录名为 Arctica islandica，级别 Chromosome，总长 1,721,918,861 bp，记录的染色体数为 19。[S3] 2012 年研究建立了北极蛤转录组，用于分析低氧和应激相关基因。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCA_060511605.1`，记录名为 Arctica islandica，级别为 Chromosome，总长 1,721,918,861 bp，记录的染色体数为 19。[S3] 2012 年研究建立了北极蛤转录组，用于分析低氧和应激相关基因。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-与寿命较短的硬壳蛤相比，北极蛤产生的活性氧较少，并能更有效地抵抗氧化应激引起的细胞死亡。[S1]
+与寿命较短的硬壳蛤相比，北极蛤生成的活性氧较少，对氧化应激引发的细胞死亡耐受性更高。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-不同种群之间的寿命差异有多少取决于遗传因素，又有多少取决于环境条件，本页引用的研究没有分开测定。
+不同种群的寿命差异有多少源于遗传因素，有多少源于环境条件，本页引用的研究未分开测定。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]
+- 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Arctica islandica 与 Crassostrea gigas 的最近共同祖先中位分化时间为 461 MYA，区间 441.8 - 481.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/59239/29159）。[S6]
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5189341/iucnRedListCategory）。
 
 ---

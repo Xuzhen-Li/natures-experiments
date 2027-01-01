@@ -18,7 +18,7 @@
 | 属 Genus | `Thermoplasma` |
 | 种 Species | `Thermoplasma acidophilum` |
 
-> **分类路径**：`Archaea > Thermoplasmatota > Thermoplasmata > Thermoplasmatales > Thermoplasmataceae > Thermoplasma > Thermoplasma acidophilum`（OneZoom 节点 OTT `891210`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Archaea / Thermoplasmatota / Thermoplasmata / Thermoplasmatales / Thermoplasmataceae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Archaea > Thermoplasmatota > Thermoplasmata > Thermoplasmatales > Thermoplasmataceae > Thermoplasma > Thermoplasma acidophilum`（OneZoom 节点 OTT `891210`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Archaea / Thermoplasmatota / Thermoplasmata / Thermoplasmatales / Thermoplasmataceae。本页标题使用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Thermoplasma.acidophilum.jpg" alt="Thermoplasma acidophilum" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，许可为 CC BY，来源与许可见图下方，文件未作改动。
 
 ![Thermoplasma acidophilum 与 Pyrobaculum calidifontis 不同生长阶段的染色体](../../../../../../../../figures/verified_20270101_wave13/PMC7325993.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 高温酸性环境中没有刚性细胞壁的古菌
 
-*Thermoplasma acidophilum* 分离自自热煤矸石堆和硫质喷气孔地区，在 59 °C、pH 2 的条件下生长良好。该属古菌没有刚性细胞壁，细胞仅由质膜包围。[S1]
+*Thermoplasma acidophilum* 采自自热煤矸石堆和硫质喷气孔地区，在 59 °C、pH 2 时生长良好。该属古菌缺乏刚性细胞壁，仅由质膜包裹细胞。[S1]
 
-Ruepp 等（2000）测定了 1,564,905 bp 的基因组，包含 1509 个开放阅读框。基因组中有相当一部分与细菌相关的基因。至少 252 个开放阅读框与 *Sulfolobus solfataricus* 的蛋白质最相似，其中包括一条完整的蛋白质降解途径和多种转运蛋白，提示生活在同一环境中的远缘古菌之间发生过水平基因转移。[S1]
+Ruepp 等（2000）测得 1,564,905 bp 的基因组，含 1509 个开放阅读框。其中相当一部分基因与细菌相关。至少 252 个开放阅读框与 *Sulfolobus solfataricus* 蛋白最相似，涵盖完整蛋白质降解途径及多种转运蛋白，提示同处一地的远缘古菌发生过水平基因转移。[S1]
 
-这类古菌的蛋白酶和分子伴侣曾被用于研究真核生物中更复杂的同源蛋白。[S1]
+这类古菌的蛋白酶和分子伴侣曾用于对照研究真核生物中更复杂的同源蛋白。[S1]
 
-Maruyama 等（2020）用原子力显微镜观察该种染色体，发现 10 nm 纤维和 30–40 nm 的球状结构，细胞进入稳定期时染色体进一步压缩。体外重建实验显示，HTa 通过缠绕 DNA 形成 6 nm 纤维，Alba 则沿 DNA 结合形成 10 nm 纤维。[S2]
+Maruyama 等（2020）经原子力显微镜观察到该种染色体存在 10 nm 纤维和 30–40 nm 球状结构，细胞进入稳定期后染色体进一步压缩。体外重建表明，HTa 缠绕 DNA 形成 6 nm 纤维，Alba 沿 DNA 结合形成 10 nm 纤维。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `891210`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]
+OneZoom 生命树收录了该物种叶节点（OTT `891210`），叶节点不含年代信息。[S4] 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 最近共同祖先的中位分化时间为 3054 MYA，区间为 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-没有刚性细胞壁，细胞由质膜包围。[S1]
+细胞无刚性细胞壁，由质膜包围。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000195915.1`，记录名为 Thermoplasma acidophilum DSM 1728，级别 Complete Genome，总长 1,564,906 bp，记录的染色体数为 1。[S3] 2000 年报道的基因组为 1,564,905 bp，当前 NCBI 记录为 1,564,906 bp。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000195915.1`，记录名为 Thermoplasma acidophilum DSM 1728，级别为 Complete Genome，总长 1,564,906 bp，染色体数为 1。[S3] 2000 年论文报道的长度为 1,564,905 bp，当前 NCBI 记录为 1,564,906 bp。[S1]
 
 ---
 
@@ -84,19 +84,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000195915.1`，记录名为 Thermoplasma acidophilum DSM 1728，级别 Complete Genome，总长 1,564,906 bp，记录的染色体数为 1。[S3] 2000 年报道的基因组为 1,564,905 bp，当前 NCBI 记录为 1,564,906 bp。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000195915.1`，记录名为 Thermoplasma acidophilum DSM 1728，级别为 Complete Genome，总长 1,564,906 bp，染色体数为 1。[S3] 2000 年论文报道的长度为 1,564,905 bp，当前 NCBI 记录为 1,564,906 bp。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-HTa 和 Alba 以不同方式结合 DNA，参与染色体的折叠。[S2]
+HTa 与 Alba 以不同方式结合 DNA，参与染色体折叠。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-细胞膜、蛋白质和染色体各自对耐受高温和强酸有多大贡献，本页引用的研究没有分开测定。
+细胞膜、蛋白质和染色体各自对耐受高温与强酸的贡献，现有研究未分开测定。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 的最近共同祖先中位分化时间为 3054 MYA，区间 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]
+- 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Thermoplasma acidophilum 与 Pyrococcus furiosus 最近共同祖先的中位分化时间为 3054 MYA，区间为 2713.9 - 3393.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2303/2261）。[S5]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1000089/iucnRedListCategory）。
 
 ---

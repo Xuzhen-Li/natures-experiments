@@ -6,7 +6,7 @@
 **遗传学问题标签**：`次生代谢`
 **大生物学问题**：[毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](../../../../../../../questions.md#secondary-metabolism)
 
-> Penicillium rubens 是生产青霉素的丝状真菌。早期文献常把它称为 Penicillium chrysogenum，2011 年的系统发育研究区分了这两个物种。[S2]
+> Penicillium rubens 为产青霉素的丝状真菌。早期文献常称其为 Penicillium chrysogenum，2011 年系统发育研究区分了这两个物种。[S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Penicillium` |
 | 种 Species | `Penicillium rubens` |
 
-> **分类路径**：`Fungi > Ascomycota > Eurotiomycetes > Eurotiales > Aspergillaceae > Penicillium > Penicillium rubens`（OneZoom 节点 OTT `1034308`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Fungi / Ascomycota / Eurotiomycetes / Eurotiales / Aspergillaceae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Fungi > Ascomycota > Eurotiomycetes > Eurotiales > Aspergillaceae > Penicillium > Penicillium rubens`（OneZoom 节点 OTT `1034308`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Fungi / Ascomycota / Eurotiomycetes / Eurotiales / Aspergillaceae。本页标题采用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Penicillium_rubens_%28type_specimen%29.png" alt="Penicillium rubens" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![不同青霉菌株中青霉素生物合成基因簇的比较](../../../../../../../../figures/verified_20270101_wave14a/PMC4046689.jpg)
 
@@ -37,17 +37,17 @@
 
 ## 自然志 · 青霉素如何合成，高产菌株有何不同
 
-van den Berg 等（2008）测定了当时名为 Penicillium chrysogenum 的 Wisconsin54-1255 菌株基因组，大小为 32.19 Mb。与高产青霉素 G 的菌株比较后发现，高产菌株中合成缬氨酸、半胱氨酸和 α-氨基己二酸的基因表达增强；这些物质是青霉素合成的前体。该研究还发现一些基因产物直接控制 β-内酰胺的产量。[S1]
+van den Berg 等（2008）测定了 Wisconsin54-1255 菌株的基因组，当时称其为 Penicillium chrysogenum，大小为 32.19 Mb。与高产青霉素 G 的菌株比较后，高产菌株中合成缬氨酸、半胱氨酸与 α-氨基己二酸的基因表达增强。这些化合物为青霉素合成前体。研究还发现部分基因产物直接调控 β-内酰胺产量。[S1]
 
-Houbraken 等（2011）分析了主要的青霉素生产菌株，发现它们分属两个物种：Penicillium chrysogenum 和 Penicillium rubens。Fleming 最初的青霉素生产菌株，以及上述完成基因组测序的菌株，都被重新鉴定为 Penicillium rubens。Penicillium chrysogenum 能产生黑麦酮酸 D 和 F（secalonic acid D、F）等代谢物，Penicillium rubens 则不产生这些物质。[S2]
+Houbraken 等（2011）分析了主要青霉素生产菌株，结果分属两个物种：Penicillium chrysogenum 与 Penicillium rubens。Fleming 最初的青霉素生产菌株，以及上述完成基因组测序的菌株，都被重新鉴定为 Penicillium rubens。Penicillium chrysogenum 可产生黑麦酮酸 D 和 F（secalonic acid D、F）等代谢物，Penicillium rubens 不产生这些物质。[S2]
 
-Wang 等（2014）测定了工业高产菌株 NCPC10086 的基因组，原文仍称之为 Penicillium chrysogenum。该菌株来自对 Wisconsin54-1255 的诱变育种。与 Wisconsin54-1255 相比，该菌株存在大量突变、插入、缺失和结构变异。NCPC10086 的青霉素合成基因簇有七个拷贝，研究者在其中发现了一个 53.7 kb 的新片段。[S5]
+Wang 等（2014）测定了工业高产菌株 NCPC10086 的基因组，原文仍称其为 Penicillium chrysogenum。该菌株源于对 Wisconsin54-1255 的诱变育种。与 Wisconsin54-1255 相比，该菌株存在大量突变、插入、缺失与结构变异。NCPC10086 的青霉素合成基因簇有七个拷贝，研究者还在其中检出一段 53.7 kb 的新片段。[S5]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1034308`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Penicillium rubens 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 122 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1108849/162425）。
+OneZoom 生命树收录了该物种叶节点（OTT `1034308`），但叶节点不含年代记录。[S4] 此处并非物种起源时间，而是谱系分化估计。TimeTree 给出的 Penicillium rubens 与 Aspergillus nidulans 最近共同祖先中位分化时间为 122 MYA，该次查询未提供区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/1108849/162425）。
 
 ---
 
@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `1034308`），叶节点不带�
 
 丝状真菌，可产生青霉素。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_028828025.1`，记录名为 Penicillium rubens，级别 Contig，总长 30,336,503 bp，该记录没有给出染色体数。[S3] 2008 年发表的 Wisconsin54-1255 基因组大小为 32.19 Mb。[S1] 2014 年研究比较了该菌株与工业高产菌株 NCPC10086。[S5]
+NCBI Datasets 记录的参考基因组编号为 `GCF_028828025.1`，记录名称为 Penicillium rubens，组装级别为 Contig，全长 30,336,503 bp，该记录未给出染色体数。[S3] 2008 年发表的 Wisconsin54-1255 基因组大小为 32.19 Mb。[S1] 2014 年研究比较了该菌株与工业高产菌株 NCPC10086。[S5]
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_028828025.1`，记录名为 Penicillium rubens，级别 Contig，总长 30,336,503 bp，该记录没有给出染色体数。[S3] 2008 年发表的 Wisconsin54-1255 基因组大小为 32.19 Mb。[S1] 2014 年研究比较了该菌株与工业高产菌株 NCPC10086。[S5]
+NCBI Datasets 记录的参考基因组编号为 `GCF_028828025.1`，记录名称为 Penicillium rubens，组装级别为 Contig，全长 30,336,503 bp，该记录未给出染色体数。[S3] 2008 年发表的 Wisconsin54-1255 基因组大小为 32.19 Mb。[S1] 2014 年研究比较了该菌株与工业高产菌株 NCPC10086。[S5]
 
 ### 2. 已阐明的核心分子机制
 
-高产菌株增加青霉素前体合成相关基因的表达。[S1] 工业高产菌株 NCPC10086 中的青霉素合成基因簇发生了扩增。[S5]
+高产菌株提升了青霉素前体合成相关基因的表达。[S1] 工业高产菌株 NCPC10086 中的青霉素合成基因簇发生扩增。[S5]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-青霉素及其中间产物在细胞内的一些转运过程仍需进一步研究。
+青霉素及中间产物在细胞内的部分转运机制，仍需进一步研究。
 
 ### 4. 待核实事项
 

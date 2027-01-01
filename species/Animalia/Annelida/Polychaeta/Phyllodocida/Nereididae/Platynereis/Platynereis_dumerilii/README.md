@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图来自开放获取论文，许可为 CC BY。图下方标有来源和许可，文件原样保存，未作改动。
 
 ![敲除 crz1 对 Platynereis dumerilii 成熟、生长和后部再生的影响](../../../../../../../../figures/verified_20270101_wave14a/PMC6969523.jpg)
 
@@ -37,17 +37,17 @@
 
 ## 自然志 · 月相和进食怎样共同调节生长与成熟
 
-Platynereis dumerilii 属于沙蚕科。胚胎进行螺旋卵裂，发育成能游动的担轮幼虫，随后变态为底栖成虫，在大型藻类上住进自己织成的管子。[S2]
+Platynereis dumerilii 属于沙蚕科。胚胎经螺旋卵裂发育为游动的担轮幼虫，再变态为底栖成虫，在大型藻类上建造管状居所。[S2]
 
-这种动物的性成熟受到代谢状态和月周期的严格调节。Andreatta 等（2020）研究了促性腺激素释放激素（GnRH）超家族的配体和受体。四个 gnrh 样基因中，有三个在脑内特定的神经元群中表达。[S1]
+这种动物的性成熟受到代谢状态和月周期的严格调节。Andreatta 等（2020）研究了促性腺激素释放激素（GnRH）超家族的配体和受体。四个 gnrh 样基因中，三个在脑内特定神经元群表达。[S1]
 
-crz1 在性成熟个体、进食后以及特定月相中表达明显上调。敲除两份 crz1 后，动物成熟延迟、生长减慢、再生减弱。CRZ1 信号还影响碳水化合物代谢相关酶的基因表达。[S1]
+crz1 在性成熟个体、进食后和特定月相中表达升高。敲除两份 crz1 后，个体成熟延迟，生长减慢，再生减弱。CRZ1 信号也影响碳水化合物代谢酶基因的表达。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `305770`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 的最近共同祖先中位分化时间为 410 MYA，区间 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。
+OneZoom 生命树收录该种叶节点（OTT `305770`），节点不含年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 最近共同祖先中位分化时间为 410 MYA，区间为 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。
 
 ---
 
@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `305770`），叶节点不带年
 
 分节的多毛类，经历螺旋卵裂、浮游担轮幼虫和底栖成虫阶段。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_043381215.1`，记录名为 Platynereis dumerilii，级别 Scaffold，总长 1,417,221,938 bp，该记录没有给出染色体数。[S3] 该物种常用于后部生长与再生、神经内分泌以及昼夜和月周期的研究。[S2]
+NCBI Datasets 记录的参考基因组为 `GCA_043381215.1`，名称为 Platynereis dumerilii，组装级别为 Scaffold，总长 1,417,221,938 bp，记录未给出染色体数。[S3] 该种常用于后部生长与再生、神经内分泌以及昼夜和月周期研究。[S2]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_043381215.1`，记录名为 Platynereis dumerilii，级别 Scaffold，总长 1,417,221,938 bp，该记录没有给出染色体数。[S3] 该物种常用于后部生长与再生、神经内分泌以及昼夜和月周期的研究。[S2]
+NCBI Datasets 记录的参考基因组为 `GCA_043381215.1`，名称为 Platynereis dumerilii，组装级别为 Scaffold，总长 1,417,221,938 bp，记录未给出染色体数。[S3] 该种常用于后部生长与再生、神经内分泌以及昼夜和月周期研究。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-CRZ1 将进食和月相相关的变化与能量稳态、生长、性成熟及再生联系起来。[S1]
+CRZ1 将进食和月相相关变化与能量稳态、生长、性成熟和再生关联起来。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-月相信号如何转化为 crz1 表达的变化，仍需进一步研究。
+月相信号如何转化为 crz1 表达变化，仍需进一步研究。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 的最近共同祖先中位分化时间为 410 MYA，区间 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Platynereis dumerilii 与 Riftia pachyptila 最近共同祖先中位分化时间为 410 MYA，区间为 342.4 - 477.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6359/6426）。
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2315901/iucnRedListCategory）。
 
 ---

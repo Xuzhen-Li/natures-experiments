@@ -6,7 +6,7 @@
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
-> Patiria miniata 是一种海星。它的双羽腕幼虫被切成两半后，可以重新长成完整的幼虫。[S1]
+> Patiria miniata 是一种海星。它的双羽腕幼虫被切成两半后，仍能发育成完整的幼虫。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Patiria` |
 | 种 Species | `Patiria miniata` |
 
-> **分类路径**：`Animalia > Echinodermata > Asteroidea > Valvatida > Asterinidae > Patiria > Patiria miniata`（OneZoom 节点 OTT `174354`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Echinodermata / Asteroidea / Valvatida / Asterinidae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Animalia > Echinodermata > Asteroidea > Valvatida > Asterinidae > Patiria > Patiria miniata`（OneZoom 节点 OTT `174354`）。GBIF Backbone 记录的状态为 ACCEPTED，分类路径为 Animalia / Echinodermata / Asteroidea / Valvatida / Asterinidae。本页标题采用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bat_starfish_%28Patiria_miniata%29_NOAA.jpg/960px-Bat_starfish_%28Patiria_miniata%29_NOAA.jpg" alt="Patiria miniata" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张配图来自开放获取论文，许可协议为 CC BY。来源和许可写在图下方，原文件未修改。
 
 ![Patiria miniata 等三种棘皮动物的发育阶段及基因表达](../../../../../../../../figures/verified_20270101_wave14a/PMC6838185.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 海星幼虫怎样从半个身体再生
 
-海星成体能够再生失去的身体部分。Oulhen 等（2016）报道，Patiria miniata 的双羽腕幼虫（bipinnaria）被切成两半后，也能迅速再生为完整幼虫。[S1]
+海星成体能够重新长出失去的身体部位。Oulhen 等（2016）报道，Patiria miniata 的双羽腕幼虫（bipinnaria）被切成两半后，也能很快发育成完整幼虫。[S1]
 
-该研究检测了前、后两半幼虫的转录、翻译和细胞增殖，以及与海星再生有关的蛋白酶 SRAP。切开后，Vasa、dysferlin 以及卵黄蛋白原 1 和 2 等基因的转录本增加。前半部分的变化尤其明显，三个胚层都发生了细胞命运的重新分配。[S1]
+这项研究测量了前后两半幼虫的转录、翻译与细胞增殖，也测量了与海星再生相关的蛋白酶 SRAP。切开后，Vasa、dysferlin 以及卵黄蛋白原 1 和 2 等基因的转录本增加。前半部分的变化尤其明显，三个胚层都发生了细胞命运的重新分配。[S1]
 
-Gildor 等（2019）测定了这种海星不同发育阶段的转录组，并与两种海胆比较。物种间亲缘关系越远，发育基因表达的相似性越低；发育调控基因在原肠胚开始形成时仍保持较高的对应性，符合系统发育沙漏模型。[S2]
+Gildor 等（2019）测定了该海星不同发育阶段的转录组，并与两种海胆作对比。亲缘关系越远，发育基因表达的相似性越低。原肠胚开始形成时，发育调控基因仍保持较高的对应性，这与系统发育沙漏模型一致。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `174354`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。
+OneZoom 生命树收录了该物种的叶节点（OTT `174354`），但叶节点不含年代信息。[S4] 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。
 
 ---
 
 ## 身体构造与关键表型
 
-成体为海星，幼体经过双羽腕幼虫阶段；幼虫可从前后两半再生。[S1][S2]
+成体为海星，幼体经历双羽腕幼虫阶段，前后两半均可再生。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_015706575.1`，记录名为 Patiria miniata，级别 Scaffold，总长 608,344,308 bp，该记录没有给出染色体数。[S3] 2019 年的发育转录组研究将本种与两种海胆进行了比较。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCF_015706575.1`，记录名为 Patiria miniata，组装级别为 Scaffold，总长 608,344,308 bp，未提供染色体数。[S3] 2019 年的发育转录组研究将本种与两种海胆进行了对照。[S2]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_015706575.1`，记录名为 Patiria miniata，级别 Scaffold，总长 608,344,308 bp，该记录没有给出染色体数。[S3] 2019 年的发育转录组研究将本种与两种海胆进行了比较。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCF_015706575.1`，记录名为 Patiria miniata，组装级别为 Scaffold，总长 608,344,308 bp，未提供染色体数。[S3] 2019 年的发育转录组研究将本种与两种海胆进行了对照。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-幼虫切开后，Vasa、dysferlin 和卵黄蛋白原等基因的转录本增加，三个胚层的细胞命运发生变化。[S1]
+幼虫切开后，Vasa、dysferlin 和卵黄蛋白原等基因的转录本增加，三个胚层的细胞命运也发生变化。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-棘皮动物幼虫再生时，各种分子变化中哪些是启动再生所必需的，仍有待确定。
+棘皮动物幼虫再生时，哪些分子变化是启动再生的必要条件，尚无定论。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。
+- 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Patiria miniata 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 515 MYA，区间 464.7 - 566.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/46514/7668）。
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2272172/iucnRedListCategory）。
 
 ---

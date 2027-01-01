@@ -18,7 +18,7 @@
 | 属 Genus | `Carassius` |
 | 种 Species | `Carassius carassius` |
 
-> **分类路径**：`Animalia > Chordata > Actinopterygii > Cypriniformes > Cyprinidae > Carassius > Carassius carassius`（OneZoom 节点 OTT `1010092`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Chordata / [未给出纲] / Cypriniformes / Cyprinidae。中文名「黑鲫」见 Wikidata Q194031。[S5]GBIF 匹配结果没有给出纲级分类；本页纲名采用本库其他硬骨鱼类使用的 Actinopterygii，NCBI Taxonomy 将其列为 Actinopteri。
+> **分类路径**：`Animalia > Chordata > Actinopterygii > Cypriniformes > Cyprinidae > Carassius > Carassius carassius`（OneZoom 节点 OTT `1010092`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Chordata / [未给出纲] / Cypriniformes / Cyprinidae。中文名「黑鲫」见 Wikidata Q194031。[S5]GBIF 匹配结果未给出纲级分类；本页纲名采用本库其他硬骨鱼类使用的 Actinopterygii，NCBI Taxonomy 将其列为 Actinopteri。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9%2C_%D0%B0%D0%B1%D0%BE_%D0%BA%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%B9.jpg/960px-%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9%2C_%D0%B0%D0%B1%D0%BE_%D0%BA%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%B9.jpg" alt="黑鲫 Carassius carassius" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图来自开放获取论文，许可为 CC BY。图下方标有来源和许可，文件原样保存，未作改动。
 
 ![无氧和恢复供氧条件下黑鲫不同组织代谢物的主成分分析](../../../../../../../../figures/verified_20270101_wave14k/PMC8304758.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 氧气不足时，鳃和各器官怎样应对
 
-Sollid 等（2005）指出，生活在正常含氧水中的黑鲫，鳃上没有明显突出的鳃小片。缺氧会使鳃的呼吸面积增加到原来的约 7.5 倍。[S1]
+Sollid 等（2005）指出，正常含氧水中的黑鲫，鳃上没有明显突出的鳃小片。缺氧时，鳃呼吸面积增至原来的约 7.5 倍。[S1]
 
-研究者将黑鲫分别放在 10、15、20 和 25 °C 的水中饲养一个月。温度升高时耗氧量增加；在 25 °C 时，鳃呼吸面积的增加与缺氧时相似。作者认为，这两种变化主要都是对氧气需求的适应。[S1]
+研究者把黑鲫分别养在 10、15、20 和 25 °C 的水中一个月。升温提高耗氧量，25 °C 时鳃呼吸面积增幅与缺氧时相近。作者认为，这两种变化主要都是对氧气需求的适应。[S1]
 
-Dahl 等（2021）测定了脑、心脏、肝脏和血浆中的 100 多种代谢物。无氧期间，所有受检组织都积累了较多琥珀酸。心脏在无氧时仍能维持心输出量，但恢复供氧后，心脏恢复得比脑和肝脏慢。[S2]
+Dahl 等（2021）测定了脑、心脏、肝脏和血浆中的 100 多种代谢物。无氧期间，所有受检组织都积累了较多琥珀酸。心脏在无氧时仍维持心输出量，但恢复供氧后，心脏恢复得比脑和肝脏慢。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1010092`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 的最近共同祖先中位分化时间为 84 MYA，区间 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。[S6]
+OneZoom 生命树收录该种叶节点（OTT `1010092`），节点不含年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 最近共同祖先的中位分化时间为 84 MYA，区间为 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-鳃的呼吸面积可以随环境改变。[S1] 该种血红蛋白对氧的亲和力很高，尤其是在高 pH 和低温条件下。[S1]
+鳃呼吸面积随环境改变。[S1] 该种血红蛋白对氧亲和力高，高 pH 和低温条件下尤其明显。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，记录名为 Carassius carassius，级别 Chromosome，总长 1,684,296,438 bp，记录的染色体数为 50。[S3] NCBI 当前记录的是染色体级别组装；本页引用的两项研究主要涉及鳃的形态变化和无氧代谢。[S1][S2]
+NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，名称为 Carassius carassius，级别为 Chromosome，总长 1,684,296,438 bp，染色体数为 50。[S3] NCBI 当前记录为染色体级别组装；本页引用的两项研究主要涉及鳃形态变化和无氧代谢。[S1][S2]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，记录名为 Carassius carassius，级别 Chromosome，总长 1,684,296,438 bp，记录的染色体数为 50。[S3] NCBI 当前记录的是染色体级别组装；本页引用的两项研究主要涉及鳃的形态变化和无氧代谢。[S1][S2]
+NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，名称为 Carassius carassius，级别为 Chromosome，总长 1,684,296,438 bp，染色体数为 50。[S3] NCBI 当前记录为染色体级别组装；本页引用的两项研究主要涉及鳃形态变化和无氧代谢。[S1][S2]
 
 ### 2. 已阐明的核心分子机制
 
-缺氧和升温都能增大鳃的呼吸面积；无氧及恢复供氧时，不同组织的代谢变化并不相同。[S1][S2]
+缺氧和升温都能增大鳃呼吸面积；无氧及恢复供氧时，各组织代谢变化不同。[S1][S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-无氧和恢复供氧期间，不同组织之间怎样转运代谢物，以及这些转运是否减少氧化损伤，仍需进一步研究。[S2]
+无氧和恢复供氧期间，不同组织间怎样转运代谢物，以及这些转运能否减轻氧化损伤，仍需进一步研究。[S2]
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 的最近共同祖先中位分化时间为 84 MYA，区间 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Carassius carassius 与 Danio rerio 最近共同祖先的中位分化时间为 84 MYA，区间为 60.8 - 107.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/217509/7955）。
 - IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2366645/iucnRedListCategory）。
 
 ---

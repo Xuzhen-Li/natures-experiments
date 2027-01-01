@@ -6,7 +6,7 @@
 **遗传学问题标签**：`基因组巨型化`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 致病疫霉是卵菌，而非真菌。它引起马铃薯晚疫病，是 19 世纪中期爱尔兰马铃薯饥荒的病原体。[S1]
+> 致病疫霉属卵菌，非真菌。该种引发马铃薯晚疫病，为 19 世纪中期爱尔兰马铃薯饥荒的病原体。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Phytophthora` |
 | 种 Species | `Phytophthora infestans` |
 
-> **分类路径**：`Chromista > Oomycota > Peronosporea > Peronosporales > Peronosporaceae > Phytophthora > Phytophthora infestans`（OneZoom 节点 OTT `775725`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Oomycota / Peronosporea / Peronosporales / Peronosporaceae。中文名「致病疫霉」见 Wikidata Q149072。[S5]
+> **分类路径**：`Chromista > Oomycota > Peronosporea > Peronosporales > Peronosporaceae > Phytophthora > Phytophthora infestans`（OneZoom 节点 OTT `775725`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Chromista / Oomycota / Peronosporea / Peronosporales / Peronosporaceae。中文名「致病疫霉」见 Wikidata Q149072。[S5]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Late_blight_on_potato_leaf_2.jpg/960px-Late_blight_on_potato_leaf_2.jpg" alt="致病疫霉 Phytophthora infestans" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![致病疫霉效应因子从吸器进入宿主细胞核](../../../../../../../../figures/verified_20270101_wave13/PMC5601276.jpg)
 
@@ -37,27 +37,27 @@
 
 ## 自然志 · 形态类似真菌的卵菌及其扩展的基因组
 
-致病疫霉（*Phytophthora infestans*）属于卵菌。卵菌形态类似真菌，但与褐藻、硅藻等生物有较近的亲缘关系。该种在 19 世纪中期引发爱尔兰马铃薯饥荒，至今仍会给农业生产造成损失。[S1]
+致病疫霉（*Phytophthora infestans*）属于卵菌。卵菌形态似真菌，但与褐藻、硅藻等亲缘更近。该种在 19 世纪中期引发爱尔兰马铃薯饥荒，至今仍对农业生产造成损失。[S1]
 
-Haas 等（2009）报道的基因组约为 240 Mb，重复 DNA 约占 74%，重复序列的扩增导致了基因组扩张。[S1]
+Haas 等（2009）报道的基因组约 240 Mb，重复 DNA 约占 74%。重复序列扩增导致基因组扩张。[S1]
 
 与另外两种疫霉比较，致病疫霉的一些分泌型效应因子家族发生了快速更替和大规模扩张。这些快速演化的基因位于基因组中变化频繁、发生扩张的区域。作者认为这可能与病原体迅速适应宿主植物有关。[S1]
 
-Wang 等（2017）发现，吸器能够向宿主递送两类效应因子。细胞质效应因子 Pi04314 从吸器转移到宿主细胞核；质外体效应因子 EPIC1 也由吸器分泌。布雷菲德菌素 A 抑制 EPIC1 的分泌，却不影响 Pi04314，说明两者采用不同的分泌途径。[S2]
+Wang 等（2017）发现，吸器可向宿主递送两类效应因子。细胞质效应因子 Pi04314 从吸器转运至宿主细胞核。质外体效应因子 EPIC1 亦由吸器分泌。布雷菲德菌素 A 抑制 EPIC1 分泌，但不影响 Pi04314，表明两者分泌途径不同。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `775725`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Phytophthora infestans 与 Thalassiosira pseudonana 的最近共同祖先中位分化时间为 661 MYA，区间 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]
+OneZoom 生命树收录了该物种叶节点（OTT `775725`），但叶节点不含年代记录。[S4] 此处并非物种起源时间，而是谱系分化估计。TimeTree 给出的 Phytophthora infestans 与 Thalassiosira pseudonana 最近共同祖先中位分化时间为 661 MYA，区间为 506.1 - 815.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4787/35128）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-卵菌，感染期间形成与植物细胞密切接触的吸器。[S1][S2]
+卵菌，侵染时形成与植物细胞紧密接触的吸器。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phytophthora infestans T30-4，级别 Scaffold，总长 228,543,505 bp，该记录没有给出染色体数。[S3] 2009 年报道的基因组约为 240 Mb，重复 DNA 约占 74%。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000142945.1`，记录名称为 Phytophthora infestans T30-4，组装级别为 Scaffold，全长 228,543,505 bp，该记录未给出染色体数。[S3] 2009 年报道的基因组约 240 Mb，重复 DNA 约占 74%。[S1]
 
 ---
 
@@ -84,15 +84,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000142945.1`，记录名为 Phytophthora infestans T30-4，级别 Scaffold，总长 228,543,505 bp，该记录没有给出染色体数。[S3] 2009 年报道的基因组约为 240 Mb，重复 DNA 约占 74%。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000142945.1`，记录名称为 Phytophthora infestans T30-4，组装级别为 Scaffold，全长 228,543,505 bp，该记录未给出染色体数。[S3] 2009 年报道的基因组约 240 Mb，重复 DNA 约占 74%。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-吸器通过不同分泌途径递送细胞质效应因子和质外体效应因子。[S2]
+吸器经不同分泌途径递送细胞质效应因子与质外体效应因子。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-重复序列区域是否直接促进效应因子基因的产生和变化，以及这类变化如何使病原体克服宿主抗性，仍需进一步检验。
+重复序列区段是否直接促进效应因子基因产生与变异，以及此类变异如何使病原体克服宿主抗性，仍需进一步检验。
 
 ### 4. 待核实事项
 

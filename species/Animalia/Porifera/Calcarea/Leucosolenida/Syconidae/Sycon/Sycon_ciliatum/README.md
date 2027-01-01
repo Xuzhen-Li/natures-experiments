@@ -6,7 +6,7 @@
 **遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[多细胞个体怎样形成，合作怎样维持](../../../../../../../questions.md#multicellularity)
 
-> Sycon ciliatum 是一种钙质海绵，研究者用它比较海绵与其他动物的发育，并研究碳酸钙骨针的形成。[S1][S2]
+> Sycon ciliatum 是一种钙质海绵。研究者用它比较海绵与其他动物的发育，也用它研究碳酸钙骨针的形成。[S1][S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Sycon` |
 | 种 Species | `Sycon ciliatum` |
 
-> **分类路径**：`Animalia > Porifera > Calcarea > Leucosolenida > Syconidae > Sycon > Sycon ciliatum`（OneZoom 节点 OTT `684951`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Porifera / Calcarea / Leucosolenida / Syconidae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Animalia > Porifera > Calcarea > Leucosolenida > Syconidae > Sycon > Sycon ciliatum`（OneZoom 节点 OTT `684951`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Animalia / Porifera / Calcarea / Leucosolenida / Syconidae。本页标题使用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Sycon_ciliatum_27364996.jpg/960px-Sycon_ciliatum_27364996.jpg" alt="Sycon ciliatum" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这组配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未作改动。
 
 ![两种碳酸酐酶在 Sycon ciliatum 骨针形成中可能起的作用](../../../../../../../../figures/verified_20270101_wave14k/PMC4265532.jpg)
 
@@ -39,23 +39,23 @@
 
 Leininger 等（2014）检测了该种的多种发育调控基因。许多 Wnt 和 Tgfβ 基因在成体顶端和幼虫后端表达较高，或只在这些部位表达。[S1]
 
-β-catenin、Brachyury 和 Gata 等基因在领细胞组织的形成和维持过程中表达。领细胞组织是海绵用于摄食的上皮。作者认为，这些结果与海绵和刺胞动物身体构型同源的观点相符。[S1]
+β-catenin、Brachyury 和 Gata 等基因在领细胞组织的形成和维持过程中表达。领细胞组织是海绵用于摄食的上皮。作者认为，这些结果与海绵和刺胞动物身体构型同源的观点一致。[S1]
 
-海绵动物中，只有钙质海绵能形成方解石骨针。Voigt 等（2014）研究了 Sycon ciliatum 和 Leucosolenia complicata，发现碳酸酐酶家族中有两种酶对骨针的生物矿化很重要。[S2]
+在海绵动物中，只有钙质海绵能形成方解石骨针。Voigt 等（2014）研究了 Sycon ciliatum 和 Leucosolenia complicata，发现碳酸酐酶家族中有两种酶对骨针的生物矿化很重要。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `684951`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 的最近共同祖先中位分化时间为 699 MYA，区间 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。[S5]
+OneZoom 生命树收录了该物种的叶节点（OTT `684951`），但叶节点不含年代信息。[S4] 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 最近共同祖先的中位分化时间为 699 MYA，区间为 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-成体依靠领细胞组织摄食。[S1] 骨针是成骨针细胞在细胞外形成的碳酸钙结构，其形成涉及碳酸酐酶。[S2]
+成体依靠领细胞组织摄食。[S1] 骨针是成骨针细胞在细胞外形成的碳酸钙结构，形成过程涉及碳酸酐酶。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_964019385.1`，记录名为 Sycon ciliatum，级别 Chromosome，总长 539,574,681 bp，记录的染色体数为 13。[S3] 2014 年的研究利用该种研究碳酸酐酶的多样性，系统分析表明这个基因家族经历过多次基因重复和丢失。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCF_964019385.1`，记录名为 Sycon ciliatum，级别为 Chromosome，总长 539,574,681 bp，染色体数为 13。[S3] 2014 年的研究用该种分析碳酸酐酶的多样性，系统分析表明这个基因家族经历过多次基因重复和丢失。[S2]
 
 ---
 
@@ -82,20 +82,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_964019385.1`，记录名为 Sycon ciliatum，级别 Chromosome，总长 539,574,681 bp，记录的染色体数为 13。[S3] 2014 年的研究利用该种研究碳酸酐酶的多样性，系统分析表明这个基因家族经历过多次基因重复和丢失。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCF_964019385.1`，记录名为 Sycon ciliatum，级别为 Chromosome，总长 539,574,681 bp，染色体数为 13。[S3] 2014 年的研究用该种分析碳酸酐酶的多样性，系统分析表明这个基因家族经历过多次基因重复和丢失。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-该种不同身体部位和发育阶段的基因表达已经得到比较，两种与骨针形成有关的碳酸酐酶也已确定。[S1][S2]
+研究者已经比较了该种不同身体部位和发育阶段的基因表达，也确定了两种与骨针形成相关的碳酸酐酶。[S1][S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-两种碳酸酐酶在骨针形成过程中具体怎样配合，以及这些基因怎样参与形成现有身体轴线，仍需进一步研究。
+这两种碳酸酐酶在骨针形成中如何配合，以及相关基因怎样参与形成现有身体轴线，仍需进一步研究。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 的最近共同祖先中位分化时间为 699 MYA，区间 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。
-- IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2237814/iucnRedListCategory）。
+- 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Sycon ciliatum 与 Amphimedon queenslandica 最近共同祖先的中位分化时间为 699 MYA，区间为 638.7 - 759.7 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/27933/400682）。
+- IUCN 类别为 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2237814/iucnRedListCategory）。
 
 ---
 

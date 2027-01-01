@@ -6,7 +6,7 @@
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
-> 海七鳃鳗既没有真正的脾脏，也缺乏 `RAG`/`Ig`/`TCR`/`MHC` 成套受体，却凭借肠道盲道（typhlosole，前脾造血组织）、鳃尖类胸腺（thymoid）以及 `VLRA`/`VLRB`/`VLRC` 三条受体谱系，平行演化出与人类同构的 B 样细胞及两类 T 样淋巴细胞分工。
+> 海七鳃鳗没有真正的脾脏，也缺少成套的 `RAG`/`Ig`/`TCR`/`MHC` 受体。它依靠肠道盲道（typhlosole，前脾造血组织）、鳃尖类胸腺（thymoid）和 `VLRA`/`VLRB`/`VLRC` 三条受体谱系，平行演化出了与人类同构的 B 样细胞和两类 T 样淋巴细胞分工。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -19,7 +19,7 @@
 | 种 Species | `Petromyzon marinus` |
 
 > **分类路径**：`Animalia > Chordata > Petromyzonti > Petromyzontiformes > Petromyzontidae > Petromyzon > Petromyzon marinus`（本地生命树叶节点 OTT `227494`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `8236498`）使用的纲名为 `Petromyzonti`（classKey `11881065`），而 NCBI 对应的纲名为 `Hyperoartia`（TaxID `117569`）；`Petromyzontida`、`Cephalaspidomorphi` 与 `Hyperoartia` 在 GBIF Backbone `match` 中均返回 `NONE`。本地 OneZoom 未收录 `Petromyzonti`、`Petromyzontida`、`Cephalaspidomorphi`、`Hyperoartia` 以及 `Petromyzontidae` 节点，可挂靠的具名上级为七鳃鳗目 `Petromyzontiformes`（OTT `1067466`，age `150.0`）和圆口类 `CYCLOSTOMATA`（OTT `5424564`，age `482.0`）。
+> **分类阶元说明**：GBIF Backbone（usageKey `8236498`）采用的纲名是 `Petromyzonti`（classKey `11881065`），NCBI 对应的纲名是 `Hyperoartia`（TaxID `117569`）。在 GBIF Backbone `match` 中，`Petromyzontida`、`Cephalaspidomorphi` 和 `Hyperoartia` 均返回 `NONE`。本地 OneZoom 未收录 `Petromyzonti`、`Petromyzontida`、`Cephalaspidomorphi`、`Hyperoartia` 和 `Petromyzontidae` 节点，可以挂靠的具名上级为七鳃鳗目 `Petromyzontiformes`（OTT `1067466`，age `150.0`）和圆口类 `CYCLOSTOMATA`（OTT `5424564`，age `482.0`）。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg/960px-Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg" alt="海七鳃鳗 Petromyzon marinus 水族箱活体吸附玻璃" width="100%" />
@@ -38,21 +38,21 @@ VLRB 抗体的结构组成。Zia A, et al. (2024). High throughput long-read seq
 
 ## 自然志 · 没有脾脏和抗体基因，却做出了 B 细胞和两类 T 细胞
 
-海七鳃鳗是现存的无颌脊椎动物，没有上下颌，口部特化为吸盘状圆盘，成体常吸附在其他鱼类体表营寄生生活。从免疫解剖结构看，它同样停留在真正脾脏分化出现之前的阶段：幼体肠道中贯穿着一条称为盲道（typhlosole）的造血组织，其中分布着粒细胞、具长伪足的巨噬细胞、淋巴细胞样细胞以及浆细胞样细胞，后肾也共同参与淋巴造血活动。尽管学界并不将盲鳗的肠道造血巢直接视作原始脾，七鳃鳗的这条盲道却常被作为前脾造血组织用于比较对照。[S4][S11]
+海七鳃鳗是现存的无颌脊椎动物。它没有上下颌，口部特化为吸盘状圆盘，成体常吸附在其他鱼类体表寄生。从免疫结构来看，它还没有分化出真正的脾脏。幼体肠道内贯穿一条称为盲道（typhlosole）的造血组织，里面分布着粒细胞、长有长伪足的巨噬细胞、淋巴细胞样细胞和浆细胞样细胞，后肾也共同参与淋巴造血。学界不把盲鳗的肠道造血巢直接视为原始脾，但常把七鳃鳗的盲道当作前脾造血组织来作对照。[S4][S11]
 
-更具演化意义的是其免疫受体的构造。有颌脊椎动物依靠 `RAG` 重排免疫球蛋白与 T 细胞受体，并由 MHC 分子负责抗原呈递；海七鳃鳗则另辟蹊径，以亮氨酸丰富重复序列（LRR）拼装出可变淋巴细胞受体（VLR）。[S2] 后续研究将这套体系明确划分为三条谱系：表达 `VLRB` 的 B 样细胞主要在盲道和肾脏中发育，而表达 `VLRA` 与 `VLRC` 的两类 T 样细胞，则在幼体鳃丝尖端及邻近次级鳃瓣中的类胸腺（thymoid）内完成受体装配与库多样化。[S1][S3][S9] 在类胸腺微环境中，有颌类胸腺标志基因 `FOXN1` 的直系同源物与 `CDA1`、`VLRA` 呈现共表达特征。[S1]
+它的免疫受体构造也不同于有颌类。有颌脊椎动物依靠 `RAG` 重排免疫球蛋白和 T 细胞受体，并由 MHC 分子呈递抗原；海七鳃鳗则用亮氨酸丰富重复序列（LRR）拼装出可变淋巴细胞受体（VLR）。[S2] 后续研究把这套体系分为三条谱系：表达 `VLRB` 的 B 样细胞主要在盲道和肾脏中发育；表达 `VLRA` 和 `VLRC` 的两类 T 样细胞，则在幼体鳃丝尖端及邻近次级鳃瓣的类胸腺（thymoid）中完成受体装配和库多样化。[S1][S3][S9] 在类胸腺微环境中，有颌类胸腺标志基因 `FOXN1` 的直系同源物会与 `CDA1`、`VLRA` 共表达。[S1]
 
-进一步分析显示，`VLRA` 与 `VLRC` 阳性淋巴细胞会表达对应于有颌类 γδ 和 αβ T 细胞分化基因的直系同源物，且这两种受体仅以膜结合蛋白形式定位于细胞表面，行为模式更接近 T 细胞受体而非分泌型抗体。[S3] 部分七鳃鳗 `VLRA` 甚至能够直接结合未经加工的天然抗原，无需依赖抗原加工或 MHC 类呈递分子。[S9] 在先天免疫环节，海七鳃鳗的单个吞噬细胞同样能够内化酵母聚糖和凋亡细胞，并分别启动截然不同的促炎反应或稳态应答。[S10]
+`VLRA` 和 `VLRC` 阳性淋巴细胞会表达有颌类 γδ 和 αβ T 细胞分化基因的直系同源物；这两种受体只以膜结合蛋白形式位于细胞表面，行为上更接近 T 细胞受体，而不是分泌型抗体。[S3] 部分七鳃鳗 `VLRA` 还能直接结合未经加工的天然抗原，不需要抗原加工，也不依赖 MHC 类呈递分子。[S9] 在先天免疫中，海七鳃鳗的单个吞噬细胞同样可以内化酵母聚糖和凋亡细胞，并分别启动不同的促炎反应或稳态应答。[S10]
 
-梳理文献时仍需留意不同七鳃鳗物种的界限。2011 年 *Nature* 类胸腺论文与 2004 年 *Nature* VLR 首报论文的题名及摘要均仅写作 lamprey 或 sea lamprey，并未出现 *Petromyzon marinus* 这一拉丁双名，正文所用的确切物种名称仍 `[待确认]`。[S1][S2] 此外，2024 年发表于 *Nature Communications* 的单细胞转录组研究取材于同科的东北七鳃鳗 *Lampetra morii*，且摘要未报道经典 cDC 或 FDC，因此不能将其结果直接视作海七鳃鳗的证据。海七鳃鳗体内是否存在经典树突状细胞或滤泡树突状细胞，目前依然 `[待确认]`。[S8]
+查阅文献时，需要区分不同的七鳃鳗物种。2011 年 *Nature* 类胸腺论文和 2004 年 *Nature* 的 VLR 首发论文，标题和摘要都只写了 lamprey 或 sea lamprey，没有出现 *Petromyzon marinus* 这一拉丁双名，正文所用的确切物种名仍 `[待确认]`。[S1][S2] 另外，2024 年发表于 *Nature Communications* 的单细胞转录组研究用的是同科的东北七鳃鳗 *Lampetra morii*，摘要也没有报道经典 cDC 或 FDC，不能把它的结果直接视作海七鳃鳗的证据。海七鳃鳗体内是否存在经典树突状细胞或滤泡树突状细胞，目前依然 `[待确认]`。[S8]
 
 ---
 
 ## 演化时间坐标
 
-本种在地质年表上的锚定时代涵盖 `奥陶纪（Ordovician）`、`侏罗纪（Jurassic）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Petromyzon marinus*（OTT `227494`）本身没有年代标注；向上追溯，七鳃鳗目 `Petromyzontiformes`（OTT `1067466`）节点年代为 `150.0 Ma`（侏罗纪），圆口类 `CYCLOSTOMATA`（OTT `5424564`）为 `482.0 Ma`（奥陶纪），脊椎动物亚门 `Vertebrata`（OTT `801601`）则为 `525.0 Ma`。
+在地质年表上，海七鳃鳗对应的时代包括 `奥陶纪（Ordovician）`、`侏罗纪（Jurassic）` 和 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Petromyzon marinus*（OTT `227494`）本身没有年代标注。往上追溯，七鳃鳗目 `Petromyzontiformes`（OTT `1067466`）的节点年代为 `150.0 Ma`（侏罗纪），圆口类 `CYCLOSTOMATA`（OTT `5424564`）为 `482.0 Ma`（奥陶纪），脊椎动物亚门 `Vertebrata`（OTT `801601`）为 `525.0 Ma`。
 
-就物种层面而言，海七鳃鳗自身的确切起源时间仍 `[待确认]`。类似 `Ginglymostomatidae` 节点的年龄占位问题并不适用于本种，因此本档案直接采用目级节点的 `150.0 Ma` 与圆口类节点的 `482.0 Ma` 作为近似时间坐标。
+海七鳃鳗这一物种的确切起源时间仍 `[待确认]`。它不存在类似 `Ginglymostomatidae` 节点的年龄占位问题，这里直接采用目级节点的 `150.0 Ma` 和圆口类节点的 `482.0 Ma` 作为近似时间坐标。
 
 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Petromyzon marinus 与 Lampetra fluviatilis 的最近共同祖先中位分化时间为 16.0 MYA，区间 9.1 - 22.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7757/7748）。[S14]
 
@@ -60,9 +60,9 @@ VLRB 抗体的结构组成。Zia A, et al. (2024). High throughput long-read seq
 
 ## 身体构造与关键表型
 
-海七鳃鳗不具备真正意义上的脾脏，幼体阶段主要由肠道盲道（typhlosole）与后肾（opisthonephros）承担淋巴造血功能，这两处淋巴造血组织随生活史演变的超微结构均已有详细描述。[S4] 在鳃区，七鳃鳗幼体鳃丝尖端及邻近次级鳃瓣内分布着离散的胸腺样淋巴上皮结构，称为类胸腺（thymoid）。[S1] 伴随组织分区，其适应性免疫细胞呈现出清晰的谱系分工：B 样细胞在造血盲道和肾脏中发育，两类 T 样细胞则在 thymoid 中发育成熟。[S9]
+海七鳃鳗没有真正的脾脏，幼体阶段主要由肠道盲道（typhlosole）和后肾（opisthonephros）承担淋巴造血，这两处组织随生活史变化的超微结构已有详细描述。[S4] 幼体鳃丝尖端及邻近次级鳃瓣内，分布着离散的胸腺样淋巴上皮结构，称为类胸腺（thymoid）。[S1] 适应性免疫细胞的分工也与组织分区对应：B 样细胞在造血盲道和肾脏中发育，两类 T 样细胞则在 thymoid 中成熟。[S9]
 
-在分子与细胞功能层面，其平行演化出的 `VLRA`/`VLRB`/`VLRC` 受体由高度多样的亮氨酸丰富重复序列夹在氨基端与羧基端 LRR 之间构成。[S2] 先天免疫反应同样高度保守，海七鳃鳗的单个吞噬细胞已能像硬骨鱼和小鼠的吞噬细胞那样，视刺激类型作出差异化的促炎或稳态应答。[S10] 基因组资源方面，本种已发布染色体级参考组装 `GCF_048934315.1`，包含 84 条染色体，总长 `1,808,332,251 bp`。[S12]
+海七鳃鳗平行演化出的 `VLRA`/`VLRB`/`VLRC` 受体，在结构上由高度多样的亮氨酸丰富重复序列夹在氨基端和羧基端 LRR 之间构成。[S2] 它的先天免疫反应同样高度保守，单个吞噬细胞能像硬骨鱼和小鼠的吞噬细胞一样，根据刺激类型作出不同的促炎或稳态应答。[S10] 本种已发布染色体级参考基因组组装 `GCF_048934315.1`，包含 84 条染色体，总长 `1,808,332,251 bp`。[S12]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Petromyzon_marinus.002_-_Aquarium_Finisterrae.JPG/960px-Petromyzon_marinus.002_-_Aquarium_Finisterrae.JPG" alt="海七鳃鳗 Petromyzon marinus 口盘正面特写" width="100%" />
@@ -103,28 +103,28 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-海七鳃鳗已建成染色体级参考基因组。当前 RefSeq 参考组装为 `GCF_048934315.1`（配对版本 `GCA_048934315.1`，组装名称 `UKy_Petmar_22M1.pri1.0`），达到 `Chromosome` 级水平，由 University of Kentucky 提交，发布日期为 `2025-03-25`，隶属 BioProject `PRJNA1226267`。该组装总长 `1,808,332,251 bp`，含 `84` 条染色体，Scaffold N50 为 `13,495,987`，Contig N50 为 `4,594,409`；配套的 RefSeq 注释版本 `GCF_048934315.1-RS_2025_08`（发布于 `2025-08-04`）共注释 `45433` 个基因，其中编码蛋白基因（protein coding）为 `22381` 个。[S12]
+海七鳃鳗已有染色体级参考基因组。当前 RefSeq 参考组装为 `GCF_048934315.1`（配对版本 `GCA_048934315.1`，组装名称 `UKy_Petmar_22M1.pri1.0`），达到 `Chromosome` 级水平，由 University of Kentucky 提交，发布日期为 `2025-03-25`，属于 BioProject `PRJNA1226267`。该组装总长 `1,808,332,251 bp`，含 `84` 条染色体，Scaffold N50 为 `13,495,987`，Contig N50 为 `4,594,409`。配套的 RefSeq 注释版本 `GCF_048934315.1-RS_2025_08`（发布于 `2025-08-04`）共注释 `45433` 个基因，其中编码蛋白基因（protein coding）有 `22381` 个。[S12]
 
-实验可及性方面，本种评定为 `medium`。幼体在 VLR 与造血组织研究中被广泛采用，长读长测序技术也已应用于评估循环淋巴细胞的 `VLRB` 受体库；不过成体属于寄生性溯河鱼类，人工饲养难度大且世代周期较长。本种 IUCN 濒危等级为无危（`LC`）。
+实验可及性评定为 `medium`。幼体广泛用于 VLR 和造血组织研究，长读长测序也已用于评估循环淋巴细胞的 `VLRB` 受体库。但成体是寄生性溯河鱼类，人工饲养难度大，世代周期较长。本种的 IUCN 濒危等级为无危（`LC`）。
 
 ### 2. 已阐明的核心分子机制
 
-七鳃鳗适应性免疫的核心框架主要由三项标志性研究确立。2004 年发表于 *Nature* 的论文率先在七鳃鳗中鉴定出由高度多样 LRR 构成的新型可变淋巴细胞受体（VLR），阐明了独立于免疫球蛋白之外的体细胞多样化路径；该文题名写作 sea lamprey，摘要未列拉丁双名，正文所用的具体物种名仍 `[待确认]`。[S2] 2011 年 *Nature* 论文进而在幼体鳃篮内发现了离散的胸腺样淋巴上皮结构 thymoid，并证明唯有在 thymoid 中，`FOXN1` 直系同源物才会与 `CDA1` 和 `VLRA` 共表达；该文题名与摘要同样未写明 *Petromyzon marinus*，全文物种名仍 `[待确认]`。[S1] 2013 年 *Nature* 论文又鉴定出第三条淋巴细胞谱系 `VLRC`，证实 `VLRC(+)` 与 `VLRA(+)` 淋巴细胞均在 thymoid 鳃区完成基因装配与受体库多样化，且受体仅以细胞表面蛋白形式存在；根据 PMC 方法部分记载，该研究明确采用了 *Petromyzon marinus* 与 *Lampetra planeri* 幼体。[S3]
+七鳃鳗适应性免疫的核心框架主要由三项关键研究确立。2004 年发表于 *Nature* 的论文首次在七鳃鳗中鉴定出由高度多样 LRR 构成的新型可变淋巴细胞受体（VLR），说明了独立于免疫球蛋白之外的体细胞多样化路径；该文标题写作 sea lamprey，摘要未列拉丁双名，正文所用的具体物种名仍 `[待确认]`。[S2] 2011 年 *Nature* 论文在幼体鳃篮内发现了离散的胸腺样淋巴上皮结构 thymoid，并证明只有在 thymoid 中，`FOXN1` 直系同源物才会与 `CDA1` 和 `VLRA` 共表达；该文标题和摘要同样未写明 *Petromyzon marinus*，全文物种名仍 `[待确认]`。[S1] 2013 年 *Nature* 论文又鉴定出第三条淋巴细胞谱系 `VLRC`，证实 `VLRC(+)` 和 `VLRA(+)` 淋巴细胞都在 thymoid 鳃区完成基因装配和受体库多样化，且受体只以细胞表面蛋白的形式存在；根据 PMC 方法部分记载，该研究明确使用了 *Petromyzon marinus* 和 *Lampetra planeri* 幼体。[S3]
 
-在器官分区与组织学层面上，综述与形态学工作补齐了这一体系的空间定位：B 样细胞主要在造血盲道和肾脏内发育，T 样细胞则在 thymoid 中分化；[S9] 针对 *Petromyzon marinus* 幼体的经典电镜研究，也已沿着生活史系统刻画了 typhlosole 与 opisthonephros 淋巴造血组织的超微结构。[S4]
+综述和形态学研究明确了这些细胞在器官中的分布：B 样细胞主要在造血盲道和肾脏中发育，T 样细胞则在 thymoid 中分化。[S9] 对 *Petromyzon marinus* 幼体的经典电镜研究，也按生活史阶段系统描述了 typhlosole 和 opisthonephros 淋巴造血组织的超微结构。[S4]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-海七鳃鳗的盲道或鳃区是否存在专职 DC 样 APC，目前仍缺乏直接证据 `[推测]`。近年发表的七鳃鳗单细胞文献虽然支持 VLR 淋巴细胞谱系与吞噬细胞的存在，但尚未检出经典 cDC 或 FDC；更何况 2024 年这项单细胞研究的材料是 *Lampetra morii*，其结论不能直接外推到海七鳃鳗。
+海七鳃鳗的盲道或鳃区中是否存在专职 DC 样 APC，目前还缺少直接证据 `[推测]`。近年发表的七鳃鳗单细胞文献支持 VLR 淋巴细胞谱系和吞噬细胞的存在，但尚未检出经典 cDC 或 FDC。此外，2024 年这项单细胞研究的材料是 *Lampetra morii*，其结论不能直接外推到海七鳃鳗。
 
-另一个核心疑问在于，缺乏 MHC 分子的条件下，`VLRA`/`VLRC` 两类 T 样细胞究竟如何完成抗原识别与胸腺样选择 `[推测]`。鉴于部分七鳃鳗 `VLRA` 能够直接识别未加工抗原，若将其与护士鲨体内 MHC-II 阳性的树突状细胞网络加以对照，便有望检验无颌类是否演化出了一套不依赖 MHC 的独立选择微环境。
+另一个问题是，在缺少 MHC 分子的条件下，`VLRA`/`VLRC` 两类 T 样细胞怎样完成抗原识别和胸腺样选择 `[推测]`。部分七鳃鳗 `VLRA` 可以直接识别未加工抗原。如果把它与护士鲨体内的 MHC-II 阳性树突状细胞网络作对照，就有望检验无颌类是否演化出了一套不依赖 MHC 的独立选择微环境。
 
 ### 4. 待核实事项
 
 - Pancer 等（2004）的题目是海七鳃鳗（sea lamprey）可变淋巴细胞受体的体细胞多样化，题目指向海七鳃鳗，摘要本身没有写出双名。Bajoghli 等（2011）摘要写的是七鳃鳗幼体，没有写出 Petromyzon marinus。Hirano 等（2013）的方法部分写明材料是 Petromyzon marinus 和 Lampetra planeri。来源：Pancer et al. 2004, doi:10.1038/nature02740；Bajoghli et al. 2011, doi:10.1038/nature09655；Hirano et al. 2013, doi:10.1038/nature12467。
 - 本页引用的海七鳃鳗文献讨论 VLR、thymoid 和吞噬细胞，没有报道经典 cDC 或 FDC。Huang 等（2024）的单细胞材料是 Lampetra morii，不是海七鳃鳗，摘要也没有报道经典 DC。来源：本页来源表；Huang et al. 2024, doi:10.1038/s41467-024-51763-2。
-- AnAge 记录的最大寿命为 9 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Petromyzon_marinus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
-- 2024 年 *Nat Commun* 单细胞研究的实验物种为 *Lampetra morii*（本地 OneZoom 叶节点未命中），其结果不得直接归为 *P. marinus* 的事实。
+- AnAge 记录的最大寿命为 9 年（样本来源：wild；数据质量：acceptable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Petromyzon_marinus）。AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
+- 2024 年 *Nat Commun* 单细胞研究的实验物种是 *Lampetra morii*（本地 OneZoom 叶节点未命中），其结果不能直接归为 *P. marinus* 的事实。
 
 ---
 

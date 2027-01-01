@@ -6,7 +6,7 @@
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
-> 仿刺参是海参。2026 年的研究写道，干扰 AjTEAD1 会抑制肠道再生，并减弱细胞增殖。[S1]
+> 仿刺参是海参。2026 年的研究指出，干扰 AjTEAD1 会抑制肠道再生，减弱细胞增殖。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方，文件原样保存，未修改。
 
 ![干扰 AjTEAD1 后的肠道再生](../../../../../../../../figures/verified_20270101_wave7/OA51_apostichopus_regeneration.jpg)
 
@@ -39,25 +39,25 @@
 
 仿刺参（*Apostichopus japonicus*）是海参。Sun 等（2023）写道，海参是形态多样、在生态上重要的棘皮动物支系，仿刺参是经济价值最高的海参种类。[S2]
 
-Zeng 等（2026）研究了仿刺参肠道再生。作者写道，TEA 结构域转录因子是哺乳动物组织发育和再生的关键调节因子，但它们在水生无脊椎动物再生中的作用仍不清楚。该研究克隆了仿刺参中推定的 TEAD1 同源基因 AjTEAD1。[S1]
+Zeng 等（2026）研究了仿刺参肠道再生。作者写道，TEA 结构域转录因子是哺乳动物组织发育和再生的关键调节因子，但它们在水生无脊椎动物再生中的作用仍不清楚。这项研究克隆了仿刺参中推定的 TEAD1 同源基因 AjTEAD1。[S1]
 
-功能分析表明，AjTEAD1 对肠道再生是必需的。再生过程中 AjTEAD1 表达显著上调。干扰 AjTEAD1 会抑制肠道再生，并减弱细胞增殖。细胞周期基因 AjCyclin E 的表达模式与 AjTEAD1 一致，在 AjTEAD1 敲低后下调。[S1]
+功能分析表明，AjTEAD1 对肠道再生是必需的。再生期间 AjTEAD1 表达明显升高。干扰 AjTEAD1 会抑制肠道再生，减弱细胞增殖。细胞周期基因 AjCyclin E 的表达变化与 AjTEAD1 一致，在 AjTEAD1 敲低后下降。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `721060`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `721060`），叶节点不含年代，物种本身的精确起源年代标 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]
+这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，本次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-海参。肠道再生过程中，AjTEAD1 表达上调；干扰该基因会抑制肠道再生。[S1]
+这种动物是海参。肠道再生时 AjTEAD1 表达升高，干扰该基因会抑制肠道再生。[S1]
 
-Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装锚定到 23 条染色体，注释 19,828 个基因。[S2] NCBI Datasets 参考记录为 `GCF_037975245.1`，级别 Chromosome，总长 671,643,915 bp，23 条染色体。
+Sun 等（2023）报道染色体水平组装跨度为 671.60 Mb，99.9% 的组装锚定到 23 条染色体，注释出 19,828 个基因。[S2] NCBI Datasets 参考记录为 `GCF_037975245.1`，级别为 Chromosome，总长 671,643,915 bp，共 23 条染色体。
 
 ---
 
@@ -84,21 +84,21 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-Sun 等（2023）报道染色体水平组装跨度 671.60 Mb，99.9% 的组装锚定到 23 条染色体，注释 19,828 个基因。[S2] NCBI Datasets 参考记录为 `GCF_037975245.1`，级别 Chromosome，总长 671,643,915 bp，23 条染色体。
+Sun 等（2023）报道染色体水平组装跨度为 671.60 Mb，99.9% 的组装锚定到 23 条染色体，注释出 19,828 个基因。[S2] NCBI Datasets 参考记录为 `GCF_037975245.1`，级别为 Chromosome，总长 671,643,915 bp，共 23 条染色体。
 
 ### 2. 已阐明的核心分子机制
 
-干扰 AjTEAD1 会抑制仿刺参肠道再生，并减弱细胞增殖。AjCyclin E 在 AjTEAD1 敲低后下调。
+干扰 AjTEAD1 会抑制仿刺参肠道再生，减弱细胞增殖。AjCyclin E 在 AjTEAD1 敲低后下降。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 肠道再生中还有哪些细胞来源和信号通路参与，本页引用的文献没有收束。
+[推测] 肠道再生中还有哪些细胞来源和信号通路参与，本页引用的文献尚未给出定论。
 
 ### 4. 待核实事项
 
 - 中文名「仿刺参」见中文维基百科「仿刺参」条目，该条目标题即此名，并给出学名 Apostichopus japonicus：https://zh.wikipedia.org/wiki/仿刺参 。
-- 主图文件题名是 Dalian sea cucumber，种级对应依据 Commons 分类 Category:Apostichopus japonicus。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]
+- 主图文件题名为 Dalian sea cucumber，种级归属依据 Commons 分类 Category:Apostichopus japonicus。
+- 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Apostichopus japonicus 与 Apostichopus parvimensis 的最近共同祖先中位分化时间为 107 MYA，本次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/307972/1902835）。[S5]
 
 ---
 

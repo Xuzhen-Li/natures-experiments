@@ -6,7 +6,7 @@
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
-> 骆驼科动物既能合成经典的带轻链四聚体 IgG，也能分泌完全不含轻链的重链同源二聚体 IgG。这种无轻链的重链抗体最早发现于单峰驼血清，而羊驼的基因组图谱进一步证实，同一条 IgH 座位即可产出这两类抗体，其 V 区同时编码 `VHH` 与 `VH` 基因。羊驼的单域 `VHH` 与护士鲨的 `NAR`/`IgNAR` 可变区都不与轻链配对，Roux 等人在 1998 年将这一跨类群的共享特征归因于分子水平的趋同演化。
+> 骆驼科动物既能合成经典的带轻链四聚体 IgG，也能分泌完全不含轻链的重链同源二聚体 IgG。这类无轻链的重链抗体最早发现于单峰驼血清。羊驼的基因组图谱证实，同一条 IgH 座位就能产生这两类抗体，V 区同时编码 `VHH` 和 `VH` 基因。羊驼的单域 `VHH` 与护士鲨的 `NAR`/`IgNAR` 可变区都不与轻链配对，Roux 等人在 1998 年将这一跨类群共享的特征解释为分子水平的趋同演化。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -19,7 +19,7 @@
 | 种 Species | `Vicugna pacos` |
 
 > **分类路径**：`Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Vicugna > Vicugna pacos`（本地生命树叶节点 OTT `906301`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `7515593`）采用接受名 `Vicugna pacos (Linnaeus, 1758)`，完整七级分类为 `Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Vicugna > Vicugna pacos`。旧学名 *Lama pacos* 的 usageKey 为 `5220189`，状态标为 `SYNONYM`，指向 `acceptedUsageKey=7515593`；Achour 等 2008 年论文的摘要仍沿用了 *Lama pacos*。在 NCBI 中，该物种的 TaxID 为 `30538`，分类谱系包含 `Artiodactyla; Tylopoda; Camelidae; Vicugna`。本地 OneZoom 叶节点为 `Vicugna pacos`（leaf `886123`），对应的 `iucn` 表中暂无 OTT `906301` 的记录；家养羊驼通常不纳入 IUCN 单独评估，此次缺录是否源于此仍为 `[待确认]`。各上级节点的定年信息分别为：属 `Vicugna`（OTT `906305`，age `8.551263`）、科 `Camelidae`（OTT `510775`，age `18.09879`）、纲 `Mammalia`（OTT `244265`，age `180.0`）。本地库中并未设立名为 `Artiodactyla` 的节点，最邻近的具名目级节点是 `Cetartiodactyla`（OTT `622916`，age `54.628458`）。此外，叶节点 leaf id `886123` 与 `Cetartiodactyla` 的 node id 恰好同为 `886123`，但二者分属 `leaf` 与 `node` 两张数据表，对应的 OTT 并不相同。
+> **分类阶元说明**：GBIF Backbone（usageKey `7515593`）采用接受名 `Vicugna pacos (Linnaeus, 1758)`，完整七级分类为 `Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Vicugna > Vicugna pacos`。旧学名 *Lama pacos* 的 usageKey 为 `5220189`，状态标为 `SYNONYM`，指向 `acceptedUsageKey=7515593`；Achour 等 2008 年论文的摘要仍沿用了 *Lama pacos*。在 NCBI 中，该物种的 TaxID 为 `30538`，分类谱系包含 `Artiodactyla; Tylopoda; Camelidae; Vicugna`。本地 OneZoom 叶节点为 `Vicugna pacos`（leaf `886123`），对应的 `iucn` 表中没有 OTT `906301` 的记录；家养羊驼通常不纳入 IUCN 单独评估，此次缺录是否由此导致仍为 `[待确认]`。各上级节点的定年分别为：属 `Vicugna`（OTT `906305`，age `8.551263`）、科 `Camelidae`（OTT `510775`，age `18.09879`）、纲 `Mammalia`（OTT `244265`，age `180.0`）。本地库没有设立名为 `Artiodactyla` 的节点，最邻近的具名目级节点是 `Cetartiodactyla`（OTT `622916`，age `54.628458`）。此外，叶节点 leaf id `886123` 和 `Cetartiodactyla` 的 node id 恰好同为 `886123`，但两者分属 `leaf` 和 `node` 两张数据表，对应的 OTT 不同。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/20191229_alpaca.jpg/960px-20191229_alpaca.jpg" alt="羊驼 Vicugna pacos 草地全身侧面" width="100%" />
@@ -38,25 +38,25 @@
 
 ## 自然志 · 同一条 IgH 座位做出有轻链和没轻链的抗体，并与护士鲨单域受体相遇
 
-羊驼是南美骆驼科的家养动物。在免疫学与抗体工程的视野里，它代表了一种跳出常规框架的分子结构：典型抗体需要重链与轻链配对才能搭出抗原结合面，骆驼科动物却能额外分泌完全缺乏轻链的重链抗体。追溯这段发现史时，实验物种必须区分清楚。1993 年，Hamers-Casterman 等人在单峰驼 *Camelus dromedarius*（OTT `510752`）的血清中，检出大量相对分子质量约 100 kDa 的 IgG 样分子；它们仅由两条重链组成同源二聚体，不含轻链，却依然维持着丰富的抗原结合库。作者在文中指出，这类重链 IgG 是整个骆驼科的共同特征，但该项开创性发现的原始实验对象是单峰驼，不能误记为首次在羊驼血清中检出。[S1]
+羊驼是南美骆驼科的家养动物。在免疫学和抗体工程研究中，它的抗体结构与常见情况不同：典型抗体需要重链和轻链配对才能形成抗原结合面，骆驼科动物则还能分泌完全不含轻链的重链抗体。回顾这段发现史，实验物种必须区分清楚。1993 年，Hamers-Casterman 等人在单峰驼 *Camelus dromedarius*（OTT `510752`）的血清中，检出大量相对分子质量约 100 kDa 的 IgG 样分子。它们只由两条重链组成同源二聚体，不含轻链，但仍保持丰富的抗原结合库。作者在文中指出，这类重链 IgG 是整个骆驼科的共同特征，不过该项发现的原始实验对象是单峰驼，不能误记为首次在羊驼血清中检出。[S1]
 
-羊驼自身免疫球蛋白重链座位的精细图谱，由 Achour 等人在 2008 年给出。该团队构建了羊驼基因组粘粒文库（论文摘要沿用旧名 *Lama pacos*，即 GBIF 现行接受名 *Vicugna pacos*），解析了四聚体 IgG 与同源二聚体 IgG 重链基因的排布格局。结果证实，羊驼 4 号染色体上的单一 IgH 座位就囊括了合成这两类免疫球蛋白所需的全部遗传元件，其 V 区同时包含 `VHH` 与 `VH` 两类基因。[S2]
+Achour 等人在 2008 年给出了羊驼免疫球蛋白重链座位的精细图谱。团队构建了羊驼基因组粘粒文库（论文摘要沿用旧名 *Lama pacos*，即 GBIF 现行接受名 *Vicugna pacos*），解析了四聚体 IgG 和同源二聚体 IgG 重链基因的排布。结果证实，羊驼 4 号染色体上的单一 IgH 座位就包含合成这两类免疫球蛋白所需的全部遗传元件，V 区同时包含 `VHH` 和 `VH` 两类基因。[S2]
 
-在临床转化方面，纳米抗体已进入临床用药名单，不过不同文献摘要的措辞口径并不一致。Kaplon 与 Reichert 在 2019 年盘点了 2018 年在欧盟或美国首次获批的 12 款抗体药物，名单中收录了 `caplacizumab (Cablivi)`，但该文摘要并未出现「纳米抗体」或「首个纳米抗体药物」的说法，因此「首个获批纳米抗体」这一里程碑定位是否直接得到该文支撑仍记作 `[待确认]`。[S3] 相比之下，Poullin 等人在 2019 年明确将 caplacizumab（Cablivi）界定为靶向血管性血友病因子（vWF）的 nanobody，指出其已在欧盟与美国获批，专门用于治疗成人免疫性 TTP 发作期；文中提及 FDA 的批准年份为 2019 年，而 EMA 的确切批准日期仍需查证原文，暂记 `[待确认]`。[S4] 另一款代表药物 ozoralizumab（Nanozora）则由 Tanaka 在 2023 年报道：它是一种新型 TNF 抑制剂，于 2022 年 9 月在日本首次获批用于类风湿关节炎，分子量仅 38 kDa，大约只有常规免疫球蛋白 G 的四分之一。[S5]
+纳米抗体已进入临床获批药物名单，但不同文献摘要的措辞并不一致。Kaplon 与 Reichert 在 2019 年统计了 2018 年在欧盟或美国首次获批的 12 款抗体药物，名单收录了 `caplacizumab (Cablivi)`，但该文摘要没有出现「纳米抗体」或「首个纳米抗体药物」的说法。因此，「首个获批纳米抗体」这一定位是否直接得到该文支撑，仍记作 `[待确认]`。[S3] Poullin 等人在 2019 年则明确将 caplacizumab（Cablivi）界定为靶向血管性血友病因子（vWF）的 nanobody，指出它已在欧盟和美国获批，专门用于治疗成人免疫性 TTP 发作期。文中提到 FDA 的批准年份为 2019 年，EMA 的确切批准日期仍需核对原文，暂记 `[待确认]`。[S4] Tanaka 在 2023 年报道了另一款代表药物 ozoralizumab（Nanozora）：它是一种新型 TNF 抑制剂，于 2022 年 9 月在日本首次获批用于类风湿关节炎，分子量只有 38 kDa，约相当于常规免疫球蛋白 G 的四分之一。[S5]
 
-羊驼的基因组参考基础也已完成代际更新。2026 年，Mendoza Cerna 等人整合 PacBio HiFi、Hi-C、光学图谱与人工校阅，组装出总长约 2.6 Gb 的 VicPac4 基因组，其中 2.1 Gb 锚定至 36 条常染色体与 X 染色体，且每条染色体均由单一 scaffold 贯通；研究还识别出南美骆驼科特有的 NOR 相关卫星序列。作者评价称，在端粒到端粒参考资源问世之前，VicPac4 是南美骆驼科中最完整、最准确的参考基因组。[S6] 目前 NCBI 收录的现行参考组装正是 `VicPac4` / `GCF_048564905.1`（配对组装 `GCA_048564905.1`），发布于 `2025-03-12`。历史组装 `VicPac3.2` 虽仍保留在库中，但已不再是当前 API 返回的参考版本。Richardson 等人在 2019 年论文的题目与摘要中使用的版本号为 `VicPac3.1`，它与 NCBI 现存 `VicPac3.2` 之间的准确对应关系尚属 `[待确认]`；在 `taxon/30538` 下的全部 8 条组装记录中，并未查到名为 `VicPac3.1` 的 accession。[S9][S11]
+羊驼的参考基因组也已更新。2026 年，Mendoza Cerna 等人整合 PacBio HiFi、Hi-C、光学图谱和人工校阅，组装出总长约 2.6 Gb 的 VicPac4 基因组。其中 2.1 Gb 锚定在 36 条常染色体和 X 染色体上，每条染色体都由单一 scaffold 贯通；研究还识别出南美骆驼科特有的 NOR 相关卫星序列。作者认为，在端粒到端粒参考资源问世之前，VicPac4 是南美骆驼科中最完整、最准确的参考基因组。[S6] 目前 NCBI 收录的现行参考组装为 `VicPac4` / `GCF_048564905.1`（配对组装 `GCA_048564905.1`），发布于 `2025-03-12`。历史组装 `VicPac3.2` 虽仍在库中，但已不再是当前 API 返回的参考版本。Richardson 等人在 2019 年论文的题目和摘要中使用的版本号是 `VicPac3.1`，它与 NCBI 现存 `VicPac3.2` 之间的准确对应关系仍属 `[待确认]`；在 `taxon/30538` 下的全部 8 条组装记录中，未查到名为 `VicPac3.1` 的 accession。[S9][S11]
 
 若将视角投向趋同演化，站内已收录的护士鲨是最关键的远缘参照。早在 1998 年，Roux 等人在解析护士鲨新抗原受体（NAR）的可变区时就发现，这种奇特结构与真正的骆驼科 IgG 颇为相似，后者正是通过修饰免疫球蛋白重链 V（`VH`）序列来阻止重链与轻链形成二聚体。作者认为，NAR 与非常规哺乳动物免疫球蛋白共享的这些分子特征，最合理的解释是分子水平的趋同演化。该文摘要全程采用 NAR 一词，并未出现 IgNAR 缩写；而站内护士鲨档案所引用的 2024 年研究，则进一步在护士鲨基因组中定位了 `IgNAR` 位点。[S7] 2002 年，Nguyen 等人补充指出，由于无法与轻链配对所施加的共同结构约束，跨类群重链抗体（HCAb）的共享结构特征可由趋同演化加以解释，并提到斑点银鲛与护士鲨体内同样存在 HCAb。[S8] 不过，「跨 4.5 亿年」这一具体数字并未见于上述文献摘要；本地库中 `Chordata` 节点的定年为 `540.0 Ma`，骆驼科与护士鲨分异的精确分子钟年代仍属 `[待确认]`。
 
-在站内物种档案的横向对照中，护士鲨是检验 `VHH` 与 `NAR`/`IgNAR` 独立趋同的远缘锚点；长颈鹿与羊驼同处 `Cetartiodactyla`（偶蹄）演化路径之上；裸鼹鼠与韦德尔氏海豹则补充了其他哺乳动物在免疫或脾脏适应上的对照维度。
+在站内物种档案的对照中，护士鲨用于检验 `VHH` 与 `NAR`/`IgNAR` 的独立趋同；长颈鹿和羊驼都在 `Cetartiodactyla`（偶蹄）演化路径上；裸鼹鼠和韦德尔氏海豹则补充了其他哺乳动物在免疫或脾脏适应上的对照。
 
 ---
 
 ## 演化时间坐标
 
-羊驼所在的演化谱系横跨 `侏罗纪（Jurassic）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）` 四个地质时代。在本地 OneZoom 生命树中，叶节点 *Vicugna pacos*（OTT `906301`）本身未标注年代；向上追溯各级节点，属 `Vicugna`（OTT `906305`）定年为 `8.551263 Ma`（新近纪），科 `Camelidae`（OTT `510775`）为 `18.09879 Ma`（新近纪），库内最邻近的具名目级节点 `Cetartiodactyla`（OTT `622916`）为 `54.628458 Ma`（古近纪），纲 `Mammalia`（OTT `244265`）回溯至 `180.0 Ma`（侏罗纪），门 `Chordata`（OTT `125642`）则位于 `540.0 Ma`。
+羊驼所在的演化谱系横跨 `侏罗纪（Jurassic）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 和 `第四纪（Quaternary）` 四个地质时代。在本地 OneZoom 生命树中，叶节点 *Vicugna pacos*（OTT `906301`）本身未标注年代。上级节点的定年依次为：属 `Vicugna`（OTT `906305`）为 `8.551263 Ma`（新近纪），科 `Camelidae`（OTT `510775`）为 `18.09879 Ma`（新近纪），库内最邻近的具名目级节点 `Cetartiodactyla`（OTT `622916`）为 `54.628458 Ma`（古近纪），纲 `Mammalia`（OTT `244265`）为 `180.0 Ma`（侏罗纪），门 `Chordata`（OTT `125642`）为 `540.0 Ma`。
 
-就物种尺度而言，羊驼自身的精确起源或驯化年代目前仍为 `[待确认]`。现生个体延续至第四纪，本地 `iucn` 表中暂未收录该物种的记录。
+羊驼自身的精确起源或驯化年代目前仍为 `[待确认]`。现生个体延续至第四纪，本地 `iucn` 表中未收录该物种的记录。
 
 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Vicugna pacos 与 Vicugna vicugna 的最近共同祖先中位分化时间为 4.78 MYA，区间 3.3 - 6.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/30538/9843）。[S12]
 
@@ -64,11 +64,11 @@
 
 ## 身体构造与关键表型
 
-骆驼科无轻链重链抗体的表型发现与基因组机制需要分开界定。Hamers-Casterman 等人在 1993 年最早于单峰驼血清中发现了相对分子质量约 100 kDa、仅由重链二聚体构成且不含轻链的 IgG；尽管作者指出重链 IgG 为整个骆驼科所共有，该原始实验的取材对象仍是单峰驼。[S1] 随后在羊驼层面，Achour 等人于 2008 年借助 *Lama pacos* 粘粒文库证实，羊驼 4 号染色体上的单一 IgH 座位足以同时生成经典的四聚体 IgG 与无轻链同源二聚体 IgG，其 V 区兼有 `VHH` 与 `VH` 两类基因。[S2]
+骆驼科无轻链重链抗体的表型发现和基因组机制需要分开说明。Hamers-Casterman 等人在 1993 年最早从单峰驼血清中发现了这类 IgG：相对分子质量约 100 kDa，只由重链二聚体构成，不含轻链。作者虽然指出重链 IgG 为整个骆驼科共有，但原始实验的取材对象仍是单峰驼。[S1] Achour 等人于 2008 年利用 *Lama pacos* 粘粒文库证实，羊驼 4 号染色体上的单一 IgH 座位能同时生成经典的四聚体 IgG 和无轻链同源二聚体 IgG，V 区兼有 `VHH` 和 `VH` 两类基因。[S2]
 
-围绕这类单域可变区的临床药物研发已见成效。靶向 vWF 的 nanobody 药物 caplacizumab 已在欧盟与美国获批用于成人 iTTP 治疗，而分子量仅 38 kDa 的 ozoralizumab 也于 2022 年 9 月在日本首次获批用于类风湿关节炎。[S4][S5]
+基于这类单域可变区的药物已进入临床。靶向 vWF 的 nanobody 药物 caplacizumab 已在欧盟和美国获批，用于治疗成人 iTTP；分子量 38 kDa 的 ozoralizumab 也于 2022 年 9 月在日本首次获批，用于治疗类风湿关节炎。[S4][S5]
 
-在基因组与演化对照层面，羊驼的染色体级参考基因组 VicPac4 总长约 2.6 Gb，其中 2.1 Gb 挂载至 36 条常染色体与 X 染色体，对应 NCBI 现行参考登录号 `GCF_048564905.1`（`total_number_of_chromosomes=37`）。[S6][S9] 从远缘比较看，Roux 等人在 1998 年指出，护士鲨 NAR 可变区的结构特点与骆驼科 IgG 颇为相似，二者共享的特征最可能源自独立的分子水平趋同演化；该文摘要仅使用 NAR，未用 IgNAR 一词。[S7]
+羊驼的染色体级参考基因组 VicPac4 总长约 2.6 Gb，其中 2.1 Gb 挂载至 36 条常染色体和 X 染色体，对应 NCBI 现行参考登录号 `GCF_048564905.1`（`total_number_of_chromosomes=37`）。[S6][S9] 远缘比较方面，Roux 等人在 1998 年指出，护士鲨 NAR 可变区的结构特点与骆驼科 IgG 相似，两者共享的特征最可能来自独立的分子水平趋同演化；该文摘要只使用了 NAR，未使用 IgNAR 一词。[S7]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/A_friendly_alpaca_-_geograph.org.uk_-_5449866.jpg/960px-A_friendly_alpaca_-_geograph.org.uk_-_5449866.jpg" alt="羊驼 Vicugna pacos 头部近景" width="100%" />
@@ -107,7 +107,7 @@ graph LR
 | 远缘比较对照 | **[裸鼹鼠](../../../../Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md)** *Heterocephalus glaber* | `1048195` | 站内已有哺乳对照 |
 | 远缘比较对照 | **[韦德尔氏海豹](../../../../Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md)** *Leptonychotes weddellii* | `175259` | 站内已有哺乳对照 |
 
-同一科内还可纳入原驼 *Lama guanicoe*（OTT `986965`，IUCN `LC`）与双峰驼 *Camelus bactrianus*（OTT `510768`，本地 `iucn` 表无记录）作为补充对照。
+同一科内还可纳入原驼 *Lama guanicoe*（OTT `986965`，IUCN `LC`）和双峰驼 *Camelus bactrianus*（OTT `510768`，本地 `iucn` 表无记录）作为补充对照。
 
 ---
 
@@ -115,39 +115,39 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-羊驼目前已具备染色体级参考基因组。以 TaxID `30538` 配合 `filters.reference_only=true` 查询 NCBI Datasets v2，仅返回 1 条现行参考记录：`GCF_048564905.1`（配对组装 `GCA_048564905.1`），其 assembly name 为 `VicPac4`，assembly level 为 `Chromosome`，assembly status 为 `current`，refseq category 标为 `reference genome`。该组装总长 `2,572,244,716 bp`，包含 37 条染色体（`total_number_of_chromosomes=37`），scaffold N50 为 `75,404,351`，contig N50 为 `40,278,543`，scaffolds 与 contigs 数量分别为 `519` 与 `1200`，于 `2025-03-12` 发布，提交单位为 `Texas A&M University`，关联 BioSample `SAMN46075394` 与注释版本 `GCF_048564905.1-RS_2025_04`。测序样本取材自雌性成纤维细胞（female fibroblast，isolate `Carlotta`，breed `huacaya`）。此外，taxon 报告在 BioSample 下记录了项目号 `PRJNA1206227`，但单条 accession 报告中的 `assembly_info.bioproject` 字段显示为 `null`。截至此次核查，该 TaxID 下的公开组装总数为 `8`。[S9]
+羊驼目前已有染色体级参考基因组。用 TaxID `30538` 配合 `filters.reference_only=true` 查询 NCBI Datasets v2，只返回 1 条现行参考记录：`GCF_048564905.1`（配对组装 `GCA_048564905.1`）。该组装的 assembly name 为 `VicPac4`，assembly level 为 `Chromosome`，assembly status 为 `current`，refseq category 标为 `reference genome`。这套组装总长 `2,572,244,716 bp`，包含 37 条染色体（`total_number_of_chromosomes=37`），scaffold N50 为 `75,404,351`，contig N50 为 `40,278,543`，scaffolds 和 contigs 数量分别是 `519` 和 `1200`。发布日期为 `2025-03-12`，提交单位为 `Texas A&M University`，关联 BioSample `SAMN46075394` 和注释版本 `GCF_048564905.1-RS_2025_04`。测序样本取自雌性成纤维细胞（female fibroblast，isolate `Carlotta`，breed `huacaya`）。此外，taxon 报告在 BioSample 下记录了项目号 `PRJNA1206227`，但单条 accession 报告中的 `assembly_info.bioproject` 字段显示为 `null`。截至此次核查，该 TaxID 下的公开组装总数为 `8`。[S9]
 
-历史版本 `GCA_000164845.5`（即 `VicPac3.2`）已不再作为当前 reference。该版本为 Scaffold 级别，status 虽仍为 `current`，但总长仅 `2,118,853,581 bp`（涵盖 `37` 条染色体），scaffold N50 为 `24,022,313`，contig N50 为 `29,521`，发布于 `2019-07-15`；其配对 RefSeq 版本 `GCF_000164845.4` / `VicPac3.2` 目前处于 **suppressed** 状态。因此，较早资料中常提及的 `VicPac3.1` 与 `VicPac3.2` 均不是当前 NCBI API 返回的参考组装。[S9]
+历史版本 `GCA_000164845.5`（即 `VicPac3.2`）已不再作为当前 reference。该版本为 Scaffold 级，status 虽然仍为 `current`，但总长只有 `2,118,853,581 bp`（涵盖 `37` 条染色体），scaffold N50 为 `24,022,313`，contig N50 为 `29,521`，发布于 `2019-07-15`。配对的 RefSeq 版本 `GCF_000164845.4` / `VicPac3.2` 目前处于 **suppressed** 状态。因此，早期资料中常提到的 `VicPac3.1` 和 `VicPac3.2` 都不是当前 NCBI API 返回的参考组装。[S9]
 
-在文献与版本的对应上，Mendoza Cerna 等人于 2026 年正式报道了 VicPac4；Richardson 等人在 2019 年论文的题目与摘要中使用的名称为 `VicPac3.1`，文中写明 `76% of all scaffolds are mapped to the 36 pairs of the alpaca autosomes and the X chromosome`，但该版本与 NCBI 现存 `VicPac3.2` accession 的确切对应关系仍为 `[待确认]`。[S6][S11]
+文献方面，Mendoza Cerna 等人于 2026 年正式报道了 VicPac4。Richardson 等人在 2019 年论文的题目和摘要中使用的名称为 `VicPac3.1`，文中写明 `76% of all scaffolds are mapped to the 36 pairs of the alpaca autosomes and the X chromosome`，但该版本与 NCBI 现存 `VicPac3.2` accession 的确切对应关系仍为 `[待确认]`。[S6][S11]
 
-就实验可及性而言，羊驼处于中等水平（`medium`）。作为家养动物，它既便于采样，又已积累了染色体级参考基因组、IgH 座位粘粒图谱以及临床纳米抗体文献体系；不过，羊驼本体的基因编辑方案目前尚未核查到确切记载，暂记 `[待确认]`。
+羊驼的实验可及性为中等水平（`medium`）。作为家养动物，它方便采样，也已有染色体级参考基因组、IgH 座位粘粒图谱和临床纳米抗体文献。不过，羊驼本体的基因编辑方案目前尚未核查到确切记载，暂记 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-关于骆驼科无轻链重链抗体的研究脉络清晰。1993 年发表于 *Nature* 的奠基性工作在单峰驼 *Camelus dromedarius* 血清中检出相对分子质量约 100 kDa 的重链二聚体 IgG，作者并据此推断这类无轻链重链 IgG 为整个骆驼科所共有，但其原始实验物种为单峰驼。[S1] 2008 年发表于 *Journal of Immunology* 的研究（摘要沿用种名 *Lama pacos*）进而从基因组层面证实，羊驼的单一 IgH 座位即可同时编码经典四聚体 IgG 与无轻链同源二聚体 IgG。[S2]
+1993 年发表在 *Nature* 上的研究在单峰驼 *Camelus dromedarius* 血清中检出相对分子质量约 100 kDa 的重链二聚体 IgG。作者推断这类无轻链重链 IgG 为整个骆驼科共有，但原始实验物种是单峰驼。[S1] 2008 年发表在 *Journal of Immunology* 上的研究（摘要沿用种名 *Lama pacos*）从基因组层面证实，羊驼的单一 IgH 座位能同时编码经典四聚体 IgG 和无轻链同源二聚体 IgG。[S2]
 
-在临床药物与基因组资源方面，Poullin 等人在 2019 年报道了靶向 vWF 的 nanobody 药物 caplacizumab 获批上市；需要对照的是，Kaplon 与 Reichert 在 2019 年的年度盘点虽然将该药列入 2018 年 EU 或 US 首次批准名单，但摘要中并未出现纳米抗体字样。[S3][S4] 随后 Tanaka 在 2023 年报道了分子量 38 kDa 的 ozoralizumab，该药已于 2022 年 9 月在日本首次获批。[S5] 2026 年发表于 *Genomics* 的 VicPac4 则为羊驼提供了染色体级参考基因组。[S6]
+临床药物和基因组资源方面，Poullin 等人在 2019 年报道了靶向 vWF 的 nanobody 药物 caplacizumab 获批上市。对照来看，Kaplon 与 Reichert 在 2019 年的年度统计虽然将该药列入 2018 年 EU 或 US 首次批准名单，但摘要中没有出现纳米抗体字样。[S3][S4] Tanaka 在 2023 年报道了分子量 38 kDa 的 ozoralizumab，该药已于 2022 年 9 月在日本首次获批。[S5] 2026 年发表在 *Genomics* 上的 VicPac4 为羊驼提供了染色体级参考基因组。[S6]
 
-在跨类群演化比较上，1998 年发表于 *PNAS* 的研究揭示了护士鲨 NAR 可变区与骆驼科 IgG 之间的分子趋同；Nguyen 等人于 2002 年进一步指出，不同远缘类群重链抗体（HCAb）的共享结构特征，均可由趋同演化加以解释。[S7][S8]
+跨类群比较中，1998 年发表在 *PNAS* 上的研究指出，护士鲨 NAR 可变区与骆驼科 IgG 之间存在分子趋同。Nguyen 等人于 2002 年进一步提出，不同远缘类群重链抗体（HCAb）共享的结构特征，都可用趋同演化解释。[S7][S8]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-第一项开放问题是羊驼 `VHH` 与护士鲨 `NAR`/`IgNAR` 的趋同细节能否在 VicPac4 与护士鲨基因组上实现逐段对齐 `[推测]`。Roux 等人（1998）与 Nguyen 等人（2002）已从结构层面给出趋同演化的解释，下一步可直接利用 VicPac4 的 IgH/`VHH` 座位与护士鲨（OTT `400227`）的 `IgNAR` 位点展开结构域层面的精细比对。
+第一项开放问题是，羊驼 `VHH` 与护士鲨 `NAR`/`IgNAR` 的趋同细节能否在 VicPac4 和护士鲨基因组上逐段对齐 `[推测]`。Roux 等人（1998）和 Nguyen 等人（2002）已从结构层面给出趋同演化的解释。下一步可直接利用 VicPac4 的 IgH/`VHH` 座位和护士鲨（OTT `400227`）的 `IgNAR` 位点，开展结构域层面的精细比对。
 
-另一项待解问题是单峰驼 1993 年报道的血清表型在羊驼外周血中究竟占据怎样的定量比例 `[推测]`。由于 Hamers-Casterman 等人 1993 年的原始实验对象是单峰驼，而现有文献摘要并未给出羊驼血清中同源二聚体 IgG 的精确占比，该定量基线仍为 `[待确认]`，后续可将羊驼与同属野生近亲小羊驼（OTT `986959`）纳入平行对照。
+另一项待解问题是，单峰驼 1993 年报道的血清表型在羊驼外周血中占怎样的定量比例 `[推测]`。Hamers-Casterman 等人 1993 年的原始实验对象是单峰驼，现有文献摘要未给出羊驼血清中同源二聚体 IgG 的精确占比。这项定量基线仍为 `[待确认]`，后续可将羊驼与同属野生近亲小羊驼（OTT `986959`）纳入平行对照。
 
 ### 4. 待核实事项
 
-- Hamers-Casterman 等 1993 年研究的原始实验物种为单峰驼 *Camelus dromedarius*，而非羊驼。
-- Achour 等 2008 年论文摘要沿用的种名为 *Lama pacos*，对应 GBIF 现行接受名 *Vicugna pacos*。
-- 当前 NCBI 现行参考基因组为 `VicPac4` / `GCF_048564905.1`（发布于 2025-03-12）。
+- Hamers-Casterman 等 1993 年研究的原始实验物种是单峰驼 *Camelus dromedarius*，不是羊驼。
+- Achour 等 2008 年论文摘要沿用的种名是 *Lama pacos*，对应 GBIF 现行接受名 *Vicugna pacos*。
+- 当前 NCBI 现行参考基因组是 `VicPac4` / `GCF_048564905.1`（发布于 2025-03-12）。
 - Richardson 等（2019）题目和摘要使用的组装名是 VicPac3.1，正文把较早的 VicPac2.0.2 记为 GCA_000164845.3，没有写出 VicPac3.1 的登录号。NCBI 当前把 VicPac3.2 记为 GCA_000164845.5 和 GCF_000164845.4。论文没有说明 VicPac3.1 是否就是 VicPac3.2，因此两个名称不互相替换。来源：Richardson et al. 2019, Frontiers in Genetics, doi:10.3389/fgene.2019.00586；NCBI Datasets genome taxon report。
-- 羊驼、大羊驼、单峰驼与双峰驼在本地 `iucn` 表中均无记录。
-- 本地生命树库中不含 `Artiodactyla` 节点，最邻近的具名目级节点为 `Cetartiodactyla`（OTT `622916`，age `54.628458`）。
-- Kaplon 与 Reichert（2019）把 caplacizumab 列入 2018 年在 EU 或 US 首次批准的抗体名单，摘要没有写纳米抗体。Poullin 等（2019）摘要写明靶向 vWF 的纳米抗体 caplacizumab 已在 EU 与 US 获批。这两篇摘要都没有给出 EMA 的确切批准日期。来源：Kaplon & Reichert 2019, doi:10.1080/19420862.2018.1556465；Poullin et al. 2019, doi:10.1358/dot.2019.55.6.2989843。
-- 本页引用的骆驼科重链抗体文献和护士鲨 NAR 文献的摘要都没有出现「跨 4.5 亿年」这一数字。本页不采用这个数字。
-- AnAge 记录的最大寿命为 25.8 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Vicugna_pacos）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
+- 羊驼、大羊驼、单峰驼和双峰驼在本地 `iucn` 表中都没有记录。
+- 本地生命树库中不含 `Artiodactyla` 节点，最邻近的具名目级节点是 `Cetartiodactyla`（OTT `622916`，age `54.628458`）。
+- Kaplon 与 Reichert（2019）把 caplacizumab 列入 2018 年在 EU 或 US 首次批准的抗体名单，摘要没有写纳米抗体。Poullin 等（2019）的摘要写明，靶向 vWF 的纳米抗体 caplacizumab 已在 EU 和 US 获批。这两篇摘要都没有给出 EMA 的确切批准日期。来源：Kaplon & Reichert 2019, doi:10.1080/19420862.2018.1556465；Poullin et al. 2019, doi:10.1358/dot.2019.55.6.2989843。
+- 本页引用的骆驼科重链抗体文献和护士鲨 NAR 文献的摘要，都没有出现「跨 4.5 亿年」这一数字。本页不采用这个数字。
+- AnAge 记录的最大寿命为 25.8 年（样本来源：captivity；数据质量：high）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Vicugna_pacos）。AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 
 ---
 

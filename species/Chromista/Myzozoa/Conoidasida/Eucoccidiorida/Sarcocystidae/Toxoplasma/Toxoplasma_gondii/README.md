@@ -18,7 +18,7 @@
 | 属 Genus | `Toxoplasma` |
 | 种 Species | `Toxoplasma gondii` |
 
-> **分类路径**：`Chromista > Myzozoa > Conoidasida > Eucoccidiorida > Sarcocystidae > Toxoplasma > Toxoplasma gondii`（OneZoom 节点 OTT `252145`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Myzozoa / Conoidasida / Eucoccidiorida / Sarcocystidae。
+> **分类路径**：`Chromista > Myzozoa > Conoidasida > Eucoccidiorida > Sarcocystidae > Toxoplasma > Toxoplasma gondii`（OneZoom 节点 OTT `252145`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Chromista / Myzozoa / Conoidasida / Eucoccidiorida / Sarcocystidae。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Toxoplasma_gondii_%2814215776670%29.jpg/960px-Toxoplasma_gondii_%2814215776670%29.jpg" alt="刚地弓形虫 Toxoplasma gondii" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![顶质体分配蛋白 APP1 的特征](../../../../../../../../figures/verified_20270101_wave7/OA53_toxoplasma.webp)
 
@@ -49,15 +49,15 @@ Eichlin 等（2026）写道，刚地弓形虫速殖子以内出芽方式分裂�
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `252145`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `252145`），但叶节点不含年代记录。物种本身的精确起源年代标 `[待确认]`。
 
 ---
 
 ## 身体构造与关键表型
 
-顶复门寄生虫。35 kb 环状 DNA 位于一个四周膜的细胞器中。[S1]
+顶复门寄生虫，35 kb 环状 DNA 位于四周膜细胞器内。[S1]
 
-NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosome，总长 65,633,124 bp，14 条染色体。[S3]
+NCBI Datasets 参考记录编号为 `GCF_000006565.2`，株系 ME49，组装级别为 Chromosome，全长 65,633,124 bp，共 14 条染色体。[S3]
 
 ---
 
@@ -84,15 +84,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_000006565.2`，株系 ME49，级别 Chromosome，总长 65,633,124 bp，14 条染色体。[S3]
+NCBI Datasets 参考记录编号为 `GCF_000006565.2`，株系 ME49，组装级别为 Chromosome，全长 65,633,124 bp，共 14 条染色体。[S3]
 
 ### 2. 已阐明的核心分子机制
 
-35 kb 环状 DNA 位于四周膜细胞器中，系统发育分析支持顶复门通过二次内共生获得质体。APP1 条件性敲低会造成顶质体分配缺陷。
+35 kb 环状 DNA 位于四周膜细胞器中，系统发育分析支持顶复门经二次内共生获得质体。条件性敲低 APP1 会引发顶质体分配缺陷。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 顶质体与中心体结合的其余分子组成，本页引用的 2026 年论文仍在继续鉴定。
+[推测] 顶质体与中心体结合所涉其余分子组分，本页引用的 2026 年论文仍在持续鉴定。
 
 ### 4. 待核实事项
 

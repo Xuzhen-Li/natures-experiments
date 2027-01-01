@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这些配图来自开放获取论文，许可为 CC BY。图下方标注来源和许可，文件按原样保存。
 
 ![不同基底上的 Xanthoria parietina 碳、氮稳定同位素比较](../../../../../../../../figures/verified_20270101_wave14d/PMC3539006.jpg)
 
@@ -39,23 +39,23 @@
 
 Xanthoria parietina 的皮层含有吸收蓝光的色素 parietin。Solhaug 和 Gauslaa（1996）用丙酮从风干的地衣中提取出这种色素，发现去除色素后，干燥和湿润的地衣都更容易受到强光损伤，说明 parietin 能保护其光合系统。[S1]
 
-研究者从巴伐利亚南部采集了树皮和石头上的 92 份样本。分子分析显示，真菌宿主是 Xanthoria parietina，共生绿藻是 Trebouxia decolorans。[S2]
+研究者从巴伐利亚南部采集了树皮和石头上的 92 份样本。分子分析确定真菌宿主为 Xanthoria parietina，共生绿藻为 Trebouxia decolorans。[S2]
 
-两种基底上的地衣同位素组成不同，说明生长在树皮上的地衣还利用了其他氮源。光合共生体的氮同位素组成提示，绿藻可能自行吸收空气中的氨，而不完全依赖真菌提供氮。[S2]
+树皮和石头上的地衣同位素组成不同，说明树皮上的地衣还利用了其他氮源。光合共生体的氮同位素组成提示，绿藻可能自行吸收空气中的氨，而不完全依赖真菌提供氮。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1001387`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Xanthoria parietina 与 Aspergillus nidulans 的最近共同祖先中位分化时间为 299 MYA，区间 272.6 - 326.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/107463/162425）。[S5]
+OneZoom 生命树收录该物种叶节点（OTT `1001387`），但叶节点不含年代信息。[S4] 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Xanthoria parietina 与 Aspergillus nidulans 最近共同祖先的中位分化时间为 299 MYA，区间 272.6 - 326.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/107463/162425）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-真菌与绿藻共同构成地衣体；皮层含有保护光合系统的 parietin。[S1][S2]
+真菌与绿藻共同构成地衣体，皮层含有保护光合系统的 parietin。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_964656405.1`，记录名为 Xanthoria parietina，级别 Chromosome，总长 30,403,552 bp，记录的染色体数为 16。[S3]
+NCBI Datasets 记录的参考基因组为 `GCA_964656405.1`，记录名为 Xanthoria parietina，级别为 Chromosome，总长 30,403,552 bp，染色体数为 16。[S3]
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_964656405.1`，记录名为 Xanthoria parietina，级别 Chromosome，总长 30,403,552 bp，记录的染色体数为 16。[S3]
+NCBI Datasets 记录的参考基因组为 `GCA_964656405.1`，记录名为 Xanthoria parietina，级别为 Chromosome，总长 30,403,552 bp，染色体数为 16。[S3]
 
 ### 2. 已阐明的核心分子机制
 
-皮层色素 parietin 吸收蓝光，减少强光对地衣光合系统的损伤。[S1]
+皮层色素 parietin 吸收蓝光，减轻强光对地衣光合系统的损伤。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-真菌和绿藻之间具体交换哪些含氮物质，以及不同生长基底如何改变这种交换，仍需进一步研究。
+真菌和绿藻之间具体交换哪些含氮物质，以及不同生长基底如何改变这种交换，仍需后续研究。
 
 ### 4. 待核实事项
 

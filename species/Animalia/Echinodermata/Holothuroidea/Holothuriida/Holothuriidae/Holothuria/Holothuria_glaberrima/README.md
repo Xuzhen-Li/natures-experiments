@@ -6,7 +6,7 @@
 **遗传学问题标签**：`再生`
 **大生物学问题**：[失去的身体部分怎样重新长出来，衰老能不能退回去](../../../../../../../questions.md#regeneration)
 
-> Holothuria glaberrima 能在损伤后重新长出肠道。2021 年的转录组研究比较了再生第 1 天和第 3 天的肠道组织。
+> Holothuria glaberrima 受损后可以重新长出肠道。2021 年的转录组研究比较了再生第 1 天和第 3 天的肠道组织。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Holothuria` |
 | 种 Species | `Holothuria glaberrima` |
 
-> **分类路径**：`Animalia > Echinodermata > Holothuroidea > Holothuriida > Holothuriidae > Holothuria > Holothuria glaberrima`（OneZoom 节点 OTT `887212`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Echinodermata / Holothuroidea / Holothuriida / Holothuriidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
+> **分类路径**：`Animalia > Echinodermata > Holothuroidea > Holothuriida > Holothuriidae > Holothuria > Holothuria glaberrima`（OneZoom 节点 OTT `887212`）。GBIF Backbone 记为 ACCEPTED，路径为 Animalia / Echinodermata / Holothuroidea / Holothuriida / Holothuriidae。中文维基百科暂无以此学名为准的条目，中文名未标准化，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Holothuria_glaberrima.jpg/960px-Holothuria_glaberrima.jpg" alt="Holothuria glaberrima" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方，原文件未改动。
 
 ![正常和再生阶段的肠道与肠系膜](../../../../../../../../figures/verified_20270101_wave8/PMC7801731.jpg)
 
@@ -41,29 +41,29 @@
 
 ## 自然志 · 肠道再生的早期转录变化
 
-Holothuria glaberrima 是海参。Quispe-Parra 等（2021）写道，棘皮动物能在损伤或自切后替换复杂的内部器官。海参肠道再生的细胞过程已被广泛研究，背后的分子机制仍待理解。[S1]
+Holothuria glaberrima 是一种海参。Quispe-Parra 等（2021）记载，棘皮动物在受损或自切后能替换复杂的内部器官。海参肠道再生的细胞过程已被广泛研究，背后的分子机制仍待理解。[S1]
 
-该研究用再生和非再生的肠道组织组装并注释了从头转录组。以肠系膜为参照，比较再生 24 小时和 3 天的肠道，发现大量差异表达转录本。基因本体和通路富集分析显示转录活动增强。[S1]
+这项研究用再生和非再生肠道组装并注释了从头转录组。以肠系膜为参照，对比再生 24 小时和 3 天的肠道，检出大量差异表达转录本。基因本体和通路富集分析显示转录活动增强。[S1]
 
-与转录因子相关的转录本呈现多样的表达模式，涉及可能与再生有关的发育和癌症相关活动。作者把肠系膜作为肠道再生的焦点，描述了早期阶段广泛而多样的基因表达。[S1]
+转录因子相关转录本呈现多样的表达模式，涉及可能与再生相关的发育和癌症相关活动。作者以肠系膜为观察重点，记录了早期广泛而多样的基因表达。[S1]
 
-Medina-Feliciano 等（2021）报道了该种第一份草稿基因组。组装包含 89,105 个支架，合计 1.1 gigabases，N50 为 25 kilobases，最终注释 51,415 个基因。NCBI Datasets 记录 `GCA_009936505.3` 总长 1,209,481,808 bp。两个长度都保留，分别来自论文和 NCBI 当前记录。[S2]
+Medina-Feliciano 等（2021）报道了该种的首份草稿基因组。组装含 89,105 个支架，合计 1.1 gigabases，N50 为 25 kilobases，注释出 51,415 个基因。NCBI Datasets 记录的 `GCA_009936505.3` 总长为 1,209,481,808 bp。两项长度均保留，分别来自论文与 NCBI 当前记录。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `887212`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `887212`），叶节点不含年代，物种本身的精确起源年代标 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]
+这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，本次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-海参。肠道再生早期，肠系膜和再生肠道出现大量差异表达转录本。[S1]
+这种动物是海参。肠道再生早期，肠系膜和再生肠道均出现大量差异表达转录本。[S1]
 
-Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。
+Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别为 Scaffold，总长 1,209,481,808 bp。[S3]两项记录并列保留。
 
 ---
 
@@ -90,22 +90,22 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别 Scaffold，总长 1,209,481,808 bp。[S3]两者并列保留。
+Medina-Feliciano 等（2021）报道草稿组装合计 1.1 gigabases，注释 51,415 个基因。[S2]NCBI Datasets 记录为 `GCA_009936505.3`，级别为 Scaffold，总长 1,209,481,808 bp。[S3]两项记录并列保留。
 
 ### 2. 已阐明的核心分子机制
 
-肠道再生早期存在大量差异表达转录本，转录活动增强。草稿基因组为后续遗传研究提供了参照。
+肠道再生早期出现大量差异表达转录本，转录活动增强，草稿基因组可用作后续遗传研究的参照。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-哪些基因真正驱动肠道重新形成，本页引用的转录组研究列出了候选，没有写成已经确定的机制。
+哪些基因直接驱动肠道重建，本页引用的转录组研究只给出候选，未将其定为已证实机制。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]
+- 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，本次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。
 - 主图已换成 Commons 上分辨率更高的 File:Holothuria glaberrima.jpg（原图 4928×1626 像素）。
-- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。
+- 中文维基百科暂无以此学名为准的条目，中文名未标准化，识别以拉丁学名为准。
 
 ---
 
