@@ -6,7 +6,7 @@
 **遗传学问题标签**：`附肢或角的创新`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> Saccoglossus kowalevskii 是半索动物门的橡子虫。它的基因组帮助研究者推断半索动物、棘皮动物和脊索动物共同祖先的特征。[S1]
+> Saccoglossus kowalevskii 是半索动物门的橡子虫。研究者根据它的基因组推断半索动物、棘皮动物和脊索动物共同祖先的特征。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Saccoglossus` |
 | 种 Species | `Saccoglossus kowalevskii` |
 
-> **分类路径**：`Animalia > Hemichordata > Enteropneusta > Enteropneusta_incertae_sedis > Harrimaniidae > Saccoglossus > Saccoglossus kowalevskii`（OneZoom 节点 OTT `570370`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Hemichordata / Enteropneusta / Harrimaniidae。GBIF 和 NCBI 都没有为该种指定目。WoRMS 将其目级位置写为 Enteropneusta incertae sedis，即肠鳃纲中位置未定的类群，本页目录据此命名。[S5]本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Animalia > Hemichordata > Enteropneusta > Enteropneusta_incertae_sedis > Harrimaniidae > Saccoglossus > Saccoglossus kowalevskii`（OneZoom 节点 OTT `570370`）。GBIF Backbone 记录为 ACCEPTED，路径为 Animalia / Hemichordata / Enteropneusta / Harrimaniidae。GBIF 和 NCBI 均未指定该种的目。WoRMS 将其目级位置记为 Enteropneusta incertae sedis，即肠鳃纲中位置未定的类群，本页目录沿用该称呼。[S5]本页标题用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/S_kowalevskii_36_hs.jpg" alt="Saccoglossus kowalevskii" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张配图来自开放获取论文，许可为 CC BY。来源和许可列在图下方，原文件未修改。
 
 ![Saccoglossus kowalevskii 早期发育中 Wnt 和 Fz 基因的表达](../../../../../../../../figures/verified_20270101_wave12/PMC5786327.jpg)
 
@@ -41,27 +41,27 @@ Saccoglossus kowalevskii 表达 synapsin:eGFP 的神经细胞形态和突起。A
 
 ## 自然志 · 橡子虫与后口动物的早期演化
 
-*Saccoglossus kowalevskii* 是海洋无脊椎动物，属于半索动物门肠鳃纲。半索动物与棘皮动物、脊索动物共同组成后口动物。[S1]
+*Saccoglossus kowalevskii* 是海洋无脊椎动物，归入半索动物门肠鳃纲。半索动物、棘皮动物和脊索动物共同组成后口动物。[S1]
 
-Simakov 等（2015）报道了该种和 *Ptychodera flava* 的基因组草图。半索动物基因组与文昌鱼等其他两侧对称动物有广泛的保守共线性。半索动物还有一个后口动物特有的基因簇，由四个依次排列的转录因子基因组成，其表达与咽鳃裂的发育有关。[S1]
+Simakov 等（2015）报道了该种与 *Ptychodera flava* 的基因组草图。半索动物基因组与文昌鱼等两侧对称动物存在广泛的保守共线性。半索动物还带有一个后口动物特有的基因簇，由四个依次排列的转录因子基因组成，其表达与咽鳃裂发育有关。[S1]
 
-Darras 等（2018）研究了早期胚胎前后轴的形成。该种 13 个 Wnt 配体中有 11 个在外胚层表达，主要位于后端，而 Wnt 拮抗因子主要分布在前端外胚层。[S2]
+Darras 等（2018）考察了早期胚胎前后轴的形成。该种 13 个 Wnt 配体中，有 11 个在外胚层表达，多见于后端；Wnt 拮抗因子主要分布在前端外胚层。[S2]
 
-过表达和敲低实验表明，经典 Wnt 信号抑制前端细胞命运，并促进中轴外胚层命运。在囊胚晚期和原肠胚早期改变这一信号，并没有影响由后端 Hox 基因定义的最末端命运。[S2]
+过表达和敲低实验显示，经典 Wnt 信号会抑制前端细胞命运，推动中轴外胚层命运。在囊胚晚期和原肠胚早期调整这一信号，未改变由后端 Hox 基因界定的最末端命运。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `570370`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]
+OneZoom 生命树收录了该物种叶节点（OTT `570370`），叶节点不含年代。[S4] 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-海洋橡子虫，属于半索动物。胚胎外胚层中的 Wnt 配体和拮抗因子呈前后分布差异。[S1][S2]
+这种动物是海洋橡子虫，属于半索动物。胚胎外胚层的 Wnt 配体与拮抗因子在前后方向上分布不同。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别为 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年的论文报道了该种基因组草图。[S1]
 
 ---
 
@@ -88,19 +88,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年论文报道了该种的基因组草图。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_978046115.1`，记录名为 Saccoglossus kowalevskii，级别为 Chromosome，总长 895,420,700 bp，记录的染色体数为 22。[S3] 2015 年的论文报道了该种基因组草图。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-早期胚胎中的经典 Wnt 信号抑制前端命运，并促进中轴外胚层命运。[S2]
+早期胚胎的经典 Wnt 信号会抑制前端命运，推动中轴外胚层命运。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-最末端的胚胎细胞为什么在早期不受经典 Wnt 信号变化的影响，以及后口动物祖先的咽部结构如何分化，仍需进一步研究。
+最末端胚胎细胞为何在早期不受经典 Wnt 信号变化影响，以及后口动物祖先咽部结构如何分化，仍需后续研究。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]
+- 这不是物种起源年代，而是谱系分化估计：TimeTree 给出 Saccoglossus kowalevskii 与 Strongylocentrotus purpuratus 的最近共同祖先中位分化时间为 547 MYA，区间 525.3 - 568.0 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/10224/7668）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2254481/iucnRedListCategory）。
 
 ---

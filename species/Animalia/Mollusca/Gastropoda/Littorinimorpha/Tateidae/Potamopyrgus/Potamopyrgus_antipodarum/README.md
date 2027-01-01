@@ -6,7 +6,7 @@
 **遗传学问题标签**：`繁殖方式`
 **大生物学问题**：[性别、重组和繁殖方式怎样改变遗传的传递](../../../../../../../questions.md#sex-reproduction) · [基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 新西兰泥蜗同时有专性有性和专性无性的类型。2025 年的基因组研究还发现了近期的全基因组加倍证据。[S1]
+> 新西兰泥蜗同时有专性有性和专性无性两种类型。2025 年的基因组研究还发现了近期全基因组加倍的证据。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Potamopyrgus` |
 | 种 Species | `Potamopyrgus antipodarum` |
 
-> **分类路径**：`Animalia > Mollusca > Gastropoda > Littorinimorpha > Tateidae > Potamopyrgus > Potamopyrgus antipodarum`（OneZoom 节点 OTT `1096310`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Littorinimorpha / Tateidae。中文名「新西兰泥蜗」见中文维基百科条目[新西兰泥蜗](https://zh.wikipedia.org/wiki/新西兰泥蜗)。
+> **分类路径**：`Animalia > Mollusca > Gastropoda > Littorinimorpha > Tateidae > Potamopyrgus > Potamopyrgus antipodarum`（OneZoom 节点 OTT `1096310`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Littorinimorpha / Tateidae。中文维基百科[新西兰泥蜗](https://zh.wikipedia.org/wiki/新西兰泥蜗)收录了该中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Potamopyrgus_antipodarum_01.jpg/960px-Potamopyrgus_antipodarum_01.jpg" alt="新西兰泥蜗 Potamopyrgus antipodarum" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图出自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
 
 ![新西兰泥蜗基因组组装统计](../../../../../../../../figures/verified_20270101_wave8/PMC12596079.jpg)
 
@@ -37,29 +37,29 @@
 
 ## 自然志 · 有性与无性类型共存
 
-新西兰泥蜗（*Potamopyrgus antipodarum*）是微小的淡水腹足类。中文维基百科写道，本种在多个国家或地区已成为入侵物种。[S5]
+新西兰泥蜗（*Potamopyrgus antipodarum*）是微小的淡水腹足类。中文维基百科记载，它在多个国家或地区已成为入侵物种。[S5]
 
-Jalinsky 等（2025）写道，生物学中尚未回答的问题包括有性生殖的起因、后果和维持。该文报道了这种螺的第一份基因组组装。这种新西兰螺的特别之处在于，从专性有性生殖到专性无性生殖有多次彼此独立的转变，使表型相似的有性和无性类型共存。要直接研究有性生殖的维持，需要这种共存。[S1]
+Jalinsky 等（2025）写道，有性生殖的起因、后果和维持仍是生物学未解问题。该文报道了这种螺的第一份基因组组装。它的特点是，从专性有性生殖转向专性无性生殖发生过多次独立事件，使表型相似的有性和无性类型共存。直接研究有性生殖的维持，需要这样的共存材料。[S1]
 
-这些分别起源的无性谱系构成分开的演化实验，可以用来考察没有有性生殖怎样影响基因组演化。[S1]
+这些独立起源的无性谱系构成彼此分开的演化实验，可用于考察没有有性生殖时基因组如何演化。[S1]
 
-在描述这份基因组时，作者发现了近期全基因组加倍的意外证据。论文图中组装总长为 993 Mb。NCBI Datasets 记录 `GCA_058095495.1` 总长 992,749,941 bp。两者接近，分别来自论文图和 NCBI 记录。[S1]
+在描述这份基因组时，作者发现了近期全基因组加倍的意外证据。论文图中组装总长为 993 Mb。NCBI Datasets 记录的 `GCA_058095495.1` 总长为 992,749,941 bp。两项数值接近，分别来自论文图和 NCBI 记录。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1096310`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `1096310`），但不带年代。物种本身的精确起源年代标 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]
+这并非物种本身的起源年代，而是谱系分化估计。TimeTree 显示 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 最近共同祖先的中位分化时间为 19.7 MYA，区间为 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-小型淡水螺，有鳃和厣。有性类型和无性类型可以共存。[S1]
+这种小型淡水螺有鳃和厣。有性类型和无性类型可以共存。[S1]
 
-Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。
+Jalinsky 等（2025）的组装图标注总长为 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两项数据并列保留。
 
 ---
 
@@ -86,19 +86,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两者并列保留。
+Jalinsky 等（2025）的组装图标注总长为 993 Mb。[S1]NCBI Datasets 记录为 `GCA_058095495.1`，级别 Scaffold，总长 992,749,941 bp。[S3]两项数据并列保留。
 
 ### 2. 已阐明的核心分子机制
 
-新西兰泥蜗有多次从专性有性到专性无性的独立转变，有性和无性类型共存。基因组分析发现近期全基因组加倍的证据。
+新西兰泥蜗有多次从专性有性到专性无性的独立转变，有性和无性类型共存。基因组分析检出了近期全基因组加倍的证据。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-有性生殖在这些共存种群中怎样维持，本页引用的基因组论文把它作为后续问题，没有写成已经解决。
+这些共存种群如何维持有性生殖，本页引用的基因组论文将其列为后续问题，没有写成已解决。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 的最近共同祖先中位分化时间为 19.7 MYA，区间 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]
+- 这并非物种本身的起源年代，而是谱系分化估计。TimeTree 显示 Potamopyrgus antipodarum 与 Potamopyrgus estuarinus 最近共同祖先的中位分化时间为 19.7 MYA，区间为 15.0 - 24.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/145637/268618）。[S6]
 - 无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5192470/iucnRedListCategory），IUCN 类群编号 155980。
 - 原图较小，960 像素缩略图由原图放大
 

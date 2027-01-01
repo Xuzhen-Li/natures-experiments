@@ -6,7 +6,7 @@
 **遗传学问题标签**：`多倍体`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> Paramecium tetraurelia 是一种单细胞纤毛虫，近 40,000 个基因中的大多数来自至少三次连续的全基因组复制。[S1]
+> Paramecium tetraurelia 为单细胞纤毛虫。其近 40,000 个基因中，多数源于至少三次连续的全基因组复制。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Paramecium` |
 | 种 Species | `Paramecium tetraurelia` |
 
-> **分类路径**：`Chromista > Ciliophora > Oligohymenophorea > Peniculida > Parameciidae > Paramecium > Paramecium tetraurelia`（OneZoom 节点 OTT `568130`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Ciliophora / Oligohymenophorea / Peniculida / Parameciidae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Chromista > Ciliophora > Oligohymenophorea > Peniculida > Parameciidae > Paramecium > Paramecium tetraurelia`（OneZoom 节点 OTT `568130`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Chromista / Ciliophora / Oligohymenophorea / Peniculida / Parameciidae。本页标题采用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Paramecia_tetraurelia.jpeg" alt="Paramecium tetraurelia" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![Paramecium tetraurelia 的 Ku70 和 Ku80 基因与全基因组复制的关系](../../../../../../../../figures/verified_20270101_wave14d/PMC4148214.jpg)
 
@@ -39,23 +39,23 @@
 
 Aury 等（2006）发现，基因组复制后的基因丢失持续了很长时间，并非一开始就大量丢失。同一代谢途径或同一蛋白质复合体中的基因，丢失模式相似；表达量高的基因更容易保留下来。[S1]
 
-这种纤毛虫有两种细胞核。每个有性生殖周期中，生殖系细胞核传给后代，负责基因表达的体细胞核则被破坏，再从生殖系细胞核的一份拷贝发育出新的体细胞核。[S2]
+该纤毛虫具有两类细胞核。每次有性生殖时，生殖系细胞核传给子代，承担基因表达的体细胞核被降解，随后由生殖系细胞核的一份拷贝发育出新的体细胞核。[S2]
 
-新体细胞核形成时，会精确切除至少 45,000 段内部消除序列。PiggyMac 参与切割 DNA，Ku70a 和 Ku80c 与它形成复合体。缺少 Ku80c 时，相关位置不能正常切割，这些序列会留在体细胞核基因组中。[S2]
+新体细胞核形成期间会精确切除至少 45,000 段内部消除序列。PiggyMac 参与 DNA 切割，并与 Ku70a、Ku80c 组成复合体。Ku80c 缺失时，对应位点无法正常切割，相关序列将滞留于体细胞核基因组。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `568130`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Paramecium tetraurelia 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 605 MYA，区间 525.9 - 683.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5888/5911）。[S5]
+OneZoom 生命树收录了该物种叶节点（OTT `568130`），但叶节点不含年代记录。[S4] 此处并非物种起源时间，而是谱系分化估计。TimeTree 给出的 Paramecium tetraurelia 与 Tetrahymena thermophila 最近共同祖先中位分化时间为 605 MYA，区间为 525.9 - 683.5 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5888/5911）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-具有生殖系细胞核和体细胞核的单细胞纤毛虫。[S2]
+单细胞纤毛虫，兼具生殖系细胞核与体细胞核。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000165425.1`，记录名为 Paramecium tetraurelia，级别 Scaffold，总长 72,094,543 bp，该记录没有给出染色体数。[S3] 2006 年的分析认为，该种近 40,000 个基因中的大多数起源于至少三次连续的全基因组复制。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000165425.1`，记录名称为 Paramecium tetraurelia，组装级别为 Scaffold，全长 72,094,543 bp，该记录未给出染色体数。[S3] 2006 年分析认为，该种近 40,000 个基因中多数源于至少三次连续的全基因组复制。[S1]
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000165425.1`，记录名为 Paramecium tetraurelia，级别 Scaffold，总长 72,094,543 bp，该记录没有给出染色体数。[S3] 2006 年的分析认为，该种近 40,000 个基因中的大多数起源于至少三次连续的全基因组复制。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000165425.1`，记录名称为 Paramecium tetraurelia，组装级别为 Scaffold，全长 72,094,543 bp，该记录未给出染色体数。[S3] 2006 年分析认为，该种近 40,000 个基因中多数源于至少三次连续的全基因组复制。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-Ku 与 PiggyMac 共同作用，使程序化 DNA 切割与断端修复紧密配合。[S2]
+Ku 与 PiggyMac 协同作用，使程序化 DNA 切割与断端修复保持偶联。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-细胞怎样准确选定需要切除的数万段序列，同时保留周围的功能序列，仍需进一步研究。
+细胞如何在保留邻近功能序列的同时准确界定数万段待切除序列，仍需进一步研究。
 
 ### 4. 待核实事项
 

@@ -6,7 +6,7 @@
 **遗传学问题标签**：`特殊共生` · `基因组缩小 / 丢失`
 **大生物学问题**：[真核生物、线粒体与质体从哪里来](../../../../../../../questions.md#eukaryote-organelles)
 
-> Guillardia theta 是一种隐藻，其细胞内保留了类核体，即次级内共生体缩小后的细胞核。[S1]
+> Guillardia theta 属于隐藻。细胞内保留类核体，即次级内共生体缩小后的细胞核。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Guillardia` |
 | 种 Species | `Guillardia theta` |
 
-> **分类路径**：`Chromista > Cryptophyta > Cryptophyceae > Pyrenomonadales > Geminigeraceae > Guillardia > Guillardia theta`（OneZoom 节点 OTT `5247740`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Cryptophyta / Cryptophyceae / Pyrenomonadales / Geminigeraceae。本页标题使用拉丁学名，未另列中文名。Wikidata 给出的中文标签「蓝隐藻属」指的是属，因此本页不将其用作物种中文名。
+> **分类路径**：`Chromista > Cryptophyta > Cryptophyceae > Pyrenomonadales > Geminigeraceae > Guillardia > Guillardia theta`（OneZoom 节点 OTT `5247740`）。GBIF Backbone 的记录状态为 ACCEPTED，分类路径为 Chromista / Cryptophyta / Cryptophyceae / Pyrenomonadales / Geminigeraceae。本页标题采用拉丁学名，未另列中文名。Wikidata 的中文标签「蓝隐藻属」对应属级，因此不作为物种中文名使用。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/41598_2017_2668_Fig2d_HTML.jpg" alt="Guillardia theta" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![Guillardia theta 不同培养阶段的类似状态转换现象](../../../../../../../../figures/verified_20270101_wave13c/PMC4588893.jpg)
 
@@ -41,27 +41,27 @@
 
 ## 自然志 · 次级内共生留下的类核体
 
-隐藻和绿蛛藻通过吞入真核藻类获得光合作用能力。与大多数具有次级质体的藻类不同，这两类藻仍保留内共生体缩小后的细胞核，称为类核体。[S1]
+隐藻与绿蛛藻通过吞入真核藻类获得光合能力。多数具次级质体的藻类未保留内共生体细胞核，这两类藻则保留缩小后的细胞核，称为类核体。[S1]
 
-Curtis 等（2012）测定了 *Guillardia theta* 和绿蛛藻 *Bigelowiella natans* 的核基因组。两者都有超过 21,000 个蛋白质基因，内含子较多。宿主和内共生体来源的基因共同服务于线粒体、宿主细胞质、质体和残余的内共生体细胞质。[S1]
+Curtis 等（2012）测定了 *Guillardia theta* 与绿蛛藻 *Bigelowiella natans* 的核基因组。两者的蛋白质编码基因均逾 21,000 个，内含子较多。宿主与内共生体来源的基因共同作用于线粒体、宿主细胞质、质体及残余内共生体细胞质。[S1]
 
-两种藻中仍有基因从线粒体转移到细胞核，但从质体和类核体向细胞核的基因转移已经不再发生。这解释了为什么每个类核体中还保留少量必需基因。[S1]
+两种藻中仍有基因从线粒体转移到细胞核，但从质体和类核体向细胞核的基因转移已经不再发生。质体与类核体向细胞核的基因转移已停止，因此每个类核体仍保留少量必需基因。[S1]
 
-Cheregi 等（2015）发现，对数生长期的 *G. theta* 会通过类似状态转换的机制重新分配光能。蓝光可触发这一过程，而绿光不能。进入稳定期后，细胞才表现出光保护性的非光化学淬灭。[S2]
+Cheregi 等（2015）发现，对数生长期的 *G. theta* 通过类似状态转换的机制重新分配光能。蓝光可触发该过程，绿光不能。进入稳定期后，细胞才表现光保护性非光化学淬灭。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `5247740`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Guillardia theta 与 Cyanidioschyzon merolae 的最近共同祖先中位分化时间为 1534 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]
+OneZoom 生命树收录了该物种叶节点（OTT `5247740`），但叶节点不含年代记录。[S4] 此处并非物种起源时间，而是谱系分化估计。TimeTree 给出的 Guillardia theta 与 Cyanidioschyzon merolae 最近共同祖先中位分化时间为 1534 MYA，该次查询未提供区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/55529/45157）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-具有次级质体，并保留内共生体的类核体。[S1]
+具次级质体，并保留内共生体的类核体。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guillardia theta CCMP2712，级别 Scaffold，总长 87,145,349 bp，该记录没有给出染色体数。[S3] 2012 年报道的核基因组含有超过 21,000 个蛋白质基因。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000315625.1`，记录名称为 Guillardia theta CCMP2712，组装级别为 Scaffold，全长 87,145,349 bp，该记录未给出染色体数。[S3] 2012 年报道的核基因组含逾 21,000 个蛋白质基因。[S1]
 
 ---
 
@@ -88,15 +88,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名为 Guillardia theta CCMP2712，级别 Scaffold，总长 87,145,349 bp，该记录没有给出染色体数。[S3] 2012 年报道的核基因组含有超过 21,000 个蛋白质基因。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_000315625.1`，记录名称为 Guillardia theta CCMP2712，级别 Scaffold，总长 87,145,349 bp，该记录没有给出染色体数。[S3] 2012 年报道的核基因组含有超过 21,000 个蛋白质基因。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-质体和类核体不再向细胞核转移基因，因此类核体仍保留少量必需基因。[S1]
+质体与类核体不再向细胞核转移基因，因此类核体仍保留少量必需基因。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-宿主细胞核与类核体之间如何协调基因表达和细胞分裂，仍是值得研究的问题。
+宿主细胞核与类核体如何协调基因表达与细胞分裂，仍需进一步研究。
 
 ### 4. 待核实事项
 

@@ -18,7 +18,7 @@
 | 属 Genus | `Akkermansia` |
 | 种 Species | `Akkermansia muciniphila` |
 
-> **分类路径**：`Bacteria > Verrucomicrobiota > Verrucomicrobiae > Verrucomicrobiales > Akkermansiaceae > Akkermansia > Akkermansia muciniphila`（OneZoom 节点 OTT `39156`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Bacteria / Verrucomicrobiota / Verrucomicrobiae / Verrucomicrobiales / Akkermansiaceae。中文名「嗜黏蛋白阿克曼菌」见 Wikidata Q15020908。[S5]
+> **分类路径**：`Bacteria > Verrucomicrobiota > Verrucomicrobiae > Verrucomicrobiales > Akkermansiaceae > Akkermansia > Akkermansia muciniphila`（OneZoom 节点 OTT `39156`）。GBIF Backbone 的记录状态为 ACCEPTED，分类路径为 Bacteria / Verrucomicrobiota / Verrucomicrobiae / Verrucomicrobiales / Akkermansiaceae。中文名「嗜黏蛋白阿克曼菌」见 Wikidata Q15020908。[S5]
 
 <p align="center">
   <img src="../../../../../../../../figures/verified_20270101_wave14a/PMC6801136_f0.jpg" alt="嗜黏蛋白阿克曼菌 Akkermansia muciniphila" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![高脂饮食小鼠肠道中嗜黏蛋白阿克曼菌等细菌随时间的变化](../../../../../../../../figures/verified_20270101_wave14a/PMC4643218_f5.jpg)
 
@@ -37,11 +37,11 @@
 
 ## 自然志 · 依靠宿主黏蛋白生活的肠道细菌
 
-Derrien 等（2004）从人的粪便中分离出这种细菌。分离时所用的厌氧培养基以胃黏蛋白作为唯一的碳源和氮源。它属于疣微菌门，是严格厌氧、不能运动、不形成孢子的椭圆形革兰氏阴性菌。[S1]
+Derrien 等（2004）从人粪便中分离出该菌。分离时所用的厌氧培养基以胃黏蛋白作为唯一的碳源和氮源。它属于疣微菌门，是严格厌氧、不能运动、不形成孢子的椭圆形革兰氏阴性菌。[S1]
 
-Everard 等（2013）发现，这种细菌生活在肠道黏液层。肥胖和 2 型糖尿病小鼠体内的这种细菌减少。给小鼠补充活菌后，高脂饮食引起的脂肪增加、胰岛素抵抗等代谢异常有所逆转；该研究中，加热杀死的菌没有同样的效果。[S2]
+Everard 等（2013）观察到该菌定植于肠道黏液层。肥胖和 2 型糖尿病小鼠体内的该菌丰度下降。给小鼠补充活菌后，高脂饮食引起的脂肪增加、胰岛素抵抗等代谢异常有所逆转；加热灭活菌体未产生相同效果。[S2]
 
-Schneeberger 等（2015）追踪了小鼠在高脂饮食期间的变化，发现嗜黏蛋白阿克曼菌的数量与炎症、脂肪组织代谢变化及代谢紊乱的出现呈负相关。[S6]
+Schneeberger 等（2015）跟踪高脂饮食小鼠的动态变化。结果显示，嗜黏蛋白阿克曼菌丰度与炎症、脂肪组织代谢改变及代谢紊乱的发生呈负相关。[S6]
 
 ---
 
@@ -53,9 +53,9 @@ OneZoom 生命树收录该物种叶节点（OTT `39156`），叶节点不带年�
 
 ## 身体构造与关键表型
 
-椭圆形单细胞，可单独或成对存在；在黏蛋白培养基上形成荚膜并聚集。[S1]
+菌体为椭圆形单细胞，可单生或成对排列。在黏蛋白培养基上可形成荚膜并发生聚集。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCF_009731575.1`，记录名为 Akkermansia muciniphila，级别 Complete Genome，总长 2,878,459 bp，记录的染色体数为 2。[S3] 2004 年分离的模式菌株为 MucT（ATCC BAA-835T、CIP 107961T）。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_009731575.1`，记录名称为 Akkermansia muciniphila，组装级别为 Complete Genome，全长 2,878,459 bp，记录染色体数为 2。[S3] 2004 年分离的模式菌株为 MucT（ATCC BAA-835T、CIP 107961T）。[S1]
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_009731575.1`，记录名为 Akkermansia muciniphila，级别 Complete Genome，总长 2,878,459 bp，记录的染色体数为 2。[S3] 2004 年分离的模式菌株为 MucT（ATCC BAA-835T、CIP 107961T）。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_009731575.1`，记录名称为 Akkermansia muciniphila，组装级别为 Complete Genome，全长 2,878,459 bp，记录染色体数为 2。[S3] 2004 年分离的模式菌株为 MucT（ATCC BAA-835T、CIP 107961T）。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-该菌能以黏蛋白作为唯一碳源和氮源生长。[S1] 在 2013 年的小鼠实验中，活菌提高了肠道内与炎症和肠道屏障有关的内源性大麻素水平。[S2]
+该菌以黏蛋白为唯一碳源和氮源生长。[S1] 2013 年的小鼠实验显示，活菌升高了肠道内与炎症和肠道屏障相关的内源性大麻素水平。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-该菌与宿主之间的关系在不同饮食和不同个体中是否相同，仍需进一步研究。
+在不同饮食结构和个体背景下，该菌与宿主的关系是否一致，仍需进一步验证。
 
 ### 4. 待核实事项
 

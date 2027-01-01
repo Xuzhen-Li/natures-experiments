@@ -6,7 +6,7 @@
 **遗传学问题标签**：`发育与繁殖`
 **大生物学问题**：[身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> Priapulus caudatus 属于曳鳃动物门。曳鳃动物是生活在海底的一类海洋蠕虫。[S1]
+> Priapulus caudatus 属于曳鳃动物门，是一类生活在海底的海洋蠕虫。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Priapulus` |
 | 种 Species | `Priapulus caudatus` |
 
-> **分类路径**：`Animalia > Priapulida > Priapulimorpha > Priapulomorpha > Priapulidae > Priapulus > Priapulus caudatus`（OneZoom 节点 OTT `1033111`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Priapulida / [未给出纲] / Priapulomorpha / Priapulidae。本页标题使用拉丁学名，未另列中文名。GBIF 匹配结果没有给出纲级分类；本页纲名依据 NCBI Taxonomy。
+> **分类路径**：`Animalia > Priapulida > Priapulimorpha > Priapulomorpha > Priapulidae > Priapulus > Priapulus caudatus`（OneZoom 节点 OTT `1033111`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Animalia / Priapulida / [未给出纲] / Priapulomorpha / Priapulidae。本页标题使用拉丁学名，未另列中文名。GBIF 未提供纲级分类，本页纲名来自 NCBI Taxonomy。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Adult_priapulid.jpg/960px-Adult_priapulid.jpg" alt="Priapulus caudatus" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，许可为 CC BY，来源与许可见图下说明，文件未改动。
 
 ![Priapulus caudatus、秀丽隐杆线虫和果蝇的内胚层分化比较](../../../../../../../../figures/verified_20270101_wave14k/PMC4434581.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 从发育较保守的海洋蠕虫推断蜕皮动物的祖先
 
-曳鳃动物的身体呈管状，前端有带刺、可以翻出的吻部。Webster 等（2006）指出，这种外形在约 5.2 亿年间变化不大，保存良好的寒武纪化石中常见可辨认的曳鳃动物。[S1]
+曳鳃动物身体呈管状，前端有带刺、可翻出的吻部。Webster 等（2006）指出，这一外形在约 5.2 亿年间变化不大，保存良好的寒武纪化石中常见可辨认的曳鳃动物。[S1]
 
-这些研究者比较了 Priapulus caudatus 的完整线粒体基因组和 42 个核基因，发现它的大多数相关基因比线虫的对应基因演化得慢。因此，这一类群适合作为研究节肢动物等蜕皮动物早期演化的外群。[S1]
+这些研究者比较了 Priapulus caudatus 的完整线粒体基因组和 42 个核基因，发现它的大多数相关基因比线虫的对应基因演化得慢。结果显示，它多数相关基因的演化速率低于线虫的对应基因，因此适合作为外群，用于推断节肢动物等蜕皮动物的早期演化。[S1]
 
-秀丽隐杆线虫和果蝇的肠道发育方式比较特殊。Martín-Durán 与 Hejnol（2015）研究了 Priapulus caudatus 的消化道，发现尽管形成过程不同，消化道各区域的部分基因表达仍较为保守。[S2]
+秀丽隐杆线虫和果蝇的肠道发育方式较特殊。Martín-Durán 与 Hejnol（2015）研究了 Priapulus caudatus 的消化道，发现尽管形成过程不同，消化道各区域的部分基因表达仍较保守。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1033111`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 581 MYA，区间 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。[S5]
+OneZoom 生命树收录了该物种的叶节点（OTT `1033111`），叶节点不含年代信息。[S4] 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 最近共同祖先的中位分化时间为 581 MYA，区间为 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-体形呈管状，前端有带刺的吻部。[S1] 消化道包括外胚层来源的前肠和肛门，中部至少部分来自内胚层。发育过程中，口先从腹侧凹入，随后移到身体前端。[S2]
+成体呈管状，前端具带刺吻部。[S1] 消化道包含外胚层来源的前肠和肛门，中部至少部分来自内胚层。发育时，口先从腹侧凹入，随后移至身体前端。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000485595.1`，记录名为 Priapulus caudatus，级别 Scaffold，总长 511,723,334 bp，该记录没有给出染色体数。[S3] 2006 年的研究使用了该种完整的线粒体基因组和 42 个核基因，认为其线粒体基因顺序可能自寒武纪以来没有改变。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000485595.1`，记录名为 Priapulus caudatus，级别为 Scaffold，总长 511,723,334 bp，未给出染色体数。[S3] 2006 年的研究分析了该种完整的线粒体基因组和 42 个核基因，认为其线粒体基因顺序可能自寒武纪以来未发生变化。[S1]
 
 ---
 
@@ -82,20 +82,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000485595.1`，记录名为 Priapulus caudatus，级别 Scaffold，总长 511,723,334 bp，该记录没有给出染色体数。[S3] 2006 年的研究使用了该种完整的线粒体基因组和 42 个核基因，认为其线粒体基因顺序可能自寒武纪以来没有改变。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCF_000485595.1`，记录名为 Priapulus caudatus，级别为 Scaffold，总长 511,723,334 bp，未给出染色体数。[S3] 2006 年的研究分析了该种完整的线粒体基因组和 42 个核基因，认为其线粒体基因顺序可能自寒武纪以来未发生变化。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-不同蜕皮动物的消化道虽然形成方式不同，但参与划分消化道区域的多个基因仍然保守。[S2]
+不同蜕皮动物的消化道形成过程不同，但参与划分消化道区域的多个基因保持保守。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-保守的基因表达如何在不同蜕皮动物中产生不同的消化道形态，仍需进一步研究。
+保守的基因表达如何在不同蜕皮动物中形成不同的消化道形态，仍需进一步研究。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 581 MYA，区间 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。
-- IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501343/iucnRedListCategory）。
+- 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Priapulus caudatus 与 Caenorhabditis elegans 最近共同祖先的中位分化时间为 581 MYA，区间为 542.9 - 619.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/37621/6239）。
+- IUCN 类别为 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2501343/iucnRedListCategory）。
 
 ---
 

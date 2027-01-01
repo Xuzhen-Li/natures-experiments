@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> 激烈火球菌是超嗜热古菌。2001 年的研究比较了火球菌属三个近缘超嗜热物种的完整基因组，其中包括激烈火球菌。[S1]
+> 激烈火球菌是超嗜热古菌。2001 年的研究比较了火球菌属三个近缘超嗜热物种的完整基因组，激烈火球菌在其中。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Pyrococcus` |
 | 种 Species | `Pyrococcus furiosus` |
 
-> **分类路径**：`Archaea > Methanobacteriota > Thermococci > Thermococcales > Thermococcaceae > Pyrococcus > Pyrococcus furiosus`（OneZoom 节点 OTT `1043510`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Archaea / Methanobacteriota / Thermococci / Thermococcales / Thermococcaceae。中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。
+> **分类路径**：`Archaea > Methanobacteriota > Thermococci > Thermococcales > Thermococcaceae > Pyrococcus > Pyrococcus furiosus`（OneZoom 节点 OTT `1043510`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Archaea / Methanobacteriota / Thermococci / Thermococcales / Thermococcaceae。中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼均有出处，不能写成单一标准名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png/960px-Coloured-scanning-electron-micrograph-of-Pyrococcus-furiosus-cells-Photograph-ANP.png" alt="激烈火球菌 Pyrococcus furiosus" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，许可为 CC BY，来源与许可见图下方，文件未改动。
 
 ![激烈火球菌中的丙醇代谢途径](../../../../../../../../figures/verified_20270101_wave7/OA61_pyrococcus.jpg)
 
@@ -41,21 +41,21 @@
 
 ## 自然志 · 超嗜热古菌的基因组可塑性
 
-激烈火球菌（*Pyrococcus furiosus*）是古菌。Lecompte 等（2001）比较了火球菌属三个近缘超嗜热古菌的完整基因组：Pyrococcus abyssi、Pyrococcus horikoshii 和 Pyrococcus furiosus。[S1]
+激烈火球菌（*Pyrococcus furiosus*）属于古菌。Lecompte 等（2001）比较了火球菌属三个近缘超嗜热古菌的完整基因组，包括 Pyrococcus abyssi、Pyrococcus horikoshii 和 Pyrococcus furiosus。[S1]
 
-在基因组水平上，比较显示火球菌染色体的四个区域保守程度不同，这与介导 DNA 重排的遗传元件位置有关。作者列出的主要机制包括与复制终点相关的重排、插入序列介导的重组，以及在 tRNA 基因内的 DNA 整合。[S1]
+基因组比较显示，火球菌染色体的四个区域保守程度不同，这与介导 DNA 重排的遗传元件位置有关。作者列出的主要机制包括复制终点相关重排、插入序列介导的重组，以及 tRNA 基因内的 DNA 整合。[S1]
 
 作者认为，这些机制合在一起，使这些超嗜热古菌具有很高的基因组可塑性，至少可以和近缘细菌之间观察到的可塑性相比。[S1]
 
-O'Quinn 等（2025）把激烈火球菌改造为生产 1-丙醇的菌株，并比较了目标产物 1-丙醇和副产物乙醇的代谢途径。这篇论文讨论的是工程菌株，不是野生型生活史的描述。[S2]
+O'Quinn 等（2025）将激烈火球菌改造成生产 1-丙醇的菌株，并比较了目标产物 1-丙醇与副产物乙醇的代谢途径。该论文讨论的是工程菌株，并非野生型生活史描述。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `1043510`），叶节点不带年代。物种本身的精确起源年代标 `[待确认]`。
+OneZoom 生命树收录了该物种叶节点（OTT `1043510`），叶节点不含年代信息。物种本身的精确起源年代标 `[待确认]`。
 
-这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]
+这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 最近共同祖先的中位分化时间为 365 MYA，区间为 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]
 
 ---
 
@@ -63,7 +63,7 @@ OneZoom 生命树收录该物种叶节点（OTT `1043510`），叶节点不带�
 
 超嗜热古菌。扫描电镜图显示相互连接的鞭毛。[主图说明]
 
-NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Complete Genome，总长 1,889,914 bp，1 条染色体。[S3]
+NCBI Datasets 参考记录编号为 `GCF_008245085.1`，株系 DSM 3638，级别为 Complete Genome，总长 1,889,914 bp，包含 1 条染色体。[S3]
 
 ---
 
@@ -90,21 +90,21 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 参考记录为 `GCF_008245085.1`，株系 DSM 3638，级别 Complete Genome，总长 1,889,914 bp，1 条染色体。[S3]
+NCBI Datasets 参考记录编号为 `GCF_008245085.1`，株系 DSM 3638，级别为 Complete Genome，总长 1,889,914 bp，包含 1 条染色体。[S3]
 
 ### 2. 已阐明的核心分子机制
 
-2001 年对三个火球菌完整基因组的比较，指出复制终点相关重排、插入序列介导的重组和 tRNA 基因内整合，共同造成很高的基因组可塑性。
+2001 年对比三个火球菌完整基因组后，作者指出复制终点相关重排、插入序列介导的重组和 tRNA 基因内整合，共同导致较高的基因组可塑性。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 超嗜热生活方式与这些重排机制之间的关系，本页引用的比较基因组论文没有写成因果结论。
+[推测] 超嗜热生活方式与这些重排机制的关系，本页引用的比较基因组论文未作因果结论。
 
 ### 4. 待核实事项
 
-- 中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼都有出处，不能写成只有一个标准名。
-- 把本种放进「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页没有引用专门的 DNA 修复实验，归类把握标为部分。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 的最近共同祖先中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]
+- 中文维基百科「火球菌属」条目把模式种 Pyrococcus furiosus 写作「激烈热球菌」：https://zh.wikipedia.org/wiki/火球菌属 。本页标题用「激烈火球菌」。两个称呼均有出处，不能写成单一标准名。
+- 将本种列入「DNA 损伤、干燥、高盐和寒冷中怎样活下来」，依据是超嗜热古菌这一身份，本页未引用专门的 DNA 修复实验，归类把握标为部分。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Pyrococcus furiosus 与 Pyrococcus abyssi 最近共同祖先的中位分化时间为 365 MYA，区间 35.7 - 693.8 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2261/29292）。[S6]
 
 ---
 

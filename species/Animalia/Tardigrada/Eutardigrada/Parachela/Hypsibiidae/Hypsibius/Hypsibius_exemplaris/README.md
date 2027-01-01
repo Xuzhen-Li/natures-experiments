@@ -6,7 +6,7 @@
 **遗传学问题标签**：`耐脱水 / 复苏`
 **大生物学问题**：[DNA 损伤、干燥、高盐和寒冷中怎样活下来](../../../../../../../questions.md#dna-repair-extremes)
 
-> Hypsibius exemplaris 是一种可在实验室培养的缓步动物，成体和胚胎都透明。[S2]
+> Hypsibius exemplaris 是一种可在实验室培养的缓步动物，成体和胚胎均透明。[S2]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Hypsibius` |
 | 种 Species | `Hypsibius exemplaris` |
 
-> **分类路径**：`Animalia > Tardigrada > Eutardigrada > Parachela > Hypsibiidae > Hypsibius > Hypsibius exemplaris`（OneZoom 节点 OTT `7485612`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Tardigrada / Eutardigrada / Parachela / Hypsibiidae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Animalia > Tardigrada > Eutardigrada > Parachela > Hypsibiidae > Hypsibius > Hypsibius exemplaris`（OneZoom 节点 OTT `7485612`）。GBIF Backbone 将本种记为 ACCEPTED，分类路径为 Animalia / Tardigrada / Eutardigrada / Parachela / Hypsibiidae。本页标题使用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="../../../../../../../../figures/verified_20270101_wave14d/PMC7062702_photo.jpg" alt="Hypsibius exemplaris" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，许可为 CC BY，来源与许可见图下方，文件未作改动。
 
 ![Hypsibius exemplaris 含水和干燥状态下的细胞超微结构](../../../../../../../../figures/verified_20270101_wave14d/PMC7062702.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 缓步动物干燥后，细胞内部发生了什么
 
-Hypsibius exemplaris 在室温下不到两周就能繁殖一代。研究者已建立显微注射、免疫定位、原位杂交和 RNA 干扰等方法，用于研究这种动物。[S2]
+Hypsibius exemplaris 在室温下不到两周即可繁殖一代。研究者已建立显微注射、免疫定位、原位杂交和 RNA 干扰等方法，用于研究这种动物。[S2]
 
-缓步动物干燥时会收缩成桶状。Richaud 等（2020）用透射电子显微镜比较了含水和干燥的个体，发现干燥前后细胞器的结构总体相似，细胞数量没有显著差异，但干燥后细胞和线粒体都变小了。[S1]
+干燥时，缓步动物会收缩成桶状。Richaud 等（2020）用透射电子显微镜比较了含水与干燥个体。干燥前后细胞器结构总体相近，细胞数量无显著差异，但干燥后细胞和线粒体均缩小。[S1]
 
-干燥个体中出现了内质网密集的分泌细胞，它们与包围各个细胞的特殊细胞外结构关系密切。作者推测，这种结构可能是积累了保护细胞的物质。复水 24 小时后，细胞结构与未干燥个体相似。[S1]
+干燥个体中出现了内质网密集的分泌细胞，它们与包围各个细胞的特殊细胞外结构关系密切。作者推测，这种结构可能积累了保护细胞的物质。复水 24 小时后，细胞结构与未干燥个体相近。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `7485612`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 853 MYA，区间 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。[S5]
+OneZoom 生命树收录了该物种叶节点（OTT `7485612`），叶节点不含年代信息。[S4] 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 最近共同祖先的中位分化时间为 853 MYA，区间为 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-微型缓步动物，成体和胚胎透明；干燥时收缩成桶状。[S1][S2]
+成体和胚胎透明的微型缓步动物，干燥时收缩成桶状。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCA_002082055.1`，记录名为 Hypsibius exemplaris，级别 Scaffold，总长 104,154,999 bp，该记录没有给出染色体数。[S3] 实验室可用显微注射、RNA 干扰和转录组等方法研究该种。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCA_002082055.1`，记录名为 Hypsibius exemplaris，级别为 Scaffold，总长 104,154,999 bp，未给出染色体数。[S3] 实验室可用显微注射、RNA 干扰和转录组等方法分析该种。[S2]
 
 ---
 
@@ -82,20 +82,20 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_002082055.1`，记录名为 Hypsibius exemplaris，级别 Scaffold，总长 104,154,999 bp，该记录没有给出染色体数。[S3] 实验室可用显微注射、RNA 干扰和转录组等方法研究该种。[S2]
+NCBI Datasets 记录的参考基因组编号为 `GCA_002082055.1`，记录名为 Hypsibius exemplaris，级别为 Scaffold，总长 104,154,999 bp，未给出染色体数。[S3] 实验室可用显微注射、RNA 干扰和转录组等方法分析该种。[S2]
 
 ### 2. 已阐明的核心分子机制
 
-干燥时细胞和线粒体缩小，并出现与分泌细胞有关的特殊细胞外结构；复水后这些变化消失。[S1]
+干燥时细胞和线粒体缩小，并出现与分泌细胞相关的特殊细胞外结构。复水后这些变化消失。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-干燥时细胞外结构由哪些分子组成，以及它是否直接保护细胞，仍需实验验证。
+干燥时细胞外结构的分子组成，以及它是否直接保护细胞，仍需实验验证。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 的最近共同祖先中位分化时间为 853 MYA，区间 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。
-- IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9800250/iucnRedListCategory）。
+- 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Hypsibius exemplaris 与 Caenorhabditis elegans 最近共同祖先的中位分化时间为 853 MYA，区间为 726.4 - 978.6 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/2072580/6239）。
+- IUCN 类别为 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9800250/iucnRedListCategory）。
 
 ---
 

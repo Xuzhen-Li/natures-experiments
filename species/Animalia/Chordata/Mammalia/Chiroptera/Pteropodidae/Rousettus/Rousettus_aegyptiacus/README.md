@@ -6,7 +6,7 @@
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
-> 埃及果蝠是马尔堡病毒的自然储存宿主。该物种的基因组揭示，其 NK 细胞受体 `KLRC/KLRD` 家族、MHC I 类基因与 I 型干扰素发生了显著扩展与多样化，黏膜类器官亦组成性高表达 `IFNε` 与干扰素刺激基因。不过，姐妹属黑果蝠中报道的 NLRP3 炎症小体减弱，以及其他蝙蝠中发现的 STING `S358` 替换，均不能直接等同于埃及果蝠自身的实验结论。
+> 埃及果蝠是马尔堡病毒的自然储存宿主。基因组分析显示，它的 NK 细胞受体 `KLRC/KLRD` 家族、MHC I 类基因和 I 型干扰素明显扩展且多样化，黏膜类器官也组成性高表达 `IFNε` 和干扰素刺激基因。不过，姐妹属黑果蝠报道的 NLRP3 炎症小体减弱，以及其他蝙蝠发现的 STING `S358` 替换，都不能直接算作埃及果蝠自身的实验结论。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -19,7 +19,7 @@
 | 种 Species | `Rousettus aegyptiacus` |
 
 > **分类路径**：`Animalia > Chordata > Mammalia > Chiroptera > Pteropodidae > Rousettus > Rousettus aegyptiacus`（本地生命树叶节点 OTT `813034`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `2432953`）采纳接受名 `Rousettus aegyptiacus (E.Geoffroy, 1810)`，完整七级分类为 `Animalia > Chordata > Mammalia > Chiroptera > Pteropodidae > Rousettus > Rousettus aegyptiacus`。NCBI TaxID 为 `9407`，谱系包含 `Chiroptera; Yinpterochiroptera; Pteropodoidea; Pteropodidae; Rousettinae; Rousettus`。本地 OneZoom 叶节点为 `Rousettus aegyptiacus`（leaf `886790`，IUCN `LC`）；上级节点分别为科 `Pteropodidae`（OTT `574742`，age `20.818925`）、全大写命名的目节点 `CHIROPTERA`（OTT `574724`，age `59.056075`）与纲 `Mammalia`（OTT `244265`，age `180.0`）。库内既未设立 `Rousettus` 属的具名节点，也不含名为 `Chiroptera` 的节点。
+> **分类阶元说明**：GBIF Backbone（usageKey `2432953`）采用的接受名为 `Rousettus aegyptiacus (E.Geoffroy, 1810)`，完整七级分类为 `Animalia > Chordata > Mammalia > Chiroptera > Pteropodidae > Rousettus > Rousettus aegyptiacus`。NCBI TaxID 为 `9407`，谱系包含 `Chiroptera; Yinpterochiroptera; Pteropodoidea; Pteropodidae; Rousettinae; Rousettus`。本地 OneZoom 叶节点为 `Rousettus aegyptiacus`（leaf `886790`，IUCN `LC`），上级节点依次是科 `Pteropodidae`（OTT `574742`，age `20.818925`）、全大写命名的目节点 `CHIROPTERA`（OTT `574724`，age `59.056075`）和纲 `Mammalia`（OTT `244265`，age `180.0`）。库内没有设立 `Rousettus` 属的具名节点，也没有名为 `Chiroptera` 的节点。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Egyptian.fruitbat.arp.jpg/960px-Egyptian.fruitbat.arp.jpg" alt="埃及果蝠 Rousettus aegyptiacus 倒挂取食橙片" width="100%" />
@@ -38,31 +38,31 @@
 
 ## 自然志 · 带毒而不烧起来的储存宿主，以及必须分开写的姐妹属实验
 
-埃及果蝠属于旧大陆狐蝠科，是马尔堡病毒的自然储存宿主。2018 年，Pavlovich 等人为比较人类与蝙蝠抗病毒机制的差异，测序、组装并解析了 *Rousettus aegyptiacus* 基因组，并在文中写明，该物种是马尔堡病毒的自然储存宿主，也是当时已知唯一的丝状病毒储存宿主。基因组分析显示，其 NK 细胞受体 `KLRC/KLRD` 家族、MHC I 类基因与 I 型干扰素均经历了扩展与多样化，与其他哺乳动物的功能对应物差异明显。作者据此提出，蝙蝠无症状带毒的关键或许在于免疫耐受，而非更剧烈的抗病毒杀伤。[S1] PMC 全文核实该研究的测序对象确为 *Rousettus aegyptiacus*；不过，论文当年发布的组装编号与现行 `GCA_014176215.2` 是否属于同一版本，尚未从 2018 年论文补充材料与 Datasets 交叉核对，暂记 `[待确认]`。
+埃及果蝠属于旧大陆狐蝠科，是马尔堡病毒的自然储存宿主。2018 年，Pavlovich 等人为了比较人类和蝙蝠的抗病毒机制，测序、组装并解析了 *Rousettus aegyptiacus* 的基因组。论文写明，它是马尔堡病毒的自然储存宿主，也是当时已知唯一的丝状病毒储存宿主。基因组分析显示，它的 NK 细胞受体 `KLRC/KLRD` 家族、MHC I 类基因和 I 型干扰素都有扩展和多样化，与其他哺乳动物的功能对应基因差异明显。作者据此提出，蝙蝠无症状带毒的关键可能在于免疫耐受，而不是更强的抗病毒杀伤。[S1] 从 PMC 全文可以确认，这项研究的测序对象确实是 *Rousettus aegyptiacus*。不过，论文当年发布的组装编号与现行 `GCA_014176215.2` 是否为同一版本，还没有对照 2018 年论文补充材料和 Datasets 交叉核对，暂记 `[待确认]`。
 
-学界常把蝙蝠的免疫特色概括为「炎症开关拧小了」，但这一判断必须严格按物种拆分。2019 年，Ahn 等人报道，与人或小鼠的对应细胞相比，蝙蝠原代免疫细胞中的 NLRP3 炎症小体激活明显减弱，背后涉及转录启动下调、一种新的剪接变体以及蝙蝠 NLRP3 富亮氨酸重复结构域的改变。该文 PubMed 摘要仅泛称 bat，并未写明种名；核查 PMC 全文实验部分可知，所用 PBMC 取自姐妹属黑果蝠 *Pteropus alecto*（OTT `813028`），并延伸至 *Myotis davidii*，全文并未出现 `Rousettus`（计数为 0）。因此，这项结论属于黑果蝠的实验证据，不能直接归为埃及果蝠自身的 NLRP3 结果。[S2] 埃及果蝠自身的 NLRP3 炎症小体是否同样减弱，目前仍为 `[待确认]`。
+学界常把蝙蝠的免疫特点概括为炎症反应偏弱，但这类判断必须分物种来看。2019 年，Ahn 等人报道，与人或小鼠的对应细胞相比，蝙蝠原代免疫细胞中 NLRP3 炎症小体的激活明显减弱，涉及转录启动下调、一种新的剪接变体，以及蝙蝠 NLRP3 富亮氨酸重复结构域的变化。这篇论文的 PubMed 摘要只笼统写作 bat，没有写明种名。查看 PMC 全文的实验部分可知，所用 PBMC 取自姐妹属的黑果蝠 *Pteropus alecto*（OTT `813028`），同时也涉及 *Myotis davidii*，全文没有出现 `Rousettus`（计数为 0）。这项结论属于黑果蝠的实验证据，不能直接归为埃及果蝠自身的 NLRP3 结果。[S2] 埃及果蝠自身的 NLRP3 炎症小体是否同样减弱，目前仍为 `[待确认]`。
 
-STING 信号通路同样不能跨属混用。2018 年，Xie 等人证实，蝙蝠 STING 蛋白第 358 位高度保守的丝氨酸发生了替换，导致依赖 STING 的干扰素激活减弱；若将该位点改回 `S358`，便可恢复 STING 功能，并重新带来干扰素激活与病毒抑制效应。PMC 全文显示，这项功能实验所克隆的 STING 分别取自 *Myotis davidii*、*Pteropus alecto* 与 *Rhinolophus sinicus* 的脾脏组织，全文 `Rousettus` 计数同样为 0，故不能写成埃及果蝠自身的 STING 实验；埃及果蝠 STING 第 358 位残基是否也存在同样替换，仍记作 `[待确认]`。[S3] 同科的非洲草黄色果蝠 *Eidolon helvum* 在该文中仅用作 STING 预测序列来源，同样不属于埃及果蝠的功能实验。
+STING 信号通路的结论同样不能跨属套用。2018 年，Xie 等人证实，蝙蝠 STING 蛋白第 358 位高度保守的丝氨酸出现替换，使依赖 STING 的干扰素激活减弱；把这个位点改回 `S358` 后，STING 功能恢复，干扰素激活和病毒抑制效应也随之恢复。PMC 全文显示，这项功能实验克隆的 STING 分别取自 *Myotis davidii*、*Pteropus alecto* 和 *Rhinolophus sinicus* 的脾脏组织，全文 `Rousettus` 计数同样为 0，不能写成埃及果蝠自身的 STING 实验；埃及果蝠 STING 第 358 位残基是否也有同样替换，仍记作 `[待确认]`。[S3] 同科的非洲草黄色果蝠 *Eidolon helvum* 在文中只用来提供 STING 预测序列，同样不属于埃及果蝠的功能实验。
 
-直接针对埃及果蝠自身的免疫细胞图谱由 Friedrichs 等人在 2022 年绘就。研究团队结合单细胞 RNA 测序与免疫染色面板，刻画了埃及果蝠幼体、亚成体与成体的免疫细胞景观。结果显示，幼体富集 CD79a+ B 细胞，成体则以中性粒细胞、CD206+ 髓系细胞和 CD3+ T 细胞为主；尽管各类细胞的频率随年龄更替，循环与组织驻留髓系细胞的吞噬能力，以及外周与脾脏淋巴细胞的增殖能力，在幼体与成体之间仍保持相近水平。[S4]
+Friedrichs 等人在 2022 年直接绘制了埃及果蝠自身的免疫细胞图谱。他们结合单细胞 RNA 测序和免疫染色组合，分析了幼体、亚成体和成体的免疫细胞构成。幼体中 CD79a+ B 细胞较多，成体则以中性粒细胞、CD206+ 髓系细胞和 CD3+ T 细胞为主。虽然各类细胞的比例会随年龄变化，但在幼体和成体中，循环与组织驻留髓系细胞的吞噬能力相近，外周与脾脏淋巴细胞的增殖能力也相近。[S4]
 
-在病毒识别环节，Schoen 等人于 2023 年比较了人类、*Myotis daubentonii* 与 *Rousettus aegyptiacus* 的 RIG-I。实验表明，埃及果蝠的 RIG-I 与人类 RIG-I 均能识别 SARS-CoV-2 感染；作者据此认为，蝙蝠能够携带人畜共患病毒的能力，看来取决于其他特征。[S5]
+关于病毒识别，Schoen 等人于 2023 年比较了人类、*Myotis daubentonii* 和 *Rousettus aegyptiacus* 的 RIG-I。实验表明，埃及果蝠的 RIG-I 与人类 RIG-I 均能识别 SARS-CoV-2 感染；作者据此认为，蝙蝠能够携带人畜共患病毒的能力，看来取决于其他特征。[S5]
 
-聚焦黏膜界面，Kellner 等人在 2025 年构建出能够再现 *Rousettus aegyptiacus* 体内上皮细胞多样性的呼吸道与肠道类器官，以解析这一高致病性马尔堡病毒（MARV）自然储存宿主的局部防线。与人类对应类器官相比，埃及果蝠的类器官及黏膜组织在静息状态下便组成性高表达多种固有免疫效应分子，包括 I 型干扰素 ε（`IFNε`）与干扰素刺激基因（ISG）；感染包括马尔堡病毒在内的多种病毒后，又会强烈诱导 I/III 型干扰素应答。[S6]
+Kellner 等人在 2025 年培养了 *Rousettus aegyptiacus* 的呼吸道和肠道类器官。这些类器官能再现体内上皮细胞的多样性，可用于研究这种高致病性马尔堡病毒（MARV）自然储存宿主的黏膜防御。与人类对应的类器官相比，埃及果蝠的类器官和黏膜组织在静息状态下就组成性高表达多种固有免疫效应分子，包括 I 型干扰素 ε（`IFNε`）和干扰素刺激基因（ISG）；感染马尔堡病毒等多种病毒后，还会强烈诱导 I/III 型干扰素应答。[S6]
 
-体内实验感染进一步表明，不同病毒会改写埃及果蝠的肝脏应答。Kirejczyk 等人于 2025 年分别用马尔堡病毒与 Kasokero 病毒感染埃及果蝠，对比分析肝脏病理与先天免疫变化。感染后第 3 天，正在复制的 MARV 原位杂交信号比 KASV 低 300 倍，免疫细胞募集稀少，干扰素刺激应答也较为局限，提示埃及果蝠对 MARV 复制具有很强的控制能力，并倾向于非细胞裂解性清除。[S7]
+体内感染实验显示，埃及果蝠的肝脏对不同病毒的反应差别很大。Kirejczyk 等人于 2025 年分别用马尔堡病毒和 Kasokero 病毒感染埃及果蝠，对比肝脏病理和先天免疫变化。感染后第 3 天，正在复制的 MARV 原位杂交信号比 KASV 低 300 倍，免疫细胞募集很少，干扰素刺激应答也局限在较小范围。这提示埃及果蝠能强力控制 MARV 复制，并倾向于以非细胞裂解方式清除病毒。[S7]
 
-2026 年，Elbert 等人给出了埃及果蝠淋巴系统的大体、组织学与免疫组织化学图谱。该文摘要写明埃及果蝠是马尔堡病毒与 Ravn 病毒唯一确认的自然储存宿主，并描述其脾脏边缘区发达；此文献未列入 7 篇主表，目前细节以摘要为限。[S10]
+2026 年，Elbert 等人发表了埃及果蝠淋巴系统的大体、组织学和免疫组织化学图谱。摘要写明，埃及果蝠是马尔堡病毒和 Ravn 病毒唯一确认的自然储存宿主，脾脏边缘区发达。这篇文献未列入 7 篇主表，目前细节以摘要为限。[S10]
 
-在站内档案的横向对照中，裸鼹鼠可作为长寿与抗癌哺乳动物对照，长颈鹿与韦德尔氏海豹提供了现成的哺乳动物档案，护士鲨则是脾脏免疫演化的远缘锚点。由于目前核查的资料尚未收录埃及果蝠相对体型的定量寿命数据（暂记 `[待确认]`），本档案的问题标签仅使用 `immune_innovation`。
+在站内已有档案中，裸鼹鼠可作长寿和抗癌哺乳动物对照，长颈鹿和韦德尔氏海豹是现成的哺乳动物参照，护士鲨则用作脾脏免疫演化的远缘对照。由于已核查资料中还没有埃及果蝠相对体型的定量寿命数据（暂记 `[待确认]`），本档案的问题标签只使用 `immune_innovation`。
 
 ---
 
 ## 演化时间坐标
 
-埃及果蝠所在的谱系横跨 `侏罗纪（Jurassic）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 与 `第四纪（Quaternary）` 四个地质时代。在本地 OneZoom 生命树中，叶节点 *Rousettus aegyptiacus*（OTT `813034`）本身未标注年代，库内也不含 `Rousettus` 属节点；向上追溯各级具名节点，科 `Pteropodidae`（OTT `574742`）定年为 `20.818925 Ma`（新近纪），目 `CHIROPTERA`（OTT `574724`）为 `59.056075 Ma`（古近纪），纲 `Mammalia`（OTT `244265`）回溯至 `180.0 Ma`（侏罗纪），门 `Chordata`（OTT `125642`）则位于 `540.0 Ma`。
+埃及果蝠所在的谱系横跨 `侏罗纪（Jurassic）`、`古近纪（Paleogene）`、`新近纪（Neogene）` 和 `第四纪（Quaternary）` 四个地质时代。在本地 OneZoom 生命树中，叶节点 *Rousettus aegyptiacus*（OTT `813034`）本身没有标注年代，库内也不含 `Rousettus` 属节点。向上追溯各级具名节点，科 `Pteropodidae`（OTT `574742`）定年为 `20.818925 Ma`（新近纪），目 `CHIROPTERA`（OTT `574724`）为 `59.056075 Ma`（古近纪），纲 `Mammalia`（OTT `244265`）为 `180.0 Ma`（侏罗纪），门 `Chordata`（OTT `125642`）位于 `540.0 Ma`。
 
-就物种尺度而言，埃及果蝠自身的精确起源年代目前仍为 `[待确认]`。现生个体延续至第四纪，IUCN 评级为 `LC`。
+埃及果蝠自身的精确起源年代目前仍为 `[待确认]`。现生个体延续至第四纪，IUCN 评级为 `LC`。
 
 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Rousettus aegyptiacus 与 Rousettus obliviosus 的最近共同祖先中位分化时间为 5.9 MYA，区间 3.7 - 8.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/9407/705079）。[S359]
 
@@ -70,13 +70,13 @@ STING 信号通路同样不能跨属混用。2018 年，Xie 等人证实，蝙�
 
 ## 身体构造与关键表型
 
-在宿主生态与免疫基因库方面，Pavlovich 等人在 2018 年指出，*Rousettus aegyptiacus* 是马尔堡病毒的自然储存宿主，也是当时已知唯一的丝状病毒储存宿主。其基因组中的 `KLRC/KLRD`、MHC I 与 I 型干扰素家族显著扩展并多样化，与其他哺乳动物的功能对应物迥然不同，作者据此提出耐受可能是无症状带毒的关键。[S1]
+Pavlovich 等人在 2018 年指出，*Rousettus aegyptiacus* 是马尔堡病毒的自然储存宿主，也是当时已知唯一的丝状病毒储存宿主。它基因组中的 `KLRC/KLRD`、MHC I 和 I 型干扰素家族明显扩展且多样化，与其他哺乳动物的功能对应基因差异很大，作者据此认为耐受可能是无症状带毒的关键。[S1]
 
-在细胞组成与病毒识别层面，埃及果蝠的免疫细胞景观呈现清晰的年龄分层：幼体富集 CD79a+ B 细胞，成体则以中性粒细胞、CD206+ 髓系细胞和 CD3+ T 细胞为主，脾脏淋巴细胞增殖水平在幼体与成体之间相近。[S4] 病毒感应器方面，埃及果蝠与人类的 RIG-I 均能识别 SARS-CoV-2 感染，说明其带毒能力看来取决于其他特征。[S5]
+埃及果蝠的免疫细胞组成随年龄变化明显：幼体中 CD79a+ B 细胞富集，成体以中性粒细胞、CD206+ 髓系细胞和 CD3+ T 细胞为主，但幼体和成体的脾脏淋巴细胞增殖水平相近。[S4] 病毒识别上，埃及果蝠和人类的 RIG-I 都能识别 SARS-CoV-2 感染，说明它的带毒能力可能取决于其他特征。[S5]
 
-在黏膜防御与脏器感染应答上，埃及果蝠的呼吸道与肠道类器官能够再现体内上皮多样性，组成性高表达 `IFNε` 与 ISG，并在感染后强烈诱导 I/III 型干扰素。[S6] 体内实验感染则显示其肝脏对不同病毒区别响应：感染后第 3 天（3 DPI），复制中的 MARV 信号较 KASV 低 300 倍，免疫细胞募集稀少，IFN 刺激应答局限。[S7]
+埃及果蝠的呼吸道和肠道类器官能再现体内上皮多样性，组成性高表达 `IFNε` 和 ISG，感染后会强烈诱导 I/III 型干扰素。[S6] 体内感染实验则显示，它的肝脏对不同病毒反应不同：感染后第 3 天（3 DPI），正在复制的 MARV 信号比 KASV 低 300 倍，免疫细胞募集很少，IFN 刺激应答也比较局限。[S7]
 
-在参考基因组资源上，NCBI 目前同时将两条组装标注为 reference：一条是 2025 年发布的染色体级 GenBank 组装 `GCA_014176215.2`（`mRouAeg1.pri`），另一条是 2020 年发布的 Scaffold 级 RefSeq 组装 `GCF_014176215.1`（`mRouAeg1.p`）。[S8]
+NCBI 目前同时将两条组装标为 reference：一条是 2025 年发布的染色体级 GenBank 组装 `GCA_014176215.2`（`mRouAeg1.pri`），另一条是 2020 年发布的 Scaffold 级 RefSeq 组装 `GCF_014176215.1`（`mRouAeg1.p`）。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Em_-_Rousettus_aegyptiacus_-_1.jpg/960px-Em_-_Rousettus_aegyptiacus_-_1.jpg" alt="埃及果蝠 Rousettus aegyptiacus 动物园倒挂全身" width="100%" />
@@ -115,7 +115,7 @@ graph LR
 | 远缘比较对照 | **[韦德尔氏海豹](../../../../Carnivora/Phocidae/Leptonychotes/Leptonychotes_weddellii/README.md)** *Leptonychotes weddellii* | `175259` | 站内已有；脾脏储血与免疫接口 |
 | 远缘比较对照 | **[护士鲨](../../../../../Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md)** *Ginglymostoma cirratum* | `400227` | 站内已有脾脏免疫远缘锚点 |
 
-同一科内还可纳入马来大狐蝠 *Pteropus vampyrus*（OTT `448935`，IUCN `NT`）作为补充；若需跨亚目对照 Yangochiroptera 蝙蝠，可选用小棕蝠 *Myotis lucifugus*（OTT `342715`，IUCN `EN`）。Xie 等（2018）在功能实验中实际使用的是 *Myotis davidii*，其 OTT 编号尚未单独回查，暂记 `[待确认]`。
+同科内还可以加入马来大狐蝠 *Pteropus vampyrus*（OTT `448935`，IUCN `NT`）作为补充。如果要跨亚目对照 Yangochiroptera 蝙蝠，可以选用小棕蝠 *Myotis lucifugus*（OTT `342715`，IUCN `EN`）。Xie 等（2018）在功能实验中实际使用的是 *Myotis davidii*，它的 OTT 编号尚未单独回查，暂记 `[待确认]`。
 
 ---
 
@@ -123,31 +123,31 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-以 TaxID `9407` 配合 `filters.reference_only=true` 查询 NCBI Datasets v2，共返回 **2** 条均标为 `reference genome` 的记录（该 TaxID 下的公开组装总数为 `7`），此处将两条组装并列列出。[S8] 第一条为最新的染色体级 GenBank 组装 `GCA_014176215.2`（paired 为 `null`），其 assembly name 为 `mRouAeg1.pri`，assembly level 为 `Chromosome`，总长 `1,892,781,429 bp`，含 19 条染色体（`total_number_of_chromosomes=19`），scaffold N50 为 `113,811,895`，contig N50 为 `21,999,313`，scaffolds 与 contigs 数量分别为 `27` 与 `277`，发布于 `2025-12-17`，提交单位为 `Bat1K`，关联 BioSample `SAMN14734550`。该条记录的 `assembly_info.bioproject` 为 `null`（同一 BioSample 在 taxon 报告中关联至 `PRJNA628585`），annotation 亦为 `null`。
+用 TaxID `9407` 和 `filters.reference_only=true` 检索 NCBI Datasets v2，会返回 **2** 条均标为 `reference genome` 的记录（该 TaxID 下共有 `7` 条公开组装），下面并列列出。[S8] 第一条是最新的染色体级 GenBank 组装 `GCA_014176215.2`（paired 为 `null`），assembly name 为 `mRouAeg1.pri`，assembly level 为 `Chromosome`，总长 `1,892,781,429 bp`，含 19 条染色体（`total_number_of_chromosomes=19`），scaffold N50 为 `113,811,895`，contig N50 为 `21,999,313`，scaffolds 和 contigs 数量分别为 `27` 和 `277`。该组装发布于 `2025-12-17`，提交单位是 `Bat1K`，关联 BioSample `SAMN14734550`；其 `assembly_info.bioproject` 为 `null`（同一 BioSample 在 taxon 报告中关联至 `PRJNA628585`），annotation 也为 `null`。
 
-第二条为仍被标作 reference 的 RefSeq Scaffold 组装 `GCF_014176215.1`（配对组装 `GCA_014176215.1`），其 assembly name 为 `mRouAeg1.p`，assembly level 为 `Scaffold`，总长 `1,893,602,072 bp`，染色体计数为空（`total_number_of_chromosomes=null`），scaffold N50 为 `113,811,795`，contig N50 为 `21,999,313`，scaffolds 与 contigs 分别为 `29` 与 `271`，发布于 `2020-08-07`，附带注释 `NCBI Rousettus aegyptiacus Annotation Release 101`。
+第二条是仍标作 reference 的 RefSeq Scaffold 组装 `GCF_014176215.1`（配对组装 `GCA_014176215.1`），assembly name 为 `mRouAeg1.p`，assembly level 为 `Scaffold`，总长 `1,893,602,072 bp`，染色体计数为空（`total_number_of_chromosomes=null`），scaffold N50 为 `113,811,795`，contig N50 为 `21,999,313`，scaffolds 和 contigs 分别为 `29` 和 `271`，发布于 `2020-08-07`，附带注释 `NCBI Rousettus aegyptiacus Annotation Release 101`。
 
-使用参考基因组时须严守版本边界：既不能把 2020 年的 Scaffold 级 RefSeq 写成当前唯一参考，也不能把 2025 年的染色体级 GenBank 组装写成已有 RefSeq 配对。此外，Pavlovich 等（2018）所用组装版本与当前 `mRouAeg1.pri` 之间的对应关系仍为 `[待确认]`。[S1][S8]
+使用参考基因组时要分清这两个版本：既不能把 2020 年的 Scaffold 级 RefSeq 写成当前唯一的参考基因组，也不能把 2025 年的染色体级 GenBank 组装写成已有 RefSeq 配对。另外，Pavlovich 等（2018）所用组装版本与当前 `mRouAeg1.pri` 的对应关系仍为 `[待确认]`。[S1][S8]
 
-就实验可及性而言，埃及果蝠处于中等水平（`medium`）。该物种现已积累基因组、单细胞免疫图谱、RIG-I 功能比较、呼吸道与肠道类器官以及实验感染病理等多套体系；不过，常规基因编辑方案目前尚未核查到确切记载，暂记 `[待确认]`。
+埃及果蝠的实验可及性评定为中等（`medium`）。目前该物种已有基因组、单细胞免疫图谱、RIG-I 功能比较、呼吸道与肠道类器官以及实验感染病理等研究体系，但常规基因编辑方案尚未查到确切记载，暂记 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-直接来自埃及果蝠本种的分子与细胞证据已较为完整。2018 年发表于 *Cell* 的基因组研究揭示，其抗病毒相关基因家族（`KLRC/KLRD`、MHC I 与 I 型干扰素）发生了显著扩展与多样化。[S1] 2022 年发表于 *Cell Reports* 的单细胞免疫图谱刻画了该物种的免疫细胞年龄动态：幼体与成体的细胞组成不同，但吞噬功能与淋巴细胞增殖水平保持相似。[S4] 2023 年发表于 *Journal of Virology* 的研究证实，埃及果蝠的 RIG-I 能够识别 SARS-CoV-2 感染。[S5]
+直接来自埃及果蝠本种的分子和细胞证据已经比较完整。2018 年发表于 *Cell* 的基因组研究显示，它的抗病毒相关基因家族（`KLRC/KLRD`、MHC I 和 I 型干扰素）明显扩展且多样化。[S1] 2022 年发表于 *Cell Reports* 的单细胞免疫图谱记录了免疫细胞随年龄的变化：幼体和成体的细胞组成不同，但吞噬功能和淋巴细胞增殖水平相近。[S4] 2023 年发表于 *Journal of Virology* 的研究证实，埃及果蝠的 RIG-I 能识别 SARS-CoV-2 感染。[S5]
 
-在黏膜屏障与肝脏感染层面，2025 年发表于 *Nature Immunology* 的类器官研究表明，埃及果蝠上皮组成性高表达 `IFNε` 与 ISG。[S6] 同年发表于 *Antiviral Research* 的实验感染工作则揭示，埃及果蝠肝脏对 MARV 与 KASV 启动了截然不同的先天免疫应答。[S7]
+2025 年发表于 *Nature Immunology* 的类器官研究表明，埃及果蝠上皮组成性高表达 `IFNε` 和 ISG。[S6] 同年发表于 *Antiviral Research* 的感染实验显示，埃及果蝠肝脏对 MARV 和 KASV 启动了明显不同的先天免疫应答。[S7]
 
-同时必须划清姐妹属与其他蝙蝠的证据边界：Ahn 等（2019）关于 NLRP3 炎症小体的实验主体为黑果蝠 *Pteropus alecto*（兼及 *Myotis davidii*），而 Xie 等（2018）针对 STING `S358` 的功能实验物种则是 *Myotis davidii*、*Pteropus alecto* 与 *Rhinolophus sinicus*，均未直接检验埃及果蝠。[S2][S3]
+姐妹属和其他蝙蝠的研究不能直接混入本种结论：Ahn 等（2019）关于 NLRP3 炎症小体的实验对象是黑果蝠 *Pteropus alecto*（兼及 *Myotis davidii*），Xie 等（2018）的 STING `S358` 功能实验用的是 *Myotis davidii*、*Pteropus alecto* 和 *Rhinolophus sinicus*，都没有直接检测埃及果蝠。[S2][S3]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-第一项待解问题是埃及果蝠自身的 NLRP3 炎症小体是否与黑果蝠同样减弱 `[推测]`。由于 Ahn 等（2019）全文未出现 *Rousettus*，后续可利用埃及果蝠原代免疫细胞重复 NLRP3 激活读出，并与黑果蝠 *Pteropus alecto*（OTT `813028`）展开平行对照。
+第一项问题是，埃及果蝠自身的 NLRP3 炎症小体是否也像黑果蝠那样减弱 `[推测]`。Ahn 等（2019）全文没有出现 *Rousettus*，后续可用埃及果蝠原代免疫细胞重复检测 NLRP3 激活水平，并与黑果蝠 *Pteropus alecto*（OTT `813028`）平行对照。
 
-另一项开放问题是埃及果蝠 STING 第 358 位残基是否同样发生了替换 `[推测]`。鉴于 Xie 等（2018）的功能实验物种不含 *Rousettus*，可先在参考基因组中核对埃及果蝠的 STING 序列，再进一步开展干扰素激活实验，并与裸鼹鼠（OTT `1048195`）等哺乳动物对照。
+另一项问题是，埃及果蝠 STING 第 358 位残基是否同样存在替换 `[推测]`。Xie 等（2018）的功能实验不含 *Rousettus*，可先在参考基因组中核对埃及果蝠的 STING 序列，再做干扰素激活实验，并与裸鼹鼠（OTT `1048195`）等哺乳动物对照。
 
 ### 4. 待核实事项
 
-- Ahn 等（2019）关于 NLRP3 的实验主体为 *Pteropus alecto*，而非 *Rousettus aegyptiacus*。
+- Ahn 等（2019）关于 NLRP3 的实验对象为 *Pteropus alecto*，而非 *Rousettus aegyptiacus*。
 - Xie 等（2018）关于 STING `S358` 的功能实验未包含 *Rousettus*。
 - NCBI Datasets 同时返回两条 `reference genome`：2025 年的 `GCA_014176215.2` 与 2020 年的 `GCF_014176215.1`。
 - Pavlovich 等（2018）全文写明该文报道的 Raegyp2.0 组装登录号是 GenBank GCA_001466805.2 和 RefSeq GCF_001466805.2。这与当前组装 GCA_014176215.2（mRouAeg1.pri）不是同一个登录号。来源：Pavlovich et al. 2018, Cell, doi:10.1016/j.cell.2018.03.070。

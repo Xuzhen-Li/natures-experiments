@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，许可为 CC BY，来源与许可见图下方，文件未作改动。
 
 ![骑行纳古菌与宿主古菌的接触部位](../../../../../../../../figures/verified_20270101_wave12/PMC5468417.jpg)
 
@@ -41,27 +41,27 @@ Ignicoccus hospitalis 与骑行纳古菌不同功能类别蛋白质的检出情�
 
 ## 自然志 · 依赖宿主古菌的极小基因组
 
-骑行纳古菌（*Nanoarchaeum equitans*）是超嗜热古菌，可以与海洋超嗜热泉古菌 *Ignicoccus hospitalis* 共同生活。[S1][S2]
+骑行纳古菌（*Nanoarchaeum equitans*）属于超嗜热古菌，可与海洋超嗜热泉古菌 *Ignicoccus hospitalis* 共存。[S1][S2]
 
-Waters 等（2003）测定了它的基因组，长度为 490,885 bp，约 95% 的 DNA 被预测编码蛋白质或稳定 RNA。基因组保留了信息处理和修复所需的基因，却缺少合成脂类、辅因子、氨基酸或核苷酸的基因。作者据此认为，它与 Ignicoccus 的关系属于寄生。[S1]
+Waters 等（2003）测定了其基因组，全长 490,885 bp。约 95% 的 DNA 预测编码蛋白质或稳定 RNA。基因组保留了信息处理和修复所需基因，但缺少合成脂类、辅因子、氨基酸或核苷酸的基因。作者据此判定，它与 Ignicoccus 属于寄生关系。[S1]
 
-截至 2003 年，这是已测序的最小微生物基因组，作者称它为当时已知唯一的寄生古菌。与一些基因组正在缩减的寄生细菌不同，它的假基因和非编码区都很少。[S1]
+截至 2003 年，这是已测序的最小微生物基因组，作者称其为当时已知唯一的寄生古菌。与部分基因组正在缩减的寄生细菌不同，它的假基因和非编码区均较少。[S1]
 
-Heimerl 等（2017）用连续切片、聚焦离子束扫描电镜和电子断层扫描观察到，骑行纳古菌的细胞质可以与宿主的内膜系统直接接触。[S2]
+Heimerl 等（2017）利用连续切片、聚焦离子束扫描电镜与电子断层扫描观察到，骑行纳古菌的细胞质可与宿主内膜系统直接接触。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `395935`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]
+OneZoom 生命树收录了该物种叶节点（OTT `395935`），叶节点不含年代信息。[S4] 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 最近共同祖先的中位分化时间为 4147 MYA，本次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]
 
 ---
 
 ## 身体构造与关键表型
 
-寄居在宿主古菌表面的超嗜热古菌，细胞质可与宿主内膜系统直接接触。[S2]
+这种超嗜热古菌寄居于宿主古菌表面，细胞质可与宿主内膜系统直接接触。[S2]
 
-NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoarchaeum equitans Kin4-M，级别 Complete Genome，总长 490,885 bp，记录的染色体数为 1。[S3] 2003 年论文报道的基因组长度为 490,885 bp，与 NCBI 记录一致。[S1]
+NCBI Datasets 记录的基因组组装编号为 `GCF_000008085.1`，记录名为 Nanoarchaeum equitans Kin4-M，级别为 Complete Genome，总长 490,885 bp，染色体数为 1。[S3] 2003 年论文报道的基因组长度为 490,885 bp，与 NCBI 记录一致。[S1]
 
 ---
 
@@ -88,19 +88,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的基因组组装为 `GCF_000008085.1`，记录名为 Nanoarchaeum equitans Kin4-M，级别 Complete Genome，总长 490,885 bp，记录的染色体数为 1。[S3] 2003 年论文报道的基因组长度为 490,885 bp，与 NCBI 记录一致。[S1]
+NCBI Datasets 记录的基因组组装编号为 `GCF_000008085.1`，记录名为 Nanoarchaeum equitans Kin4-M，级别为 Complete Genome，总长 490,885 bp，染色体数为 1。[S3] 2003 年论文报道的基因组长度为 490,885 bp，与 NCBI 记录一致。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-基因组缺少多种生物合成途径；骑行纳古菌与宿主古菌之间可以形成直接的细胞质接触。[S1][S2]
+基因组缺少多种生物合成途径。骑行纳古菌与宿主古菌之间可形成直接的细胞质接触。[S1][S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-不同营养物质具体通过哪些分子途径从宿主进入骑行纳古菌，以及这种依赖关系何时形成，本页引用的两项研究没有完全解释。
+不同营养物质具体经哪些分子途径从宿主进入骑行纳古菌，以及这种依赖关系何时形成，这两项研究均未完全解释。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 的最近共同祖先中位分化时间为 4147 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]
+- 这不是物种本身的起源年代，而是谱系分化估计。TimeTree 给出 Nanoarchaeum equitans 与 Sulfolobus acidocaldarius 最近共同祖先的中位分化时间为 4147 MYA，本次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/160232/2285）。[S6]
 - IUCN 未评估（NE）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/10801319/iucnRedListCategory）。
 
 ---

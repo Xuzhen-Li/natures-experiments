@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+这张图来自开放获取论文，许可为 CC BY。图下方标有来源和许可，文件原样保存，未改动。
 
 ![Folsomia candida 水平转移基因的来源和功能](../../../../../../../../figures/verified_20270101_wave14c/PMC5490193.jpg)
 
@@ -37,17 +37,17 @@
 
 ## 自然志 · 跳虫怎样适应土壤生活
 
-Folsomia candida 分布于世界各地的土壤中。实验室常用干酵母饲养它，也常用它检测农药和污染物对土壤节肢动物的影响。[S2]
+Folsomia candida 分布于世界各地的土壤中。实验室常用干酵母饲养它，也用它评估农药和污染物对土壤节肢动物的影响。[S2]
 
-Faddeeva-Vakhrusheva 等（2017）测定了它 221.7 Mb 的基因组，并组装了其内共生菌沃尔巴克体的基因组。该种在沃尔巴克体存在时进行孤雌生殖。[S1]
+Faddeeva-Vakhrusheva 等（2017）测序并组装了它 221.7 Mb 的基因组，同时组装了内共生菌沃尔巴克体的基因组。沃尔巴克体存在时，该种进行孤雌生殖。[S1]
 
-与应激反应有关的多个基因家族发生了扩张，作者认为这对跳虫进入土壤生活很重要。研究还发现 809 个通过水平基因转移获得的基因，其中相当一部分参与木质纤维素降解。它的 Hox 基因簇与节肢动物的典型排列相比发生了较大的重排。[S1]
+与应激反应有关的多个基因家族发生了扩张，作者认为这对跳虫进入土壤生活很重要。研究还检出 809 个水平转移基因，其中不少参与木质纤维素降解。它的 Hox 基因簇与节肢动物的典型排列相比有较大重排。[S1]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `861693`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 465 MYA，区间 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。
+OneZoom 生命树收录该种叶节点（OTT `861693`），节点不含年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 最近共同祖先的中位分化时间为 465 MYA，区间为 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。
 
 ---
 
@@ -55,7 +55,7 @@ OneZoom 生命树收录该物种叶节点（OTT `861693`），叶节点不带年
 
 身体细长、白色的跳虫；实验室品系进行孤雌生殖。[S1][S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_002217175.1`，记录名为 Folsomia candida，级别 Scaffold，总长 221,702,752 bp，该记录没有给出染色体数。[S3] 2017 年的基因组为 221.7 Mb，由 162 个支架组成。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_002217175.1`，名称为 Folsomia candida，组装级别为 Scaffold，总长 221,702,752 bp，记录未给出染色体数。[S3] 2017 年的基因组为 221.7 Mb，由 162 个支架组成。[S1]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_002217175.1`，记录名为 Folsomia candida，级别 Scaffold，总长 221,702,752 bp，该记录没有给出染色体数。[S3] 2017 年的基因组为 221.7 Mb，由 162 个支架组成。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_002217175.1`，名称为 Folsomia candida，组装级别为 Scaffold，总长 221,702,752 bp，记录未给出染色体数。[S3] 2017 年的基因组为 221.7 Mb，由 162 个支架组成。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-应激反应相关基因家族扩张，并具有大量与木质纤维素降解等功能有关的水平转移基因。[S1]
+应激反应相关基因家族扩张，并含有大量与木质纤维素降解等功能有关的水平转移基因。[S1]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-沃尔巴克体具体如何维持这种跳虫的孤雌生殖，以及各水平转移基因对取食有多大贡献，仍需进一步研究。
+沃尔巴克体维持这种跳虫孤雌生殖的机制，以及各水平转移基因对取食的贡献，仍需进一步研究。
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 的最近共同祖先中位分化时间为 465 MYA，区间 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Folsomia candida 与 Drosophila melanogaster 最近共同祖先的中位分化时间为 465 MYA，区间为 439.3 - 490.1 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/158441/7227）。
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2120383/iucnRedListCategory）。
 
 ---

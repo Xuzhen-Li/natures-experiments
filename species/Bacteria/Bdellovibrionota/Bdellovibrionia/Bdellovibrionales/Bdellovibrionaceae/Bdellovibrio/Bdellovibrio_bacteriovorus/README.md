@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[生物怎样获取能量、固定碳或捕食其他生物](../../../../../../../questions.md#energy-metabolism)
 
-> Bdellovibrio bacteriovorus 是一种革兰氏阴性细菌，会侵入并消耗其他革兰氏阴性细菌。[S1]
+> Bdellovibrio bacteriovorus 是革兰氏阴性菌，可侵入并消耗其他革兰氏阴性菌。[S1]
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -37,25 +37,25 @@
 
 ## 自然志 · 捕食性细菌怎样在寻找猎物和摄食之间切换
 
-这种细菌是专性捕食者，在环境中分布很广。其生活史分为两个阶段：攻击期的细胞自由游动，寻找猎物，不进行复制；生长期的细胞停止游动，消耗猎物并进行分裂。[S2]
+这种细菌是专性捕食者，在环境中分布很广。生活史分两期：攻击期细胞自由游动，寻找猎物，不复制；生长期细胞停止游动，消耗猎物并分裂。[S2]
 
-Rendulic 等（2004）测序了 HD100 菌株的完整基因组，没有发现近期从猎物获得基因的证据。该菌有多个编码水解酶和转运蛋白的同源基因家族，参与进入猎物、杀死猎物和摄取复杂分子。[S1]
+Rendulic 等（2004）测定了 HD100 菌株的完整基因组，未检出近期从猎物获得基因的证据。该菌含多个编码水解酶和转运蛋白的同源基因家族，参与进入猎物、杀死猎物和摄取复杂分子。[S1]
 
-Karunker 等（2013）发现，攻击期和生长期表达的基因大部分互不相同。大多数已分类的基因只属于其中一个阶段的表达程序。[S2]
+Karunker 等（2013）观察到，攻击期与生长期表达的基因大多不同。多数已分类基因仅归入其中一个阶段的表达程序。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `379944`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。[S5]
+OneZoom 生命树收录了该物种叶节点（OTT `379944`），叶节点不含年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 最近共同祖先的中位分化时间为 2687 MYA，该次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。[S5]
 
 ---
 
 ## 身体构造与关键表型
 
-攻击期细胞能快速游动；进入猎物后的生长期细胞不能运动。[S2]
+攻击期细胞游动速度快；进入猎物后进入生长期，不再运动。[S2]
 
-NCBI Datasets 记录的参考基因组为 `GCF_000196175.1`，记录名为 Bdellovibrio bacteriovorus HD100，级别 Complete Genome，总长 3,782,950 bp，记录的染色体数为 1。[S3] 2004 年的研究报道了 HD100 的完整基因组，并分析了与捕食有关的酶和转运蛋白基因。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_000196175.1`，记录名为 Bdellovibrio bacteriovorus HD100，级别 Complete Genome，总长 3,782,950 bp，染色体数为 1。[S3] 2004 年的研究报道了 HD100 完整基因组，并分析过与捕食相关的酶和转运蛋白基因。[S1]
 
 ---
 
@@ -82,19 +82,19 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_000196175.1`，记录名为 Bdellovibrio bacteriovorus HD100，级别 Complete Genome，总长 3,782,950 bp，记录的染色体数为 1。[S3] 2004 年的研究报道了 HD100 的完整基因组，并分析了与捕食有关的酶和转运蛋白基因。[S1]
+NCBI Datasets 记录的参考基因组为 `GCF_000196175.1`，记录名为 Bdellovibrio bacteriovorus HD100，级别 Complete Genome，总长 3,782,950 bp，染色体数为 1。[S3] 2004 年的研究报道了 HD100 完整基因组，并分析过与捕食相关的酶和转运蛋白基因。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-研究者确定了 140 个攻击期启动子，其中常见的 DNA 结合位点与大肠杆菌 FliA 的结合位点相似。他们据此推断，FliA 已成为 Bdellovibrio 攻击期的全局调控因子。[S2]
+研究者鉴定出 140 个攻击期启动子，其常见 DNA 结合位点与大肠杆菌 FliA 的结合位点相似。据此推断，FliA 已成为 Bdellovibrio 攻击期的全局调控因子。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-细胞进入猎物后，是什么信号使它从攻击期切换到生长期？
+细胞进入猎物后，何种信号触发其从攻击期转为生长期？
 
 ### 4. 待核实事项
 
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。
+- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Bdellovibrio bacteriovorus 与 Escherichia coli 的最近共同祖先中位分化时间为 2687 MYA，该次查询未给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/959/562）。
 - IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3220689/iucnRedListCategory）。
 
 ---

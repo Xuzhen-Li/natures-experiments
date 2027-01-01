@@ -6,7 +6,7 @@
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity)
 
-> 作为后口动物的无脊椎对照，紫海胆仅靠先天免疫系统应付海洋病原，却将 Toll 样受体扩增至 222 个，并保留了与脊椎动物 `Rag1/Rag2` 相似且紧密连锁的 `SpRag1L`/`SpRag2L`。棘皮动物中未见 V(D)J 重组，而 `SpTransformer` 蛋白则在免疫挑战后上调并与病原相互作用。
+> 紫海胆是后口动物中的无脊椎对照。它只靠先天免疫系统抵御海洋病原，却把 Toll 样受体扩增到 222 个，还保留了与脊椎动物 `Rag1/Rag2` 相似且紧密连锁的 `SpRag1L`/`SpRag2L`。棘皮动物中未见 V(D)J 重组，`SpTransformer` 蛋白则会在免疫挑战后上调，并与病原相互作用。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -19,7 +19,7 @@
 | 种 Species | `Strongylocentrotus purpuratus` |
 
 > **分类路径**：`Animalia > Echinodermata > Echinoidea > Camarodonta > Strongylocentrotidae > Strongylocentrotus > Strongylocentrotus purpuratus`（本地生命树叶节点 OTT `564702`）。  
-> **分类阶元说明**：GBIF Backbone（usageKey `2278852`）与 NCBI 目级一致，均为 `Camarodonta`。NCBI 界名为 `Metazoa`（TaxID `33208`），本目录按林奈七级惯例写作 `Animalia`。本地 OneZoom 未收录 `Camarodonta` 节点；科 `Strongylocentrotidae`（OTT `312575`）、属 `Strongylocentrotus`（OTT `564714`）与纲 `Echinoidea`（OTT `669472`）的 age 均为 `None`，因此不宜写成 0 Ma 起源。可供挂靠的有年代上级节点为门 `Echinodermata`（OTT `451020`，age `509.0`）、`Eleutherozoa`（OTT `317277`，age `480.0`）与 `Deuterostomia`（OTT `147604`，age `550.0`）。
+> **分类阶元说明**：GBIF Backbone（usageKey `2278852`）与 NCBI 的目级分类一致，均为 `Camarodonta`。NCBI 将界名写作 `Metazoa`（TaxID `33208`），本目录按林奈七级惯例写作 `Animalia`。本地 OneZoom 未收录 `Camarodonta` 节点；科 `Strongylocentrotidae`（OTT `312575`）、属 `Strongylocentrotus`（OTT `564714`）与纲 `Echinoidea`（OTT `669472`）的 age 均为 `None`，因此不宜写成 0 Ma 起源。可供挂靠的有年代上级节点包括门 `Echinodermata`（OTT `451020`，age `509.0`）、`Eleutherozoa`（OTT `317277`，age `480.0`）与 `Deuterostomia`（OTT `147604`，age `550.0`）。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Purple_Sea_Urchins_%287622488604%29.jpg/960px-Purple_Sea_Urchins_%287622488604%29.jpg" alt="紫海胆 Strongylocentrotus purpuratus 加州 Ventura 水下紫色海胆群" width="100%" />
@@ -38,29 +38,29 @@
 
 ## 自然志 · 没有适应性免疫，却把先天识别受体扩成大家族
 
-紫海胆是加州沿岸常见的紫色海胆，也是发育生物学与系统生物学研究中的经典模式种。2006 年 *Science* 首次发表其基因组序列与分析，摘要报告的测序规模约 814 Mb，并将其定位为脊索动物的演化外群。[S1] 目前 NCBI 收录的参考组装为 2019 年发布的 Scaffold 级版本 `Spur_5.0`（`GCF_000002235.5`），总长 `921,840,143 bp`，与 2006 年论文中的 814 Mb 并不属于同一组装版本。[S8]
+紫海胆常见于加州沿岸，是发育生物学和系统生物学的经典模式种。2006 年，*Science* 首次发表了它的基因组序列与分析。这篇论文的摘要报告了约 814 Mb 的测序规模，并将紫海胆定位为脊索动物的演化外群。[S1] 目前 NCBI 收录的参考组装是 2019 年发布的 Scaffold 级版本 `Spur_5.0`（`GCF_000002235.5`），总长 `921,840,143 bp`，与 2006 年论文中的 814 Mb 属于不同组装版本。[S8]
 
-在免疫防御方面，紫海胆完全依赖先天免疫系统应付海洋中的多种病原。[S7] 2006 年同期发表的基因组伴随论文指出，相较于当时已刻画过的其他动物，海胆先天免疫识别受体的复杂度前所未见：其中包含 222 个 Toll 样受体、超过 200 个 NACHT 结构域–亮氨酸丰富重复蛋白（类似于脊椎动物的 NOD 与 NALP），以及一个庞大的清道夫受体半胱氨酸丰富蛋白家族。[S2] 至于草稿中记录的精确计数 `203 NLR` 与 `218 SRCR`，因未出现在该文 PubMed 摘要中，目前均标为 `[待确认]`。
+紫海胆完全依靠先天免疫系统应对海洋中的多种病原。[S7] 2006 年同期发表的基因组伴随论文发现，与当时已研究过的其他动物相比，海胆先天免疫识别受体的复杂度前所未见。它的基因组里有 222 个 Toll 样受体、超过 200 个 NACHT 结构域–亮氨酸丰富重复蛋白（类似于脊椎动物的 NOD 与 NALP），以及一个庞大的清道夫受体半胱氨酸丰富蛋白家族。[S2] 草稿中曾记录 `203 NLR` 和 `218 SRCR` 这两个精确计数，但它们没有出现在该文的 PubMed 摘要里，目前都标为 `[待确认]`。
 
-紫海胆基因组还保留着另一条容易引发误读的演化线索。2006 年 *PNAS* 在其中鉴定出紧密连锁的 `SpRag1L` 与 `SpRag2L`，无论序列特征还是基因组排布，都与脊椎动物的 `Rag1`、`Rag2` 相似。该研究同时明确，棘皮动物中未见 V(D)J 重组，由此推断连锁的 Rag1/Rag2 样基因在现生后口动物共同祖先中便已存在并承担其他功能，直到早期有颌脊椎动物出现后才获得适应性免疫中的专职角色。[S3] 2016 年 *Genes & Development* 的实验进一步表明，紫海胆的 RAG1-like 蛋白与 Transib 转座酶在和 RAG2 共表达时，依然具备启动 V(D)J 重组的潜在能力。[S4]
+紫海胆基因组里还有一条容易引起误读的演化线索。2006 年，*PNAS* 在紫海胆中找到了紧密连锁的 `SpRag1L` 和 `SpRag2L`，它们的序列特征和基因组排布都与脊椎动物的 `Rag1`、`Rag2` 相似。这项研究同时指出，棘皮动物中未见 V(D)J 重组。作者据此推断，连锁的 Rag1/Rag2 样基因在现生后口动物共同祖先中就已存在，当时承担其他功能，直到早期有颌脊椎动物出现后才专门用于适应性免疫。[S3] 2016 年 *Genes & Development* 的实验进一步说明，紫海胆的 RAG1-like 蛋白与 Transib 转座酶在和 RAG2 共表达时，依然有能力启动 V(D)J 重组。[S4]
 
-在效应分子与信号传导方面，紫海胆同样呈现出鲜明分化。`SpTransformer`（旧称 `Sp185/333`）家族在免疫挑战后表达上调，其编码蛋白在免疫应答中与病原直接相互作用；已测序基因组中包含 4 个 `SpTrf` 基因簇、合计 17 个基因。[S5] 2017 年的综述沿用 `Sp185/333` 旧称，估计该家族约有 50 个成员，且个体间可能存在差异。[S10] 2024 年的功能实验测试了 6 个重组 SpTrf 蛋白，发现它们在三种吞噬细胞亚型上的表面结合模式与吞噬增强效果各有不同。[S7] 下游信号衔接分子也并非一律保守：在紫海胆的 5 个 `SpMyD88` 中，仅有 `SpMyD88A` 与 `SpMyD88B` 能够在哺乳动物细胞中推动 NF-κB 激活。[S6]
+效应分子和信号传导方面，紫海胆同样分化明显。`SpTransformer`（旧称 `Sp185/333`）家族在受到免疫挑战后表达上调，编码的蛋白会在免疫应答中直接与病原相互作用；已测序基因组里共有 4 个 `SpTrf` 基因簇、合计 17 个基因。[S5] 2017 年的一篇综述沿用了 `Sp185/333` 旧称，估计该家族约有 50 个成员，且个体间可能存在差异。[S10] 2024 年的功能实验测试了 6 个重组 SpTrf 蛋白，发现它们在三种吞噬细胞亚型上的表面结合模式不同，增强吞噬的效果也各有差异。[S7] 下游的信号衔接分子也并非全部保守：紫海胆有 5 个 `SpMyD88`，其中只有 `SpMyD88A` 和 `SpMyD88B` 能在哺乳动物细胞中推动 NF-κB 激活。[S6]
 
-查阅近缘物种文献时，需将不同物种的实验结果严格拆开。2024 年与 2026 年发表于 *Fish & Shellfish Immunology* 的 Rel 与 TRAF3 研究，实验对象为同属的 *Strongylocentrotus intermedius*；2025 年发表于 *Immunology & Cell Biology* 的幼体免疫研究，主要材料则是同纲的 *Lytechinus pictus*。这些结论均不可直接归入紫海胆本种事实。此外，紫海胆是否存在经典树突状细胞或脾脏同源器官，现有摘要并未给出结论，目前暂标 `[待确认]`。
+查阅近缘物种的文献时，必须把不同物种的实验结果严格分开。2024 年与 2026 年发表在 *Fish & Shellfish Immunology* 上的 Rel 与 TRAF3 研究，实验对象是同属的 *Strongylocentrotus intermedius*；2025 年发表在 *Immunology & Cell Biology* 上的幼体免疫研究，主要材料是同纲的 *Lytechinus pictus*。这些结论都不能直接算作紫海胆本种的事实。另外，紫海胆有没有经典树突状细胞或脾脏同源器官，现有摘要尚未给出结论，目前暂标 `[待确认]`。
 
 ---
 
 ## 演化时间坐标
 
-紫海胆的演化坐标锚定于 `埃迪卡拉纪（Ediacaran）`、`寒武纪（Cambrian）`、`奥陶纪（Ordovician）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Strongylocentrotus purpuratus*（OTT `564702`）以及对应的属、科、纲节点均无年代标注（age 为 `None`）；可供参照的上级节点包括门级 `Echinodermata`（OTT `451020`，age `509.0 Ma`，寒武纪）、`Eleutherozoa`（OTT `317277`，age `480.0 Ma`，奥陶纪）、`Deuterostomia`（OTT `147604`，age `550.0 Ma`，埃迪卡拉纪）以及 `Metazoa`（OTT `691846`，age `650.0 Ma`）。紫海胆本身的精确物种级起源年代目前仍 `[待确认]`，现生个体延续至第四纪。
+紫海胆的演化坐标对应于 `埃迪卡拉纪（Ediacaran）`、`寒武纪（Cambrian）`、`奥陶纪（Ordovician）` 与 `第四纪（Quaternary）`。在本地 OneZoom 生命树中，叶节点 *Strongylocentrotus purpuratus*（OTT `564702`）以及对应的属、科、纲节点都没有年代标注（age 为 `None`）。可供参照的上级节点有门级 `Echinodermata`（OTT `451020`，age `509.0 Ma`，寒武纪）、`Eleutherozoa`（OTT `317277`，age `480.0 Ma`，奥陶纪）、`Deuterostomia`（OTT `147604`，age `550.0 Ma`，埃迪卡拉纪）和 `Metazoa`（OTT `691846`，age `650.0 Ma`）。紫海胆本身的精确物种级起源年代目前仍 `[待确认]`，现生个体延续至第四纪。
 
 ---
 
 ## 身体构造与关键表型
 
-紫海胆仅依赖先天免疫系统抵御海洋病原，现有文献中未见该种具备适应性免疫受体或淋巴细胞的本种证据。[S7] 其基因组编码规模庞大的先天识别受体库，涵盖 222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白以及庞大的 SRCR 家族。[S2] 与此同时，基因组内保留了在序列与排布上均与脊椎动物 `Rag1/Rag2` 相似的连锁基因对 `SpRag1L`/`SpRag2L`，但棘皮动物中未见 V(D)J 重组。[S3]
+紫海胆只靠先天免疫系统抵御海洋病原，现有文献里没有它具备适应性免疫受体或淋巴细胞的本种证据。[S7] 它的基因组编码了庞大的先天识别受体库，包括 222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白以及庞大的 SRCR 家族。[S2] 同时，基因组内保留了连锁基因对 `SpRag1L`/`SpRag2L`，在序列和排布上都与脊椎动物 `Rag1/Rag2` 相似，但棘皮动物中未见 V(D)J 重组。[S3]
 
-在效应与信号层面，`SpTransformer` 免疫效应家族在测序基因组中分布于 4 个基因簇、共含 17 个基因，重组 SpTrf 蛋白能够调节吞噬细胞的表面结合与吞噬活性。[S5][S7] 其 MyD88 家族同样出现功能分化，5 个 `SpMyD88` 成员中只有 `SpMyD88A` 与 `SpMyD88B` 能在哺乳动物细胞中推动 NF-κB 激活。[S6] 基因组资源方面，当前已有 Scaffold 级参考组装 `Spur_5.0`（`GCF_000002235.5`，配对 `GCA_000002235.4`），总长 `921,840,143 bp`，但 NCBI Datasets 尚未返回染色体条数。[S8]
+效应分子和信号通路方面，`SpTransformer` 免疫效应家族在测序基因组中分布于 4 个基因簇、共含 17 个基因，重组 SpTrf 蛋白可以调节吞噬细胞的表面结合与吞噬活性。[S5][S7] 它的 MyD88 家族也出现了功能分化，5 个 `SpMyD88` 成员中只有 `SpMyD88A` 和 `SpMyD88B` 能在哺乳动物细胞中推动 NF-κB 激活。[S6] 基因组资源方面，目前已有 Scaffold 级参考组装 `Spur_5.0`（`GCF_000002235.5`，配对 `GCA_000002235.4`），总长 `921,840,143 bp`，但 NCBI Datasets 还没有返回染色体条数。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Fish4641_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Fish4641_-_Flickr_-_NOAA_Photo_Library.jpg" alt="紫海胆 Strongylocentrotus purpuratus 加州 Monterey 单只近景" width="100%" />
@@ -95,7 +95,7 @@ graph LR
 | 远缘比较对照 | **佛罗里达文昌鱼** *Branchiostoma floridae* | `176532` | 站内已有；后口动物、无脊椎对照，无淋巴细胞 |
 | 远缘比较对照 | **海七鳃鳗** *Petromyzon marinus* | `227494` | 站内已有；后口动物有颌前免疫对照，使用 VLR |
 
-同科的红海胆 *Mesocentrotus franciscanus*（OTT `564712`）在本地库中的接受名已从旧名 *Strongylocentrotus franciscanus* 迁出。半索动物 *Saccoglossus kowalevskii*（OTT `570370`）可作为 `Ambulacraria` 分支内的对照，不过现有资料尚未收录该种的直接免疫文献摘录。
+同科的红海胆 *Mesocentrotus franciscanus*（OTT `564712`）在本地库中的接受名已从旧名 *Strongylocentrotus franciscanus* 迁出。半索动物 *Saccoglossus kowalevskii*（OTT `570370`）可以作为 `Ambulacraria` 分支内的对照，不过现有资料还没有收录该种的直接免疫文献摘录。
 
 ---
 
@@ -103,30 +103,30 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-紫海胆目前已具备 Scaffold 级参考基因组。NCBI Datasets 对应该 TaxID 的当前参考版本为 `GCF_000002235.5`（配对 GenBank 版本 `GCA_000002235.4`），组装名 `Spur_5.0`，由 Baylor College of Medicine 于 `2019-09-06` 发布（BioProject `PRJNA10736`，BioSample `SAMN00829422`）。该组装基于 PacBio Sequel 测序，取样自雄性精子 isolate `Spur 01`，总长 `921,840,143 bp`，Scaffold N50 为 `37,282,239`，Contig N50 为 `2,052,140`；配套的 NCBI Annotation Release 102（`2019-09-18`）共注释 `33503` 个基因，其中蛋白编码基因 `27447` 个。Datasets 未返回染色体数目，且该 TaxID 下目前仅见这一组装对应的 GenBank 与 RefSeq 配对，共计 2 条 Scaffold 记录。[S8]
+紫海胆目前已有 Scaffold 级参考基因组。在 NCBI Datasets 中，该 TaxID 对应的当前参考版本是 `GCF_000002235.5`（配对 GenBank 版本 `GCA_000002235.4`），组装名为 `Spur_5.0`，由 Baylor College of Medicine 于 `2019-09-06` 发布（BioProject `PRJNA10736`，BioSample `SAMN00829422`）。这一组装基于 PacBio Sequel 测序，取样自雄性精子 isolate `Spur 01`，总长 `921,840,143 bp`，Scaffold N50 为 `37,282,239`，Contig N50 为 `2,052,140`。配套的 NCBI Annotation Release 102（`2019-09-18`）共注释了 `33503` 个基因，其中蛋白编码基因 `27447` 个。Datasets 没有返回染色体数目，且该 TaxID 下目前只有这一组装对应的 GenBank 与 RefSeq 配对，共计 2 条 Scaffold 记录。[S8]
 
-在实验可及性方面，紫海胆处于较高水平（`high`）。早在 2006 年基因组论文中，它就已被确立为发育生物学与系统生物学的模式种，围绕先天免疫受体、RAG 样基因、`SpTrf` 及 MyD88 的功能实验均已在本种中陆续完成；至于本体基因编辑流程，目前尚未核实 `[待确认]`。
+紫海胆的实验可及性较高（`high`）。早在 2006 年的基因组论文中，它就已经是发育生物学与系统生物学的模式种，针对先天免疫受体、RAG 样基因、`SpTrf` 及 MyD88 的功能实验也都已在本种中完成。不过，本体基因编辑流程目前尚未核实 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
-2006 年的两项研究奠定了紫海胆先天免疫的核心图景。*Science* 的基因组分析揭示了其前所未见的先天识别受体复杂度，涵盖 222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白以及庞大的 SRCR 家族。[S2] 同年 *PNAS* 鉴定出紧密连锁的 `SpRag1L`/`SpRag2L` 基因对，指出二者在序列与基因组组织上均与脊椎动物 `Rag1/Rag2` 相似，同时确认棘皮动物中未见 V(D)J 重组。[S3] 2016 年的功能实验进一步证明，紫海胆 RAG1-like 蛋白与 Transib 转座酶在和 RAG2 共表达时能够启动 V(D)J 重组，保留着潜在的重组活性。[S4]
+2006 年的两项研究确立了紫海胆先天免疫的基本认识。*Science* 的基因组分析报告了其前所未见的先天识别受体复杂度，包括 222 个 Toll 样受体、超过 200 个 NACHT-LRR 蛋白以及庞大的 SRCR 家族。[S2] 同年，*PNAS* 鉴定出紧密连锁的 `SpRag1L`/`SpRag2L` 基因对，指出它们在序列和基因组组织上都与脊椎动物 `Rag1/Rag2` 相似，同时也确认棘皮动物中未见 V(D)J 重组。[S3] 2016 年的功能实验进一步证明，紫海胆 RAG1-like 蛋白与 Transib 转座酶在和 RAG2 共表达时能够启动 V(D)J 重组，说明它们仍保留着潜在的重组活性。[S4]
 
-近年的研究则细化了下游效应分子与信号通路的分工。2021 年与 2024 年的工作先后阐明，`SpTransformer` 家族在测序基因组中由 4 个基因簇、共 17 个基因构成，且 6 个重组 SpTrf 蛋白在三种吞噬细胞亚型上表现出不同的表面结合模式与吞噬增强效应。[S5][S7] 2023 年对信号衔接分子的测试则表明，紫海胆 MyD88 家族中仅有 `SpMyD88A` 与 `SpMyD88B` 两员能够在哺乳动物细胞中促进 NF-κB 激活。[S6]
+近年的研究进一步理清了下游效应分子和信号通路的分工。2021 年和 2024 年的研究先后表明，`SpTransformer` 家族在测序基因组中由 4 个基因簇、共 17 个基因组成，6 个重组 SpTrf 蛋白在三种吞噬细胞亚型上表现出不同的表面结合模式和吞噬增强效应。[S5][S7] 2023 年对信号衔接分子的测试显示，紫海胆 MyD88 家族中只有 `SpMyD88A` 与 `SpMyD88B` 两员能够在哺乳动物细胞中促进 NF-κB 激活。[S6]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-其一，需回读 Rast 2006 正文或补充材料以核实受体家族的精确计数 `[推测]`。目前从摘要可核对到 222 个 TLR、超过 200 个 NACHT-LRR 与庞大的 SRCR 家族，但 `203 NLR` 与 `218 SRCR` 的精确计数仍 `[待确认]`。
+第一，需要回读 Rast 2006 的正文或补充材料，核实受体家族的精确计数 `[推测]`。目前从摘要只能核对到 222 个 TLR、超过 200 个 NACHT-LRR 和庞大的 SRCR 家族，`203 NLR` 与 `218 SRCR` 这两个精确计数仍 `[待确认]`。
 
-其二，紫海胆是否存在经典树突状细胞或脾脏同源器官，现有摘要尚未给出答案 `[推测]`。后续可通过体腔细胞单细胞图谱对照护士鲨脾脏髓系 APC，并与文昌鱼吞噬细胞基线展开跨物种比较。
+第二，紫海胆是否存在经典树突状细胞或脾脏同源器官，现有摘要还没有答案 `[推测]`。后续可以用体腔细胞单细胞图谱对照护士鲨脾脏髓系 APC，并与文昌鱼吞噬细胞基线做跨物种比较。
 
 ### 4. 待核实事项
 
 - Rast 等（2006）摘要写的是 222 个 Toll 样受体、超过 200 个 NACHT 结构域-富亮氨酸重复蛋白，以及一个很大的 SRCR 蛋白家族。摘要没有给出 203 个 NLR 或 218 个 SRCR 这两个精确计数。来源：Rast et al. 2006, Science, doi:10.1126/science.1134301。
 - NCBI 参考组装 GCF_000002235.5（Spur_5.0）级别为 Scaffold，总长 921,840,143 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/）。
-- NCBI Datasets 目前只列出 Strongylocentrotus purpuratus 的 Spur_5.0，登录号 GCA_000002235.4 与 GCF_000002235.5，级别都是 Scaffold。当前没有染色体级更新组装。来源：NCBI Datasets genome taxon report。
-- 本页引用的紫海胆文献讨论免疫受体基因和吞噬细胞亚型，没有报道经典树突状细胞或脾脏同源器官。来源：本页来源表 S1–S7。
+- NCBI Datasets 目前只列出 Strongylocentrotus purpuratus 的 Spur_5.0，登录号 GCA_000002235.4 与 GCF_000002235.5，级别都是 Scaffold，当前没有染色体级更新组装。来源：NCBI Datasets genome taxon report。
+- 本页引用的紫海胆文献讨论的是免疫受体基因和吞噬细胞亚型，没有报道经典树突状细胞或脾脏同源器官。来源：本页来源表 S1–S7。
 - 本地 OneZoom 无 IUCN 记录。
-- AnAge 记录的最大寿命为 50 年（样本来源：unknown；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不给出世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Strongylocentrotus_purpuratus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
+- AnAge 记录的最大寿命为 50 年（样本来源：unknown；数据质量：questionable）。这是 AnAge 的最大寿命记录，不等于野外平均寿命，AnAge 也不提供世代时间。来源：AnAge（https://genomics.senescence.info/species/entry.php?species=Strongylocentrotus_purpuratus）。 AnAge 不提供世代时间，本页没有另找到可引用的世代时间数值。
 - 2024/2026 *S. intermedius* 与 2025 *L. pictus* 论文结果不得写入本种事实。
 
 ---

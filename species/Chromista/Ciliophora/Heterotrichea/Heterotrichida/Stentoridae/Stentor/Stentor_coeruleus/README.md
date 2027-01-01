@@ -18,7 +18,7 @@
 | 属 Genus | `Stentor` |
 | 种 Species | `Stentor coeruleus` |
 
-> **分类路径**：`Chromista > Ciliophora > Heterotrichea > Heterotrichida > Stentoridae > Stentor > Stentor coeruleus`（OneZoom 节点 OTT `703499`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Chromista / Ciliophora / Heterotrichea / Heterotrichida / Stentoridae。本页标题使用拉丁学名，未另列中文名。
+> **分类路径**：`Chromista > Ciliophora > Heterotrichea > Heterotrichida > Stentoridae > Stentor > Stentor coeruleus`（OneZoom 节点 OTT `703499`）。GBIF Backbone 的记录状态为 ACCEPTED，分类路径为 Chromista / Ciliophora / Heterotrichea / Heterotrichida / Stentoridae。本页标题采用拉丁学名，未另列中文名。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Stentor_coeruleus_1.JPG/960px-Stentor_coeruleus_1.JPG" alt="Stentor coeruleus" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。图下方标注来源与许可，文件按原样保存，未作修改。
 
 ![Stentor coeruleus 按比例再生需要 Mob1 蛋白](../../../../../../../../figures/verified_20270101_wave14a/PMC4019465.jpg)
 
@@ -37,25 +37,25 @@
 
 ## 自然志 · 一个细胞被切去大部分后怎样恢复形态
 
-Stentor coeruleus 属于异毛类纤毛虫，与嗜热四膜虫和草履虫的亲缘关系较远。单个细胞长约 1 毫米。切除大块细胞后，剩余部分会重新组织成较小的细胞，各部分仍保持正常比例。T. H. Morgan 等早期发育生物学家曾因此研究这种生物。[S1]
+Stentor coeruleus 属于异毛类纤毛虫，与嗜热四膜虫和草履虫的亲缘关系较远。单个细胞长约 1 毫米。切除大块细胞后，残留部分会重新组装成较小的细胞，各结构维持原有比例。T. H. Morgan 等早期发育生物学家曾以此为实验对象研究该物种。[S1]
 
-它会避开光线，受到机械刺激时收缩，还会选择食物。反复触碰后，它对触碰的反应会减弱，这是一种简单的学习现象。[S1]
+该虫会避开光线，受到机械刺激时收缩，并能筛选食物。反复触碰后，其对触碰的反应减弱，属于简单的学习现象。[S1]
 
-Slabodnick 等（2014）发现，这种纤毛虫保留了 RNA 干扰机制。他们用 RNA 干扰鉴定出不对称分布的 Mob1 蛋白；在发育和再生过程中，整个细胞的形态构建都需要这种蛋白。[S2]
+Slabodnick 等（2014）发现，该纤毛虫保留了 RNA 干扰机制。研究者利用 RNA 干扰检出呈不对称分布的 Mob1 蛋白。在发育与再生过程中，整个细胞建立形态均需要该蛋白。[S2]
 
 ---
 
 ## 演化时间坐标
 
-OneZoom 生命树收录该物种叶节点（OTT `703499`），叶节点不带年代。[S4] 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Stentor coeruleus 与 Tetrahymena thermophila 的最近共同祖先中位分化时间为 499 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5963/5911）。
+OneZoom 生命树收录了该物种的叶节点（OTT `703499`），但叶节点不含年代记录。[S4] 此处并非物种起源时间，而是谱系分化估计。TimeTree 给出的 Stentor coeruleus 与 Tetrahymena thermophila 最近共同祖先中位分化时间为 499 MYA，该次查询未提供区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/5963/5911）。
 
 ---
 
 ## 身体构造与关键表型
 
-单细胞，长约 1 毫米；细胞大小与倍性相关。[S1]
+单细胞，长约 1 毫米，细胞大小与倍性相关。[S1]
 
-NCBI Datasets 记录的参考基因组为 `GCA_061353255.1`，记录名为 Stentor coeruleus Gershman_lab_SC，级别 Contig，总长 60,179,736 bp，该记录没有给出染色体数。[S3] 2017 年测序的大核基因组使用标准遗传密码，并含有当时已知最小的剪接体内含子。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCA_061353255.1`，记录名称为 Stentor coeruleus Gershman_lab_SC，级别 Contig，总长 60,179,736 bp，该记录未给出染色体数。[S3] 2017 年测序的大核基因组使用标准遗传密码，并含有当时已知最小的剪接体内含子。[S1]
 
 ---
 
@@ -82,15 +82,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCA_061353255.1`，记录名为 Stentor coeruleus Gershman_lab_SC，级别 Contig，总长 60,179,736 bp，该记录没有给出染色体数。[S3] 2017 年测序的大核基因组使用标准遗传密码，并含有当时已知最小的剪接体内含子。[S1]
+NCBI Datasets 记录的参考基因组编号为 `GCA_061353255.1`，记录名称为 Stentor coeruleus Gershman_lab_SC，级别 Contig，总长 60,179,736 bp，该记录未给出染色体数。[S3] 2017 年测序的大核基因组使用标准遗传密码，并含有当时已知最小的剪接体内含子。[S1]
 
 ### 2. 已阐明的核心分子机制
 
-不对称分布的 Mob1 是发育和再生时整个细胞形成正常形态所必需的蛋白。[S2]
+呈不对称分布的 Mob1 是发育和再生时整个细胞形成正常形态所必需的蛋白。[S2]
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-倍性与细胞大小之间的关联是如何维持的，尚待进一步研究。
+倍性与细胞大小之间的关联由何种机制维持，仍需进一步研究。
 
 ### 4. 待核实事项
 
