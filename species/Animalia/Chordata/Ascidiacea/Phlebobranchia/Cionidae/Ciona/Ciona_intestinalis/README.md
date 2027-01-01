@@ -18,7 +18,7 @@
 | 属 Genus | `Ciona` |
 | 种 Species | `Ciona intestinalis` |
 
-> **分类路径**：`Animalia > Chordata > Ascidiacea > Phlebobranchia > Cionidae > Ciona > Ciona intestinalis`（OneZoom 节点 OTT `744224`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Animalia / Chordata / Ascidiacea / Phlebobranchia / Cionidae。这库前面没留过海鞘纲档案。近些年有些论文把实验室常用的 A 型材料称为 Ciona robusta，这页先按 Ciona intestinalis 建档，两者怎么对上标 `[待确认]`。
+> **分类路径**：`Animalia > Chordata > Ascidiacea > Phlebobranchia > Cionidae > Ciona > Ciona intestinalis`（OneZoom 节点 OTT `744224`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Animalia / Chordata / Ascidiacea / Phlebobranchia / Cionidae。这库前面没留过海鞘纲档案。近些年有些论文把实验室常用的 A 型料喊成 Ciona robusta，这页先按 Ciona intestinalis 建档，两者怎么对上标 `[待确认]`。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Cionaintestinalis.jpg/960px-Cionaintestinalis.jpg" alt="玻璃海鞘 Ciona intestinalis 成体" width="100%" />
@@ -45,9 +45,9 @@ Dehal 等（2002）认为，玻璃海鞘（*Ciona intestinalis*）的蝌蚪状�
 
 该研究测定了玻璃海鞘基因组的蛋白质编码部分，共约 16,000 个蛋白质编码基因，与其他无脊椎动物相近，但只有脊椎动物的一半左右。许多脊椎动物基因家族在海鞘中较小，作者据此推测，海鞘保留了细胞信号传递和发育所需的基本基因。海鞘基因组也获得了一些该谱系特有的新特征，包括一组与细菌和真菌基因相似的纤维素代谢基因。[S1]
 
-Nakashima、Sugiyama 和 Satoh（2008）提到，被囊动物是目前已知唯一能合纤维素的动物。早先有种猜想，说细菌水平转移过来的纤维素合酶基因可能帮了忙。他们用化学纯化和后续分析，把成体被囊里的纤维素证实并分析了。[S2]
+Nakashima、Sugiyama 和 Satoh（2008）提到，被囊动物是目前已知唯一能合纤维素的动物。早先有种猜想，说细菌水平转移过来的纤维素合酶基因可能帮了忙。他们通过化学纯化和后续分析，证实并表征了成体被囊中的纤维素。[S2]
 
-Katikala 等（2013）盯的是玻璃海鞘脊索里 Brachyury 靶基因怎么按顺序启动，还给出了从 110 细胞期到尾芽期的原位杂交图。[S3]
+Katikala 等（2013）研究了玻璃海鞘脊索中 Brachyury 靶基因的依次激活机制，并展示了从 110 细胞期到尾芽期的原位杂交图像。[S3]
 
 ---
 
@@ -90,15 +90,15 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 记录的参考基因组为 `GCF_018327825.1`，级别 Chromosome，总长 140,258,035 bp，14 条染色体。[S4] 2002 年的论文报道约有 16,000 个蛋白质编码基因，摘要没有给出基因组总长。
+NCBI Datasets 档里的参考基因组是 `GCF_018327825.1`，Chromosome 级别，全长 140,258,035 bp，14 条染色体。[S4] 2002 年那篇报的是约 16,000 个蛋白编码基因，摘要里没给基因组总长。
 
 ### 2. 已阐明的核心分子机制
 
-海鞘基因组约有 16,000 个蛋白质编码基因，许多基因家族比相应的脊椎动物基因家族小。被囊中含有纤维素，基因组中也有与细菌和真菌基因相似的纤维素代谢基因。
+海鞘基因组约含 16,000 个蛋白编码基因，其中脊椎动物基因家族大多呈简化状态。其被囊中含有纤维素，基因组中也存在与细菌、真菌相关的纤维素代谢基因。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 水平拿来的纤维素合酶基因怎么接进海鞘自己的发育和被囊搭建里，2008 年那篇还把它留作悬案。
+[推测] 通过水平基因转移获得的纤维素合酶基因如何整合进海鞘自身的发育和被囊形成过程中，2008 年的这篇论文尚未给出明确答案。
 
 ### 4. 待核实事项
 

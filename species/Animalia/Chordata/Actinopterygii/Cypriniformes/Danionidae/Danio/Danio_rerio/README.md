@@ -6,7 +6,7 @@
 **遗传学问题标签**：`免疫与脾脏创新`
 **大生物学问题**：[适应性免疫怎样出现，又怎样被拆掉](../../../../../../../questions.md#adaptive-immunity) · [身体构型怎样建成，又怎样被拉长、简化或改道](../../../../../../../questions.md#development-body-plan)
 
-> 斑马鱼是研究硬骨鱼脾脏发育与活体免疫的公认模式种，`tlx1` 突变会导致先天无脾。它的成体造血场所位于全肾髓，脾脏已绘出免疫细胞单细胞图谱，也已分离出黑色素巨噬细胞中心。分类归属上，NCBI 当前将其归入 `Danionidae`，GBIF Backbone 则仍放在 `Cyprinidae`。
+> 斑马鱼是研究硬骨鱼脾脏发育和活体免疫的公认模式种，`tlx1` 突变会导致先天无脾。成体斑马鱼在全肾髓造血。目前已经绘出它脾脏的免疫细胞单细胞图谱，也分离出了黑色素巨噬细胞中心。分类归属上，NCBI 当前把它归入 `Danionidae`，GBIF Backbone 仍放在 `Cyprinidae`。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -19,7 +19,7 @@
 | 种 Species | `Danio rerio` |
 
 > **分类路径**：`Animalia > Chordata > Actinopterygii > Cypriniformes > Danionidae > Danio > Danio rerio`（本地生命树叶节点 OTT `1005914`）。  
-> **分类阶元说明**：在 NCBI Datasets taxonomy 中，当前采用的科名为 `Danionidae`（TaxID `2743709`），上级纲名路径包含 `Actinopteri`（TaxID `186623`）。从 GBIF Backbone 回读物种记录（usageKey `9797255`）时，本种仍归在传统科名 `Cyprinidae`（familyKey `7336`）下，且纲级 `class` 字段为空；尽管 `Danionidae` 本身已是 GBIF 接受的科名（usageKey `10087461`），但尚未挂载到 *Danio rerio* 的 species 记录上。本目录沿用 NCBI 科名及项目七级分类惯例，写作 `Danionidae` / `Actinopterygii`，同时一并记录 GBIF 保留的传统科名 `Cyprinidae`。本地 OneZoom 收录了 `Actinopterygii`（OTT `773483`，age `382.6`）、`Cypriniformes`（OTT `1005931`，age `None`）与属 `Danio`（OTT `1005927`，age `None`），科级 `Danionidae` / `Cyprinidae` 的有名节点在本轮核验中均为 **MISS**。
+> **分类阶元说明**：NCBI Datasets taxonomy 当前采用的科名是 `Danionidae`（TaxID `2743709`），上级纲名路径包含 `Actinopteri`（TaxID `186623`）。GBIF Backbone 的物种记录（usageKey `9797255`）仍把本种归在传统科名 `Cyprinidae`（familyKey `7336`）下，且纲级 `class` 字段为空。`Danionidae` 虽已被 GBIF 接受为科名（usageKey `10087461`），但尚未关联到 *Danio rerio* 的 species 记录上。本目录沿用 NCBI 科名和项目七级分类惯例，写作 `Danionidae` / `Actinopterygii`，并同时记录 GBIF 保留的传统科名 `Cyprinidae`。本地 OneZoom 收录了 `Actinopterygii`（OTT `773483`，age `382.6`）、`Cypriniformes`（OTT `1005931`，age `None`）和属 `Danio`（OTT `1005927`，age `None`），科级 `Danionidae` / `Cyprinidae` 的有名节点在本轮核验中均为 **MISS**。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Zebrafish_%2853185086821%29.jpg/960px-Zebrafish_%2853185086821%29.jpg" alt="斑马鱼 Danio rerio 水族箱活体侧面" width="100%" />
@@ -48,25 +48,25 @@
 
 ## 自然志 · 有脾、可被 `tlx1` 敲成无脾的透明模式鱼
 
-斑马鱼是一种隶属于鲤形目的小型淡水鱼，本地库中的 IUCN 评估等级为无危（`LC`），也是发育生物学、造血机制与免疫学研究中最常依赖的硬骨鱼模式种之一。在本仓库的跨物种比较中，大西洋鳕档案将它作为保留 MHC II 的硬骨鱼对照，热带爪蟾档案则把它的 `tlx1` 无脾表型列为远缘对照。
+斑马鱼属于鲤形目，是一种小型淡水鱼，在本地库中的 IUCN 评估等级为无危（`LC`）。它是发育生物学、造血机制和免疫学研究中最常用的硬骨鱼模式种之一。在本仓库的跨物种比较中，大西洋鳕档案把它列为保留 MHC II 的硬骨鱼对照，热带爪蟾档案则将它的 `tlx1` 无脾表型作为远缘对照。
 
-在脾脏发育机制上，Xie 等人 2019 年发表在 *Fish & Shellfish Immunology* 的研究指出，斑马鱼 `tlx1` 于 52 hpf 在脾原基中表达，利用 CRISPR 敲除获得的 `tlx1-/-` 突变体表现为先天无脾。这些无脾鱼在标准饲养条件下能够存活并繁殖，但感染嗜水气单胞菌后存活率下降。作者据此提出，与哺乳动物一致，`tlx1` 在鱼类中同样是脾脏发育的关键调控因子。[S1] 该文摘要并未出现 isolated congenital asplenia / ICA 字样，人类 ICA 与斑马鱼 `tlx1` 模型之间能否直接对读，本轮暂标 `[待确认]`。至于人类 ICA 家系中检出 `NKX2-5` 杂合错义突变的证据，出自 Koss 等人 2012 年的小鼠与人类研究，并非斑马鱼实验。[S11] 本轮同样未在 PubMed 摘要中核查到斑马鱼 `nkx2.3` / `nkx2.5` 直接调控脾脏发育的证据，暂标 `[待确认]`。另一方面，Liu 等人 2022 年借助斑马鱼 CRISPR 实验验证，海马 `tlx1` 的一处特定氨基酸替换与无脾相关。[S10]
+Xie 等人 2019 年发表在 *Fish & Shellfish Immunology* 的研究显示，斑马鱼 `tlx1` 在 52 hpf 就在脾原基中表达，用 CRISPR 敲除后得到的 `tlx1-/-` 突变体会先天无脾。这些无脾鱼在标准饲养条件下能够正常存活和繁殖，但感染嗜水气单胞菌后的存活率下降。作者据此认为，和哺乳动物一样，`tlx1` 在鱼类中也是脾脏发育的关键调控因子。[S1] 这篇论文的摘要没有出现 isolated congenital asplenia / ICA 的表述，人类 ICA 与斑马鱼 `tlx1` 模型能否直接对应，本轮暂标 `[待确认]`。人类 ICA 家系中检出 `NKX2-5` 杂合错义突变的证据，出自 Koss 等人 2012 年的小鼠与人类研究，不是斑马鱼实验。[S11] 本轮在 PubMed 摘要中也没有核查到斑马鱼 `nkx2.3` / `nkx2.5` 直接调控脾脏发育的证据，暂标 `[待确认]`。此外，Liu 等人 2022 年通过斑马鱼 CRISPR 实验验证，海马 `tlx1` 的一处特定氨基酸替换与无脾相关。[S10]
 
-斑马鱼的造血迁移路径已经比较清楚。HSPC 早期产生于主动脉-性腺-中肾区，随后迁往尾部造血组织扩增，最终定居肾髓。[S5] 进入成体阶段后，全肾髓便是斑马鱼的造血场所。[S12] Li 等人 2018 年发表于 *Nature* 的研究通过活体成像追踪了尾部造血组织中 HSPC 的归巢过程，并鉴定出巡行于静脉丛内表面的 `VCAM-1+` 巨噬细胞样龛细胞。这项工作展示的是造血龛活体成像，其摘要并未将其表述为脾脏 cDC 活体成像。[S6]
+斑马鱼的造血迁移路径已经比较清楚。HSPC 早期在主动脉-性腺-中肾区产生，随后迁移到尾部造血组织扩增，最终定居肾髓。[S5] 进入成体阶段后，全肾髓就是斑马鱼的造血场所。[S12] Li 等人 2018 年发表于 *Nature* 的研究通过活体成像追踪了尾部造血组织中 HSPC 的归巢过程，并鉴定出沿静脉丛内表面移动的 `VCAM-1+` 巨噬细胞样龛细胞。这项工作展示的是造血龛活体成像，摘要没有将其描述为脾脏 cDC 活体成像。[S6]
 
-在抗原呈递细胞方面，Lugo-Villarino 等人于 2010 年鉴定出一类与哺乳动物树突状细胞相似的 APC 亚群。这类 `PNA(hi)` 髓系细胞具有 DC 形态，可在体内吞噬标记细菌，表达 `il12`、MHC II 类不变链 `iclp1` 与 `csf1r`，并能以抗原依赖的方式激活 T 淋巴细胞。不过，该文摘要仅写到 various adult tissues，既未点名脾脏，也未描述活体成像。[S2] 随后，2022 年发表于 *Journal of Immunology* 的研究进一步表明，斑马鱼 `Zbtb46` 调控着肾髓来源 DC 的 `cd80/86` 与 `cd40`；在 `Zbtb46-/-` 鱼体内，KMDC 会在脾脏堆积，且脾内 KMDC 对 CD4+ T 细胞具有很强的激活刺激作用。[S3]
+Lugo-Villarino 等人于 2010 年鉴定出一类类似哺乳动物树突状细胞的 APC 亚群。这类 `PNA(hi)` 髓系细胞具有 DC 形态，能在体内吞噬标记细菌，表达 `il12`、MHC II 类不变链 `iclp1` 和 `csf1r`，还能以抗原依赖的方式激活 T 淋巴细胞。但论文摘要只提到 various adult tissues，既没有点名脾脏，也没有描述活体成像。[S2] 2022 年发表于 *Journal of Immunology* 的研究则表明，斑马鱼 `Zbtb46` 调控肾髓来源 DC 的 `cd80/86` 和 `cd40`。在 `Zbtb46-/-` 鱼体内，KMDC 会在脾脏堆积，脾内 KMDC 对 CD4+ T 细胞有很强的激活刺激作用。[S3]
 
-脾脏本身也已有单细胞层面的细胞图谱。Hu 等人于 2023 年从斑马鱼脾脏白细胞制备物中鉴定出 11 大类细胞，并记录了 SVCV 感染后的差异应答。[S4] 2026 年发表在 *Frontiers in Immunology* 的一项工作则从斑马鱼脾脏分离出黑色素巨噬细胞中心（MMC）开展单细胞测序，作者将 MMC 视作生发中心类似结构，并报道了一群携带 FDC 相关标志的成纤维网状细胞样群体，不过摘要措辞谨慎，用的是 suggesting。真正哺乳动物式 FDC 是否已在斑马鱼脾脏得到功能确认，本轮仍标 `[待确认]`。[S7] 此外，专门针对斑马鱼脾脏 cDC 开展活体成像的论文，本轮尚未核查到，同样标 `[待确认]`。
+斑马鱼脾脏已有单细胞图谱。Hu 等人于 2023 年从斑马鱼脾脏白细胞制备物中鉴定出 11 大类细胞，并记录了 SVCV 感染后的差异应答。[S4] 2026 年发表在 *Frontiers in Immunology* 的研究从斑马鱼脾脏分离出黑色素巨噬细胞中心（MMC）进行单细胞测序。作者把 MMC 视为类似生发中心的结构，并报道了一群带有 FDC 相关标志的成纤维网状细胞样群体，不过摘要措辞谨慎，使用的是 suggesting。真正的哺乳动物式 FDC 是否已在斑马鱼脾脏得到功能确认，本轮仍标 `[待确认]`。[S7] 此外，本轮没有核查到专门针对斑马鱼脾脏 cDC 开展活体成像的论文，同样标 `[待确认]`。
 
-基因组资源方面，NCBI 当前采用的参考组装为 2026 年发布的 Complete Genome 级 `GRCz13ab`（`GCF_052040795.2`），总长 `1,455,310,570 bp`，包含 25 条染色体；旧版参考基因组 `GRCz11`（`GCF_000002035.6`）已被标记为 suppressed。[S8]
+NCBI 当前采用的斑马鱼参考组装是 2026 年发布的 Complete Genome 级 `GRCz13ab`（`GCF_052040795.2`），总长 `1,455,310,570 bp`，包含 25 条染色体。旧版参考基因组 `GRCz11`（`GCF_000002035.6`）已被标记为 suppressed。[S8]
 
 ---
 
 ## 演化时间坐标
 
-本种所涉谱系的演化跨度锚定于五个地质时代，依次为 `泥盆纪（Devonian）`、`石炭纪（Carboniferous）`、`二叠纪（Permian）`、`侏罗纪（Jurassic）` 与 `第四纪（Quaternary）`。
+这一谱系的演化跨度涵盖五个地质时代，依次为 `泥盆纪（Devonian）`、`石炭纪（Carboniferous）`、`二叠纪（Permian）`、`侏罗纪（Jurassic）` 与 `第四纪（Quaternary）`。
 
-在本地 OneZoom 生命树中，叶节点 *Danio rerio*（OTT `1005914`）没有年代标注，属 `Danio` 与目 `Cypriniformes` 的 age 也均为 `None`。沿系统发育向上回溯，各主要节点的年代依次为：纲 `Actinopterygii`（OTT `773483`）位于 `382.6 Ma` 的泥盆纪，`Actinopteri`（OTT `285821`）位于 `350.1 Ma` 的石炭纪，`Teleostei`（OTT `212201`）位于 `283.3 Ma` 的二叠纪，而 `Ostariophysi`（OTT `803544`）与 `Otophysi`（OTT `285818`）分别落在 `200.5 Ma` 与 `175.5 Ma` 的侏罗纪。斑马鱼在物种层面的精确起源年代目前仍 `[待确认]`，现生个体延续至第四纪，IUCN 评级为 `LC`。
+在本地 OneZoom 生命树中，叶节点 *Danio rerio*（OTT `1005914`）没有年代标注，属 `Danio` 和目 `Cypriniformes` 的 age 也都是 `None`。沿系统发育向上回溯，各主要节点的年代依次是：纲 `Actinopterygii`（OTT `773483`）位于 `382.6 Ma` 的泥盆纪，`Actinopteri`（OTT `285821`）位于 `350.1 Ma` 的石炭纪，`Teleostei`（OTT `212201`）位于 `283.3 Ma` 的二叠纪，`Ostariophysi`（OTT `803544`）和 `Otophysi`（OTT `285818`）分别位于 `200.5 Ma` 和 `175.5 Ma` 的侏罗纪。斑马鱼物种层面的精确起源年代目前仍 `[待确认]`。现生个体延续至第四纪，IUCN 评级为 `LC`。
 
 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Danio rerio 与 Danio kyathit 的最近共同祖先中位分化时间为 19.3 MYA，区间 15.3 - 23.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/7955/242068）。[S13]
 
@@ -74,9 +74,9 @@
 
 ## 身体构造与关键表型
 
-斑马鱼拥有独立成形的脾脏，通过 CRISPR 敲除 `tlx1` 得到的 `tlx1-/-` 个体会表现为先天无脾；这些无脾鱼在标准饲养条件下能够正常存活并繁殖，但感染后的存活率下降。[S1] 在造血发育路径上，HSPC 先后途经 AGM 与尾部造血组织，最终定居肾髓，而成体阶段的全肾髓即为斑马鱼的造血场所。[S5][S12]
+斑马鱼有独立成形的脾脏。用 CRISPR 敲除 `tlx1` 得到的 `tlx1-/-` 个体会先天无脾，在标准饲养条件下仍可正常存活和繁殖，但感染后的存活率下降。[S1] 在造血发育中，HSPC 先后经过 AGM 和尾部造血组织，最终定居肾髓。到了成体阶段，全肾髓就是它的造血场所。[S5][S12]
 
-在适应性免疫细胞层面，具有树突状细胞特征的 `PNA(hi)` 抗原呈递细胞能够以抗原依赖的方式激活 T 淋巴细胞，尽管原研究摘要并未将其定位到脾脏。[S2] 在脾脏内部，`Zbtb46-/-` 突变体的脾内 KMDC 对 CD4+ T 细胞表现出很强的激活刺激作用。[S3] 现有研究已绘制出涵盖 11 大类脾脏白细胞的单细胞免疫图谱，并记录了 SVCV 感染后的应答变化。[S4] 与这些免疫表型研究相配套的是 Complete Genome 级参考基因组 `GRCz13ab`（`GCF_052040795.2`），含 25 条染色体，总长 `1,455,310,570 bp`。[S8]
+具有树突状细胞特征的 `PNA(hi)` 抗原呈递细胞能以抗原依赖的方式激活 T 淋巴细胞，不过原研究摘要没有把它定位到脾脏。[S2] 在脾脏内，`Zbtb46-/-` 突变体的脾内 KMDC 对 CD4+ T 细胞有很强的激活刺激作用。[S3] 研究者已经绘出涵盖 11 大类脾脏白细胞的单细胞免疫图谱，并记录了 SVCV 感染后的应答变化。[S4] 配套的参考基因组是 Complete Genome 级的 `GRCz13ab`（`GCF_052040795.2`），包含 25 条染色体，总长 `1,455,310,570 bp`。[S8]
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Danio_rerio.JPG/960px-Danio_rerio.JPG" alt="斑马鱼 Danio rerio 水族箱活体群游" width="100%" />
@@ -111,7 +111,7 @@ graph LR
 | 远缘比较对照 | **大西洋鳕** *Gadus morhua* | `114170` | 站内已有；鳕鱼档案已把斑马鱼列为保留 MHC II 的硬骨鱼对照 |
 | 远缘比较对照 | **热带爪蟾** *Xenopus tropicalis* | `940184` | 站内已有；爪蟾档案已把斑马鱼 `tlx1` 无脾列为远缘对照 |
 
-同属的 *Danio kyathit*（OTT `204515`，IUCN `NT`）同样可以作为近缘对照，海七鳃鳗 *Petromyzon marinus*（OTT `227494`）则可充当缺乏独立脾脏的站内对照。
+同属的 *Danio kyathit*（OTT `204515`，IUCN `NT`）也可作为近缘对照，海七鳃鳗 *Petromyzon marinus*（OTT `227494`）则可作为缺乏独立脾脏的站内对照。
 
 ---
 
@@ -119,9 +119,9 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-斑马鱼已具备 Complete Genome 级参考基因组。在 NCBI Datasets 对应该 TaxID 的记录中，当前参考组装为 `GCF_052040795.2`（配对版本 `GCA_052040795.2`），assembly name 为 `GRCz13ab`，由 National Human Genome Research Institute 于 `2026-08-28` 发布，关联 BioProject `PRJNA1299309` 与 BioSample `SAMN50304324`，样本 strain 为 `M-AB`。该组装结合了 Oxford Nanopore PromethION 与 PacBio 测序技术，总长 `1,455,310,570 bp`，`total_number_of_chromosomes=25`，支架与重叠群数量均为 25，Scaffold N50 与 Contig N50 同样达到 `59,431,669`。配套注释版本为 `GCF_052040795.2-RS_2026_08`（发布于 `2026-08-31`），共注释 `54900` 个基因，其中蛋白编码基因 `28509` 个。旧版 `GRCz11`（`GCF_000002035.6`）已标记为 `assembly_status=suppressed`，当前的参考版本已不再是 `GRCz11`。[S8]
+斑马鱼已有 Complete Genome 级参考基因组。在 NCBI Datasets 对应这一 TaxID 的记录中，当前参考组装为 `GCF_052040795.2`（配对版本 `GCA_052040795.2`），assembly name 为 `GRCz13ab`，由 National Human Genome Research Institute 于 `2026-08-28` 发布，关联 BioProject `PRJNA1299309` 和 BioSample `SAMN50304324`，样本 strain 为 `M-AB`。该组装结合了 Oxford Nanopore PromethION 和 PacBio 测序技术，总长 `1,455,310,570 bp`，`total_number_of_chromosomes=25`，支架和重叠群数量均为 25，Scaffold N50 和 Contig N50 均为 `59,431,669`。配套注释版本是 `GCF_052040795.2-RS_2026_08`（发布于 `2026-08-31`），共注释 `54900` 个基因，其中蛋白编码基因 `28509` 个。旧版 `GRCz11`（`GCF_000002035.6`）已标记为 `assembly_status=suppressed`，当前的参考版本已不再是 `GRCz11`。[S8]
 
-整体实验可及性评定为 `high`。CRISPR `tlx1` 无脾模型、脾脏单细胞图谱、DC 功能实验与造血活体成像均已建立成熟，只是人类 ICA 与斑马鱼 `tlx1` 模型的直接对读表述目前仍 `[待确认]`。
+整体实验可及性为 `high`。CRISPR `tlx1` 无脾模型、脾脏单细胞图谱、DC 功能实验和造血活体成像都已成熟，但人类 ICA 与斑马鱼 `tlx1` 模型的直接对应表述目前仍 `[待确认]`。
 
 ### 2. 已阐明的核心分子机制
 
@@ -129,9 +129,9 @@ graph LR
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-首先是斑马鱼 `tlx1` 无脾模型与人类 ICA 之间的直接对应关系，这部分目前仍属 `[推测]`。由于 Xie 等人 2019 年的论文摘要并未提及 ICA，虽然可以将斑马鱼 `tlx1-/-` 表型与人类 ICA 临床遗传学文献并列对照，但本轮尚未核实到将二者直接关联的原始表述。
+斑马鱼 `tlx1` 无脾模型与人类 ICA 之间的直接对应关系目前仍属 `[推测]`。Xie 等人 2019 年的论文摘要没有提及 ICA。虽然可以把斑马鱼 `tlx1-/-` 表型与人类 ICA 临床遗传学文献并列对照，但本轮尚未核实到将二者直接关联的原始表述。
 
-其次是斑马鱼脾脏中是否存在经典哺乳动物式 FDC，以及脾脏 cDC 活体成像的缺口，目前同样属于 `[推测]`。Legaspi 等人 2026 年的工作仅报道到 FDC 相关标志，后续可以在脾脏 MMC 单细胞图谱的基础上补充功能滞留实验，并进一步推进脾脏 cDC 的活体成像。
+斑马鱼脾脏中是否存在经典哺乳动物式 FDC，以及脾脏 cDC 活体成像的空白，目前同样属于 `[推测]`。Legaspi 等人 2026 年的研究只报道到 FDC 相关标志。后续可以在脾脏 MMC 单细胞图谱的基础上补充功能滞留实验，并推进脾脏 cDC 的活体成像。
 
 ### 4. 待核实事项
 

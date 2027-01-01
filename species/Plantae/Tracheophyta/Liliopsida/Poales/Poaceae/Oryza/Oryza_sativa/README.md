@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。原图未改动，来源和许可写在各图下方。
 
 ![水稻 miR172 的表达](../../../../../../../../figures/verified_20270101_wave6/OA50_oryza_mir172.jpg)
 
@@ -103,8 +103,8 @@ graph LR
 ### 4. 待核实事项
 
 - 2005 年两篇基因组论文的基因数口径不同，不能互相替换。
-- NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，其物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Oryza sativa 与 Oryza rufipogon 的最近共同祖先中位分化时间为 1.06 MYA，区间 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。[S6]
+- NCBI Taxonomy 将 TaxID 39947 记为 Oryza sativa Japonica Group，所属的物种节点是 TaxID 4530 Oryza sativa。来源：NCBI Taxonomy（https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39947）。
+- 这里的数据是谱系分化时间估计，不是物种本身的起源年代。TimeTree 给出 Oryza sativa 与 Oryza rufipogon 最近共同祖先的中位分化时间为 1.06 MYA，区间为 0.8 - 1.3 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/4530/4529）。[S6]
 
 ---
 
