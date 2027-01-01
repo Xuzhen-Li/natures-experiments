@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。原图未改动，来源和许可写在各图下方。
 
 ![鲎的视觉器官和神经系统](../../../../../../../../figures/verified_20270101_wave6/OA48_limulus_visual_system.jpg)
 
@@ -61,7 +61,7 @@ OneZoom 生命树收录了该种的叶节点（OTT `511973`），但叶节点不
 
 美洲鲎是剑尾类螯肢动物，长有侧复眼和中眼。[S1]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。[S3]2016 年论文摘要没有给出基因组总长。
+NCBI Datasets 收录的该种参考基因组编号为 `GCF_000517525.1`，组装名 Limulus_polyphemus-2.1.2，组装级别为 Scaffold，总长 1,828,256,766 bp。[S3]2016 年论文摘要没有给出基因组总长。
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级别为 Scaffold，总长 1,828,256,766 bp，组装名 Limulus_polyphemus-2.1.2。[S3]2016 年论文摘要没有给出基因组总长。
+NCBI Datasets 收录的该种参考基因组编号为 `GCF_000517525.1`，组装名 Limulus_polyphemus-2.1.2，组装级别为 Scaffold，总长 1,828,256,766 bp。[S3]2016 年论文摘要没有给出基因组总长。
 
 ### 2. 已阐明的核心分子机制
 
@@ -100,9 +100,9 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_000517525.1`，组装级
 
 ### 4. 待核实事项
 
-- NCBI 当前参考组装 GCF_000517525.1（Limulus_polyphemus-2.1.2，Scaffold）总长 1,828,256,766 bp；scaffold N50 254,089 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000517525.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 的最近共同祖先中位分化时间为 90 MYA，区间 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。[S5]
-- 易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。
+- NCBI 当前参考组装 GCF_000517525.1（Limulus_polyphemus-2.1.2，Scaffold）总长 1,828,256,766 bp，scaffold N50 为 254,089 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000517525.1/）。这里采用的是当前 NCBI 参考组装的总长，不是重新摘录当年论文正文中的数字。
+- 这里的数据是谱系分化时间估计，不是物种本身的起源年代。TimeTree 给出 Limulus polyphemus 与 Tachypleus tridentatus 最近共同祖先的中位分化时间为 90 MYA，区间为 52.8 - 126.2 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/6850/6853）。[S5]
+- 保护级别为易危（Vulnerable）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1010610/iucnRedListCategory），IUCN 类群编号 11987。
 
 ---
 

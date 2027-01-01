@@ -6,7 +6,7 @@
 **遗传学问题标签**：`极端代谢`
 **大生物学问题**：[基因组为什么会变得极大、极小，或多出许多套染色体](../../../../../../../questions.md#genome-size)
 
-> 大肠杆菌是聊基因调控绕不开的细菌。Jacob 和 Monod 在 1961 年分析了蛋白质合成的遗传调控机制，1997 年那篇论文又把大肠杆菌 K-12 的全套基因组序列发表了。
+> 大肠杆菌是研究基因调控的重要模式细菌。Jacob 和 Monod 在 1961 年阐明了蛋白质合成的遗传调控机制，1997 年发表的论文则公布了大肠杆菌 K-12 的完整基因组序列。
 
 | 分类阶元 | 名称 |
 |---|---|
@@ -18,7 +18,7 @@
 | 属 Genus | `Escherichia` |
 | 种 Species | `Escherichia coli` |
 
-> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Enterobacteriaceae > Escherichia > Escherichia coli`（OneZoom 节点 OTT `756477`）。GBIF Backbone 里有条物种记录 usageKey 6110934 把 Escherichia coli 标成 DOUBTFUL，门是 Proteobacteria；另有一条 usageKey 232209463 记为 ACCEPTED，门同为 Proteobacteria，目写 Enterobacteriales。这页目录按物种存，目用 Enterobacterales，跟那条记录不一致，这里一并标明；OneZoom 物种节点 OTT 474506 没 ozid，生命树定位走的是菌株 K-12 W3110，OTT 756477。
+> **分类路径**：`Bacteria > Proteobacteria > Gammaproteobacteria > Enterobacterales > Enterobacteriaceae > Escherichia > Escherichia coli`（OneZoom 节点 OTT `756477`）。GBIF Backbone 里有条物种记录 usageKey 6110934 把 Escherichia coli 标成 DOUBTFUL，门是 Proteobacteria；另有一条 usageKey 232209463 记为 ACCEPTED，门同为 Proteobacteria，目写 Enterobacteriales。这页目录按物种存，目用 Enterobacterales，跟那条记录有点打架，顺手标明；OneZoom 物种节点 OTT 474506 没 ozid，生命树定位走的是菌株 K-12 W3110，OTT 756477。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Escherichia_coli_%28MCC%29.jpg/960px-Escherichia_coli_%28MCC%29.jpg" alt="麦康凯琼脂上的大肠杆菌" width="100%" />
@@ -41,11 +41,11 @@
 
 ## 自然志 · 乳糖操纵子，以及 K-12 基因组
 
-大肠杆菌（*Escherichia coli*）属于革兰氏阴性菌。Jacob 和 Monod（1961）把蛋白质合成的遗传调控机制阐明后，乳糖操纵子就成了这类调控的活教材。[S1]
+大肠杆菌（*Escherichia coli*）属于革兰氏阴性菌。Jacob 和 Monod（1961）阐明蛋白质合成的遗传调控机制后，乳糖操纵子便成为这类调控的经典范例。[S1]
 
-Blattner 等（1997）报道了大肠杆菌 K-12 的完整基因组，长 4,639,221 bp。在标注的 4,288 个蛋白质编码基因中，38% 尚未确定功能。与另外五种已测序微生物比较，既发现了普遍存在的基因家族，也发现了分布较窄的基因家族；大肠杆菌自身也有许多由相似基因组成的家族，最大的旁系同源家族包含 80 个 ABC 转运蛋白。[S2]
+Blattner 等（1997）报出大肠杆菌 K-12 的完整基因组，长 4,639,221 bp。在已注释的 4,288 个蛋白编码基因中，有 38% 尚未明确功能。将其与另外五个已测序微生物进行比较，可以区分出广泛保守的基因家族和特异性家族；其基因组内部也存在大量相似基因的聚集，最大的旁系同源家族包含 80 个 ABC 转运蛋白。[S2]
 
-整条基因组大体沿局部复制方向排列，鸟嘌呤、疑似与复制和重组有关的寡核苷酸，以及大多数基因都具有这一方向。基因组中还有插入序列、噬菌体残余和许多组成较为特殊的片段，说明水平基因转移持续改变着它的基因组。[S2]
+整条基因组大致沿局部复制方向排列，鸟嘌呤、推测与复制和重组相关的寡核苷酸以及大多数基因均倾向于这一方向。基因组中还夹杂着插入序列、噬菌体残余以及许多序列组成异常的片段，表明水平基因转移持续重塑着其基因组结构。[S2]
 
 Sendy 等（2016）量了 MG1655 染色体上乳糖操纵子那块的 RNA 聚合酶占用，拿来看转录通量。[S3]
 
@@ -94,11 +94,11 @@ graph LR
 
 ### 2. 已阐明的核心分子机制
 
-K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平基因转移留下的片段；其乳糖操纵子是研究基因调控的经典系统。
+K-12 基因组序列全长 4,639,221 bp，包含插入序列、噬菌体残余和水平基因转移留下的片段，乳糖操纵子也是基因调控研究的经典系统。
 
 ### 3. 仍有待攻克的开放问题 `[推测]`
 
-[推测] 不同 K-12 菌株之间那点基因组长度差，到底有多少是插入序列和噬菌体片段造成的，还需要逐条比较组装。
+[推测] 不同 K-12 菌株之间细微的基因组长度差异，究竟有多少是由插入序列和噬菌体片段引起的，还需要通过逐条组装进行比对。
 
 ### 4. 待核实事项
 

@@ -18,7 +18,7 @@
 | 属 Genus | `Chara` |
 | 种 Species | `Chara braunii` |
 
-> **分类路径**：`Plantae > Charophyta > Charophyceae > Charales > Characeae > Chara > Chara braunii`（OneZoom 节点 OTT `179069`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Charophyta / Charophyceae / Charales / Characeae。中文名“布氏轮藻”是否为通用译名，本轮未核对。
+> **分类路径**：`Plantae > Charophyta > Charophyceae > Charales > Characeae > Chara > Chara braunii`（OneZoom 节点 OTT `179069`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Charophyta / Charophyceae / Charales / Characeae。中文名“布氏轮藻”是否为通用译名，本轮还没有核对。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Chara_braunii_97910075.jpg/960px-Chara_braunii_97910075.jpg" alt="布氏轮藻 Chara braunii" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。原图未改动，来源和许可写在图下方。
 
 ![布氏轮藻的培养和卵孢子萌发](../../../../../../../../figures/verified_20270101_wave6/OA47_chara_cultivation.jpg)
 
@@ -57,7 +57,7 @@ OneZoom 生命树收录了该种的叶节点（OTT `179069`），但叶节点不
 
 布氏轮藻属于轮藻纲绿藻，在轮藻植物中体型较为复杂。[S1]
 
-NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold，总长 1,751,211,849 bp，组装名 Cbr_1.0。[S3]2018 年论文摘要没有给出可直接对照的总长。
+NCBI Datasets 收录的该种基因组编号为 `GCA_003427395.1`，组装名 Cbr_1.0，组装级别为 Scaffold，总长 1,751,211,849 bp。[S3]2018 年论文摘要没有给出可直接对照的总长。
 
 ---
 
@@ -84,7 +84,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold，总长 1,751,211,849 bp，组装名 Cbr_1.0。[S3]2018 年论文摘要没有给出可直接对照的总长。
+NCBI Datasets 收录的该种基因组编号为 `GCA_003427395.1`，组装名 Cbr_1.0，组装级别为 Scaffold，总长 1,751,211,849 bp。[S3]2018 年论文摘要没有给出可直接对照的总长。
 
 ### 2. 已阐明的核心分子机制
 
@@ -96,9 +96,9 @@ NCBI Datasets 对该种的记录为 `GCA_003427395.1`，组装级别为 Scaffold
 
 ### 4. 待核实事项
 
-- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- NCBI 当前参考组装 GCA_003427395.1（Cbr_1.0，Scaffold）总长 1,751,211,849 bp；scaffold N50 2,261,426 bp；组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003427395.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- TimeTree 的成对查询没有返回 Chara braunii 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
+- 本轮没有在中文维基百科找到以该学名为准的物种条目，中文名还没有标准化。页面里的中文称呼只作检索标签，识别物种仍以拉丁学名为准。
+- NCBI 当前参考组装 GCA_003427395.1（Cbr_1.0，Scaffold）总长 1,751,211,849 bp，scaffold N50 为 2,261,426 bp，组装报告没有列出染色体数。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003427395.1/）。这里采用的是当前 NCBI 参考组装的总长，不是重新摘录当年论文正文中的数字。
+- TimeTree 成对查询没有返回 Chara braunii 可用的分子分化时间，这个物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
 

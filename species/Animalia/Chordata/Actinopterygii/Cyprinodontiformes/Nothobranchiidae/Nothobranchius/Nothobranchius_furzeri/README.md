@@ -18,7 +18,7 @@
 | 属 Genus | `Nothobranchius` |
 | 种 Species | `Nothobranchius furzeri` |
 
-> **分类路径**：`Animalia > Chordata > Actinopterygii > Cyprinodontiformes > Nothobranchiidae > Nothobranchius > Nothobranchius furzeri`（OneZoom 节点 OTT `513643`）。GBIF Backbone 将本种记为 ACCEPTED，目为 Cyprinodontiformes，科为 Nothobranchiidae。GBIF 未给出纲名。本页纲级沿用本库其他辐鳍鱼档案使用的 Actinopterygii。
+> **分类路径**：`Animalia > Chordata > Actinopterygii > Cyprinodontiformes > Nothobranchiidae > Nothobranchius > Nothobranchius furzeri`（OneZoom 节点 OTT `513643`）。GBIF Backbone 将本种记为 ACCEPTED，目为 Cyprinodontiformes，科为 Nothobranchiidae，没有给出纲名。本页的纲级分类沿用本库其他辐鳍鱼档案，使用 Actinopterygii。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Nothobranchius_furzeri_GRZ.jpg/960px-Nothobranchius_furzeri_GRZ.jpg" alt="非洲鳉 Nothobranchius furzeri 雄鱼" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。原图未改动，来源和许可写在各图下方。
 
 ![非洲鳉不同品系的存活曲线](../../../../../../../../figures/verified_20270101_wave6/OA44_nothobranchius_survivorship.jpg)
 
@@ -43,7 +43,7 @@
 
 非洲鳉（*Nothobranchius furzeri*）是一年生鱼类。Terzibasi 等（2008）指出，这个物种有一个实验室近交品系，预期寿命特别短，衰老标志出现得也很早。这项研究则分析了新的野生来源品系。[S1]
 
-野生来源品系在 21 周龄时出现脂褐素和神经退行。实验室中位寿命为 20 到 23 周，最长寿命为 25 到 32 周。作者认为，快速的年龄相关衰退和短寿命是这个物种的自然特征。[S1]
+这些野生来源品系在 21 周龄时会出现脂褐素和神经退行。它们在实验室的中位寿命为 20 到 23 周，最长寿命为 25 到 32 周。作者认为，寿命短、随年龄快速衰退，是这个物种本身的自然特征。[S1]
 
 Reichwald 等（2015）指出，能在实验室繁殖的脊椎动物里，非洲鳉寿命最短。它生长快、早熟、衰老快，胚胎发育会出现停滞（滞育），因而成为生物医学研究中的模型。这项研究报道了非洲鳉的基因组草图，提出 *gdf6Y* 是该种的主要性别决定基因，也观察到衰老相关基因在基因组中聚集分布。[S2]
 
@@ -61,7 +61,7 @@ OneZoom 生命树收录了该种的叶节点（OTT `513643`），但叶节点不
 
 非洲鳉是一年生辐鳍鱼，实验室中位寿命按周计算。[S1]
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级别为 Chromosome，总长 1,479,182,959 bp，19 条染色体，组装名 NfurGRZ-RIMD1。[S3]2015 年论文是基因组草图，摘要没有给出可直接对照的总长。
+NCBI Datasets 收录的该种参考基因组编号为 `GCF_043380555.1`，组装名 NfurGRZ-RIMD1，组装级别为 Chromosome，总长 1,479,182,959 bp，共 19 条染色体。[S3]2015 年论文报道的是基因组草图，摘要中没有给出可直接对照的总长。
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级别为 Chromosome，总长 1,479,182,959 bp，19 条染色体，组装名 NfurGRZ-RIMD1。[S3]2015 年论文是基因组草图，摘要没有给出可直接对照的总长。
+NCBI Datasets 收录的该种参考基因组编号为 `GCF_043380555.1`，组装名 NfurGRZ-RIMD1，组装级别为 Chromosome，总长 1,479,182,959 bp，共 19 条染色体。[S3]2015 年论文报道的是基因组草图，摘要中没有给出可直接对照的总长。
 
 ### 2. 已阐明的核心分子机制
 
@@ -100,10 +100,10 @@ NCBI Datasets 对该种参考基因组的记录为 `GCF_043380555.1`，组装级
 
 ### 4. 待核实事项
 
-- 中文维基百科条目「弗氏假鰓鱂」给出学名 Nothobranchius furzeri：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题用「非洲鳉」，这不是该条目的标题。
-- NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp；scaffold N50 76,394,082 bp；组装报告列出染色体数 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里给出的是当前 NCBI 参考组装的总长，不是对当年论文正文数字的重新摘录。
-- 主图许可为 CC BY-SA 3.0，原图较小。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 的最近共同祖先中位分化时间为 14.9 MYA，区间 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。[S5]
+- 中文维基百科中，学名 Nothobranchius furzeri 对应的条目标题为「弗氏假鰓鱂」：https://zh.wikipedia.org/wiki/弗氏假鰓鱂 。本页标题采用「非洲鳉」，与该条目标题不同。
+- NCBI 当前参考组装 GCF_043380555.1（NfurGRZ-RIMD1，Chromosome）总长 1,479,182,959 bp，scaffold N50 为 76,394,082 bp，组装报告列出的染色体数为 19。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043380555.1/）。这里采用的是当前 NCBI 参考组装的总长，不是重新摘录当年论文正文中的数字。
+- 主图采用 CC BY-SA 3.0 许可，原图尺寸较小。
+- 以下数据是谱系分化时间估计，不是物种本身的起源年代。TimeTree 给出 Nothobranchius furzeri 与 Nothobranchius flammicomantis 最近共同祖先的中位分化时间为 14.9 MYA，区间为 3.3 - 26.4 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/105023/1143688）。[S5]
 
 ---
 

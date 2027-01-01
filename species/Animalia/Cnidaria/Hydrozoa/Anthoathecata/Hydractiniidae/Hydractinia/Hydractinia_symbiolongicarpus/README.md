@@ -18,7 +18,7 @@
 | 属 Genus | `Hydractinia` |
 | 种 Species | `Hydractinia symbiolongicarpus` |
 
-> **分类路径**：`Animalia > Cnidaria > Hydrozoa > Anthoathecata > Hydractiniidae > Hydractinia > Hydractinia symbiolongicarpus`（OneZoom 节点 OTT `35793`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Cnidaria / Hydrozoa / Anthoathecata / Hydractiniidae。中文名“共生水螅”是否为通用译名，本轮未核对。
+> **分类路径**：`Animalia > Cnidaria > Hydrozoa > Anthoathecata > Hydractiniidae > Hydractinia > Hydractinia symbiolongicarpus`（OneZoom 节点 OTT `35793`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Cnidaria / Hydrozoa / Anthoathecata / Hydractiniidae。“共生水螅”是否为通用译名，本轮还没有核对。
 
 <p align="center">
   <img src="../../../../../../../../figures/verified_20270101_wave14t/PMC8917316.jpg" alt="Hydractinia symbiolongicarpus 群体和不同类型的水螅体" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。原图未改动，来源和许可写在各图下方。
 
 ![Hydractinia 群体和生活史](../../../../../../../../figures/verified_20270101_wave6/OA45_hydractinia_colony_lifecycle.jpg)
 
@@ -43,7 +43,7 @@
 
 *Hydractinia symbiolongicarpus* 属于群体海洋刺胞动物 *Hydractinia*。Frank、Nicotra 和 Schnitzler（2020）提到，一个多世纪以来，这个属一直用作发育生物学和比较免疫学的模型生物。干细胞和生殖细胞最早就是在这种动物上研究的。[S1]
 
-这种动物在实验室生长良好，每天产卵，生活周期相对较短，因此可以进行遗传研究。作者写道，它便于实验操作，具有生长和细胞可塑性、再生能力，并且对衰老和癌症有抵抗，因此成为多个研究方向的新兴模型。[S1] 综述讨论的是属，再生的具体范围是否对 *H. symbiolongicarpus* 逐项成立，标 `[待确认]`。
+这种动物在实验室里生长良好，每天产卵，生活周期也相对较短，适合做遗传研究。作者提到，它便于实验操作，有生长和细胞可塑性，具备再生能力，对衰老和癌症也有抵抗力，因此成为多个研究方向的新兴模型。[S1] 这篇综述讨论的是整个属，具体的再生范围对 *H. symbiolongicarpus* 是否逐项成立，标为 `[待确认]`。
 
 Kon-Nanjo 等（2023）指出，*H. symbiolongicarpus* 是干细胞生物学的先行模型，也是少数有成体多能干细胞（称为 i-cell）的动物之一。这项研究报道了它的第一个染色体级别组装，总长 483 Mb，共 15 条染色体，其中重复序列约占 296 Mb（61%），预测到 25,825 个蛋白编码基因。[S2]
 
@@ -61,7 +61,7 @@ OneZoom 生命树收录了该种的叶节点（OTT `35793`），但叶节点不�
 
 这是一种群体水螅虫，成体有多能干细胞 i-cell。[S2]
 
-2023 年论文给出的染色体级别组装总长 483 Mb，15 条染色体。[S2] NCBI Datasets 对该种参考基因组的记录为 `GCF_029227915.1`，组装级别为 Chromosome，总长 480,922,349 bp，15 条染色体，组装名 HSymV2.1。两个数字口径不同，不能互相替换。
+2023 年论文给出的染色体级别组装总长 483 Mb，共 15 条染色体。[S2] NCBI Datasets 收录的该种参考基因组编号为 `GCF_029227915.1`，组装名 HSymV2.1，组装级别为 Chromosome，总长 480,922,349 bp，共 15 条染色体。这两个数字口径不同，不能互相替换。
 
 ---
 
@@ -88,7 +88,7 @@ graph LR
 
 ### 1. 基因组与实验就绪度
 
-2023 年论文给出的染色体级别组装总长 483 Mb，15 条染色体。[S2] NCBI Datasets 对该种参考基因组的记录为 `GCF_029227915.1`，组装级别为 Chromosome，总长 480,922,349 bp，15 条染色体，组装名 HSymV2.1。两个数字口径不同，不能互相替换。
+2023 年论文给出的染色体级别组装总长 483 Mb，共 15 条染色体。[S2] NCBI Datasets 收录的该种参考基因组编号为 `GCF_029227915.1`，组装名 HSymV2.1，组装级别为 Chromosome，总长 480,922,349 bp，共 15 条染色体。这两个数字口径不同，不能互相替换。
 
 ### 2. 已阐明的核心分子机制
 
@@ -100,10 +100,10 @@ graph LR
 
 ### 4. 待核实事项
 
-- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- Frank 等（2020）以属名 Hydractinia 讨论再生能力，同时写明 Hydractinia symbiolongicarpus 与 H. echinata 是姐妹种，并说明多数实验室使用的 H. symbiolongicarpus 品系来自 New Haven Harbor。摘要把再生写成该属的特点，没有单独给出只针对本种的再生实验结论。来源：Frank et al. 2020, EvoDevo, doi:10.1186/s13227-020-00151-0。
-- 两个数字都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 的最近共同祖先中位分化时间为 14.1 MYA，区间 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。[S5]
+- 本轮没有在中文维基百科找到对应这个学名的物种条目，中文名还没有标准化。页面里的中文称呼只作检索标签，识别物种仍以拉丁学名为准。
+- Frank 等（2020）讨论再生能力时使用的是属名 Hydractinia。文中写明 Hydractinia symbiolongicarpus 与 H. echinata 是姐妹种，也说明多数实验室使用的 H. symbiolongicarpus 品系来自 New Haven Harbor。论文摘要把再生能力写成整个属的特点，没有单独列出只针对本种的再生实验结论。来源：Frank et al. 2020, EvoDevo, doi:10.1186/s13227-020-00151-0。
+- 两个数字这里都保留：2023 年论文写作 483 Mb，NCBI 记录为 480,922,349 bp。两者各自注明来源，不互相替换；本页核对的文献没有说明差异原因。
+- 这里的数据是谱系分化时间估计，不是物种本身的起源年代。TimeTree 给出 Hydractinia symbiolongicarpus 与 Hydractinia echinata 最近共同祖先的中位分化时间为 14.1 MYA，区间为 7.4 - 20.9 MYA。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/13093/35630）。[S5]
 
 ---
 

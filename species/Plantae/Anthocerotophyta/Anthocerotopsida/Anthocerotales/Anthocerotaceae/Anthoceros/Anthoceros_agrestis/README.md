@@ -18,7 +18,7 @@
 | 属 Genus | `Anthoceros` |
 | 种 Species | `Anthoceros agrestis` |
 
-> **分类路径**：`Plantae > Anthocerotophyta > Anthocerotopsida > Anthocerotales > Anthocerotaceae > Anthoceros > Anthoceros agrestis`（OneZoom 节点 OTT `199300`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
+> **分类路径**：`Plantae > Anthocerotophyta > Anthocerotopsida > Anthocerotales > Anthocerotaceae > Anthoceros > Anthoceros agrestis`（OneZoom 节点 OTT `199300`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Plantae / Anthocerotophyta / Anthocerotopsida / Anthocerotales / Anthocerotaceae。本轮没有在中文维基百科找到以该学名为准的物种条目，中文名还没有标准化。页面里的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG/960px-Anthoceros_agrestis_%28a%2C_150910-484827%29_6274.JPG" alt="角苔 Anthoceros agrestis" width="100%" />
@@ -27,7 +27,7 @@
 
 ## 已核验配图
 
-以下配图来自开放获取论文，许可为 CC BY。来源和许可写在图下方。文件原样保存，未改动。
+以下配图来自开放获取论文，采用 CC BY 许可。原图未改动，来源和许可写在各图下方。
 
 ![角苔基因组概览](../../../../../../../../figures/verified_20270101_wave6/OA46_anthoceros_genome.jpg)
 
@@ -100,9 +100,9 @@ graph LR
 
 ### 4. 待核实事项
 
-- 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- NCBI Datasets 按学名 Anthoceros agrestis 查询，当前没有返回基因组组装，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。
-- 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 的最近共同祖先中位分化时间为 20.5 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。[S6]
+- 本轮没有在中文维基百科找到以该学名为准的物种条目，中文名还没有标准化。页面里的中文称呼只作检索标签，识别物种仍以拉丁学名为准。
+- 按学名 Anthoceros agrestis 查询 NCBI Datasets，目前没有返回基因组组装记录，因此没有可引用的基因组大小。来源：NCBI Datasets genome taxon report。
+- 这里的数据是谱系分化时间估计，不是物种本身的起源年代。TimeTree 给出 Anthoceros agrestis 与 Anthoceros fragilis 最近共同祖先的中位分化时间为 20.5 MYA，这次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/41834/1383768）。[S6]
 
 ---
 
