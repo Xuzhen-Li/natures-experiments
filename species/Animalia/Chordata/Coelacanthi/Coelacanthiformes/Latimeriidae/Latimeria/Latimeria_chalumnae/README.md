@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Chordata > Coelacanthi > Coelacanthiformes > Latimeriidae > Latimeria > Latimeria chalumnae`（OneZoom 节点 OTT `773491`）。GBIF Backbone 认它为 ACCEPTED，纲算 Coelacanthi，走 Coelacanthiformes / Latimeriidae。这库里以前收过肺鱼纲的澳洲肺鱼。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Latimeria_chalumnae_Harvard.jpg/960px-Latimeria_chalumnae_Harvard.jpg" alt="西印度洋矛尾鱼 Latimeria chalumnae 标本" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png" alt="西印度洋矛尾鱼 Latimeria chalumnae 活体" width="100%" />
 </p>
-<p align="center"><sub>哈佛自然历史博物馆保存的西印度洋矛尾鱼（Latimeria chalumnae），1965 年在马达加斯加北部的科摩罗群岛附近捕获。摄影：David Starner，许可协议：CC BY 3.0。</sub></p>
+<p align="center"><sub>2019 年 11 月 22 日在南非夸祖鲁-纳塔尔南海岸 Pumula 外海 69 米深处拍摄的西印度洋矛尾鱼（Latimeria chalumnae）活体。摄影：Bruce A.S. Henderson，<a href="https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png">Wikimedia Commons 文件页</a>，许可协议：<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。原图 963 × 578 像素。</sub></p>
 
 ## 已核验配图
 
@@ -112,7 +112,7 @@ NCBI Datasets 给它记的参考基因组是 `GCF_037176945.1`，Chromosome 级�
 
 ### 图片版权与署名
 
-- 主图：[File:Latimeria_chalumnae_Harvard.jpg](https://commons.wikimedia.org/wiki/File:Latimeria_chalumnae_Harvard.jpg)。哈佛自然历史博物馆保存的西印度洋矛尾鱼（Latimeria chalumnae），1965 年在马达加斯加北部的科摩罗群岛附近捕获。摄影：David Starner，许可协议：CC BY 3.0。
+- 主图：[File:Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png](https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png)。2019 年 11 月 22 日在南非夸祖鲁-纳塔尔南海岸 Pumula 外海 69 米深处拍摄的西印度洋矛尾鱼（Latimeria chalumnae）活体。摄影：Bruce A.S. Henderson，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原先的主图是哈佛自然历史博物馆的保存标本照片 [File:Latimeria chalumnae Harvard.jpg](https://commons.wikimedia.org/wiki/File:Latimeria_chalumnae_Harvard.jpg)。
 
 ---
 
