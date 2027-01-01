@@ -33,6 +33,10 @@
 
 *RNAP flux through the lac operon on the E. coli MG1655 chromosome. Sendy B, Lee DJ, Busby SJW, et al. (2016). RNA polymerase supply and flux through the lac operon in Escherichia coli. Philosophical Transactions of the Royal Society B, Fig. 1. doi:10.1098/rstb.2016.0080 (PMC5052750). Licence: CC BY 4.0; reproduced unchanged. 图中菌株是 MG1655，不是本页生命树所用的 W3110。*
 
+![大肠杆菌的 lac 操纵子和 K-12 基因组。1997 年发表的序列来自 MG1655，不是 W3110。](../../../../../../../../figures/schematics_20261231/ecoli_lac_plasticity_v2.png)
+
+*大肠杆菌的 lac 操纵子和 K-12 基因组。1997 年发表的序列来自 MG1655，不是 W3110。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 乳糖操纵子，以及 K-12 基因组
@@ -120,6 +124,7 @@ K-12 基因组长 4,639,221 bp，含有插入序列、噬菌体残余和水平�
 ### 图片版权与署名
 
 - 主图：[File:Escherichia_coli_(MCC).jpg](https://commons.wikimedia.org/wiki/File:Escherichia_coli_(MCC).jpg)。麦康凯琼脂平板上的大肠杆菌（Escherichia coli）。作者：美国疾病控制与预防中心，许可协议：公有领域。图注没有写明菌株，因此不能把它当作 W3110 的照片。
+- 示意图：本库原创示意图 `ecoli_lac_plasticity_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

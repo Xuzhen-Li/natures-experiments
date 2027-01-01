@@ -37,6 +37,10 @@
 
 正常条件下和镉暴露后的蚤状溞。Shaw JR, et al. (2007). Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins. BMC genomics, Fig. 1. [doi:10.1186/1471-2164-8-477](https://doi.org/10.1186/1471-2164-8-477) ([PMC2234263](https://pmc.ncbi.nlm.nih.gov/articles/PMC2234263/)). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged. [S5]
 
+![蚤状溞的小型基因组含有大量基因，其中溞属特有基因对生态环境挑战的反应最强。](../../../../../../../../figures/schematics_20261231/daphnia_ecoresponsive_genome_v3.png)
+
+*蚤状溞的小型基因组含有大量基因，其中溞属特有基因对生态环境挑战的反应最强。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 不大的基因组，很多基因，以及对环境的响应
@@ -122,6 +126,7 @@ graph LR
 - 主图：[File:Daphnia_pulex_(YPM_IZ_049674).jpeg](https://commons.wikimedia.org/wiki/File:Daphnia_pulex_(YPM_IZ_049674).jpeg)。蚤状溞（Daphnia pulex）馆藏标本，保存于 70% 酒精，耶鲁皮博迪博物馆 IZ 049674。鉴定：Mary A. Rogalski、Eric A. Lazo-Wasem。摄影：Eric A. Lazo-Wasem，许可协议：CC0。
 - 论文配图：Baldwin WS, et al. (2009). [The cytochrome P450 (CYP) gene superfamily in Daphnia pulex](https://doi.org/10.1186/1471-2164-10-169), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 - 论文配图：Shaw JR, et al. (2007). [Gene response profiles for Daphnia pulex exposed to the environmental stressor cadmium reveals novel crustacean metallothioneins](https://doi.org/10.1186/1471-2164-8-477), Fig. 1. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
+- 示意图：本库原创示意图 `daphnia_ecoresponsive_genome_v3.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 

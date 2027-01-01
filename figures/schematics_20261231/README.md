@@ -1,6 +1,6 @@
 # Original schematics for this repository, 2026-12-31
 
-These 34 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
+These 37 images are original schematics made for natures-experiments. They were generated for this repository by an image model. They are not published figures, and they are not attributed to any paper or photographer.
 
 Each image was checked against the species page before it was placed there. Spelling, numbers and claims on the image were required to be already stated on that page.
 
@@ -275,6 +275,30 @@ Each image was checked against the species page before it was placed there. Spel
 ![Salpingoeca rosetta. 玫瑰领鞭毛虫的单生细胞和玫瑰花结状群体。细菌产生的脂类参与调控，rosetteless 是玫瑰花结状群体发育所必需的。](salpingoeca_rosette_v2.png)
 
 *Salpingoeca rosetta. 玫瑰领鞭毛虫的单生细胞和玫瑰花结状群体。细菌产生的脂类参与调控，rosetteless 是玫瑰花结状群体发育所必需的。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Emiliania huxleyi
+
+[Species page](../../species/Chromista/Haptophyta/Prymnesiophyceae/Isochrysidales/Noelaerhabdaceae/Emiliania/Emiliania_huxleyi/README.md)
+
+![Emiliania huxleyi. 赫氏颗石藻的单倍体和二倍体阶段，以及由核心基因和株间可变基因组成的泛基因组。](emiliania_pangenome_v2.png)
+
+*Emiliania huxleyi. 赫氏颗石藻的单倍体和二倍体阶段，以及由核心基因和株间可变基因组成的泛基因组。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Escherichia coli
+
+[Species page](../../species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Enterobacteriaceae/Escherichia/Escherichia_coli/README.md)
+
+![Escherichia coli. 大肠杆菌的 lac 操纵子和 K-12 基因组。1997 年发表的序列来自 MG1655，不是 W3110。](ecoli_lac_plasticity_v2.png)
+
+*Escherichia coli. 大肠杆菌的 lac 操纵子和 K-12 基因组。1997 年发表的序列来自 MG1655，不是 W3110。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
+
+## Daphnia pulex
+
+[Species page](../../species/Animalia/Arthropoda/Branchiopoda/Diplostraca/Daphniidae/Daphnia/Daphnia_pulex/README.md)
+
+![Daphnia pulex. 蚤状溞的小型基因组含有大量基因，其中溞属特有基因对生态环境挑战的反应最强。](daphnia_ecoresponsive_genome_v3.png)
+
+*Daphnia pulex. 蚤状溞的小型基因组含有大量基因，其中溞属特有基因对生态环境挑战的反应最强。* Original schematic for this repository. Generated image, not a published figure. No external attribution.
 
 ## Withdrawn files
 

@@ -37,6 +37,10 @@
 
 与赫氏颗石藻相伴的细菌群落组成。Green DH, et al. (2015). Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii. BioMed research international, Fig. 2. [doi:10.1155/2015/194540](https://doi.org/10.1155/2015/194540) ([PMC4529885](https://pmc.ncbi.nlm.nih.gov/articles/PMC4529885/)). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); reproduced unchanged. [S5]
 
+![赫氏颗石藻的单倍体和二倍体阶段，以及由核心基因和株间可变基因组成的泛基因组。](../../../../../../../../figures/schematics_20261231/emiliania_pangenome_v2.png)
+
+*赫氏颗石藻的单倍体和二倍体阶段，以及由核心基因和株间可变基因组成的泛基因组。* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
+
 ---
 
 ## 自然志 · 颗石，以及菌株之间的泛基因组
@@ -122,6 +126,7 @@ NCBI Datasets 给菌株 CCMP1516（TaxID 280463）的参考基因组记录是 `G
 - 主图：[File:Emiliania_huxleyi_coccolithophore_(PLoS).png](https://commons.wikimedia.org/wiki/File:Emiliania_huxleyi_coccolithophore_(PLoS).png)。赫氏颗石藻（Emiliania huxleyi）单个细胞的扫描电镜照片，可见碳酸钙颗石。作者：Alison R. Taylor, University of North Carolina Wilmington Microscopy Facility，许可协议：CC BY 2.5。
 - 论文配图：Labeeuw L, et al. (2016). [Indole-3-Acetic Acid Is Produced by Emiliania huxleyi Coccolith-Bearing Cells and Triggers a Physiological Response in Bald Cells](https://doi.org/10.3389/fmicb.2016.00828), Fig. 5. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 - 论文配图：Green DH, et al. (2015). [Bacterial Diversity Associated with the Coccolithophorid Algae Emiliania huxleyi and Coccolithus pelagicus f. braarudii](https://doi.org/10.1155/2015/194540), Fig. 2. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。原图未改动。
+- 示意图：本库原创示意图 `emiliania_pangenome_v2.png`，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。
 
 ---
 
