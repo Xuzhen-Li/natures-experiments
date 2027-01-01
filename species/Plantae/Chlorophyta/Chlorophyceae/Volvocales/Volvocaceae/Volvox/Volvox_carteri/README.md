@@ -21,9 +21,9 @@
 > **分类路径**：`Plantae > Chlorophyta > Chlorophyceae > Volvocales > Volvocaceae > Volvox > Volvox carteri`（OneZoom 节点 OTT `391120`）。GBIF Backbone 记的状态是 ACCEPTED，路线走 Plantae / Chlorophyta / Chlorophyceae / Volvocales / Volvocaceae。NCBI 参考基因组记录挂在 forma Volvox carteri f. nagariensis 名下，TaxID 3068，不是物种 TaxID 3067。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg/960px-Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg" alt="团藻 Volvox carteri" width="100%" />
+  <img src="../../../../../../../../figures/verified_20270101/OA27_vonderheyde2023_fig1_volvox_spheroid.jpg" alt="团藻 Volvox carteri 球体的显微照片" width="100%" />
 </p>
-<p align="center"><sub>团藻（Volvox carteri）的绘图，图版题为 Merrillosphaera carteri，Commons 说明将其等同于 Volvox carteri。这是 Shaw 1922 年的图版，不是照片。作者：Walter Robert Shaw。许可协议：Public domain。原图 1925 × 3021 像素。</sub></p>
+<p align="center"><sub>团藻（Volvox carteri）球体的显微照片（A），标出体细胞和生殖细胞；B、C 为局部放大，D 为细胞结构示意图。von der Heyde B, von der Heyde EL, Hallmann A (2023). Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies. Genes, Fig. 1. doi:10.3390/genes14071389 (PMC10379329). 许可协议：CC BY 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -102,7 +102,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
 
 - 未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。
 - NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。
-- 原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。
+- 原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图曾改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg。现在主图改为开放获取论文中的 Volvox carteri 球体显微照片（von der Heyde et al. 2023, Fig. 1, CC BY 4.0）。
 - 这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]
 
 ---
@@ -121,7 +121,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
 
 ### 图片版权与署名
 
-- 主图：[File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg](https://commons.wikimedia.org/wiki/File:Volvox_carteri_as_Merrillosphaera_carteri_in_Shaw_1922_pl_7.jpg)。团藻（Volvox carteri）的绘图，图版题为 Merrillosphaera carteri，Commons 说明将其等同于 Volvox carteri。这是 Shaw 1922 年的图版，不是照片。作者：Walter Robert Shaw。许可协议：Public domain。原图 1925 × 3021 像素。
+- 主图：von der Heyde B, von der Heyde EL, Hallmann A (2023). [Cell Type-Specific Promoters of Volvox carteri for Molecular Cell Biology Studies](https://doi.org/10.3390/genes14071389), Fig. 1（PMC10379329）。团藻（Volvox carteri）球体的显微照片。许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。原先的主图是 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg。
 - 论文配图：Matt GY, et al. (2018). [Cell-Type Transcriptomes of the Multicellular Green Alga Volvox carteri Yield Insights into the Evolutionary Origins of Germ and Somatic Differentiation Programs](https://doi.org/10.1534/g3.117.300253), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
@@ -342,7 +342,7 @@ NCBI Datasets 对 forma *Volvox carteri* f. nagariensis（TaxID 3068）的参考
   "pending_notes": [
     "未评估 (IUCN 无记录)。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2639377/iucnRedListCategory）。",
     "NCBI 参考组装 GCF_000143455.1 的 organism name 是 Volvox carteri f. nagariensis，级别 Scaffold，总长 137,684,403 bp。它代表这个变型，不能直接写成整个物种的基因组。来源：NCBI Assembly（https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/）。",
-    "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg，原图 1925 × 3021 像素，Public domain。这是绘图，不是实拍。",
+    "原先的照片 File:Volvox_carteri.png 只有 272 × 298 像素。Wikimedia Commons 的 Volvox carteri 分类下没有更高分辨率、且标明本种的照片。主图曾改为 Shaw 1922 年图版 File:Volvox carteri as Merrillosphaera carteri in Shaw 1922 pl 7.jpg。现在主图改为开放获取论文中的 Volvox carteri 球体显微照片（von der Heyde et al. 2023, Fig. 1, CC BY 4.0）。",
     "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Volvox carteri 与 Volvox gigas 的最近共同祖先中位分化时间为 85 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/3067/51717）。[S7]"
   ]
 }

@@ -36,6 +36,12 @@
 
 *The bursa of Fabricius and antibody production in the chicken.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![RAG2 敲除鸡的胸腺、法氏囊和脾脏：野生型、RAG2 杂合和 RAG2 纯合敲除鸡的器官形态与组织切片。](../../../../../../../../figures/verified_20270101_realfigs/PMC13820040_fig4.webp)
+
+*RAG2 敲除鸡的胸腺、法氏囊和脾脏：野生型、RAG2 杂合和 RAG2 纯合敲除一周龄鸡的器官形态，以及法氏囊、胸腺和脾脏的组织切片。 Characterization of adaptive lymphocyte development in the RAG2 knockout chicken model.* Woo SJ, et al. (2026). Knockout of RAG complex genes in chicken reveals distinct dosage effects on avian B cell development after V(D)J recombination. Frontiers in Immunology, Fig. 4. doi:10.3389/fimmu.2026.1945045 (PMC13820040). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 法氏囊、一次轻链重排，和还在争论起源的滤泡树突状细胞
@@ -172,6 +178,7 @@ graph LR
 
 - 主图：[File:Red_Junglefowl.jpg](https://commons.wikimedia.org/wiki/File:Red_Junglefowl.jpg)，摄影：Jason Thompson，许可协议：[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
 - 配图：[File:Gallus_gallus_female_-_Kaeng_Krachan.jpg](https://commons.wikimedia.org/wiki/File:Gallus_gallus_female_-_Kaeng_Krachan.jpg)，摄影：JJ Harrison，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 论文原图：Woo SJ, et al. (2026). Knockout of RAG complex genes in chicken reveals distinct dosage effects on avian B cell development after V(D)J recombination. Frontiers in Immunology, Fig. 4. doi:10.3389/fimmu.2026.1945045 (PMC13820040). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

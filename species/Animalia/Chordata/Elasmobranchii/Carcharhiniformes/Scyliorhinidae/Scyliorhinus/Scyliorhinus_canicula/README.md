@@ -36,6 +36,12 @@
 
 *Immune organ timing in the small-spotted catshark egg case.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![小斑猫鲨参考基因组中 MHC II β 区域的基因组结构，以及 MHC II β 外显子 2 等位基因的氨基酸序列比较。](../../../../../../../../figures/verified_20270101_realfigs/PMC9992475_fig1.jpg)
+
+*小斑猫鲨参考基因组中 MHC II β 区域的基因组结构，以及 MHC II β 外显子 2 等位基因的氨基酸序列比较。 Genomic organization of the MHC class II beta region in the small-spotted catshark.* Gaigher A, et al. (2023). Extensive MHC class IIβ diversity across multiple loci in the small-spotted catshark (Scyliorhinus canicula). Scientific Reports, Fig. 1. doi:10.1038/s41598-023-30876-6 (PMC9992475). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 卵鞘里慢慢长出脾脏的猫鲨
@@ -144,6 +150,7 @@ graph LR
 
 - 主图：[File:Ecomare - hondshaai (hondshaai-zeeaquarium-1108-sd).jpg](<https://commons.wikimedia.org/wiki/File:Ecomare_-_hondshaai_(hondshaai-zeeaquarium-1108-sd).jpg>)，摄影：Ecomare/Sytske Dijksen，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 卵鞘胚胎图：[File:Ecomare - hondshaai in eikapsel (hondshaai-in-eikapsel-sdw).jpg](<https://commons.wikimedia.org/wiki/File:Ecomare_-_hondshaai_in_eikapsel_(hondshaai-in-eikapsel-sdw).jpg>)，摄影：Ecomare/Salko de Wolf，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文原图：Gaigher A, et al. (2023). Extensive MHC class IIβ diversity across multiple loci in the small-spotted catshark (Scyliorhinus canicula). Scientific Reports, Fig. 1. doi:10.1038/s41598-023-30876-6 (PMC9992475). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 
