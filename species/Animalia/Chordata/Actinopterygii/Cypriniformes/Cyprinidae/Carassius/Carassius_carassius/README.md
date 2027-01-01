@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Chordata > Actinopterygii > Cypriniformes > Cyprinidae > Carassius > Carassius carassius`（OneZoom 节点 OTT `1010092`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Chordata / [未给出纲] / Cypriniformes / Cyprinidae。中文名「黑鲫」见 Wikidata Q194031。[S5]GBIF 匹配结果没有给出纲级分类；本页纲名采用本库其他硬骨鱼类使用的 Actinopterygii，NCBI Taxonomy 将其列为 Actinopteri。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm%2C_Sweden_-_DSC00594.JPG/960px-Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm%2C_Sweden_-_DSC00594.JPG" alt="黑鲫 Carassius carassius" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9%2C_%D0%B0%D0%B1%D0%BE_%D0%BA%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%B9.jpg/960px-%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9%2C_%D0%B0%D0%B1%D0%BE_%D0%BA%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%B9.jpg" alt="黑鲫 Carassius carassius" width="100%" />
 </p>
-<p align="center"><sub>瑞典自然历史博物馆保存的黑鲫标本。作者：Daderot，许可协议：CC0。</sub></p>
+<p align="center"><sub>黑鲫（Carassius carassius）。摄影：Володимир Дзюбак，许可协议：CC BY-SA 4.0。</sub></p>
 
 ## 已核验配图
 
@@ -112,7 +112,7 @@ NCBI Datasets 记录的参考基因组为 `GCF_963082965.1`，记录名为 Caras
 
 ### 图片版权与署名
 
-- 主图：[File:Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00594.JPG](https://commons.wikimedia.org/wiki/File:Carassius_carassius_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00594.JPG)。瑞典自然历史博物馆保存的黑鲫标本。作者：Daderot，许可协议：CC0。
+- 主图：[File:Карась звичайний, або карась золотий.jpg](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9,_%D0%B0%D0%B1%D0%BE_%D0%BA%D0%B0%D1%80%D0%B0%D1%81%D1%8C_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%B9.jpg)。黑鲫（Carassius carassius）。摄影：Володимир Дзюбак，许可协议：CC BY-SA 4.0。原先使用的博物馆标本照片不再作为主图。
 
 ---
 

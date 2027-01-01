@@ -32,6 +32,12 @@
 
 *The jellyfish Turritopsis dohrnii.* Photo: Dr. Karen J. Osborn. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg). Licence: [CC0](https://creativecommons.org/publicdomain/zero/1.0/); reproduced unchanged.
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![灯塔水母 Turritopsis dohrnii 的生活周期：蓝色为典型的水螅水母生活周期，红色为水母体逆向发育、经囊状阶段回到水螅体的途径。](../../../../../../../../figures/verified_20270101_realfigs/PMC6893190_fig1.jpg)
+
+*灯塔水母 Turritopsis dohrnii 的生活周期：蓝色为典型的水螅水母生活周期，红色为水母体逆向发育、经囊状阶段回到水螅体的途径。 Life cycle of Turritopsis dohrnii, the Immortal Jellyfish.* Matsumoto Y, Piraino S, Miglietta MP (2019). Transcriptome Characterization of Reverse Development in Turritopsis dohrnii (Hydrozoa, Cnidaria). G3: Genes, Genomes, Genetics, Fig. 1. doi:10.1534/g3.119.400487 (PMC6893190). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 把生命拨回起点的微型水母

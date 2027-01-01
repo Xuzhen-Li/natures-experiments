@@ -38,6 +38,12 @@
 
 *tlx1 and spleen development in zebrafish.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![斑马鱼 tlx1 完全敲除和 A208T 点突变个体表现为无脾，A207T 点突变个体脾脏完整。](../../../../../../../../figures/verified_20270101_realfigs/PMC9734139_fig3.jpg)
+
+*斑马鱼 tlx1 完全敲除和 A208T 点突变个体表现为无脾，A207T 点突变个体脾脏完整。 Missense mutation of tlx1 controls asplenia phenotype in zebrafish.* Liu Y, et al. (2022). Immunogenetic losses co-occurred with seahorse male pregnancy and mutation in tlx1 accompanied functional asplenia. Nature Communications, Fig. 3. doi:10.1038/s41467-022-35338-7 (PMC9734139). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 有脾、可被 `tlx1` 敲成无脾的透明模式鱼
@@ -162,6 +168,7 @@ graph LR
 
 - 主图：[File:Zebrafish (53185086821).jpg](https://commons.wikimedia.org/wiki/File:Zebrafish_(53185086821).jpg)，摄影：Stephen Ward，作者署名 Oregon State University，许可协议：[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)。
 - 配图：[File:Danio rerio.JPG](https://commons.wikimedia.org/wiki/File:Danio_rerio.JPG)，摄影：Pogrebnoj-Alexandroff，许可协议：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 论文原图：Liu Y, et al. (2022). Immunogenetic losses co-occurred with seahorse male pregnancy and mutation in tlx1 accompanied functional asplenia. Nature Communications, Fig. 3. doi:10.1038/s41467-022-35338-7 (PMC9734139). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

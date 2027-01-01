@@ -33,6 +33,12 @@
 
 *A California two-spot octopus (Octopus bimaculoides).* Photo: Jerry Kirkhart. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Two-Spot_Octopus_%28Octopus_bimaculoides%29.jpg). Licence: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); reproduced unchanged.
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![头足类基因组中原钙黏蛋白基因家族的扩增：加州双斑蛸 Octopus bimaculoides 的同源染色体上有原钙黏蛋白基因簇，系统树显示章鱼和十足目头足类各自的谱系特异性扩增。](../../../../../../../../figures/verified_20270101_realfigs/PMC9068888_fig5.jpg)
+
+*头足类基因组中原钙黏蛋白基因家族的扩增：加州双斑蛸 Octopus bimaculoides 的同源染色体上有原钙黏蛋白基因簇，系统树显示章鱼和十足目头足类各自的谱系特异性扩增。 Expansion of gene families: protocadherin gene clusters in cephalopod genomes.* Albertin CB, et al. (2022). Genome and transcriptome mechanisms driving cephalopod evolution. Nature Communications, Fig. 5. doi:10.1038/s41467-022-29748-w (PMC9068888). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 靠改写 RNA 实时升级大脑的海洋异星客
@@ -132,6 +138,7 @@ graph LR
 
 - 主图：[File:California_Two-Spot,_Octopus_bimaculoides.jpg](<https://commons.wikimedia.org/wiki/File:California_Two-Spot,_Octopus_bimaculoides.jpg>)，摄影：Kate Hildenbrand，许可协议：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - 色素胞特写图：[File:Chromatophores_Bimac-_Markey.jpg](https://commons.wikimedia.org/wiki/File:Chromatophores_Bimac-_Markey.jpg)，摄影：Julia Markey，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 论文原图：Albertin CB, et al. (2022). Genome and transcriptome mechanisms driving cephalopod evolution. Nature Communications, Fig. 5. doi:10.1038/s41467-022-29748-w (PMC9068888). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

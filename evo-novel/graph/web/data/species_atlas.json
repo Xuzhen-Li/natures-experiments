@@ -8093,7 +8093,7 @@
           "oz_note": null,
           "relationship_zh": "同属文昌鱼属，亦有染色体级参考组装。",
           "trait_absent_zh": "不是本档案指定的 ProtoRAG 基因组检索焦点种。",
-          "difference_zh": "参考组装 GCF_035083965.1，19 条染色体；本档案配图使用该种同属替补实拍。",
+          "difference_zh": "参考组装 GCF_035083965.1，19 条染色体；本档案原先的封面图使用该种同属替补实拍，现已换成本种图像。",
           "why_close_zh": "同属染色体基因组与形态对照。",
           "source_id": "S8",
           "has_full_dossier": false
@@ -16313,7 +16313,7 @@
       ],
       "pending_notes": [
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-        "主图是保存标本玻片，不是活体照片。",
+        "主图已换成 Commons 上的群体照片 File:Bugula neritina.jpg；原先的保存标本玻片照片不再作为主图。",
         "TimeTree 的成对查询没有返回 Bugula neritina 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md",
@@ -20328,7 +20328,7 @@
       "pending_notes": [
         "这不是物种本身的起源年代，而是谱系分化估计：TimeTree 给出 Holothuria glaberrima 与 Apostichopus japonicus 的最近共同祖先中位分化时间为 158 MYA，该次查询没有给出区间。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174；https://timetree.org/pairwise/31192/307972）。[S5]",
         "无危（Least Concern）。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2279157/iucnRedListCategory），IUCN 类群编号 180252。",
-        "原图较小，960 像素缩略图由原图放大",
+        "主图已换成 Commons 上分辨率更高的 File:Holothuria glaberrima.jpg（原图 4928×1626 像素）。",
         "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。识别以拉丁学名为准。"
       ],
       "source_file": "species/Animalia/Echinodermata/Holothuroidea/Holothuriida/Holothuriidae/Holothuria/Holothuria_glaberrima/README.md",
@@ -32312,7 +32312,7 @@
       "pending_notes": [
         "Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。",
         "两个数字都保留：2010 年论文写作 214 Mbp，NCBI 组装为 200,168,972 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-        "主图是历史图版，不是现代照片。",
+        "主图已换成 Commons 上的实拍照片 File:Ectocarpus siliculosus sur Ulva.jpg；原先的历史图版不再作为主图。",
         "TimeTree 的成对查询没有返回 Ectocarpus siliculosus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
       ],
       "source_file": "species/Chromista/Ochrophyta/Phaeophyceae/Ectocarpales/Ectocarpaceae/Ectocarpus/Ectocarpus_siliculosus/README.md",

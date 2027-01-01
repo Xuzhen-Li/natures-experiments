@@ -32,6 +32,12 @@
 
 *Welwitschia mirabilis in the Namib desert, Namibia, with leaves sprawling over the sand.* Photo: P. Hughes. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Namibia_-_Welwitschia_mirabilis.jpg). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduced unchanged.
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![百岁兰幼株的基部生长组织和两片带状叶，以及沿叶轴取样的基部生长组织与不同叶段的转录组比较。](../../../../../../../../figures/verified_20270101_realfigs/PMC8275611_fig4.jpg)
+
+*百岁兰幼株的基部生长组织和两片带状叶，以及沿叶轴取样的基部生长组织与不同叶段的转录组比较。 Transcriptome comparisons between meristematic and vegetative tissues.* Wan T, et al. (2021). The Welwitschia genome reveals a unique biology underpinning extreme longevity in deserts. Nature Communications, Fig. 4. doi:10.1038/s41467-021-24528-4 (PMC8275611). Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 两片活过千年的传送带叶片

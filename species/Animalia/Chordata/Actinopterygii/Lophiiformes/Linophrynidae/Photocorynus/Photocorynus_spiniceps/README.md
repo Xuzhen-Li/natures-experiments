@@ -37,6 +37,12 @@
 
 *Sexual parasitism and loss of RAG immunity in a deep-sea anglerfish.* 本库原创示意图，由图像模型为本仓库生成，不是已发表论文插图，也不归属于任何论文作者。图中文字已对照本页正文核对。
 
+以下这张是开放获取论文中的原图，许可为 CC BY 4.0，来源和许可写在图下方。文件原样保存，未改动。
+
+![雌性棘刺光角鮟鱇 Photocorynus spiniceps，背上附着一只矮小的寄生雄鱼。](../../../../../../../../figures/verified_20270101_realfigs/PMC8780861_fig1.jpg)
+
+*雌性棘刺光角鮟鱇 Photocorynus spiniceps，背上附着一只矮小的寄生雄鱼。 A female deep-sea anglerfish (Photocorynus spiniceps) with a dwarf parasitic male fused to her back.* Isakov N, Ringø E (2022). Histocompatibility and Reproduction: Lessons from the Anglerfish. Life, Fig. 1. doi:10.3390/life12010113 (PMC8780861). Photo: Theodore W. Pietsch, University of Washington. Licence: CC BY 4.0; reproduced unchanged.
+
 ---
 
 ## 自然志 · 把雄鱼焊在身上，并拆掉经典适应性免疫的深海鮟鱇
@@ -156,6 +162,7 @@ graph LR
 
 - 主图（雌鱼模型）：[File:Photocorynus_spiniceps_female.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_female.jpg)，摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。馆藏 / 科学模型展示图，并非野外活体。
 - 第二图（雄鱼模型）：[File:Photocorynus_spiniceps_male.jpg](https://commons.wikimedia.org/wiki/File:Photocorynus_spiniceps_male.jpg)，摄影：Emőke Dénes，许可协议：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。馆藏 / 科学模型展示图，并非野外活体。
+- 论文原图：Isakov N, Ringø E (2022). Histocompatibility and Reproduction: Lessons from the Anglerfish. Life, Fig. 1. doi:10.3390/life12010113 (PMC8780861). Photo: Theodore W. Pietsch, University of Washington. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
 

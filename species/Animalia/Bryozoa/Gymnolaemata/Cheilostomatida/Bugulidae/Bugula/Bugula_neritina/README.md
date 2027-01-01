@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Bryozoa > Gymnolaemata > Cheilostomatida > Bugulidae > Bugula > Bugula neritina`（OneZoom 节点 OTT `100737`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Bryozoa / Gymnolaemata / Cheilostomatida / Bugulidae。本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Bugula_neritina_%28YPM_IZ_088150%29.jpeg/960px-Bugula_neritina_%28YPM_IZ_088150%29.jpeg" alt="多室草苔虫 Bugula neritina" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Bugula_neritina.jpg/960px-Bugula_neritina.jpg" alt="多室草苔虫 Bugula neritina" width="100%" />
 </p>
-<p align="center"><sub>耶鲁皮博迪博物馆保存标本玻片，鉴定为 Bugula neritina。这是保存标本，不是活体照片。摄影：Alison M. Fortunato，许可协议：CC0。</sub></p>
+<p align="center"><sub>多室草苔虫 Bugula neritina 的群体。摄影：Dean Janiak, Smithsonian Marine Station，许可协议：CC BY-SA 3.0。</sub></p>
 
 ## 已核验配图
 
@@ -101,7 +101,7 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
 ### 4. 待核实事项
 
 - 本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。
-- 主图是保存标本玻片，不是活体照片。
+- 主图已换成 Commons 上的群体照片 File:Bugula neritina.jpg；原先的保存标本玻片照片不再作为主图。
 - TimeTree 的成对查询没有返回 Bugula neritina 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -118,7 +118,7 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
 
 ### 图片版权与署名
 
-- 主图：[File:Bugula_neritina_(YPM_IZ_088150).jpeg](https://commons.wikimedia.org/wiki/File:Bugula_neritina_(YPM_IZ_088150).jpeg)。耶鲁皮博迪博物馆保存标本玻片，鉴定为 Bugula neritina。这是保存标本，不是活体照片。摄影：Alison M. Fortunato，许可协议：CC0。
+- 主图：[File:Bugula neritina.jpg](https://commons.wikimedia.org/wiki/File:Bugula_neritina.jpg)。多室草苔虫 Bugula neritina 的群体。摄影：Dean Janiak, Smithsonian Marine Station，许可协议：CC BY-SA 3.0。原先使用的保存标本玻片照片 File:Bugula neritina (YPM IZ 088150).jpeg 不再作为主图。
 - 论文配图：Linneman J, et al. (2014). [Latitudinal variation of a defensive symbiosis in the Bugula neritina (Bryozoa) sibling species complex](https://doi.org/10.1371/journal.pone.0108783), Fig. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图未改动。
 
 ---
@@ -329,7 +329,7 @@ NCBI Datasets 参考记录为 `GCA_964035545.1`，级别 Chromosome，总长 215
   ],
   "pending_notes": [
     "本轮未在中文维基百科找到以该学名为准的物种条目，中文名未标准化。页面上的中文称呼只作检索标签，识别以拉丁学名为准。",
-    "主图是保存标本玻片，不是活体照片。",
+    "主图已换成 Commons 上的群体照片 File:Bugula neritina.jpg；原先的保存标本玻片照片不再作为主图。",
     "TimeTree 的成对查询没有返回 Bugula neritina 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

@@ -21,9 +21,9 @@
 > **分类路径**：`Chromista > Ochrophyta > Phaeophyceae > Ectocarpales > Ectocarpaceae > Ectocarpus > Ectocarpus siliculosus`（OneZoom 节点 OTT `878345`）。GBIF Backbone 把它记作 ACCEPTED，走 Chromista / Ochrophyta / Phaeophyceae / Ectocarpales / Ectocarpaceae 这一串。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ectocarpus_siliculosus.jpg/960px-Ectocarpus_siliculosus.jpg" alt="长囊水云 Ectocarpus siliculosus" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ectocarpus_siliculosus_sur_Ulva.jpg/960px-Ectocarpus_siliculosus_sur_Ulva.jpg" alt="长囊水云 Ectocarpus siliculosus" width="100%" />
 </p>
-<p align="center"><sub>长囊水云（Ectocarpus siliculosus）的历史图版，出自 Brockhaus and Efron Encyclopedic Dictionary（1890–1907）。作者：Brockhaus and Efron，许可协议：公有领域。这是图版，不是现代照片。</sub></p>
+<p align="center"><sub>长囊水云（Ectocarpus siliculosus）生长在石莼（Ulva）上，2003 年 7 月摄于法国 Roscoff 的 Perharidy。摄影：Akirapeters，许可协议：CC BY 3.0。</sub></p>
 
 ## 已核验配图
 
@@ -102,7 +102,7 @@ graph LR
 
 - Tapia 等（2016）的题目和摘要都把实验材料写作 Ectocarpus sp.，没有写明是 Ectocarpus siliculosus。因此不能把该文结果直接限定为本种。来源：Tapia et al. 2016, Frontiers in Microbiology, doi:10.3389/fmicb.2016.00197。
 - 两个数字都保留：2010 年论文写作 214 Mbp，NCBI 组装为 200,168,972 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。
-- 主图是历史图版，不是现代照片。
+- 主图已换成 Commons 上的实拍照片 File:Ectocarpus siliculosus sur Ulva.jpg；原先的历史图版不再作为主图。
 - TimeTree 的成对查询没有返回 Ectocarpus siliculosus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。
 
 ---
@@ -119,7 +119,7 @@ graph LR
 
 ### 图片版权与署名
 
-- 主图：[File:Ectocarpus_siliculosus.jpg](https://commons.wikimedia.org/wiki/File:Ectocarpus_siliculosus.jpg)。长囊水云（Ectocarpus siliculosus）的历史图版，出自 Brockhaus and Efron Encyclopedic Dictionary（1890–1907）。作者：Brockhaus and Efron，许可协议：公有领域。这是图版，不是现代照片。
+- 主图：[File:Ectocarpus siliculosus sur Ulva.jpg](https://commons.wikimedia.org/wiki/File:Ectocarpus_siliculosus_sur_Ulva.jpg)。长囊水云（Ectocarpus siliculosus）生长在石莼（Ulva）上，2003 年 7 月摄于法国 Roscoff 的 Perharidy。摄影：Akirapeters，许可协议：CC BY 3.0。原先使用的历史图版 File:Ectocarpus siliculosus.jpg 不再作为主图。
 - 论文配图：Dittami SM, et al. (2009). [Global expression analysis of the brown alga Ectocarpus siliculosus (Phaeophyceae) reveals large-scale reprogramming of the transcriptome in response to abiotic stress](https://doi.org/10.1186/gb-2009-10-6-r66), Fig. 6. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原图未改动。
 
 ---
@@ -328,7 +328,7 @@ graph LR
   "pending_notes": [
     "Tapia 等（2016）的实验材料写作 Ectocarpus sp.，是否为本种 `[待确认]`。",
     "两个数字都保留：2010 年论文写作 214 Mbp，NCBI 组装为 200,168,972 bp。两者都注明各自来源，不互相替换。本页核对的文献没有说明差异原因。",
-    "主图是历史图版，不是现代照片。",
+    "主图已换成 Commons 上的实拍照片 File:Ectocarpus siliculosus sur Ulva.jpg；原先的历史图版不再作为主图。",
     "TimeTree 的成对查询没有返回 Ectocarpus siliculosus 的可用分子分化时间，物种本身的起源年代目前没有可引用的估计。来源：TimeTree（Kumar et al. 2022, doi:10.1093/molbev/msac174）。"
   ]
 }

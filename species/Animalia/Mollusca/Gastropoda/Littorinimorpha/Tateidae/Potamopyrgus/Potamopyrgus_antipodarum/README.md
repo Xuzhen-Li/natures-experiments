@@ -21,9 +21,9 @@
 > **分类路径**：`Animalia > Mollusca > Gastropoda > Littorinimorpha > Tateidae > Potamopyrgus > Potamopyrgus antipodarum`（OneZoom 节点 OTT `1096310`）。GBIF Backbone 将本种记为 ACCEPTED，路径为 Animalia / Mollusca / Gastropoda / Littorinimorpha / Tateidae。中文名「新西兰泥蜗」见中文维基百科条目[新西兰泥蜗](https://zh.wikipedia.org/wiki/新西兰泥蜗)。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Potamopyrgus_antipodarum_001.jpg/960px-Potamopyrgus_antipodarum_001.jpg" alt="新西兰泥蜗 Potamopyrgus antipodarum" width="100%" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Potamopyrgus_antipodarum_01.jpg/960px-Potamopyrgus_antipodarum_01.jpg" alt="新西兰泥蜗 Potamopyrgus antipodarum" width="100%" />
 </p>
-<p align="center"><sub>Potamopyrgus antipodarum，泰特螺科。文件说明写出了种名。原图 789×594 像素，960 像素缩略图由原图放大。摄影：Smithsonian Institution，许可协议：CC BY 4.0。</sub></p>
+<p align="center"><sub>新西兰泥蜗 Potamopyrgus antipodarum 的贝壳，带有典型的黑色土状外壳，壳长 0.50 cm，来自德国。摄影：H. Zell，许可协议：CC BY-SA 3.0。</sub></p>
 
 ## 已核验配图
 
@@ -116,7 +116,7 @@ Jalinsky 等（2025）的组装图标注总长 993 Mb。[S1]NCBI Datasets 记录
 
 ### 图片版权与署名
 
-- 主图：[File:Potamopyrgus_antipodarum_001.jpg](https://commons.wikimedia.org/wiki/File:Potamopyrgus_antipodarum_001.jpg)。Potamopyrgus antipodarum，泰特螺科。文件说明写出了种名。原图 789×594 像素，960 像素缩略图由原图放大。摄影：Smithsonian Institution，许可协议：CC BY 4.0。
+- 主图：[File:Potamopyrgus antipodarum 01.jpg](https://commons.wikimedia.org/wiki/File:Potamopyrgus_antipodarum_01.jpg)。新西兰泥蜗 Potamopyrgus antipodarum 的贝壳，带有典型的黑色土状外壳，壳长 0.50 cm，来自德国。摄影：H. Zell，许可协议：CC BY-SA 3.0。原先使用的低分辨率图 File:Potamopyrgus antipodarum 001.jpg 不再作为主图。
 
 ---
 
