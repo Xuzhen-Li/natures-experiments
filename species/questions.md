@@ -22,7 +22,7 @@
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（16 个物种）
 - [生物怎样获取能量、固定碳或捕食其他生物](#energy-metabolism)（15 个物种）
-- [昼夜节律与生物钟怎样维持并与环境对齐](#circadian-clocks)（8 个物种）
+- [昼夜节律与生物钟怎样维持并与环境对齐](#circadian-clocks)（9 个物种）
 - [宿主与病原体、寄生虫怎样进行演化军备竞赛](#host-parasite-arms-races)（13 个物种）
 - [新物种怎样分化出来，少数祖先又怎样快速适应辐射](#speciation-adaptive-radiation)（6 个物种）
 - [人类的驯化与人工选择怎样在短时间内重塑物种](#domestication-artificial-selection)（10 个物种）
@@ -33,6 +33,9 @@
 - [真社会性、群体分工与利他合作怎样演化并维持稳定](#eusociality-cooperation)（7 个物种）
 - [生物怎样感知地球磁场并完成跨洲跨洋的精准迁徙导航](#magnetoreception-navigation)（4 个物种）
 - [植物与传粉者怎样在互惠、欺骗与特化中协同演化](#pollination-coevolution)（5 个物种）
+- [生物发光怎样在生命之树上数十次独立演化出冷光化学机器](#bioluminescence)（5 个物种）
+- [肌肉与感觉器官怎样被改造成放电器官与水下电场雷达](#electric-organs-electroreception)（4 个物种）
+- [生物体怎样在常温常压下用蛋白质模板精确建造贝壳、珊瑚、玻璃骨架与植硅体](#biomineralization)（6 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -423,6 +426,7 @@
 | [小家鼠 · *Mus musculus*](Animalia/Chordata/Mammalia/Rodentia/Muridae/Mus/Mus_musculus/README.md) | 通过化学诱变筛选出首个哺乳动物昼夜节律突变体 Clock，进而阐明了哺乳动物视交叉上核主钟与外周器官时钟的分子反馈网络。 | 这一物种上的关键事实已经比较清楚 |
 | [含羞草 · *Mimosa pudica*](Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Mimosa/Mimosa_pudica/README.md) | 1729 年德梅朗在持续黑暗中观察到含羞草叶片仍按昼夜开合，提供了内源生物钟最早的实验记录；其叶枕也能借钙信号和电信号实现快速闭合。 | 这一物种上的关键事实已经比较清楚 |
 | [黑脉金斑蝶（帝王蝶） · *Danaus plexippus*](Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Danaus/Danaus_plexippus/README.md) | 揭示多代接力迁徙 4000 公里的昆虫如何用“触角生物钟”校正太阳罗盘，并在阴天启用蓝光依赖的磁倾角罗盘备份。 | 这一物种上的关键事实已经比较清楚 |
+| [多边舌甲藻 · *Lingulodinium polyedra*](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md) | 海洋“蓝眼泪”赤潮的经典制造者，揭示了机械剪切力触发的闪光体（scintillon）质子门控发光与荧光素结合蛋白的昼夜节律翻译调控。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="host-parasite-arms-races"></a>
 
@@ -582,3 +586,45 @@
 | [达尔文星兰（长距彗星兰） · *Angraecum sesquipedale*](Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Angraecum/Angraecum_sesquipedale/README.md) | 30 厘米超长花距让达尔文在 1862 年成功预言马达加斯加必存在超长口器天蛾，成为协同演化“军备竞赛”与预测科学史的标志。 | 这一物种上的关键事实已经比较清楚 |
 | [丝兰蛾 · *Tegeticula yuccasella*](Animalia/Arthropoda/Insecta/Lepidoptera/Prodoxidae/Tegeticula/Tegeticula_yuccasella/README.md) | 专性主动传粉与寄主“选择性落花制裁”的经典互利共生系统，揭示互惠关系如何通过惩罚作弊者防止退化为寄生。 | 这一物种上的关键事实已经比较清楚 |
 | [小长鼻蝠 · *Leptonycteris yerbabuenae*](Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md) | 美洲干旱区龙舌兰与巨柱仙人掌的核心哺乳动物传粉者，展现了夜间悬停吸蜜、长鼻长舌形态及超快糖代谢的协同适应。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="bioluminescence"></a>
+
+## 生物发光怎样在生命之树上数十次独立演化出冷光化学机器
+
+从海洋水母、萤火虫到发光蘑菇与甲藻，完全不同的荧光素-荧光素酶与光蛋白体系如何独立起源，并被用于求偶、伪装、捕食与警报。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [夏威夷短尾乌贼 · *Euprymna scolopes*](Animalia/Mollusca/Cephalopoda/Sepiida/Sepiolidae/Euprymna/Euprymna_scolopes/README.md) | 夏威夷短尾鱿鱼通过发光器官收容费氏弧菌进行反照明伪装，是动物-细菌发光共生的经典模式。 | 这一物种上的关键事实已经比较清楚 |
+| [维多利亚多管发光水母 · *Aequorea victoria*](Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/Aequorea_victoria/README.md) | 绿色荧光蛋白（GFP）与钙敏发光蛋白水母素（aequorin）的原始来源，彻底改写了现代细胞与分子生物学活体成像。 | 这一物种上的关键事实已经比较清楚 |
+| [北美萤火虫 · *Photinus pyralis*](Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/Photinus_pyralis/README.md) | 萤火虫荧光素-荧光素酶（Luc1）ATP 依赖高效冷光反应的经典模式，参考基因组揭示了萤火虫与叩甲生物发光的平行起源。 | 这一物种上的关键事实已经比较清楚 |
+| [发光毒伞菇（发光拟小菇） · *Neonothopanus nambi*](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/Neonothopanus_nambi/README.md) | 首次完整破解真菌生物发光的“咖啡酸循环”四步酶通路（Luz/HispS/H3H/CPH），并成功将其转入烟草造出无需外加底物的自发光植物。 | 这一物种上的关键事实已经比较清楚 |
+| [多边舌甲藻 · *Lingulodinium polyedra*](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md) | 海洋“蓝眼泪”赤潮的经典制造者，揭示了机械剪切力触发的闪光体（scintillon）质子门控发光与荧光素结合蛋白的昼夜节律翻译调控。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="electric-organs-electroreception"></a>
+
+## 肌肉与感觉器官怎样被改造成放电器官与水下电场雷达
+
+多个鱼类支系如何趋同征用钠钾离子通道和骨骼肌发育程序造出强弱放电器官，动物又如何用皮肤电感受器在黑暗浑水中探测猎物与同伴。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [电鳗 · *Electrophorus electricus*](Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/Electrophorus_electricus/README.md) | 能产生 600–860 伏高压电击的强电鱼旗舰模型，比较基因组证明全球 6 支独立起源的电鱼反复征用了同一套肌肉-离子通道调控工具箱。 | 这一物种上的关键事实已经比较清楚 |
+| [加州电鳐 · *Torpedo californica*](Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/Torpedo_californica/README.md) | 因放电器官极度富集胆碱能突触，成为人类历史上首次纯化、测序并解析烟碱型乙酰胆碱受体（nAChR）结构的神经生物学功勋物种。 | 这一物种上的关键事实已经比较清楚 |
+| [彼氏长颌鱼（象鼻鱼） · *Gnathonemus petersii*](Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/Gnathonemus_petersii/README.md) | 非洲弱电鱼主动电定位与超大比例小脑（脑体比堪比人类）的神经计算模式，揭示动物如何用电场畸变在黑暗中精准“测距成像”。 | 这一物种上的关键事实已经比较清楚 |
+| [鸭嘴兽 · *Ornithorhynchus anatinus*](Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/Ornithorhynchus_anatinus/README.md) | 哺乳动物中罕见的嘴喙被动电感受与机械感受双模态猎物定位模式，同时以十条性染色体和卵生泌乳基因组连接爬行类与兽类演化。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="biomineralization"></a>
+
+## 生物体怎样在常温常压下用蛋白质模板精确建造贝壳、珊瑚、玻璃骨架与植硅体
+
+有机基质蛋白与离子转运网络如何控制碳酸钙与二氧化硅的晶型、纳米级取向和层级结构，造出远超人工陶瓷韧性的生物矿物材料。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [格氏趋磁螺菌 · *Magnetospirillum gryphiswaldense*](Bacteria/Proteobacteria/Alphaproteobacteria/Rhodospirillales/Magnetospirillaceae/Magnetospirillum/Magnetospirillum_gryphiswaldense/README.md) | 格氏趋磁螺菌在原核磁小体囊泡内精准矿化合成纳米磁铁矿（Fe3O4）晶体并组装成磁链。 | 这一物种上的关键事实已经比较清楚 |
+| [赫氏颗石藻 · *Emiliania huxleyi*](Chromista/Haptophyta/Prymnesiophyceae/Isochrysidales/Noelaerhabdaceae/Emiliania/Emiliania_huxleyi/README.md) | 颗石藻是海洋碳循环核心钙化浮游植物，在胞内精准铸造复杂碳酸钙颗石鳞片。 | 只解决了问题的一部分 |
+| [红鲍 · *Haliotis rufescens*](Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/Haliotis_rufescens/README.md) | 贝壳珍珠层（nacre）生物矿化经典模型，首次证明可溶性贝壳基质蛋白能在常温常压下直接切换碳酸钙方解石与文石晶型并组装超韧“砖泥结构”。 | 这一物种上的关键事实已经比较清楚 |
+| [千孔鹿角珊瑚 · *Acropora millepora*](Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/Acropora_millepora/README.md) | 造礁石珊瑚钙化骨骼发育与全球变暖白化基因组学核心模式，揭示了虫黄藻共生、碳酸酐酶/酸性基质蛋白钙化及热耐受的多基因遗传基础。 | 这一物种上的关键事实已经比较清楚 |
+| [阿氏偕老同穴（维纳斯花篮玻璃海绵） · *Euplectella aspergillum*](Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/Euplectella_aspergillum/README.md) | 深海低温二氧化硅生物矿化与七级仿生力学结构典范：用脆弱生物玻璃编织出超高抗屈曲晶格塔架，其锚定骨针还具备商用光纤级导光性能。 | 这一物种上的关键事实已经比较清楚 |
+| [冬木贼（节节草） · *Equisetum hyemale*](Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/Equisetum_hyemale/README.md) | 陆生维管植物中生物硅化最极端的古老蕨类盟友，表皮密集沉积无定形二氧化硅植硅体，干重硅含量可达 10% 以上，兼具机械支撑与抗啃食防御。 | 这一物种上的关键事实已经比较清楚 |

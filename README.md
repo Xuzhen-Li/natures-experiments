@@ -13,7 +13,7 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。 Batch 1 (2027-01-02) 新增物种的论文配图在 [Batch 1 (2027-01-02) 配图](figures/verified_20270102_batch1/README.md)。 Batch 2 (2027-01-02) 新增物种的论文配图在 [Batch 2 (2027-01-02) 配图](figures/verified_20270102_batch2/README.md)。 Batch 3 (2027-01-02): 水平基因转移、真社会性与合作、磁感受与迁徙导航、传粉与协同演化 新增物种的论文配图在 [Batch 3 (2027-01-02): 水平基因转移、真社会性与合作、磁感受与迁徙导航、传粉与协同演化 配图](figures/verified_20270102_batch3/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。 Batch 1 (2027-01-02) 新增物种的论文配图在 [Batch 1 (2027-01-02) 配图](figures/verified_20270102_batch1/README.md)。 Batch 2 (2027-01-02) 新增物种的论文配图在 [Batch 2 (2027-01-02) 配图](figures/verified_20270102_batch2/README.md)。 Batch 3 (2027-01-02): 水平基因转移、真社会性与合作、磁感受与迁徙导航、传粉与协同演化 新增物种的论文配图在 [Batch 3 (2027-01-02): 水平基因转移、真社会性与合作、磁感受与迁徙导航、传粉与协同演化 配图](figures/verified_20270102_batch3/README.md)。 Batch 4 (2027-01-02): 生物发光、放电器官与电感受、生物矿化 新增物种的论文配图在 [Batch 4 (2027-01-02): 生物发光、放电器官与电感受、生物矿化 配图](figures/verified_20270102_batch4/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
@@ -1587,6 +1587,90 @@
       <p><strong>小长鼻蝠 <em>Leptonycteris yerbabuenae</em></strong> · <code>Mammalia · Phyllostomidae</code> · <code>已解经典</code></p>
       <p>沙漠巨柱仙人掌与龙舌兰的夜空信使：以超长刷状舌悬停吸蜜，并凭极快糖代谢支撑上千公里迁徙走廊。</p>
       <p><a href="species/Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptonycteris-yerbabuenae">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Aequorea4.jpg/960px-Aequorea4.jpg" alt="维多利亚多管发光水母 Aequorea victoria" width="100%" />
+      <p><strong>维多利亚多管发光水母 <em>Aequorea victoria</em></strong> · <code>Hydrozoa · Aequoreidae</code> · <code>已解经典</code></p>
+      <p>改变现代生命科学的发光水母：体内发现的水母素与绿色荧光蛋白（GFP）让细胞内的基因和蛋白第一次“亮”了起来。</p>
+      <p><a href="species/Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/Aequorea_victoria/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aequorea-victoria">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Photinus_pyralis_Firefly_3.jpg/960px-Photinus_pyralis_Firefly_3.jpg" alt="北美萤火虫 Photinus pyralis" width="100%" />
+      <p><strong>北美萤火虫 <em>Photinus pyralis</em></strong> · <code>Insecta · Lampyridae</code> · <code>已解经典</code></p>
+      <p>量子效率极高的 ATP 冷光灯：萤火虫荧光素酶成为全球实验室检测 ATP 与报告基因的标配，基因组揭示发光酶由脂肪酸辅酶 A 连接酶演化而来。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/Photinus_pyralis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=photinus-pyralis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Neonothopanus_nambi_-_Saryu_Mae_%E5%89%8D_%E6%9C%9D%E7%90%89_-_662422615.jpeg/960px-Neonothopanus_nambi_-_Saryu_Mae_%E5%89%8D_%E6%9C%9D%E7%90%89_-_662422615.jpeg" alt="发光毒伞菇（发光拟小菇） Neonothopanus nambi" width="100%" />
+      <p><strong>发光毒伞菇（发光拟小菇） <em>Neonothopanus nambi</em></strong> · <code>Agaricomycetes · Omphalotaceae</code> · <code>已解经典</code></p>
+      <p>破解真菌荧光秘密并点亮自发光植物：完整解析咖啡酸循环发光酶系，只需四个基因即可让植物在暗室中持续发绿光。</p>
+      <p><a href="species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/Neonothopanus_nambi/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=neonothopanus-nambi">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Bioluminescence_in_San_Diego.jpg/960px-Bioluminescence_in_San_Diego.jpg" alt="多边舌甲藻 Lingulodinium polyedra" width="100%" />
+      <p><strong>多边舌甲藻 <em>Lingulodinium polyedra</em></strong> · <code>Dinophyceae · Gonyaulacaceae</code> · <code>已解经典</code></p>
+      <p>海浪“蓝眼泪”的微观引擎：单细胞甲藻在胞内特化细胞器“闪光体”中储存荧光素，受海浪剪切力刺激在毫秒内释放蓝光，且严格受昼夜节律翻译控制。</p>
+      <p><a href="species/Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lingulodinium-polyedra">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Electric-eel.jpg/960px-Electric-eel.jpg" alt="电鳗 Electrophorus electricus" width="100%" />
+      <p><strong>电鳗 <em>Electrophorus electricus</em></strong> · <code>Actinopterygii · Gymnotidae</code> · <code>已解经典</code></p>
+      <p>把 80% 身体改造成天然高压电池：数千个串联发电细胞瞬间输出数百伏电压，并揭示多支电鱼趋同改造骨骼肌的共同基因蓝图。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/Electrophorus_electricus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=electrophorus-electricus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Fis00541_19752423736_o.jpg/960px-Fis00541_19752423736_o.jpg" alt="加州电鳐 Torpedo californica" width="100%" />
+      <p><strong>加州电鳐 <em>Torpedo californica</em></strong> · <code>Elasmobranchii · Torpedinidae</code> · <code>已解经典</code></p>
+      <p>神经突触受体的“天然富集矿”：加州电鳐的放电器官富含高密度胆碱能突触，让人类首次克隆并看清了乙酰胆碱受体离子通道。</p>
+      <p><a href="species/Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/Torpedo_californica/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=torpedo-californica">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Elef.jpg/960px-Elef.jpg" alt="彼氏长颌鱼（象鼻鱼） Gnathonemus petersii" width="100%" />
+      <p><strong>彼氏长颌鱼（象鼻鱼） <em>Gnathonemus petersii</em></strong> · <code>Actinopterygii · Mormyridae</code> · <code>已解经典</code></p>
+      <p>用下巴“电雷达”在漆黑浑水中三维测距：尾部发射微弱电脉冲、全身皮肤感受电场畸变，演化出脑体比堪比人类的巨型小脑。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/Gnathonemus_petersii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gnathonemus-petersii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/960px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg" alt="鸭嘴兽 Ornithorhynchus anatinus" width="100%" />
+      <p><strong>鸭嘴兽 <em>Ornithorhynchus anatinus</em></strong> · <code>Mammalia · Ornithorhynchidae</code> · <code>已解经典</code></p>
+      <p>闭眼闭耳闭鼻靠“电嘴”捕猎的哺乳动物：鸭嘴上分布着四万个电感受器与六万个机械感受器，能凭小虾肌肉放电与水波时差精准定位猎物。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/Ornithorhynchus_anatinus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ornithorhynchus-anatinus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Haliotis_rufescens.jpeg/960px-Haliotis_rufescens.jpeg" alt="红鲍 Haliotis rufescens" width="100%" />
+      <p><strong>红鲍 <em>Haliotis rufescens</em></strong> · <code>Gastropoda · Haliotidae</code> · <code>已解经典</code></p>
+      <p>常温造出防弹级陶瓷的建筑师：红鲍仅凭少量可溶性基质蛋白就能精准切换方解石与文石晶型，把脆性碳酸钙堆成韧性暴增数千倍的珍珠层。</p>
+      <p><a href="species/Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/Haliotis_rufescens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=haliotis-rufescens">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Acropora_millepora_Maldives.jpg/960px-Acropora_millepora_Maldives.jpg" alt="千孔鹿角珊瑚 Acropora millepora" width="100%" />
+      <p><strong>千孔鹿角珊瑚 <em>Acropora millepora</em></strong> · <code>Anthozoa · Acroporidae</code> · <code>已解经典</code></p>
+      <p>建造地球最大生物建筑的钙化工程师：千孔鹿角珊瑚与虫黄藻共生驱动大规模文石造礁，其基因组为解析气候变暖白化与珊瑚保护提供蓝图。</p>
+      <p><a href="species/Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/Acropora_millepora/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=acropora-millepora">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Euplectella_aspergillum_Okeanos.jpg/960px-Euplectella_aspergillum_Okeanos.jpg" alt="阿氏偕老同穴（维纳斯花篮玻璃海绵） Euplectella aspergillum" width="100%" />
+      <p><strong>阿氏偕老同穴（维纳斯花篮玻璃海绵） <em>Euplectella aspergillum</em></strong> · <code>Hexactinellida · Euplectellidae</code> · <code>已解经典</code></p>
+      <p>深海零度海水里的生物玻璃建筑师：用二氧化硅骨针编出七级层级晶格塔楼，既有超高抗压抗弯韧性，基部骨针还能像光纤一样导光。</p>
+      <p><a href="species/Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/Euplectella_aspergillum/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=euplectella-aspergillum">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rough_Horsetail_%28Equisetum_hyemale%29_-_B%C3%A6rum%2C_Norway_2021-10-15.jpg/960px-Rough_Horsetail_%28Equisetum_hyemale%29_-_B%C3%A6rum%2C_Norway_2021-10-15.jpg" alt="冬木贼（节节草） Equisetum hyemale" width="100%" />
+      <p><strong>冬木贼（节节草） <em>Equisetum hyemale</em></strong> · <code>Polypodiopsida · Equisetaceae</code> · <code>已解经典</code></p>
+      <p>植物界的天然砂纸：古老的木贼把占干重 10% 以上的二氧化硅精准镶嵌在茎表皮形成坚硬植硅体，既能防食草动物啃食又能支撑中空茎秆。</p>
+      <p><a href="species/Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/Equisetum_hyemale/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=equisetum-hyemale">在生命树中定位 ↗</a></p>
     </td>
   </tr>
   <tr>
