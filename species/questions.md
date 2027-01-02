@@ -21,10 +21,14 @@
 - [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（27 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（16 个物种）
-- [生物怎样获取能量、固定碳或捕食其他生物](#energy-metabolism)（12 个物种）
+- [生物怎样获取能量、固定碳或捕食其他生物](#energy-metabolism)（14 个物种）
 - [昼夜节律与生物钟怎样维持并与环境对齐](#circadian-clocks)（7 个物种）
-- [宿主与病原体、寄生虫怎样进行演化军备竞赛](#host-parasite-arms-races)（8 个物种）
-- [新物种怎样分化出来，少数祖先又怎样快速适应辐射](#speciation-adaptive-radiation)（4 个物种）
+- [宿主与病原体、寄生虫怎样进行演化军备竞赛](#host-parasite-arms-races)（9 个物种）
+- [新物种怎样分化出来，少数祖先又怎样快速适应辐射](#speciation-adaptive-radiation)（6 个物种）
+- [人类的驯化与人工选择怎样在短时间内重塑物种](#domestication-artificial-selection)（9 个物种）
+- [DNA 序列不变时，表观遗传状态怎样保存、传递与重置](#epigenetics-reprogramming)（6 个物种）
+- [神经系统怎样写入记忆，不同动物的认知能力怎样演化](#learning-memory-cognition)（7 个物种）
+- [远缘生物为什么会独立演化出相似性状与拟态](#convergent-evolution-mimicry)（4 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -395,6 +399,8 @@
 | [云芝 · *Trametes versicolor*](Fungi/Basidiomycota/Agaricomycetes/Polyporales/Polyporaceae/Trametes/Trametes_versicolor/README.md) | 典型的白腐担子菌，拥有扩增的 II 类过氧化物酶等木质素降解酶家族，能彻底分解植物细胞壁中最难降解的木质素，将陆地植物固定的碳重新送回全球碳循环。 | 这一物种上的关键事实已经比较清楚 |
 | [嗜热自养甲烷杆菌 · *Methanothermobacter thermautotrophicus*](Archaea/Methanobacteriota/Methanobacteria/Methanobacteriales/Methanothermobacteraceae/Methanothermobacter/Methanothermobacter_thermautotrophicus/README.md) | 严格厌氧的化能无机自养古菌，仅靠氢气还原二氧化碳生成甲烷即可同时完成产能与固碳，是产甲烷古菌能量代谢的经典实验模型。 | 这一物种上的关键事实已经比较清楚 |
 | [细长聚球藻 · *Synechococcus elongatus*](Bacteria/Cyanobacteria/Cyanobacteriia/Synechococcales/Synechococcaceae/Synechococcus/Synechococcus_elongatus/README.md) | 三种时钟蛋白 KaiA、KaiB、KaiC 加上 ATP 就能在试管中重建约 24 小时的磷酸化振荡，证明昼夜生物钟不必依赖转录和翻译。 | 这一物种上的关键事实已经比较清楚 |
+| [玉米 · *Zea mays*](Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Zea/Zea_mays/README.md) | 由多分支的野生大刍草驯化而来，tb1 基因上游调控变化赋予了显著的顶端优势；同时也是 C4 光合作用的经典作物模型。 | 这一物种上的关键事实已经比较清楚 |
+| [巨人柱（萨瓜罗仙人掌） · *Carnegiea gigantea*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md) | 美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="circadian-clocks"></a>
 
@@ -428,6 +434,7 @@
 | [亚麻 · *Linum usitatissimum*](Plantae/Tracheophyta/Magnoliopsida/Malpighiales/Linaceae/Linum/Linum_usitatissimum/README.md) | 亚麻与亚麻锈菌的遗传杂交催生了植物病理学基石「基因对基因」假说，后来又在分子水平上证明植物抗病蛋白可直接识别病原体效应蛋白。 | 这一物种上的关键事实已经比较清楚 |
 | [偏侧蛇虫草（僵尸蚂蚁真菌） · *Ophiocordyceps unilateralis*](Fungi/Ascomycota/Sordariomycetes/Hypocreales/Ophiocordycipitaceae/Ophiocordyceps/Ophiocordyceps_unilateralis/README.md) | 寄生于木蚁后能精准操纵其行为，促使病蚁爬到温湿度最适宜的叶片背面死咬叶脉固定，从而最大化真菌子实体生长和孢子传播。 | 这一物种上的关键事实已经比较清楚 |
 | [光滑双脐螺 · *Biomphalaria glabrata*](Animalia/Mollusca/Gastropoda/Hygrophila/Planorbidae/Biomphalaria/Biomphalaria_glabrata/README.md) | 曼氏血吸虫的主要中间宿主，拥有高度多样化的纤维蛋白原相关蛋白（FREP）家族，与血吸虫多态黏蛋白（SmPoMuc）展开经典的无脊椎动物分子军备竞赛。 | 这一物种上的关键事实已经比较清楚 |
+| [白色念珠菌 · *Candida albicans*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Debaryomycetaceae/Candida/Candida_albicans/README.md) | 同一套基因组能在「白色」与「不透明」两种截然不同的细胞状态间随机切换，并通过主控因子 Wor1 的正反馈环路在多代细胞分裂中稳定遗传。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="speciation-adaptive-radiation"></a>
 
@@ -441,3 +448,67 @@
 | [三刺鱼 · *Gasterosteus aculeatus*](Animalia/Chordata/Actinopterygii/Gasterosteiformes/Gasterosteidae/Gasterosteus/Gasterosteus_aculeatus/README.md) | 末次冰期后海洋三刺鱼反复侵入世界各地的淡水湖泊，多次独立丢失骨板和腹棘；研究证明这种平行演化反复利用了 Eda 既有变异和 Pitx1 增强子缺失。 | 这一物种上的关键事实已经比较清楚 |
 | [刘易斯猴面花 · *Mimulus lewisii*](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Phrymaceae/Mimulus/Mimulus_lewisii/README.md) | 与红花近缘种之间仅交换单个花色基因座（YUP），就能显著改变熊蜂和蜂鸟的访问偏好，直接证明少数主效基因即可在植物中建立传粉者隔离。 | 这一物种上的关键事实已经比较清楚 |
 | [奇异酵母 · *Saccharomyces paradoxus*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_paradoxus/README.md) | 酿酒酵母现存最近的野生姐妹种，两者杂交产生的子囊孢子存活率极低；研究表明基因组序列分歧配合错配修复系统会抑制减数分裂重组，从而造成合子后生殖隔离。 | 这一物种上的关键事实已经比较清楚 |
+| [红后袖蝶（邮差袖蝶） · *Heliconius melpomene*](Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Heliconius/Heliconius_melpomene/README.md) | 与远缘的毒袖蝶（Heliconius erato）共享几乎一模一样的警戒翅纹（缪勒拟态），基因组研究证明不同物种反复利用了同一个主控基因 optix 来绘制红色斑纹。 | 这一物种上的关键事实已经比较清楚 |
+| [绿安乐蜥 · *Anolis carolinensis*](Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md) | 首个完成全基因组测序的非鸟类爬行动物；它所属的加勒比安乐蜥类群在古巴、牙买加、波多黎各等岛屿上各自独立演化出同一套树冠/树干/草丛生态型。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="domestication-artificial-selection"></a>
+
+## 人类的驯化与人工选择怎样在短时间内重塑物种
+
+在短短几千年甚至几十年的人工选择下，作物、家畜和发酵微生物经历了哪些重复或独特的基因组改造，野生性状又是怎样被改写的。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [水稻 · *Oryza sativa*](Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Oryza/Oryza_sativa/README.md) | 亚洲栽培稻记录了禾本科作物在落粒性、株型和产量性状上的驯化选择。 | 这一物种上的关键事实已经比较清楚 |
+| [葡萄 · *Vitis vinifera*](Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md) | 栽培葡萄经历了从雌雄异株到两性花及果穗膨大的长期木本驯化。 | 只解决了问题的一部分 |
+| [原鸡 · *Gallus gallus*](Animalia/Chordata/Aves/Galliformes/Phasianidae/Gallus/Gallus_gallus/README.md) | 家鸡由红原鸡驯化而来，基因组中保留了生长、繁殖和羽色相关的强选择信号。 | 这一物种上的关键事实已经比较清楚 |
+| [羊驼 · *Vicugna pacos*](Animalia/Chordata/Mammalia/Artiodactyla/Camelidae/Vicugna/Vicugna_pacos/README.md) | 羊驼是安第斯高原驯化的骆驼科家畜，经历了毛纤维性状的人工选择。 | 只解决了问题的一部分 |
+| [玉米 · *Zea mays*](Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Zea/Zea_mays/README.md) | 由多分支的野生大刍草驯化而来，tb1 基因上游调控变化赋予了显著的顶端优势；同时也是 C4 光合作用的经典作物模型。 | 这一物种上的关键事实已经比较清楚 |
+| [赤狐（俄罗斯驯化银狐实验） · *Vulpes vulpes*](Animalia/Chordata/Mammalia/Carnivora/Canidae/Vulpes/Vulpes_vulpes/README.md) | 始于 1959 年的西伯利亚银狐选择实验仅按对人类的温驯程度选育，就在数十代内培育出主动亲近人类的温驯品系，基因组研究定位了 SorCS1 等行为相关位点。 | 这一物种上的关键事实已经比较清楚 |
+| [家蚕 · *Bombyx mori*](Animalia/Arthropoda/Insecta/Lepidoptera/Bombycidae/Bombyx/Bombyx_mori/README.md) | 唯一被彻底驯化到完全丧失野外飞行与独立存活能力的昆虫；基因组比较揭示了丝腺高产蛋白、食性专一化和行为温顺背后的驯化选择印记。 | 这一物种上的关键事实已经比较清楚 |
+| [米曲霉 · *Aspergillus oryzae*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_oryzae/README.md) | 东亚酱油、清酒和味噌发酵的核心丝状真菌，由产强致癌物黄曲霉毒素的近缘野生黄曲霉驯化而来：不仅扩增了淀粉酶和蛋白酶家族，而且毒素合成基因簇发生了失活。 | 这一物种上的关键事实已经比较清楚 |
+| [绵羊（多利羊体细胞核移植） · *Ovis aries*](Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md) | 1997 年由成年母羊乳腺细胞核移植诞生的多利羊，首次证明高度分化的哺乳动物成体体细胞核并未永久丢失发育全能性，可被卵母细胞质重编程。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="epigenetics-reprogramming"></a>
+
+## DNA 序列不变时，表观遗传状态怎样保存、传递与重置
+
+甲基化、染色质修饰和自我维持的转录环路如何在细胞分裂甚至世代间传递不同的表型状态，以及分化的成体细胞核为何能被重编程回全能状态。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 蜂王与工蜂共享同一套基因组，幼虫期蜂王浆通过 DNA 甲基化等表观调控驱动级型分化。 | 这一物种上的关键事实已经比较清楚 |
+| [百岁兰 · *Welwitschia mirabilis*](Plantae/Tracheophyta/Gnetopsida/Welwitschiales/Welwitschiaceae/Welwitschia/Welwitschia_mirabilis/README.md) | 在荒漠长寿过程中维持极高的 CHH 甲基化以压制转座子活性。 | 只解决了问题的一部分 |
+| [柳穿鱼 · *Linaria vulgaris*](Plantae/Tracheophyta/Magnoliopsida/Lamiales/Plantaginaceae/Linaria/Linaria_vulgaris/README.md) | 林奈在 1744 年记录的辐射对称花突变体（peloric），在 1999 年被证明并非 DNA 序列突变，而是 Lcyc 基因高度甲基化沉默所致，且该表观等位基因可稳定跨代遗传。 | 这一物种上的关键事实已经比较清楚 |
+| [绵羊（多利羊体细胞核移植） · *Ovis aries*](Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md) | 1997 年由成年母羊乳腺细胞核移植诞生的多利羊，首次证明高度分化的哺乳动物成体体细胞核并未永久丢失发育全能性，可被卵母细胞质重编程。 | 这一物种上的关键事实已经比较清楚 |
+| [尤金袋鼠（塔马尔小袋鼠） · *Macropus eugenii*](Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md) | 有袋类基因组与表观遗传模式动物：雌性优先失活父源 X 染色体（印记式失活）且不使用胎盘类的 Xist 基因，而是独立演化出 RSX 长非编码 RNA，并展示基因组印记的古老起源。 | 这一物种上的关键事实已经比较清楚 |
+| [白色念珠菌 · *Candida albicans*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Debaryomycetaceae/Candida/Candida_albicans/README.md) | 同一套基因组能在「白色」与「不透明」两种截然不同的细胞状态间随机切换，并通过主控因子 Wor1 的正反馈环路在多代细胞分裂中稳定遗传。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="learning-memory-cognition"></a>
+
+## 神经系统怎样写入记忆，不同动物的认知能力怎样演化
+
+大脑如何将空间、声音和经历编码成持久的神经连接与行为策略，以及鸟类、头足类等远缘类群为何演化出与哺乳动物相媲美的认知能力。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [加州海兔 · *Aplysia californica*](Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md) | 巨大的缩鳃反射神经元揭示了短时与长时记忆的突触可塑性分子机制。 | 这一物种上的关键事实已经比较清楚 |
+| [加州双斑蛸 · *Octopus bimaculoides*](Animalia/Mollusca/Cephalopoda/Octopoda/Octopodidae/Octopus/Octopus_bimaculoides/README.md) | 在无全基因组加倍背景下独立扩增原钙黏蛋白并广泛编辑神经 mRNA，演化出高度发达的无脊椎动物大脑。 | 这一物种上的关键事实已经比较清楚 |
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 能通过摆尾舞编码花蜜方向与距离，是昆虫社会学习与符号交流的代表。 | 这一物种上的关键事实已经比较清楚 |
+| [褐家鼠（大鼠） · *Rattus norvegicus*](Animalia/Chordata/Mammalia/Rodentia/Muridae/Rattus/Rattus_norvegicus/README.md) | 在自由活动的大鼠海马体中首次记录到「位置细胞」，随后在内嗅皮层发现「网格细胞」，揭示了哺乳动物大脑内部的空间定位与记忆地图系统。 | 这一物种上的关键事实已经比较清楚 |
+| [斑胸草雀 · *Taeniopygia guttata*](Animalia/Chordata/Aves/Passeriformes/Estrildidae/Taeniopygia/Taeniopygia_guttata/README.md) | 研究发声学习（vocal learning）的核心脊椎动物模型：雄性幼鸟必须在敏感期倾听父亲鸣唱并反复练习，其大脑中的基底节—皮层鸣唱环路和 FOXP2 基因与人类语言学习高度类比。 | 这一物种上的关键事实已经比较清楚 |
+| [新喀鸦 · *Corvus moneduloides*](Animalia/Chordata/Aves/Passeriformes/Corvidae/Corvus/Corvus_moneduloides/README.md) | 野外能按固定工艺制造钩状树枝工具和锯齿状露兜树叶工具来勾取树洞幼虫，实验室中还能完成多步骤工具组合与因果推理，证明复杂技术认知并非灵长类专利。 | 这一物种上的关键事实已经比较清楚 |
+| [普通乌贼（欧洲墨鱼） · *Sepia officinalis*](Animalia/Mollusca/Cephalopoda/Sepiida/Sepiidae/Sepia/Sepia_officinalis/README.md) | 行为实验证明它能记住特定食物「是什么、在哪里、多久前出现」（类情景记忆），且这种记忆能力直至年老仍保持稳定，同时具备毫秒级视觉驱动皮肤伪装。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="convergent-evolution-mimicry"></a>
+
+## 远缘生物为什么会独立演化出相似性状与拟态
+
+面对相似的选择压力，不同谱系究竟是反复征用相同的发育基因，还是走上完全不同的分子路径，才能演化出相似的警戒色、洞穴退化或旱生形态。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [红后袖蝶（邮差袖蝶） · *Heliconius melpomene*](Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Heliconius/Heliconius_melpomene/README.md) | 与远缘的毒袖蝶（Heliconius erato）共享几乎一模一样的警戒翅纹（缪勒拟态），基因组研究证明不同物种反复利用了同一个主控基因 optix 来绘制红色斑纹。 | 这一物种上的关键事实已经比较清楚 |
+| [墨西哥脂鲤（盲洞鱼） · *Astyanax mexicanus*](Animalia/Chordata/Actinopterygii/Characiformes/Characidae/Astyanax/Astyanax_mexicanus/README.md) | 同一物种同时存在有眼地表鱼和二十多个独立演化出的无眼白化洞穴种群；两者仍可杂交，直接把眼睛退化、色素丢失与高血糖耐受等趋同性状拆解到了具体基因。 | 这一物种上的关键事实已经比较清楚 |
+| [绿安乐蜥 · *Anolis carolinensis*](Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md) | 首个完成全基因组测序的非鸟类爬行动物；它所属的加勒比安乐蜥类群在古巴、牙买加、波多黎各等岛屿上各自独立演化出同一套树冠/树干/草丛生态型。 | 这一物种上的关键事实已经比较清楚 |
+| [巨人柱（萨瓜罗仙人掌） · *Carnegiea gigantea*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md) | 美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。 | 这一物种上的关键事实已经比较清楚 |
