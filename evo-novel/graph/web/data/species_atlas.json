@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2027-01-02T16:19:09Z",
+  "generated_at": "2027-01-02T16:29:24Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 181,
+  "species_count": 197,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -15686,6 +15686,390 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "bombyx-mori",
+      "sci_name": "Bombyx mori",
+      "display_species": "家蚕 · Bombyx mori",
+      "common_zh": "家蚕",
+      "common_en": "Domestic silk moth",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7091,
+      "oz_ott": 440274,
+      "oz_name": "Bombyx mori",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 440274（Bombyx mori）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "人工桑蚕饲养环境（起源于中国黄河与长江流域的野桑蚕）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "飞不起来的蛾子：五千年驯化怎样改造家蚕",
+      "documentary_story": "大约五千多年前，中国先民开始饲养野生桑蚕（Bombyx mandarina），持续挑选产丝量大、茧色洁白、生长整齐且不乱爬逃逸的个体。[S1] 经过数千代人工选择，家蚕幼虫的丝腺占到体重的很大比例，成虫虽然保留翅膀却已无法飞离养蚕匾。[S1][S2]\n\n2004 年，Xia 等在《Science》发布了家蚕全基因组草图，随后对数十上百份家蚕与野桑蚕品系的重测序研究，在基因组上勾勒出了驯化瓶颈和数百个受强烈正选择的驯化基因，涵盖丝素蛋白合成、氨基酸代谢、变态激素调控与神经行为通路。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于人工桑蚕饲养环境（起源于中国黄河与长江流域的野桑蚕）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "bombyx-mori-trait",
+          "name_zh": "飞不起来的蛾子：五千年驯化怎样改造家蚕",
+          "name_en": "Domestic silk moth",
+          "description_zh": "家蚕由野生桑蚕驯化而来，成虫已丧失飞行能力，幼虫则演化出极度发达的丝腺和温顺的群居取食习性，是研究昆虫驯化的核心基因组模型。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "鳞翅目蚕蛾科完全变态昆虫，幼虫具发达的丝腺分泌丝素和丝胶蛋白，成虫体肥翅短已失去飞行能力。[S1]",
+        "physiology_zh": "后部丝腺高效合成高分子量丝素重链/轻链蛋白，专一取食桑叶并受蜕皮激素与保幼激素严格调控变态。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_030269925.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 461688958,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_030269925.1`，组装级别为 Chromosome，总长 461,688,958 bp，包含 29 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "FibH",
+          "FibL",
+          "Ser1"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "黑腹果蝇是经典的非驯化双翅目模式昆虫，用于比较昆虫发育与神经行为。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "apis-mellifera",
+          "sci_name": "Apis mellifera",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "shared_trait_zh": "西方蜜蜂是被人类长期管理但仍保留野外生存与飞行能力的昆虫，与彻底驯化的家蚕形成鲜明对比。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Apis mellifera（OTT 461645）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "全基因组与群体比较证实家蚕单一起源于中国野桑蚕，并鉴定出丝产量、茧色与驯化行为相关的受选择基因组区域。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "决定家蚕食性严格限定于桑叶以及彻底丧失飞行本能的完整多基因网络，仍在结合基因编辑逐一解析。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 461645,
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Xia Q, Zhou Z, Lu C, et al. (2004). A draft sequence for the genome of the domesticated silkworm (Bombyx mori). Science.",
+          "url": "https://doi.org/10.1126/science.1102210"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Bachtrog D, Mank JE, Peichel CL, Kirkpatrick M, Otto SP, Ashman TL, Hahn MW, Kitano J, Mayrose I, Ming R, Perrin N, Ross L, Valenzuela N, Vamosi JC, Tree of Sex Consortium. (2014). Sex determination: why so many ways of doing it? PLoS biology.",
+          "url": "https://doi.org/10.1371/journal.pbio.1001899"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7091",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7091/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 440274）与 GBIF Backbone（1868664）",
+          "url": "https://www.gbif.org/species/1868664"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1868664/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Bombycidae/Bombyx/Bombyx_mori/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Lepidoptera",
+        "Bombycidae",
+        "Bombyx",
+        "Bombyx_mori"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Bombycidae/Bombyx/Bombyx_mori/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "heliconius-melpomene",
+      "sci_name": "Heliconius melpomene",
+      "display_species": "红后袖蝶（邮差袖蝶） · Heliconius melpomene",
+      "common_zh": "红后袖蝶（邮差袖蝶）",
+      "common_en": "Postman butterfly",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 34740,
+      "oz_ott": 896444,
+      "oz_name": "Heliconius melpomene",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 896444（Heliconius melpomene）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "中南美洲热带雨林林缘与开阔林隙（幼虫取食西番莲科植物）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "不同的蝴蝶用同一支画笔：袖蝶的趋同拟态",
+      "documentary_story": "在中南美洲热带雨林里，有毒的红后袖蝶（Heliconius melpomene）和大约一千多万年前就已分家的红带袖蝶（Heliconius erato）在每个地区都披着几乎完全相同的红黄警戒翅纹，共同分担教导捕食鸟类「别吃我」的代价——这就是经典的缪勒拟态。[S1]\n\nReed 等（2011）在《Science》揭示了这背后的遗传秘密：在多个独立拟态的袖蝶物种和地理亚种中，控制翅膀红色斑纹位置的都是同一个转录因子基因 optix；在蛹期翅膀发育时，optix 在未来将变红的鳞片区域精准开启表达，而翅纹千变万化的奥秘来自它周围顺式调控模块的组合变化（此外还有跨物种的适应性基因渗入）。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于中南美洲热带雨林林缘与开阔林隙（幼虫取食西番莲科植物）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "heliconius-melpomene-trait",
+          "name_zh": "不同的蝴蝶用同一支画笔：袖蝶的趋同拟态",
+          "name_en": "Postman butterfly",
+          "description_zh": "红后袖蝶与亲缘较远的红带袖蝶在中南美洲各地同步呈现出几乎一模一样的红黄黑警戒翅纹，遗传学证明它们反复征用了同一个基因 optix 的顺式调控元件。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "蛱蝶科中型蝴蝶，翅面覆瓦状排列的鳞片承载黑色素、眼色素（红/橙）和 3-羟基犬尿氨酸（黄）等色素。[S1]",
+        "physiology_zh": "幼虫从寄主西番莲植物中积累并自身合成生氰糖苷作为化学防御，成虫翅纹则由 optix、WntA、cortex 等少数主控位点模块化拼装。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_056956725.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 298068923,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_056956725.1`，组装级别为 Chromosome，总长 298,068,923 bp，包含 22 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "optix",
+          "WntA",
+          "cortex"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "黑腹果蝇同属昆虫但翅膀缺乏鳞片与警戒色斑纹，其 optix 同源基因主要参与眼睛发育，凸显袖蝶的新功能征用。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "bombyx-mori",
+          "sci_name": "Bombyx mori",
+          "oz_ott": 440274,
+          "oz_name": "Bombyx mori",
+          "shared_trait_zh": "家蚕同属鳞翅目但为驯化白色蛾类，可作鳞翅目翅发育与色素通路的对比参照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Bombyx mori（OTT 440274）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证明了远缘物种的翅纹趋同拟态反复利用了同一套保守的翅发育「工具箱」基因（如 optix），显示演化在发育约束下具有高度可重复性。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "同一套顺式调控元件如何在维持翅纹稳定拟态的同时，又作为择偶信号推动袖蝶的同域物种形成，仍是演化发育生物学的热点。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 440274,
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Reed RD, Papa R, Martin A, et al. (2011). optix drives the repeated convergent evolution of butterfly wing pattern mimicry. Science.",
+          "url": "https://doi.org/10.1126/science.1208227"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Martin SH, Davey JW, Jiggins CD. (2015). Evaluating the use of ABBA-BABA statistics to locate introgressed loci. Molecular biology and evolution.",
+          "url": "https://doi.org/10.1093/molbev/msu269"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 34740",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/34740/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 896444）与 GBIF Backbone（1900303）",
+          "url": "https://www.gbif.org/species/1900303"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1900303/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Heliconius/Heliconius_melpomene/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Lepidoptera",
+        "Nymphalidae",
+        "Heliconius",
+        "Heliconius_melpomene"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Heliconius/Heliconius_melpomene/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "limulus-polyphemus",
       "sci_name": "Limulus polyphemus",
       "display_species": "Limulus polyphemus",
@@ -16333,6 +16717,202 @@
         "Bugula_neritina"
       ],
       "github_doc_path": "species/Animalia/Bryozoa/Gymnolaemata/Cheilostomatida/Bugulidae/Bugula/Bugula_neritina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "astyanax-mexicanus",
+      "sci_name": "Astyanax mexicanus",
+      "display_species": "墨西哥脂鲤（盲洞鱼） · Astyanax mexicanus",
+      "common_zh": "墨西哥脂鲤（盲洞鱼）",
+      "common_en": "Mexican tetra",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7994,
+      "oz_ott": 701518,
+      "oz_name": "Astyanax mexicanus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 701518（Astyanax mexicanus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "墨西哥东北部地表河流及石灰岩喀斯特地下洞穴水系",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "走进黑暗洞穴二十多次：盲洞鱼的重复退化实验",
+      "documentary_story": "全球各地漆黑的地下洞穴里，鱼类、蝾螈和甲壳动物几乎都走上了同一条路：眼睛萎缩消失、体色变白、睡眠减少、味蕾与侧线更敏感。但大多数洞穴动物已经找不到可杂交的地表祖先，很难做经典遗传定位。墨西哥脂鲤是一个罕见的例外。[S1]\n\nMcGaugh 等（2014）发布了首个洞穴鱼参考基因组，结合地表鱼与不同洞穴种群之间的杂交定位证明：多个独立洞穴种群的白化表型反复由 Oca2 基因的不同突变导致；而在胚胎发育早期，洞穴鱼其实会先长出晶状体原基，随后由于 shh 等中线信号增强引发晶状体细胞凋亡，才导致眼睛退化，同时洞穴鱼还演化出类似糖尿病的高血糖却不出现组织损伤。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于墨西哥东北部地表河流及石灰岩喀斯特地下洞穴水系。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "astyanax-mexicanus-trait",
+          "name_zh": "走进黑暗洞穴二十多次：盲洞鱼的重复退化实验",
+          "name_en": "Mexican tetra",
+          "description_zh": "墨西哥脂鲤同时拥有正常视力的地表种群和二十多个彼此独立的无眼白化洞穴种群，而且它们之间仍能杂交产生可育后代，是研究趋同退化演化的天然实验室。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "extreme_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "脂鲤科小型淡水鱼；地表型具大眼和银色鳞片，洞穴型眼睛退化被皮肤覆盖、体色粉白无色素、颌部味蕾和体表侧线神经丘显著增多。[S1][S2]",
+        "physiology_zh": "洞穴型代谢率更低、耐饥饿能力极强，胰岛素受体突变导致持续高血糖却无明显病理损伤。[S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_023375975.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1373169186,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_023375975.1`，组装级别为 Chromosome，总长 1,373,169,186 bp，包含 25 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Oca2",
+          "shh",
+          "Mc1r",
+          "insra"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "contrast_zh": "斑马鱼是同属骨鳔总目的有眼淡水模式鱼，适合作为脊椎动物眼发育的近缘参照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "gasterosteus-aculeatus",
+          "sci_name": "Gasterosteus aculeatus",
+          "oz_ott": 401066,
+          "oz_name": "Gasterosteus aculeatus",
+          "shared_trait_zh": "三刺鱼同样以地表/独立孤立水体的重复表型退化（腹棘丢失）闻名，可对照退化演化的遗传机制。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Danio rerio（OTT 1005914），远缘参照 Gasterosteus aculeatus（OTT 401066）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "基因组与杂交实验证明不同洞穴种群反复通过 Oca2 失活实现白化，并揭示了发育期晶状体凋亡如何驱动眼睛退化与摄食感觉器官代偿扩张。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "洞穴鱼眼睛退化究竟主要受节省高耗能视觉组织的正选择驱动，还是由味蕾扩张等多效性选择的副产品加中性突变累积造成，仍在持续检验。[S1][S2]",
+          "negative_ott": 1005914,
+          "convergent_ott": 401066,
+          "problem_tags": [
+            "sensory_extreme",
+            "extreme_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "extreme_metabolism",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "McGaugh SE, Gross JB, Aken B, et al. (2014). The cavefish genome reveals candidate genes for eye loss. Nature Communications.",
+          "url": "https://doi.org/10.1038/ncomms6307"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Stemmer M, Thumberger T, Del Sol Keyer M, Wittbrodt J, Mateo JL. (2015). CCTop: An Intuitive, Flexible and Reliable CRISPR/Cas9 Target Prediction Tool. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0124633"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7994",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7994/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 701518）与 GBIF Backbone（5204344）",
+          "url": "https://www.gbif.org/species/5204344"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5204344/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Characiformes/Characidae/Astyanax/Astyanax_mexicanus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Characiformes",
+        "Characidae",
+        "Astyanax",
+        "Astyanax_mexicanus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Characiformes/Characidae/Astyanax/Astyanax_mexicanus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -17864,6 +18444,385 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "corvus-moneduloides",
+      "sci_name": "Corvus moneduloides",
+      "display_species": "新喀鸦 · Corvus moneduloides",
+      "common_zh": "新喀鸦",
+      "common_en": "New Caledonian crow",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 1196302,
+      "oz_ott": 200022,
+      "oz_name": "Corvus moneduloides",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 200022（Corvus moneduloides）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "南太平洋新喀里多尼亚主岛及马雷岛的热带与亚热带森林",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "自己削出钩子钓鱼虫：新喀鸦的技术认知",
+      "documentary_story": "1996 年，Gavin Hunt 在《Nature》报道了新喀鸦在野外的惊人发现：它们并不是随手捡一根树枝捅虫子，而是会刻意折下带分叉的小树枝、剥去树皮、把分叉修整成尖锐的倒钩，甚至把露兜树（Pandanus）宽大的叶片撕成一端宽、一端窄的阶梯状工具来探查树缝里的天牛幼虫。[S1]\n\n更引人注目的是，不同地理区域的种群偏好不同样式的叶工具，呈现出类似动物文化传承的地域传统；在实验室测试中，新喀鸦还能理解物理因果关系、按顺序使用短工具换取长工具，甚至把两根短杆拼接成长工具以够到食物。[S1][S2] 它们以核桃大小且没有哺乳动物新皮层的大脑，独立达到了与部分非人灵长类相当的工具认知水平。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于南太平洋新喀里多尼亚主岛及马雷岛的热带与亚热带森林。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "corvus-moneduloides-trait",
+          "name_zh": "自己削出钩子钓鱼虫：新喀鸦的技术认知",
+          "name_en": "New Caledonian crow",
+          "description_zh": "新喀鸦生活在南太平洋新喀里多尼亚岛上，不仅在野外稳定制造带钩的树枝工具和阶梯状叶条工具，还能在实验中组合部件解决多步难题。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "鸦科中型鸟类，喙形较直、双眼视野重叠度高于其他鸦类，便于在叼持细长工具时精准对准尖端。[S1][S2]",
+        "physiology_zh": "高度膨大的端脑外套（nidopallium caudolaterale）承担类似哺乳动物前额叶皮层的执行控制与问题解决功能。[S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_009650955.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1112734094,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_009650955.1`，组装级别为 Chromosome，总长 1,112,734,094 bp，包含 36 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "gallus-gallus",
+          "sci_name": "Gallus gallus",
+          "oz_ott": 153563,
+          "oz_name": "Gallus gallus",
+          "contrast_zh": "原鸡是缺乏工具制造行为的鸟纲基础对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "taeniopygia-guttata",
+          "sci_name": "Taeniopygia guttata",
+          "oz_ott": 708327,
+          "oz_name": "Taeniopygia guttata",
+          "shared_trait_zh": "斑胸草雀同属雀形目鸣禽，但端脑相对较小且不制造工具，可用于比较雀形目大脑扩张与认知分化。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Gallus gallus（OTT 153563），远缘参照 Taeniopygia guttata（OTT 708327）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证实野生非灵长类动物能稳定制造标准化复合形态工具，并在实验条件下展现多步规划与工具创新能力。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "新喀鸦的钩状工具制作中，先天遗传倾向与幼鸟观察父母的社会学习分别贡献多大比例，仍在野外与圈养对照实验中持续拆解。[S2]",
+          "negative_ott": 153563,
+          "convergent_ott": 708327,
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Hunt GR. (1996). Manufacture and use of hook-tools by New Caledonian crows. Nature.",
+          "url": "https://doi.org/10.1038/379249a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Auersperg AM, von Bayern AM, Gajdon GK, Huber L, Kacelnik A. (2011). Flexibility in problem solving and tool use of kea and New Caledonian crows in a multi access box paradigm. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0020231"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 1196302",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1196302/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 200022）与 GBIF Backbone（2482475）",
+          "url": "https://www.gbif.org/species/2482475"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2482475/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Aves/Passeriformes/Corvidae/Corvus/Corvus_moneduloides/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Aves",
+        "Passeriformes",
+        "Corvidae",
+        "Corvus",
+        "Corvus_moneduloides"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Aves/Passeriformes/Corvidae/Corvus/Corvus_moneduloides/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "taeniopygia-guttata",
+      "sci_name": "Taeniopygia guttata",
+      "display_species": "斑胸草雀 · Taeniopygia guttata",
+      "common_zh": "斑胸草雀",
+      "common_en": "Zebra finch",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 59729,
+      "oz_ott": 708327,
+      "oz_name": "Taeniopygia guttata",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 708327（Taeniopygia guttata）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "澳大利亚内陆干旱草原与灌丛（广泛饲养的神经生物学模式鸟类）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "像婴儿学说话一样学唱歌：斑胸草雀的发声学习",
+      "documentary_story": "在动物界，能够通过模仿学会新声音的「发声学习者」非常稀少——小鼠、黑猩猩都不具备这种能力，而人类和鸣禽却独立演化出了这一本领。斑胸草雀雄性幼鸟在破壳后约 25–65 天内会记住父亲的鸣唱模板，随后进入「咿呀学语」阶段，靠不断听自己的声音调整发声器官，直到定型为稳定而精准的求偶歌。[S1][S2]\n\n2010 年，Warren 等在《Nature》公布了斑胸草雀基因组（第二个测序的鸟类基因组），发现鸣唱行为会迅速改变前脑鸣唱核团中数百个基因的表达，并伴随大量非编码 RNA 和离子通道基因的演化变化；同时，下调鸣唱基底节区（Area X）中的 FOXP2 基因会导致幼鸟模仿不准、音节混乱，与人类语言障碍基因直接呼应。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于澳大利亚内陆干旱草原与灌丛（广泛饲养的神经生物学模式鸟类）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "taeniopygia-guttata-trait",
+          "name_zh": "像婴儿学说话一样学唱歌：斑胸草雀的发声学习",
+          "name_en": "Zebra finch",
+          "description_zh": "斑胸草雀是神经科学中研究发声学习的首选模型：雄性幼鸟并非天生就会唱成年求偶歌，必须在发育关键期记住导师的歌声并通过听觉反馈反复模仿修正。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型雀形目梅花雀科鸣禽，雄鸟前脑具有界限分明的专用鸣唱神经核团（HVC、RA、Area X、LMAN）。[S1][S2]",
+        "physiology_zh": "前脑运动通路控制音节时序与发声肌肉，前脑基底节—丘脑—皮层环路则负责听觉纠错与发声可塑性。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_048771995.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1141148522,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_048771995.1`，组装级别为 Chromosome，总长 1,141,148,522 bp，包含 41 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "FOXP2",
+          "EGR1"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "gallus-gallus",
+          "sci_name": "Gallus gallus",
+          "oz_ott": 153563,
+          "oz_name": "Gallus gallus",
+          "contrast_zh": "原鸡属于非发声学习鸟类，鸣叫先天固化且大脑缺少 HVC/Area X 等鸣唱核团，是绝佳的鸟纲阴性对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "calypte-anna",
+          "sci_name": "Calypte anna",
+          "oz_ott": 810756,
+          "oz_name": "Calypte anna",
+          "shared_trait_zh": "安氏蜂鸟独立于鸣禽演化出发声学习能力，是鸟纲内跨目趋同演化的重要参照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Gallus gallus（OTT 153563），远缘参照 Calypte anna（OTT 810756）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "完整勾勒了鸟类发声学习的大脑专用核团环路、关键期听觉模仿规律以及 FOXP2 等保守基因在发声学习中的作用。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "鸣禽与人类在相隔三亿年的演化距离上，为何独立征用了极为相似的皮层—基底节发声环路与基因表达模块，其深层发育机制仍在探索。[S1][S2]",
+          "negative_ott": 153563,
+          "convergent_ott": 810756,
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Warren WC, Clayton DF, Ellegren H, et al. (2010). The genome of a songbird. Nature.",
+          "url": "https://doi.org/10.1038/nature08819"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Peterson BK, Weber JN, Kay EH, Fisher HS, Hoekstra HE. (2012). Double digest RADseq: an inexpensive method for de novo SNP discovery and genotyping in model and non-model species. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0037135"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 59729",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/59729/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 708327）与 GBIF Backbone（2493633）",
+          "url": "https://www.gbif.org/species/2493633"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2493633/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Aves/Passeriformes/Estrildidae/Taeniopygia/Taeniopygia_guttata/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Aves",
+        "Passeriformes",
+        "Estrildidae",
+        "Taeniopygia",
+        "Taeniopygia_guttata"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Aves/Passeriformes/Estrildidae/Taeniopygia/Taeniopygia_guttata/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "geospiza-fortis",
       "sci_name": "Geospiza fortis",
       "display_species": "中地雀 · Geospiza fortis",
@@ -18270,6 +19229,388 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "ovis-aries",
+      "sci_name": "Ovis aries",
+      "display_species": "绵羊（多利羊体细胞核移植） · Ovis aries",
+      "common_zh": "绵羊（多利羊体细胞核移植）",
+      "common_en": "Domestic sheep",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9940,
+      "oz_ott": 70819,
+      "oz_name": "Ovis aries",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 70819（Ovis aries）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球温带牧场广泛饲养（驯化反刍动物）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把成年乳腺细胞拨回零点：多利羊与核重编程",
+      "documentary_story": "在很长一段时间里，发育生物学家普遍认为，哺乳动物的体细胞一旦分化成皮肤、乳腺或神经细胞，其细胞核里的表观遗传锁就已经永久锁死，不可能再重新指挥发育出一整只活体动物。[S1]\n\n1997 年，Wilmut 等在《Nature》报告了绵羊多利（Dolly）的诞生：研究团队先让取自 6 岁成年母羊乳腺的细胞通过血清饥饿进入静止期，再把它的细胞核移入去掉细胞核的绵羊卵母细胞中电融合激活。在 277 次重组胚胎中，最终有 1 只健康羔羊顺利出生并通过微卫星 DNA 确认与供体成年乳腺细胞基因型一致。[S1] 这一突破直接证实了哺乳动物细胞分化是可逆的表观遗传修饰过程，也为后来的诱导多能干细胞（iPSC）研究铺平了道路。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球温带牧场广泛饲养（驯化反刍动物）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ovis-aries-trait",
+          "name_zh": "把成年乳腺细胞拨回零点：多利羊与核重编程",
+          "name_en": "Domestic sheep",
+          "description_zh": "1997 年诞生的克隆羊多利由成年绵羊乳腺上皮细胞的细胞核发育而来，彻底推翻了「哺乳动物成体细胞分化不可逆」的旧教条。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction",
+            "regeneration"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "牛科驯化反刍动物，繁殖生物学与胚胎操作体系成熟，使其成为大型哺乳动物核移植的首选模型。[S1]",
+        "physiology_zh": "去核卵母细胞质中的重编程因子能擦除成体供体细胞核上的分化期表观标记，重新激活合子基因组并启动全套胚胎发育。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_016772045.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2654047367,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_016772045.2`，组装级别为 Chromosome，总长 2,654,047,367 bp，包含 28 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "OCT4",
+          "NANOG",
+          "SOX2"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "giraffa-camelopardalis",
+          "sci_name": "Giraffa camelopardalis",
+          "oz_ott": 768674,
+          "oz_name": "Giraffa camelopardalis",
+          "contrast_zh": "长颈鹿同属偶蹄目反刍亚目，可作为同目大型哺乳动物比较参照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "shared_trait_zh": "小家鼠是随后系统解析核移植表观障碍和 iPSC 重编程因子的主要实验动物。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Giraffa camelopardalis（OTT 768674），远缘参照 Mus musculus（OTT 542509）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证明了哺乳动物成年分化体细胞的细胞核仍具有发育全能性，打破了细胞分化在表观层面不可逆的假设。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "体细胞核移植效率至今依然偏低，供体细胞核中顽固残留的组蛋白修饰（如 H3K9me3）和印记异常如何彻底、安全地清除仍是研究焦点。[S2]",
+          "negative_ott": 768674,
+          "convergent_ott": 542509,
+          "problem_tags": [
+            "development_reproduction",
+            "regeneration"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction",
+        "regeneration"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Wilmut I, Schnieke AE, McWhir J, Kind AJ, Campbell KH. (1997). Viable offspring derived from fetal and adult mammalian cells. Nature.",
+          "url": "https://doi.org/10.1038/385810a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Kozomara A, Birgaoanu M, Griffiths-Jones S. (2019). miRBase: from microRNA sequences to function. Nucleic acids research.",
+          "url": "https://doi.org/10.1093/nar/gky1141"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 9940",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9940/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 70819）与 GBIF Backbone（2441110）",
+          "url": "https://www.gbif.org/species/2441110"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2441110/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Artiodactyla",
+        "Bovidae",
+        "Ovis",
+        "Ovis_aries"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "vulpes-vulpes",
+      "sci_name": "Vulpes vulpes",
+      "display_species": "赤狐（俄罗斯驯化银狐实验） · Vulpes vulpes",
+      "common_zh": "赤狐（俄罗斯驯化银狐实验）",
+      "common_en": "Red fox",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9627,
+      "oz_ott": 821964,
+      "oz_name": "Vulpes vulpes",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 821964（Vulpes vulpes）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北半球温带与寒带森林、草原及农田（西伯利亚实验种群为人工繁育）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "六十年只选温驯：西伯利亚银狐驯化实验",
+      "documentary_story": "1959 年起，苏联遗传学家 Belyaev 与 Trut 在新西伯利亚启动了一项前所未有的长期实验：他们将养殖场的银狐（赤狐 Vulpes vulpes 的一个毛色变型）分为温驯组、攻击组和对照组，温驯组仅依据对人类接近时的温顺反应进行选育。[S1]\n\n短短几十代之后，温驯组银狐就表现出摇尾巴、舔舐实验员手掌、发出亲昵叫声等类犬行为，部分个体还伴随垂耳、卷尾和花斑毛色变化。Kukekova 等（2018）比较了三个品系的高质量基因组，鉴定出 103 个受强选择的基因组区域，其中与突触囊泡运输和神经发育相关的 SorCS1 基因在温驯与攻击品系间分化尤为显著。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北半球温带与寒带森林、草原及农田（西伯利亚实验种群为人工繁育）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "vulpes-vulpes-trait",
+          "name_zh": "六十年只选温驯：西伯利亚银狐驯化实验",
+          "name_en": "Red fox",
+          "description_zh": "在俄罗斯持续超过半个世纪的银狐（赤狐毛色变型）选择实验中，研究者只根据对人类的友好程度挑选种狐，实时观察了哺乳动物驯化在行为和基因组上的快速演化。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "犬科中型食肉动物，野生型尖耳直尾；温驯选育品系中出现了亲人行为及部分形态与毛色变异。[S1]",
+        "physiology_zh": "温驯品系应激激素（糖皮质激素）反应减弱，大脑神经递质系统与突触调控通路发生可遗传改变。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_048418805.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2395584468,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_048418805.1`，组装级别为 Chromosome，总长 2,395,584,468 bp，包含 17 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "SorCS1"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "contrast_zh": "小家鼠是实验室驯化与野生对照丰富的哺乳动物参照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "vicugna-pacos",
+          "sci_name": "Vicugna pacos",
+          "oz_ott": 906301,
+          "oz_name": "Vicugna pacos",
+          "shared_trait_zh": "羊驼是历史上已长期驯化的草食性哺乳动物，可作跨目驯化比较。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Mus musculus（OTT 542509），远缘参照 Vicugna pacos（OTT 906301）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "实验证明单一行为性状（对人类的温驯度）的强人工选择能在几十代内重塑哺乳动物社会行为，并锁定了 SorCS1 等候选位点。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "温驯行为与垂耳、花斑等「驯化综合征」特征之间究竟多大程度来自共同的神经嵴发育通路，抑或来自创始种群的既有变异，仍在争论中。[S1]",
+          "negative_ott": 542509,
+          "convergent_ott": 906301,
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Kukekova AV, Johnson JL, Xiang X, et al. (2018). Red fox genome assembly identifies genomic regions associated with tame and aggressive behaviours. Nature Ecology & Evolution.",
+          "url": "https://doi.org/10.1038/s41559-018-0611-6"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wisz MS, Pottier J, Kissling WD, Pellissier L, Lenoir J, Damgaard CF, Dormann CF, Forchhammer MC, Grytnes JA, Guisan A, Heikkinen RK, Høye TT, Kühn I, Luoto M, Maiorano L, Nilsson MC, Normand S, Öckinger E, Schmidt NM, Termansen M, Timmermann A, Wardle DA, Aastrup P, Svenning JC. (2013). The role of biotic interactions in shaping distributions and realised assemblages of species: implications for species distribution modelling. Biological reviews of the Cambridge Philosophical Society.",
+          "url": "https://doi.org/10.1111/j.1469-185x.2012.00235.x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 9627",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9627/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 821964）与 GBIF Backbone（5219243）",
+          "url": "https://www.gbif.org/species/5219243"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5219243/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Carnivora/Canidae/Vulpes/Vulpes_vulpes/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Carnivora",
+        "Canidae",
+        "Vulpes",
+        "Vulpes_vulpes"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Carnivora/Canidae/Vulpes/Vulpes_vulpes/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "mirounga-angustirostris",
       "sci_name": "Mirounga angustirostris",
       "display_species": "Mirounga angustirostris",
@@ -18489,6 +19830,198 @@
         "Mirounga_angustirostris"
       ],
       "github_doc_path": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "macropus-eugenii",
+      "sci_name": "Macropus eugenii",
+      "display_species": "尤金袋鼠（塔马尔小袋鼠） · Macropus eugenii",
+      "common_zh": "尤金袋鼠（塔马尔小袋鼠）",
+      "common_en": "Tammar wallaby",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9315,
+      "oz_ott": 539171,
+      "oz_name": "Macropus eugenii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 539171（Macropus eugenii）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "澳大利亚南部与西部沿海灌丛及近海岛屿（如袋鼠岛）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "没有 Xist 怎么关掉一条 X 染色体：尤金袋鼠的答案",
+      "documentary_story": "雌性哺乳动物拥有两条 X 染色体，为了与只有一条 X 的雄性保持基因剂量平衡，必须关闭其中一条。人类和小鼠在体细胞里是随机关闭父源或母源 X 染色体，并且依赖长非编码 RNA Xist。但有袋类动物走了一条截然不同的路。[S1]\n\nRenfree 等（2011）对尤金袋鼠全基因组进行了测序分析，揭示了有袋类与胎盘类在基因组印记和性染色体演化上的关键分歧：尤金袋鼠基因组里根本没有 Xist，它靠另一条独立演化出来的长非编码 RNA（RSX）包裹并沉默 X 染色体，而且在体细胞里稳定地只沉默来自父方的那一条 X（印记式 X 失活）。[S1][S2] 这说明 X 染色体剂量补偿与印记调控在哺乳动物演化中至少经历过独立的分子征用。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于澳大利亚南部与西部沿海灌丛及近海岛屿（如袋鼠岛）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "macropus-eugenii-trait",
+          "name_zh": "没有 Xist 怎么关掉一条 X 染色体：尤金袋鼠的答案",
+          "name_en": "Tammar wallaby",
+          "description_zh": "尤金袋鼠是研究有袋类基因组印记与 X 染色体失活的核心模型，它总是优先关闭来自父亲的 X 染色体，而且使用的调控 RNA 与胎盘哺乳动物完全不同。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction",
+            "dormancy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "小型有袋类袋鼠科动物，妊娠期极短，幼崽以极早产状态爬入育儿袋继续发育，同时具备胚胎滞育现象。[S1]",
+        "physiology_zh": "雌性体细胞执行印记式父源 X 染色体失活，并在常染色体上保留部分与胎盘哺乳动物共享的印记基因（如 IGF2/H19 之外的古老印记位点）。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_028372415.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 3447464908,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_028372415.1`，组装级别为 Chromosome，总长 3,447,464,908 bp，包含 9 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "RSX",
+          "IGF2",
+          "PEG10"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "contrast_zh": "小家鼠是胎盘哺乳动物代表，体细胞采用随机 X 失活并依赖 Xist 基因，构成经典演化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "loxodonta-africana",
+          "sci_name": "Loxodonta africana",
+          "oz_ott": 541936,
+          "oz_name": "Loxodonta africana",
+          "shared_trait_zh": "非洲象同样属于胎盘哺乳动物基部支系（非洲兽总目），可用于追溯胎盘类印记的早期状态。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Mus musculus（OTT 542509），远缘参照 Loxodonta africana（OTT 541936）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "通过有袋类全基因组与转录组比较，证实基因组印记早于胎盘类与有袋类分歧前就已出现，且两类哺乳动物分别独立演化出 Xist 与 RSX 来驱动 X 失活。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "有袋类中父源 X 染色体上的印记标记最初在精子发生阶段如何写入，以及为何其沉默不如胎盘类完全，仍在深入研究中。[S2]",
+          "negative_ott": 542509,
+          "convergent_ott": 541936,
+          "problem_tags": [
+            "development_reproduction",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Renfree MB, Papenfuss AT, Deakin JE, et al. (2011). Genome sequence of an Australian kangaroo, Macropus eugenii, provides insight into the evolution of mammalian reproduction and development. Genome Biology.",
+          "url": "https://doi.org/10.1186/gb-2011-12-8-r81"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Aken BL, Ayling S, Barrell D, Clarke L, Curwen V, Fairley S, Fernandez Banet J, Billis K, García Girón C, Hourlier T, Howe K, Kähäri A, Kokocinski F, Martin FJ, Murphy DN, Nag R, Ruffier M, Schuster M, Tang YA, Vogel JH, White S, Zadissa A, Flicek P, Searle SM. (2016). The Ensembl gene annotation system. Database : the journal of biological databases and curation.",
+          "url": "https://doi.org/10.1093/database/baw093"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 9315",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9315/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 539171）与 GBIF Backbone（5219989）",
+          "url": "https://www.gbif.org/species/5219989"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5219989/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Diprotodontia",
+        "Macropodidae",
+        "Macropus",
+        "Macropus_eugenii"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -18925,6 +20458,197 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "rattus-norvegicus",
+      "sci_name": "Rattus norvegicus",
+      "display_species": "褐家鼠（大鼠） · Rattus norvegicus",
+      "common_zh": "褐家鼠（大鼠）",
+      "common_en": "Brown rat",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 10116,
+      "oz_ott": 271555,
+      "oz_name": "Rattus norvegicus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 271555（Rattus norvegicus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球广泛分布于城镇、农田及实验室（经典神经科学与生理学模式动物）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "大脑里的 GPS：大鼠海马体中的位置细胞",
+      "documentary_story": "动物走进一个陌生房间，大脑究竟怎样记住自己在什么位置、刚才从哪里来？1971 年，John O'Keefe 和 Jonathan Dostrovsky 将微电极植入自由奔跑的褐家鼠（实验大鼠）海马体，惊奇地发现某些锥体神经元既不单纯响应灯光，也不单纯响应声音，而是只有当大鼠走到平台的某个特定区域时才会剧烈放电——这就是著名的「位置细胞（place cells）」。[S1]\n\n不同位置细胞对应环境中的不同坐标，共同拼出一张动态的认知地图；后来 Moser 夫妇又在大鼠内嗅皮层发现了呈六边形网格放电的「网格细胞」。大鼠海马体的长期增强（LTP）与位置细胞回放机制，也成为理解情景记忆巩固的基石；O'Keefe 与 Moser 夫妇因此共同获得 2014 年诺贝尔生理学或医学奖。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球广泛分布于城镇、农田及实验室（经典神经科学与生理学模式动物）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "rattus-norvegicus-trait",
+          "name_zh": "大脑里的 GPS：大鼠海马体中的位置细胞",
+          "name_en": "Brown rat",
+          "description_zh": "1971 年，O'Keefe 和 Dostrovsky 在自由活动的大鼠海马体中发现了只在动物走到特定地点时才放电的「位置细胞」，首次把抽象的空间认知直接对应到了单个神经元的电活动。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "中型啮齿动物，大脑海马结构分层清晰、体积较大，非常适合自由活动状态下的多通道在体电生理记录。[S1]",
+        "physiology_zh": "海马 CA1/CA3 位置细胞与内嗅皮层网格细胞、头朝向细胞协同编码空间坐标，并在睡眠期间重放经历以巩固记忆。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_036323735.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2849581192,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_036323735.1`，组装级别为 Chromosome，总长 2,849,581,192 bp，包含 22 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Grin1",
+          "Camk2a"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "contrast_zh": "小家鼠是同科近缘种，基因编辑工具更丰富，与大鼠的在体电生理和复杂行为范式高度互补。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "heterocephalus-glaber",
+          "sci_name": "Heterocephalus glaber",
+          "oz_ott": 1048195,
+          "oz_name": "Heterocephalus glaber",
+          "shared_trait_zh": "裸鼹鼠同属啮齿目但长期生活于黑暗地下隧道，可对比无视觉主导环境下的空间导航神经编码。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Mus musculus（OTT 542509），远缘参照 Heterocephalus glaber（OTT 1048195）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "确立了哺乳动物海马—内嗅皮层环路编码空间地图与支持情景记忆巩固的细胞电生理基础。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "海马体究竟如何把空间地图机制推广到非空间的抽象概念、时间序列和长期语义记忆中，仍是系统神经科学的前沿。[S2]",
+          "negative_ott": 542509,
+          "convergent_ott": 1048195,
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "O'Keefe J, Dostrovsky J. (1971). The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat. Brain Research.",
+          "url": "https://doi.org/10.1016/0006-8993(71)90358-1"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Whittington JCR, Muller TH, Mark S, Chen G, Barry C, Burgess N, Behrens TEJ. (2020). The Tolman-Eichenbaum Machine: Unifying Space and Relational Memory through Generalization in the Hippocampal Formation. Cell.",
+          "url": "https://doi.org/10.1016/j.cell.2020.10.024"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 10116",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10116/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 271555）与 GBIF Backbone（2439261）",
+          "url": "https://www.gbif.org/species/2439261"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2439261/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Rodentia/Muridae/Rattus/Rattus_norvegicus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Rodentia",
+        "Muridae",
+        "Rattus",
+        "Rattus_norvegicus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Rodentia/Muridae/Rattus/Rattus_norvegicus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "ictidomys-tridecemlineatus",
       "sci_name": "Ictidomys tridecemlineatus",
       "display_species": "十三条纹地松鼠 · Ictidomys tridecemlineatus",
@@ -19116,6 +20840,197 @@
         "Ictidomys_tridecemlineatus"
       ],
       "github_doc_path": "species/Animalia/Chordata/Mammalia/Rodentia/Sciuridae/Ictidomys/Ictidomys_tridecemlineatus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "anolis-carolinensis",
+      "sci_name": "Anolis carolinensis",
+      "display_species": "绿安乐蜥 · Anolis carolinensis",
+      "common_zh": "绿安乐蜥",
+      "common_en": "Green anole",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 28377,
+      "oz_ott": 705356,
+      "oz_name": "Anolis carolinensis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 705356（Anolis carolinensis）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "美国东南部及加勒比地区林木灌丛（树冠栖息蜥蜴）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "四座岛屿画出同一套蜥蜴：安乐蜥的岛屿趋同",
+      "documentary_story": "如果把生命演化倒带重来，结果还会一样吗？加勒比群岛上的安乐蜥（Anolis）给出了最著名的肯定案例之一：古巴、伊斯帕尼奥拉、牙买加和波多黎各四座大岛上的安乐蜥彼此独立分化，但每座岛上都反复演化出了长腿疾跑的「树干—地面型」、短腿细长的「细枝型」、大趾垫翠绿的「树冠型」等完全对应的六种生态型（ecomorphs）。[S1]\n\nAlföldi 等（2011）在《Nature》公布了绿安乐蜥全基因组（首个非鸟类爬行动物参考基因组），填补了羊膜动物演化树上哺乳动物与鸟类之间的巨大空白，揭示了爬行动物活跃的转座子景观、视觉视蛋白与趾垫角蛋白基因，并为后续跨岛比较安乐蜥四肢长度和趾垫趋同演化的分子机制提供了参考坐标。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于美国东南部及加勒比地区林木灌丛（树冠栖息蜥蜴）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "anolis-carolinensis-trait",
+          "name_zh": "四座岛屿画出同一套蜥蜴：安乐蜥的岛屿趋同",
+          "name_en": "Green anole",
+          "description_zh": "绿安乐蜥是首个拥有参考基因组的非鸟类爬行动物，它所在的安乐蜥类群在加勒比大安的列斯群岛的每座大岛上都独立演化出了相同的一套微生境生态型。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "有鳞目小型树栖蜥蜴，趾下具宽大黏附鳞片（lamellae）可攀爬光滑枝叶，雄性喉部具可展开的鲜艳喉囊（dewlap），体色可在绿褐间快速切换。[S1][S2]",
+        "physiology_zh": "皮肤色素细胞受激素与神经调控变色；四肢比例和趾垫面积随栖息微生境（枝条粗细）发生快速可遗传适应。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_035594765.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1850740401,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_035594765.1`，组装级别为 Chromosome，总长 1,850,740,401 bp，包含 8 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "beta-keratins",
+          "opsins"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "moloch-horridus",
+          "sci_name": "Moloch horridus",
+          "oz_ott": 116307,
+          "oz_name": "Moloch horridus",
+          "contrast_zh": "澳洲棘蜥同属有鳞目鬣蜥亚目，但走向荒漠地栖取水极端特化，与树栖绿安乐蜥形成生态对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "gallus-gallus",
+          "sci_name": "Gallus gallus",
+          "oz_ott": 153563,
+          "oz_name": "Gallus gallus",
+          "shared_trait_zh": "原鸡是鸟纲（主龙类）羊膜动物参考基因组，用于与有鳞类比较羊膜动物基因组演化。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Moloch horridus（OTT 116307），远缘参照 Gallus gallus（OTT 153563）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "建立了爬行动物参考基因组基准，并结合跨岛比较证明不同岛屿上相似生态型的四肢和趾垫形态源自独立趋同演化。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "各岛屿独立演化出同一套生态型时，究竟是反复改动了同一批肢体发育调控基因，还是各自采用了不同的多基因组合，仍在跨种比较基因组中验证。[S2]",
+          "negative_ott": 116307,
+          "convergent_ott": 153563,
+          "problem_tags": [
+            "appendage_innovation",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "appendage_innovation",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Alföldi J, Di Palma F, Grabherr M, et al. (2011). The genome of the green anole lizard and a comparative analysis with birds and mammals. Nature.",
+          "url": "https://doi.org/10.1038/nature10390"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Aken BL, Ayling S, Barrell D, Clarke L, Curwen V, Fairley S, Fernandez Banet J, Billis K, García Girón C, Hourlier T, Howe K, Kähäri A, Kokocinski F, Martin FJ, Murphy DN, Nag R, Ruffier M, Schuster M, Tang YA, Vogel JH, White S, Zadissa A, Flicek P, Searle SM. (2016). The Ensembl gene annotation system. Database : the journal of biological databases and curation.",
+          "url": "https://doi.org/10.1093/database/baw093"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 28377",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/28377/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 705356）与 GBIF Backbone（2466939）",
+          "url": "https://www.gbif.org/species/2466939"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2466939/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Reptilia",
+        "Squamata",
+        "Dactyloidae",
+        "Anolis",
+        "Anolis_carolinensis"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -22015,6 +23930,194 @@
         "Arctica_islandica"
       ],
       "github_doc_path": "species/Animalia/Mollusca/Bivalvia/Venerida/Arcticidae/Arctica/Arctica_islandica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "sepia-officinalis",
+      "sci_name": "Sepia officinalis",
+      "display_species": "普通乌贼（欧洲墨鱼） · Sepia officinalis",
+      "common_zh": "普通乌贼（欧洲墨鱼）",
+      "common_en": "Common cuttlefish",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6610,
+      "oz_ott": 528817,
+      "oz_name": "Sepia officinalis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 528817（Sepia officinalis）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "东北大西洋与地中海近岸浅海沙泥底及海草床",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "记得昨天在哪吃过虾：普通乌贼的类情景记忆",
+      "documentary_story": "人类能够回忆具体往事的「情景记忆」通常随着年龄增长而衰退。头足类软体动物与脊椎动物在超过 5 亿年前就已分道扬镳，但普通乌贼却在无脊椎动物中独立演化出了惊人的学习、记忆与延迟满足能力。[S1]\n\nSchnell 等（2021）在《Proceedings of the Royal Society B》报道，训练普通乌贼区分不同视觉标志和不同时间间隔后，无论是年轻乌贼还是接近寿命终点（约 2 岁）的老年乌贼，都能准确记住自己在何时、何地看过哪一种猎物，并据此做出最优觅食决策——即使老年个体的简单联结学习已经变慢，类情景记忆却没有明显退化。[S1] 研究者推测这与其大脑中垂直叶（vertical lobe）的独特神经结构有关。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于东北大西洋与地中海近岸浅海沙泥底及海草床。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "sepia-officinalis-trait",
+          "name_zh": "记得昨天在哪吃过虾：普通乌贼的类情景记忆",
+          "name_en": "Common cuttlefish",
+          "description_zh": "普通乌贼不仅能靠遍布全身的色素细胞在不到一秒内融入背景，行为实验还证明它能记住「什么食物、在哪个位置、多久以前出现过」，而且这项能力在衰老后依然稳健。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "头足纲墨鱼科软体动物，体内具钙质乌贼骨调节浮力，拥有高度发达的相机眼、垂直叶记忆中枢和数百万个由神经直接控制的色素细胞。[S1][S2]",
+        "physiology_zh": "视觉信号直接调控皮肤色素细胞与虹彩细胞实现瞬时伪装；垂直叶回路支持高阶记忆编码与延迟满足决策。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_964300435.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 5752151390,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_964300435.1`，组装级别为 Chromosome，总长 5,752,151,390 bp，包含 49 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "octopus-bimaculoides",
+          "sci_name": "Octopus bimaculoides",
+          "oz_ott": 609510,
+          "oz_name": "Octopus bimaculoides",
+          "contrast_zh": "加州双斑蛸同属头足纲，是基因组与神经 RNA 编辑解析最透彻的章鱼对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "euprymna-scolopes",
+          "sci_name": "Euprymna scolopes",
+          "oz_ott": 528814,
+          "oz_name": "Euprymna scolopes",
+          "shared_trait_zh": "夏威夷短尾乌贼同属乌贼目，但主要作为发光共生模型，便于比较同目大脑与生态分工。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Octopus bimaculoides（OTT 609510），远缘参照 Euprymna scolopes（OTT 528814）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "在严格对照的行为范式中证实无脊椎动物具备保留「何物—何地—何时」信息的类情景记忆，且在老年期仍得以维持。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "头足类大脑垂直叶究竟用怎样的突触与电生理编码机制实现类情景记忆，与脊椎动物海马体相比是同源模块还是完全独立发明，尚待在体记录验证。[S1][S2]",
+          "negative_ott": 609510,
+          "convergent_ott": 528814,
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Schnell AK, Clayton NS, Hanlon RT, Jozet-Alves C. (2021). Episodic-like memory is preserved with age in cuttlefish. Proceedings of the Royal Society B.",
+          "url": "https://doi.org/10.1098/rspb.2021.1052"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lodhi G, Kim YS, Hwang JW, Kim SK, Jeon YJ, Je JY, Ahn CB, Moon SH, Jeon BT, Park PJ. (2014). Chitooligosaccharide and its derivatives: preparation and biological applications. BioMed research international.",
+          "url": "https://doi.org/10.1155/2014/654913"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6610",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6610/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 528817）与 GBIF Backbone（2290849）",
+          "url": "https://www.gbif.org/species/2290849"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2290849/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiidae/Sepia/Sepia_officinalis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Cephalopoda",
+        "Sepiida",
+        "Sepiidae",
+        "Sepia",
+        "Sepia_officinalis"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiidae/Sepia/Sepia_officinalis/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -34318,6 +36421,198 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "aspergillus-oryzae",
+      "sci_name": "Aspergillus oryzae",
+      "display_species": "米曲霉 · Aspergillus oryzae",
+      "common_zh": "米曲霉",
+      "common_en": "Koji mold",
+      "kingdom_or_clade": "Fungi",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5062,
+      "oz_ott": 188996,
+      "oz_name": "Aspergillus flavus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 188996（Aspergillus flavus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "东亚传统谷物与豆类固态发酵曲房（驯化丝状真菌）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把毒霉驯化成酱油曲：米曲霉的基因组改造",
+      "documentary_story": "米曲霉在分类学上与臭名昭著的黄曲霉（Aspergillus flavus）极其接近，后者产生的黄曲霉毒素是自然界最强的致癌物之一。然而，东亚数千年来在蒸熟的米和大豆上反复传代选育的米曲霉菌株，却安全无毒且能迅速把淀粉分解成甜味糖类、把蛋白质分解成鲜味氨基酸。[S1]\n\nMachida 等（2005）完成了米曲霉全基因组测序，发现它的基因组比近缘的构巢曲霉和烟曲霉大了约 25%–30%，扩增的基因主要集中在胞外水解酶（如 α-淀粉酶、蛋白酶）和初级代谢转运蛋白上；与此同时，尽管基因组里仍保留黄曲霉毒素合成基因簇的残迹，但关键基因发生了缺失、移码或调控沉默，使工业菌株不再产生该毒素。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于东亚传统谷物与豆类固态发酵曲房（驯化丝状真菌）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "aspergillus-oryzae-trait",
+          "name_zh": "把毒霉驯化成酱油曲：米曲霉的基因组改造",
+          "name_en": "Koji mold",
+          "description_zh": "米曲霉是东亚清酒、酱油和味噌发酵的灵魂菌种，基因组研究揭示人类数千年的制曲选育将它从能产强毒素的野生近缘改造成了高效且安全的酶工厂。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "丝状子囊菌，菌丝白色至黄绿色，分生孢子梗顶端膨大呈球形顶囊，产生大量分生孢子。[S1]",
+        "physiology_zh": "在富含淀粉和蛋白质的谷物基质上极高效分泌 α-淀粉酶、糖化酶和蛋白酶，同时黄曲霉毒素合成通路处于失活状态。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_000184455.4",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 37882812,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_000184455.4`，组装级别为 Chromosome，总长 37,882,812 bp，包含 8 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "amyA",
+          "amyB",
+          "aflR"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "aspergillus-nidulans",
+          "sci_name": "Aspergillus nidulans",
+          "oz_ott": 117339,
+          "oz_name": "Aspergillus nidulans",
+          "contrast_zh": "构巢曲霉同属曲霉属丝状真菌，但未经历谷物发酵驯化，基因组明显更小。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "penicillium-rubens",
+          "sci_name": "Penicillium rubens",
+          "oz_ott": 1034308,
+          "oz_name": "Penicillium rubens",
+          "shared_trait_zh": "产黄青霉同样是经历工业选育的丝状真菌，但其选育方向是提高青霉素次生代谢产量而非谷物水解。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Aspergillus nidulans（OTT 117339），远缘参照 Penicillium rubens（OTT 1034308）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "比较基因组学证明微生物同样会经历人类驯化：米曲霉通过基因家族扩张增强了淀粉/蛋白分解能力，并通过毒素基因簇突变丧失了黄曲霉毒素产量。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "不同地区清酒曲与酱油曲菌株的独立选育史及其基因组大片段转座子在风味分化中的精确贡献，仍在群体基因组层面持续梳理。[S2]",
+          "negative_ott": 117339,
+          "convergent_ott": 1034308,
+          "problem_tags": [
+            "secondary_metabolism",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Machida M, Asai K, Sano M, et al. (2005). Genome sequencing and analysis of Aspergillus oryzae. Nature.",
+          "url": "https://doi.org/10.1038/nature04300"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Davani-Davari D, Negahdaripour M, Karimzadeh I, Seifan M, Mohkam M, Masoumi SJ, Berenjian A, Ghasemi Y. (2019). Prebiotics: Definition, Types, Sources, Mechanisms, and Clinical Applications. Foods (Basel, Switzerland).",
+          "url": "https://doi.org/10.3390/foods8030092"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5062",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5062/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 188996）与 GBIF Backbone（5259827）",
+          "url": "https://www.gbif.org/species/5259827"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5259827/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_oryzae/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Eurotiomycetes",
+        "Eurotiales",
+        "Aspergillaceae",
+        "Aspergillus",
+        "Aspergillus_oryzae"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_oryzae/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "penicillium-rubens",
       "sci_name": "Penicillium rubens",
       "display_species": "Penicillium rubens",
@@ -34767,6 +37062,198 @@
         "Xanthoria_parietina"
       ],
       "github_doc_path": "species/Fungi/Ascomycota/Lecanoromycetes/Teloschistales/Teloschistaceae/Xanthoria/Xanthoria_parietina/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "candida-albicans",
+      "sci_name": "Candida albicans",
+      "display_species": "白色念珠菌 · Candida albicans",
+      "common_zh": "白色念珠菌",
+      "common_en": "Candida albicans",
+      "kingdom_or_clade": "Fungi",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 5476,
+      "oz_ott": 154960,
+      "oz_name": "Candida albicans",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 154960（Candida albicans）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "人类和温血动物的口腔、消化道与黏膜（常见条件致病真菌）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "同一套基因，两种菌落命运：白色念珠菌的表观开关",
+      "documentary_story": "把同一株白色念珠菌涂在培养皿上，绝大多数菌落是光滑圆润的白色细胞，但偶尔会出现扁平灰暗的「不透明（opaque）」菌落。两者的 DNA 序列完全一致，细胞外形、基因表达谱、躲避宿主免疫的能力以及有性交配活性却大相径庭——只有不透明细胞才具备高效交配能力。[S1]\n\nZordan 等（2006）揭示了这种表观遗传记忆的分子核心：主控转录因子 Wor1 能够结合到自身基因的启动子上，形成强大的正反馈自激活环路。在白色细胞里 Wor1 几乎不表达，一旦随机波动让 Wor1 跨过阈值，它就会持续开启自身并把细胞锁定在不透明状态，连同子代细胞一起继承这一状态，直到环境温度升高（如 37 °C）将其重置回白色。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于人类和温血动物的口腔、消化道与黏膜（常见条件致病真菌）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "candida-albicans-trait",
+          "name_zh": "同一套基因，两种菌落命运：白色念珠菌的表观开关",
+          "name_en": "Candida albicans",
+          "description_zh": "白色念珠菌在不改变任何 DNA 序列的情况下，就能在「白色」和「不透明」两种形态、代谢和交配能力迥异的细胞状态间切换，并在几十代分裂中稳定记住当前状态。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "二态/多态子囊菌酵母，可表现为白色卵圆形酵母、不透明细长酵母以及侵袭性菌丝形态。[S1]",
+        "physiology_zh": "由 Wor1 与 Efg1 等转录因子组成的互锁反馈网络在不改变基因组序列的前提下实现双稳态细胞命运记忆。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000182965.3",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 14282666,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000182965.3`，组装级别为 Chromosome，总长 14,282,666 bp，包含 8 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "WOR1",
+          "EFG1",
+          "CZF1"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "saccharomyces-cerevisiae",
+          "sci_name": "Saccharomyces cerevisiae",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "contrast_zh": "酿酒酵母同属酵母纲，但不具备白色—不透明表观切换系统，适合比较转录网络演化。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "cryptococcus-neoformans",
+          "sci_name": "Cryptococcus neoformans",
+          "oz_ott": 48333,
+          "oz_name": "Cryptococcus neoformans",
+          "shared_trait_zh": "新型隐球菌是另一种人类致病真菌（担子菌门），主要依靠荚膜和单性/双性交配切换适应宿主。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Saccharomyces cerevisiae（OTT 356221），远缘参照 Cryptococcus neoformans（OTT 48333）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了无需 DNA 甲基化、仅靠转录因子正反馈环路（Wor1）即可在单细胞真核生物中建立跨代可遗传的表观双稳态开关。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "在真实宿主体内不同生态位（皮肤、肠道、血液）中，白色—不透明切换与灰色表型如何精细平衡毒力、免疫逃逸和交配机会，仍在研究中。[S2]",
+          "negative_ott": 356221,
+          "convergent_ott": 48333,
+          "problem_tags": [
+            "development_reproduction",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction",
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Zordan RE, Galgoczy DJ, Johnson AD. (2006). Epigenetic properties of white-opaque switching in Candida albicans are based on a self-sustaining transcriptional feedback loop. PNAS.",
+          "url": "https://doi.org/10.1073/pnas.0605138103"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Hou K, Wu ZX, Chen XY, Wang JQ, Zhang D, Xiao C, Zhu D, Koya JB, Wei L, Li J, Chen ZS. (2022). Microbiota in health and diseases. Signal transduction and targeted therapy.",
+          "url": "https://doi.org/10.1038/s41392-022-00974-4"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 5476",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5476/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 154960）与 GBIF Backbone（2599597）",
+          "url": "https://www.gbif.org/species/2599597"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2599597/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Debaryomycetaceae/Candida/Candida_albicans/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Ascomycota",
+        "Saccharomycetes",
+        "Saccharomycetales",
+        "Debaryomycetaceae",
+        "Candida",
+        "Candida_albicans"
+      ],
+      "github_doc_path": "species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Debaryomycetaceae/Candida/Candida_albicans/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -41456,6 +43943,201 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "zea-mays",
+      "sci_name": "Zea mays",
+      "display_species": "玉米 · Zea mays",
+      "common_zh": "玉米",
+      "common_en": "Maize",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4577,
+      "oz_ott": 605194,
+      "oz_name": "Zea mays",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 605194（Zea mays）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球温带与热带农田（原产墨西哥中部河谷）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把野草改成单秆大穗：玉米的驯化密码",
+      "documentary_story": "野生大刍草（teosinte）满身侧枝、每个小穗只有寥寥几粒包在坚硬果壳里的种子，乍看之下与今天的玉米判若两物。Doebley 等（1997）克隆了控制这一剧变的核心基因 teosinte branched 1（tb1），证明驯化选择的并非蛋白编码区突变，而是调控区变化使 tb1 在侧芽中高表达，抑制侧枝生长并把养分集中到主秆的大果穗上。[S1]\n\n除了形态驯化，玉米还采用高效的 C4 光合作用，通过花环状维管束鞘细胞浓缩二氧化碳，在高温强光下显著降低光呼吸损耗，成为全球产量最高的谷类作物之一。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球温带与热带农田（原产墨西哥中部河谷）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "zea-mays-trait",
+          "name_zh": "把野草改成单秆大穗：玉米的驯化密码",
+          "name_en": "Maize",
+          "description_zh": "玉米由墨西哥野生大刍草驯化而来，tb1 等关键调控基因的变化彻底重塑了植株分枝和果穗结构，同时它也是高效的 C4 光合作用作物。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction",
+            "extreme_metabolism",
+            "polyploidy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "高大一年生禾本科单子叶植物，单秆直立、顶端雄穗与叶腋雌穗分离，叶片具典型 C4 花环解剖结构。[S1]",
+        "physiology_zh": "tb1 抑制侧芽发育塑造顶端优势；叶肉细胞与维管束鞘细胞分工协作完成 C4 碳浓缩循环。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_902167145.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2182075994,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_902167145.1`，组装级别为 Chromosome，总长 2,182,075,994 bp，包含 10 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "tb1",
+          "tga1",
+          "PEPC"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "oryza-sativa",
+          "sci_name": "Oryza sativa",
+          "oz_ott": 709894,
+          "oz_name": "Oryza sativa",
+          "contrast_zh": "水稻是另一种被驯化的禾本科谷类作物，但采用 C3 光合作用且保留分蘖特性。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "shared_trait_zh": "拟南芥为非驯化双子叶模式植物，可用于比较开花与分枝调控网络。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Oryza sativa（OTT 709894），远缘参照 Arabidopsis thaliana（OTT 309263）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "明确了 tb1（分枝）、tga1（颖壳裸露）等主效驯化位点的分子机制，证实顺式调控变异在作物快速形态重塑中的核心作用。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "如何在保持高产驯化性状的同时，重新引入野生大刍草的耐逆与抗病等位基因而不带来连锁累赘，仍是现代玉米育种的关键挑战。[S2]",
+          "negative_ott": 709894,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "development_reproduction",
+            "extreme_metabolism",
+            "polyploidy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction",
+        "extreme_metabolism",
+        "polyploidy"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Doebley J, Stec A, Hubbard L. (1997). The evolution of apical dominance in maize. Nature.",
+          "url": "https://doi.org/10.1038/386485a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Ou S, Su W, Liao Y, Chougule K, Agda JRA, Hellinga AJ, Lugo CSB, Elliott TA, Ware D, Peterson T, Jiang N, Hirsch CN, Hufford MB. (2019). Benchmarking transposable element annotation methods for creation of a streamlined, comprehensive pipeline. Genome biology.",
+          "url": "https://doi.org/10.1186/s13059-019-1905-y"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 4577",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4577/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 605194）与 GBIF Backbone（5290052）",
+          "url": "https://www.gbif.org/species/5290052"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5290052/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Zea/Zea_mays/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Liliopsida",
+        "Poales",
+        "Poaceae",
+        "Zea",
+        "Zea_mays"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Zea/Zea_mays/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "selaginella-moellendorffii",
       "sci_name": "Selaginella moellendorffii",
       "display_species": "Selaginella moellendorffii",
@@ -42113,6 +44795,197 @@
         "Arabidopsis_thaliana"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Brassicales/Brassicaceae/Arabidopsis/Arabidopsis_thaliana/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "carnegiea-gigantea",
+      "sci_name": "Carnegiea gigantea",
+      "display_species": "巨人柱（萨瓜罗仙人掌） · Carnegiea gigantea",
+      "common_zh": "巨人柱（萨瓜罗仙人掌）",
+      "common_en": "Saguaro cactus",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "emerging_model",
+      "synonyms": [],
+      "ncbi_taxid": 171969,
+      "oz_ott": 897402,
+      "oz_name": "Carnegiea gigantea",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 897402（Carnegiea gigantea）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北美索诺兰沙漠（美国亚利桑那州与墨西哥索诺拉州）干热石质山坡",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "美洲仙人掌与非洲大戟：沙漠逼出的同一套设计",
+      "documentary_story": "把美洲沙漠的巨人柱仙人掌（石竹目仙人掌科）和非洲沙漠的柱状多肉大戟（金虎尾目大戟科）并排放在一起，外行几乎分不清它们的亲缘关系——两者都抛弃了宽大的叶片以减少蒸腾，把茎改造成带纵棱、可随降雨膨胀收缩的绿色肉质水库，用尖刺抵御口渴的食草动物，并在夜间打开气孔进行 CAM 光合作用。[S1][S2]\n\n近年来的基因组与系统发育基因组研究（Sanderson 等 2022；Copetti 等）正逐步解析巨人柱长达百年以上寿命、极端干旱耐受以及独特叶绿体基因组精简（丢失部分 ndh 基因）的遗传背景，为跨科比较旱生多肉植物的趋同演化提供了关键植物基因组坐标。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北美索诺兰沙漠（美国亚利桑那州与墨西哥索诺拉州）干热石质山坡。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "carnegiea-gigantea-trait",
+          "name_zh": "美洲仙人掌与非洲大戟：沙漠逼出的同一套设计",
+          "name_en": "Saguaro cactus",
+          "description_zh": "巨人柱是美洲索诺兰沙漠的标志性柱状仙人掌，它以粗壮的肉质储水茎、退化为针刺的叶片和夜间固碳机制，与远在非洲、亲缘遥远的多肉大戟演化出几乎一致的旱生外观。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "desiccation_tolerance",
+            "extreme_metabolism",
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "高大柱状多肉植物，可长至十余米高，茎部具纵向肋棱如手风琴般随储水量伸缩，真叶退化为刺座上的硬刺。[S1][S2]",
+        "physiology_zh": "依赖浅而广的根系在短暂沙漠暴雨后迅速吸水储存在肉质茎中，并通过 CAM 光合作用最大限度降低白昼失水。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_029747015.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1140547102,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_029747015.1`，组装级别为 Scaffold，总长 1,140,547,102 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "welwitschia-mirabilis",
+          "sci_name": "Welwitschia mirabilis",
+          "oz_ott": 47947,
+          "oz_name": "Welwitschia mirabilis",
+          "contrast_zh": "百岁兰是另一种极端荒漠长寿植物（裸子植物），但不走柱状无叶储水路线，而是靠两片终生生长的革质带状叶存活。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "kalanchoe-fedtschenkoi",
+          "sci_name": "Kalanchoe fedtschenkoi",
+          "oz_ott": 962781,
+          "oz_name": "Kalanchoe fedtschenkoi",
+          "shared_trait_zh": "玉吊钟（伽蓝菜属）同为独立演化出 CAM 光合作用的肉质植物，但属于虎耳草目景天科，是跨目 CAM 趋同对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Welwitschia mirabilis（OTT 47947），远缘参照 Kalanchoe fedtschenkoi（OTT 962781）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "系统发育基因组学厘清了巨人柱在索诺兰沙漠的起源、群体分化及极端旱生肉质茎和刺座解剖的演化背景。[S1][S2]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "美洲仙人掌与非洲柱状大戟在基因调控网络层面究竟有多少共享的趋同分子通路（如叶片退化为刺和茎部肉质化），尚待更多高质量多肉植物基因组横向比较。[S2]",
+          "negative_ott": 47947,
+          "convergent_ott": 962781,
+          "problem_tags": [
+            "desiccation_tolerance",
+            "extreme_metabolism",
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "desiccation_tolerance",
+        "extreme_metabolism",
+        "longevity"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Sanderson MJ, Búrquez A, Copetti D, McMahon MM, Zeng Y, Wojciechowski MF. (2022). Origin and Diversification of the Saguaro Cactus (Carnegiea gigantea): A Within-Species Phylogenomic Analysis. Systematic Biology.",
+          "url": "https://doi.org/10.1093/sysbio/syac017"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Martin SH, Van Belleghem SM, Van Belleghem SM. (2017). Exploring Evolutionary Relationships Across the Genome Using Topology Weighting. Genetics.",
+          "url": "https://doi.org/10.1534/genetics.116.194720"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 171969",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/171969/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 897402）与 GBIF Backbone（5384200）",
+          "url": "https://www.gbif.org/species/5384200"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5384200/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Caryophyllales",
+        "Cactaceae",
+        "Carnegiea",
+        "Carnegiea_gigantea"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -43151,6 +46024,193 @@
         "Mimulus_lewisii"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Phrymaceae/Mimulus/Mimulus_lewisii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "linaria-vulgaris",
+      "sci_name": "Linaria vulgaris",
+      "display_species": "柳穿鱼 · Linaria vulgaris",
+      "common_zh": "柳穿鱼",
+      "common_en": "Common toadflax",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 43171,
+      "oz_ott": 989669,
+      "oz_name": "Linaria vulgaris",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 989669（Linaria vulgaris）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "欧亚大陆温带路旁、草坡与沙质开阔地",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "林奈困惑了两百五十年的花：DNA 没变，花形却能遗传",
+      "documentary_story": "普通柳穿鱼开着典型的两侧对称唇形花，但 1744 年林奈在瑞典采集到一株开着五瓣辐射对称星形花的奇特植株，并称之为 Peloria（「怪物」）。令人费解的是，这种花形不仅能通过种子代代相传，偶尔还会在同一株植物上自发变回普通的两侧对称花。[S1]\n\n1999 年，Cubas、Vincent 和 Coen 在《Nature》解开了这个跨越两个半世纪的谜团：辐射对称植株中的花对称性主控基因 Lcyc（CYCLOIDEA 同源基因）DNA 编码序列完全正常，但其启动子和基因区域发生了广泛的胞嘧啶甲基化，导致基因完全沉默；当甲基化在部分枝条中偶然脱落时，Lcyc 重新表达，花形也随之恢复正常。[S1][S2] 这是植物自然群体中可稳定跨代遗传的表观等位基因（epiallele）的最经典证据。[S1]",
+      "earth_context": "现生物种，主要栖息于欧亚大陆温带路旁、草坡与沙质开阔地。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "linaria-vulgaris-trait",
+          "name_zh": "林奈困惑了两百五十年的花：DNA 没变，花形却能遗传",
+          "name_en": "Common toadflax",
+          "description_zh": "柳穿鱼的辐射对称花变异早在 1744 年就让林奈大感意外；1999 年的研究证明它不是 DNA 序列突变，而是 Lcyc 基因高度甲基化沉默并稳定遗传的结果。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "车前科多年生草本，野生型花冠黄白相间、呈两侧对称唇形并具长距，表观突变型呈五瓣辐射对称。[S1]",
+        "physiology_zh": "Lcyc 基因背腹不对称表达决定花冠两侧对称；广泛 DNA 甲基化使其转录沉默，引发辐射对称发育。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_948329865.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 759825098,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_948329865.1`，组装级别为 Chromosome，总长 759,825,098 bp，包含 6 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Lcyc"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "contrast_zh": "拟南芥天然花冠为辐射对称，不依赖 CYCLOIDEA 背腹轴分化，同时是植物 DNA 甲基化机制的模式对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "mimulus-lewisii",
+          "sci_name": "Mimulus lewisii",
+          "oz_ott": 1067216,
+          "oz_name": "Erythranthe lewisii",
+          "shared_trait_zh": "刘易斯猴面花同属唇形目并开两侧对称唇形花，可用于比较唇形花发育的遗传与表观调控。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Arabidopsis thaliana（OTT 309263），远缘参照 Mimulus lewisii（OTT 1067216）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证明了在完全没有 DNA 序列改变的情况下，自然界中的 DNA 甲基化状态可以直接造成显著形态变异并跨越世代稳定传递。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "自然界中这类稳定跨代表观等位基因究竟有多普遍，以及它们在长期演化选择中的贡献占多大比例，仍是表观演化生物学的核心争论。[S2]",
+          "negative_ott": 309263,
+          "convergent_ott": 1067216,
+          "problem_tags": [
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "tier": 1,
+          "citation": "Cubas P, Vincent C, Coen E. (1999). An epigenetic mutation responsible for natural variation in floral symmetry. Nature.",
+          "url": "https://doi.org/10.1038/43657"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lämke J, Bäurle I. (2017). Epigenetic and chromatin-based mechanisms in environmental stress adaptation and stress memory in plants. Genome biology.",
+          "url": "https://doi.org/10.1186/s13059-017-1263-6"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 43171",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/43171/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 989669）与 GBIF Backbone（5415020）",
+          "url": "https://www.gbif.org/species/5415020"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5415020/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Plantaginaceae/Linaria/Linaria_vulgaris/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Lamiales",
+        "Plantaginaceae",
+        "Linaria",
+        "Linaria_vulgaris"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Plantaginaceae/Linaria/Linaria_vulgaris/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -46512,9 +49572,12 @@
     "274999": "strigamia-maritima",
     "861693": "folsomia-candida",
     "505714": "drosophila-melanogaster",
+    "440274": "bombyx-mori",
+    "896444": "heliconius-melpomene",
     "511973": "limulus-polyphemus",
     "1027439": "lingula-anatina",
     "100737": "bugula-neritina",
+    "701518": "astyanax-mexicanus",
     "1010092": "carassius-carassius",
     "513643": "nothobranchius-furzeri",
     "401066": "gasterosteus-aculeatus",
@@ -46522,12 +49585,19 @@
     "984726": "ambystoma-mexicanum",
     "744224": "ciona-intestinalis",
     "158423": "botrylloides-leachii",
+    "200022": "corvus-moneduloides",
+    "708327": "taeniopygia-guttata",
     "589951": "geospiza-fortis",
     "773491": "latimeria-chalumnae",
+    "70819": "ovis-aries",
+    "821964": "vulpes-vulpes",
     "175268": "mirounga-angustirostris",
+    "539171": "macropus-eugenii",
     "541936": "loxodonta-africana",
     "542509": "mus-musculus",
+    "271555": "rattus-norvegicus",
     "989655": "ictidomys-tridecemlineatus",
+    "705356": "anolis-carolinensis",
     "135923": "exaiptasia-diaphana",
     "938118": "nematostella-vectensis",
     "35793": "hydractinia-symbiolongicarpus",
@@ -46541,6 +49611,7 @@
     "570370": "saccoglossus-kowalevskii",
     "987409": "crassostrea-gigas",
     "1023549": "arctica-islandica",
+    "528817": "sepia-officinalis",
     "528814": "euprymna-scolopes",
     "51009": "aplysia-californica",
     "673791": "biomphalaria-glabrata",
@@ -46595,8 +49666,10 @@
     "878345": "ectocarpus-siliculosus",
     "775725": "phytophthora-infestans",
     "117339": "aspergillus-nidulans",
+    "188996": "aspergillus-oryzae",
     "1034308": "penicillium-rubens",
     "1001387": "xanthoria-parietina",
+    "154960": "candida-albicans",
     "356221": "saccharomyces-cerevisiae",
     "1019879": "saccharomyces-paradoxus",
     "990004": "schizosaccharomyces-pombe",
@@ -46627,14 +49700,17 @@
     "85503": "cyanidioschyzon-merolae",
     "994084": "ginkgo-biloba",
     "709894": "oryza-sativa",
+    "605194": "zea-mays",
     "799880": "selaginella-moellendorffii",
     "637444": "artemisia-annua",
     "309263": "arabidopsis-thaliana",
+    "897402": "carnegiea-gigantea",
     "845045": "drosera-rotundifolia",
     "1060499": "medicago-truncatula",
     "333195": "mimosa-pudica",
     "524094": "catharanthus-roseus",
     "1067216": "mimulus-lewisii",
+    "989669": "linaria-vulgaris",
     "1000262": "linum-usitatissimum",
     "962781": "kalanchoe-fedtschenkoi",
     "756728": "vitis-vinifera",
@@ -46825,6 +49901,14 @@
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
     "drosophila_melanogaster": "drosophila-melanogaster",
+    "bombyx-mori": "bombyx-mori",
+    "Bombyx_mori": "bombyx-mori",
+    "Bombyx-mori": "bombyx-mori",
+    "bombyx_mori": "bombyx-mori",
+    "heliconius-melpomene": "heliconius-melpomene",
+    "Heliconius_melpomene": "heliconius-melpomene",
+    "Heliconius-melpomene": "heliconius-melpomene",
+    "heliconius_melpomene": "heliconius-melpomene",
     "limulus-polyphemus": "limulus-polyphemus",
     "Limulus_polyphemus": "limulus-polyphemus",
     "Limulus-polyphemus": "limulus-polyphemus",
@@ -46837,6 +49921,10 @@
     "Bugula_neritina": "bugula-neritina",
     "Bugula-neritina": "bugula-neritina",
     "bugula_neritina": "bugula-neritina",
+    "astyanax-mexicanus": "astyanax-mexicanus",
+    "Astyanax_mexicanus": "astyanax-mexicanus",
+    "Astyanax-mexicanus": "astyanax-mexicanus",
+    "astyanax_mexicanus": "astyanax-mexicanus",
     "carassius-carassius": "carassius-carassius",
     "Carassius_carassius": "carassius-carassius",
     "Carassius-carassius": "carassius-carassius",
@@ -46865,6 +49953,14 @@
     "Botrylloides_leachii": "botrylloides-leachii",
     "Botrylloides-leachii": "botrylloides-leachii",
     "botrylloides_leachii": "botrylloides-leachii",
+    "corvus-moneduloides": "corvus-moneduloides",
+    "Corvus_moneduloides": "corvus-moneduloides",
+    "Corvus-moneduloides": "corvus-moneduloides",
+    "corvus_moneduloides": "corvus-moneduloides",
+    "taeniopygia-guttata": "taeniopygia-guttata",
+    "Taeniopygia_guttata": "taeniopygia-guttata",
+    "Taeniopygia-guttata": "taeniopygia-guttata",
+    "taeniopygia_guttata": "taeniopygia-guttata",
     "geospiza-fortis": "geospiza-fortis",
     "Geospiza_fortis": "geospiza-fortis",
     "Geospiza-fortis": "geospiza-fortis",
@@ -46873,10 +49969,22 @@
     "Latimeria_chalumnae": "latimeria-chalumnae",
     "Latimeria-chalumnae": "latimeria-chalumnae",
     "latimeria_chalumnae": "latimeria-chalumnae",
+    "ovis-aries": "ovis-aries",
+    "Ovis_aries": "ovis-aries",
+    "Ovis-aries": "ovis-aries",
+    "ovis_aries": "ovis-aries",
+    "vulpes-vulpes": "vulpes-vulpes",
+    "Vulpes_vulpes": "vulpes-vulpes",
+    "Vulpes-vulpes": "vulpes-vulpes",
+    "vulpes_vulpes": "vulpes-vulpes",
     "mirounga-angustirostris": "mirounga-angustirostris",
     "Mirounga_angustirostris": "mirounga-angustirostris",
     "Mirounga-angustirostris": "mirounga-angustirostris",
     "mirounga_angustirostris": "mirounga-angustirostris",
+    "macropus-eugenii": "macropus-eugenii",
+    "Macropus_eugenii": "macropus-eugenii",
+    "Macropus-eugenii": "macropus-eugenii",
+    "macropus_eugenii": "macropus-eugenii",
     "loxodonta-africana": "loxodonta-africana",
     "Loxodonta_africana": "loxodonta-africana",
     "Loxodonta-africana": "loxodonta-africana",
@@ -46885,10 +49993,18 @@
     "Mus_musculus": "mus-musculus",
     "Mus-musculus": "mus-musculus",
     "mus_musculus": "mus-musculus",
+    "rattus-norvegicus": "rattus-norvegicus",
+    "Rattus_norvegicus": "rattus-norvegicus",
+    "Rattus-norvegicus": "rattus-norvegicus",
+    "rattus_norvegicus": "rattus-norvegicus",
     "ictidomys-tridecemlineatus": "ictidomys-tridecemlineatus",
     "Ictidomys_tridecemlineatus": "ictidomys-tridecemlineatus",
     "Ictidomys-tridecemlineatus": "ictidomys-tridecemlineatus",
     "ictidomys_tridecemlineatus": "ictidomys-tridecemlineatus",
+    "anolis-carolinensis": "anolis-carolinensis",
+    "Anolis_carolinensis": "anolis-carolinensis",
+    "Anolis-carolinensis": "anolis-carolinensis",
+    "anolis_carolinensis": "anolis-carolinensis",
     "exaiptasia-diaphana": "exaiptasia-diaphana",
     "Exaiptasia_diaphana": "exaiptasia-diaphana",
     "Exaiptasia-diaphana": "exaiptasia-diaphana",
@@ -46941,6 +50057,10 @@
     "Arctica_islandica": "arctica-islandica",
     "Arctica-islandica": "arctica-islandica",
     "arctica_islandica": "arctica-islandica",
+    "sepia-officinalis": "sepia-officinalis",
+    "Sepia_officinalis": "sepia-officinalis",
+    "Sepia-officinalis": "sepia-officinalis",
+    "sepia_officinalis": "sepia-officinalis",
     "euprymna-scolopes": "euprymna-scolopes",
     "Euprymna_scolopes": "euprymna-scolopes",
     "Euprymna-scolopes": "euprymna-scolopes",
@@ -47157,6 +50277,10 @@
     "Aspergillus_nidulans": "aspergillus-nidulans",
     "Aspergillus-nidulans": "aspergillus-nidulans",
     "aspergillus_nidulans": "aspergillus-nidulans",
+    "aspergillus-oryzae": "aspergillus-oryzae",
+    "Aspergillus_oryzae": "aspergillus-oryzae",
+    "Aspergillus-oryzae": "aspergillus-oryzae",
+    "aspergillus_oryzae": "aspergillus-oryzae",
     "penicillium-rubens": "penicillium-rubens",
     "Penicillium_rubens": "penicillium-rubens",
     "Penicillium-rubens": "penicillium-rubens",
@@ -47165,6 +50289,10 @@
     "Xanthoria_parietina": "xanthoria-parietina",
     "Xanthoria-parietina": "xanthoria-parietina",
     "xanthoria_parietina": "xanthoria-parietina",
+    "candida-albicans": "candida-albicans",
+    "Candida_albicans": "candida-albicans",
+    "Candida-albicans": "candida-albicans",
+    "candida_albicans": "candida-albicans",
     "saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces_cerevisiae": "saccharomyces-cerevisiae",
     "Saccharomyces-cerevisiae": "saccharomyces-cerevisiae",
@@ -47285,6 +50413,10 @@
     "Oryza_sativa": "oryza-sativa",
     "Oryza-sativa": "oryza-sativa",
     "oryza_sativa": "oryza-sativa",
+    "zea-mays": "zea-mays",
+    "Zea_mays": "zea-mays",
+    "Zea-mays": "zea-mays",
+    "zea_mays": "zea-mays",
     "selaginella-moellendorffii": "selaginella-moellendorffii",
     "Selaginella_moellendorffii": "selaginella-moellendorffii",
     "Selaginella-moellendorffii": "selaginella-moellendorffii",
@@ -47297,6 +50429,10 @@
     "Arabidopsis_thaliana": "arabidopsis-thaliana",
     "Arabidopsis-thaliana": "arabidopsis-thaliana",
     "arabidopsis_thaliana": "arabidopsis-thaliana",
+    "carnegiea-gigantea": "carnegiea-gigantea",
+    "Carnegiea_gigantea": "carnegiea-gigantea",
+    "Carnegiea-gigantea": "carnegiea-gigantea",
+    "carnegiea_gigantea": "carnegiea-gigantea",
     "drosera-rotundifolia": "drosera-rotundifolia",
     "Drosera_rotundifolia": "drosera-rotundifolia",
     "Drosera-rotundifolia": "drosera-rotundifolia",
@@ -47317,6 +50453,10 @@
     "Mimulus_lewisii": "mimulus-lewisii",
     "Mimulus-lewisii": "mimulus-lewisii",
     "mimulus_lewisii": "mimulus-lewisii",
+    "linaria-vulgaris": "linaria-vulgaris",
+    "Linaria_vulgaris": "linaria-vulgaris",
+    "Linaria-vulgaris": "linaria-vulgaris",
+    "linaria_vulgaris": "linaria-vulgaris",
     "linum-usitatissimum": "linum-usitatissimum",
     "Linum_usitatissimum": "linum-usitatissimum",
     "Linum-usitatissimum": "linum-usitatissimum",
@@ -47552,9 +50692,12 @@
       "strigamia-maritima",
       "folsomia-candida",
       "drosophila-melanogaster",
+      "bombyx-mori",
+      "heliconius-melpomene",
       "limulus-polyphemus",
       "lingula-anatina",
       "bugula-neritina",
+      "astyanax-mexicanus",
       "carassius-carassius",
       "nothobranchius-furzeri",
       "gasterosteus-aculeatus",
@@ -47562,12 +50705,19 @@
       "ambystoma-mexicanum",
       "ciona-intestinalis",
       "botrylloides-leachii",
+      "corvus-moneduloides",
+      "taeniopygia-guttata",
       "geospiza-fortis",
       "latimeria-chalumnae",
+      "ovis-aries",
+      "vulpes-vulpes",
       "mirounga-angustirostris",
+      "macropus-eugenii",
       "loxodonta-africana",
       "mus-musculus",
+      "rattus-norvegicus",
       "ictidomys-tridecemlineatus",
+      "anolis-carolinensis",
       "exaiptasia-diaphana",
       "nematostella-vectensis",
       "hydractinia-symbiolongicarpus",
@@ -47581,6 +50731,7 @@
       "saccoglossus-kowalevskii",
       "crassostrea-gigas",
       "arctica-islandica",
+      "sepia-officinalis",
       "euprymna-scolopes",
       "aplysia-californica",
       "biomphalaria-glabrata",
@@ -47635,8 +50786,10 @@
       "ectocarpus-siliculosus",
       "phytophthora-infestans",
       "aspergillus-nidulans",
+      "aspergillus-oryzae",
       "penicillium-rubens",
       "xanthoria-parietina",
+      "candida-albicans",
       "saccharomyces-cerevisiae",
       "saccharomyces-paradoxus",
       "schizosaccharomyces-pombe",
@@ -47667,14 +50820,17 @@
       "cyanidioschyzon-merolae",
       "ginkgo-biloba",
       "oryza-sativa",
+      "zea-mays",
       "selaginella-moellendorffii",
       "artemisia-annua",
       "arabidopsis-thaliana",
+      "carnegiea-gigantea",
       "drosera-rotundifolia",
       "medicago-truncatula",
       "mimosa-pudica",
       "catharanthus-roseus",
       "mimulus-lewisii",
+      "linaria-vulgaris",
       "linum-usitatissimum",
       "kalanchoe-fedtschenkoi",
       "vitis-vinifera",

@@ -13,7 +13,7 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。 Batch 1 (2027-01-02) 新增物种的论文配图在 [Batch 1 (2027-01-02) 配图](figures/verified_20270102_batch1/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。 Batch 1 (2027-01-02) 新增物种的论文配图在 [Batch 1 (2027-01-02) 配图](figures/verified_20270102_batch1/README.md)。 Batch 2 (2027-01-02) 新增物种的论文配图在 [Batch 2 (2027-01-02) 配图](figures/verified_20270102_batch2/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
@@ -1363,6 +1363,118 @@
       <p><strong>奇异酵母 <em>Saccharomyces paradoxus</em></strong> · <code>Saccharomycetes · Saccharomycetaceae</code> · <code>已解经典</code></p>
       <p>酿酒酵母的野生姐妹种：揭示基因组序列分歧与错配修复系统怎样在微生物中建立生殖隔离。</p>
       <p><a href="species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Saccharomycetaceae/Saccharomyces/Saccharomyces_paradoxus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=saccharomyces-paradoxus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Zea_mays_%27morado%27_MHNT.BOT.2015.34.11.jpg/960px-Zea_mays_%27morado%27_MHNT.BOT.2015.34.11.jpg" alt="玉米 Zea mays" width="100%" />
+      <p><strong>玉米 <em>Zea mays</em></strong> · <code>Liliopsida · Poaceae</code> · <code>已解经典</code></p>
+      <p>驯化遗传学与 C4 光合作用双料模型：tb1 等主效调控变化把多分支野草改造成了高产玉米。</p>
+      <p><a href="species/Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Zea/Zea_mays/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=zea-mays">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/960px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg" alt="赤狐（俄罗斯驯化银狐实验） Vulpes vulpes" width="100%" />
+      <p><strong>赤狐（俄罗斯驯化银狐实验） <em>Vulpes vulpes</em></strong> · <code>Mammalia · Canidae</code> · <code>已解经典</code></p>
+      <p>实时重演哺乳动物驯化：仅按温驯程度选育银狐，数十代内塑造出亲人行为并定位了关键基因区域。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Carnivora/Canidae/Vulpes/Vulpes_vulpes/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vulpes-vulpes">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/11_-_Svilena_buba.jpg/960px-11_-_Svilena_buba.jpg" alt="家蚕 Bombyx mori" width="100%" />
+      <p><strong>家蚕 <em>Bombyx mori</em></strong> · <code>Insecta · Bombycidae</code> · <code>已解经典</code></p>
+      <p>唯一被彻底驯化的鳞翅目昆虫：失去野外飞行能力，丝腺极度发达，全基因组记录了五千年人工选择。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Lepidoptera/Bombycidae/Bombyx/Bombyx_mori/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bombyx-mori">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Aspergillus_oryzae_%28%E9%BA%B9%29.jpg/960px-Aspergillus_oryzae_%28%E9%BA%B9%29.jpg" alt="米曲霉 Aspergillus oryzae" width="100%" />
+      <p><strong>米曲霉 <em>Aspergillus oryzae</em></strong> · <code>Eurotiomycetes · Aspergillaceae</code> · <code>已解经典</code></p>
+      <p>被驯化的安全发酵真菌：源于能产致癌毒素的野生近缘，驯化后丢掉毒力、大幅扩增淀粉酶和蛋白酶。</p>
+      <p><a href="species/Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_oryzae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aspergillus-oryzae">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Linaria_vulgaris_flowers_-_Keila.jpg/960px-Linaria_vulgaris_flowers_-_Keila.jpg" alt="柳穿鱼 Linaria vulgaris" width="100%" />
+      <p><strong>柳穿鱼 <em>Linaria vulgaris</em></strong> · <code>Magnoliopsida · Plantaginaceae</code> · <code>已解经典</code></p>
+      <p>自然界跨代可遗传表观突变的教科书案例：DNA 序列一字未改，仅靠 Lcyc 基因甲基化就把两侧对称花变成了辐射对称。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Lamiales/Plantaginaceae/Linaria/Linaria_vulgaris/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=linaria-vulgaris">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/960px-Flock_of_sheep.jpg" alt="绵羊（多利羊体细胞核移植） Ovis aries" width="100%" />
+      <p><strong>绵羊（多利羊体细胞核移植） <em>Ovis aries</em></strong> · <code>Mammalia · Bovidae</code> · <code>已解经典</code></p>
+      <p>多利羊证明哺乳动物分化后的成体细胞核依然保留完整发育潜能，可被卵母细胞质重置表观状态。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ovis-aries">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Macropus_eugenii_%28AM_LM332-4%29.jpg/960px-Macropus_eugenii_%28AM_LM332-4%29.jpg" alt="尤金袋鼠（塔马尔小袋鼠） Macropus eugenii" width="100%" />
+      <p><strong>尤金袋鼠（塔马尔小袋鼠） <em>Macropus eugenii</em></strong> · <code>Mammalia · Macropodidae</code> · <code>已解经典</code></p>
+      <p>有袋类表观遗传模式种：用不同于人类的 RSX 非编码 RNA 实现父源 X 染色体印记失活，揭示哺乳动物印记演化史。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macropus-eugenii">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/SEM_of_C_albicans.tif/lossy-page1-960px-SEM_of_C_albicans.tif.jpg" alt="白色念珠菌 Candida albicans" width="100%" />
+      <p><strong>白色念珠菌 <em>Candida albicans</em></strong> · <code>Saccharomycetes · Debaryomycetaceae</code> · <code>已解经典</code></p>
+      <p>单细胞真核表观开关模型：靠 Wor1 正反馈环路在白色和不透明两种细胞命运间切换并跨代记忆。</p>
+      <p><a href="species/Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Debaryomycetaceae/Candida/Candida_albicans/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=candida-albicans">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Brown_Rat_%28Rattus_norvegicus%29.jpg/960px-Brown_Rat_%28Rattus_norvegicus%29.jpg" alt="褐家鼠（大鼠） Rattus norvegicus" width="100%" />
+      <p><strong>褐家鼠（大鼠） <em>Rattus norvegicus</em></strong> · <code>Mammalia · Muridae</code> · <code>已解经典</code></p>
+      <p>大脑空间地图的发现者：在自由奔跑的大鼠海马中记录到位置细胞，开启了哺乳动物空间认知与记忆编码研究。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Rodentia/Muridae/Rattus/Rattus_norvegicus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rattus-norvegicus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2014-08-19_Zebra_Finch%2C_Sumba%2C_Nusa_Tenggara_Timur%2C_Indonesia_1.jpg/960px-2014-08-19_Zebra_Finch%2C_Sumba%2C_Nusa_Tenggara_Timur%2C_Indonesia_1.jpg" alt="斑胸草雀 Taeniopygia guttata" width="100%" />
+      <p><strong>斑胸草雀 <em>Taeniopygia guttata</em></strong> · <code>Aves · Estrildidae</code> · <code>已解经典</code></p>
+      <p>发声学习与人类语言的动物模型：雄性幼鸟靠模仿导师反复练唱，揭示基底节环路与 FOXP2 如何支持声音学习。</p>
+      <p><a href="species/Animalia/Chordata/Aves/Passeriformes/Estrildidae/Taeniopygia/Taeniopygia_guttata/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=taeniopygia-guttata">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Corvus_moneduloides_718440887.jpg/960px-Corvus_moneduloides_718440887.jpg" alt="新喀鸦 Corvus moneduloides" width="100%" />
+      <p><strong>新喀鸦 <em>Corvus moneduloides</em></strong> · <code>Aves · Corvidae</code> · <code>已解经典</code></p>
+      <p>鸟类中的工具制造大师：野生个体按固定工艺制作钩状工具，展现与大猿比肩的因果推理与技术文化。</p>
+      <p><a href="species/Animalia/Chordata/Aves/Passeriformes/Corvidae/Corvus/Corvus_moneduloides/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=corvus-moneduloides">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg/960px-Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg" alt="普通乌贼（欧洲墨鱼） Sepia officinalis" width="100%" />
+      <p><strong>普通乌贼（欧洲墨鱼） <em>Sepia officinalis</em></strong> · <code>Cephalopoda · Sepiidae</code> · <code>已解经典</code></p>
+      <p>无脊椎动物中的情景记忆明星：能同时记住食物的种类、地点和时间，且老来不衰退。</p>
+      <p><a href="species/Animalia/Mollusca/Cephalopoda/Sepiida/Sepiidae/Sepia/Sepia_officinalis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sepia-officinalis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Postman_%28Heliconius_melpomene_melpomene%29_Cundinamarca.jpg/960px-Postman_%28Heliconius_melpomene_melpomene%29_Cundinamarca.jpg" alt="红后袖蝶（邮差袖蝶） Heliconius melpomene" width="100%" />
+      <p><strong>红后袖蝶（邮差袖蝶） <em>Heliconius melpomene</em></strong> · <code>Insecta · Nymphalidae</code> · <code>已解经典</code></p>
+      <p>缪勒拟态与演化可预测性的教科书模型：不同袖蝶物种反复征用同一个 optix 基因画出相同警戒色。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Heliconius/Heliconius_melpomene/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=heliconius-melpomene">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Astyanax_mexicanus_01.jpg/960px-Astyanax_mexicanus_01.jpg" alt="墨西哥脂鲤（盲洞鱼） Astyanax mexicanus" width="100%" />
+      <p><strong>墨西哥脂鲤（盲洞鱼） <em>Astyanax mexicanus</em></strong> · <code>Actinopterygii · Characidae</code> · <code>已解经典</code></p>
+      <p>洞穴趋同演化的活实验室：地表有眼鱼与多个独立失明的洞穴种群仍能杂交，直接定位眼睛退化与色素丢失基因。</p>
+      <p><a href="species/Animalia/Chordata/Actinopterygii/Characiformes/Characidae/Astyanax/Astyanax_mexicanus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=astyanax-mexicanus">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Anole_Lizard_Hilo_Hawaii_edit.jpg/960px-Anole_Lizard_Hilo_Hawaii_edit.jpg" alt="绿安乐蜥 Anolis carolinensis" width="100%" />
+      <p><strong>绿安乐蜥 <em>Anolis carolinensis</em></strong> · <code>Reptilia · Dactyloidae</code> · <code>已解经典</code></p>
+      <p>首个测序的非鸟类爬行动物：为加勒比各岛安乐蜥独立重演六种微生境生态型奠定基因组基础。</p>
+      <p><a href="species/Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=anolis-carolinensis">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg/960px-Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg" alt="巨人柱（萨瓜罗仙人掌） Carnegiea gigantea" width="100%" />
+      <p><strong>巨人柱（萨瓜罗仙人掌） <em>Carnegiea gigantea</em></strong> · <code>Magnoliopsida · Cactaceae</code> · <code>新兴模型</code></p>
+      <p>跨大陆旱生趋同演化的标志植物：肉质储水茎、叶变针刺加 CAM 光合，与非洲多肉大戟惊人相似。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=carnegiea-gigantea">在生命树中定位 ↗</a></p>
     </td>
   </tr>
   <tr>

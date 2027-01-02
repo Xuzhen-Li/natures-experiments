@@ -1,6 +1,6 @@
 {
   "schema_version": "question-index-1",
-  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 181 species across 17 questions.",
+  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 197 species across 21 questions.",
   "questions": [
     {
       "id": "eukaryote-organelles",
@@ -1317,6 +1317,16 @@
           "species_id": "synechococcus-elongatus",
           "contribution_zh": "三种时钟蛋白 KaiA、KaiB、KaiC 加上 ATP 就能在试管中重建约 24 小时的磷酸化振荡，证明昼夜生物钟不必依赖转录和翻译。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "zea-mays",
+          "contribution_zh": "由多分支的野生大刍草驯化而来，tb1 基因上游调控变化赋予了显著的顶端优势；同时也是 C4 光合作用的经典作物模型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "carnegiea-gigantea",
+          "contribution_zh": "美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -1406,6 +1416,11 @@
           "species_id": "biomphalaria-glabrata",
           "contribution_zh": "曼氏血吸虫的主要中间宿主，拥有高度多样化的纤维蛋白原相关蛋白（FREP）家族，与血吸虫多态黏蛋白（SmPoMuc）展开经典的无脊椎动物分子军备竞赛。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "candida-albicans",
+          "contribution_zh": "同一套基因组能在「白色」与「不透明」两种截然不同的细胞状态间随机切换，并通过主控因子 Wor1 的正反馈环路在多代细胞分裂中稳定遗传。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -1433,6 +1448,174 @@
           "species_id": "saccharomyces-paradoxus",
           "contribution_zh": "酿酒酵母现存最近的野生姐妹种，两者杂交产生的子囊孢子存活率极低；研究表明基因组序列分歧配合错配修复系统会抑制减数分裂重组，从而造成合子后生殖隔离。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "heliconius-melpomene",
+          "contribution_zh": "与远缘的毒袖蝶（Heliconius erato）共享几乎一模一样的警戒翅纹（缪勒拟态），基因组研究证明不同物种反复利用了同一个主控基因 optix 来绘制红色斑纹。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "anolis-carolinensis",
+          "contribution_zh": "首个完成全基因组测序的非鸟类爬行动物；它所属的加勒比安乐蜥类群在古巴、牙买加、波多黎各等岛屿上各自独立演化出同一套树冠/树干/草丛生态型。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "domestication-artificial-selection",
+      "title_zh": "人类的驯化与人工选择怎样在短时间内重塑物种",
+      "open_problem_zh": "在短短几千年甚至几十年的人工选择下，作物、家畜和发酵微生物经历了哪些重复或独特的基因组改造，野生性状又是怎样被改写的。",
+      "species": [
+        {
+          "species_id": "oryza-sativa",
+          "contribution_zh": "亚洲栽培稻记录了禾本科作物在落粒性、株型和产量性状上的驯化选择。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "vitis-vinifera",
+          "contribution_zh": "栽培葡萄经历了从雌雄异株到两性花及果穗膨大的长期木本驯化。",
+          "status": "partial"
+        },
+        {
+          "species_id": "gallus-gallus",
+          "contribution_zh": "家鸡由红原鸡驯化而来，基因组中保留了生长、繁殖和羽色相关的强选择信号。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "vicugna-pacos",
+          "contribution_zh": "羊驼是安第斯高原驯化的骆驼科家畜，经历了毛纤维性状的人工选择。",
+          "status": "partial"
+        },
+        {
+          "species_id": "zea-mays",
+          "contribution_zh": "由多分支的野生大刍草驯化而来，tb1 基因上游调控变化赋予了显著的顶端优势；同时也是 C4 光合作用的经典作物模型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "vulpes-vulpes",
+          "contribution_zh": "始于 1959 年的西伯利亚银狐选择实验仅按对人类的温驯程度选育，就在数十代内培育出主动亲近人类的温驯品系，基因组研究定位了 SorCS1 等行为相关位点。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "bombyx-mori",
+          "contribution_zh": "唯一被彻底驯化到完全丧失野外飞行与独立存活能力的昆虫；基因组比较揭示了丝腺高产蛋白、食性专一化和行为温顺背后的驯化选择印记。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "aspergillus-oryzae",
+          "contribution_zh": "东亚酱油、清酒和味噌发酵的核心丝状真菌，由产强致癌物黄曲霉毒素的近缘野生黄曲霉驯化而来：不仅扩增了淀粉酶和蛋白酶家族，而且毒素合成基因簇发生了失活。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ovis-aries",
+          "contribution_zh": "1997 年由成年母羊乳腺细胞核移植诞生的多利羊，首次证明高度分化的哺乳动物成体体细胞核并未永久丢失发育全能性，可被卵母细胞质重编程。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "epigenetics-reprogramming",
+      "title_zh": "DNA 序列不变时，表观遗传状态怎样保存、传递与重置",
+      "open_problem_zh": "甲基化、染色质修饰和自我维持的转录环路如何在细胞分裂甚至世代间传递不同的表型状态，以及分化的成体细胞核为何能被重编程回全能状态。",
+      "species": [
+        {
+          "species_id": "apis-mellifera",
+          "contribution_zh": "蜂王与工蜂共享同一套基因组，幼虫期蜂王浆通过 DNA 甲基化等表观调控驱动级型分化。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "welwitschia-mirabilis",
+          "contribution_zh": "在荒漠长寿过程中维持极高的 CHH 甲基化以压制转座子活性。",
+          "status": "partial"
+        },
+        {
+          "species_id": "linaria-vulgaris",
+          "contribution_zh": "林奈在 1744 年记录的辐射对称花突变体（peloric），在 1999 年被证明并非 DNA 序列突变，而是 Lcyc 基因高度甲基化沉默所致，且该表观等位基因可稳定跨代遗传。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ovis-aries",
+          "contribution_zh": "1997 年由成年母羊乳腺细胞核移植诞生的多利羊，首次证明高度分化的哺乳动物成体体细胞核并未永久丢失发育全能性，可被卵母细胞质重编程。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "macropus-eugenii",
+          "contribution_zh": "有袋类基因组与表观遗传模式动物：雌性优先失活父源 X 染色体（印记式失活）且不使用胎盘类的 Xist 基因，而是独立演化出 RSX 长非编码 RNA，并展示基因组印记的古老起源。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "candida-albicans",
+          "contribution_zh": "同一套基因组能在「白色」与「不透明」两种截然不同的细胞状态间随机切换，并通过主控因子 Wor1 的正反馈环路在多代细胞分裂中稳定遗传。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "learning-memory-cognition",
+      "title_zh": "神经系统怎样写入记忆，不同动物的认知能力怎样演化",
+      "open_problem_zh": "大脑如何将空间、声音和经历编码成持久的神经连接与行为策略，以及鸟类、头足类等远缘类群为何演化出与哺乳动物相媲美的认知能力。",
+      "species": [
+        {
+          "species_id": "aplysia-californica",
+          "contribution_zh": "巨大的缩鳃反射神经元揭示了短时与长时记忆的突触可塑性分子机制。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "octopus-bimaculoides",
+          "contribution_zh": "在无全基因组加倍背景下独立扩增原钙黏蛋白并广泛编辑神经 mRNA，演化出高度发达的无脊椎动物大脑。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "apis-mellifera",
+          "contribution_zh": "能通过摆尾舞编码花蜜方向与距离，是昆虫社会学习与符号交流的代表。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "rattus-norvegicus",
+          "contribution_zh": "在自由活动的大鼠海马体中首次记录到「位置细胞」，随后在内嗅皮层发现「网格细胞」，揭示了哺乳动物大脑内部的空间定位与记忆地图系统。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "taeniopygia-guttata",
+          "contribution_zh": "研究发声学习（vocal learning）的核心脊椎动物模型：雄性幼鸟必须在敏感期倾听父亲鸣唱并反复练习，其大脑中的基底节—皮层鸣唱环路和 FOXP2 基因与人类语言学习高度类比。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "corvus-moneduloides",
+          "contribution_zh": "野外能按固定工艺制造钩状树枝工具和锯齿状露兜树叶工具来勾取树洞幼虫，实验室中还能完成多步骤工具组合与因果推理，证明复杂技术认知并非灵长类专利。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "sepia-officinalis",
+          "contribution_zh": "行为实验证明它能记住特定食物「是什么、在哪里、多久前出现」（类情景记忆），且这种记忆能力直至年老仍保持稳定，同时具备毫秒级视觉驱动皮肤伪装。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "convergent-evolution-mimicry",
+      "title_zh": "远缘生物为什么会独立演化出相似性状与拟态",
+      "open_problem_zh": "面对相似的选择压力，不同谱系究竟是反复征用相同的发育基因，还是走上完全不同的分子路径，才能演化出相似的警戒色、洞穴退化或旱生形态。",
+      "species": [
+        {
+          "species_id": "heliconius-melpomene",
+          "contribution_zh": "与远缘的毒袖蝶（Heliconius erato）共享几乎一模一样的警戒翅纹（缪勒拟态），基因组研究证明不同物种反复利用了同一个主控基因 optix 来绘制红色斑纹。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "astyanax-mexicanus",
+          "contribution_zh": "同一物种同时存在有眼地表鱼和二十多个独立演化出的无眼白化洞穴种群；两者仍可杂交，直接把眼睛退化、色素丢失与高血糖耐受等趋同性状拆解到了具体基因。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "anolis-carolinensis",
+          "contribution_zh": "首个完成全基因组测序的非鸟类爬行动物；它所属的加勒比安乐蜥类群在古巴、牙买加、波多黎各等岛屿上各自独立演化出同一套树冠/树干/草丛生态型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "carnegiea-gigantea",
+          "contribution_zh": "美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。",
+          "status": "settled-for-this-case"
         }
       ]
     }
@@ -1446,7 +1629,8 @@
       "dna-repair-extremes",
       "ageing",
       "genome-size",
-      "land-transition"
+      "land-transition",
+      "epigenetics-reprogramming"
     ],
     "turritopsis-dohrnii": [
       "regeneration",
@@ -1501,7 +1685,9 @@
     "apis-mellifera": [
       "sex-reproduction",
       "ageing",
-      "sensory-behaviour"
+      "sensory-behaviour",
+      "epigenetics-reprogramming",
+      "learning-memory-cognition"
     ],
     "ramazzottius-varieornatus": [
       "dna-repair-extremes",
@@ -1510,7 +1696,8 @@
     "octopus-bimaculoides": [
       "development-body-plan",
       "sensory-behaviour",
-      "genome-size"
+      "genome-size",
+      "learning-memory-cognition"
     ],
     "dionaea-muscipula": [
       "development-body-plan",
@@ -1565,13 +1752,15 @@
       "development-body-plan"
     ],
     "gallus-gallus": [
-      "adaptive-immunity"
+      "adaptive-immunity",
+      "domestication-artificial-selection"
     ],
     "rousettus-aegyptiacus": [
       "adaptive-immunity"
     ],
     "vicugna-pacos": [
-      "adaptive-immunity"
+      "adaptive-immunity",
+      "domestication-artificial-selection"
     ],
     "hippocampus-erectus": [
       "adaptive-immunity",
@@ -1769,7 +1958,8 @@
     ],
     "oryza-sativa": [
       "development-body-plan",
-      "genome-size"
+      "genome-size",
+      "domestication-artificial-selection"
     ],
     "apostichopus-japonicus": [
       "regeneration"
@@ -1802,7 +1992,8 @@
       "development-body-plan"
     ],
     "aplysia-californica": [
-      "sensory-behaviour"
+      "sensory-behaviour",
+      "learning-memory-cognition"
     ],
     "schizosaccharomyces-pombe": [
       "ageing"
@@ -1814,7 +2005,8 @@
       "secondary-metabolism"
     ],
     "vitis-vinifera": [
-      "secondary-metabolism"
+      "secondary-metabolism",
+      "domestication-artificial-selection"
     ],
     "artemisia-annua": [
       "secondary-metabolism"
@@ -2062,6 +2254,60 @@
     ],
     "saccharomyces-paradoxus": [
       "speciation-adaptive-radiation"
+    ],
+    "zea-mays": [
+      "domestication-artificial-selection",
+      "energy-metabolism"
+    ],
+    "vulpes-vulpes": [
+      "domestication-artificial-selection"
+    ],
+    "bombyx-mori": [
+      "domestication-artificial-selection"
+    ],
+    "aspergillus-oryzae": [
+      "domestication-artificial-selection"
+    ],
+    "linaria-vulgaris": [
+      "epigenetics-reprogramming"
+    ],
+    "ovis-aries": [
+      "epigenetics-reprogramming",
+      "domestication-artificial-selection"
+    ],
+    "macropus-eugenii": [
+      "epigenetics-reprogramming"
+    ],
+    "candida-albicans": [
+      "epigenetics-reprogramming",
+      "host-parasite-arms-races"
+    ],
+    "rattus-norvegicus": [
+      "learning-memory-cognition"
+    ],
+    "taeniopygia-guttata": [
+      "learning-memory-cognition"
+    ],
+    "corvus-moneduloides": [
+      "learning-memory-cognition"
+    ],
+    "sepia-officinalis": [
+      "learning-memory-cognition"
+    ],
+    "heliconius-melpomene": [
+      "convergent-evolution-mimicry",
+      "speciation-adaptive-radiation"
+    ],
+    "astyanax-mexicanus": [
+      "convergent-evolution-mimicry"
+    ],
+    "anolis-carolinensis": [
+      "convergent-evolution-mimicry",
+      "speciation-adaptive-radiation"
+    ],
+    "carnegiea-gigantea": [
+      "convergent-evolution-mimicry",
+      "energy-metabolism"
     ]
   }
 }

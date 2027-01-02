@@ -1,6 +1,6 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2027-01-02T16:19:09Z",
+  "generated_at": "2027-01-02T16:29:24Z",
   "brand": "天然实验 · Nature's Experiments",
   "problem_count": 20,
   "problems": [
@@ -15,6 +15,7 @@
         "platynereis-dumerilii",
         "ambystoma-mexicanum",
         "botrylloides-leachii",
+        "ovis-aries",
         "nematostella-vectensis",
         "hydractinia-symbiolongicarpus",
         "hydra-vulgaris",
@@ -32,6 +33,7 @@
         305770,
         984726,
         158423,
+        70819,
         938118,
         35793,
         111442,
@@ -43,7 +45,7 @@
         735030,
         703499
       ],
-      "count": 15
+      "count": 16
     },
     {
       "id": "cancer_resistance",
@@ -94,6 +96,7 @@
         "hypsibius-exemplaris",
         "deinococcus-radiodurans",
         "physcomitrium-patens",
+        "carnegiea-gigantea",
         "kalanchoe-fedtschenkoi"
       ],
       "species_otts": [
@@ -104,9 +107,10 @@
         7485612,
         563955,
         821359,
+        897402,
         962781
       ],
-      "count": 8
+      "count": 9
     },
     {
       "id": "longevity",
@@ -127,7 +131,8 @@
         "caenorhabditis-elegans",
         "schizosaccharomyces-pombe",
         "podospora-anserina",
-        "ginkgo-biloba"
+        "ginkgo-biloba",
+        "carnegiea-gigantea"
       ],
       "species_otts": [
         47947,
@@ -143,9 +148,10 @@
         395048,
         990004,
         155361,
-        994084
+        994084,
+        897402
       ],
-      "count": 14
+      "count": 15
     },
     {
       "id": "dormancy",
@@ -158,6 +164,7 @@
         "ramazzottius-varieornatus",
         "lithobates-sylvaticus",
         "botrylloides-leachii",
+        "macropus-eugenii",
         "ictidomys-tridecemlineatus",
         "brachionus-plicatilis",
         "deinococcus-radiodurans",
@@ -173,6 +180,7 @@
         320817,
         4133610,
         158423,
+        539171,
         989655,
         471703,
         563955,
@@ -182,7 +190,7 @@
         1053060,
         160850
       ],
-      "count": 13
+      "count": 14
     },
     {
       "id": "polyploidy",
@@ -202,6 +210,7 @@
         "cryptococcus-neoformans",
         "phycomyces-blakesleeanus",
         "oryza-sativa",
+        "zea-mays",
         "arabidopsis-thaliana"
       ],
       "species_otts": [
@@ -217,9 +226,10 @@
         48333,
         735973,
         709894,
+        605194,
         309263
       ],
-      "count": 13
+      "count": 14
     },
     {
       "id": "genome_expansion",
@@ -313,6 +323,7 @@
         "elysia-chlorotica",
         "calypte-anna",
         "apis-mellifera",
+        "astyanax-mexicanus",
         "ictidomys-tridecemlineatus",
         "halobacterium-salinarum",
         "methanothermobacter-thermautotrophicus",
@@ -332,7 +343,10 @@
         "thermotoga-maritima",
         "emiliania-huxleyi",
         "thalassiosira-pseudonana",
+        "aspergillus-oryzae",
         "trametes-versicolor",
+        "zea-mays",
+        "carnegiea-gigantea",
         "kalanchoe-fedtschenkoi"
       ],
       "species_otts": [
@@ -344,6 +358,7 @@
         388568,
         810756,
         461645,
+        701518,
         989655,
         33192,
         764080,
@@ -363,10 +378,13 @@
         1044370,
         695761,
         753596,
+        188996,
         581141,
+        605194,
+        897402,
         962781
       ],
-      "count": 29
+      "count": 33
     },
     {
       "id": "hypoxia_tolerance",
@@ -526,12 +544,15 @@
         "phyllobates-terribilis",
         "hirudo-medicinalis",
         "tetranychus-urticae",
+        "bombyx-mori",
+        "heliconius-melpomene",
         "bugula-neritina",
         "lineus-longissimus",
         "notospermus-geniculatus",
         "streptomyces-coelicolor",
         "bacillus-subtilis",
         "aspergillus-nidulans",
+        "aspergillus-oryzae",
         "penicillium-rubens",
         "xanthoria-parietina",
         "ophiocordyceps-unilateralis",
@@ -551,12 +572,15 @@
         451900,
         954042,
         106112,
+        440274,
+        896444,
         100737,
         283800,
         317572,
         102276,
         1084928,
         117339,
+        188996,
         1034308,
         1001387,
         739625,
@@ -571,7 +595,7 @@
         756728,
         160850
       ],
-      "count": 23
+      "count": 26
     },
     {
       "id": "sensory_extreme",
@@ -585,8 +609,14 @@
         "octopus-bimaculoides",
         "dionaea-muscipula",
         "limulus-polyphemus",
+        "astyanax-mexicanus",
+        "corvus-moneduloides",
+        "taeniopygia-guttata",
+        "vulpes-vulpes",
         "mus-musculus",
+        "rattus-norvegicus",
         "aurelia-aurita",
+        "sepia-officinalis",
         "aplysia-californica",
         "halobacterium-salinarum",
         "bacteroides-thetaiotaomicron",
@@ -608,8 +638,14 @@
         609510,
         14971,
         511973,
+        701518,
+        200022,
+        708327,
+        821964,
         542509,
+        271555,
         404481,
+        528817,
         51009,
         33192,
         41294,
@@ -624,7 +660,7 @@
         120245,
         422679
       ],
-      "count": 21
+      "count": 27
     },
     {
       "id": "appendage_innovation",
@@ -639,7 +675,9 @@
         "lingula-anatina",
         "gasterosteus-aculeatus",
         "ciona-intestinalis",
+        "corvus-moneduloides",
         "geospiza-fortis",
+        "anolis-carolinensis",
         "saccoglossus-kowalevskii",
         "mimosa-pudica"
       ],
@@ -651,11 +689,13 @@
         1027439,
         401066,
         744224,
+        200022,
         589951,
+        705356,
         570370,
         333195
       ],
-      "count": 10
+      "count": 12
     },
     {
       "id": "salinity_tolerance",
@@ -706,6 +746,7 @@
         "amphimedon-queenslandica",
         "streptococcus-thermophilus",
         "plasmodium-falciparum",
+        "candida-albicans",
         "linum-usitatissimum"
       ],
       "species_otts": [
@@ -729,9 +770,10 @@
         707499,
         175946,
         201128,
+        154960,
         1000262
       ],
-      "count": 21
+      "count": 22
     },
     {
       "id": "development_reproduction",
@@ -740,40 +782,66 @@
       "description_zh": "身体结构和组织如何形成，发育如何响应环境，以及有性生殖和交配如何进行",
       "species_slugs": [
         "platynereis-dumerilii",
+        "bombyx-mori",
+        "heliconius-melpomene",
+        "astyanax-mexicanus",
         "gasterosteus-aculeatus",
+        "taeniopygia-guttata",
         "geospiza-fortis",
+        "ovis-aries",
+        "vulpes-vulpes",
+        "macropus-eugenii",
         "mus-musculus",
+        "rattus-norvegicus",
+        "anolis-carolinensis",
+        "sepia-officinalis",
         "pristionchus-pacificus",
         "sycon-ciliatum",
         "priapulus-caudatus",
+        "candida-albicans",
         "saccharomyces-paradoxus",
         "neurospora-crassa",
         "coprinopsis-cinerea",
         "schizophyllum-commune",
         "porphyra-umbilicalis",
-        "mimulus-lewisii"
+        "zea-mays",
+        "mimulus-lewisii",
+        "linaria-vulgaris"
       ],
       "species_otts": [
         305770,
+        440274,
+        896444,
+        701518,
         401066,
+        708327,
         589951,
+        70819,
+        821964,
+        539171,
         542509,
+        271555,
+        705356,
+        528817,
         197875,
         684951,
         1033111,
+        154960,
         1019879,
         572462,
         737441,
         8357,
         726207,
-        1067216
+        605194,
+        1067216,
+        989669
       ],
-      "count": 13
+      "count": 26
     }
   ],
   "by_intake_type": {
-    "classic_solved": 150,
-    "emerging_model": 29,
+    "classic_solved": 165,
+    "emerging_model": 30,
     "understudied_experiment": 2
   },
   "generator": "build_species_atlas.py"
