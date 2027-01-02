@@ -49,6 +49,10 @@
         - [Termitidae](Animalia/Arthropoda/Insecta/Blattodea/Termitidae/)
           - [Macrotermes](Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/)
             - [Macrotermes natalensis](Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/Macrotermes_natalensis/README.md)
+      - [Coleoptera](Animalia/Arthropoda/Insecta/Coleoptera/)
+        - [Lampyridae](Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/)
+          - [Photinus](Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/)
+            - [Photinus pyralis](Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/Photinus_pyralis/README.md)
       - [Diptera](Animalia/Arthropoda/Insecta/Diptera/)
         - [Drosophilidae](Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/)
           - [Drosophila](Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/Drosophila/)
@@ -120,10 +124,18 @@
         - [Gasterosteidae](Animalia/Chordata/Actinopterygii/Gasterosteiformes/Gasterosteidae/)
           - [Gasterosteus](Animalia/Chordata/Actinopterygii/Gasterosteiformes/Gasterosteidae/Gasterosteus/)
             - [Gasterosteus aculeatus](Animalia/Chordata/Actinopterygii/Gasterosteiformes/Gasterosteidae/Gasterosteus/Gasterosteus_aculeatus/README.md)
+      - [Gymnotiformes](Animalia/Chordata/Actinopterygii/Gymnotiformes/)
+        - [Gymnotidae](Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/)
+          - [Electrophorus](Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/)
+            - [Electrophorus electricus](Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/Electrophorus_electricus/README.md)
       - [Lophiiformes](Animalia/Chordata/Actinopterygii/Lophiiformes/)
         - [Linophrynidae](Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/)
           - [Photocorynus](Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/)
             - [Photocorynus spiniceps](Animalia/Chordata/Actinopterygii/Lophiiformes/Linophrynidae/Photocorynus/Photocorynus_spiniceps/README.md)
+      - [Osteoglossiformes](Animalia/Chordata/Actinopterygii/Osteoglossiformes/)
+        - [Mormyridae](Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/)
+          - [Gnathonemus](Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/)
+            - [Gnathonemus petersii](Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/Gnathonemus_petersii/README.md)
       - [Perciformes](Animalia/Chordata/Actinopterygii/Perciformes/)
         - [Channichthyidae](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/)
           - [Chaenocephalus](Animalia/Chordata/Actinopterygii/Perciformes/Channichthyidae/Chaenocephalus/)
@@ -197,6 +209,10 @@
         - [Ginglymostomatidae](Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/)
           - [Ginglymostoma](Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/)
             - [Ginglymostoma cirratum](Animalia/Chordata/Elasmobranchii/Orectolobiformes/Ginglymostomatidae/Ginglymostoma/Ginglymostoma_cirratum/README.md)
+      - [Torpediniformes](Animalia/Chordata/Elasmobranchii/Torpediniformes/)
+        - [Torpedinidae](Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/)
+          - [Tetronarce](Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/)
+            - [Torpedo californica](Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/Torpedo_californica/README.md)
     - [Holocephali](Animalia/Chordata/Holocephali/)
       - [Chimaeriformes](Animalia/Chordata/Holocephali/Chimaeriformes/)
         - [Callorhinchidae](Animalia/Chordata/Holocephali/Chimaeriformes/Callorhinchidae/)
@@ -238,6 +254,10 @@
         - [Macropodidae](Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/)
           - [Macropus](Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/)
             - [Macropus eugenii](Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md)
+      - [Monotremata](Animalia/Chordata/Mammalia/Monotremata/)
+        - [Ornithorhynchidae](Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/)
+          - [Ornithorhynchus](Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/)
+            - [Ornithorhynchus anatinus](Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/Ornithorhynchus_anatinus/README.md)
       - [Proboscidea](Animalia/Chordata/Mammalia/Proboscidea/)
         - [Elephantidae](Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/)
           - [Loxodonta](Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/Loxodonta/)
@@ -285,6 +305,10 @@
         - [Edwardsiidae](Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/)
           - [Nematostella](Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/)
             - [Nematostella vectensis](Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/Nematostella_vectensis/README.md)
+      - [Scleractinia](Animalia/Cnidaria/Anthozoa/Scleractinia/)
+        - [Acroporidae](Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/)
+          - [Acropora](Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/)
+            - [Acropora millepora](Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/Acropora_millepora/README.md)
     - [Hydrozoa](Animalia/Cnidaria/Hydrozoa/)
       - [Anthoathecata](Animalia/Cnidaria/Hydrozoa/Anthoathecata/)
         - [Hydractiniidae](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/)
@@ -296,6 +320,10 @@
         - [Oceaniidae](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/)
           - [Turritopsis](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/)
             - [Turritopsis dohrnii](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Oceaniidae/Turritopsis/Turritopsis_dohrnii/README.md)
+      - [Leptothecata](Animalia/Cnidaria/Hydrozoa/Leptothecata/)
+        - [Aequoreidae](Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/)
+          - [Aequorea](Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/)
+            - [Aequorea victoria](Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/Aequorea_victoria/README.md)
     - [Scyphozoa](Animalia/Cnidaria/Scyphozoa/)
       - [Semaeostomeae](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/)
         - [Ulmaridae](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/)
@@ -369,6 +397,10 @@
         - [Planorbidae](Animalia/Mollusca/Gastropoda/Hygrophila/Planorbidae/)
           - [Biomphalaria](Animalia/Mollusca/Gastropoda/Hygrophila/Planorbidae/Biomphalaria/)
             - [Biomphalaria glabrata](Animalia/Mollusca/Gastropoda/Hygrophila/Planorbidae/Biomphalaria/Biomphalaria_glabrata/README.md)
+      - [Lepetellida](Animalia/Mollusca/Gastropoda/Lepetellida/)
+        - [Haliotidae](Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/)
+          - [Haliotis](Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/)
+            - [Haliotis rufescens](Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/Haliotis_rufescens/README.md)
       - [Littorinimorpha](Animalia/Mollusca/Gastropoda/Littorinimorpha/)
         - [Tateidae](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/)
           - [Potamopyrgus](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/)
@@ -427,6 +459,11 @@
         - [Niphatidae](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/)
           - [Amphimedon](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/)
             - [Amphimedon queenslandica](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md)
+    - [Hexactinellida](Animalia/Porifera/Hexactinellida/)
+      - [Lyssacinosida](Animalia/Porifera/Hexactinellida/Lyssacinosida/)
+        - [Euplectellidae](Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/)
+          - [Euplectella](Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/)
+            - [Euplectella aspergillum](Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/Euplectella_aspergillum/README.md)
   - [Priapulida](Animalia/Priapulida/)
     - [Priapulimorpha](Animalia/Priapulida/Priapulimorpha/)
       - [Priapulomorpha](Animalia/Priapulida/Priapulimorpha/Priapulomorpha/)
@@ -649,6 +686,11 @@
         - [Sarcocystidae](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/)
           - [Toxoplasma](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/)
             - [Toxoplasma gondii](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/Toxoplasma_gondii/README.md)
+    - [Dinophyceae](Chromista/Myzozoa/Dinophyceae/)
+      - [Gonyaulacales](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/)
+        - [Gonyaulacaceae](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/)
+          - [Lingulodinium](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/)
+            - [Lingulodinium polyedra](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md)
   - [Ochrophyta](Chromista/Ochrophyta/)
     - [Bacillariophyceae](Chromista/Ochrophyta/Bacillariophyceae/)
       - [Thalassiosirales](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/)
@@ -716,6 +758,9 @@
         - [Hydnangiaceae](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/)
           - [Laccaria](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/)
             - [Laccaria bicolor](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md)
+        - [Omphalotaceae](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/)
+          - [Neonothopanus](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/)
+            - [Neonothopanus nambi](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/Neonothopanus_nambi/README.md)
         - [Psathyrellaceae](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/)
           - [Coprinopsis](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/)
             - [Coprinopsis cinerea](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md)
@@ -920,6 +965,10 @@
           - [Pinus](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/)
             - [Pinus taeda](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md)
     - [Polypodiopsida](Plantae/Tracheophyta/Polypodiopsida/)
+      - [Equisetales](Plantae/Tracheophyta/Polypodiopsida/Equisetales/)
+        - [Equisetaceae](Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/)
+          - [Equisetum](Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/)
+            - [Equisetum hyemale](Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/Equisetum_hyemale/README.md)
       - [Ophioglossales](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/)
         - [Ophioglossaceae](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/)
           - [Ophioglossum](Plantae/Tracheophyta/Polypodiopsida/Ophioglossales/Ophioglossaceae/Ophioglossum/)
@@ -1031,6 +1080,7 @@
 | Strigamia maritima | *Strigamia maritima* | 274999 | 已解经典 (`classic_solved`) | `terrestrialization` | [阅读档案](Animalia/Arthropoda/Chilopoda/Geophilomorpha/Linotaeniidae/Strigamia/Strigamia_maritima/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=strigamia-maritima) |
 | Folsomia candida | *Folsomia candida* | 861693 | 已解经典 (`classic_solved`) | `terrestrialization`, `symbiosis` | [阅读档案](Animalia/Arthropoda/Collembola/Entomobryomorpha/Isotomidae/Folsomia/Folsomia_candida/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=folsomia-candida) |
 | 纳塔尔大白蚁 | *Macrotermes natalensis* | 50894 | 已解经典 (`classic_solved`) | `symbiosis`, `extreme_metabolism` | [阅读档案](Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/Macrotermes_natalensis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrotermes-natalensis) |
+| 北美萤火虫 | *Photinus pyralis* | 340581 | 已解经典 (`classic_solved`) | `sensory_extreme`, `secondary_metabolism` | [阅读档案](Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/Photinus_pyralis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=photinus-pyralis) |
 | 黑腹果蝇 | *Drosophila melanogaster* | 505714 | 已解经典 (`classic_solved`) | `appendage_innovation` | [阅读档案](Animalia/Arthropoda/Insecta/Diptera/Drosophilidae/Drosophila/Drosophila_melanogaster/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=drosophila-melanogaster) |
 | 烟粉虱 | *Bemisia tabaci* | 290577 | 已解经典 (`classic_solved`) | `secondary_metabolism`, `immune_innovation` | [阅读档案](Animalia/Arthropoda/Insecta/Hemiptera/Aleyrodidae/Bemisia/Bemisia_tabaci/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bemisia-tabaci) |
 | 南美切叶蚁 | *Atta cephalotes* | 709966 | 已解经典 (`classic_solved`) | `symbiosis`, `genome_reduction` | [阅读档案](Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Atta/Atta_cephalotes/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=atta-cephalotes) |
@@ -1046,6 +1096,8 @@
 | 黑鲫 | *Carassius carassius* | 1010092 | 已解经典 (`classic_solved`) | `hypoxia_tolerance`, `cardiovascular_extreme` | [阅读档案](Animalia/Chordata/Actinopterygii/Cypriniformes/Cyprinidae/Carassius/Carassius_carassius/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=carassius-carassius) |
 | 非洲鳉 | *Nothobranchius furzeri* | 513643 | 新兴模型 (`emerging_model`) | `longevity` | [阅读档案](Animalia/Chordata/Actinopterygii/Cyprinodontiformes/Nothobranchiidae/Nothobranchius/Nothobranchius_furzeri/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=nothobranchius-furzeri) |
 | 三刺鱼 | *Gasterosteus aculeatus* | 401066 | 已解经典 (`classic_solved`) | `appendage_innovation`, `salinity_tolerance`, `development_reproduction` | [阅读档案](Animalia/Chordata/Actinopterygii/Gasterosteiformes/Gasterosteidae/Gasterosteus/Gasterosteus_aculeatus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gasterosteus-aculeatus) |
+| 电鳗 | *Electrophorus electricus* | 216168 | 已解经典 (`classic_solved`) | `sensory_extreme`, `cardiovascular_extreme` | [阅读档案](Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/Electrophorus_electricus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=electrophorus-electricus) |
+| 彼氏长颌鱼（象鼻鱼） | *Gnathonemus petersii* | 115478 | 已解经典 (`classic_solved`) | `sensory_extreme`, `appendage_innovation` | [阅读档案](Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/Gnathonemus_petersii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=gnathonemus-petersii) |
 | 北美林蛙 | *Lithobates sylvaticus* | 4133610 | 已解经典 (`classic_solved`) | `cold_tolerance`, `hypoxia_tolerance`, `dormancy` | [阅读档案](Animalia/Chordata/Amphibia/Anura/Ranidae/Lithobates/Lithobates_sylvaticus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lithobates-sylvaticus) |
 | 墨西哥钝口螈 | *Ambystoma mexicanum* | 984726 | 已解经典 (`classic_solved`) | `regeneration`, `genome_expansion` | [阅读档案](Animalia/Chordata/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma_mexicanum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ambystoma-mexicanum) |
 | 玻璃海鞘 | *Ciona intestinalis* | 744224 | 已解经典 (`classic_solved`) | `appendage_innovation` | [阅读档案](Animalia/Chordata/Ascidiacea/Phlebobranchia/Cionidae/Ciona/Ciona_intestinalis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ciona-intestinalis) |
@@ -1055,11 +1107,13 @@
 | 欧亚鸲（欧洲知更鸟） | *Erithacus rubecula* | 507122 | 已解经典 (`classic_solved`) | `sensory_extreme`, `dormancy` | [阅读档案](Animalia/Chordata/Aves/Passeriformes/Muscicapidae/Erithacus/Erithacus_rubecula/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=erithacus-rubecula) |
 | 中地雀 | *Geospiza fortis* | 589951 | 已解经典 (`classic_solved`) | `appendage_innovation`, `development_reproduction` | [阅读档案](Animalia/Chordata/Aves/Passeriformes/Thraupidae/Geospiza/Geospiza_fortis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=geospiza-fortis) |
 | 西印度洋矛尾鱼 | *Latimeria chalumnae* | 773491 | 已解经典 (`classic_solved`) | `terrestrialization` | [阅读档案](Animalia/Chordata/Coelacanthi/Coelacanthiformes/Latimeriidae/Latimeria/Latimeria_chalumnae/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=latimeria-chalumnae) |
+| 加州电鳐 | *Torpedo californica* | 493412 | 已解经典 (`classic_solved`) | `sensory_extreme`, `development_reproduction` | [阅读档案](Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/Torpedo_californica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=torpedo-californica) |
 | 绵羊（多利羊体细胞核移植） | *Ovis aries* | 70819 | 已解经典 (`classic_solved`) | `development_reproduction`, `regeneration` | [阅读档案](Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ovis-aries) |
 | 赤狐（俄罗斯驯化银狐实验） | *Vulpes vulpes* | 821964 | 已解经典 (`classic_solved`) | `sensory_extreme`, `development_reproduction` | [阅读档案](Animalia/Chordata/Mammalia/Carnivora/Canidae/Vulpes/Vulpes_vulpes/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vulpes-vulpes) |
 | 北象海豹 | *Mirounga angustirostris* | 175268 | 已解经典 (`classic_solved`) | `cardiovascular_extreme`, `hypoxia_tolerance` | [阅读档案](Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=mirounga-angustirostris) |
 | 小长鼻蝠 | *Leptonycteris yerbabuenae* | 626271 | 已解经典 (`classic_solved`) | `extreme_metabolism`, `sensory_extreme` | [阅读档案](Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptonycteris-yerbabuenae) |
 | 尤金袋鼠（塔马尔小袋鼠） | *Macropus eugenii* | 539171 | 已解经典 (`classic_solved`) | `development_reproduction`, `dormancy` | [阅读档案](Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macropus-eugenii) |
+| 鸭嘴兽 | *Ornithorhynchus anatinus* | 962377 | 已解经典 (`classic_solved`) | `sensory_extreme`, `development_reproduction` | [阅读档案](Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/Ornithorhynchus_anatinus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ornithorhynchus-anatinus) |
 | 非洲象 | *Loxodonta africana* | 541936 | 已解经典 (`classic_solved`) | `cancer_resistance`, `longevity` | [阅读档案](Animalia/Chordata/Mammalia/Proboscidea/Elephantidae/Loxodonta/Loxodonta_africana/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=loxodonta-africana) |
 | 小家鼠 | *Mus musculus* | 542509 | 已解经典 (`classic_solved`) | `sensory_extreme`, `development_reproduction` | [阅读档案](Animalia/Chordata/Mammalia/Rodentia/Muridae/Mus/Mus_musculus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=mus-musculus) |
 | 褐家鼠（大鼠） | *Rattus norvegicus* | 271555 | 已解经典 (`classic_solved`) | `sensory_extreme`, `development_reproduction` | [阅读档案](Animalia/Chordata/Mammalia/Rodentia/Muridae/Rattus/Rattus_norvegicus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=rattus-norvegicus) |
@@ -1068,8 +1122,10 @@
 | 红海龟（赤蠵龟） | *Caretta caretta* | 392505 | 已解经典 (`classic_solved`) | `sensory_extreme`, `longevity` | [阅读档案](Animalia/Chordata/Reptilia/Testudines/Cheloniidae/Caretta/Caretta_caretta/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=caretta-caretta) |
 | 透明艾普塔海葵 | *Exaiptasia diaphana* | 135923 | 新兴模型 (`emerging_model`) | `symbiosis` | [阅读档案](Animalia/Cnidaria/Anthozoa/Actiniaria/Aiptasiidae/Exaiptasia/Exaiptasia_diaphana/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=exaiptasia-diaphana) |
 | 星状海葵 | *Nematostella vectensis* | 938118 | 已解经典 (`classic_solved`) | `regeneration` | [阅读档案](Animalia/Cnidaria/Anthozoa/Actiniaria/Edwardsiidae/Nematostella/Nematostella_vectensis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=nematostella-vectensis) |
+| 千孔鹿角珊瑚 | *Acropora millepora* | 718262 | 已解经典 (`classic_solved`) | `symbiosis`, `salinity_tolerance` | [阅读档案](Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/Acropora_millepora/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=acropora-millepora) |
 | 共生水螅 | *Hydractinia symbiolongicarpus* | 35793 | 新兴模型 (`emerging_model`) | `regeneration` | [阅读档案](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydractiniidae/Hydractinia/Hydractinia_symbiolongicarpus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hydractinia-symbiolongicarpus) |
 | 普通水螅 | *Hydra vulgaris* | 111442 | 已解经典 (`classic_solved`) | `regeneration`, `longevity` | [阅读档案](Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=hydra-vulgaris) |
+| 维多利亚多管发光水母 | *Aequorea victoria* | 1084491 | 已解经典 (`classic_solved`) | `sensory_extreme`, `secondary_metabolism` | [阅读档案](Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/Aequorea_victoria/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aequorea-victoria) |
 | 海月水母 | *Aurelia aurita* | 404481 | 已解经典 (`classic_solved`) | `sensory_extreme` | [阅读档案](Animalia/Cnidaria/Scyphozoa/Semaeostomeae/Ulmaridae/Aurelia/Aurelia_aurita/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aurelia-aurita) |
 | Beroe ovata | *Beroe ovata* | 622399 | 新兴模型 (`emerging_model`) | `genome_reduction` | [阅读档案](Animalia/Ctenophora/Nuda/Beroida/Beroidae/Beroe/Beroe_ovata/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=beroe-ovata) |
 | 淡海栉水母 | *Mnemiopsis leidyi* | 161877 | 已解经典 (`classic_solved`) | `regeneration` | [阅读档案](Animalia/Ctenophora/Tentaculata/Lobata/Bolinopsidae/Mnemiopsis/Mnemiopsis_leidyi/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=mnemiopsis-leidyi) |
@@ -1083,6 +1139,7 @@
 | 夏威夷短尾乌贼 | *Euprymna scolopes* | 528814 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Animalia/Mollusca/Cephalopoda/Sepiida/Sepiolidae/Euprymna/Euprymna_scolopes/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=euprymna-scolopes) |
 | 加州海兔 | *Aplysia californica* | 51009 | 已解经典 (`classic_solved`) | `sensory_extreme` | [阅读档案](Animalia/Mollusca/Gastropoda/Aplysiida/Aplysiidae/Aplysia/Aplysia_californica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=aplysia-californica) |
 | 光滑双脐螺 | *Biomphalaria glabrata* | 673791 | 已解经典 (`classic_solved`) | `immune_innovation`, `symbiosis` | [阅读档案](Animalia/Mollusca/Gastropoda/Hygrophila/Planorbidae/Biomphalaria/Biomphalaria_glabrata/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=biomphalaria-glabrata) |
+| 红鲍 | *Haliotis rufescens* | 820667 | 已解经典 (`classic_solved`) | `secondary_metabolism`, `development_reproduction` | [阅读档案](Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/Haliotis_rufescens/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=haliotis-rufescens) |
 | 新西兰泥蜗 | *Potamopyrgus antipodarum* | 1096310 | 新兴模型 (`emerging_model`) | `polyploidy` | [阅读档案](Animalia/Mollusca/Gastropoda/Littorinimorpha/Tateidae/Potamopyrgus/Potamopyrgus_antipodarum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=potamopyrgus-antipodarum) |
 | Pristionchus pacificus | *Pristionchus pacificus* | 197875 | 已解经典 (`classic_solved`) | `development_reproduction` | [阅读档案](Animalia/Nematoda/Chromadorea/Rhabditida/Diplogastridae/Pristionchus/Pristionchus_pacificus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pristionchus-pacificus) |
 | 秀丽隐杆线虫 | *Caenorhabditis elegans* | 395048 | 已解经典 (`classic_solved`) | `longevity` | [阅读档案](Animalia/Nematoda/Chromadorea/Rhabditida/Rhabditidae/Caenorhabditis/Caenorhabditis_elegans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=caenorhabditis-elegans) |
@@ -1094,6 +1151,7 @@
 | Macrostomum lignano | *Macrostomum lignano* | 735030 | 新兴模型 (`emerging_model`) | `regeneration` | [阅读档案](Animalia/Platyhelminthes/Turbellaria/Macrostomorpha/Macrostomidae/Macrostomum/Macrostomum_lignano/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrostomum-lignano) |
 | Sycon ciliatum | *Sycon ciliatum* | 684951 | 已解经典 (`classic_solved`) | `development_reproduction` | [阅读档案](Animalia/Porifera/Calcarea/Leucosolenida/Syconidae/Sycon/Sycon_ciliatum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=sycon-ciliatum) |
 | 昆士兰海绵 | *Amphimedon queenslandica* | 707499 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=amphimedon-queenslandica) |
+| 阿氏偕老同穴（维纳斯花篮玻璃海绵） | *Euplectella aspergillum* | 164229 | 已解经典 (`classic_solved`) | `appendage_innovation`, `cold_tolerance` | [阅读档案](Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/Euplectella_aspergillum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=euplectella-aspergillum) |
 | Priapulus caudatus | *Priapulus caudatus* | 1033111 | 已解经典 (`classic_solved`) | `development_reproduction` | [阅读档案](Animalia/Priapulida/Priapulimorpha/Priapulomorpha/Priapulidae/Priapulus/Priapulus_caudatus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=priapulus-caudatus) |
 | 游荡旋轮虫 | *Adineta vaga* | 681215 | 新兴模型 (`emerging_model`) | `desiccation_tolerance` | [阅读档案](Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=adineta-vaga) |
 | 褶皱臂尾轮虫 | *Brachionus plicatilis* | 471703 | 新兴模型 (`emerging_model`) | `dormancy`, `salinity_tolerance` | [阅读档案](Animalia/Rotifera/Eurotatoria/Ploima/Brachionidae/Brachionus/Brachionus_plicatilis/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=brachionus-plicatilis) |
@@ -1134,6 +1192,7 @@
 | 赫氏颗石藻 | *Emiliania huxleyi* | 695761 | 新兴模型 (`emerging_model`) | `extreme_metabolism` | [阅读档案](Chromista/Haptophyta/Prymnesiophyceae/Isochrysidales/Noelaerhabdaceae/Emiliania/Emiliania_huxleyi/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=emiliania-huxleyi) |
 | 恶性疟原虫 | *Plasmodium falciparum* | 201128 | 已解经典 (`classic_solved`) | `immune_innovation` | [阅读档案](Chromista/Myzozoa/Aconoidasida/Haemospororida/Plasmodiidae/Plasmodium/Plasmodium_falciparum/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=plasmodium-falciparum) |
 | 刚地弓形虫 | *Toxoplasma gondii* | 252145 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Chromista/Myzozoa/Conoidasida/Eucoccidiorida/Sarcocystidae/Toxoplasma/Toxoplasma_gondii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=toxoplasma-gondii) |
+| 多边舌甲藻 | *Lingulodinium polyedra* | 837665 | 已解经典 (`classic_solved`) | `sensory_extreme`, `dormancy` | [阅读档案](Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=lingulodinium-polyedra) |
 | 假微型海链藻 | *Thalassiosira pseudonana* | 753596 | 已解经典 (`classic_solved`) | `extreme_metabolism` | [阅读档案](Chromista/Ochrophyta/Bacillariophyceae/Thalassiosirales/Thalassiosiraceae/Thalassiosira/Thalassiosira_pseudonana/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=thalassiosira-pseudonana) |
 | 长囊水云 | *Ectocarpus siliculosus* | 878345 | 已解经典 (`classic_solved`) | `salinity_tolerance` | [阅读档案](Chromista/Ochrophyta/Phaeophyceae/Ectocarpales/Ectocarpaceae/Ectocarpus/Ectocarpus_siliculosus/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ectocarpus-siliculosus) |
 | 致病疫霉 | *Phytophthora infestans* | 775725 | 已解经典 (`classic_solved`) | `genome_expansion` | [阅读档案](Chromista/Oomycota/Peronosporea/Peronosporales/Peronosporaceae/Phytophthora/Phytophthora_infestans/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=phytophthora-infestans) |
@@ -1149,6 +1208,7 @@
 | Podospora anserina | *Podospora anserina* | 155361 | 已解经典 (`classic_solved`) | `longevity` | [阅读档案](Fungi/Ascomycota/Sordariomycetes/Sordariales/Podosporaceae/Podospora/Podospora_anserina/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=podospora-anserina) |
 | 粗糙脉孢菌 | *Neurospora crassa* | 572462 | 已解经典 (`classic_solved`) | `development_reproduction`, `sensory_extreme` | [阅读档案](Fungi/Ascomycota/Sordariomycetes/Sordariales/Sordariaceae/Neurospora/Neurospora_crassa/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=neurospora-crassa) |
 | 双色蜡蘑 | *Laccaria bicolor* | 985685 | 已解经典 (`classic_solved`) | `symbiosis` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=laccaria-bicolor) |
+| 发光毒伞菇（发光拟小菇） | *Neonothopanus nambi* | 489301 | 已解经典 (`classic_solved`) | `secondary_metabolism`, `sensory_extreme` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/Neonothopanus_nambi/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=neonothopanus-nambi) |
 | 灰色拟鬼伞 | *Coprinopsis cinerea* | 737441 | 已解经典 (`classic_solved`) | `development_reproduction` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Psathyrellaceae/Coprinopsis/Coprinopsis_cinerea/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=coprinopsis-cinerea) |
 | 裂褶菌 | *Schizophyllum commune* | 8357 | 已解经典 (`classic_solved`) | `development_reproduction` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Agaricales/Schizophyllaceae/Schizophyllum/Schizophyllum_commune/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=schizophyllum-commune) |
 | 云芝 | *Trametes versicolor* | 581141 | 已解经典 (`classic_solved`) | `extreme_metabolism`, `secondary_metabolism` | [阅读档案](Fungi/Basidiomycota/Agaricomycetes/Polyporales/Polyporaceae/Trametes/Trametes_versicolor/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=trametes-versicolor) |
@@ -1190,6 +1250,7 @@
 | 甘薯（红薯） | *Ipomoea batatas* | 1071040 | 已解经典 (`classic_solved`) | `polyploidy`, `development_reproduction` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Solanales/Convolvulaceae/Ipomoea/Ipomoea_batatas/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ipomoea-batatas) |
 | 葡萄 | *Vitis vinifera* | 756728 | 已解经典 (`classic_solved`) | `secondary_metabolism` | [阅读档案](Plantae/Tracheophyta/Magnoliopsida/Vitales/Vitaceae/Vitis/Vitis_vinifera/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=vitis-vinifera) |
 | 火炬松 | *Pinus taeda* | 1075736 | 已解经典 (`classic_solved`) | `genome_expansion` | [阅读档案](Plantae/Tracheophyta/Pinopsida/Pinales/Pinaceae/Pinus/Pinus_taeda/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pinus-taeda) |
+| 冬木贼（节节草） | *Equisetum hyemale* | 93161 | 已解经典 (`classic_solved`) | `terrestrialization`, `secondary_metabolism` | [阅读档案](Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/Equisetum_hyemale/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=equisetum-hyemale) |
 | 细叶满江红 | *Azolla filiculoides* | 58528 | 新兴模型 (`emerging_model`) | `symbiosis` | [阅读档案](Plantae/Tracheophyta/Polypodiopsida/Salviniales/Salviniaceae/Azolla/Azolla_filiculoides/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=azolla-filiculoides) |
 | Acanthamoeba castellanii | *Acanthamoeba castellanii* | 120245 | 已解经典 (`classic_solved`) | `dormancy`, `sensory_extreme` | [阅读档案](Protozoa/Amoebozoa/Lobosa/Amoebida/Acanthamoebidae/Acanthamoeba/Acanthamoeba_castellanii/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=acanthamoeba-castellanii) |
 | 溶组织内阿米巴 | *Entamoeba histolytica* | 120250 | 已解经典 (`classic_solved`) | `genome_reduction` | [阅读档案](Protozoa/Amoebozoa/Lobosa/Amoebida/Entamoebidae/Entamoeba/Entamoeba_histolytica/README.md) | [在生命树中打开 ↗](https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=entamoeba-histolytica) |

@@ -1,6 +1,6 @@
 {
   "schema_version": "question-index-1",
-  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 213 species across 25 questions.",
+  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 225 species across 28 questions.",
   "questions": [
     {
       "id": "eukaryote-organelles",
@@ -1379,6 +1379,11 @@
           "species_id": "danaus-plexippus",
           "contribution_zh": "揭示多代接力迁徙 4000 公里的昆虫如何用“触角生物钟”校正太阳罗盘，并在阴天启用蓝光依赖的磁倾角罗盘备份。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "lingulodinium-polyedra",
+          "contribution_zh": "海洋“蓝眼泪”赤潮的经典制造者，揭示了机械剪切力触发的闪光体（scintillon）质子门控发光与荧光素结合蛋白的昼夜节律翻译调控。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -1796,6 +1801,102 @@
           "status": "settled-for-this-case"
         }
       ]
+    },
+    {
+      "id": "bioluminescence",
+      "title_zh": "生物发光怎样在生命之树上数十次独立演化出冷光化学机器",
+      "open_problem_zh": "从海洋水母、萤火虫到发光蘑菇与甲藻，完全不同的荧光素-荧光素酶与光蛋白体系如何独立起源，并被用于求偶、伪装、捕食与警报。",
+      "species": [
+        {
+          "species_id": "euprymna-scolopes",
+          "contribution_zh": "夏威夷短尾鱿鱼通过发光器官收容费氏弧菌进行反照明伪装，是动物-细菌发光共生的经典模式。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "aequorea-victoria",
+          "contribution_zh": "绿色荧光蛋白（GFP）与钙敏发光蛋白水母素（aequorin）的原始来源，彻底改写了现代细胞与分子生物学活体成像。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "photinus-pyralis",
+          "contribution_zh": "萤火虫荧光素-荧光素酶（Luc1）ATP 依赖高效冷光反应的经典模式，参考基因组揭示了萤火虫与叩甲生物发光的平行起源。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "neonothopanus-nambi",
+          "contribution_zh": "首次完整破解真菌生物发光的“咖啡酸循环”四步酶通路（Luz/HispS/H3H/CPH），并成功将其转入烟草造出无需外加底物的自发光植物。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "lingulodinium-polyedra",
+          "contribution_zh": "海洋“蓝眼泪”赤潮的经典制造者，揭示了机械剪切力触发的闪光体（scintillon）质子门控发光与荧光素结合蛋白的昼夜节律翻译调控。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "electric-organs-electroreception",
+      "title_zh": "肌肉与感觉器官怎样被改造成放电器官与水下电场雷达",
+      "open_problem_zh": "多个鱼类支系如何趋同征用钠钾离子通道和骨骼肌发育程序造出强弱放电器官，动物又如何用皮肤电感受器在黑暗浑水中探测猎物与同伴。",
+      "species": [
+        {
+          "species_id": "electrophorus-electricus",
+          "contribution_zh": "能产生 600–860 伏高压电击的强电鱼旗舰模型，比较基因组证明全球 6 支独立起源的电鱼反复征用了同一套肌肉-离子通道调控工具箱。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "torpedo-californica",
+          "contribution_zh": "因放电器官极度富集胆碱能突触，成为人类历史上首次纯化、测序并解析烟碱型乙酰胆碱受体（nAChR）结构的神经生物学功勋物种。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "gnathonemus-petersii",
+          "contribution_zh": "非洲弱电鱼主动电定位与超大比例小脑（脑体比堪比人类）的神经计算模式，揭示动物如何用电场畸变在黑暗中精准“测距成像”。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ornithorhynchus-anatinus",
+          "contribution_zh": "哺乳动物中罕见的嘴喙被动电感受与机械感受双模态猎物定位模式，同时以十条性染色体和卵生泌乳基因组连接爬行类与兽类演化。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "biomineralization",
+      "title_zh": "生物体怎样在常温常压下用蛋白质模板精确建造贝壳、珊瑚、玻璃骨架与植硅体",
+      "open_problem_zh": "有机基质蛋白与离子转运网络如何控制碳酸钙与二氧化硅的晶型、纳米级取向和层级结构，造出远超人工陶瓷韧性的生物矿物材料。",
+      "species": [
+        {
+          "species_id": "magnetospirillum-gryphiswaldense",
+          "contribution_zh": "格氏趋磁螺菌在原核磁小体囊泡内精准矿化合成纳米磁铁矿（Fe3O4）晶体并组装成磁链。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "emiliania-huxleyi",
+          "contribution_zh": "颗石藻是海洋碳循环核心钙化浮游植物，在胞内精准铸造复杂碳酸钙颗石鳞片。",
+          "status": "partial"
+        },
+        {
+          "species_id": "haliotis-rufescens",
+          "contribution_zh": "贝壳珍珠层（nacre）生物矿化经典模型，首次证明可溶性贝壳基质蛋白能在常温常压下直接切换碳酸钙方解石与文石晶型并组装超韧“砖泥结构”。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "acropora-millepora",
+          "contribution_zh": "造礁石珊瑚钙化骨骼发育与全球变暖白化基因组学核心模式，揭示了虫黄藻共生、碳酸酐酶/酸性基质蛋白钙化及热耐受的多基因遗传基础。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "euplectella-aspergillum",
+          "contribution_zh": "深海低温二氧化硅生物矿化与七级仿生力学结构典范：用脆弱生物玻璃编织出超高抗屈曲晶格塔架，其锚定骨针还具备商用光纤级导光性能。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "equisetum-hyemale",
+          "contribution_zh": "陆生维管植物中生物硅化最极端的古老蕨类盟友，表皮密集沉积无定形二氧化硅植硅体，干重硅含量可达 10% 以上，兼具机械支撑与抗啃食防御。",
+          "status": "settled-for-this-case"
+        }
+      ]
     }
   ],
   "by_species": {
@@ -2067,7 +2168,8 @@
       "multicellularity"
     ],
     "emiliania-huxleyi": [
-      "sex-reproduction"
+      "sex-reproduction",
+      "biomineralization"
     ],
     "sulfolobus-acidocaldarius": [
       "dna-repair-extremes"
@@ -2097,7 +2199,8 @@
       "symbiosis"
     ],
     "euprymna-scolopes": [
-      "symbiosis"
+      "symbiosis",
+      "bioluminescence"
     ],
     "medicago-truncatula": [
       "symbiosis"
@@ -2533,7 +2636,8 @@
       "circadian-clocks"
     ],
     "magnetospirillum-gryphiswaldense": [
-      "magnetoreception-navigation"
+      "magnetoreception-navigation",
+      "biomineralization"
     ],
     "ophrys-sphegodes": [
       "pollination-coevolution",
@@ -2548,6 +2652,43 @@
     "leptonycteris-yerbabuenae": [
       "pollination-coevolution",
       "energy-metabolism"
+    ],
+    "aequorea-victoria": [
+      "bioluminescence"
+    ],
+    "photinus-pyralis": [
+      "bioluminescence"
+    ],
+    "neonothopanus-nambi": [
+      "bioluminescence"
+    ],
+    "lingulodinium-polyedra": [
+      "bioluminescence",
+      "circadian-clocks"
+    ],
+    "electrophorus-electricus": [
+      "electric-organs-electroreception"
+    ],
+    "torpedo-californica": [
+      "electric-organs-electroreception"
+    ],
+    "gnathonemus-petersii": [
+      "electric-organs-electroreception"
+    ],
+    "ornithorhynchus-anatinus": [
+      "electric-organs-electroreception"
+    ],
+    "haliotis-rufescens": [
+      "biomineralization"
+    ],
+    "acropora-millepora": [
+      "biomineralization"
+    ],
+    "euplectella-aspergillum": [
+      "biomineralization"
+    ],
+    "equisetum-hyemale": [
+      "biomineralization"
     ]
   }
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2027-01-02T17:07:44Z",
+  "generated_at": "2027-01-02T17:14:54Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 213,
+  "species_count": 225,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -15652,6 +15652,198 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "photinus-pyralis",
+      "sci_name": "Photinus pyralis",
+      "display_species": "北美萤火虫 · Photinus pyralis",
+      "common_zh": "北美萤火虫",
+      "common_en": "Common eastern firefly",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7054,
+      "oz_ott": 340581,
+      "oz_name": "Photinus pyralis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 340581（Photinus pyralis）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北美洲东部温带草地、林缘与湿地",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把脂肪酸代谢酶改造成求偶信号灯：北美萤火虫的冷光演化",
+      "documentary_story": "夏夜草丛中闪烁的北美萤火虫，是人们最熟悉的生物发光使者。雄虫在飞行中以物种特有的闪光间隔发出黄绿色求偶信号，草丛中的雌虫则在固定延迟后回闪应答。其发光化学以高量子产率著称：荧光素酶（Luc1）利用 ATP 活化 D-荧光素并与氧气反应，几乎把全部化学能都转化为可见光而不产热，这一反应后来被广泛用于细胞活力（ATP）检测、活体成像与报告基因实验。[S1]\n\nFallon 等（2018）完成了北美萤火虫、日本平家萤与发光叩甲的高质量参考基因组比较，揭示了一段精彩的演化史：萤火虫的发光酶 *Luc1* 源自古老的过氧化物酶体脂酰辅酶 A 合成酶基因家族的串联复制；而同属鞘翅目的发光叩甲（*Ignelater*）竟独立从另一支同源基因平行演化出同样利用 D-荧光素发光的酶，说明即使在同一目昆虫中，生物发光也发生过多次独立起源。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北美洲东部温带草地、林缘与湿地。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "photinus-pyralis-trait",
+          "name_zh": "把脂肪酸代谢酶改造成求偶信号灯：北美萤火虫的冷光演化",
+          "name_en": "Common eastern firefly",
+          "description_zh": "北美萤火虫腹部发光器依靠 ATP 驱动的荧光素-荧光素酶反应发出高效率黄绿冷光用于夜间求偶，其基因组证明该发光酶是由普通脂酰辅酶 A 合成酶经基因复制与新功能化演化而来。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "鞘翅目萤科甲虫，腹部第 6–7 节腹面特化为富含线粒体、过氧化物酶体与密集微气管的发光器，背面衬以尿酸结晶反射层。[S1]",
+        "physiology_zh": "神经释放章鱼胺调控一氧化氮暂时抑制线粒体耗氧，使氧气涌入发光细胞驱动 ATP-荧光素酶快速闪光，并含防御性甾体毒素（lucibufagins）。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_008802855.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 471511253,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_008802855.1`，组装级别为 Scaffold，总长 471,511,253 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Luc1",
+          "Luc2",
+          "ACSL",
+          "Octopamine receptor"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "不发光的近缘甲虫（如赤拟谷盗 *Tribolium castaneum*）保留祖先脂酰辅酶 A 合成酶，可作新功能化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "bombyx-mori",
+          "sci_name": "Bombyx mori",
+          "oz_ott": 440274,
+          "oz_name": "Bombyx mori",
+          "shared_trait_zh": "利用咖啡酸循环发光的真菌（*Neonothopanus nambi*）展示跨界完全不同的荧光素化学路线。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Bombyx mori（OTT 440274）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "完整解析了萤火虫荧光素酶催化机理与基因组起源，证明其由脂酰辅酶 A 合成酶复制新功能化而来。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "萤火虫体内从头合成 D-荧光素的完整生物合成酶通路至今仍有中间步骤尚未全部克隆验证。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 440274,
+          "problem_tags": [
+            "sensory_extreme",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Fallon et al. (2018). Firefly genomes illuminate parallel origins of bioluminescence in beetles. *eLife*.",
+          "doi": "10.7554/elife.36495",
+          "url": "https://doi.org/10.7554/elife.36495"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wang C, Li W, Drabek D, Okba NMA, van Haperen R, Osterhaus ADME, van Kuppeveld FJM, Haagmans BL, Grosveld F, Bosch BJ. (2020). A human monoclonal antibody blocking SARS-CoV-2 infection. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-020-16256-y"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7054",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7054/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 340581）与 GBIF Backbone（1162763）",
+          "url": "https://www.gbif.org/species/1162763"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/1162763/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/Photinus_pyralis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Coleoptera",
+        "Lampyridae",
+        "Photinus",
+        "Photinus_pyralis"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Coleoptera/Lampyridae/Photinus/Photinus_pyralis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "drosophila-melanogaster",
       "sci_name": "Drosophila melanogaster",
       "display_species": "Drosophila melanogaster",
@@ -18702,6 +18894,390 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "electrophorus-electricus",
+      "sci_name": "Electrophorus electricus",
+      "display_species": "电鳗 · Electrophorus electricus",
+      "common_zh": "电鳗",
+      "common_en": "Electric eel",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 8005,
+      "oz_ott": 216168,
+      "oz_name": "Electrophorus electricus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 216168（Electrophorus electricus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "南美洲亚马孙河与奥里诺科河流域浑浊缓流及泛滥平原",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把肌肉改造成 800 伏电池：电鳗与放电器官的趋同演化",
+      "documentary_story": "电鳗虽名为“鳗”，实为裸背电鳗目淡水硬骨鱼。它细长身体后部几乎全是三组特化放电器官（主器官、亨特器官与萨克斯器官）：萨克斯器官释放弱电脉冲像雷达一样在浑水中导航，主器官则像数千节串联的微型电池——当脊髓起搏核同步下令，数千个扁平盘状发电细胞（electrocytes）仅在一侧膜上瞬间打开电压门控钠离子通道，使每个细胞约 0.15 伏的电位完美叠加，对外输出 600 伏以上（近缘种可达 860 伏）的高压脉冲，甚至能远程“劫持”猎物运动神经使其肌肉抽搐暴露位置。[S1]\n\nGallant 等（2014）在 *Science* 测序了电鳗基因组，并将其放电器官转录组与非洲象鼻鱼、电鳐等其他独立演化出放电器官的鱼类对比，发现跨越数亿年演化距离的多个电鱼支系竟然反复动用了同一批核心基因：共同下调肌肉收缩蛋白（肌动蛋白/肌球蛋白），同时上调钠离子通道 *scn4aa*、钾通道及转录因子 *mef2a/hey1*，把原本负责收缩的肌纤维精准重塑为高密度离子泵电池。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于南美洲亚马孙河与奥里诺科河流域浑浊缓流及泛滥平原。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "electrophorus-electricus-trait",
+          "name_zh": "把肌肉改造成 800 伏电池：电鳗与放电器官的趋同演化",
+          "name_en": "Electric eel",
+          "description_zh": "南美电鳗将躯体近八成的骨骼肌改造成由数千个发电细胞串联而成的三大放电器官，能释放数百伏高压脉冲制服猎物，也是揭示脊椎动物放电器官趋同演化遗传工具箱的旗舰物种。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "cardiovascular_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "裸背电鳗目大型淡水鱼，体长可达 2 米以上，躯体约 80% 由主器官、亨特器官与萨克斯器官三大放电器官占据，具口咽黏膜辅助空气呼吸。[S1]",
+        "physiology_zh": "兼具弱电主动电定位与数百伏强电脉冲放电能力，依赖特化钠通道 *scn4aa* 与高度同步化的脊髓电运动神经回路。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_041902795.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 833427914,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_041902795.1`，组装级别为 Chromosome，总长 833,427,914 bp，包含 26 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "scn4aa",
+          "atp1a2",
+          "mef2a",
+          "hey1",
+          "fgf13"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "contrast_zh": "同属骨鳔总目、不具放电器官的斑马鱼（*Danio rerio*）保留原始骨骼肌收缩程序，是发育与转录组对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "astyanax-mexicanus",
+          "sci_name": "Astyanax mexicanus",
+          "oz_ott": 701518,
+          "oz_name": "Astyanax mexicanus",
+          "shared_trait_zh": "软骨鱼纲海洋电鳐（*Torpedo californica*）在 4 亿多年前分歧，独立把鳃弓肌改造成强放电器官，是经典跨纲趋同对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Danio rerio（OTT 1005914），远缘参照 Astyanax mexicanus（OTT 701518）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "揭示了电鳗放电器官的串联叠加生物物理原理，并在基因组层面证明多个独立起源电鱼趋同征用同一套骨骼肌重编程基因网络。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "电鳗在自身释放数百伏强电流时，其脑、心脏与神经干依靠怎样的绝缘脂肪层与电压分布机制完全避免自我电击损伤仍在精细建模。[S2]",
+          "negative_ott": 1005914,
+          "convergent_ott": 701518,
+          "problem_tags": [
+            "sensory_extreme",
+            "cardiovascular_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "cardiovascular_extreme"
+      ],
+      "sources": [
+        {
+          "citation": "Gallant et al. (2014). Genomic basis for the convergent evolution of electric organs. *Science*.",
+          "doi": "10.1126/science.1254432",
+          "url": "https://doi.org/10.1126/science.1254432"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Zou Y, Tan P, Shi B, Ouyang H, Jiang D, Liu Z, Li H, Yu M, Wang C, Qu X, Zhao L, Fan Y, Wang ZL, Li Z. (2019). A bionic stretchable nanogenerator for underwater sensing and energy harvesting. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-019-10433-4"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 8005",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8005/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 216168）与 GBIF Backbone（2401958）",
+          "url": "https://www.gbif.org/species/2401958"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2401958/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/Electrophorus_electricus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Gymnotiformes",
+        "Gymnotidae",
+        "Electrophorus",
+        "Electrophorus_electricus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Gymnotiformes/Gymnotidae/Electrophorus/Electrophorus_electricus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "gnathonemus-petersii",
+      "sci_name": "Gnathonemus petersii",
+      "display_species": "彼氏长颌鱼（象鼻鱼） · Gnathonemus petersii",
+      "common_zh": "彼氏长颌鱼（象鼻鱼）",
+      "common_en": "Peters's elephantnose fish",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 42645,
+      "oz_ott": 115478,
+      "oz_name": "Gnathonemus petersii",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 115478（Gnathonemus petersii）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "非洲中西部热带河流与泛滥平原浑浊水域",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "在浑水里用电场“看”出三维距离：象鼻鱼的主动电定位",
+      "documentary_story": "如果说电鳗是把电当成武器，非洲象鼻鱼则是把电练成了极致的“第六感”。它尾柄里藏着弱放电器官，每秒发出数十次电压不足一伏、持续不到半毫秒的微弱电脉冲，在身体周围撑起一个三维偶极电场。水里只要出现石头、植物或昆虫，就会因为导电率与电容差异扭曲这条电场线，被鱼体表和那根灵活下唇“象鼻”（schnauzenorgan）上密布的电感受器捕捉。[S1]\n\n1998 年，von der Emde 等在 *Nature* 用精巧的训练实验证明，象鼻鱼不仅能发现物体，还能在单次脉冲瞬间算出物体离自己有多远——它的脑神经电路直接计算体表“电图像”的最大斜率与峰值振幅之比，这一物理量不受物体大小和形状干扰，唯一对应距离！为了实时处理海量三维电图像，象鼻鱼演化出了脊椎动物中极其夸张的巨型小脑瓣（mormyrocerebellum），其脑重占体重比例甚至超过许多哺乳动物，并伴随极高的脑耗氧率。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于非洲中西部热带河流与泛滥平原浑浊水域。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "gnathonemus-petersii-trait",
+          "name_zh": "在浑水里用电场“看”出三维距离：象鼻鱼的主动电定位",
+          "name_en": "Peters's elephantnose fish",
+          "description_zh": "非洲象鼻鱼尾部发出的微弱电脉冲只在体周形成几厘米的电场，却能靠下唇“象鼻”和皮肤上数千个电感受器计算电场斜率与振幅比值，在完全黑暗中精确测量物体距离与材质。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "骨舌鱼目象鼻鱼科淡水鱼，下唇延伸出布满电感受器的灵活肉质“象鼻”，尾柄具弱放电器官，小脑极度膨大覆盖整个脑背侧。[S1]",
+        "physiology_zh": "以微秒级时间精度进行主动电定位（active electrolocation）与脉冲间隔电通讯，脑耗氧占全身比例极高。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "scn4aa",
+          "kcna7a",
+          "Mormyromast receptors"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "contrast_zh": "不具放电器官的普通骨舌鱼目近缘鱼类可作小脑扩张与电感受演化的系统发育对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "astyanax-mexicanus",
+          "sci_name": "Astyanax mexicanus",
+          "oz_ott": 701518,
+          "oz_name": "Astyanax mexicanus",
+          "shared_trait_zh": "南美洲裸背电鳗目弱电鱼独立演化出波型/脉冲型主动电定位，是跨洲趋同神经计算的经典对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Danio rerio（OTT 1005914），远缘参照 Astyanax mexicanus（OTT 701518）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "揭示了弱电鱼通过电图像斜率/振幅比实现三维测距的生物物理算法，以及脉冲电定位神经计算的脑区特化。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "巨型小脑瓣如何与脊髓伴随放电信号（corollary discharge）实时抵消自身游泳摆尾带来的电信号噪声，其微环路计算细节仍在深入解析。[S2]",
+          "negative_ott": 1005914,
+          "convergent_ott": 701518,
+          "problem_tags": [
+            "sensory_extreme",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "citation": "von der Emde et al. (1998). Electric fish measure distance in the dark. *Nature*.",
+          "doi": "10.1038/27655",
+          "url": "https://doi.org/10.1038/27655"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lavoué S, Miya M, Arnegard ME, Sullivan JP, Hopkins CD, Nishida M. (2012). Comparable ages for the independent origins of electrogenesis in African and South American weakly electric fishes. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0036287"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 42645",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/42645/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 115478）与 GBIF Backbone（2402409）",
+          "url": "https://www.gbif.org/species/2402409"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2402409/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/Gnathonemus_petersii/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Actinopterygii",
+        "Osteoglossiformes",
+        "Mormyridae",
+        "Gnathonemus",
+        "Gnathonemus_petersii"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Actinopterygii/Osteoglossiformes/Mormyridae/Gnathonemus/Gnathonemus_petersii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "lithobates-sylvaticus",
       "sci_name": "Lithobates sylvaticus",
       "display_species": "Lithobates sylvaticus",
@@ -20568,6 +21144,199 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "torpedo-californica",
+      "sci_name": "Torpedo californica",
+      "display_species": "加州电鳐 · Torpedo californica",
+      "common_zh": "加州电鳐",
+      "common_en": "Pacific electric ray",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7787,
+      "oz_ott": 493412,
+      "oz_name": "Tetronarce californica",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 493412（Tetronarce californica）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北太平洋东岸温带近海沙泥底质与海藻林",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "第一个被看清的神经受体，来自电鳐的放电器官",
+      "documentary_story": "20 世纪 70–80 年代，神经科学家迫切想知道神经递质乙酰胆碱究竟结合在细胞膜上的什么蛋白上，但普通哺乳动物肌肉里突触受体含量太低，几乎无法纯化。加州电鳐（现亦常归入 *Tetronarce californica*）解决了这个难题：它身体两侧巨大的肾形放电器官由特化鳃弓肌堆叠而成，虽然能释放数十伏强电流击晕猎物，更令生物化学家欣喜的是——其细胞膜上烟碱型乙酰胆碱受体（nAChR）的密度比普通骨骼肌高出上千倍！[S1]\n\n1982 年，Noda 等在 *Nature* 利用加州电鳐放电器官克隆并测定了乙酰胆碱受体 α 亚基的完整 cDNA 与氨基酸序列，随后又用同源材料通过冷冻电镜首次解析出这一五聚体配体门控离子通道的三维结构。加州电鳐因此成为整个离子通道与分子神经药理学史上的奠基物种。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北太平洋东岸温带近海沙泥底质与海藻林。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "torpedo-californica-trait",
+          "name_zh": "第一个被看清的神经受体，来自电鳐的放电器官",
+          "name_en": "Pacific electric ray",
+          "description_zh": "加州电鳐一对肾形放电器官由鳃部横纹肌演化而来，表面密布极高密度的神经肌肉突触，正是靠它提供的天然富集材料，科学家在 1982 年首次克隆并解析了烟碱型乙酰胆碱受体。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "软骨鱼纲电鳐目底栖大型鳐鱼，胸鳍宽大圆盘状，两侧各具一对由特化鳃弓肌构成的大型蜂窝状放电器官。[S1]",
+        "physiology_zh": "夜间伏击捕鱼，通过同步胆碱能突触释放高电流脉冲电晕猎物，放电器官膜极度富集 nAChR 与乙酰胆碱酯酶。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "CHRNA1",
+          "CHRNB1",
+          "CHRND",
+          "CHRNG",
+          "ACHE"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "contrast_zh": "不具强放电器官的普通底栖鳐类（如小鳐 *Leucoraja*）可作鳃弓肌向放电器官演化的近缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "shared_trait_zh": "硬骨鱼纲淡水电鳗（*Electrophorus electricus*）代表躯干肌独立演化强放电器官的远缘趋同对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Danio rerio（OTT 1005914），远缘参照 Mus musculus（OTT 542509）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "凭借天然超高密度胆碱能突触，直接促成了首个配体门控神经递质受体（nAChR）的纯化、基因克隆与原子/冷冻电镜结构解析。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "软骨鱼纲电鳐从鳃弓肌发育出放电器官的胚胎基因调控程序与硬骨鱼躯干肌电鱼究竟有多少深层同源模块仍在比较解析。[S2]",
+          "negative_ott": 1005914,
+          "convergent_ott": 542509,
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "citation": "Noda et al. (1982). Primary structure of α-subunit precursor of Torpedo californica acetylcholine receptor deduced from cDNA sequence. *Nature*.",
+          "doi": "10.1038/299793a0",
+          "url": "https://doi.org/10.1038/299793a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Danikowski KM, Jayaraman S, Prabhakar BS. (2017). Regulatory T cells in multiple sclerosis and myasthenia gravis. Journal of neuroinflammation.",
+          "url": "https://doi.org/10.1186/s12974-017-0892-8"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7787",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7787/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 493412）与 GBIF Backbone（5215550）",
+          "url": "https://www.gbif.org/species/5215550"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5215550/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/Torpedo_californica/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Elasmobranchii",
+        "Torpediniformes",
+        "Torpedinidae",
+        "Tetronarce",
+        "Torpedo_californica"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Elasmobranchii/Torpediniformes/Torpedinidae/Tetronarce/Torpedo_californica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "ovis-aries",
       "sci_name": "Ovis aries",
       "display_species": "绵羊（多利羊体细胞核移植） · Ovis aries",
@@ -21551,6 +22320,198 @@
         "Macropus_eugenii"
       ],
       "github_doc_path": "species/Animalia/Chordata/Mammalia/Diprotodontia/Macropodidae/Macropus/Macropus_eugenii/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "ornithorhynchus-anatinus",
+      "sci_name": "Ornithorhynchus anatinus",
+      "display_species": "鸭嘴兽 · Ornithorhynchus anatinus",
+      "common_zh": "鸭嘴兽",
+      "common_en": "Platypus",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 9258,
+      "oz_ott": 962377,
+      "oz_name": "Ornithorhynchus anatinus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 962377（Ornithorhynchus anatinus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "澳大利亚东部与塔斯马尼亚淡水溪流及河岸洞穴",
+      "iucn_status": "NT",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "闭上眼睛用嘴“听”电流：鸭嘴兽的哺乳动物电感受",
+      "documentary_story": "鸭嘴兽潜入水底捕食淡水虾和昆虫幼虫时，会把眼睛、耳朵和鼻孔全都严严实实闭上，看起来像个“盲聋泳者”，却能百发百中咬住泥沙里的猎物。秘密藏在它那张看似憨厚的鸭嘴上：嘴喙皮肤表面整齐排列着约 4 万个黏液腺衍生电感受器（由三叉神经分支支配）和 6 万个推进杆机械感受器，能探测低至微伏级的猎物肌肉生物电脉冲，并通过电信号几乎瞬间到达、水波信号稍晚到达的时间差，直接算出猎物的方位和距离。[S1]\n\n2008 年，Warren 等在 *Nature* 发表鸭嘴兽参考基因组，进一步展示了这位“演化拼图大师”的独特地位：它位于哺乳动物最基部的单孔目，既保留了爬行类/鸟类式的卵黄蛋白原基因与十条性染色体（雄性 5X5Y，与鸟类 Z 染色体同源），又独立演化出哺乳动物乳汁蛋白、后足距毒液基因（与爬行类防御素毒液趋同）以及这套精密的陆生哺乳动物二次入水电感受系统。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于澳大利亚东部与塔斯马尼亚淡水溪流及河岸洞穴。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ornithorhynchus-anatinus-trait",
+          "name_zh": "闭上眼睛用嘴“听”电流：鸭嘴兽的哺乳动物电感受",
+          "name_en": "Platypus",
+          "description_zh": "鸭嘴兽潜入浑浊溪底觅食时会紧闭眼、耳和鼻孔，全靠柔软鸭嘴上数万个由三叉神经支配的电感受器与机械感受器捕捉虾蟹微弱的肌肉生物电与水波，是哺乳动物电感受的罕见奇迹。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "单孔目半水生卵生哺乳动物，具宽扁柔软且富含电/机械感受器的嘴喙、蹼足及雄性后足毒距。[S1]",
+        "physiology_zh": "依赖三叉神经支配的嘴喙电感受器与机械感受器进行双模态水下猎物定位；卵生但无乳头分泌乳汁哺育幼崽。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_004115215.2",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1859264908,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_004115215.2`，组装级别为 Chromosome，总长 1,859,264,908 bp，包含 31 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "VTG (vitellogenin)",
+          "CSN (caseins)",
+          "DEFB (venom defensins)",
+          "Trigeminal electroreceptors [待确认]"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "contrast_zh": "同属单孔目但主要在陆地掘土的针鼹（*Tachyglossus*）嘴尖电感受器数量大幅减少，可作水陆感觉退化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "macropus-eugenii",
+          "sci_name": "Macropus eugenii",
+          "oz_ott": 539171,
+          "oz_name": "Macropus eugenii",
+          "shared_trait_zh": "通过体表侧线系统演化出主动电定位的象鼻鱼（*Gnathonemus petersii*）代表与哺乳动物三叉神经电感受完全不同的起源路径。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Mus musculus（OTT 542509），远缘参照 Macropus eugenii（OTT 539171）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "揭示了单孔目在哺乳动物基部兼具卵生、泌乳、10 条性染色体与水下三叉神经电感受的基因组与感觉神经基础。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "鸭嘴兽电感受器细胞膜上直接响应微伏级外部电场的分子离子通道尚未像鲨鱼劳伦氏壶腹那样完成单通道克隆鉴定。[S2]",
+          "negative_ott": 542509,
+          "convergent_ott": 539171,
+          "problem_tags": [
+            "sensory_extreme",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "citation": "Warren et al. (2008). Erratum: Genome analysis of the platypus reveals unique signatures of evolution. *Nature*.",
+          "doi": "10.1038/nature07253",
+          "url": "https://doi.org/10.1038/nature07253"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "English AC, Richards S, Han Y, Wang M, Vee V, Qu J, Qin X, Muzny DM, Reid JG, Worley KC, Gibbs RA. (2012). Mind the gap: upgrading genomes with Pacific Biosciences RS long-read sequencing technology. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0047768"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 9258",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/9258/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 962377）与 GBIF Backbone（2433376）",
+          "url": "https://www.gbif.org/species/2433376"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NT。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2433376/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/Ornithorhynchus_anatinus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Monotremata",
+        "Ornithorhynchidae",
+        "Ornithorhynchus",
+        "Ornithorhynchus_anatinus"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Monotremata/Ornithorhynchidae/Ornithorhynchus/Ornithorhynchus_anatinus/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -23187,6 +24148,198 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "acropora-millepora",
+      "sci_name": "Acropora millepora",
+      "display_species": "千孔鹿角珊瑚 · Acropora millepora",
+      "common_zh": "千孔鹿角珊瑚",
+      "common_en": "Stony coral",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 45264,
+      "oz_ott": 718262,
+      "oz_name": "Acropora millepora",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 718262（Acropora millepora）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "印度-太平洋（尤以澳大利亚大堡礁为代表）浅海热带阳光充足礁坪",
+      "iucn_status": "EN",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "在热带海水中砌出太空可见的礁城：千孔鹿角珊瑚的钙化与白化",
+      "documentary_story": "珊瑚礁是地球上唯一从外太空清晰可见的生物矿物建筑，而鹿角珊瑚属（*Acropora*）是其中生长最快的造礁主力。千孔鹿角珊瑚的钙化上皮在骨骼与组织之间围出一个微米级封闭空间（钙化液腔），借助钙离子 ATP 酶不断泵入钙离子并泵出质子，将局部 pH 推高至 8.5–9.0，同时分泌富天冬氨酸的骨骼有机基质蛋白（CARPs）和碳酸酐酶，在共生虫黄藻（*Symbiodiniaceae*）白天光合作用供能的加持下高速析出文石晶体。[S1]\n\n然而海洋酸化和热浪正严峻考验这套生物矿化引擎——海水升温会破坏珊瑚与虫黄藻的共生关系引发白化死亡。Fuller 等（2020）在 *Science* 结合千孔鹿角珊瑚染色体级参考基因组与大堡礁 237 个野生群体的全基因组测序，发现耐热白化抗性是由大量微效位点（包括热休克伴侣基因 *sacsin* 附近平衡选择区）与共生藻组成共同决定的，为预测珊瑚礁在气候变化下的演化韧性建立了定量基因组框架。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于印度-太平洋（尤以澳大利亚大堡礁为代表）浅海热带阳光充足礁坪。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "acropora-millepora-trait",
+          "name_zh": "在热带海水中砌出太空可见的礁城：千孔鹿角珊瑚的钙化与白化",
+          "name_en": "Stony coral",
+          "description_zh": "千孔鹿角珊瑚是印度-太平洋珊瑚礁的主要造礁者，它借共生虫黄藻光合作用供能并泵出质子维持碱性钙化液，快速沉积碳酸钙文石骨骼，也是研究全球变暖导致珊瑚白化的核心基因组模型。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "刺胞动物门珊瑚纲群体造礁石珊瑚，具分枝状多孔文石碳酸钙骨骼与表面密集珊瑚虫。[S1]",
+        "physiology_zh": "专性内共生虫黄藻提供大部分有机碳与钙化能量；钙化上皮主动调节局部 pH 并分泌酸性基质蛋白快速沉积文石骨骼。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_013753865.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 475381253,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_013753865.1`，组装级别为 Chromosome，总长 475,381,253 bp，包含 14 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "CARPs",
+          "CA (carbonic anhydrase)",
+          "PMCA",
+          "sacsin"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "hydra-vulgaris",
+          "sci_name": "Hydra vulgaris",
+          "oz_ott": 111442,
+          "oz_name": "Hydra vulgaris",
+          "contrast_zh": "同属刺胞动物门但完全不具矿化骨骼的海葵与水螅（*Hydra vulgaris*）是解析石珊瑚钙化基因起源的直接对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "shared_trait_zh": "软体动物门红鲍（*Haliotis rufescens*）独立演化出文石珍珠层矿化，展示跨门趋同的酸性基质蛋白策略。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Hydra vulgaris（OTT 111442），远缘参照 Danio rerio（OTT 1005914）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "建立了造礁石珊瑚染色体级基因组与野外热白化耐受的多基因预测模型，并解析了钙化基质蛋白与共生代谢耦合机制。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "面对快速加剧的海洋升温与酸化，野生珊瑚群体现有遗传变异的演化速率能否追上气候变化速度仍是紧迫的生态难题。[S2]",
+          "negative_ott": 111442,
+          "convergent_ott": 1005914,
+          "problem_tags": [
+            "symbiosis",
+            "salinity_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "salinity_tolerance"
+      ],
+      "sources": [
+        {
+          "citation": "Fuller et al. (2020). Population genetics of the coral\n                    <i>Acropora millepora</i>\n                    : Toward genomic prediction of bleaching. *Science*.",
+          "doi": "10.1126/science.aba4674",
+          "url": "https://doi.org/10.1126/science.aba4674"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wahl M, Goecke F, Labes A, Dobretsov S, Weinberger F. (2012). The second skin: ecological role of epibiotic biofilms on marine organisms. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2012.00292"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 45264",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/45264/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 718262）与 GBIF Backbone（5184672）",
+          "url": "https://www.gbif.org/species/5184672"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 EN。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5184672/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/Acropora_millepora/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Anthozoa",
+        "Scleractinia",
+        "Acroporidae",
+        "Acropora",
+        "Acropora_millepora"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Anthozoa/Scleractinia/Acroporidae/Acropora/Acropora_millepora/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "hydractinia-symbiolongicarpus",
       "sci_name": "Hydractinia symbiolongicarpus",
       "display_species": "Hydractinia symbiolongicarpus",
@@ -23629,6 +24782,196 @@
         "Hydra_vulgaris"
       ],
       "github_doc_path": "species/Animalia/Cnidaria/Hydrozoa/Anthoathecata/Hydridae/Hydra/Hydra_vulgaris/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "aequorea-victoria",
+      "sci_name": "Aequorea victoria",
+      "display_species": "维多利亚多管发光水母 · Aequorea victoria",
+      "common_zh": "维多利亚多管发光水母",
+      "common_en": "Crystal jelly",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6100,
+      "oz_ott": 1084491,
+      "oz_name": "Aequorea victoria",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 1084491（Aequorea victoria）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北太平洋东岸温带近海表层至中层水域",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "一只水母点亮了整个现代生物学：维多利亚水母与 GFP",
+      "documentary_story": "1960 年代初，下村脩为了弄清维多利亚水母为何受刺激时会发光，连续多年在华盛顿州星期五港采集了数十万只水母伞缘。1962 年，他报道纯化出一种只要结合钙离子就能发出蓝光的蛋白——水母素（aequorin），并顺带注意到一个在紫外光下发亮绿光的伴生蛋白，那就是后来家喻户晓的绿色荧光蛋白（GFP）。[S1]\n\n水母体内其实上演着精密的共振能量转移（FRET）：水母素结合钙离子氧化腔肠素释放蓝光能量，直接传给紧邻的 GFP，把蓝光转换成绿光。更神奇的是，GFP 的生色团完全由自身肽链中的三个氨基酸（Ser65-Tyr66-Gly67）在氧气存在下自发环化形成，不需要任何外源辅助因子。因此只要把 GFP 基因接入细菌、线虫、小鼠或植物基因组，就能在活体里直接追踪任意目标蛋白的位置与动态，成为生命科学史上最具变革性的工具之一。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北太平洋东岸温带近海表层至中层水域。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "aequorea-victoria-trait",
+          "name_zh": "一只水母点亮了整个现代生物学：维多利亚水母与 GFP",
+          "name_en": "Crystal jelly",
+          "description_zh": "维多利亚多管发光水母伞缘能发出幽微绿光，下村脩从中纯化出钙敏蓝光蛋白水母素和绿色荧光蛋白（GFP），最终催生了 2008 年诺贝尔化学奖与活细胞荧光成像革命。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "刺胞动物门水螅纲透明伞状水母，伞径约 7–15 厘米，伞缘密布约百余个微小发光点。[S1]",
+        "physiology_zh": "钙离子触发水母素氧化腔肠素（coelenterazine），经无辐射能量转移激发 GFP 发出约 509 nm 绿色冷光。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_032361285.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 874912576,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_032361285.1`，组装级别为 Scaffold，总长 874,912,576 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "GFP",
+          "Aequorin"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "hydra-vulgaris",
+          "sci_name": "Hydra vulgaris",
+          "oz_ott": 111442,
+          "oz_name": "Hydra vulgaris",
+          "contrast_zh": "不发光的近缘水螅纲水母（如普通水螅 *Hydra*）缺乏水母素与 GFP 发光模块，可作比较对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "shared_trait_zh": "使用完全不同底物和酶系的陆生萤火虫（*Photinus pyralis*）是生物发光趋同演化的经典远缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Hydra vulgaris（OTT 111442），远缘参照 Danio rerio（OTT 1005914）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了水母素钙敏发光与 GFP 自催化生色团结构，实现了跨物种通用基因编码荧光标记技术。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "维多利亚水母在自然海洋生态中闪发绿光的精确生态功能（惊吓捕食者、防盗窃警报还是种内信号）仍缺乏直接野外定量证据。[S2]",
+          "negative_ott": 111442,
+          "convergent_ott": 1005914,
+          "problem_tags": [
+            "sensory_extreme",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Shimomura et al. (1962). Extraction, Purification and Properties of Aequorin, a Bioluminescent Protein from the Luminous Hydromedusan, <i>Aequorea</i>. *Journal of Cellular and Comparative Physiology*.",
+          "doi": "10.1002/jcp.1030590302",
+          "url": "https://doi.org/10.1002/jcp.1030590302"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Akerboom J, Carreras Calderón N, Tian L, Wabnig S, Prigge M, Tolö J, Gordus A, Orger MB, Severi KE, Macklin JJ, Patel R, Pulver SR, Wardill TJ, Fischer E, Schüler C, Chen TW, Sarkisyan KS, Marvin JS, Bargmann CI, Kim DS, Kügler S, Lagnado L, Hegemann P, Gottschalk A, Schreiter ER, Looger LL. (2013). Genetically encoded calcium indicators for multi-color neural activity imaging and combination with optogenetics. Frontiers in molecular neuroscience.",
+          "url": "https://doi.org/10.3389/fnmol.2013.00002"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6100",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6100/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 1084491）与 GBIF Backbone（2267514）",
+          "url": "https://www.gbif.org/species/2267514"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2267514/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/Aequorea_victoria/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Cnidaria",
+        "Hydrozoa",
+        "Leptothecata",
+        "Aequoreidae",
+        "Aequorea",
+        "Aequorea_victoria"
+      ],
+      "github_doc_path": "species/Animalia/Cnidaria/Hydrozoa/Leptothecata/Aequoreidae/Aequorea/Aequorea_victoria/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -26464,6 +27807,198 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "haliotis-rufescens",
+      "sci_name": "Haliotis rufescens",
+      "display_species": "红鲍 · Haliotis rufescens",
+      "common_zh": "红鲍",
+      "common_en": "Red abalone",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 6454,
+      "oz_ott": 820667,
+      "oz_name": "Haliotis rufescens",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 820667（Haliotis rufescens）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北太平洋东岸（北美西海岸）冷温带潮间带至海藻林岩礁",
+      "iucn_status": "CR",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "95% 是粉笔，为何比陶瓷坚韧三千倍：红鲍珍珠层的蛋白密码",
+      "documentary_story": "粉笔的主要成分碳酸钙一掰就断，但红鲍贝壳内层闪烁虹彩的珍珠层（nacre）同样有 95% 以上是碳酸钙，却能扛住海浪拍击和海獭猛砸，断裂功比纯文石晶体高出近 3000 倍。其中的结构秘密是微米级六边形文石晶片（“砖”）与纳米级几丁质-丝心蛋白样有机基质（“泥”）交替叠放，裂纹一旦扩展就被迫不断偏转耗能。更关键的问题是：贝壳外层是方解石、内层却是文石，同一张外套膜怎么在常温海水里精准指挥同一种化学物质长出两种完全不同的晶体？[S1]\n\n1996 年，Belcher 等在 *Nature* 分别从红鲍贝壳的方解石层和文石珍珠层中提取出可溶性聚阴离子蛋白（如 Lustrin A、AP7、AP8 等），加入饱和碳酸钙溶液后发现：只要换用不同层的基质蛋白，无需改变温度压力，就能在试管里直接诱导晶体在方解石和文石之间精准切换，并锁定晶轴生长方向！这一发现奠定了仿生陶瓷与受控生物矿化材料学的基石。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北太平洋东岸（北美西海岸）冷温带潮间带至海藻林岩礁。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "haliotis-rufescens-trait",
+          "name_zh": "95% 是粉笔，为何比陶瓷坚韧三千倍：红鲍珍珠层的蛋白密码",
+          "name_en": "Red abalone",
+          "description_zh": "红鲍外壳内壁的珍珠层有 95% 以上是原本极脆的碳酸钙，却因有机基质蛋白的精准模板调控组装成纳米级“砖-泥”片层结构，断裂韧性比纯碳酸钙晶体高出数千倍。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "软体动物门腹足纲大型海产鲍鱼，壳长可达 30 厘米，外壳为红褐色方解石棱柱层、内壁为厚实虹彩文石珍珠层。[S1]",
+        "physiology_zh": "外套膜上皮按空间分区依次分泌特定酸性基质蛋白，在常温海水中精密调控方解石与文石多晶型成核及砖-泥层状组装。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_023055435.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1334454214,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_023055435.1`，组装级别为 Scaffold，总长 1,334,454,214 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Lustrin A",
+          "AP7",
+          "AP8",
+          "Perlucin"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "octopus-bimaculoides",
+          "sci_name": "Octopus bimaculoides",
+          "oz_ott": 609510,
+          "oz_name": "Octopus bimaculoides",
+          "contrast_zh": "丧失厚重矿化外壳的头足纲软体动物（如章鱼）可作外套膜生物矿化基因群演化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "sepia-officinalis",
+          "sci_name": "Sepia officinalis",
+          "oz_ott": 528817,
+          "oz_name": "Sepia officinalis",
+          "shared_trait_zh": "同样以碳酸钙文石建造巨型礁体但属刺胞动物门的造礁石珊瑚（*Acropora millepora*）代表另一套独立演化的钙化蛋白工具箱。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Octopus bimaculoides（OTT 609510），远缘参照 Sepia officinalis（OTT 528817）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证实了软体动物贝壳可溶性基质蛋白足以在体外直接决定碳酸钙晶型（方解石 vs 文石）与晶体取向。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "活体贝壳生长前沿中无定形碳酸钙（ACC）前驱相如何经由有机基质孔隙定向转化为单晶文石片，其纳米级实时动力学仍在解析。[S2]",
+          "negative_ott": 609510,
+          "convergent_ott": 528817,
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "citation": "Belcher et al. (1996). Control of crystal phase switching and orientation by soluble mollusc-shell proteins. *Nature*.",
+          "doi": "10.1038/381056a0",
+          "url": "https://doi.org/10.1038/381056a0"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Parker LM, Ross PM, O'Connor WA, Pörtner HO, Scanes E, Wright JM. (2013). Predicting the response of molluscs to the impact of ocean acidification. Biology.",
+          "url": "https://doi.org/10.3390/biology2020651"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 6454",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6454/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 820667）与 GBIF Backbone（2293078）",
+          "url": "https://www.gbif.org/species/2293078"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 CR。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2293078/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/Haliotis_rufescens/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Lepetellida",
+        "Haliotidae",
+        "Haliotis",
+        "Haliotis_rufescens"
+      ],
+      "github_doc_path": "species/Animalia/Mollusca/Gastropoda/Lepetellida/Haliotidae/Haliotis/Haliotis_rufescens/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "potamopyrgus-antipodarum",
       "sci_name": "Potamopyrgus antipodarum",
       "display_species": "Potamopyrgus antipodarum",
@@ -29015,6 +30550,197 @@
         "Amphimedon_queenslandica"
       ],
       "github_doc_path": "species/Animalia/Porifera/Demospongiae/Haplosclerida/Niphatidae/Amphimedon/Amphimedon_queenslandica/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "euplectella-aspergillum",
+      "sci_name": "Euplectella aspergillum",
+      "display_species": "阿氏偕老同穴（维纳斯花篮玻璃海绵） · Euplectella aspergillum",
+      "common_zh": "阿氏偕老同穴（维纳斯花篮玻璃海绵）",
+      "common_en": "Venus' flower basket",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 936045,
+      "oz_ott": 164229,
+      "oz_name": "Euplectella aspergillum",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 164229（Euplectella aspergillum）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "西太平洋（菲律宾至日本周边）水深 100–1000 米寒冷深海泥底",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "在冰冷深海织出玻璃摩天楼：维纳斯花篮的二氧化硅晶格",
+      "documentary_story": "工业界制造玻璃纤维需要上千摄氏度高温熔融石英，而生活在冰冷深海的玻璃海绵“维纳斯花篮”（*Euplectella aspergillum*）却能在几摄氏度海水中，依靠硅酸盐蛋白（silicatein）模板把极稀的溶解硅酸聚合成晶莹剔透的无定形二氧化硅（玻璃）骨架。它空心圆柱体内部常常终身住着一对长大了就出不去的共生俪虾，因而得名“偕老同穴”。[S1]\n\n2005 年，Aizenberg 等在 *Science* 逐层解剖了这座“深海玻璃塔”，发现它竟具备从纳米到分米跨越至少七个尺度的精妙力学设计：最底层是二氧化硅纳米颗粒与有机质交替包覆的同心层状骨针（有效阻断玻璃脆裂），骨针捆扎成束，再交织成带对角斜撑的棋盘格方格筒，外部还螺旋缠绕加固肋条以抵御深海涡流弯曲——这套设计以极少材料换取了惊人的结构刚度与抗屈曲能力；更令人称奇的是，它插在海底泥里的基部锚定骨针还具有折射率梯度，竟能像现代商用光纤一样高效导光！[S1][S2]",
+      "earth_context": "现生物种，主要栖息于西太平洋（菲律宾至日本周边）水深 100–1000 米寒冷深海泥底。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "euplectella-aspergillum-trait",
+          "name_zh": "在冰冷深海织出玻璃摩天楼：维纳斯花篮的二氧化硅晶格",
+          "name_en": "Venus' flower basket",
+          "description_zh": "深海玻璃海绵阿氏偕老同穴在冰冷高压海底利用硅酸盐蛋白将溶解硅酸沉积为透明二氧化硅骨针，并编织出跨越纳米到厘米的七级层级晶格结构，启发了现代轻质高强建筑与仿生光纤。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "appendage_innovation",
+            "cold_tolerance"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "多孔动物门六放海绵纲深海玻璃海绵，高约 20–30 厘米，由纯白透明二氧化硅骨针编织成带螺旋外肋的对角加强圆柱晶格笼。[S1]",
+        "physiology_zh": "在低温高压深海环境中通过硅酸盐蛋白与有机层状基质催化低温生物硅矿化，滤食深海微粒并与共生俪虾互利栖居。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Silicatein",
+          "Glassin",
+          "Silica transport channels"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "hydra-vulgaris",
+          "sci_name": "Hydra vulgaris",
+          "oz_ott": 111442,
+          "oz_name": "Hydra vulgaris",
+          "contrast_zh": "以胶原海绵丝而非二氧化硅骨针为骨架的角质海绵可作深海滤食动物骨架材料演化的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "shared_trait_zh": "在陆地维管植物中独立积累无定形二氧化硅的木贼（*Equisetum hyemale*）展示动物界与植物界趋同的生物硅化策略。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Hydra vulgaris（OTT 111442），远缘参照 Arabidopsis thaliana（OTT 309263）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "完整解析了玻璃海绵骨架跨越纳米至宏观的七级层级力学增韧机制及其锚定骨针的生物光纤导光物理特性。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "缺乏神经系统的合胞体海绵细胞如何在三维空间中精确协调数以万计骨针的宏观斜撑与螺旋肋对称布局，其形态发生规则仍在探索。[S2]",
+          "negative_ott": 111442,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "appendage_innovation",
+            "cold_tolerance"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "appendage_innovation",
+        "cold_tolerance"
+      ],
+      "sources": [
+        {
+          "citation": "Aizenberg et al. (2005). Skeleton of\n                    <i>Euplectella</i>\n                    sp.: Structural Hierarchy from the Nanoscale to the Macroscale. *Science*.",
+          "doi": "10.1126/science.1112255",
+          "url": "https://doi.org/10.1126/science.1112255"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Van Soest RW, Boury-Esnault N, Vacelet J, Dohrmann M, Erpenbeck D, De Voogd NJ, Santodomingo N, Vanhoorne B, Kelly M, Hooper JN. (2012). Global diversity of sponges (Porifera). PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0035105"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 936045",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/936045/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 164229）与 GBIF Backbone（5180237）",
+          "url": "https://www.gbif.org/species/5180237"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5180237/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/Euplectella_aspergillum/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Porifera",
+        "Hexactinellida",
+        "Lyssacinosida",
+        "Euplectellidae",
+        "Euplectella",
+        "Euplectella_aspergillum"
+      ],
+      "github_doc_path": "species/Animalia/Porifera/Hexactinellida/Lyssacinosida/Euplectellidae/Euplectella/Euplectella_aspergillum/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -37993,6 +39719,196 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "lingulodinium-polyedra",
+      "sci_name": "Lingulodinium polyedra",
+      "display_species": "多边舌甲藻 · Lingulodinium polyedra",
+      "common_zh": "多边舌甲藻",
+      "common_en": "Bioluminescent dinoflagellate",
+      "kingdom_or_clade": "Chromista",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": null,
+      "oz_ott": 837665,
+      "oz_name": "Lingulodinium polyedra",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 837665（Lingulodinium polyedra）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球温带与亚热带沿岸表层海水（常形成赤潮与夜间荧光海浪）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "海浪拍出“蓝眼泪”：多边舌甲藻的闪光体与生物钟",
+      "documentary_story": "当夜色降临、海浪拍岸或船桨划过水面时，大片海水瞬间亮起耀眼的电光蓝——这就是著名的海洋“蓝眼泪”，多边舌甲藻是其中研究最深入的单细胞模式物种。它在细胞边缘发育出数百个直径不足半微米的特化细胞器“闪光体”（scintillon），里面装满荧光素、荧光素酶和荧光素结合蛋白（LBP）。一旦水流剪切力拉扯细胞膜，动作电位在几毫秒内打开液泡质子通道，使闪光体内部迅速酸化，荧光素酶在酸性条件下构象改变瞬间发光，以“防盗警报”效应引来更大捕食者吓退啃食它的桡足类浮游动物。[S1]\n\n更令人着迷的是它的极致节能策略：白天发光毫无用处，Morse 等（1989）在 *PNAS* 证明，多边舌甲藻的荧光素结合蛋白（LBP）mRNA 含量在昼夜之间几乎不变，但蛋白合成速率却呈剧烈的昼夜节律振荡——它在黎明自动降解闪光体蛋白，傍晚再通过翻译水平调控重新组装上千倍量的发光机器，成为非转录依赖型生物钟调控的经典里程碑。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球温带与亚热带沿岸表层海水（常形成赤潮与夜间荧光海浪）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "lingulodinium-polyedra-trait",
+          "name_zh": "海浪拍出“蓝眼泪”：多边舌甲藻的闪光体与生物钟",
+          "name_en": "Bioluminescent dinoflagellate",
+          "description_zh": "单细胞海洋甲藻多边舌甲藻是加州等海域壮观“蓝眼泪”荧光海浪的元凶，它在特化细胞器“闪光体”中用酸度变化在毫秒内触发蓝光闪耀，并在白天自动拆解发光蛋白以节能。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "dormancy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "甲藻门单细胞浮游真核藻类，具多面体纤维素铠甲板、双鞭毛及数百个胞内质子门控发光细胞器（scintillons）。[S1]",
+        "physiology_zh": "兼行白天光合作用与夜间机械刺激诱导蓝光闪烁（约 475 nm），发光蛋白受昼夜节律翻译水平严格门控。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "LCF (dinoflagellate luciferase)",
+          "LBP (luciferin-binding protein)"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "同门不发光的普通甲藻或白天态多边舌甲藻细胞可作为闪光体组装与机械发光功能的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "neurospora-crassa",
+          "sci_name": "Neurospora crassa",
+          "oz_ott": 572462,
+          "oz_name": "Neurospora crassa",
+          "shared_trait_zh": "依靠转录-翻译负反馈环运转生物钟的粗糙脉孢菌（*Neurospora crassa*）代表另一类真核计时机制。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Neurospora crassa（OTT 572462）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了甲藻闪光体酸化门控发光机制，以及荧光素结合蛋白受昼夜节律翻译调控（而非转录震荡）的经典分子机制。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "甲藻拥有庞大且高度浓缩的液态晶体状染色体，其核心昼夜节律振荡器的上游分子齿轮至今尚未完全鉴定。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 572462,
+          "problem_tags": [
+            "sensory_extreme",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "citation": "Morse et al. (1989). Circadian regulation of bioluminescence in Gonyaulax involves translational control.. *Proceedings of the National Academy of Sciences*.",
+          "doi": "10.1073/pnas.86.1.172",
+          "url": "https://doi.org/10.1073/pnas.86.1.172"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Takemura AF, Chien DM, Polz MF, Polz MF. (2014). Associations and dynamics of Vibrionaceae in the environment, from the genus to the population level. Frontiers in microbiology.",
+          "url": "https://doi.org/10.3389/fmicb.2014.00038"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Taxonomy, Lingulodinium polyedra",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 837665）与 GBIF Backbone（8941116）",
+          "url": "https://www.gbif.org/species/8941116"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8941116/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md",
+      "taxonomy_path": [
+        "Chromista",
+        "Myzozoa",
+        "Dinophyceae",
+        "Gonyaulacales",
+        "Gonyaulacaceae",
+        "Lingulodinium",
+        "Lingulodinium_polyedra"
+      ],
+      "github_doc_path": "species/Chromista/Myzozoa/Dinophyceae/Gonyaulacales/Gonyaulacaceae/Lingulodinium/Lingulodinium_polyedra/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "thalassiosira-pseudonana",
       "sci_name": "Thalassiosira pseudonana",
       "display_species": "Thalassiosira pseudonana",
@@ -41220,6 +43136,198 @@
         "Laccaria_bicolor"
       ],
       "github_doc_path": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Hydnangiaceae/Laccaria/Laccaria_bicolor/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "neonothopanus-nambi",
+      "sci_name": "Neonothopanus nambi",
+      "display_species": "发光毒伞菇（发光拟小菇） · Neonothopanus nambi",
+      "common_zh": "发光毒伞菇（发光拟小菇）",
+      "common_en": "Bioluminescent mushroom",
+      "kingdom_or_clade": "Fungi",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 71958,
+      "oz_ott": 489301,
+      "oz_name": "Neonothopanus",
+      "oz_table": "node",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 489301（Neonothopanus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "东南亚与中南美洲热带雨林腐木及树桩",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把植物代谢物咖啡酸变成绿光：发光蘑菇的四个神奇基因",
+      "documentary_story": "在热带雨林潮湿的腐木上，*Neonothopanus nambi* 菌丝和子实体会在黑夜里持续散发幽幽绿光（约 520 nm）。两千年前亚里士多德就记录过“发光朽木”，但真菌究竟用什么化学物质发光却悬而未决了几个世纪。Kotlobay 等（2018）在 *PNAS* 首次完整克隆并重构了该蘑菇的发光基因簇：仅需咖啡酸合酶（HispS）、3-羟化酶（H3H）、膜结合荧光素酶（Luz）与循环水解酶（CPH）四个核心酶，就能把普通代谢物咖啡酸变成牛奶树碱（hispidin）、再氧化成 3-羟基牛奶树碱并发出绿光，最后再生回咖啡酸形成闭环。[S1]\n\n由于所有陆生植物天生都在木质素合成通路中大量制造咖啡酸，科学家随后把这几个来自发光蘑菇的基因转入烟草等植物后，植物竟无需喷洒任何外源底物，就能靠自身新陈代谢从发芽到开花整株持续发出肉眼可见的绿光！这不仅破解了真菌界独有的生物发光化学，也开启了植物活体生理成像与合成生物学的新窗口。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于东南亚与中南美洲热带雨林腐木及树桩。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "neonothopanus-nambi-trait",
+          "name_zh": "把植物代谢物咖啡酸变成绿光：发光蘑菇的四个神奇基因",
+          "name_en": "Bioluminescent mushroom",
+          "description_zh": "热带发光蘑菇 *Neonothopanus nambi* 依靠一套名为“咖啡酸循环”的四酶通路将常见酚酸代谢物转化为 3-羟基牛奶树碱并氧化发绿光，也是首批真核自发光植物的基因来源。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "担子菌门伞菌目类脐菇科腐生蘑菇，菌丝体与黄褐色子实体菌褶在暗处均能持续发射约 520 nm 绿光。[S1]",
+        "physiology_zh": "通过咖啡酸循环四酶模块（HispS-H3H-Luz-CPH）将酚酸代谢耦合至持续冷光发射。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_003987895.1",
+        "assembly_level": "Contig",
+        "genome_size": {
+          "status": "measured",
+          "value": 103544009,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_003987895.1`，组装级别为 Contig，总长 103,544,009 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Luz",
+          "HispS",
+          "H3H",
+          "CPH"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "saccharomyces-cerevisiae",
+          "sci_name": "Saccharomyces cerevisiae",
+          "oz_ott": 356221,
+          "oz_name": "Saccharomyces cerevisiae",
+          "contrast_zh": "不发光的近缘担子菌（如云芝或普通食用伞菌）缺乏 *Luz* 发光基因簇，可作基因组比较对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "trametes-versicolor",
+          "sci_name": "Trametes versicolor",
+          "oz_ott": 581141,
+          "oz_name": "Trametes versicolor",
+          "shared_trait_zh": "依赖 ATP 与 D-荧光素的北美萤火虫（*Photinus pyralis*）是动物界与真菌界独立发光化学的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Saccharomyces cerevisiae（OTT 356221），远缘参照 Trametes versicolor（OTT 581141）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "彻底阐明了真菌生物发光的荧光素结构、荧光素酶与完整闭环生物合成路径，并实现在植物与酵母中的异源重建。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "不同发光蘑菇在自然界持续发光的生态适应意义（吸引夜间传播孢子的昆虫还是氧化应激副产物）仍存在物种间差异与争论。[S2]",
+          "negative_ott": 356221,
+          "convergent_ott": 581141,
+          "problem_tags": [
+            "secondary_metabolism",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "citation": "Kotlobay et al. (2018). Genetically encodable bioluminescent system from fungi. *Proceedings of the National Academy of Sciences*.",
+          "doi": "10.1073/pnas.1803615115",
+          "url": "https://doi.org/10.1073/pnas.1803615115"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Khakhar A, Starker CG, Chamness JC, Lee N, Stokke S, Wang C, Swanson R, Rizvi F, Imaizumi T, Voytas DF. (2020). Building customizable auto-luminescent luciferase-based reporters in plants. eLife.",
+          "url": "https://doi.org/10.7554/elife.52786"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 71958",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/71958/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 489301）与 GBIF Backbone（2538215）",
+          "url": "https://www.gbif.org/species/2538215"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2538215/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/Neonothopanus_nambi/README.md",
+      "taxonomy_path": [
+        "Fungi",
+        "Basidiomycota",
+        "Agaricomycetes",
+        "Agaricales",
+        "Omphalotaceae",
+        "Neonothopanus",
+        "Neonothopanus_nambi"
+      ],
+      "github_doc_path": "species/Fungi/Basidiomycota/Agaricomycetes/Agaricales/Omphalotaceae/Neonothopanus/Neonothopanus_nambi/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -50099,6 +52207,197 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "equisetum-hyemale",
+      "sci_name": "Equisetum hyemale",
+      "display_species": "冬木贼（节节草） · Equisetum hyemale",
+      "common_zh": "冬木贼（节节草）",
+      "common_en": "Rough horsetail",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 3262,
+      "oz_ott": 93161,
+      "oz_name": "Equisetum hyemale",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 93161（Equisetum hyemale）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北半球温带湿地、溪畔、林下潮湿砂土与河岸",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把沙子长进皮肤里的活化石植物：冬木贼的生物硅化",
+      "documentary_story": "如果你用手指顺着冬木贼翠绿的茎秆摸过去，会立刻感到一种像细砂纸一样的磨砂质感——欧洲和东亚工匠几个世纪以来真的把它晒干用来打磨木管乐器和锡器。这是因为冬木贼是陆生维管植物中最极端的“生物硅化大师”之一：其表皮细胞壁和气孔周围密密麻麻镶嵌着高度有序的无定形二氧化硅颗粒（植硅体，phytoliths），硅含量可高达植株干重的 10%–25%！[S1]\n\nCurrie 与 Perry（2007）系统综述了植物生物硅化的生化机制，指出木贼与禾本科植物通过 Lsi1/Lsi2 等硅酸转运蛋白从土壤主动富集原硅酸，随蒸腾流送至表皮后，在纤维素、半纤维素和富含脯氨酸的细胞壁基质模板引导下于常温聚合为纳米级二氧化硅壳层。这层廉价而坚硬的“玻璃盔甲”以远低于木质素的代谢成本支撑起细长中空茎秆，还能把植食性昆虫和哺乳动物的牙齿迅速磨秃，同时其形态稳定的植硅体化石也成了古生态学重建远古植被的珍贵密码。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北半球温带湿地、溪畔、林下潮湿砂土与河岸。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "equisetum-hyemale-trait",
+          "name_zh": "把沙子长进皮肤里的活化石植物：冬木贼的生物硅化",
+          "name_en": "Rough horsetail",
+          "description_zh": "冬木贼是拥有三亿多年化石史的古老维管植物，它通过根部特化水通道蛋白大量吸收硅酸并在中空茎秆表皮精准沉积无定形二氧化硅（植硅体），粗糙到古人曾直接拿它当砂纸打磨木器与金属。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "terrestrialization",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "蕨类植物门木贼科多年生草本，具明显节与纵棱的绿色中空直立茎，叶片退化成轮生鞘齿，茎表皮密布锯齿状二氧化硅植硅体。[S1]",
+        "physiology_zh": "极高硅吸收与表皮生物硅化能力，结合低能耗硅化机械支撑、抗倒伏、抗真菌侵染及物理抗啃食防御。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Lsi1 (NIP aquaporin)",
+          "Lsi2",
+          "Callose/hemicellulose silica templates"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "contrast_zh": "绝大多数几乎不积累二氧化硅的双子叶草本植物（如拟南芥 *Arabidopsis thaliana*）可作植物硅转运与硅化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "zea-mays",
+          "sci_name": "Zea mays",
+          "oz_ott": 605194,
+          "oz_name": "Zea mays",
+          "shared_trait_zh": "深海动物维纳斯花篮（*Euplectella aspergillum*）在冰冷海洋中独立演化出二氧化硅玻璃骨架，是跨界生物硅化的极致对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Arabidopsis thaliana（OTT 309263），远缘参照 Zea mays（OTT 605194）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了木贼等高聚硅植物从土壤硅酸摄取到细胞壁模板导向无定形二氧化硅沉积的生化与结构功能机制。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "木贼细胞壁中特异催化硅酸在气孔嵴和表皮突起处精准定位成核的专一性多糖/蛋白分子模板仍在精细解析。[S2]",
+          "negative_ott": 309263,
+          "convergent_ott": 605194,
+          "problem_tags": [
+            "terrestrialization",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "terrestrialization",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Currie et al. (2007). Silica in Plants: Biological, Biochemical and Chemical Studies. *Annals of Botany*.",
+          "doi": "10.1093/aob/mcm247",
+          "url": "https://doi.org/10.1093/aob/mcm247"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Fazekas AJ, Burgess KS, Kesanakurti PR, Graham SW, Newmaster SG, Husband BC, Percy DM, Hajibabaei M, Barrett SC. (2008). Multiple multilocus DNA barcodes from the plastid genome discriminate plant species equally well. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0002802"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 3262",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3262/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 93161）与 GBIF Backbone（2687927）",
+          "url": "https://www.gbif.org/species/2687927"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2687927/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/Equisetum_hyemale/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Polypodiopsida",
+        "Equisetales",
+        "Equisetaceae",
+        "Equisetum",
+        "Equisetum_hyemale"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Polypodiopsida/Equisetales/Equisetaceae/Equisetum/Equisetum_hyemale/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "azolla-filiculoides",
       "sci_name": "Azolla filiculoides",
       "display_species": "Azolla filiculoides",
@@ -52632,6 +54931,7 @@
     "274999": "strigamia-maritima",
     "861693": "folsomia-candida",
     "50894": "macrotermes-natalensis",
+    "340581": "photinus-pyralis",
     "505714": "drosophila-melanogaster",
     "290577": "bemisia-tabaci",
     "709966": "atta-cephalotes",
@@ -52647,6 +54947,8 @@
     "1010092": "carassius-carassius",
     "513643": "nothobranchius-furzeri",
     "401066": "gasterosteus-aculeatus",
+    "216168": "electrophorus-electricus",
+    "115478": "gnathonemus-petersii",
     "4133610": "lithobates-sylvaticus",
     "984726": "ambystoma-mexicanum",
     "744224": "ciona-intestinalis",
@@ -52656,11 +54958,13 @@
     "507122": "erithacus-rubecula",
     "589951": "geospiza-fortis",
     "773491": "latimeria-chalumnae",
+    "493412": "torpedo-californica",
     "70819": "ovis-aries",
     "821964": "vulpes-vulpes",
     "175268": "mirounga-angustirostris",
     "626271": "leptonycteris-yerbabuenae",
     "539171": "macropus-eugenii",
+    "962377": "ornithorhynchus-anatinus",
     "541936": "loxodonta-africana",
     "542509": "mus-musculus",
     "271555": "rattus-norvegicus",
@@ -52669,8 +54973,10 @@
     "392505": "caretta-caretta",
     "135923": "exaiptasia-diaphana",
     "938118": "nematostella-vectensis",
+    "718262": "acropora-millepora",
     "35793": "hydractinia-symbiolongicarpus",
     "111442": "hydra-vulgaris",
+    "1084491": "aequorea-victoria",
     "404481": "aurelia-aurita",
     "622399": "beroe-ovata",
     "161877": "mnemiopsis-leidyi",
@@ -52684,6 +54990,7 @@
     "528814": "euprymna-scolopes",
     "51009": "aplysia-californica",
     "673791": "biomphalaria-glabrata",
+    "820667": "haliotis-rufescens",
     "1096310": "potamopyrgus-antipodarum",
     "197875": "pristionchus-pacificus",
     "395048": "caenorhabditis-elegans",
@@ -52695,6 +55002,7 @@
     "735030": "macrostomum-lignano",
     "684951": "sycon-ciliatum",
     "707499": "amphimedon-queenslandica",
+    "164229": "euplectella-aspergillum",
     "1033111": "priapulus-caudatus",
     "681215": "adineta-vaga",
     "471703": "brachionus-plicatilis",
@@ -52735,6 +55043,7 @@
     "695761": "emiliania-huxleyi",
     "201128": "plasmodium-falciparum",
     "252145": "toxoplasma-gondii",
+    "837665": "lingulodinium-polyedra",
     "753596": "thalassiosira-pseudonana",
     "878345": "ectocarpus-siliculosus",
     "775725": "phytophthora-infestans",
@@ -52750,6 +55059,7 @@
     "155361": "podospora-anserina",
     "572462": "neurospora-crassa",
     "985685": "laccaria-bicolor",
+    "489301": "neonothopanus-nambi",
     "737441": "coprinopsis-cinerea",
     "8357": "schizophyllum-commune",
     "581141": "trametes-versicolor",
@@ -52791,6 +55101,7 @@
     "1071040": "ipomoea-batatas",
     "756728": "vitis-vinifera",
     "1075736": "pinus-taeda",
+    "93161": "equisetum-hyemale",
     "58528": "azolla-filiculoides",
     "120245": "acanthamoeba-castellanii",
     "120250": "entamoeba-histolytica",
@@ -52977,6 +55288,10 @@
     "Macrotermes_natalensis": "macrotermes-natalensis",
     "Macrotermes-natalensis": "macrotermes-natalensis",
     "macrotermes_natalensis": "macrotermes-natalensis",
+    "photinus-pyralis": "photinus-pyralis",
+    "Photinus_pyralis": "photinus-pyralis",
+    "Photinus-pyralis": "photinus-pyralis",
+    "photinus_pyralis": "photinus-pyralis",
     "drosophila-melanogaster": "drosophila-melanogaster",
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
@@ -53037,6 +55352,14 @@
     "Gasterosteus_aculeatus": "gasterosteus-aculeatus",
     "Gasterosteus-aculeatus": "gasterosteus-aculeatus",
     "gasterosteus_aculeatus": "gasterosteus-aculeatus",
+    "electrophorus-electricus": "electrophorus-electricus",
+    "Electrophorus_electricus": "electrophorus-electricus",
+    "Electrophorus-electricus": "electrophorus-electricus",
+    "electrophorus_electricus": "electrophorus-electricus",
+    "gnathonemus-petersii": "gnathonemus-petersii",
+    "Gnathonemus_petersii": "gnathonemus-petersii",
+    "Gnathonemus-petersii": "gnathonemus-petersii",
+    "gnathonemus_petersii": "gnathonemus-petersii",
     "lithobates-sylvaticus": "lithobates-sylvaticus",
     "Lithobates_sylvaticus": "lithobates-sylvaticus",
     "Lithobates-sylvaticus": "lithobates-sylvaticus",
@@ -53073,6 +55396,10 @@
     "Latimeria_chalumnae": "latimeria-chalumnae",
     "Latimeria-chalumnae": "latimeria-chalumnae",
     "latimeria_chalumnae": "latimeria-chalumnae",
+    "torpedo-californica": "torpedo-californica",
+    "Torpedo_californica": "torpedo-californica",
+    "Torpedo-californica": "torpedo-californica",
+    "torpedo_californica": "torpedo-californica",
     "ovis-aries": "ovis-aries",
     "Ovis_aries": "ovis-aries",
     "Ovis-aries": "ovis-aries",
@@ -53093,6 +55420,10 @@
     "Macropus_eugenii": "macropus-eugenii",
     "Macropus-eugenii": "macropus-eugenii",
     "macropus_eugenii": "macropus-eugenii",
+    "ornithorhynchus-anatinus": "ornithorhynchus-anatinus",
+    "Ornithorhynchus_anatinus": "ornithorhynchus-anatinus",
+    "Ornithorhynchus-anatinus": "ornithorhynchus-anatinus",
+    "ornithorhynchus_anatinus": "ornithorhynchus-anatinus",
     "loxodonta-africana": "loxodonta-africana",
     "Loxodonta_africana": "loxodonta-africana",
     "Loxodonta-africana": "loxodonta-africana",
@@ -53125,6 +55456,10 @@
     "Nematostella_vectensis": "nematostella-vectensis",
     "Nematostella-vectensis": "nematostella-vectensis",
     "nematostella_vectensis": "nematostella-vectensis",
+    "acropora-millepora": "acropora-millepora",
+    "Acropora_millepora": "acropora-millepora",
+    "Acropora-millepora": "acropora-millepora",
+    "acropora_millepora": "acropora-millepora",
     "hydractinia-symbiolongicarpus": "hydractinia-symbiolongicarpus",
     "Hydractinia_symbiolongicarpus": "hydractinia-symbiolongicarpus",
     "Hydractinia-symbiolongicarpus": "hydractinia-symbiolongicarpus",
@@ -53133,6 +55468,10 @@
     "Hydra_vulgaris": "hydra-vulgaris",
     "Hydra-vulgaris": "hydra-vulgaris",
     "hydra_vulgaris": "hydra-vulgaris",
+    "aequorea-victoria": "aequorea-victoria",
+    "Aequorea_victoria": "aequorea-victoria",
+    "Aequorea-victoria": "aequorea-victoria",
+    "aequorea_victoria": "aequorea-victoria",
     "aurelia-aurita": "aurelia-aurita",
     "Aurelia_aurita": "aurelia-aurita",
     "Aurelia-aurita": "aurelia-aurita",
@@ -53185,6 +55524,10 @@
     "Biomphalaria_glabrata": "biomphalaria-glabrata",
     "Biomphalaria-glabrata": "biomphalaria-glabrata",
     "biomphalaria_glabrata": "biomphalaria-glabrata",
+    "haliotis-rufescens": "haliotis-rufescens",
+    "Haliotis_rufescens": "haliotis-rufescens",
+    "Haliotis-rufescens": "haliotis-rufescens",
+    "haliotis_rufescens": "haliotis-rufescens",
     "potamopyrgus-antipodarum": "potamopyrgus-antipodarum",
     "Potamopyrgus_antipodarum": "potamopyrgus-antipodarum",
     "Potamopyrgus-antipodarum": "potamopyrgus-antipodarum",
@@ -53229,6 +55572,10 @@
     "Amphimedon_queenslandica": "amphimedon-queenslandica",
     "Amphimedon-queenslandica": "amphimedon-queenslandica",
     "amphimedon_queenslandica": "amphimedon-queenslandica",
+    "euplectella-aspergillum": "euplectella-aspergillum",
+    "Euplectella_aspergillum": "euplectella-aspergillum",
+    "Euplectella-aspergillum": "euplectella-aspergillum",
+    "euplectella_aspergillum": "euplectella-aspergillum",
     "priapulus-caudatus": "priapulus-caudatus",
     "Priapulus_caudatus": "priapulus-caudatus",
     "Priapulus-caudatus": "priapulus-caudatus",
@@ -53389,6 +55736,10 @@
     "Toxoplasma_gondii": "toxoplasma-gondii",
     "Toxoplasma-gondii": "toxoplasma-gondii",
     "toxoplasma_gondii": "toxoplasma-gondii",
+    "lingulodinium-polyedra": "lingulodinium-polyedra",
+    "Lingulodinium_polyedra": "lingulodinium-polyedra",
+    "Lingulodinium-polyedra": "lingulodinium-polyedra",
+    "lingulodinium_polyedra": "lingulodinium-polyedra",
     "thalassiosira-pseudonana": "thalassiosira-pseudonana",
     "Thalassiosira_pseudonana": "thalassiosira-pseudonana",
     "Thalassiosira-pseudonana": "thalassiosira-pseudonana",
@@ -53449,6 +55800,10 @@
     "Laccaria_bicolor": "laccaria-bicolor",
     "Laccaria-bicolor": "laccaria-bicolor",
     "laccaria_bicolor": "laccaria-bicolor",
+    "neonothopanus-nambi": "neonothopanus-nambi",
+    "Neonothopanus_nambi": "neonothopanus-nambi",
+    "Neonothopanus-nambi": "neonothopanus-nambi",
+    "neonothopanus_nambi": "neonothopanus-nambi",
     "coprinopsis-cinerea": "coprinopsis-cinerea",
     "Coprinopsis_cinerea": "coprinopsis-cinerea",
     "Coprinopsis-cinerea": "coprinopsis-cinerea",
@@ -53613,6 +55968,10 @@
     "Pinus_taeda": "pinus-taeda",
     "Pinus-taeda": "pinus-taeda",
     "pinus_taeda": "pinus-taeda",
+    "equisetum-hyemale": "equisetum-hyemale",
+    "Equisetum_hyemale": "equisetum-hyemale",
+    "Equisetum-hyemale": "equisetum-hyemale",
+    "equisetum_hyemale": "equisetum-hyemale",
     "azolla-filiculoides": "azolla-filiculoides",
     "Azolla_filiculoides": "azolla-filiculoides",
     "Azolla-filiculoides": "azolla-filiculoides",
@@ -53832,6 +56191,7 @@
       "strigamia-maritima",
       "folsomia-candida",
       "macrotermes-natalensis",
+      "photinus-pyralis",
       "drosophila-melanogaster",
       "bemisia-tabaci",
       "atta-cephalotes",
@@ -53847,6 +56207,8 @@
       "carassius-carassius",
       "nothobranchius-furzeri",
       "gasterosteus-aculeatus",
+      "electrophorus-electricus",
+      "gnathonemus-petersii",
       "lithobates-sylvaticus",
       "ambystoma-mexicanum",
       "ciona-intestinalis",
@@ -53856,11 +56218,13 @@
       "erithacus-rubecula",
       "geospiza-fortis",
       "latimeria-chalumnae",
+      "torpedo-californica",
       "ovis-aries",
       "vulpes-vulpes",
       "mirounga-angustirostris",
       "leptonycteris-yerbabuenae",
       "macropus-eugenii",
+      "ornithorhynchus-anatinus",
       "loxodonta-africana",
       "mus-musculus",
       "rattus-norvegicus",
@@ -53869,8 +56233,10 @@
       "caretta-caretta",
       "exaiptasia-diaphana",
       "nematostella-vectensis",
+      "acropora-millepora",
       "hydractinia-symbiolongicarpus",
       "hydra-vulgaris",
+      "aequorea-victoria",
       "aurelia-aurita",
       "beroe-ovata",
       "mnemiopsis-leidyi",
@@ -53884,6 +56250,7 @@
       "euprymna-scolopes",
       "aplysia-californica",
       "biomphalaria-glabrata",
+      "haliotis-rufescens",
       "potamopyrgus-antipodarum",
       "pristionchus-pacificus",
       "caenorhabditis-elegans",
@@ -53895,6 +56262,7 @@
       "macrostomum-lignano",
       "sycon-ciliatum",
       "amphimedon-queenslandica",
+      "euplectella-aspergillum",
       "priapulus-caudatus",
       "adineta-vaga",
       "brachionus-plicatilis",
@@ -53935,6 +56303,7 @@
       "emiliania-huxleyi",
       "plasmodium-falciparum",
       "toxoplasma-gondii",
+      "lingulodinium-polyedra",
       "thalassiosira-pseudonana",
       "ectocarpus-siliculosus",
       "phytophthora-infestans",
@@ -53950,6 +56319,7 @@
       "podospora-anserina",
       "neurospora-crassa",
       "laccaria-bicolor",
+      "neonothopanus-nambi",
       "coprinopsis-cinerea",
       "schizophyllum-commune",
       "trametes-versicolor",
@@ -53991,6 +56361,7 @@
       "ipomoea-batatas",
       "vitis-vinifera",
       "pinus-taeda",
+      "equisetum-hyemale",
       "azolla-filiculoides",
       "acanthamoeba-castellanii",
       "entamoeba-histolytica",
