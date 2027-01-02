@@ -1,6 +1,6 @@
 {
   "schema_version": "question-index-1",
-  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 69 species.",
+  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 181 species across 17 questions.",
   "questions": [
     {
       "id": "eukaryote-organelles",
@@ -683,6 +683,11 @@
           "species_id": "platynereis-dumerilii",
           "contribution_zh": "海洋多毛类的性成熟受营养状态和月相共同调节。CRZ1 信号把这些信号与生长、成熟和再生联系起来。",
           "status": "partial"
+        },
+        {
+          "species_id": "gasterosteus-aculeatus",
+          "contribution_zh": "末次冰期后海洋三刺鱼反复侵入世界各地的淡水湖泊，多次独立丢失骨板和腹棘；研究证明这种平行演化反复利用了 Eda 既有变异和 Pitx1 增强子缺失。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -934,6 +939,11 @@
           "species_id": "leptospira-interrogans",
           "contribution_zh": "生活于环境中、也能感染动物和人的螺旋体细菌。基因组研究提供了趋化、运动和脂多糖合成相关基因的信息。",
           "status": "partial"
+        },
+        {
+          "species_id": "mimosa-pudica",
+          "contribution_zh": "1729 年德梅朗在持续黑暗中观察到含羞草叶片仍按昼夜开合，提供了内源生物钟最早的实验记录；其叶枕也能借钙信号和电信号实现快速闭合。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -1262,6 +1272,167 @@
           "species_id": "bdellovibrio-bacteriovorus",
           "contribution_zh": "捕食其他革兰氏阴性细菌的细菌，在寻找猎物和消耗猎物两个阶段之间切换基因表达。",
           "status": "partial"
+        },
+        {
+          "species_id": "methanocaldococcus-jannaschii",
+          "contribution_zh": "深海热液口超嗜热产甲烷古菌，利用氢气和二氧化碳产甲烷获取能量，是古菌化能自养代谢的重要参照。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "prochlorococcus-marinus",
+          "contribution_zh": "海洋中数量极高的产氧光合蓝细菌，不同生态型按光照和营养分层，支撑着大洋初级生产力。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "calypte-anna",
+          "contribution_zh": "悬停飞行消耗极高能量，改用鲜味受体感知糖分并丢失 FBP2，直接靠花蜜糖类快速供能。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "riftia-pachyptila",
+          "contribution_zh": "成体无消化道，依靠营养体中的硫氧化细菌将深海硫化氢氧化为化学能并固定碳。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "kalanchoe-fedtschenkoi",
+          "contribution_zh": "典型的景天酸代谢（CAM）植物：夜间打开气孔固定二氧化碳并储存为苹果酸，白天关闭气孔完成卡尔文循环，显著减少水分蒸腾。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ictidomys-tridecemlineatus",
+          "contribution_zh": "冬季进入深度蛰眠时体温降至接近冰点、代谢率大幅压低，并从碳水化合物代谢彻底切换到脂肪氧化供能，是哺乳动物能量重编程的经典模型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "trametes-versicolor",
+          "contribution_zh": "典型的白腐担子菌，拥有扩增的 II 类过氧化物酶等木质素降解酶家族，能彻底分解植物细胞壁中最难降解的木质素，将陆地植物固定的碳重新送回全球碳循环。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "methanothermobacter-thermautotrophicus",
+          "contribution_zh": "严格厌氧的化能无机自养古菌，仅靠氢气还原二氧化碳生成甲烷即可同时完成产能与固碳，是产甲烷古菌能量代谢的经典实验模型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "synechococcus-elongatus",
+          "contribution_zh": "三种时钟蛋白 KaiA、KaiB、KaiC 加上 ATP 就能在试管中重建约 24 小时的磷酸化振荡，证明昼夜生物钟不必依赖转录和翻译。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "circadian-clocks",
+      "title_zh": "昼夜节律与生物钟怎样维持并与环境对齐",
+      "open_problem_zh": "在没有外界明暗线索时，不同生命类群怎样靠转录—翻译反馈或纯蛋白磷酸化振荡维持约 24 小时的节律，又怎样把时间信号传给代谢、行为和发育。",
+      "species": [
+        {
+          "species_id": "platynereis-dumerilii",
+          "contribution_zh": "海洋多毛类同时整合营养状态与月相节律，用于比较昼夜钟与月周期调控。",
+          "status": "partial"
+        },
+        {
+          "species_id": "drosophila-melanogaster",
+          "contribution_zh": "果蝇的 period 等时钟基因奠定了动物昼夜节律分子遗传学的基础。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "arabidopsis-thaliana",
+          "contribution_zh": "模式植物中的光周期和生物钟通路揭示了植物怎样把日照长度转化为开花信号。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "neurospora-crassa",
+          "contribution_zh": "通过对 frequency（frq）时钟突变体的研究，确立了真核生物转录—翻译负反馈昼夜振荡模型，并揭示蓝光如何通过 WCC 复合物校准生物钟。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "synechococcus-elongatus",
+          "contribution_zh": "三种时钟蛋白 KaiA、KaiB、KaiC 加上 ATP 就能在试管中重建约 24 小时的磷酸化振荡，证明昼夜生物钟不必依赖转录和翻译。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "mus-musculus",
+          "contribution_zh": "通过化学诱变筛选出首个哺乳动物昼夜节律突变体 Clock，进而阐明了哺乳动物视交叉上核主钟与外周器官时钟的分子反馈网络。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "mimosa-pudica",
+          "contribution_zh": "1729 年德梅朗在持续黑暗中观察到含羞草叶片仍按昼夜开合，提供了内源生物钟最早的实验记录；其叶枕也能借钙信号和电信号实现快速闭合。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "host-parasite-arms-races",
+      "title_zh": "宿主与病原体、寄生虫怎样进行演化军备竞赛",
+      "open_problem_zh": "宿主怎样识别并抵御病毒、真菌和寄生动物，病原体与寄生者又怎样反制免疫或操纵宿主行为，双方在基因层面的对抗如何持续。",
+      "species": [
+        {
+          "species_id": "plasmodium-falciparum",
+          "contribution_zh": "通过亚端粒区 var 基因家族不断切换表面黏附抗原，逃避宿主免疫清除。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "phytophthora-infestans",
+          "contribution_zh": "重复序列富集的基因组区域承载快速演化的效应蛋白基因，用来攻破植物免疫。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "puccinia-graminis",
+          "contribution_zh": "小麦秆锈菌可通过体细胞杂交交换整套细胞核，快速产生突破作物抗病基因的新毒力组合。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "entomophthora-muscae",
+          "contribution_zh": "感染蝇类后改变其行为并促使其停留在高处散布孢子，是真菌操纵昆虫宿主的案例。",
+          "status": "partial"
+        },
+        {
+          "species_id": "streptococcus-thermophilus",
+          "contribution_zh": "2007 年首次在酸奶发酵菌中实验证明 CRISPR-Cas 系统是细菌的获得性抗噬菌体免疫：捕获病毒 DNA 片段作为记忆，并据此切割再次入侵的噬菌体。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "linum-usitatissimum",
+          "contribution_zh": "亚麻与亚麻锈菌的遗传杂交催生了植物病理学基石「基因对基因」假说，后来又在分子水平上证明植物抗病蛋白可直接识别病原体效应蛋白。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ophiocordyceps-unilateralis",
+          "contribution_zh": "寄生于木蚁后能精准操纵其行为，促使病蚁爬到温湿度最适宜的叶片背面死咬叶脉固定，从而最大化真菌子实体生长和孢子传播。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "biomphalaria-glabrata",
+          "contribution_zh": "曼氏血吸虫的主要中间宿主，拥有高度多样化的纤维蛋白原相关蛋白（FREP）家族，与血吸虫多态黏蛋白（SmPoMuc）展开经典的无脊椎动物分子军备竞赛。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "speciation-adaptive-radiation",
+      "title_zh": "新物种怎样分化出来，少数祖先又怎样快速适应辐射",
+      "open_problem_zh": "生殖隔离怎样在自然选择、传粉者转换或基因组分化中建立，以及少数祖先为何能在短时间内分化出大量形态和生态迥异的后代。",
+      "species": [
+        {
+          "species_id": "geospiza-fortis",
+          "contribution_zh": "加拉帕戈斯群岛长达数十年的野外追踪实时记录了干旱和种间竞争驱动的喙形演化，基因组研究进一步锁定了 ALX1 和 HMGA2 等控制喙形与喙大小的位点。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "gasterosteus-aculeatus",
+          "contribution_zh": "末次冰期后海洋三刺鱼反复侵入世界各地的淡水湖泊，多次独立丢失骨板和腹棘；研究证明这种平行演化反复利用了 Eda 既有变异和 Pitx1 增强子缺失。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "mimulus-lewisii",
+          "contribution_zh": "与红花近缘种之间仅交换单个花色基因座（YUP），就能显著改变熊蜂和蜂鸟的访问偏好，直接证明少数主效基因即可在植物中建立传粉者隔离。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "saccharomyces-paradoxus",
+          "contribution_zh": "酿酒酵母现存最近的野生姐妹种，两者杂交产生的子囊孢子存活率极低；研究表明基因组序列分歧配合错配修复系统会抑制减数分裂重组，从而造成合子后生殖隔离。",
+          "status": "settled-for-this-case"
         }
       ]
     }
@@ -1299,7 +1470,8 @@
       "dna-repair-extremes"
     ],
     "riftia-pachyptila": [
-      "symbiosis"
+      "symbiosis",
+      "energy-metabolism"
     ],
     "sapria-himalayana": [
       "eukaryote-organelles",
@@ -1323,7 +1495,8 @@
       "symbiosis"
     ],
     "calypte-anna": [
-      "sensory-behaviour"
+      "sensory-behaviour",
+      "energy-metabolism"
     ],
     "apis-mellifera": [
       "sex-reproduction",
@@ -1493,18 +1666,22 @@
     ],
     "prochlorococcus-marinus": [
       "genome-size",
-      "eukaryote-organelles"
+      "eukaryote-organelles",
+      "energy-metabolism"
     ],
     "arabidopsis-thaliana": [
       "development-body-plan",
-      "genome-size"
+      "genome-size",
+      "circadian-clocks"
     ],
     "drosophila-melanogaster": [
-      "development-body-plan"
+      "development-body-plan",
+      "circadian-clocks"
     ],
     "plasmodium-falciparum": [
       "adaptive-immunity",
-      "eukaryote-organelles"
+      "eukaryote-organelles",
+      "host-parasite-arms-races"
     ],
     "nematostella-vectensis": [
       "development-body-plan",
@@ -1669,7 +1846,8 @@
       "genome-size"
     ],
     "methanocaldococcus-jannaschii": [
-      "dna-repair-extremes"
+      "dna-repair-extremes",
+      "energy-metabolism"
     ],
     "encephalitozoon-cuniculi": [
       "eukaryote-organelles"
@@ -1699,7 +1877,8 @@
       "sensory-behaviour"
     ],
     "phytophthora-infestans": [
-      "genome-size"
+      "genome-size",
+      "host-parasite-arms-races"
     ],
     "cyanophora-paradoxa": [
       "eukaryote-organelles"
@@ -1720,7 +1899,8 @@
       "eukaryote-organelles"
     ],
     "puccinia-graminis": [
-      "sex-reproduction"
+      "sex-reproduction",
+      "host-parasite-arms-races"
     ],
     "strigamia-maritima": [
       "land-transition"
@@ -1732,7 +1912,8 @@
       "eukaryote-organelles"
     ],
     "platynereis-dumerilii": [
-      "development-body-plan"
+      "development-body-plan",
+      "circadian-clocks"
     ],
     "patiria-miniata": [
       "regeneration"
@@ -1750,7 +1931,8 @@
       "symbiosis"
     ],
     "entomophthora-muscae": [
-      "genome-size"
+      "genome-size",
+      "host-parasite-arms-races"
     ],
     "geobacter-sulfurreducens": [
       "energy-metabolism"
@@ -1829,6 +2011,57 @@
     ],
     "brachionus-plicatilis": [
       "dna-repair-extremes"
+    ],
+    "kalanchoe-fedtschenkoi": [
+      "energy-metabolism"
+    ],
+    "ictidomys-tridecemlineatus": [
+      "energy-metabolism"
+    ],
+    "trametes-versicolor": [
+      "energy-metabolism"
+    ],
+    "methanothermobacter-thermautotrophicus": [
+      "energy-metabolism"
+    ],
+    "neurospora-crassa": [
+      "circadian-clocks"
+    ],
+    "synechococcus-elongatus": [
+      "circadian-clocks",
+      "energy-metabolism"
+    ],
+    "mus-musculus": [
+      "circadian-clocks"
+    ],
+    "mimosa-pudica": [
+      "circadian-clocks",
+      "sensory-behaviour"
+    ],
+    "streptococcus-thermophilus": [
+      "host-parasite-arms-races"
+    ],
+    "linum-usitatissimum": [
+      "host-parasite-arms-races"
+    ],
+    "ophiocordyceps-unilateralis": [
+      "host-parasite-arms-races"
+    ],
+    "biomphalaria-glabrata": [
+      "host-parasite-arms-races"
+    ],
+    "geospiza-fortis": [
+      "speciation-adaptive-radiation"
+    ],
+    "gasterosteus-aculeatus": [
+      "speciation-adaptive-radiation",
+      "development-body-plan"
+    ],
+    "mimulus-lewisii": [
+      "speciation-adaptive-radiation"
+    ],
+    "saccharomyces-paradoxus": [
+      "speciation-adaptive-radiation"
     ]
   }
 }
