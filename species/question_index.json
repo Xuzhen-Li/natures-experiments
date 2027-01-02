@@ -1,6 +1,6 @@
 {
   "schema_version": "question-index-1",
-  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 197 species across 21 questions.",
+  "note": "Big biological questions derived from the species pages. A species may belong to more than one question. Status is settled-for-this-case, partial, contested, or open. Updated for 213 species across 25 questions.",
   "questions": [
     {
       "id": "eukaryote-organelles",
@@ -1327,6 +1327,11 @@
           "species_id": "carnegiea-gigantea",
           "contribution_zh": "美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "leptonycteris-yerbabuenae",
+          "contribution_zh": "美洲干旱区龙舌兰与巨柱仙人掌的核心哺乳动物传粉者，展现了夜间悬停吸蜜、长鼻长舌形态及超快糖代谢的协同适应。",
+          "status": "settled-for-this-case"
         }
       ]
     },
@@ -1368,6 +1373,11 @@
         {
           "species_id": "mimosa-pudica",
           "contribution_zh": "1729 年德梅朗在持续黑暗中观察到含羞草叶片仍按昼夜开合，提供了内源生物钟最早的实验记录；其叶枕也能借钙信号和电信号实现快速闭合。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "danaus-plexippus",
+          "contribution_zh": "揭示多代接力迁徙 4000 公里的昆虫如何用“触角生物钟”校正太阳罗盘，并在阴天启用蓝光依赖的磁倾角罗盘备份。",
           "status": "settled-for-this-case"
         }
       ]
@@ -1420,6 +1430,26 @@
         {
           "species_id": "candida-albicans",
           "contribution_zh": "同一套基因组能在「白色」与「不透明」两种截然不同的细胞状态间随机切换，并通过主控因子 Wor1 的正反馈环路在多代细胞分裂中稳定遗传。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "streptococcus-pneumoniae",
+          "contribution_zh": "格里菲斯与艾弗里转化实验的模式细菌，首次直接证明 DNA 是可跨菌株水平转移的遗传物质，并揭示自然感受态介导的同源重组。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "agrobacterium-tumefaciens",
+          "contribution_zh": "自然界的“跨界基因工程师”，通过 Ti 质粒与 IV 型分泌系统把 T-DNA 直接整合进植物核基因组。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "bemisia-tabaci",
+          "contribution_zh": "从寄主植物水平窃取了酚苷丙二酰基转移酶基因 BtPMaT1，借此中和植物化学防御毒素并扩张为超级广食性害虫。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "pseudomonas-aeruginosa",
+          "contribution_zh": "细菌群体感应（LasI/LasR 与 RhlI/RhlR）、生物膜协作与“公共品作弊者”社会演化博弈的核心实验模型。",
           "status": "settled-for-this-case"
         }
       ]
@@ -1509,6 +1539,11 @@
         {
           "species_id": "ovis-aries",
           "contribution_zh": "1997 年由成年母羊乳腺细胞核移植诞生的多利羊，首次证明高度分化的哺乳动物成体体细胞核并未永久丢失发育全能性，可被卵母细胞质重编程。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ipomoea-batatas",
+          "contribution_zh": "所有被检测的栽培甘薯品种基因组中都保留了来自农杆菌的古老 T-DNA 片段且仍在表达，是人类餐桌上的“天然转基因作物”。",
           "status": "settled-for-this-case"
         }
       ]
@@ -1616,6 +1651,149 @@
           "species_id": "carnegiea-gigantea",
           "contribution_zh": "美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。",
           "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ophrys-sphegodes",
+          "contribution_zh": "化学拟态与性欺骗传粉的经典植物：不产花蜜，而是精准复刻雌性独居蜂的性信息素烷烃/烯烃配比诱骗雄蜂“假交配”传粉。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "horizontal-gene-transfer",
+      "title_zh": "基因怎样跨越物种甚至跨界水平转移并重塑适应性",
+      "open_problem_zh": "外源 DNA 如何突破物种与界级生殖隔离进入受体基因组，并在细菌、植物与动物中获得稳定表达、驱动新功能与快速适应。",
+      "species": [
+        {
+          "species_id": "adineta-vaga",
+          "contribution_zh": "蛭形轮虫在长期无性生殖中从细菌、真菌和植物获取了大量外源基因，是动物水平基因转移的极端案例。",
+          "status": "partial"
+        },
+        {
+          "species_id": "elysia-chlorotica",
+          "contribution_zh": "绿叶海蛞蝓从藻类摄取叶绿体并长期维持光合作用，引发了关于跨界基因转移与盗食质体边界的经典讨论。",
+          "status": "partial"
+        },
+        {
+          "species_id": "streptococcus-pneumoniae",
+          "contribution_zh": "格里菲斯与艾弗里转化实验的模式细菌，首次直接证明 DNA 是可跨菌株水平转移的遗传物质，并揭示自然感受态介导的同源重组。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "agrobacterium-tumefaciens",
+          "contribution_zh": "自然界的“跨界基因工程师”，通过 Ti 质粒与 IV 型分泌系统把 T-DNA 直接整合进植物核基因组。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ipomoea-batatas",
+          "contribution_zh": "所有被检测的栽培甘薯品种基因组中都保留了来自农杆菌的古老 T-DNA 片段且仍在表达，是人类餐桌上的“天然转基因作物”。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "bemisia-tabaci",
+          "contribution_zh": "从寄主植物水平窃取了酚苷丙二酰基转移酶基因 BtPMaT1，借此中和植物化学防御毒素并扩张为超级广食性害虫。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "eusociality-cooperation",
+      "title_zh": "真社会性、群体分工与利他合作怎样演化并维持稳定",
+      "open_problem_zh": "个体为何愿意放弃自身繁殖而服务群体？亲缘选择、社会超级基因、群体感应和监督机制如何共同防止作弊者瓦解合作系统。",
+      "species": [
+        {
+          "species_id": "apis-mellifera",
+          "contribution_zh": "西方蜜蜂是真社会性昆虫的经典模式，展现了工蜂不育、蜂王浆表观调控与群体觅食舞蹈。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "heterocephalus-glaber",
+          "contribution_zh": "裸鼹鼠是哺乳动物中罕见的真社会性物种，拥有单繁殖雌体主导的地下协作群体。",
+          "status": "partial"
+        },
+        {
+          "species_id": "dictyostelium-discoideum",
+          "contribution_zh": "盘基网柄菌在饥饿时聚合成多细胞子实体，部分细胞牺牲形成柄部，是研究多细胞合作与作弊博弈的经典模型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "atta-cephalotes",
+          "contribution_zh": "拥有高度多态工蚁品级与专性真菌农业，揭示了超个体社会分工、基因组代谢退化与跨界共生网络的协同演化。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "macrotermes-natalensis",
+          "contribution_zh": "在二倍体昆虫中独立于膜翅目演化出真社会性、蚁后长寿与鸡枞菌农业，并建造可自主通风控温的巨型蚁丘。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "solenopsis-invicta",
+          "contribution_zh": "发现控制单蚁后与多蚁后社会制度的 Y 染色体式“社会超级基因”（SB/Sb），首次将复杂社会结构直接定位到一条抑制重组染色体。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "pseudomonas-aeruginosa",
+          "contribution_zh": "细菌群体感应（LasI/LasR 与 RhlI/RhlR）、生物膜协作与“公共品作弊者”社会演化博弈的核心实验模型。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "magnetoreception-navigation",
+      "title_zh": "生物怎样感知地球磁场并完成跨洲跨洋的精准迁徙导航",
+      "open_problem_zh": "从细菌磁小体到候鸟视网膜隐花色素与海龟地磁图谱，生物体用怎样的物理化学感受器和神经时钟整合方向、纬度与归巢信息。",
+      "species": [
+        {
+          "species_id": "erithacus-rubecula",
+          "contribution_zh": "光依赖磁倾角罗盘行为与视网膜隐花色素 Cry4 自由基对量子磁敏机制的旗舰候鸟模型。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "caretta-caretta",
+          "contribution_zh": "证明刚孵化的幼龟天生具备“双坐标地磁图谱”，能读取磁倾角与磁场强度组合并在跨越大西洋环流后精准回到出生地海滩。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "danaus-plexippus",
+          "contribution_zh": "揭示多代接力迁徙 4000 公里的昆虫如何用“触角生物钟”校正太阳罗盘，并在阴天启用蓝光依赖的磁倾角罗盘备份。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "magnetospirillum-gryphiswaldense",
+          "contribution_zh": "趋磁细菌遗传模式株，完整解析了原核细胞内合成纳米磁铁矿晶体并组装成“磁小体指南针链”的基因组岛与细胞骨架机制。",
+          "status": "settled-for-this-case"
+        }
+      ]
+    },
+    {
+      "id": "pollination-coevolution",
+      "title_zh": "植物与传粉者怎样在互惠、欺骗与特化中协同演化",
+      "open_problem_zh": "花冠形态、气味化学与传粉动物的口器、行为如何相互锁定，并在互利共生与性欺骗之间推动被子植物与传粉者的共同多样化。",
+      "species": [
+        {
+          "species_id": "apis-mellifera",
+          "contribution_zh": "西方蜜蜂作为广谱传粉昆虫，与众多被子植物形成了花色、花香与报酬机制的协同演化。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "ophrys-sphegodes",
+          "contribution_zh": "化学拟态与性欺骗传粉的经典植物：不产花蜜，而是精准复刻雌性独居蜂的性信息素烷烃/烯烃配比诱骗雄蜂“假交配”传粉。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "angraecum-sesquipedale",
+          "contribution_zh": "30 厘米超长花距让达尔文在 1862 年成功预言马达加斯加必存在超长口器天蛾，成为协同演化“军备竞赛”与预测科学史的标志。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "tegeticula-yuccasella",
+          "contribution_zh": "专性主动传粉与寄主“选择性落花制裁”的经典互利共生系统，揭示互惠关系如何通过惩罚作弊者防止退化为寄生。",
+          "status": "settled-for-this-case"
+        },
+        {
+          "species_id": "leptonycteris-yerbabuenae",
+          "contribution_zh": "美洲干旱区龙舌兰与巨柱仙人掌的核心哺乳动物传粉者，展现了夜间悬停吸蜜、长鼻长舌形态及超快糖代谢的协同适应。",
+          "status": "settled-for-this-case"
         }
       ]
     }
@@ -1642,7 +1820,8 @@
     ],
     "heterocephalus-glaber": [
       "dna-repair-extremes",
-      "ageing"
+      "ageing",
+      "eusociality-cooperation"
     ],
     "neoceratodus-forsteri": [
       "development-body-plan",
@@ -1676,7 +1855,8 @@
     ],
     "elysia-chlorotica": [
       "eukaryote-organelles",
-      "symbiosis"
+      "symbiosis",
+      "horizontal-gene-transfer"
     ],
     "calypte-anna": [
       "sensory-behaviour",
@@ -1687,7 +1867,9 @@
       "ageing",
       "sensory-behaviour",
       "epigenetics-reprogramming",
-      "learning-memory-cognition"
+      "learning-memory-cognition",
+      "eusociality-cooperation",
+      "pollination-coevolution"
     ],
     "ramazzottius-varieornatus": [
       "dna-repair-extremes",
@@ -1821,7 +2003,8 @@
     "dictyostelium-discoideum": [
       "multicellularity",
       "sex-reproduction",
-      "secondary-metabolism"
+      "secondary-metabolism",
+      "eusociality-cooperation"
     ],
     "trypanosoma-brucei": [
       "development-body-plan"
@@ -1847,7 +2030,8 @@
     ],
     "adineta-vaga": [
       "sex-reproduction",
-      "dna-repair-extremes"
+      "dna-repair-extremes",
+      "horizontal-gene-transfer"
     ],
     "daphnia-pulex": [
       "genome-size",
@@ -2307,6 +2491,62 @@
     ],
     "carnegiea-gigantea": [
       "convergent-evolution-mimicry",
+      "energy-metabolism"
+    ],
+    "streptococcus-pneumoniae": [
+      "horizontal-gene-transfer",
+      "host-parasite-arms-races"
+    ],
+    "agrobacterium-tumefaciens": [
+      "horizontal-gene-transfer",
+      "host-parasite-arms-races"
+    ],
+    "ipomoea-batatas": [
+      "horizontal-gene-transfer",
+      "domestication-artificial-selection"
+    ],
+    "bemisia-tabaci": [
+      "horizontal-gene-transfer",
+      "host-parasite-arms-races"
+    ],
+    "atta-cephalotes": [
+      "eusociality-cooperation"
+    ],
+    "macrotermes-natalensis": [
+      "eusociality-cooperation"
+    ],
+    "solenopsis-invicta": [
+      "eusociality-cooperation"
+    ],
+    "pseudomonas-aeruginosa": [
+      "eusociality-cooperation",
+      "host-parasite-arms-races"
+    ],
+    "erithacus-rubecula": [
+      "magnetoreception-navigation"
+    ],
+    "caretta-caretta": [
+      "magnetoreception-navigation"
+    ],
+    "danaus-plexippus": [
+      "magnetoreception-navigation",
+      "circadian-clocks"
+    ],
+    "magnetospirillum-gryphiswaldense": [
+      "magnetoreception-navigation"
+    ],
+    "ophrys-sphegodes": [
+      "pollination-coevolution",
+      "convergent-evolution-mimicry"
+    ],
+    "angraecum-sesquipedale": [
+      "pollination-coevolution"
+    ],
+    "tegeticula-yuccasella": [
+      "pollination-coevolution"
+    ],
+    "leptonycteris-yerbabuenae": [
+      "pollination-coevolution",
       "energy-metabolism"
     ]
   }

@@ -13,7 +13,7 @@
 
 </div>
 
-已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。 Batch 1 (2027-01-02) 新增物种的论文配图在 [Batch 1 (2027-01-02) 配图](figures/verified_20270102_batch1/README.md)。 Batch 2 (2027-01-02) 新增物种的论文配图在 [Batch 2 (2027-01-02) 配图](figures/verified_20270102_batch2/README.md)。
+已核验的物种照片和论文配图（公有领域、CC0 或 CC BY）集中在[配图库](figures/verified_20261224/README.md)（[中文版](figures/verified_20261224/README.zh.md)），并已放进对应的物种档案。2026-12-31 新增的六个物种所用照片和论文配图在[新一批配图](figures/verified_20261231/README.md)。2027-01-01 这一批新增物种的论文配图在[这一批配图](figures/verified_20270101/README.md)和[随后一批配图](figures/verified_20270101_wave5/README.md)。Wave 6 新增物种的论文配图在[Wave 6 配图](figures/verified_20270101_wave6/README.md)。Wave 7 新增物种的论文配图在[Wave 7 配图](figures/verified_20270101_wave7/README.md)。Wave 8 新增物种的论文配图在[Wave 8 配图](figures/verified_20270101_wave8/README.md)。Wave 12 新增物种的论文配图在[Wave 12 配图](figures/verified_20270101_wave12/README.md)。Wave 13 新增物种的论文配图在[Wave 13 配图](figures/verified_20270101_wave13/README.md)。随后新增的六个物种所用论文配图在[六个新物种的配图](figures/verified_20270101_wave13c/README.md)。Wave 14 新增物种所用论文配图在[Wave 14 配图](figures/verified_20270101_wave14a/README.md)。Wave 14 第二批新增物种的论文配图在[Wave 14 第二批配图](figures/verified_20270101_wave14c/README.md)。Wave 14 第三批新增物种的论文配图在[Wave 14 第三批配图](figures/verified_20270101_wave14d/README.md)。Wave 14 第五批新增物种的论文配图在[Wave 14 第五批配图](figures/verified_20270101_wave14z/README.md)。火炬松、葡萄、水稻、构巢曲霉和布氏锥虫等物种补充的论文配图见[Wave 14 第六批补充配图](figures/verified_20270101_wave14x/README.md)。水蚤、鳉鱼、海鞘、海兔、海参、地蜈蚣和群居刺胞动物等物种补充的论文配图见[Wave 14 第五批补充配图](figures/verified_20270101_wave14t/README.md)。水螅、海葵、轮虫等八个动物物种补充的论文配图见[Wave 14 第四批补充配图](figures/verified_20270101_wave14r/README.md)。地钱、真菌、藻类和微生物等八个物种补充的论文配图见[Wave 14 第三批补充配图](figures/verified_20270101_wave14m/README.md)。Wave 14 第四批新增物种的论文配图在[Wave 14 第四批配图](figures/verified_20270101_wave14k/README.md)。另一批八个原有物种补充的论文配图见[Wave 14 第二批补充配图](figures/verified_20270101_wave14i/README.md)。Wave 14 为八个原有物种补充的论文配图见[Wave 14 补充配图](figures/verified_20270101_wave14e/README.md)。补充的海栖热袍菌和 Encephalitozoon cuniculi 显微照片见[补充显微照片](figures/verified_20270101_wave14b/README.md)。另有 21 个原有物种补充的论文配图见[补充配图](figures/verified_20270101_wave13_supplement/README.md)。 Batch 1 (2027-01-02) 新增物种的论文配图在 [Batch 1 (2027-01-02) 配图](figures/verified_20270102_batch1/README.md)。 Batch 2 (2027-01-02) 新增物种的论文配图在 [Batch 2 (2027-01-02) 配图](figures/verified_20270102_batch2/README.md)。 Batch 3 (2027-01-02): 水平基因转移、真社会性与合作、磁感受与迁徙导航、传粉与协同演化 新增物种的论文配图在 [Batch 3 (2027-01-02): 水平基因转移、真社会性与合作、磁感受与迁徙导航、传粉与协同演化 配图](figures/verified_20270102_batch3/README.md)。
 
 数亿年的演化史中，自然界留下了许多极端表型的实例。长颈鹿在两倍于常人的血压下抬头觅食；裸鼹鼠寿命超过三十年且极少发生肿瘤，断氧十八分钟后仍能改用果糖保护大脑；安氏蜂鸟将鲜味受体改用于感知糖分，又丢失 `FBP2` 以维持悬停飞行；横纲水熊虫借助特有的染色质保护蛋白 `Dsup` 耐受辐射与干涸；加州双斑蛸凭原钙黏蛋白家族扩增与广泛的神经 mRNA 实时重编码，演化出无脊椎动物中最庞大的大脑。动物之外，捕蝇草没有神经元，却能通过 `DmMSL10/FLYC1` 连续计数两次触发毛刺激并迅速合夹；狗蔷薇以双峰着丝粒维持五倍体繁殖，绕开了奇数多倍体通常不育的限制；网脉瓶尔小草在一枚巴掌大的心形蕨叶里容纳了超过一千二百条染色体；白骨壤扎根海水滩涂并将盐分泵出体外结晶；毒鹅膏则由核糖体直接合成致命的双环八肽。
 
@@ -1475,6 +1475,118 @@
       <p><strong>巨人柱（萨瓜罗仙人掌） <em>Carnegiea gigantea</em></strong> · <code>Magnoliopsida · Cactaceae</code> · <code>新兴模型</code></p>
       <p>跨大陆旱生趋同演化的标志植物：肉质储水茎、叶变针刺加 CAM 光合，与非洲多肉大戟惊人相似。</p>
       <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=carnegiea-gigantea">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Cerebrospinal_fluid_differential_in_bacterial_meningitis_-_Wright-Giemsa_stain.jpg/960px-Cerebrospinal_fluid_differential_in_bacterial_meningitis_-_Wright-Giemsa_stain.jpg" alt="肺炎链球菌 Streptococcus pneumoniae" width="100%" />
+      <p><strong>肺炎链球菌 <em>Streptococcus pneumoniae</em></strong> · <code>Bacilli · Streptococcaceae</code> · <code>已解经典</code></p>
+      <p>自然转化与“DNA 是遗传物质”的起点：通过感受态摄取环境外源 DNA，迅速交换荚膜与耐药基因。</p>
+      <p><a href="species/Bacteria/Firmicutes/Bacilli/Lactobacillales/Streptococcaceae/Streptococcus/Streptococcus_pneumoniae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=streptococcus-pneumoniae">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Agrobacterium_tumefaciens_-_Agalla_de_la_corona_%286896084714%29.jpg/960px-Agrobacterium_tumefaciens_-_Agalla_de_la_corona_%286896084714%29.jpg" alt="根癌农杆菌 Agrobacterium tumefaciens" width="100%" />
+      <p><strong>根癌农杆菌 <em>Agrobacterium tumefaciens</em></strong> · <code>Alphaproteobacteria · Rhizobiaceae</code> · <code>已解经典</code></p>
+      <p>跨界水平基因转移的天然工程师：将 Ti 质粒上的 T-DNA 注入植物细胞核并诱发冠瘿瘤。</p>
+      <p><a href="species/Bacteria/Proteobacteria/Alphaproteobacteria/Rhizobiales/Rhizobiaceae/Agrobacterium/Agrobacterium_tumefaciens/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=agrobacterium-tumefaciens">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ipomoea_batatas_006.JPG/960px-Ipomoea_batatas_006.JPG" alt="甘薯（红薯） Ipomoea batatas" width="100%" />
+      <p><strong>甘薯（红薯） <em>Ipomoea batatas</em></strong> · <code>Magnoliopsida · Convolvulaceae</code> · <code>已解经典</code></p>
+      <p>天然跨界转基因作物：所有栽培甘薯基因组里都嵌有数千年前农杆菌整合进来的表达型 T-DNA。</p>
+      <p><a href="species/Plantae/Tracheophyta/Magnoliopsida/Solanales/Convolvulaceae/Ipomoea/Ipomoea_batatas/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ipomoea-batatas">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Bemisia_tabaci_from_USDA_1.jpg/960px-Bemisia_tabaci_from_USDA_1.jpg" alt="烟粉虱 Bemisia tabaci" width="100%" />
+      <p><strong>烟粉虱 <em>Bemisia tabaci</em></strong> · <code>Insecta · Aleyrodidae</code> · <code>已解经典</code></p>
+      <p>偷走植物解毒基因的昆虫：通过跨界水平基因转移获得 BtPMaT1，反制植物酚苷毒素。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Hemiptera/Aleyrodidae/Bemisia/Bemisia_tabaci/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=bemisia-tabaci">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Atta_cephalotes-pjt.jpg/960px-Atta_cephalotes-pjt.jpg" alt="南美切叶蚁 Atta cephalotes" width="100%" />
+      <p><strong>南美切叶蚁 <em>Atta cephalotes</em></strong> · <code>Insecta · Formicidae</code> · <code>已解经典</code></p>
+      <p>百万级地下真菌农场主：多态工蚁流水线分工，与共生真菌和放线菌构成四方互利社会。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Atta/Atta_cephalotes/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=atta-cephalotes">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Macrotermes_natalensis_192187025.jpg/960px-Macrotermes_natalensis_192187025.jpg" alt="纳塔尔大白蚁 Macrotermes natalensis" width="100%" />
+      <p><strong>纳塔尔大白蚁 <em>Macrotermes natalensis</em></strong> · <code>Insecta · Termitidae</code> · <code>已解经典</code></p>
+      <p>二倍体真社会性与真菌农业趋同模型：建造“会呼吸”的数米高蚁丘，与鸡枞菌和肠道菌分工降解木质纤维素。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/Macrotermes_natalensis/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=macrotermes-natalensis">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Fire_ants_01.jpg/960px-Fire_ants_01.jpg" alt="红火蚁 Solenopsis invicta" width="100%" />
+      <p><strong>红火蚁 <em>Solenopsis invicta</em></strong> · <code>Insecta · Formicidae</code> · <code>已解经典</code></p>
+      <p>一条染色体决定社会制度：不重组的社会超级基因（Sb）直接控制蚁群实行单蚁后还是多蚁后制。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Solenopsis/Solenopsis_invicta/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=solenopsis-invicta">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Pseudomonas_aeruginosa_on_blood_agar.jpg/960px-Pseudomonas_aeruginosa_on_blood_agar.jpg" alt="铜绿假单胞菌 Pseudomonas aeruginosa" width="100%" />
+      <p><strong>铜绿假单胞菌 <em>Pseudomonas aeruginosa</em></strong> · <code>Gammaproteobacteria · Pseudomonadaceae</code> · <code>已解经典</code></p>
+      <p>微生物社会学经典模型：通过群体感应信号协调生物膜与公共酶分泌，也真实上演合作者与作弊者的演化博弈。</p>
+      <p><a href="species/Bacteria/Proteobacteria/Gammaproteobacteria/Pseudomonadales/Pseudomonadaceae/Pseudomonas/Pseudomonas_aeruginosa/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=pseudomonas-aeruginosa">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/960px-Erithacus_rubecula_with_cocked_head.jpg" alt="欧亚鸲（欧洲知更鸟） Erithacus rubecula" width="100%" />
+      <p><strong>欧亚鸲（欧洲知更鸟） <em>Erithacus rubecula</em></strong> · <code>Aves · Muscicapidae</code> · <code>已解经典</code></p>
+      <p>量子生物学与候鸟导航旗舰模型：视网膜 Cry4 蛋白在蓝光激发下通过自由基对感知地球磁倾角。</p>
+      <p><a href="species/Animalia/Chordata/Aves/Passeriformes/Muscicapidae/Erithacus/Erithacus_rubecula/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=erithacus-rubecula">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/960px-Loggerhead_sea_turtle.jpg" alt="红海龟（赤蠵龟） Caretta caretta" width="100%" />
+      <p><strong>红海龟（赤蠵龟） <em>Caretta caretta</em></strong> · <code>Reptilia · Cheloniidae</code> · <code>已解经典</code></p>
+      <p>自带大西洋 GPS 的航海家：幼龟天生读懂磁倾角与磁场强度组合，成年后跨越万里精准重返出生海滩。</p>
+      <p><a href="species/Animalia/Chordata/Reptilia/Testudines/Cheloniidae/Caretta/Caretta_caretta/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=caretta-caretta">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/960px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg" alt="黑脉金斑蝶（帝王蝶） Danaus plexippus" width="100%" />
+      <p><strong>黑脉金斑蝶（帝王蝶） <em>Danaus plexippus</em></strong> · <code>Insecta · Nymphalidae</code> · <code>已解经典</code></p>
+      <p>用触角计时看太阳的万里迁徙者：触角生物钟实时补偿太阳方位角移动，并辅以磁罗盘完成跨国越冬迁徙。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Danaus/Danaus_plexippus/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=danaus-plexippus">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Magnetospirillum_cells.jpg/960px-Magnetospirillum_cells.jpg" alt="格氏趋磁螺菌 Magnetospirillum gryphiswaldense" width="100%" />
+      <p><strong>格氏趋磁螺菌 <em>Magnetospirillum gryphiswaldense</em></strong> · <code>Alphaproteobacteria · Magnetospirillaceae</code> · <code>已解经典</code></p>
+      <p>自带纳米指南针的细菌：在胞内磁小体囊泡中精准结晶出 Fe3O4 纳米磁铁，并由肌动蛋白样纤维排成直线沿磁力线游动。</p>
+      <p><a href="species/Bacteria/Proteobacteria/Alphaproteobacteria/Rhodospirillales/Magnetospirillaceae/Magnetospirillum/Magnetospirillum_gryphiswaldense/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=magnetospirillum-gryphiswaldense">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Ophrys_sphegodes_flowers.jpg/960px-Ophrys_sphegodes_flowers.jpg" alt="蛛形眉兰 Ophrys sphegodes" width="100%" />
+      <p><strong>蛛形眉兰 <em>Ophrys sphegodes</em></strong> · <code>Liliopsida · Orchidaceae</code> · <code>已解经典</code></p>
+      <p>靠精准假信息素骗婚传粉的兰花：一滴花蜜不给，靠模拟雌性独居蜂表皮烷烃/烯烃挥发物诱骗雄蜂假交配。</p>
+      <p><a href="species/Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Ophrys/Ophrys_sphegodes/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=ophrys-sphegodes">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Angraecum_sesquipedale_-_Diogo_Correia.jpg/960px-Angraecum_sesquipedale_-_Diogo_Correia.jpg" alt="达尔文星兰（长距彗星兰） Angraecum sesquipedale" width="100%" />
+      <p><strong>达尔文星兰（长距彗星兰） <em>Angraecum sesquipedale</em></strong> · <code>Liliopsida · Orchidaceae</code> · <code>已解经典</code></p>
+      <p>让达尔文成功做出演化预言的兰花：长达 30 厘米的花距与长喙天蛾的口器在漫长协同演化中越拉越长。</p>
+      <p><a href="species/Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Angraecum/Angraecum_sesquipedale/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=angraecum-sesquipedale">在生命树中定位 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tegeticula_yuccasella_127111562.jpg/960px-Tegeticula_yuccasella_127111562.jpg" alt="丝兰蛾 Tegeticula yuccasella" width="100%" />
+      <p><strong>丝兰蛾 <em>Tegeticula yuccasella</em></strong> · <code>Insecta · Prodoxidae</code> · <code>已解经典</code></p>
+      <p>用特化触须搓花粉球的主动传粉者：在丝兰子房产卵并亲手授粉，而丝兰会主动脱落卵太多的花朵惩罚作弊蛾。</p>
+      <p><a href="species/Animalia/Arthropoda/Insecta/Lepidoptera/Prodoxidae/Tegeticula/Tegeticula_yuccasella/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=tegeticula-yuccasella">在生命树中定位 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Leptonycteris_yerbabuenae_5502051.jpg/960px-Leptonycteris_yerbabuenae_5502051.jpg" alt="小长鼻蝠 Leptonycteris yerbabuenae" width="100%" />
+      <p><strong>小长鼻蝠 <em>Leptonycteris yerbabuenae</em></strong> · <code>Mammalia · Phyllostomidae</code> · <code>已解经典</code></p>
+      <p>沙漠巨柱仙人掌与龙舌兰的夜空信使：以超长刷状舌悬停吸蜜，并凭极快糖代谢支撑上千公里迁徙走廊。</p>
+      <p><a href="species/Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md">阅读图文档案</a> · <a href="https://xuzhen-li.github.io/natures-experiments/evo-novel/graph/web/explore.html#species=leptonycteris-yerbabuenae">在生命树中定位 ↗</a></p>
     </td>
   </tr>
   <tr>
