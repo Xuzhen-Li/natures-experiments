@@ -21,14 +21,18 @@
 - [基因组为什么会变得极大、极小，或多出许多套染色体](#genome-size)（27 个物种）
 - [植物和脊椎动物怎样进入陆地生活](#land-transition)（14 个物种）
 - [毒素和特殊代谢物从哪里来，生物怎样不被自己的毒素伤害](#secondary-metabolism)（16 个物种）
-- [生物怎样获取能量、固定碳或捕食其他生物](#energy-metabolism)（14 个物种）
-- [昼夜节律与生物钟怎样维持并与环境对齐](#circadian-clocks)（7 个物种）
-- [宿主与病原体、寄生虫怎样进行演化军备竞赛](#host-parasite-arms-races)（9 个物种）
+- [生物怎样获取能量、固定碳或捕食其他生物](#energy-metabolism)（15 个物种）
+- [昼夜节律与生物钟怎样维持并与环境对齐](#circadian-clocks)（8 个物种）
+- [宿主与病原体、寄生虫怎样进行演化军备竞赛](#host-parasite-arms-races)（13 个物种）
 - [新物种怎样分化出来，少数祖先又怎样快速适应辐射](#speciation-adaptive-radiation)（6 个物种）
-- [人类的驯化与人工选择怎样在短时间内重塑物种](#domestication-artificial-selection)（9 个物种）
+- [人类的驯化与人工选择怎样在短时间内重塑物种](#domestication-artificial-selection)（10 个物种）
 - [DNA 序列不变时，表观遗传状态怎样保存、传递与重置](#epigenetics-reprogramming)（6 个物种）
 - [神经系统怎样写入记忆，不同动物的认知能力怎样演化](#learning-memory-cognition)（7 个物种）
-- [远缘生物为什么会独立演化出相似性状与拟态](#convergent-evolution-mimicry)（4 个物种）
+- [远缘生物为什么会独立演化出相似性状与拟态](#convergent-evolution-mimicry)（5 个物种）
+- [基因怎样跨越物种甚至跨界水平转移并重塑适应性](#horizontal-gene-transfer)（6 个物种）
+- [真社会性、群体分工与利他合作怎样演化并维持稳定](#eusociality-cooperation)（7 个物种）
+- [生物怎样感知地球磁场并完成跨洲跨洋的精准迁徙导航](#magnetoreception-navigation)（4 个物种）
+- [植物与传粉者怎样在互惠、欺骗与特化中协同演化](#pollination-coevolution)（5 个物种）
 
 <a id="eukaryote-organelles"></a>
 
@@ -401,6 +405,7 @@
 | [细长聚球藻 · *Synechococcus elongatus*](Bacteria/Cyanobacteria/Cyanobacteriia/Synechococcales/Synechococcaceae/Synechococcus/Synechococcus_elongatus/README.md) | 三种时钟蛋白 KaiA、KaiB、KaiC 加上 ATP 就能在试管中重建约 24 小时的磷酸化振荡，证明昼夜生物钟不必依赖转录和翻译。 | 这一物种上的关键事实已经比较清楚 |
 | [玉米 · *Zea mays*](Plantae/Tracheophyta/Liliopsida/Poales/Poaceae/Zea/Zea_mays/README.md) | 由多分支的野生大刍草驯化而来，tb1 基因上游调控变化赋予了显著的顶端优势；同时也是 C4 光合作用的经典作物模型。 | 这一物种上的关键事实已经比较清楚 |
 | [巨人柱（萨瓜罗仙人掌） · *Carnegiea gigantea*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md) | 美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。 | 这一物种上的关键事实已经比较清楚 |
+| [小长鼻蝠 · *Leptonycteris yerbabuenae*](Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md) | 美洲干旱区龙舌兰与巨柱仙人掌的核心哺乳动物传粉者，展现了夜间悬停吸蜜、长鼻长舌形态及超快糖代谢的协同适应。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="circadian-clocks"></a>
 
@@ -417,6 +422,7 @@
 | [细长聚球藻 · *Synechococcus elongatus*](Bacteria/Cyanobacteria/Cyanobacteriia/Synechococcales/Synechococcaceae/Synechococcus/Synechococcus_elongatus/README.md) | 三种时钟蛋白 KaiA、KaiB、KaiC 加上 ATP 就能在试管中重建约 24 小时的磷酸化振荡，证明昼夜生物钟不必依赖转录和翻译。 | 这一物种上的关键事实已经比较清楚 |
 | [小家鼠 · *Mus musculus*](Animalia/Chordata/Mammalia/Rodentia/Muridae/Mus/Mus_musculus/README.md) | 通过化学诱变筛选出首个哺乳动物昼夜节律突变体 Clock，进而阐明了哺乳动物视交叉上核主钟与外周器官时钟的分子反馈网络。 | 这一物种上的关键事实已经比较清楚 |
 | [含羞草 · *Mimosa pudica*](Plantae/Tracheophyta/Magnoliopsida/Fabales/Fabaceae/Mimosa/Mimosa_pudica/README.md) | 1729 年德梅朗在持续黑暗中观察到含羞草叶片仍按昼夜开合，提供了内源生物钟最早的实验记录；其叶枕也能借钙信号和电信号实现快速闭合。 | 这一物种上的关键事实已经比较清楚 |
+| [黑脉金斑蝶（帝王蝶） · *Danaus plexippus*](Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Danaus/Danaus_plexippus/README.md) | 揭示多代接力迁徙 4000 公里的昆虫如何用“触角生物钟”校正太阳罗盘，并在阴天启用蓝光依赖的磁倾角罗盘备份。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="host-parasite-arms-races"></a>
 
@@ -435,6 +441,10 @@
 | [偏侧蛇虫草（僵尸蚂蚁真菌） · *Ophiocordyceps unilateralis*](Fungi/Ascomycota/Sordariomycetes/Hypocreales/Ophiocordycipitaceae/Ophiocordyceps/Ophiocordyceps_unilateralis/README.md) | 寄生于木蚁后能精准操纵其行为，促使病蚁爬到温湿度最适宜的叶片背面死咬叶脉固定，从而最大化真菌子实体生长和孢子传播。 | 这一物种上的关键事实已经比较清楚 |
 | [光滑双脐螺 · *Biomphalaria glabrata*](Animalia/Mollusca/Gastropoda/Hygrophila/Planorbidae/Biomphalaria/Biomphalaria_glabrata/README.md) | 曼氏血吸虫的主要中间宿主，拥有高度多样化的纤维蛋白原相关蛋白（FREP）家族，与血吸虫多态黏蛋白（SmPoMuc）展开经典的无脊椎动物分子军备竞赛。 | 这一物种上的关键事实已经比较清楚 |
 | [白色念珠菌 · *Candida albicans*](Fungi/Ascomycota/Saccharomycetes/Saccharomycetales/Debaryomycetaceae/Candida/Candida_albicans/README.md) | 同一套基因组能在「白色」与「不透明」两种截然不同的细胞状态间随机切换，并通过主控因子 Wor1 的正反馈环路在多代细胞分裂中稳定遗传。 | 这一物种上的关键事实已经比较清楚 |
+| [肺炎链球菌 · *Streptococcus pneumoniae*](Bacteria/Firmicutes/Bacilli/Lactobacillales/Streptococcaceae/Streptococcus/Streptococcus_pneumoniae/README.md) | 格里菲斯与艾弗里转化实验的模式细菌，首次直接证明 DNA 是可跨菌株水平转移的遗传物质，并揭示自然感受态介导的同源重组。 | 这一物种上的关键事实已经比较清楚 |
+| [根癌农杆菌 · *Agrobacterium tumefaciens*](Bacteria/Proteobacteria/Alphaproteobacteria/Rhizobiales/Rhizobiaceae/Agrobacterium/Agrobacterium_tumefaciens/README.md) | 自然界的“跨界基因工程师”，通过 Ti 质粒与 IV 型分泌系统把 T-DNA 直接整合进植物核基因组。 | 这一物种上的关键事实已经比较清楚 |
+| [烟粉虱 · *Bemisia tabaci*](Animalia/Arthropoda/Insecta/Hemiptera/Aleyrodidae/Bemisia/Bemisia_tabaci/README.md) | 从寄主植物水平窃取了酚苷丙二酰基转移酶基因 BtPMaT1，借此中和植物化学防御毒素并扩张为超级广食性害虫。 | 这一物种上的关键事实已经比较清楚 |
+| [铜绿假单胞菌 · *Pseudomonas aeruginosa*](Bacteria/Proteobacteria/Gammaproteobacteria/Pseudomonadales/Pseudomonadaceae/Pseudomonas/Pseudomonas_aeruginosa/README.md) | 细菌群体感应（LasI/LasR 与 RhlI/RhlR）、生物膜协作与“公共品作弊者”社会演化博弈的核心实验模型。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="speciation-adaptive-radiation"></a>
 
@@ -468,6 +478,7 @@
 | [家蚕 · *Bombyx mori*](Animalia/Arthropoda/Insecta/Lepidoptera/Bombycidae/Bombyx/Bombyx_mori/README.md) | 唯一被彻底驯化到完全丧失野外飞行与独立存活能力的昆虫；基因组比较揭示了丝腺高产蛋白、食性专一化和行为温顺背后的驯化选择印记。 | 这一物种上的关键事实已经比较清楚 |
 | [米曲霉 · *Aspergillus oryzae*](Fungi/Ascomycota/Eurotiomycetes/Eurotiales/Aspergillaceae/Aspergillus/Aspergillus_oryzae/README.md) | 东亚酱油、清酒和味噌发酵的核心丝状真菌，由产强致癌物黄曲霉毒素的近缘野生黄曲霉驯化而来：不仅扩增了淀粉酶和蛋白酶家族，而且毒素合成基因簇发生了失活。 | 这一物种上的关键事实已经比较清楚 |
 | [绵羊（多利羊体细胞核移植） · *Ovis aries*](Animalia/Chordata/Mammalia/Artiodactyla/Bovidae/Ovis/Ovis_aries/README.md) | 1997 年由成年母羊乳腺细胞核移植诞生的多利羊，首次证明高度分化的哺乳动物成体体细胞核并未永久丢失发育全能性，可被卵母细胞质重编程。 | 这一物种上的关键事实已经比较清楚 |
+| [甘薯（红薯） · *Ipomoea batatas*](Plantae/Tracheophyta/Magnoliopsida/Solanales/Convolvulaceae/Ipomoea/Ipomoea_batatas/README.md) | 所有被检测的栽培甘薯品种基因组中都保留了来自农杆菌的古老 T-DNA 片段且仍在表达，是人类餐桌上的“天然转基因作物”。 | 这一物种上的关键事实已经比较清楚 |
 
 <a id="epigenetics-reprogramming"></a>
 
@@ -512,3 +523,62 @@
 | [墨西哥脂鲤（盲洞鱼） · *Astyanax mexicanus*](Animalia/Chordata/Actinopterygii/Characiformes/Characidae/Astyanax/Astyanax_mexicanus/README.md) | 同一物种同时存在有眼地表鱼和二十多个独立演化出的无眼白化洞穴种群；两者仍可杂交，直接把眼睛退化、色素丢失与高血糖耐受等趋同性状拆解到了具体基因。 | 这一物种上的关键事实已经比较清楚 |
 | [绿安乐蜥 · *Anolis carolinensis*](Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md) | 首个完成全基因组测序的非鸟类爬行动物；它所属的加勒比安乐蜥类群在古巴、牙买加、波多黎各等岛屿上各自独立演化出同一套树冠/树干/草丛生态型。 | 这一物种上的关键事实已经比较清楚 |
 | [巨人柱（萨瓜罗仙人掌） · *Carnegiea gigantea*](Plantae/Tracheophyta/Magnoliopsida/Caryophyllales/Cactaceae/Carnegiea/Carnegiea_gigantea/README.md) | 美洲索诺兰沙漠的柱状巨型仙人掌，以肉质多棱储水茎、叶退化为刺和 CAM 光合作用著称，与非洲多肉大戟科植物构成植物界最著名的跨大陆趋同演化范例。 | 这一物种上的关键事实已经比较清楚 |
+| [蛛形眉兰 · *Ophrys sphegodes*](Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Ophrys/Ophrys_sphegodes/README.md) | 化学拟态与性欺骗传粉的经典植物：不产花蜜，而是精准复刻雌性独居蜂的性信息素烷烃/烯烃配比诱骗雄蜂“假交配”传粉。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="horizontal-gene-transfer"></a>
+
+## 基因怎样跨越物种甚至跨界水平转移并重塑适应性
+
+外源 DNA 如何突破物种与界级生殖隔离进入受体基因组，并在细菌、植物与动物中获得稳定表达、驱动新功能与快速适应。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [游荡旋轮虫 · *Adineta vaga*](Animalia/Rotifera/Eurotatoria/Bdelloidea/Adinetidae/Adineta/Adineta_vaga/README.md) | 蛭形轮虫在长期无性生殖中从细菌、真菌和植物获取了大量外源基因，是动物水平基因转移的极端案例。 | 只解决了问题的一部分 |
+| [绿叶海天牛 · *Elysia chlorotica*](Animalia/Mollusca/Gastropoda/Sacoglossa/Plakobranchidae/Elysia/Elysia_chlorotica/README.md) | 绿叶海蛞蝓从藻类摄取叶绿体并长期维持光合作用，引发了关于跨界基因转移与盗食质体边界的经典讨论。 | 只解决了问题的一部分 |
+| [肺炎链球菌 · *Streptococcus pneumoniae*](Bacteria/Firmicutes/Bacilli/Lactobacillales/Streptococcaceae/Streptococcus/Streptococcus_pneumoniae/README.md) | 格里菲斯与艾弗里转化实验的模式细菌，首次直接证明 DNA 是可跨菌株水平转移的遗传物质，并揭示自然感受态介导的同源重组。 | 这一物种上的关键事实已经比较清楚 |
+| [根癌农杆菌 · *Agrobacterium tumefaciens*](Bacteria/Proteobacteria/Alphaproteobacteria/Rhizobiales/Rhizobiaceae/Agrobacterium/Agrobacterium_tumefaciens/README.md) | 自然界的“跨界基因工程师”，通过 Ti 质粒与 IV 型分泌系统把 T-DNA 直接整合进植物核基因组。 | 这一物种上的关键事实已经比较清楚 |
+| [甘薯（红薯） · *Ipomoea batatas*](Plantae/Tracheophyta/Magnoliopsida/Solanales/Convolvulaceae/Ipomoea/Ipomoea_batatas/README.md) | 所有被检测的栽培甘薯品种基因组中都保留了来自农杆菌的古老 T-DNA 片段且仍在表达，是人类餐桌上的“天然转基因作物”。 | 这一物种上的关键事实已经比较清楚 |
+| [烟粉虱 · *Bemisia tabaci*](Animalia/Arthropoda/Insecta/Hemiptera/Aleyrodidae/Bemisia/Bemisia_tabaci/README.md) | 从寄主植物水平窃取了酚苷丙二酰基转移酶基因 BtPMaT1，借此中和植物化学防御毒素并扩张为超级广食性害虫。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="eusociality-cooperation"></a>
+
+## 真社会性、群体分工与利他合作怎样演化并维持稳定
+
+个体为何愿意放弃自身繁殖而服务群体？亲缘选择、社会超级基因、群体感应和监督机制如何共同防止作弊者瓦解合作系统。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 西方蜜蜂是真社会性昆虫的经典模式，展现了工蜂不育、蜂王浆表观调控与群体觅食舞蹈。 | 这一物种上的关键事实已经比较清楚 |
+| [裸鼹鼠 · *Heterocephalus glaber*](Animalia/Chordata/Mammalia/Rodentia/Bathyergidae/Heterocephalus/Heterocephalus_glaber/README.md) | 裸鼹鼠是哺乳动物中罕见的真社会性物种，拥有单繁殖雌体主导的地下协作群体。 | 只解决了问题的一部分 |
+| [盘基网柄菌 · *Dictyostelium discoideum*](Protozoa/Mycetozoa/Dictyosteliomycetes/Dictyosteliales/Dictyosteliaceae/Dictyostelium/Dictyostelium_discoideum/README.md) | 盘基网柄菌在饥饿时聚合成多细胞子实体，部分细胞牺牲形成柄部，是研究多细胞合作与作弊博弈的经典模型。 | 这一物种上的关键事实已经比较清楚 |
+| [南美切叶蚁 · *Atta cephalotes*](Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Atta/Atta_cephalotes/README.md) | 拥有高度多态工蚁品级与专性真菌农业，揭示了超个体社会分工、基因组代谢退化与跨界共生网络的协同演化。 | 这一物种上的关键事实已经比较清楚 |
+| [纳塔尔大白蚁 · *Macrotermes natalensis*](Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/Macrotermes_natalensis/README.md) | 在二倍体昆虫中独立于膜翅目演化出真社会性、蚁后长寿与鸡枞菌农业，并建造可自主通风控温的巨型蚁丘。 | 这一物种上的关键事实已经比较清楚 |
+| [红火蚁 · *Solenopsis invicta*](Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Solenopsis/Solenopsis_invicta/README.md) | 发现控制单蚁后与多蚁后社会制度的 Y 染色体式“社会超级基因”（SB/Sb），首次将复杂社会结构直接定位到一条抑制重组染色体。 | 这一物种上的关键事实已经比较清楚 |
+| [铜绿假单胞菌 · *Pseudomonas aeruginosa*](Bacteria/Proteobacteria/Gammaproteobacteria/Pseudomonadales/Pseudomonadaceae/Pseudomonas/Pseudomonas_aeruginosa/README.md) | 细菌群体感应（LasI/LasR 与 RhlI/RhlR）、生物膜协作与“公共品作弊者”社会演化博弈的核心实验模型。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="magnetoreception-navigation"></a>
+
+## 生物怎样感知地球磁场并完成跨洲跨洋的精准迁徙导航
+
+从细菌磁小体到候鸟视网膜隐花色素与海龟地磁图谱，生物体用怎样的物理化学感受器和神经时钟整合方向、纬度与归巢信息。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [欧亚鸲（欧洲知更鸟） · *Erithacus rubecula*](Animalia/Chordata/Aves/Passeriformes/Muscicapidae/Erithacus/Erithacus_rubecula/README.md) | 光依赖磁倾角罗盘行为与视网膜隐花色素 Cry4 自由基对量子磁敏机制的旗舰候鸟模型。 | 这一物种上的关键事实已经比较清楚 |
+| [红海龟（赤蠵龟） · *Caretta caretta*](Animalia/Chordata/Reptilia/Testudines/Cheloniidae/Caretta/Caretta_caretta/README.md) | 证明刚孵化的幼龟天生具备“双坐标地磁图谱”，能读取磁倾角与磁场强度组合并在跨越大西洋环流后精准回到出生地海滩。 | 这一物种上的关键事实已经比较清楚 |
+| [黑脉金斑蝶（帝王蝶） · *Danaus plexippus*](Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Danaus/Danaus_plexippus/README.md) | 揭示多代接力迁徙 4000 公里的昆虫如何用“触角生物钟”校正太阳罗盘，并在阴天启用蓝光依赖的磁倾角罗盘备份。 | 这一物种上的关键事实已经比较清楚 |
+| [格氏趋磁螺菌 · *Magnetospirillum gryphiswaldense*](Bacteria/Proteobacteria/Alphaproteobacteria/Rhodospirillales/Magnetospirillaceae/Magnetospirillum/Magnetospirillum_gryphiswaldense/README.md) | 趋磁细菌遗传模式株，完整解析了原核细胞内合成纳米磁铁矿晶体并组装成“磁小体指南针链”的基因组岛与细胞骨架机制。 | 这一物种上的关键事实已经比较清楚 |
+
+<a id="pollination-coevolution"></a>
+
+## 植物与传粉者怎样在互惠、欺骗与特化中协同演化
+
+花冠形态、气味化学与传粉动物的口器、行为如何相互锁定，并在互利共生与性欺骗之间推动被子植物与传粉者的共同多样化。
+
+| 物种 | 它实际提供了什么 | 把握 |
+|---|---|---|
+| [西方蜜蜂 · *Apis mellifera*](Animalia/Arthropoda/Insecta/Hymenoptera/Apidae/Apis/Apis_mellifera/README.md) | 西方蜜蜂作为广谱传粉昆虫，与众多被子植物形成了花色、花香与报酬机制的协同演化。 | 这一物种上的关键事实已经比较清楚 |
+| [蛛形眉兰 · *Ophrys sphegodes*](Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Ophrys/Ophrys_sphegodes/README.md) | 化学拟态与性欺骗传粉的经典植物：不产花蜜，而是精准复刻雌性独居蜂的性信息素烷烃/烯烃配比诱骗雄蜂“假交配”传粉。 | 这一物种上的关键事实已经比较清楚 |
+| [达尔文星兰（长距彗星兰） · *Angraecum sesquipedale*](Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Angraecum/Angraecum_sesquipedale/README.md) | 30 厘米超长花距让达尔文在 1862 年成功预言马达加斯加必存在超长口器天蛾，成为协同演化“军备竞赛”与预测科学史的标志。 | 这一物种上的关键事实已经比较清楚 |
+| [丝兰蛾 · *Tegeticula yuccasella*](Animalia/Arthropoda/Insecta/Lepidoptera/Prodoxidae/Tegeticula/Tegeticula_yuccasella/README.md) | 专性主动传粉与寄主“选择性落花制裁”的经典互利共生系统，揭示互惠关系如何通过惩罚作弊者防止退化为寄生。 | 这一物种上的关键事实已经比较清楚 |
+| [小长鼻蝠 · *Leptonycteris yerbabuenae*](Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md) | 美洲干旱区龙舌兰与巨柱仙人掌的核心哺乳动物传粉者，展现了夜间悬停吸蜜、长鼻长舌形态及超快糖代谢的协同适应。 | 这一物种上的关键事实已经比较清楚 |

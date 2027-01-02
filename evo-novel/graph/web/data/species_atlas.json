@@ -1,8 +1,8 @@
 {
   "schema_version": "02-2026-12-19",
-  "generated_at": "2027-01-02T16:29:24Z",
+  "generated_at": "2027-01-02T17:07:44Z",
   "brand": "天然实验 · Nature's Experiments",
-  "species_count": 197,
+  "species_count": 213,
   "species": [
     {
       "schema_version": "02-2026-12-19",
@@ -15460,6 +15460,198 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "macrotermes-natalensis",
+      "sci_name": "Macrotermes natalensis",
+      "display_species": "纳塔尔大白蚁 · Macrotermes natalensis",
+      "common_zh": "纳塔尔大白蚁",
+      "common_en": "Mound-building fungus-growing termite",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 315803,
+      "oz_ott": 50894,
+      "oz_name": "Macrotermes natalensis",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 50894（Macrotermes natalensis）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "非洲南部稀树草原（地表建造高达数米的土丘）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "没有单倍二倍体也能建出“空调农场”：纳塔尔大白蚁的合作演化",
+      "documentary_story": "与蚂蚁和蜜蜂的“单倍二倍体”不同，白蚁是二倍体昆虫，雌雄工蚁和兵蚁共同劳动，蚁王与蚁后终身配对，独立演化出了同样严密的真社会性。纳塔尔大白蚁在非洲草原上堆砌出高达数米的通风土丘，内部温度与二氧化碳浓度通过昼夜热对流自动调节，为地下培育的共生真菌 *Termitomyces*（鸡枞菌属）提供恒定微环境。[S1]\n\nPoulsen 等（2014）联合解析了大白蚁宿主、共生真菌与肠道菌群的基因组与转录组，揭示了三方精细的“代谢接力”：工蚁先咀嚼枯草木屑并迅速排出初粪形成菌圃，*Termitomyces* 负责分泌木质素降解酶打碎顽固植物细胞壁，随后工蚁吃下富含真菌酶与营养的菌节，再由肠道细菌完成最终的寡糖发酵。这种跨界三方互补解释了白蚁为何能成为非洲稀树草原最核心的碳循环分解者。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于非洲南部稀树草原（地表建造高达数米的土丘）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "macrotermes-natalensis-trait",
+          "name_zh": "没有单倍二倍体也能建出“空调农场”：纳塔尔大白蚁的合作演化",
+          "name_en": "Mound-building fungus-growing termite",
+          "description_zh": "纳塔尔大白蚁在二倍体蜚蠊目中独立演化出百万规模的真社会性群体与真菌农业，并与共生鸡枞菌及肠道微生物形成互补的木质素降解流水线。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "蜚蠊目白蚁科社会性昆虫，包含体态极度膨大、日产卵数万枚的蚁后，以及大小工蚁与大颚兵蚁等二倍体品级。[S1]",
+        "physiology_zh": "二倍体真社会性昆虫，依靠宿主体内酶系、共生 *Termitomyces* 真菌与肠道微生物三方协作高效分解木质纤维素。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_053541935.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 1142482943,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_053541935.1`，组装级别为 Scaffold，总长 1,142,482,943 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "CAZymes",
+          "Termitomyces laccase",
+          "JH",
+          "Vitellogenin"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "apis-mellifera",
+          "sci_name": "Apis mellifera",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "contrast_zh": "不培植真菌、仅靠肠道原生动物消化木材的低等白蚁可作为农业共生演化的近缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "shared_trait_zh": "膜翅目单倍二倍体切叶蚁（*Atta cephalotes*）是真菌农业与真社会性的经典远缘趋同对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Apis mellifera（OTT 461645），远缘参照 Drosophila melanogaster（OTT 505714）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了真社会性并非膜翅目单倍二倍体的专利，并量化了宿主-真菌-肠道菌群三方互补降解植物生物质的基因组基础。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "白蚁蚁后在保持极高繁殖率的同时维持十余年超长寿命而不衰老的分子机制仍在深入研究。[S2]",
+          "negative_ott": 461645,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "symbiosis",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Poulsen et al. (2014). Complementary symbiont contributions to plant decomposition in a fungus-farming termite. *Proceedings of the National Academy of Sciences*.",
+          "doi": "10.1073/pnas.1319718111",
+          "url": "https://doi.org/10.1073/pnas.1319718111"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Harrison MC, Jongepier E, Robertson HM, Arning N, Bitard-Feildel T, Chao H, Childers CP, Dinh H, Doddapaneni H, Dugan S, Gowin J, Greiner C, Han Y, Hu H, Hughes DST, Huylmans AK, Kemena C, Kremer LPM, Lee SL, Lopez-Ezquerra A, Mallet L, Monroy-Kuhn JM, Moser A, Murali SC, Muzny DM, Otani S, Piulachs MD, Poelchau M, Qu J, Schaub F, Wada-Katsumata A, Worley KC, Xie Q, Ylla G, Poulsen M, Gibbs RA, Schal C, Richards S, Belles X, Korb J, Bornberg-Bauer E. (2018). Hemimetabolous genomes reveal molecular basis of termite eusociality. Nature ecology & evolution.",
+          "url": "https://doi.org/10.1038/s41559-017-0459-1"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 315803",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/315803/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 50894）与 GBIF Backbone（8742747）",
+          "url": "https://www.gbif.org/species/8742747"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8742747/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/Macrotermes_natalensis/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Blattodea",
+        "Termitidae",
+        "Macrotermes",
+        "Macrotermes_natalensis"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Blattodea/Termitidae/Macrotermes/Macrotermes_natalensis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "drosophila-melanogaster",
       "sci_name": "Drosophila melanogaster",
       "display_species": "Drosophila melanogaster",
@@ -15686,6 +15878,580 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "bemisia-tabaci",
+      "sci_name": "Bemisia tabaci",
+      "display_species": "烟粉虱 · Bemisia tabaci",
+      "common_zh": "烟粉虱",
+      "common_en": "Silverleaf whitefly",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 7038,
+      "oz_ott": 290577,
+      "oz_name": "Bemisia tabaci",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 290577（Bemisia tabaci）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球热带、亚热带及温室农田（可取食 600 余种植物）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "偷来植物的盾牌去吃植物：烟粉虱的跨界基因窃取",
+      "documentary_story": "植物为了抵御植食性昆虫，会合成酚苷等大量次生代谢毒素，多数昆虫因此只能局限于少数寄主。但烟粉虱却能横扫六百多种农作物。Xia 等（2021）在解析烟粉虱基因组时惊讶地发现，它拥有一个典型的植物源丙二酰基转移酶基因 *BtPMaT1*——该基因在所有其他已知动物中均不存在，系统发育树显示它在约数千万年前通过跨界水平基因转移直接来自被子植物（很可能借助植物病毒作为媒介）。[S1]\n\n功能实验证明，烟粉虱中肠表达的 BtPMaT1 蛋白能够精准催化植物酚苷发生丙二酰化修饰，使毒素失去对昆虫的杀伤力；而当科学家在番茄中表达靶向 *BtPMaT1* 的发夹 RNA 进行 RNAi 沉默时，烟粉虱的解毒防线瞬间崩溃、死亡率剧增。这为“动物也能靠跨界水平基因转移获取生态新能力”提供了最清晰的功能证据之一。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球热带、亚热带及温室农田（可取食 600 余种植物）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "bemisia-tabaci-trait",
+          "name_zh": "偷来植物的盾牌去吃植物：烟粉虱的跨界基因窃取",
+          "name_en": "Silverleaf whitefly",
+          "description_zh": "烟粉虱基因组中存在一个原本只见于陆生植物的解毒酶基因 BtPMaT1，它靠这份来自植物的“遗传赃物”将寄主防御性的酚苷毒素转化为无害物质。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "半翅目粉虱科微小刺吸式昆虫，成虫体长约 1 毫米、翅覆白色蜡粉，口针直接刺入植物韧皮部取食。[S1]",
+        "physiology_zh": "具超广食性与强杀虫剂抗性，中肠高表达植物源水平转移基因 *BtPMaT1* 以解毒植物酚苷。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_918797505.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 609949642,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_918797505.1`，组装级别为 Chromosome，总长 609,949,642 bp，包含 10 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "BtPMaT1",
+          "CYP450",
+          "UGT"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "同属半翅目、缺乏 *BtPMaT1* 基因的蚜虫等刺吸式昆虫对高酚苷寄主更为敏感，可作为功能对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "bombyx-mori",
+          "sci_name": "Bombyx mori",
+          "oz_ott": 440274,
+          "oz_name": "Bombyx mori",
+          "shared_trait_zh": "依靠自身 P450 基因家族扩张解毒的鳞翅目害虫可作为内源演化与水平转移策略的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Bombyx mori（OTT 440274）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "首次在功能层面证实昆虫可通过植物到动物的水平基因转移直接获得针对寄主次生代谢毒素的解毒能力。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "植物基因跨越种系壁垒进入昆虫生殖细胞的具体媒介（如双生病毒或逆转录转座子）尚未直接捕获。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 440274,
+          "problem_tags": [
+            "secondary_metabolism",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "citation": "Xia et al. (2021). Whitefly hijacks a plant detoxification gene that neutralizes plant toxins. *Cell*.",
+          "doi": "10.1016/j.cell.2021.06.010",
+          "url": "https://doi.org/10.1016/j.cell.2021.06.010"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Yates AD, Allen J, Amode RM, Azov AG, Barba M, Becerra A, Bhai J, Campbell LI, Carbajo Martinez M, Chakiachvili M, Chougule K, Christensen M, Contreras-Moreira B, Cuzick A, Da Rin Fioretto L, Davis P, De Silva NH, Diamantakis S, Dyer S, Elser J, Filippi CV, Gall A, Grigoriadis D, Guijarro-Clarke C, Gupta P, Hammond-Kosack KE, Howe KL, Jaiswal P, Kaikala V, Kumar V, Kumari S, Langridge N, Le T, Luypaert M, Maslen GL, Maurel T, Moore B, Muffato M, Mushtaq A, Naamati G, Naithani S, Olson A, Parker A, Paulini M, Pedro H, Perry E, Preece J, Quinton-Tulloch M, Rodgers F, Rosello M, Ruffier M, Seager J, Sitnik V, Szpak M, Tate J, Tello-Ruiz MK, Trevanion SJ, Urban M, Ware D, Wei S, Williams G, Winterbottom A, Zarowiecki M, Finn RD, Flicek P. (2022). Ensembl Genomes 2022: an expanding genome resource for non-vertebrates. Nucleic acids research.",
+          "url": "https://doi.org/10.1093/nar/gkab1007"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 7038",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/7038/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 290577）与 GBIF Backbone（2012126）",
+          "url": "https://www.gbif.org/species/2012126"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2012126/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Hemiptera/Aleyrodidae/Bemisia/Bemisia_tabaci/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Hemiptera",
+        "Aleyrodidae",
+        "Bemisia",
+        "Bemisia_tabaci"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Hemiptera/Aleyrodidae/Bemisia/Bemisia_tabaci/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "atta-cephalotes",
+      "sci_name": "Atta cephalotes",
+      "display_species": "南美切叶蚁 · Atta cephalotes",
+      "common_zh": "南美切叶蚁",
+      "common_en": "Leafcutter ant",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 12957,
+      "oz_ott": 709966,
+      "oz_name": "Atta cephalotes",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 709966（Atta cephalotes）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "中美洲与南美洲热带雨林及林缘（大型地下巢穴）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "在热带雨林地下经营百万规模农场：切叶蚁的超个体分工",
+      "documentary_story": "在热带雨林林地上，一条绵延数十米的绿色“叶子河流”其实是数百万只切叶蚁在搬运刚切下的鲜叶。它们并不具备直接消化植物纤维素的能力，而是把叶片带回庞大的地下巢穴，嚼碎成基质用来专门培育伞菌目真菌（*Leucoagaricus gongylophorus*），再以真菌长出的营养菌丝球（gongylidia）为食。围绕这一“农业系统”，蚁群演化出高度细化的物理品级：大型兵蚁负责守卫、中型工蚁外出切叶搬运、微型园丁蚁负责照料菌圃并清理病原。[S1]\n\nSuen 等（2011）测定了 *Atta cephalotes* 基因组，发现长期专性真菌农业导致切叶蚁丢失了精氨酸合成等关键营养代谢基因，使蚂蚁在生理上彻底依赖共生真菌；与此同时，它们还在体表隐窝培养假诺卡氏菌等放线菌，分泌抗真菌化合物定向抑制寄生菌 *Escovopsis*，构成演化生物学中最著名的多物种超个体合作网络之一。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于中美洲与南美洲热带雨林及林缘（大型地下巢穴）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "atta-cephalotes-trait",
+          "name_zh": "在热带雨林地下经营百万规模农场：切叶蚁的超个体分工",
+          "name_en": "Leafcutter ant",
+          "description_zh": "南美切叶蚁并不直接吃树叶，而是通过体型悬殊的多态工蚁流水线切割叶片、在地下培育专性共生真菌，并借助体表放线菌分泌抗生素维持农场卫生。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "蚁科高度多态社会性昆虫，同巢雌性个体从微型园丁蚁到具巨型上颚的兵蚁与蚁后体重相差可达数百倍。[S1]",
+        "physiology_zh": "单倍二倍体生殖体制，专性依赖真菌共生体提供关键氨基酸与营养，群体利用信息素与抗菌分泌物维持菌圃稳态。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000143395.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 317671980,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000143395.1`，组装级别为 Scaffold，总长 317,671,980 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Vitellogenin",
+          "JH signaling",
+          "Ilp",
+          "Arg biosynthesis loss"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "apis-mellifera",
+          "sci_name": "Apis mellifera",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "contrast_zh": "非真菌农业、工蚁单态的近缘切叶蚁基部类群或普通捕食蚁可作为品级多态与基因组精简的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "shared_trait_zh": "独立演化出真菌农业的培菌白蚁（*Macrotermes*）是跨目趋同演化真社会性农业的经典远缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Apis mellifera（OTT 461645），远缘参照 Drosophila melanogaster（OTT 505714）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "揭示了高度真社会性分工与专性农业共生在基因组代谢精简与社会品级分化上的协同演化机制。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "相同基因组如何受营养与表观信号精确引导分化出多档体型连续或离散的工蚁品级，其发育开关仍在解析。[S2]",
+          "negative_ott": 461645,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "symbiosis",
+            "genome_reduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "genome_reduction"
+      ],
+      "sources": [
+        {
+          "citation": "Suen et al. (2011). The Genome Sequence of the Leaf-Cutter Ant Atta cephalotes Reveals Insights into Its Obligate Symbiotic Lifestyle. *PLoS Genetics*.",
+          "doi": "10.1371/journal.pgen.1002007",
+          "url": "https://doi.org/10.1371/journal.pgen.1002007"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Holt C, Yandell M. (2011). MAKER2: an annotation pipeline and genome-database management tool for second-generation genome projects. BMC bioinformatics.",
+          "url": "https://doi.org/10.1186/1471-2105-12-491"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 12957",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/12957/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 709966）与 GBIF Backbone（5035748）",
+          "url": "https://www.gbif.org/species/5035748"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5035748/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Atta/Atta_cephalotes/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Hymenoptera",
+        "Formicidae",
+        "Atta",
+        "Atta_cephalotes"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Atta/Atta_cephalotes/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "solenopsis-invicta",
+      "sci_name": "Solenopsis invicta",
+      "display_species": "红火蚁 · Solenopsis invicta",
+      "common_zh": "红火蚁",
+      "common_en": "Red imported fire ant",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 13686,
+      "oz_ott": 489862,
+      "oz_name": "Solenopsis invicta",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 489862（Solenopsis invicta）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "原产南美洲泛滥平原，现已入侵北美、东亚及大洋洲开阔农田与草地",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "社会制度写进了一条“社会染色体”：红火蚁的超级基因",
+      "documentary_story": "在红火蚁的世界里，同样一个物种却运行着两种完全不同的“政体”：单蚁后（monogyne）巢穴只容得下一只蚁后，工蚁会处死任何外来蚁后；多蚁后（polygyne）巢穴则容纳几十甚至上百只蚁后和平共处，形成连片超级群落。Wang 等（2013）通过群体基因组学发现，这一社会分野由一个横跨 13 兆碱基、包含 600 多个基因的染色体重排倒位区——社会超级基因（*SB* 与 *Sb*）控制。[S1]\n\n携带 *SB/SB* 的蚁群严格实行单蚁后制；只要群体中存在携带 *Sb* 单倍型的工蚁（*SB/Sb*），工蚁就能通过嗅觉识别表皮碳氢化合物并接纳多只 *SB/Sb* 蚁后，却排斥 *SB/SB* 蚁后。由于倒位彻底抑制了重组，*Sb* 染色体像动物的 Y 染色体一样积累了大量重复序列并呈现纯合致死（*Sb/Sb* 雌蚁无法存活），同时还表现出“绿胡须效应”——携带有害突变的自私单倍型靠工蚁偏袒同基因型蚁后得以在自然界稳定存续。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于原产南美洲泛滥平原，现已入侵北美、东亚及大洋洲开阔农田与草地。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "solenopsis-invicta-trait",
+          "name_zh": "社会制度写进了一条“社会染色体”：红火蚁的超级基因",
+          "name_en": "Red imported fire ant",
+          "description_zh": "红火蚁种群中并存着单蚁后与多蚁后两种截然不同的社会组织，而决定这一宏观社会制度的竟然是一条包含数百个连锁基因、高度抑制重组的“社会染色体”。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "蚁科红褐色入侵性社会昆虫，具发达螯针与生物碱毒液，群体分单蚁后型与多蚁后型。[S1]",
+        "physiology_zh": "社会组织受约 13 Mb 抑制重组超级基因 *SB/Sb* 调控，涉及嗅觉受体与表皮信息素识别。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_016802725.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 378101515,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_016802725.1`，组装级别为 Chromosome，总长 378,101,515 bp，包含 16 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Gp-9",
+          "SB/Sb supergene",
+          "OBP"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "apis-mellifera",
+          "sci_name": "Apis mellifera",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "contrast_zh": "同种内的单蚁后 *SB/SB* 群落与多蚁后 *SB/Sb* 群落互为最精准的遗传对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "shared_trait_zh": "同为入侵超级群落但机制不同的阿根廷蚁（*Linepithema humile*）可作社会结构演化的远缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Apis mellifera（OTT 461645），远缘参照 Drosophila melanogaster（OTT 505714）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证明复杂社会组织与群体接纳规则可由单一大型染色体重排超级基因整体锁死并像性染色体一样演化。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "社会超级基因内部 600 多个基因中究竟哪几个核心效应基因直接驱动了工蚁对蚁后的识别与处决行为仍在精细定位。[S2]",
+          "negative_ott": 461645,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "development_reproduction",
+            "secondary_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction",
+        "secondary_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Wang et al. (2013). A Y-like social chromosome causes alternative colony organization in fire ants. *Nature*.",
+          "doi": "10.1038/nature11832",
+          "url": "https://doi.org/10.1038/nature11832"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Claudianos C, Ranson H, Johnson RM, Biswas S, Schuler MA, Berenbaum MR, Feyereisen R, Oakeshott JG. (2006). A deficit of detoxification enzymes: pesticide sensitivity and environmental response in the honeybee. Insect molecular biology.",
+          "url": "https://doi.org/10.1111/j.1365-2583.2006.00672.x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 13686",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13686/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 489862）与 GBIF Backbone（5035230）",
+          "url": "https://www.gbif.org/species/5035230"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5035230/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Solenopsis/Solenopsis_invicta/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Hymenoptera",
+        "Formicidae",
+        "Solenopsis",
+        "Solenopsis_invicta"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Hymenoptera/Formicidae/Solenopsis/Solenopsis_invicta/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "bombyx-mori",
       "sci_name": "Bombyx mori",
       "display_species": "家蚕 · Bombyx mori",
@@ -15878,6 +16644,199 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "danaus-plexippus",
+      "sci_name": "Danaus plexippus",
+      "display_species": "黑脉金斑蝶（帝王蝶） · Danaus plexippus",
+      "common_zh": "黑脉金斑蝶（帝王蝶）",
+      "common_en": "Monarch butterfly",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 13037,
+      "oz_ott": 190091,
+      "oz_name": "Danaus plexippus",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 190091（Danaus plexippus）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北美大陆温带草甸至墨西哥中部高海拔冷杉越冬林",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把生物钟装在触角上：帝王蝶四千公里的太阳与地磁导航",
+      "documentary_story": "每年秋天，北美东部的黑脉金斑蝶都会向西南飞越 4000 公里，精准汇聚到墨西哥中部几片面积极小的冷杉山谷过冬；更不可思议的是，这些蝴蝶与上一批来过这里的祖先隔着三四代，完全没有“老鸟带路”。科学家早已知道它们靠太阳方位定向，但太阳每小时在天空移动约 15 度，蝴蝶的“校正时钟”究竟长在哪里？Merlin 等（2009）在 *Science* 剪除或用黑漆涂黑蝴蝶触角后发现，蝴蝶虽仍能朝固定太阳角度飞，却彻底丧失了随时间校正方向的能力——真正控制太阳罗盘的时间补偿时钟不在大脑视叶，而在一对触角里！[S1]\n\n进一步分子与行为研究显示，帝王蝶同时保留了果蝇型（dCRY）和哺乳动物型（mCRY）两套隐花色素，不仅构成了独特的昆虫核心生物钟，也在多云看不到太阳时提供蓝光依赖的磁倾角罗盘备份，让米粒大小的大脑也能胜任跨大陆导航。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北美大陆温带草甸至墨西哥中部高海拔冷杉越冬林。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "danaus-plexippus-trait",
+          "name_zh": "把生物钟装在触角上：帝王蝶四千公里的太阳与地磁导航",
+          "name_en": "Monarch butterfly",
+          "description_zh": "北美黑脉金斑蝶的秋代成虫从未去过墨西哥越冬林，却能独自飞行四千公里精准抵达祖辈栖息地，核心秘密在于触角里的生物钟实时校正太阳罗盘并辅以磁倾角感知。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "dormancy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "蛱蝶科大型迁徙蝶类，橙黑相间警戒翅纹，触角内含独立光敏生物钟神经元，脑中央复合体整合方位信息。[S1]",
+        "physiology_zh": "具触角生物钟校正的时间补偿太阳罗盘、偏振光感受及辅助磁倾角罗盘，并能贮存乳草强心苷御敌。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_018135715.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 245173502,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_018135715.1`，组装级别为 Chromosome，总长 245,173,502 bp，包含 30 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Cry1",
+          "Cry2",
+          "Clock",
+          "Cycle",
+          "Timeless"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "bombyx-mori",
+          "sci_name": "Bombyx mori",
+          "oz_ott": 440274,
+          "oz_name": "Bombyx mori",
+          "contrast_zh": "非迁徙的夏季繁殖代或中南美留居种群帝王蝶在相同光周期下不表现定向迁徙冲动，可作行为与转录对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "shared_trait_zh": "依赖视网膜 Cry4 的夜行候鸟欧亚鸲（*Erithacus rubecula*）代表脊椎动物远程导航的远缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Bombyx mori（OTT 440274），远缘参照 Drosophila melanogaster（OTT 505714）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "定位了迁徙昆虫时间补偿太阳罗盘的时钟器官位于触角，并揭示其双隐花色素时钟与多模态导航整合框架。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "触发秋代成虫生殖滞育、长寿与定向迁徙行为的遗传开关以及抵达墨西哥精准山谷的终末定位线索仍在解析。[S2]",
+          "negative_ott": 440274,
+          "convergent_ott": 505714,
+          "problem_tags": [
+            "sensory_extreme",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "citation": "Merlin et al. (2009). Antennal Circadian Clocks Coordinate Sun Compass Orientation in Migratory Monarch Butterflies. *Science*.",
+          "doi": "10.1126/science.1176221",
+          "url": "https://doi.org/10.1126/science.1176221"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Wood TJ, Goulson D. (2017). The environmental risks of neonicotinoid pesticides: a review of the evidence post 2013. Environmental science and pollution research international.",
+          "url": "https://doi.org/10.1007/s11356-017-9240-x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 13037",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13037/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 190091）与 GBIF Backbone（5133088）",
+          "url": "https://www.gbif.org/species/5133088"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5133088/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Danaus/Danaus_plexippus/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Lepidoptera",
+        "Nymphalidae",
+        "Danaus",
+        "Danaus_plexippus"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Danaus/Danaus_plexippus/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "heliconius-melpomene",
       "sci_name": "Heliconius melpomene",
       "display_species": "红后袖蝶（邮差袖蝶） · Heliconius melpomene",
@@ -16067,6 +17026,195 @@
         "Heliconius_melpomene"
       ],
       "github_doc_path": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Nymphalidae/Heliconius/Heliconius_melpomene/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "tegeticula-yuccasella",
+      "sci_name": "Tegeticula yuccasella",
+      "display_species": "丝兰蛾 · Tegeticula yuccasella",
+      "common_zh": "丝兰蛾",
+      "common_en": "Yucca moth",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 30243,
+      "oz_ott": 254003,
+      "oz_name": "Tegeticula yuccasella",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 254003（Tegeticula yuccasella）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "北美洲温带至干旱草原与灌丛（专性依赖丝兰属 *Yucca* 植物）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "不干活就把你的孩子全扔掉：丝兰蛾与丝兰的互惠契约",
+      "documentary_story": "绝大多数昆虫替植物传粉只是吃蜜时“顺带蹭上”，但丝兰蛾却是自然界极少数演化出“主动传粉”行为的昆虫。雌蛾下颚演化出一对弯曲的触须（maxillary tentacles），它先在丝兰雄蕊上把花粉刮下来揉成一个紧实的小球抱在胸前，飞到另一株丝兰花上，先用产卵器往子房里产下几枚卵，再特意爬到柱头顶端把花粉球塞进柱头腔——确保花朵结出足够多的种子，既喂饱自己的幼虫，又让植物留下一大半完好种子繁衍后代。[S1]\n\n那么，为什么不会出现只产卵不授粉、或把整朵花塞满卵的“作弊蛾”把系统吃垮呢？Pellmyr 等（1996）通过系统发育与野外实验揭示了植物的强硬反制：丝兰能感知单朵花受损程度，如果一只雌蛾产卵过多，丝兰就会直接让这朵花提前枯萎脱落，导致里面的蛾卵全军覆没！这种“寄主制裁”（host sanction）把自私收益压成负数，成为演化生物学解释互利共生长期稳定的核心机制之一。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于北美洲温带至干旱草原与灌丛（专性依赖丝兰属 *Yucca* 植物）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "tegeticula-yuccasella-trait",
+          "name_zh": "不干活就把你的孩子全扔掉：丝兰蛾与丝兰的互惠契约",
+          "name_en": "Yucca moth",
+          "description_zh": "丝兰蛾演化出专门揉搓和塞入花粉球的口器触须，主动为丝兰授粉并只产下少量卵；而丝兰通过主动脱落被产卵过多的花朵，用“制裁机制”把合作契约维持了数千万年。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "鳞翅目丝兰蛾科小型白色夜行蛾，雌蛾具独特的下颚触须用于收集和压实花粉球，并具硬质穿刺产卵器。[S1]",
+        "physiology_zh": "与丝兰属植物构成专性育幼传粉互利共生，幼虫专食发育中的丝兰种子，成虫羽化严格同步于丝兰花期。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Host sanction / floral abscission pathways [待确认]"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "bombyx-mori",
+          "sci_name": "Bombyx mori",
+          "oz_ott": 440274,
+          "oz_name": "Bombyx mori",
+          "contrast_zh": "同属次生丧失下颚触须、只在已授粉果实上产卵的“作弊丝兰蛾”物种是研究互惠向寄生转化的天然对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "apis-mellifera",
+          "sci_name": "Apis mellifera",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "shared_trait_zh": "榕树与榕小蜂（*Ficus*-Agaonidae）是跨目独立演化出主动育幼传粉与寄主制裁的经典远缘趋同对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Bombyx mori（OTT 440274），远缘参照 Apis mellifera（OTT 461645）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了主动传粉行为的单次演化起源，以及植物通过选择性败育落花制裁过度产卵者的互惠维持机制。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "在丝兰蛾演化史上多次次生退化出的“不传粉作弊姊妹种”如何规避寄主制裁并在局部共存，其生态遗传机制仍在研究。[S2]",
+          "negative_ott": 440274,
+          "convergent_ott": 461645,
+          "problem_tags": [
+            "symbiosis",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "citation": "Pellmyr et al. (1996). Evolution of Pollination and Mutualism in the Yucca Moth Lineage. *The American Naturalist*.",
+          "doi": "10.1086/285958",
+          "url": "https://doi.org/10.1086/285958"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Cao X, Yang H, Shang C, Ma S, Liu L, Cheng J. (2019). The Roles of Auxin Biosynthesis YUCCA Gene Family in Plants. International journal of molecular sciences.",
+          "url": "https://doi.org/10.3390/ijms20246343"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 30243",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/30243/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 254003）与 GBIF Backbone（5123608）",
+          "url": "https://www.gbif.org/species/5123608"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/5123608/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Prodoxidae/Tegeticula/Tegeticula_yuccasella/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Lepidoptera",
+        "Prodoxidae",
+        "Tegeticula",
+        "Tegeticula_yuccasella"
+      ],
+      "github_doc_path": "species/Animalia/Arthropoda/Insecta/Lepidoptera/Prodoxidae/Tegeticula/Tegeticula_yuccasella/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -18823,6 +19971,197 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "erithacus-rubecula",
+      "sci_name": "Erithacus rubecula",
+      "display_species": "欧亚鸲（欧洲知更鸟） · Erithacus rubecula",
+      "common_zh": "欧亚鸲（欧洲知更鸟）",
+      "common_en": "European robin",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 37610,
+      "oz_ott": 507122,
+      "oz_name": "Erithacus rubecula",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 507122（Erithacus rubecula）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "欧洲、西亚与北非林地（长距离夜间迁徙与部分留鸟种群并存）",
+      "iucn_status": "LC",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "用眼睛“看见”地球磁场：欧亚鸲的隐花色素量子罗盘",
+      "documentary_story": "早在半个世纪前，研究人员就在笼养欧亚鸲身上发现了一个惊人现象：只要在迁徙季把鸟放进漏斗状测试笼，即使看不到星星和太阳，它们也能准确朝着迁徙方向跳跃；而且它们的磁罗盘不是靠辨别南北极，而是靠感知地球磁场的“倾角”，并且只有在蓝绿光照射下才能工作，在红光下就会迷失方向。这提示磁感受器很可能藏在眼睛里。[S1]\n\n2021 年，Xu 等在 *Nature* 首次纯化出迁徙型欧亚鸲视网膜中的隐花色素 4（ErCry4）蛋白，并在光谱实验中直接测得：蓝光激发后，蛋白内部色氨酸四联体与黄素辅因子（FAD）之间形成的瞬态自由基对，其电子自旋态转化确实对地磁量级的弱磁场敏感，且敏感度显著高于不迁徙的鸡和鸽子同源蛋白。欧亚鸲因此成为连接量子自旋化学与动物长距离导航的核心模式物种。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于欧洲、西亚与北非林地（长距离夜间迁徙与部分留鸟种群并存）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "erithacus-rubecula-trait",
+          "name_zh": "用眼睛“看见”地球磁场：欧亚鸲的隐花色素量子罗盘",
+          "name_en": "European robin",
+          "description_zh": "夜行迁徙的欧亚鸲拥有对蓝光敏感的磁倾角罗盘，其视网膜表达的隐花色素 4（ErCry4）蛋白已被证实可在体外对弱磁场产生自由基对磁敏响应。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "dormancy"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "雀形目鹟科小型鸣禽，胸前具醒目橙红色羽毛，视网膜双锥感光细胞高表达隐花色素 Cry4。[S1]",
+        "physiology_zh": "具光依赖磁倾角罗盘与夜间迁徙不安节律，视网膜 Cry4-FAD 自由基对可响应弱磁场变化。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_903797595.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 1086738418,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_903797595.1`，组装级别为 Chromosome，总长 1,086,738,418 bp，包含 33 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Cry4",
+          "FAD",
+          "Trp-tetrad"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "taeniopygia-guttata",
+          "sci_name": "Taeniopygia guttata",
+          "oz_ott": 708327,
+          "oz_name": "Taeniopygia guttata",
+          "contrast_zh": "非迁徙家鸡（*Gallus gallus*）与家鸽的 Cry4 同源蛋白磁敏度明显更低，可作为演化功能对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "shared_trait_zh": "依赖铁磁性磁小体晶体被动定向的趋磁细菌（*Magnetospirillum*）代表截然不同的磁感受物理路线。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Taeniopygia guttata（OTT 708327），远缘参照 Mus musculus（OTT 542509）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "在蛋白分子层面直接验证了候鸟视网膜 Cry4 的自由基对磁敏特性，为光依赖磁感受假说提供了关键生化证据。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "Cry4 蛋白的磁敏信号在视网膜细胞内如何精准定向排列，并通过哪条下游信号转导通路转化为神经电信号尚未完全打通。[S2]",
+          "negative_ott": 708327,
+          "convergent_ott": 542509,
+          "problem_tags": [
+            "sensory_extreme",
+            "dormancy"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "dormancy"
+      ],
+      "sources": [
+        {
+          "citation": "Xu et al. (2021). Magnetic sensitivity of cryptochrome 4 from a migratory songbird. *Nature*.",
+          "doi": "10.1038/s41586-021-03618-9",
+          "url": "https://doi.org/10.1038/s41586-021-03618-9"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Liedvogel M, Maeda K, Henbest K, Schleicher E, Simon T, Timmel CR, Hore PJ, Mouritsen H. (2007). Chemical magnetoreception: bird cryptochrome 1a is excited by blue light and forms long-lived radical-pairs. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0001106"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 37610",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/37610/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 507122）与 GBIF Backbone（2492462）",
+          "url": "https://www.gbif.org/species/2492462"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 LC。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2492462/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Aves/Passeriformes/Muscicapidae/Erithacus/Erithacus_rubecula/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Aves",
+        "Passeriformes",
+        "Muscicapidae",
+        "Erithacus",
+        "Erithacus_rubecula"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Aves/Passeriformes/Muscicapidae/Erithacus/Erithacus_rubecula/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "geospiza-fortis",
       "sci_name": "Geospiza fortis",
       "display_species": "中地雀 · Geospiza fortis",
@@ -19830,6 +21169,196 @@
         "Mirounga_angustirostris"
       ],
       "github_doc_path": "species/Animalia/Chordata/Mammalia/Carnivora/Phocidae/Mirounga/Mirounga_angustirostris/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "leptonycteris-yerbabuenae",
+      "sci_name": "Leptonycteris yerbabuenae",
+      "display_species": "小长鼻蝠 · Leptonycteris yerbabuenae",
+      "common_zh": "小长鼻蝠",
+      "common_en": "Lesser long-nosed bat",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 700936,
+      "oz_ott": 626271,
+      "oz_name": "Leptonycteris yerbabuenae",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 626271（Leptonycteris yerbabuenae）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "墨西哥至美国西南部索诺兰沙漠及热带落叶林（洞穴集群栖息）",
+      "iucn_status": "NT",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "帮沙漠仙人掌和龙舌兰传宗接代：小长鼻蝠的夜间悬停传粉",
+      "documentary_story": "在索诺兰沙漠的夜晚，高达十余米的巨柱仙人掌和开出高耸花序的龙舌兰，会在天黑后集体绽放淡色大花并释放富含含硫化合物的浓烈气味——这些信号不是给蜜蜂看的，而是专门呼叫夜空中的哺乳动物传粉者：小长鼻蝠。Fleming 等（2009）系统梳理了蝙蝠传粉（chiropterophily）的演化史，指出新大陆叶口蝠科的吸蜜蝙蝠与仙人掌科、龙舌兰属植物形成了高度特化的生态耦合：植物提供夜间高产量稀花蜜，蝙蝠则把满脸沾满的大量花粉精准输送到几公里外的异株上，远超昆虫的基因流距离。[S1]\n\n为了支撑悬停吸蜜与上千公里跨国追花迁徙的高昂能耗，小长鼻蝠演化出惊人的生理特化：拉长的吻部、可伸出体外近体长一半的乳突刷状舌，以及在动物界名列前茅的快速碳水化合物吸收与直接氧化能力——刚喝下花蜜十几分钟，呼出的二氧化碳里就已主要是新摄入花蜜的碳原子。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于墨西哥至美国西南部索诺兰沙漠及热带落叶林（洞穴集群栖息）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "leptonycteris-yerbabuenae-trait",
+          "name_zh": "帮沙漠仙人掌和龙舌兰传宗接代：小长鼻蝠的夜间悬停传粉",
+          "name_en": "Lesser long-nosed bat",
+          "description_zh": "小长鼻蝠沿着美洲干旱带的“花蜜走廊”迁徙上千公里，凭拉长吻部、刷状长舌和极高单糖氧化速率，成为巨柱仙人掌与龙舌兰（龙舌兰酒原料）不可或缺的夜间传粉者。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "extreme_metabolism",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "翼手目叶口蝠科中型吸蜜蝙蝠，吻部细长、鼻叶小，舌具密集丝状乳突可高效毛细吸取花蜜，翅型适于悬停。[S1]",
+        "physiology_zh": "专性食蜜/食花粉哺乳动物，具极高肠道己糖转运与直接氧化代谢率，支持夜间长距离觅食与季节性“花蜜走廊”迁徙。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_988285765.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 2030996561,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_988285765.1`，组装级别为 Scaffold，总长 2,030,996,561 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "GLUT2/GLUT5 [待确认]",
+          "TAS1R2/TAS1R3 [待确认]"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "mus-musculus",
+          "sci_name": "Mus musculus",
+          "oz_ott": 542509,
+          "oz_name": "Mus musculus",
+          "contrast_zh": "同科食虫或食果叶口蝠在吻部长度、舌乳突形态与糖氧化动力学上显著不同，可作食性特化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "carnegiea-gigantea",
+          "sci_name": "Carnegiea gigantea",
+          "oz_ott": 897402,
+          "oz_name": "Carnegiea gigantea",
+          "shared_trait_zh": "白天悬停吸蜜的新大陆蜂鸟代表鸟类与哺乳动物在吸蜜悬停与快速糖代谢上的经典远缘趋同对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Mus musculus（OTT 542509），远缘参照 Carnegiea gigantea（OTT 897402）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "揭示了哺乳动物吸蜜传粉与干旱区柱状仙人掌、龙舌兰在开花物候、花气味化学及长距离基因流上的协同演化关系。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "吸蜜蝙蝠在每日承受剧烈餐后血糖飙升的情况下，如何避免哺乳动物常见的糖毒性和血管损伤仍在深入解析。[S2]",
+          "negative_ott": 542509,
+          "convergent_ott": 897402,
+          "problem_tags": [
+            "extreme_metabolism",
+            "sensory_extreme"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "extreme_metabolism",
+        "sensory_extreme"
+      ],
+      "sources": [
+        {
+          "citation": "Fleming et al. (2009). The evolution of bat pollination: a phylogenetic perspective. *Annals of Botany*.",
+          "doi": "10.1093/aob/mcp197",
+          "url": "https://doi.org/10.1093/aob/mcp197"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Plowright RK, Ahmed AN, Coulson T, Crowther TW, Ejotre I, Faust CL, Frick WF, Hudson PJ, Kingston T, Nameer PO, O'Mara MT, Peel AJ, Possingham H, Razgour O, Reeder DM, Ruiz-Aravena M, Simmons NB, Srinivas PN, Tabor GM, Tanshi I, Thompson IG, Vanak AT, Vora NM, Willison CE, Keeley ATH. (2024). Ecological countermeasures to prevent pathogen spillover and subsequent pandemics. Nature communications.",
+          "url": "https://doi.org/10.1038/s41467-024-46151-9"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 700936",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/700936/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 626271）与 GBIF Backbone（2433312）",
+          "url": "https://www.gbif.org/species/2433312"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NT。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2433312/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Mammalia",
+        "Chiroptera",
+        "Phyllostomidae",
+        "Leptonycteris",
+        "Leptonycteris_yerbabuenae"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Mammalia/Chiroptera/Phyllostomidae/Leptonycteris/Leptonycteris_yerbabuenae/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -21031,6 +22560,196 @@
         "Anolis_carolinensis"
       ],
       "github_doc_path": "species/Animalia/Chordata/Reptilia/Squamata/Dactyloidae/Anolis/Anolis_carolinensis/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "caretta-caretta",
+      "sci_name": "Caretta caretta",
+      "display_species": "红海龟（赤蠵龟） · Caretta caretta",
+      "common_zh": "红海龟（赤蠵龟）",
+      "common_en": "Loggerhead sea turtle",
+      "kingdom_or_clade": "Animalia",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 8467,
+      "oz_ott": 392505,
+      "oz_name": "Caretta caretta",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 392505（Caretta caretta）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "大西洋、太平洋与印度洋温带至热带海域及筑巢沙滩",
+      "iucn_status": "VU",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "刚破壳就自带大西洋地图：红海龟的地磁双坐标导航",
+      "documentary_story": "佛罗里达海滩刚破壳的红海龟幼龟冲入大海后，将顺着北大西洋环流展开长达数年、跨越上万公里的远洋漂游；若偏离暖流进入寒冷海域便会冻死。它们在茫茫大洋中靠什么不迷路？Lohmann 等（2001）在实验室水池周围架设电磁线圈，向从未游出过佛罗里达的新生幼龟模拟大西洋环流三个关键远洋节点（佛罗里达北部、葡萄牙近海与环流南部）的地磁倾角和强度。[S1]\n\n结果令人震撼：幼龟听到这些“虚拟地磁坐标”后，立即自动转向该海域通往安全环流内部的正确方向！后续研究进一步证明，成年雌龟在出生海滩完成了对当地独特地磁特征的“地磁印记”（geomagnetic imprinting），几十年后只需在海岸线上搜索记忆中的磁场强度与倾角交点，就能精准回到当年破壳的那段沙滩产卵。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于大西洋、太平洋与印度洋温带至热带海域及筑巢沙滩。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "caretta-caretta-trait",
+          "name_zh": "刚破壳就自带大西洋地图：红海龟的地磁双坐标导航",
+          "name_en": "Loggerhead sea turtle",
+          "description_zh": "红海龟幼龟在进入大海之前从未见过大洋洋流，却能依据地球磁场的倾角与总强度组合实时修正泳向，并在几十年后凭“地磁印记”重返出生海岸产卵。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "longevity"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "海龟科大型海洋爬行动物，具硕大头部、强健前肢桨叶与红褐色流线型背甲。[S1]",
+        "physiology_zh": "具备先天双坐标地磁地图（磁倾角+磁场强度）与出生海滩地磁印记能力，支持跨洋迁徙与产卵归巢。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_965140235.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2217236305,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_965140235.1`，组装级别为 Chromosome，总长 2,217,236,305 bp，包含 28 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Cry1/Cry2",
+          "Trigeminal pathway [待确认]"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "anolis-carolinensis",
+          "sci_name": "Anolis carolinensis",
+          "oz_ott": 705356,
+          "oz_name": "Anolis carolinensis",
+          "contrast_zh": "在零磁场或与自然地理不匹配的反向人工磁场中，幼龟定向能力显著紊乱，可作为实验对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "danio-rerio",
+          "sci_name": "Danio rerio",
+          "oz_ott": 1005914,
+          "oz_name": "Danio rerio",
+          "shared_trait_zh": "依赖视网膜光依赖自由基对罗盘的欧亚鸲（*Erithacus rubecula*）代表以方向罗盘为主的另一类导航机制。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Anolis carolinensis（OTT 705356），远缘参照 Danio rerio（OTT 1005914）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "通过受控虚拟磁场行为实验，确证海洋脊椎动物可利用地磁强度与倾角双参数构建大尺度地理定位图谱。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "海龟体内感知磁场强度的具体解剖感受器（磁铁矿受体或三叉神经通路）与神经编码回路尚未定位到单细胞水平。[S2]",
+          "negative_ott": 705356,
+          "convergent_ott": 1005914,
+          "problem_tags": [
+            "sensory_extreme",
+            "longevity"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "longevity"
+      ],
+      "sources": [
+        {
+          "citation": "Lohmann et al. (2001). Regional Magnetic Fields as Navigational Markers for Sea Turtles. *Science*.",
+          "doi": "10.1126/science.1064557",
+          "url": "https://doi.org/10.1126/science.1064557"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Coll M, Piroddi C, Steenbeek J, Kaschner K, Ben Rais Lasram F, Aguzzi J, Ballesteros E, Bianchi CN, Corbera J, Dailianis T, Danovaro R, Estrada M, Froglia C, Galil BS, Gasol JM, Gertwagen R, Gil J, Guilhaumon F, Kesner-Reyes K, Kitsos MS, Koukouras A, Lampadariou N, Laxamana E, López-Fé de la Cuadra CM, Lotze HK, Martin D, Mouillot D, Oro D, Raicevich S, Rius-Barile J, Saiz-Salinas JI, San Vicente C, Somot S, Templado J, Turon X, Vafidis D, Villanueva R, Voultsiadou E. (2010). The biodiversity of the Mediterranean Sea: estimates, patterns, and threats. PloS one.",
+          "url": "https://doi.org/10.1371/journal.pone.0011842"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 8467",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/8467/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 392505）与 GBIF Backbone（8894817）",
+          "url": "https://www.gbif.org/species/8894817"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 VU。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/8894817/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Animalia/Chordata/Reptilia/Testudines/Cheloniidae/Caretta/Caretta_caretta/README.md",
+      "taxonomy_path": [
+        "Animalia",
+        "Chordata",
+        "Reptilia",
+        "Testudines",
+        "Cheloniidae",
+        "Caretta",
+        "Caretta_caretta"
+      ],
+      "github_doc_path": "species/Animalia/Chordata/Reptilia/Testudines/Cheloniidae/Caretta/Caretta_caretta/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -31881,6 +33600,198 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "streptococcus-pneumoniae",
+      "sci_name": "Streptococcus pneumoniae",
+      "display_species": "肺炎链球菌 · Streptococcus pneumoniae",
+      "common_zh": "肺炎链球菌",
+      "common_en": "Pneumococcus",
+      "kingdom_or_clade": "Bacteria",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 1313,
+      "oz_ott": 1089074,
+      "oz_name": "Streptococcus pneumoniae TIGR4",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 1089074（Streptococcus pneumoniae TIGR4）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "人类上呼吸道黏膜（鼻咽部共生或机会致病）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "吃下死菌的 DNA 就变身：肺炎链球菌与遗传物质的真相",
+      "documentary_story": "1928 年格里菲斯发现，把加热杀死的致病性有荚膜肺炎链球菌（S 型）与无害的无荚膜活菌（R 型）混合注射进小鼠，活下来的无害菌竟“学会”了制造荚膜并致死小鼠。1944 年，艾弗里、麦克劳德与麦卡蒂通过严密的生化纯化与酶解实验，证明让菌株发生可遗传转化的“转化因子”既不是蛋白质也不是多糖，而是脱氧核糖核酸（DNA）。[S1]\n\n现代分子遗传学进一步揭示，肺炎链球菌拥有高度保守的自然感受态（competence）调控网络（ComCDE/ComX），在群体密度与胁迫信号触发下表达 DNA 摄取机器，主动吞入环境中的外源 DNA 并通过同源重组替换荚膜合成位点（cps）或青霉素结合蛋白基因，从而在宿主体内快速逃逸疫苗与抗生素压力。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于人类上呼吸道黏膜（鼻咽部共生或机会致病）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "streptococcus-pneumoniae-trait",
+          "name_zh": "吃下死菌的 DNA 就变身：肺炎链球菌与遗传物质的真相",
+          "name_en": "Pneumococcus",
+          "description_zh": "肺炎链球菌能主动进入自然感受态，从环境中摄取外源 DNA 并整合进自身染色体；正是这一现象让人类在 1944 年首次确证 DNA 是遗传物质。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "immune_innovation",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "革兰氏阳性、矛头状双球菌，致病株常具厚多糖荚膜以抵御宿主吞噬。[S1]",
+        "physiology_zh": "兼性厌氧发酵细菌，具可诱导的自然感受态与同源重组系统，可高频交换染色体片段。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_001457635.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 2110968,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_001457635.1`，组装级别为 Complete Genome，总长 2,110,968 bp，包含 1 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "ComCDE",
+          "ComX",
+          "cps",
+          "RecA"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "同属或近缘缺乏高频自然转化活性的链球菌可作对照，检验感受态机器缺失对荚膜切换速率的影响。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "bacillus-subtilis",
+          "sci_name": "Bacillus subtilis",
+          "oz_ott": 1084928,
+          "oz_name": "Bacillus subtilis",
+          "shared_trait_zh": "模式细菌大肠杆菌（天然感受态极弱，通常需人工电转或钙处理）可作为机制对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Bacillus subtilis（OTT 1084928）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "确立了 DNA 作为遗传物质的化学本质，并阐明了革兰氏阳性菌自然转化（水平基因转移）的核心通路。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "在自然宿主菌群生态位中，感受态高频重组的代价与长期适应收益如何动态平衡仍有待量化。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 1084928,
+          "problem_tags": [
+            "immune_innovation",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "immune_innovation",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Avery et al. (1944). STUDIES ON THE CHEMICAL NATURE OF THE SUBSTANCE INDUCING TRANSFORMATION OF PNEUMOCOCCAL TYPES. *Journal of Experimental Medicine*.",
+          "doi": "10.1084/jem.79.2.137",
+          "url": "https://doi.org/10.1084/jem.79.2.137"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Croucher NJ, Page AJ, Connor TR, Delaney AJ, Keane JA, Bentley SD, Parkhill J, Harris SR. (2015). Rapid phylogenetic analysis of large samples of recombinant bacterial whole genome sequences using Gubbins. Nucleic acids research.",
+          "url": "https://doi.org/10.1093/nar/gku1196"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 1313",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1313/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 1089074）与 GBIF Backbone（3223465）",
+          "url": "https://www.gbif.org/species/3223465"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3223465/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Firmicutes/Bacilli/Lactobacillales/Streptococcaceae/Streptococcus/Streptococcus_pneumoniae/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Firmicutes",
+        "Bacilli",
+        "Lactobacillales",
+        "Streptococcaceae",
+        "Streptococcus",
+        "Streptococcus_pneumoniae"
+      ],
+      "github_doc_path": "species/Bacteria/Firmicutes/Bacilli/Lactobacillales/Streptococcaceae/Streptococcus/Streptococcus_pneumoniae/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "streptococcus-thermophilus",
       "sci_name": "Streptococcus thermophilus",
       "display_species": "嗜热链球菌 · Streptococcus thermophilus",
@@ -32514,6 +34425,391 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "agrobacterium-tumefaciens",
+      "sci_name": "Agrobacterium tumefaciens",
+      "display_species": "根癌农杆菌 · Agrobacterium tumefaciens",
+      "common_zh": "根癌农杆菌",
+      "common_en": "Crown gall bacterium",
+      "kingdom_or_clade": "Bacteria",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 358,
+      "oz_ott": 601809,
+      "oz_name": "Agrobacterium fabrum str. C58",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 601809（Agrobacterium fabrum str. C58）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球土壤与双子叶植物根际伤口环境",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "把细菌 DNA 写进植物染色体：根癌农杆菌的跨界劫持",
+      "documentary_story": "许多果树和木本植物茎基部会长出粗糙的“冠瘿瘤”，长期以来人们不知道肿瘤为何在细菌被清除后仍能自主疯长。1977 年 Chilton 等首次在冠瘿瘤植物细胞的核 DNA 中直接检测到来自根癌农杆菌 Ti（致瘤）质粒的片段，证明细菌真的把自己的基因永久写进了真核植物的基因组里。[S1]\n\n这一跨界水平基因转移依赖一套精密的分子机器：细菌通过 VirA/VirG 双组分系统感知植物伤口的乙酰丁香酮等信号，激活 vir 基因簇，切割出单链 T-DNA，再经由 IV 型分泌通道（T4SS）像注射针头一样送入植物细胞核并整合。整合后的细菌基因指挥植物合成生长素、细胞分裂素与特殊氨基酸衍生物（冠瘿碱），专门供农杆菌独享。科学家去除其中的致瘤基因后，便把它改造成了植物遗传学和作物育种最常用的转化载体。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球土壤与双子叶植物根际伤口环境。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "agrobacterium-tumefaciens-trait",
+          "name_zh": "把细菌 DNA 写进植物染色体：根癌农杆菌的跨界劫持",
+          "name_en": "Crown gall bacterium",
+          "description_zh": "根癌农杆菌能感知植物伤口释放的酚类信号，经 IV 型分泌系统把一段细菌质粒 DNA（T-DNA）直接插入宿主植物染色体，也是现代植物转基因技术的核心工具。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "革兰氏阴性、具鞭毛的土壤杆状细菌，携带大型致瘤质粒（Ti plasmid）。[S1]",
+        "physiology_zh": "依赖 Vir 蛋白与 IV 型分泌系统完成原核到真核的跨界 DNA 转运，并利用植物合成的冠瘿碱作为碳氮源。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_013318015.2",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 6002464,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_013318015.2`，组装级别为 Complete Genome，总长 6,002,464 bp，包含 6 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Ti plasmid",
+          "T-DNA",
+          "VirA/VirG",
+          "VirB/D4 T4SS"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "不含 Ti 质粒的近缘根瘤菌（如普通土壤农杆菌无质粒株）无法诱导冠瘿瘤，可作为直接对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "shared_trait_zh": "仅进行原核间接合转移的普通细菌可作为跨界宿主适应性的远缘对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Arabidopsis thaliana（OTT 309263）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "阐明了原核生物向真核植物稳定整合外源 DNA（T-DNA）的分子机制，奠定了现代植物基因工程基础。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "T-DNA 在植物核内偏好的染色质整合位点选择机制，以及单子叶植物转化效率受限的深层宿主因子仍在深入解析。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "symbiosis",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "citation": "Chilton et al. (1977). Stable incorporation of plasmid DNA into higher plant cells: the molecular basis of crown gall tumorigenesis. *Cell*.",
+          "doi": "10.1016/0092-8674(77)90043-5",
+          "url": "https://doi.org/10.1016/0092-8674(77)90043-5"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Hellens RP, Allan AC, Friel EN, Bolitho K, Grafton K, Templeton MD, Karunairetnam S, Gleave AP, Laing WA. (2005). Transient expression vectors for functional genomics, quantification of promoter activity and RNA silencing in plants. Plant methods.",
+          "url": "https://doi.org/10.1186/1746-4811-1-13"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 358",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/358/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 601809）与 GBIF Backbone（9333004）",
+          "url": "https://www.gbif.org/species/9333004"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/9333004/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Proteobacteria/Alphaproteobacteria/Rhizobiales/Rhizobiaceae/Agrobacterium/Agrobacterium_tumefaciens/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Proteobacteria",
+        "Alphaproteobacteria",
+        "Rhizobiales",
+        "Rhizobiaceae",
+        "Agrobacterium",
+        "Agrobacterium_tumefaciens"
+      ],
+      "github_doc_path": "species/Bacteria/Proteobacteria/Alphaproteobacteria/Rhizobiales/Rhizobiaceae/Agrobacterium/Agrobacterium_tumefaciens/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "magnetospirillum-gryphiswaldense",
+      "sci_name": "Magnetospirillum gryphiswaldense",
+      "display_species": "格氏趋磁螺菌 · Magnetospirillum gryphiswaldense",
+      "common_zh": "格氏趋磁螺菌",
+      "common_en": "Magnetotactic spirillum",
+      "kingdom_or_clade": "Bacteria",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 55518,
+      "oz_ott": 362106,
+      "oz_name": "Magnetospirillum",
+      "oz_table": "node",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 362106（Magnetospirillum）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "淡水沉积物与水体交界处的微氧/缺氧过渡带",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "在细菌肚子里造一根指南针：格氏趋磁螺菌的磁小体工厂",
+      "documentary_story": "趋磁细菌喜欢栖息在湖底淤泥上方极薄的微氧层，三维随机搜寻效率极低。由于地球磁力线在南北半球都斜插向水底，细菌只要顺着磁力线一维上下游动，就能迅速找到氧气浓度刚好的生态位。格氏趋磁螺菌（*Magnetospirillum gryphiswaldense* MSR-1）是目前遗传操作最成熟的趋磁模式菌，它能从环境吸收铁离子，在细胞内精确合成约 30–50 纳米大小的立方八面体磁铁矿（Fe3O4）晶体，再串成一根跨越菌体的“纳米指南针”。[S1]\n\nUebe 与 Schüler（2016）系统总结了其高度保守的“磁小体基因组岛”（MAI）：*mamB/mamM* 等铁转运蛋白负责向囊泡泵铁，*mamI/mamL/mamQ* 驱动内膜内陷成囊泡，*mamJ* 与肌动蛋白样纤维蛋白 *MamK* 协作把一个个磁小体锚定成一条笔直的磁链，防止磁铁互相吸成一团。这不仅是原核生物拥有真正膜包被细胞器的教科书级例证，也启发了磁性纳米材料与跨物种磁小体合成生物学。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于淡水沉积物与水体交界处的微氧/缺氧过渡带。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "magnetospirillum-gryphiswaldense-trait",
+          "name_zh": "在细菌肚子里造一根指南针：格氏趋磁螺菌的磁小体工厂",
+          "name_en": "Magnetotactic spirillum",
+          "description_zh": "格氏趋磁螺菌能在细胞膜内陷形成的原核细胞器“磁小体”中合成尺寸高度均一的四氧化三铁纳米晶体，并靠类肌动蛋白骨架排成链状，沿地球磁力线快速找到微氧水层。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "sensory_extreme",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "革兰氏阴性双极鞭毛螺旋状细菌，胞内具单列由脂质膜包被的纳米级 Fe3O4 磁小体链。[S1]",
+        "physiology_zh": "微好氧异养细菌，通过磁小体基因组岛（MAI）与 MamK 细胞骨架精准控制纳米磁铁矿生物矿化与被动磁趋性。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_002995515.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 4155740,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_002995515.1`，组装级别为 Complete Genome，总长 4,155,740 bp，包含 1 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "mamK",
+          "mamJ",
+          "mamB",
+          "mamM",
+          "MAI"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "敲除磁小体基因组岛或 *mamK* 的突变株丧失磁链排列与磁趋性，是最直接的遗传对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "shared_trait_zh": "依赖视网膜光化学自由基对的欧亚鸲（*Erithacus rubecula*）代表非磁铁矿路线的远缘磁感受对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Arabidopsis thaliana（OTT 309263）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "完整解析了细菌磁小体囊泡发生、铁矿化结晶和细胞骨架成链组装的遗传模块，并实现了向异源细菌的功能转移。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "细胞分裂时磁链如何精准居中对半分配、以及磁铁矿晶体形貌受特定 Mam 蛋白微调的原子级机制仍在探索。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 309263,
+          "problem_tags": [
+            "sensory_extreme",
+            "extreme_metabolism"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "sensory_extreme",
+        "extreme_metabolism"
+      ],
+      "sources": [
+        {
+          "citation": "Uebe et al. (2016). Magnetosome biogenesis in magnetotactic bacteria. *Nature Reviews Microbiology*.",
+          "doi": "10.1038/nrmicro.2016.99",
+          "url": "https://doi.org/10.1038/nrmicro.2016.99"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Juhas M, van der Meer JR, Gaillard M, Harding RM, Hood DW, Crook DW. (2009). Genomic islands: tools of bacterial horizontal gene transfer and evolution. FEMS microbiology reviews.",
+          "url": "https://doi.org/10.1111/j.1574-6976.2008.00136.x"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 55518",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/55518/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 362106）与 GBIF Backbone（3221653）",
+          "url": "https://www.gbif.org/species/3221653"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3221653/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Proteobacteria/Alphaproteobacteria/Rhodospirillales/Magnetospirillaceae/Magnetospirillum/Magnetospirillum_gryphiswaldense/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Proteobacteria",
+        "Alphaproteobacteria",
+        "Rhodospirillales",
+        "Magnetospirillaceae",
+        "Magnetospirillum",
+        "Magnetospirillum_gryphiswaldense"
+      ],
+      "github_doc_path": "species/Bacteria/Proteobacteria/Alphaproteobacteria/Rhodospirillales/Magnetospirillaceae/Magnetospirillum/Magnetospirillum_gryphiswaldense/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "escherichia-coli",
       "sci_name": "Escherichia coli",
       "display_species": "Escherichia coli",
@@ -32947,6 +35243,199 @@
         "Aliivibrio_fischeri"
       ],
       "github_doc_path": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Enterobacterales/Vibrionaceae/Aliivibrio/Aliivibrio_fischeri/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "pseudomonas-aeruginosa",
+      "sci_name": "Pseudomonas aeruginosa",
+      "display_species": "铜绿假单胞菌 · Pseudomonas aeruginosa",
+      "common_zh": "铜绿假单胞菌",
+      "common_en": "Pseudomonas aeruginosa",
+      "kingdom_or_clade": "Bacteria",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 287,
+      "oz_ott": 958299,
+      "oz_name": "Pseudomonas aeruginosa PAO1",
+      "oz_table": "node",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 958299（Pseudomonas aeruginosa PAO1）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球土壤、水体及人类呼吸道/伤口等机会感染微环境",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "细菌也有“投票”与“搭便车”：铜绿假单胞菌的群体合作",
+      "documentary_story": "单细胞细菌并非各自为战。Davies 等（1998）在 *Science* 证明，铜绿假单胞菌通过分泌并感知酰基高丝氨酸内酯（AHL）信号分子（由 LasI/LasR 与 RhlI/RhlR 系统控制），只有在菌群密度跨过阈值后才协同启动胞外多糖基质与结构化生物膜的建造——若敲除 *lasI* 信号合成基因，细菌只能形成松散、对去污剂极其脆弱的薄层。[S1]\n\n这一合作机制同时引发了微生物社会演化中最经典的“公地悲剧”实验：细菌在群体感应指挥下向外界分泌蛋白酶和铁载体（pyoverdine）等昂贵的“公共品”，而 *lasR* 突变体可以停止分泌、白白享用同伴的劳动成果，在短期内生长更快。科学家借此在实验室里实时观察了亲缘结构、空间隔离与代谢约束（如必须靠同一信号控制的胞内关键酶）如何限制“搭便车作弊者”，维持群体合作不崩盘。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球土壤、水体及人类呼吸道/伤口等机会感染微环境。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "pseudomonas-aeruginosa-trait",
+          "name_zh": "细菌也有“投票”与“搭便车”：铜绿假单胞菌的群体合作",
+          "name_en": "Pseudomonas aeruginosa",
+          "description_zh": "铜绿假单胞菌利用群体感应小分子感知同伴密度，集体决定何时建造生物膜和分泌公共解毒/消化酶，成为研究微生物合作与反作弊演化的黄金模型。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "symbiosis",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "革兰氏阴性、单极鞭毛杆状细菌，常产绿脓菌素与荧光铁载体，能在表面形成致密三维生物膜。[S1]",
+        "physiology_zh": "代谢高度灵活，具分层群体感应网络（Las、Rhl、PQS），协同调控毒力因子、公共酶分泌与生物膜耐药性。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCF_000006765.1",
+        "assembly_level": "Complete Genome",
+        "genome_size": {
+          "status": "measured",
+          "value": 6264404,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCF_000006765.1`，组装级别为 Complete Genome，总长 6,264,404 bp，包含 1 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "lasI",
+          "lasR",
+          "rhlI",
+          "rhlR",
+          "PQS"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "drosophila-melanogaster",
+          "sci_name": "Drosophila melanogaster",
+          "oz_ott": 505714,
+          "oz_name": "Drosophila melanogaster",
+          "contrast_zh": "*lasI/lasR* 缺失突变株无法形成成熟耐药生物膜，是验证群体感应必要性的直接对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "dictyostelium-discoideum",
+          "sci_name": "Dictyostelium discoideum",
+          "oz_ott": 160850,
+          "oz_name": "Dictyostelium discoideum",
+          "shared_trait_zh": "多细胞社会变形虫盘基网柄菌（*Dictyostelium discoideum*）可作跨界公共品合作与作弊抑制的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Drosophila melanogaster（OTT 505714），远缘参照 Dictyostelium discoideum（OTT 160850）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "揭示了细菌通过化学信号实现群体决策与生物膜建造的分子通路，并建立了合作者-作弊者演化实验范式。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "在囊性纤维化患者肺部等真实复杂微环境中，多株作弊突变体与合作株长期共存的生态动力学仍有待预测。[S2]",
+          "negative_ott": 505714,
+          "convergent_ott": 160850,
+          "problem_tags": [
+            "symbiosis",
+            "immune_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "symbiosis",
+        "immune_innovation"
+      ],
+      "sources": [
+        {
+          "citation": "Davies et al. (1998). The Involvement of Cell-to-Cell Signals in the Development of a Bacterial Biofilm. *Science*.",
+          "doi": "10.1126/science.280.5361.295",
+          "url": "https://doi.org/10.1126/science.280.5361.295"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Patra JK, Das G, Fraceto LF, Campos EVR, Rodriguez-Torres MDP, Acosta-Torres LS, Diaz-Torres LA, Grillo R, Swamy MK, Sharma S, Habtemariam S, Shin HS. (2018). Nano based drug delivery systems: recent developments and future prospects. Journal of nanobiotechnology.",
+          "url": "https://doi.org/10.1186/s12951-018-0392-8"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 287",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/287/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 958299）与 GBIF Backbone（3223154）",
+          "url": "https://www.gbif.org/species/3223154"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/3223154/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Pseudomonadales/Pseudomonadaceae/Pseudomonas/Pseudomonas_aeruginosa/README.md",
+      "taxonomy_path": [
+        "Bacteria",
+        "Proteobacteria",
+        "Gammaproteobacteria",
+        "Pseudomonadales",
+        "Pseudomonadaceae",
+        "Pseudomonas",
+        "Pseudomonas_aeruginosa"
+      ],
+      "github_doc_path": "species/Bacteria/Proteobacteria/Gammaproteobacteria/Pseudomonadales/Pseudomonadaceae/Pseudomonas/Pseudomonas_aeruginosa/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -43723,6 +46212,385 @@
     },
     {
       "schema_version": "02-2026-12-19",
+      "species_id": "angraecum-sesquipedale",
+      "sci_name": "Angraecum sesquipedale",
+      "display_species": "达尔文星兰（长距彗星兰） · Angraecum sesquipedale",
+      "common_zh": "达尔文星兰（长距彗星兰）",
+      "common_en": "Darwin's orchid",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 78697,
+      "oz_ott": 784150,
+      "oz_name": "Angraecum sesquipedale",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 784150（Angraecum sesquipedale）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "马达加斯加东部沿海热带低地雨林（附生于树干）",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "达尔文的四十年预言：长距彗星兰与 30 厘米长舌天蛾",
+      "documentary_story": "1862 年，查尔斯·达尔文收到一株来自马达加斯加的奇特兰花——长距彗星兰，它白色星形花朵后方拖着一条将近 30 厘米长的绿色细管（花距），而花蜜只蓄积在管子最底部短短几厘米处。达尔文在《兰花的受精》中大胆预言：既然自然选择不会白白造出如此极端的器官，马达加斯加一定生活着一种喙长近 30 厘米的巨型天蛾，在伸长口器吸蜜时把头部压向蕊柱，替兰花传粉。[S1]\n\n当时许多昆虫学家对此嗤之以鼻，直到 1903 年马达加斯加果然发现了喙长可达 22–28 厘米的非洲长喙天蛾亚种 *Xanthopan morganii praedicta*（亚种名意即“被预言的”）。1997 年 Wasserthal 首次在野外与实验环境中用高速影像记录了该天蛾悬停访花并有效搬运花粉块的全过程，揭示了植物花距延长（迫使传粉者紧贴蕊柱以提高授粉精度）与天蛾口器伸长（躲避花上潜伏捕食者或够到深处花蜜）之间的协同演化张力。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于马达加斯加东部沿海热带低地雨林（附生于树干）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "angraecum-sesquipedale-trait",
+          "name_zh": "达尔文的四十年预言：长距彗星兰与 30 厘米长舌天蛾",
+          "name_en": "Darwin's orchid",
+          "description_zh": "马达加斯加的达尔文星兰长着长达 30 厘米的纤细花距，花蜜只藏在最底端；达尔文据此精准预言当地必有一种长舌天蛾为其传粉，41 年后果然被发现。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "development_reproduction",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "兰科附生草本，蜡质白色六星形大花，具长达 25–35 厘米的细长管状花距，夜间散发浓郁甜香。[S1]",
+        "physiology_zh": "典型的夜行天蛾传粉综合征（sphingophily），夜间释香并在花距基部蓄积高浓度蔗糖花蜜，适配超长喙天蛾悬停吸食。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": false,
+        "assembly_accession": null,
+        "assembly_level": null,
+        "genome_size": {
+          "status": "pending",
+          "value": null,
+          "unit": "bp",
+          "note": "NCBI Datasets 当前未收录该种的参考基因组组装，基因组大小标为待确认。[S3][待确认]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "Floral spur cell elongation genes [待确认]"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "contrast_zh": "同属花距较短、由普通短喙天蛾传粉的彗星兰近缘种可作花距长度与传粉者匹配对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "bombyx-mori",
+          "sci_name": "Bombyx mori",
+          "oz_ott": 440274,
+          "oz_name": "Bombyx mori",
+          "shared_trait_zh": "同样依赖特化昆虫但完全不提供花蜜的蛛形眉兰（*Ophrys sphegodes*）代表欺骗型极端特化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Arabidopsis thaliana（OTT 309263），远缘参照 Bombyx mori（OTT 440274）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证实了极端花距与超长昆虫口器之间的专一传粉配对，成为达尔文自然选择预测力的经典教科书案例。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "这一超长特征究竟主要源自双方对称的共演化军备竞赛，还是植物单方面“追逐”原本就具长喙的天蛾（传粉者转移模型），仍存在演化方向争论。[S2]",
+          "negative_ott": 309263,
+          "convergent_ott": 440274,
+          "problem_tags": [
+            "development_reproduction",
+            "appendage_innovation"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "development_reproduction",
+        "appendage_innovation"
+      ],
+      "sources": [
+        {
+          "citation": "Wasserthal et al. (1997). The Pollinators of the Malagasy Star Orchids<i>Angraecum sesquipedale, A. sororium</i>and<i>A. compactum</i>and the Evolution of Extremely Long Spurs by Pollinator Shift. *Botanica Acta*.",
+          "doi": "10.1111/j.1438-8677.1997.tb00650.x",
+          "url": "https://doi.org/10.1111/j.1438-8677.1997.tb00650.x"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Stöckl AL, Kelber A. (2019). Fuelling on the wing: sensory ecology of hawkmoth foraging. Journal of comparative physiology. A, Neuroethology, sensory, neural, and behavioral physiology.",
+          "url": "https://doi.org/10.1007/s00359-019-01328-2"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 78697",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/78697/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 784150）与 GBIF Backbone（2833751）",
+          "url": "https://www.gbif.org/species/2833751"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2833751/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Angraecum/Angraecum_sesquipedale/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Liliopsida",
+        "Asparagales",
+        "Orchidaceae",
+        "Angraecum",
+        "Angraecum_sesquipedale"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Angraecum/Angraecum_sesquipedale/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "ophrys-sphegodes",
+      "sci_name": "Ophrys sphegodes",
+      "display_species": "蛛形眉兰 · Ophrys sphegodes",
+      "common_zh": "蛛形眉兰",
+      "common_en": "Early spider orchid",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 145953,
+      "oz_ott": 1071175,
+      "oz_name": "Ophrys sphegodes",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 1071175（Ophrys sphegodes）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "欧洲与地中海地区钙质草地及灌丛",
+      "iucn_status": "NE",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "不给花蜜只给假情书：蛛形眉兰的化学性欺骗",
+      "documentary_story": "大多数植物靠花蜜和花粉换取昆虫传粉，但欧洲的蛛形眉兰却走上了彻底的“欺骗经济学”路线——它一滴花蜜也不产。Schiestl 等（1999）在 *Nature* 联合气相色谱与雄蜂触角电位（GC-EAD）技术，揭开了这场跨界骗局的分子底牌：蛛形眉兰花朵释放的挥发物中，有 14 种长链饱和烷烃和不饱和烯烃的成分与比例，竟然与传粉者 *Andrena nigroaenea* 处女雌蜂体表的性信息素几乎一模一样！[S1]\n\n当雄蜂在早春抢先羽化、急于寻偶时，这股化学信号瞬间触发了它们的本能求偶反应，雄蜂扑向毛茸茸、长得像雌蜂腹部的花朵唇瓣尝试交配，头部恰好粘上兰花的花粉块，随后又被下一朵花骗去完成异花授粉。由于微小烯烃双键位置的变化就能切换吸引的蜂种，这类高度特化的化学拟态也成了驱动眉兰属快速物种形成的重要引擎。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于欧洲与地中海地区钙质草地及灌丛。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ophrys-sphegodes-trait",
+          "name_zh": "不给花蜜只给假情书：蛛形眉兰的化学性欺骗",
+          "name_en": "Early spider orchid",
+          "description_zh": "蛛形眉兰的唇瓣不仅外形酷似雌蜂，更能以几乎完全一致的化学比例合成雌性独居蜂（*Andrena nigroaenea*）的性信息素，诱使雄蜂在花上“假交配”并白白替它搬运花粉块。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "兰科地生多年生草本，唇瓣天鹅绒状深褐色并具金属蓝镜斑，外形拟态独居蜂雌虫。[S1]",
+        "physiology_zh": "无花蜜分泌，通过特化脂肪酸去饱和酶与延伸酶通路合成特定比例的长链烷烃/烯烃以模拟蜂类性信息素。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_040285675.1",
+        "assembly_level": "Chromosome",
+        "genome_size": {
+          "status": "measured",
+          "value": 5219656162,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_040285675.1`，组装级别为 Chromosome，总长 5,219,656,162 bp，包含 19 条染色体。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "SAD (stearoyl-ACP desaturase)",
+          "KCS"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "contrast_zh": "靠真实花蜜招引多种蜂类的普通蜜源兰科植物可作为互惠传粉与欺骗传粉的对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "apis-mellifera",
+          "sci_name": "Apis mellifera",
+          "oz_ott": 461645,
+          "oz_name": "Apis mellifera",
+          "shared_trait_zh": "同样涉及昆虫特化互作但提供产卵报酬的丝兰蛾-丝兰系统代表互惠共生的反面策略。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Arabidopsis thaliana（OTT 309263），远缘参照 Apis mellifera（OTT 461645）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "首次在分析化学与神经电生理层面证明兰花性欺骗的核心触发信号是对雌蜂表皮碳氢化合物性信息素的精准复刻。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "花朵气味合成酶基因的微小突变如何在同域快速完成传粉者切换并建立生殖隔离，其群体遗传细节仍在深化。[S2]",
+          "negative_ott": 309263,
+          "convergent_ott": 461645,
+          "problem_tags": [
+            "secondary_metabolism",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "secondary_metabolism",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "citation": "Schiestl et al. (1999). Orchid pollination by sexual swindle. *Nature*.",
+          "doi": "10.1038/20829",
+          "url": "https://doi.org/10.1038/20829"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Lang PLM, Willems FM, Scheepens JF, Burbano HA, Bossdorf O. (2019). Using herbaria to study global environmental change. The New phytologist.",
+          "url": "https://doi.org/10.1111/nph.15401"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 145953",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/145953/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 1071175）与 GBIF Backbone（2793334）",
+          "url": "https://www.gbif.org/species/2793334"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 NE。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2793334/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Ophrys/Ophrys_sphegodes/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Liliopsida",
+        "Asparagales",
+        "Orchidaceae",
+        "Ophrys",
+        "Ophrys_sphegodes"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Liliopsida/Asparagales/Orchidaceae/Ophrys/Ophrys_sphegodes/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
       "species_id": "oryza-sativa",
       "sci_name": "Oryza sativa",
       "display_species": "Oryza sativa",
@@ -46596,6 +49464,198 @@
         "Kalanchoe_fedtschenkoi"
       ],
       "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Saxifragales/Crassulaceae/Kalanchoe/Kalanchoe_fedtschenkoi/README.md"
+    },
+    {
+      "schema_version": "02-2026-12-19",
+      "species_id": "ipomoea-batatas",
+      "sci_name": "Ipomoea batatas",
+      "display_species": "甘薯（红薯） · Ipomoea batatas",
+      "common_zh": "甘薯（红薯）",
+      "common_en": "Sweet potato",
+      "kingdom_or_clade": "Plantae",
+      "intake_type": "classic_solved",
+      "synonyms": [],
+      "ncbi_taxid": 4120,
+      "oz_ott": 1071040,
+      "oz_name": "Ipomoea batatas",
+      "oz_table": "leaf",
+      "oz_rank": "species",
+      "oz_age_ma": null,
+      "oz_note": "OneZoom 生命树节点 OTT 1071040（Ipomoea batatas）。",
+      "origin_ma": null,
+      "origin_kind": "pending",
+      "origin_source": "S4",
+      "origin_quote": "[待确认] 本轮未单独核对 TimeTree 成对分化年代，OneZoom 叶节点不含年代。",
+      "earth_periods": [
+        "quaternary"
+      ],
+      "habitat_biome": "全球热带、亚热带与温带农田（起源于中南美洲）",
+      "iucn_status": "DD",
+      "retrieved_on": "2027-01-02",
+      "authors": [
+        "Xuzhen Li"
+      ],
+      "hook_title": "人类吃了几千年的天然转基因作物：甘薯里的细菌基因",
+      "documentary_story": "当人们激烈争论人工转基因作物是否“违背自然”时，餐桌上最常见的红薯给出了一个意想不到的演化答案。Kyndt 等（2015）对来自世界各地的 291 份栽培甘薯进行基因组筛查后发现，每一份栽培种都稳定携带至少一段来自农杆菌（*Agrobacterium*）的同源 T-DNA 序列（IbT-DNA1 与 IbT-DNA2），其中包含编码植物激素合成相关酶的开放阅读框，而且这些细菌来源的基因在甘薯不同组织中至今仍在转录表达。[S1]\n\n更关键的是，这些外源 T-DNA 在大多数近缘野生甘薯中并不普遍存在，说明数千年前一次偶然的天然农杆菌感染恰好发生在可再生植株的体细胞中，可能影响了块根膨大或生长形态，进而被早期美洲农民无意中挑选并沿无性繁殖保留至今。甘薯由此成为跨界水平基因转移直接塑造栽培作物演化的标志性案例。[S1][S2]",
+      "earth_context": "现生物种，主要栖息于全球热带、亚热带与温带农田（起源于中南美洲）。[S1][S4]",
+      "life_history": {
+        "lifespan": {
+          "status": "pending",
+          "value": null,
+          "unit": "years",
+          "note": "[待确认] 本轮未核对定量寿命记录。",
+          "source_id": "S1"
+        },
+        "generation_time": {
+          "status": "pending",
+          "value": null,
+          "unit": "days",
+          "note": "[待确认] 本轮未核对定量世代时间。",
+          "source_id": "S1"
+        },
+        "reproduction": "本轮未单独核对繁殖细节。[待确认]",
+        "migration_or_dormancy": "本轮未单独核对迁徙或休眠数据。[待确认]",
+        "diet_or_nutrition": "本轮未单独核对营养方式细节。[待确认]"
+      },
+      "extreme_traits": [
+        {
+          "trait_id": "ipomoea-batatas-trait",
+          "name_zh": "人类吃了几千年的天然转基因作物：甘薯里的细菌基因",
+          "name_en": "Sweet potato",
+          "description_zh": "六倍体栽培甘薯的基因组里稳定携带并表达来自农杆菌的古老 T-DNA 序列，证明自然界的跨界水平基因转移在作物驯化与农艺性状形成中留下了真实印记。",
+          "value": null,
+          "unit": null,
+          "quant_status": "described",
+          "source_id": "S1",
+          "problem_tags": [
+            "polyploidy",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "anatomy_physiology": {
+        "anatomy_zh": "旋花科蔓生草本植物，形成肥大富含淀粉的储藏块根，栽培种多为同源六倍体（2n = 6x = 90）。[S1]",
+        "physiology_zh": "兼具高产块根淀粉积累与强无性繁殖能力，基因组中保留表达型细菌源激素合成相关 T-DNA 基因。[S1][S2]",
+        "cost_zh": "本轮未单独核对生理代价。[待确认]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "genome_profile": {
+        "has_reference_genome": true,
+        "assembly_accession": "GCA_059738795.1",
+        "assembly_level": "Scaffold",
+        "genome_size": {
+          "status": "measured",
+          "value": 2907375434,
+          "unit": "bp",
+          "note": "NCBI Datasets 记录的参考基因组为 `GCA_059738795.1`，组装级别为 Scaffold，总长 2,907,375,434 bp，记录未给出染色体数。[S3]",
+          "source_id": "S3"
+        },
+        "ploidy_note": "[待确认] 本轮未单独核对倍性细节。",
+        "key_genes": [
+          "IbT-DNA1",
+          "IbT-DNA2",
+          "iaaM",
+          "rolB/rolC"
+        ],
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      "experimental_tractability": {
+        "lab_culture_zh": "在文献中已有成熟研究体系或可野外/实验室采样研究。[S1][S2]",
+        "genetic_tools_zh": "已有基因组、转录组或遗传学分析工具。[S1][S2][S3]",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "close_negative_controls": [
+        {
+          "species_id": "arabidopsis-thaliana",
+          "sci_name": "Arabidopsis thaliana",
+          "oz_ott": 309263,
+          "oz_name": "Arabidopsis thaliana",
+          "contrast_zh": "不含 IbT-DNA1 的二倍体野生近缘种（如 *Ipomoea trifida*）可作为自然水平基因转移前后的演化对照。",
+          "source_id": "S4"
+        }
+      ],
+      "distant_convergent_peers": [
+        {
+          "species_id": "zea-mays",
+          "sci_name": "Zea mays",
+          "oz_ott": 605194,
+          "oz_name": "Zea mays",
+          "shared_trait_zh": "其他非农杆菌天然转基因的块根/块茎作物（如马铃薯）可作趋同块根发育对照。",
+          "source_id": "S4"
+        }
+      ],
+      "convergent_search_note": "近缘对照 Arabidopsis thaliana（OTT 309263），远缘参照 Zea mays（OTT 605194）。[S4]",
+      "solved_mechanisms": [
+        {
+          "summary_zh": "证实农杆菌介导的跨界水平基因转移不仅在实验室发生，也真实留存于全球主要栽培粮食作物基因组中。[S1]",
+          "evidence_level": "experimental",
+          "source_id": "S1"
+        }
+      ],
+      "open_genetic_puzzles": [
+        {
+          "question_zh": "IbT-DNA1 与 IbT-DNA2 表达产物具体如何定量调控块根发育与产量性状，仍需在六倍体背景下通过基因编辑验证。[S2]",
+          "negative_ott": 309263,
+          "convergent_ott": 605194,
+          "problem_tags": [
+            "polyploidy",
+            "development_reproduction"
+          ]
+        }
+      ],
+      "problem_tags": [
+        "polyploidy",
+        "development_reproduction"
+      ],
+      "sources": [
+        {
+          "citation": "Kyndt et al. (2015). The genome of cultivated sweet potato contains\n                    <i>Agrobacterium</i>\n                    T-DNAs with expressed genes: An example of a naturally transgenic food crop. *Proceedings of the National Academy of Sciences*.",
+          "doi": "10.1073/pnas.1419685112",
+          "url": "https://doi.org/10.1073/pnas.1419685112"
+        },
+        {
+          "id": "S2",
+          "tier": 1,
+          "citation": "Daniell H, Lin CS, Yu M, Chang WJ. (2016). Chloroplast genomes: diversity, evolution, and applications in genetic engineering. Genome biology.",
+          "url": "https://doi.org/10.1186/s13059-016-1004-2"
+        },
+        {
+          "id": "S3",
+          "tier": 1,
+          "citation": "NCBI Datasets v2 genome report, TaxID 4120",
+          "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/4120/dataset_report"
+        },
+        {
+          "id": "S4",
+          "tier": 1,
+          "citation": "OneZoom 生命树（OTT 1071040）与 GBIF Backbone（2928551）",
+          "url": "https://www.gbif.org/species/2928551"
+        }
+      ],
+      "pending_notes": [
+        "本轮未单独核对 TimeTree 成对分化年代，标记为 [待确认]。",
+        "IUCN 类别 DD。来源：GBIF 转载的 IUCN 红色名录类别（https://api.gbif.org/v1/species/2928551/iucnRedListCategory）。"
+      ],
+      "source_file": "species/Plantae/Tracheophyta/Magnoliopsida/Solanales/Convolvulaceae/Ipomoea/Ipomoea_batatas/README.md",
+      "taxonomy_path": [
+        "Plantae",
+        "Tracheophyta",
+        "Magnoliopsida",
+        "Solanales",
+        "Convolvulaceae",
+        "Ipomoea",
+        "Ipomoea_batatas"
+      ],
+      "github_doc_path": "species/Plantae/Tracheophyta/Magnoliopsida/Solanales/Convolvulaceae/Ipomoea/Ipomoea_batatas/README.md"
     },
     {
       "schema_version": "02-2026-12-19",
@@ -49571,9 +52631,15 @@
     "59086": "daphnia-pulex",
     "274999": "strigamia-maritima",
     "861693": "folsomia-candida",
+    "50894": "macrotermes-natalensis",
     "505714": "drosophila-melanogaster",
+    "290577": "bemisia-tabaci",
+    "709966": "atta-cephalotes",
+    "489862": "solenopsis-invicta",
     "440274": "bombyx-mori",
+    "190091": "danaus-plexippus",
     "896444": "heliconius-melpomene",
+    "254003": "tegeticula-yuccasella",
     "511973": "limulus-polyphemus",
     "1027439": "lingula-anatina",
     "100737": "bugula-neritina",
@@ -49587,17 +52653,20 @@
     "158423": "botrylloides-leachii",
     "200022": "corvus-moneduloides",
     "708327": "taeniopygia-guttata",
+    "507122": "erithacus-rubecula",
     "589951": "geospiza-fortis",
     "773491": "latimeria-chalumnae",
     "70819": "ovis-aries",
     "821964": "vulpes-vulpes",
     "175268": "mirounga-angustirostris",
+    "626271": "leptonycteris-yerbabuenae",
     "539171": "macropus-eugenii",
     "541936": "loxodonta-africana",
     "542509": "mus-musculus",
     "271555": "rattus-norvegicus",
     "989655": "ictidomys-tridecemlineatus",
     "705356": "anolis-carolinensis",
+    "392505": "caretta-caretta",
     "135923": "exaiptasia-diaphana",
     "938118": "nematostella-vectensis",
     "35793": "hydractinia-symbiolongicarpus",
@@ -49646,11 +52715,15 @@
     "563955": "deinococcus-radiodurans",
     "1089839": "geobacter-sulfurreducens",
     "1084928": "bacillus-subtilis",
+    "1089074": "streptococcus-pneumoniae",
     "175946": "streptococcus-thermophilus",
     "351447": "myxococcus-xanthus",
     "686207": "gemmata-obscuriglobus",
+    "601809": "agrobacterium-tumefaciens",
+    "362106": "magnetospirillum-gryphiswaldense",
     "756477": "escherichia-coli",
     "79581": "aliivibrio-fischeri",
+    "958299": "pseudomonas-aeruginosa",
     "979379": "leptospira-interrogans",
     "1044370": "thermotoga-maritima",
     "39156": "akkermansia-muciniphila",
@@ -49699,6 +52772,8 @@
     "726207": "porphyra-umbilicalis",
     "85503": "cyanidioschyzon-merolae",
     "994084": "ginkgo-biloba",
+    "784150": "angraecum-sesquipedale",
+    "1071175": "ophrys-sphegodes",
     "709894": "oryza-sativa",
     "605194": "zea-mays",
     "799880": "selaginella-moellendorffii",
@@ -49713,6 +52788,7 @@
     "989669": "linaria-vulgaris",
     "1000262": "linum-usitatissimum",
     "962781": "kalanchoe-fedtschenkoi",
+    "1071040": "ipomoea-batatas",
     "756728": "vitis-vinifera",
     "1075736": "pinus-taeda",
     "58528": "azolla-filiculoides",
@@ -49897,18 +52973,42 @@
     "Folsomia_candida": "folsomia-candida",
     "Folsomia-candida": "folsomia-candida",
     "folsomia_candida": "folsomia-candida",
+    "macrotermes-natalensis": "macrotermes-natalensis",
+    "Macrotermes_natalensis": "macrotermes-natalensis",
+    "Macrotermes-natalensis": "macrotermes-natalensis",
+    "macrotermes_natalensis": "macrotermes-natalensis",
     "drosophila-melanogaster": "drosophila-melanogaster",
     "Drosophila_melanogaster": "drosophila-melanogaster",
     "Drosophila-melanogaster": "drosophila-melanogaster",
     "drosophila_melanogaster": "drosophila-melanogaster",
+    "bemisia-tabaci": "bemisia-tabaci",
+    "Bemisia_tabaci": "bemisia-tabaci",
+    "Bemisia-tabaci": "bemisia-tabaci",
+    "bemisia_tabaci": "bemisia-tabaci",
+    "atta-cephalotes": "atta-cephalotes",
+    "Atta_cephalotes": "atta-cephalotes",
+    "Atta-cephalotes": "atta-cephalotes",
+    "atta_cephalotes": "atta-cephalotes",
+    "solenopsis-invicta": "solenopsis-invicta",
+    "Solenopsis_invicta": "solenopsis-invicta",
+    "Solenopsis-invicta": "solenopsis-invicta",
+    "solenopsis_invicta": "solenopsis-invicta",
     "bombyx-mori": "bombyx-mori",
     "Bombyx_mori": "bombyx-mori",
     "Bombyx-mori": "bombyx-mori",
     "bombyx_mori": "bombyx-mori",
+    "danaus-plexippus": "danaus-plexippus",
+    "Danaus_plexippus": "danaus-plexippus",
+    "Danaus-plexippus": "danaus-plexippus",
+    "danaus_plexippus": "danaus-plexippus",
     "heliconius-melpomene": "heliconius-melpomene",
     "Heliconius_melpomene": "heliconius-melpomene",
     "Heliconius-melpomene": "heliconius-melpomene",
     "heliconius_melpomene": "heliconius-melpomene",
+    "tegeticula-yuccasella": "tegeticula-yuccasella",
+    "Tegeticula_yuccasella": "tegeticula-yuccasella",
+    "Tegeticula-yuccasella": "tegeticula-yuccasella",
+    "tegeticula_yuccasella": "tegeticula-yuccasella",
     "limulus-polyphemus": "limulus-polyphemus",
     "Limulus_polyphemus": "limulus-polyphemus",
     "Limulus-polyphemus": "limulus-polyphemus",
@@ -49961,6 +53061,10 @@
     "Taeniopygia_guttata": "taeniopygia-guttata",
     "Taeniopygia-guttata": "taeniopygia-guttata",
     "taeniopygia_guttata": "taeniopygia-guttata",
+    "erithacus-rubecula": "erithacus-rubecula",
+    "Erithacus_rubecula": "erithacus-rubecula",
+    "Erithacus-rubecula": "erithacus-rubecula",
+    "erithacus_rubecula": "erithacus-rubecula",
     "geospiza-fortis": "geospiza-fortis",
     "Geospiza_fortis": "geospiza-fortis",
     "Geospiza-fortis": "geospiza-fortis",
@@ -49981,6 +53085,10 @@
     "Mirounga_angustirostris": "mirounga-angustirostris",
     "Mirounga-angustirostris": "mirounga-angustirostris",
     "mirounga_angustirostris": "mirounga-angustirostris",
+    "leptonycteris-yerbabuenae": "leptonycteris-yerbabuenae",
+    "Leptonycteris_yerbabuenae": "leptonycteris-yerbabuenae",
+    "Leptonycteris-yerbabuenae": "leptonycteris-yerbabuenae",
+    "leptonycteris_yerbabuenae": "leptonycteris-yerbabuenae",
     "macropus-eugenii": "macropus-eugenii",
     "Macropus_eugenii": "macropus-eugenii",
     "Macropus-eugenii": "macropus-eugenii",
@@ -50005,6 +53113,10 @@
     "Anolis_carolinensis": "anolis-carolinensis",
     "Anolis-carolinensis": "anolis-carolinensis",
     "anolis_carolinensis": "anolis-carolinensis",
+    "caretta-caretta": "caretta-caretta",
+    "Caretta_caretta": "caretta-caretta",
+    "Caretta-caretta": "caretta-caretta",
+    "caretta_caretta": "caretta-caretta",
     "exaiptasia-diaphana": "exaiptasia-diaphana",
     "Exaiptasia_diaphana": "exaiptasia-diaphana",
     "Exaiptasia-diaphana": "exaiptasia-diaphana",
@@ -50197,6 +53309,10 @@
     "Bacillus_subtilis": "bacillus-subtilis",
     "Bacillus-subtilis": "bacillus-subtilis",
     "bacillus_subtilis": "bacillus-subtilis",
+    "streptococcus-pneumoniae": "streptococcus-pneumoniae",
+    "Streptococcus_pneumoniae": "streptococcus-pneumoniae",
+    "Streptococcus-pneumoniae": "streptococcus-pneumoniae",
+    "streptococcus_pneumoniae": "streptococcus-pneumoniae",
     "streptococcus-thermophilus": "streptococcus-thermophilus",
     "Streptococcus_thermophilus": "streptococcus-thermophilus",
     "Streptococcus-thermophilus": "streptococcus-thermophilus",
@@ -50209,6 +53325,14 @@
     "Gemmata_obscuriglobus": "gemmata-obscuriglobus",
     "Gemmata-obscuriglobus": "gemmata-obscuriglobus",
     "gemmata_obscuriglobus": "gemmata-obscuriglobus",
+    "agrobacterium-tumefaciens": "agrobacterium-tumefaciens",
+    "Agrobacterium_tumefaciens": "agrobacterium-tumefaciens",
+    "Agrobacterium-tumefaciens": "agrobacterium-tumefaciens",
+    "agrobacterium_tumefaciens": "agrobacterium-tumefaciens",
+    "magnetospirillum-gryphiswaldense": "magnetospirillum-gryphiswaldense",
+    "Magnetospirillum_gryphiswaldense": "magnetospirillum-gryphiswaldense",
+    "Magnetospirillum-gryphiswaldense": "magnetospirillum-gryphiswaldense",
+    "magnetospirillum_gryphiswaldense": "magnetospirillum-gryphiswaldense",
     "escherichia-coli": "escherichia-coli",
     "Escherichia_coli": "escherichia-coli",
     "Escherichia-coli": "escherichia-coli",
@@ -50217,6 +53341,10 @@
     "Aliivibrio_fischeri": "aliivibrio-fischeri",
     "Aliivibrio-fischeri": "aliivibrio-fischeri",
     "aliivibrio_fischeri": "aliivibrio-fischeri",
+    "pseudomonas-aeruginosa": "pseudomonas-aeruginosa",
+    "Pseudomonas_aeruginosa": "pseudomonas-aeruginosa",
+    "Pseudomonas-aeruginosa": "pseudomonas-aeruginosa",
+    "pseudomonas_aeruginosa": "pseudomonas-aeruginosa",
     "leptospira-interrogans": "leptospira-interrogans",
     "Leptospira_interrogans": "leptospira-interrogans",
     "Leptospira-interrogans": "leptospira-interrogans",
@@ -50409,6 +53537,14 @@
     "Ginkgo_biloba": "ginkgo-biloba",
     "Ginkgo-biloba": "ginkgo-biloba",
     "ginkgo_biloba": "ginkgo-biloba",
+    "angraecum-sesquipedale": "angraecum-sesquipedale",
+    "Angraecum_sesquipedale": "angraecum-sesquipedale",
+    "Angraecum-sesquipedale": "angraecum-sesquipedale",
+    "angraecum_sesquipedale": "angraecum-sesquipedale",
+    "ophrys-sphegodes": "ophrys-sphegodes",
+    "Ophrys_sphegodes": "ophrys-sphegodes",
+    "Ophrys-sphegodes": "ophrys-sphegodes",
+    "ophrys_sphegodes": "ophrys-sphegodes",
     "oryza-sativa": "oryza-sativa",
     "Oryza_sativa": "oryza-sativa",
     "Oryza-sativa": "oryza-sativa",
@@ -50465,6 +53601,10 @@
     "Kalanchoe_fedtschenkoi": "kalanchoe-fedtschenkoi",
     "Kalanchoe-fedtschenkoi": "kalanchoe-fedtschenkoi",
     "kalanchoe_fedtschenkoi": "kalanchoe-fedtschenkoi",
+    "ipomoea-batatas": "ipomoea-batatas",
+    "Ipomoea_batatas": "ipomoea-batatas",
+    "Ipomoea-batatas": "ipomoea-batatas",
+    "ipomoea_batatas": "ipomoea-batatas",
     "vitis-vinifera": "vitis-vinifera",
     "Vitis_vinifera": "vitis-vinifera",
     "Vitis-vinifera": "vitis-vinifera",
@@ -50691,9 +53831,15 @@
       "daphnia-pulex",
       "strigamia-maritima",
       "folsomia-candida",
+      "macrotermes-natalensis",
       "drosophila-melanogaster",
+      "bemisia-tabaci",
+      "atta-cephalotes",
+      "solenopsis-invicta",
       "bombyx-mori",
+      "danaus-plexippus",
       "heliconius-melpomene",
+      "tegeticula-yuccasella",
       "limulus-polyphemus",
       "lingula-anatina",
       "bugula-neritina",
@@ -50707,17 +53853,20 @@
       "botrylloides-leachii",
       "corvus-moneduloides",
       "taeniopygia-guttata",
+      "erithacus-rubecula",
       "geospiza-fortis",
       "latimeria-chalumnae",
       "ovis-aries",
       "vulpes-vulpes",
       "mirounga-angustirostris",
+      "leptonycteris-yerbabuenae",
       "macropus-eugenii",
       "loxodonta-africana",
       "mus-musculus",
       "rattus-norvegicus",
       "ictidomys-tridecemlineatus",
       "anolis-carolinensis",
+      "caretta-caretta",
       "exaiptasia-diaphana",
       "nematostella-vectensis",
       "hydractinia-symbiolongicarpus",
@@ -50766,11 +53915,15 @@
       "deinococcus-radiodurans",
       "geobacter-sulfurreducens",
       "bacillus-subtilis",
+      "streptococcus-pneumoniae",
       "streptococcus-thermophilus",
       "myxococcus-xanthus",
       "gemmata-obscuriglobus",
+      "agrobacterium-tumefaciens",
+      "magnetospirillum-gryphiswaldense",
       "escherichia-coli",
       "aliivibrio-fischeri",
+      "pseudomonas-aeruginosa",
       "leptospira-interrogans",
       "thermotoga-maritima",
       "akkermansia-muciniphila",
@@ -50819,6 +53972,8 @@
       "porphyra-umbilicalis",
       "cyanidioschyzon-merolae",
       "ginkgo-biloba",
+      "angraecum-sesquipedale",
+      "ophrys-sphegodes",
       "oryza-sativa",
       "zea-mays",
       "selaginella-moellendorffii",
@@ -50833,6 +53988,7 @@
       "linaria-vulgaris",
       "linum-usitatissimum",
       "kalanchoe-fedtschenkoi",
+      "ipomoea-batatas",
       "vitis-vinifera",
       "pinus-taeda",
       "azolla-filiculoides",
